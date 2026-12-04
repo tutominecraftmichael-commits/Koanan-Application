@@ -157,6 +157,38 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les cellules produisent plus d’énergie par respiration : elles ont besoin de plus d’oxygène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la respiration",
+          "stepTheme": "Retenir : relier les idées de la respiration",
+          "stepBadge": "Retenir : relier les idées de la respiration",
+          "paragraphText": "La respiration cellulaire produit de l'énergie en présence d'oxygène.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l03_production_energie_cellule_p01_relier",
+            "type": "match",
+            "prompt": "La respiration cellulaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Milieu de la respiration",
+                "right": "Aérobie, avec oxygène"
+              },
+              {
+                "left": "Dégradation du glucose",
+                "right": "Complète"
+              },
+              {
+                "left": "Produits de la respiration",
+                "right": "CO₂, eau et ATP"
+              },
+              {
+                "left": "Baisse d'O₂ après ajout de glucose",
+                "right": "L'oxygène réagit avec le glucose"
+              }
+            ],
+            "explanation": "La respiration est l'oxydation du glucose en milieu aérobie : elle le dégrade complètement en CO₂ et en eau, en produisant de l'ATP. Si la quantité d'oxygène baisse après l'ajout de glucose, c'est que l'oxygène est consommé par cette oxydation."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les cellules produisent plus d’énergie par respiration : elles ont besoin de plus d’oxygène."
+        },
+        {
+          "id": "terminale_c_svt_l03_production_energie_cellule_p01_relier",
+          "type": "match",
+          "prompt": "La respiration cellulaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Milieu de la respiration",
+              "right": "Aérobie, avec oxygène"
+            },
+            {
+              "left": "Dégradation du glucose",
+              "right": "Complète"
+            },
+            {
+              "left": "Produits de la respiration",
+              "right": "CO₂, eau et ATP"
+            },
+            {
+              "left": "Baisse d'O₂ après ajout de glucose",
+              "right": "L'oxygène réagit avec le glucose"
+            }
+          ],
+          "explanation": "La respiration est l'oxydation du glucose en milieu aérobie : elle le dégrade complètement en CO₂ et en eau, en produisant de l'ATP. Si la quantité d'oxygène baisse après l'ajout de glucose, c'est que l'oxygène est consommé par cette oxydation."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’analyse des résultats attribue ce virage à l’alcool."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la fermentation",
+          "stepTheme": "Retenir : relier les idées de la fermentation",
+          "stepBadge": "Retenir : relier les idées de la fermentation",
+          "paragraphText": "La fermentation permet de produire de l'énergie sans oxygène.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l03_production_energie_cellule_p02_relier",
+            "type": "match",
+            "prompt": "La fermentation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fermentation alcoolique",
+                "right": "Glucose → éthanol et CO₂ sans oxygène"
+              },
+              {
+                "left": "Eau de chaux troublée",
+                "right": "Dégagement de CO₂"
+              },
+              {
+                "left": "Bichromate qui vire au vert",
+                "right": "Présence d'alcool"
+              },
+              {
+                "left": "Résidus de la fermentation",
+                "right": "Contiennent encore de l'énergie"
+              }
+            ],
+            "explanation": "Les levures, sans oxygène, transforment le glucose en éthanol et CO₂ : c'est la fermentation alcoolique. L'eau de chaux troublée signale le CO₂, le bichromate qui vire du jaune au vert signale l'alcool. La dégradation est partielle : les résidus contiennent encore de l'énergie."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’analyse des résultats attribue ce virage à l’alcool."
+        },
+        {
+          "id": "terminale_c_svt_l03_production_energie_cellule_p02_relier",
+          "type": "match",
+          "prompt": "La fermentation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fermentation alcoolique",
+              "right": "Glucose → éthanol et CO₂ sans oxygène"
+            },
+            {
+              "left": "Eau de chaux troublée",
+              "right": "Dégagement de CO₂"
+            },
+            {
+              "left": "Bichromate qui vire au vert",
+              "right": "Présence d'alcool"
+            },
+            {
+              "left": "Résidus de la fermentation",
+              "right": "Contiennent encore de l'énergie"
+            }
+          ],
+          "explanation": "Les levures, sans oxygène, transforment le glucose en éthanol et CO₂ : c'est la fermentation alcoolique. L'eau de chaux troublée signale le CO₂, le bichromate qui vire du jaune au vert signale l'alcool. La dégradation est partielle : les résidus contiennent encore de l'énergie."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les mitochondries consomment l’oxygène pour oxyder les nutriments et produire de l’ATP."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lieux de la production d'énergie",
+          "stepTheme": "Retenir : relier les lieux de la production d'énergie",
+          "stepBadge": "Retenir : relier les lieux de la production d'énergie",
+          "paragraphText": "Chaque voie de production d'énergie a son lieu dans la cellule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l03_production_energie_cellule_p03_relier",
+            "type": "match",
+            "prompt": "Mitochondrie et hyaloplasme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mitochondrie",
+                "right": "Siège de la respiration"
+              },
+              {
+                "left": "Hyaloplasme",
+                "right": "Siège de la fermentation"
+              },
+              {
+                "left": "Levures en milieu aérobie",
+                "right": "Mitochondries nombreuses et développées"
+              },
+              {
+                "left": "Mitochondries en milieu anaérobie",
+                "right": "Sans activité"
+              }
+            ],
+            "explanation": "La mitochondrie est le siège de la respiration ; la fermentation se déroule dans le hyaloplasme. En milieu aérobie, les levures ont de nombreuses mitochondries bien développées ; en milieu anaérobie, elles sont sans activité, même avec du glucose : c'est l'oxygène qui compte."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les mitochondries consomment l’oxygène pour oxyder les nutriments et produire de l’ATP."
+        },
+        {
+          "id": "terminale_c_svt_l03_production_energie_cellule_p03_relier",
+          "type": "match",
+          "prompt": "Mitochondrie et hyaloplasme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mitochondrie",
+              "right": "Siège de la respiration"
+            },
+            {
+              "left": "Hyaloplasme",
+              "right": "Siège de la fermentation"
+            },
+            {
+              "left": "Levures en milieu aérobie",
+              "right": "Mitochondries nombreuses et développées"
+            },
+            {
+              "left": "Mitochondries en milieu anaérobie",
+              "right": "Sans activité"
+            }
+          ],
+          "explanation": "La mitochondrie est le siège de la respiration ; la fermentation se déroule dans le hyaloplasme. En milieu aérobie, les levures ont de nombreuses mitochondries bien développées ; en milieu anaérobie, elles sont sans activité, même avec du glucose : c'est l'oxygène qui compte."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La fermentation, comme la respiration, commence par la glycolyse dans le hyaloplasme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la glycolyse",
+          "stepTheme": "Retenir : relier les idées de la glycolyse",
+          "stepBadge": "Retenir : relier les idées de la glycolyse",
+          "paragraphText": "La glycolyse est le début commun de la respiration et de la fermentation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l03_production_energie_cellule_p04_relier",
+            "type": "match",
+            "prompt": "La glycolyse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lieu de la glycolyse",
+                "right": "Le hyaloplasme"
+              },
+              {
+                "left": "Produit de la glycolyse",
+                "right": "Deux acides pyruviques"
+              },
+              {
+                "left": "Nombre de carbones du glucose",
+                "right": "6"
+              },
+              {
+                "left": "Nombre de carbones d'un acide pyruvique",
+                "right": "3"
+              }
+            ],
+            "explanation": "La glycolyse se déroule dans le hyaloplasme : une molécule de glucose à 6 carbones donne deux molécules d'acide pyruvique à 3 carbones, avec un peu d'ATP et de NADH. Elle ouvre aussi bien la respiration que la fermentation."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La fermentation, comme la respiration, commence par la glycolyse dans le hyaloplasme."
+        },
+        {
+          "id": "terminale_c_svt_l03_production_energie_cellule_p04_relier",
+          "type": "match",
+          "prompt": "La glycolyse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lieu de la glycolyse",
+              "right": "Le hyaloplasme"
+            },
+            {
+              "left": "Produit de la glycolyse",
+              "right": "Deux acides pyruviques"
+            },
+            {
+              "left": "Nombre de carbones du glucose",
+              "right": "6"
+            },
+            {
+              "left": "Nombre de carbones d'un acide pyruvique",
+              "right": "3"
+            }
+          ],
+          "explanation": "La glycolyse se déroule dans le hyaloplasme : une molécule de glucose à 6 carbones donne deux molécules d'acide pyruvique à 3 carbones, avec un peu d'ATP et de NADH. Elle ouvre aussi bien la respiration que la fermentation."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les deux familles d’enzymes citées."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acteurs du cycle de Krebs",
+          "stepTheme": "Retenir : relier les acteurs du cycle de Krebs",
+          "stepBadge": "Retenir : relier les acteurs du cycle de Krebs",
+          "paragraphText": "Le cycle de Krebs poursuit la dégradation dans la mitochondrie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l03_production_energie_cellule_p05_relier",
+            "type": "match",
+            "prompt": "Le cycle de Krebs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lieu du cycle de Krebs",
+                "right": "La matrice mitochondriale"
+              },
+              {
+                "left": "Acétylcoenzyme A",
+                "right": "Coenzyme A + pyruvate"
+              },
+              {
+                "left": "Oxaloacétate",
+                "right": "Molécule à 4 carbones régénérée"
+              },
+              {
+                "left": "Produits énergétiques du cycle",
+                "right": "ATP, NADH et FADH₂"
+              }
+            ],
+            "explanation": "Dans la matrice mitochondriale, le pyruvate fixé au coenzyme A donne l'acétyl-CoA, qui se fixe sur l'oxaloacétate (4 carbones). La série de réactions régénère l'oxaloacétate et produit de l'ATP, du NADH et du FADH₂."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les deux familles d’enzymes citées."
+        },
+        {
+          "id": "terminale_c_svt_l03_production_energie_cellule_p05_relier",
+          "type": "match",
+          "prompt": "Le cycle de Krebs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lieu du cycle de Krebs",
+              "right": "La matrice mitochondriale"
+            },
+            {
+              "left": "Acétylcoenzyme A",
+              "right": "Coenzyme A + pyruvate"
+            },
+            {
+              "left": "Oxaloacétate",
+              "right": "Molécule à 4 carbones régénérée"
+            },
+            {
+              "left": "Produits énergétiques du cycle",
+              "right": "ATP, NADH et FADH₂"
+            }
+          ],
+          "explanation": "Dans la matrice mitochondriale, le pyruvate fixé au coenzyme A donne l'acétyl-CoA, qui se fixe sur l'oxaloacétate (4 carbones). La série de réactions régénère l'oxaloacétate et produit de l'ATP, du NADH et du FADH₂."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan comparé",
+          "stepTheme": "Retenir : relier le bilan comparé",
+          "stepBadge": "Retenir : relier le bilan comparé",
+          "paragraphText": "Respiration et fermentation ne rapportent pas autant d'énergie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l03_production_energie_cellule_p06_relier",
+            "type": "match",
+            "prompt": "Bilan comparé respiration / fermentation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bilan de la respiration",
+                "right": "38 ATP"
+              },
+              {
+                "left": "Bilan de la fermentation",
+                "right": "2 ATP"
+              },
+              {
+                "left": "Rendement de la respiration",
+                "right": "40 %"
+              },
+              {
+                "left": "Production d'ATP la plus rapide",
+                "right": "La fermentation"
+              }
+            ],
+            "explanation": "La respiration rapporte 38 ATP par glucose avec un rendement de 40 %, mais lentement. La fermentation ne rapporte que 2 ATP (rendement de 2 %), mais sa production d'ATP est rapide."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L03_PRODUCTION_ENERGIE_CELLULE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la conclusion générale de la leçon."
+        },
+        {
+          "id": "terminale_c_svt_l03_production_energie_cellule_p06_relier",
+          "type": "match",
+          "prompt": "Bilan comparé respiration / fermentation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bilan de la respiration",
+              "right": "38 ATP"
+            },
+            {
+              "left": "Bilan de la fermentation",
+              "right": "2 ATP"
+            },
+            {
+              "left": "Rendement de la respiration",
+              "right": "40 %"
+            },
+            {
+              "left": "Production d'ATP la plus rapide",
+              "right": "La fermentation"
+            }
+          ],
+          "explanation": "La respiration rapporte 38 ATP par glucose avec un rendement de 40 %, mais lentement. La fermentation ne rapporte que 2 ATP (rendement de 2 %), mais sa production d'ATP est rapide."
         }
       ]
     }

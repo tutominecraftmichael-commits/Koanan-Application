@@ -160,6 +160,38 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la première phrase de l'interprétation de l'enquête."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'arbre généalogique",
+          "stepTheme": "Retenir : relier l'arbre généalogique",
+          "stepBadge": "Retenir : relier l'arbre généalogique",
+          "paragraphText": "Un arbre généalogique se lit avec des symboles précis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p01_relier",
+            "type": "match",
+            "prompt": "Enquête familiale sur les groupes sanguins, parents A et B : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rond dans un arbre",
+                "right": "Une femme"
+              },
+              {
+                "left": "Carré dans un arbre",
+                "right": "Un homme"
+              },
+              {
+                "left": "Groupes du système ABO",
+                "right": "A, B, AB et O"
+              },
+              {
+                "left": "Enfants possibles de parents A et B",
+                "right": "A, B, AB ou O"
+              }
+            ],
+            "explanation": "Dans un arbre généalogique, les ronds représentent les femmes et les carrés les hommes. Le système ABO compte quatre groupes : A, B, AB et O. Un couple A et B peut avoir des enfants des quatre groupes, y compris O."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +272,30 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la première phrase de l'interprétation de l'enquête."
+        },
+        {
+          "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p01_relier",
+          "type": "match",
+          "prompt": "Enquête familiale sur les groupes sanguins, parents A et B : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rond dans un arbre",
+              "right": "Une femme"
+            },
+            {
+              "left": "Carré dans un arbre",
+              "right": "Un homme"
+            },
+            {
+              "left": "Groupes du système ABO",
+              "right": "A, B, AB et O"
+            },
+            {
+              "left": "Enfants possibles de parents A et B",
+              "right": "A, B, AB ou O"
+            }
+          ],
+          "explanation": "Dans un arbre généalogique, les ronds représentent les femmes et les carrés les hommes. Le système ABO compte quatre groupes : A, B, AB et O. Un couple A et B peut avoir des enfants des quatre groupes, y compris O."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Chaque enfant reçoit un allèle de chaque parent : on identifie d'abord ces deux allèles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dominance et codominance",
+          "stepTheme": "Retenir : relier dominance et codominance",
+          "stepBadge": "Retenir : relier dominance et codominance",
+          "paragraphText": "Les allèles du système ABO ne s'expriment pas tous de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_relier",
+            "type": "match",
+            "prompt": "Allèles du système ABO : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Allèle O",
+                "right": "Récessif"
+              },
+              {
+                "left": "Allèles A et B",
+                "right": "Codominants"
+              },
+              {
+                "left": "Individu de groupe AB",
+                "right": "Toujours hétérozygote"
+              },
+              {
+                "left": "Individu de groupe O",
+                "right": "Deux allèles O"
+              }
+            ],
+            "explanation": "L'allèle O est récessif : il est masqué par A ou B, et un individu O porte deux allèles O. Les allèles A et B sont codominants : ils s'expriment ensemble dans le groupe AB, dont l'individu est toujours hétérozygote."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Chaque enfant reçoit un allèle de chaque parent : on identifie d'abord ces deux allèles."
+        },
+        {
+          "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p02_relier",
+          "type": "match",
+          "prompt": "Allèles du système ABO : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Allèle O",
+              "right": "Récessif"
+            },
+            {
+              "left": "Allèles A et B",
+              "right": "Codominants"
+            },
+            {
+              "left": "Individu de groupe AB",
+              "right": "Toujours hétérozygote"
+            },
+            {
+              "left": "Individu de groupe O",
+              "right": "Deux allèles O"
+            }
+          ],
+          "explanation": "L'allèle O est récessif : il est masqué par A ou B, et un individu O porte deux allèles O. Les allèles A et B sont codominants : ils s'expriment ensemble dans le groupe AB, dont l'individu est toujours hétérozygote."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Première application citée dans la conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le gène ABO",
+          "stepTheme": "Retenir : relier le gène ABO",
+          "stepBadge": "Retenir : relier le gène ABO",
+          "paragraphText": "Le gène des groupes sanguins a des caractéristiques précises.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p03_relier",
+            "type": "match",
+            "prompt": "Le gène du système ABO : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gène polyallélique",
+                "right": "Gène à plusieurs allèles"
+              },
+              {
+                "left": "Chromosome porteur du gène ABO",
+                "right": "Un autosome"
+              },
+              {
+                "left": "Notation entre crochets [AB]",
+                "right": "Un phénotype"
+              },
+              {
+                "left": "Intérêt du groupe sanguin",
+                "right": "Transfuser sans danger"
+              }
+            ],
+            "explanation": "Le gène ABO est polyallélique (trois allèles A, B et O) et porté par un autosome. Les phénotypes se notent entre crochets, comme [AB]. Connaître le groupe sanguin permet notamment de transfuser du sang sans danger."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Première application citée dans la conclusion générale de la leçon."
+        },
+        {
+          "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p03_relier",
+          "type": "match",
+          "prompt": "Le gène du système ABO : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gène polyallélique",
+              "right": "Gène à plusieurs allèles"
+            },
+            {
+              "left": "Chromosome porteur du gène ABO",
+              "right": "Un autosome"
+            },
+            {
+              "left": "Notation entre crochets [AB]",
+              "right": "Un phénotype"
+            },
+            {
+              "left": "Intérêt du groupe sanguin",
+              "right": "Transfuser sans danger"
+            }
+          ],
+          "explanation": "Le gène ABO est polyallélique (trois allèles A, B et O) et porté par un autosome. Les phénotypes se notent entre crochets, comme [AB]. Connaître le groupe sanguin permet notamment de transfuser du sang sans danger."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On relève d'abord que la femme a deux X identiques et l'Homme un X et un Y différents."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les chromosomes sexuels",
+          "stepTheme": "Retenir : relier les chromosomes sexuels",
+          "stepBadge": "Retenir : relier les chromosomes sexuels",
+          "paragraphText": "L'homme et la femme n'ont pas les mêmes chromosomes sexuels.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_relier",
+            "type": "match",
+            "prompt": "Chromosomes sexuels XX et XY : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Femme",
+                "right": "XX, deux chromosomes identiques"
+              },
+              {
+                "left": "Homme",
+                "right": "XY, deux chromosomes différents"
+              },
+              {
+                "left": "Chromosome Y",
+                "right": "Beaucoup plus petit que X"
+              },
+              {
+                "left": "Partie commune à X et Y",
+                "right": "Le segment homologue"
+              }
+            ],
+            "explanation": "La femme possède deux chromosomes sexuels identiques, XX ; l'homme deux chromosomes différents, XY, le Y étant beaucoup plus petit. X et Y ont un segment homologue commun, mais une partie de X n'existe pas sur Y."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On relève d'abord que la femme a deux X identiques et l'Homme un X et un Y différents."
+        },
+        {
+          "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p04_relier",
+          "type": "match",
+          "prompt": "Chromosomes sexuels XX et XY : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Femme",
+              "right": "XX, deux chromosomes identiques"
+            },
+            {
+              "left": "Homme",
+              "right": "XY, deux chromosomes différents"
+            },
+            {
+              "left": "Chromosome Y",
+              "right": "Beaucoup plus petit que X"
+            },
+            {
+              "left": "Partie commune à X et Y",
+              "right": "Le segment homologue"
+            }
+          ],
+          "explanation": "La femme possède deux chromosomes sexuels identiques, XX ; l'homme deux chromosomes différents, XY, le Y étant beaucoup plus petit. X et Y ont un segment homologue commun, mais une partie de X n'existe pas sur Y."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Deux cases XX et deux cases XY : autant de filles que de garçons."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier gamètes et échiquier",
+          "stepTheme": "Retenir : relier gamètes et échiquier",
+          "stepBadge": "Retenir : relier gamètes et échiquier",
+          "paragraphText": "Les gamètes produits par chaque parent expliquent la répartition des sexes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_relier",
+            "type": "match",
+            "prompt": "Gamètes et échiquier de croisement pour le sexe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ovules de la femme",
+                "right": "Tous porteurs de X"
+              },
+              {
+                "left": "Spermatozoïdes de l'homme",
+                "right": "X ou Y, à parts égales"
+              },
+              {
+                "left": "Spermatozoïde Y + ovule",
+                "right": "Un garçon"
+              },
+              {
+                "left": "Bilan de l'échiquier",
+                "right": "Moitié filles, moitié garçons"
+              }
+            ],
+            "explanation": "Par la méiose, la femme XX ne produit que des ovules X ; l'homme XY produit autant de spermatozoïdes X que Y. Un spermatozoïde Y donne un garçon, un X une fille. L'échiquier donne autant de filles que de garçons."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Deux cases XX et deux cases XY : autant de filles que de garçons."
+        },
+        {
+          "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p05_relier",
+          "type": "match",
+          "prompt": "Gamètes et échiquier de croisement pour le sexe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ovules de la femme",
+              "right": "Tous porteurs de X"
+            },
+            {
+              "left": "Spermatozoïdes de l'homme",
+              "right": "X ou Y, à parts égales"
+            },
+            {
+              "left": "Spermatozoïde Y + ovule",
+              "right": "Un garçon"
+            },
+            {
+              "left": "Bilan de l'échiquier",
+              "right": "Moitié filles, moitié garçons"
+            }
+          ],
+          "explanation": "Par la méiose, la femme XX ne produit que des ovules X ; l'homme XY produit autant de spermatozoïdes X que Y. Un spermatozoïde Y donne un garçon, un X une fille. L'échiquier donne autant de filles que de garçons."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Y apporté par le père et X apporté par la mère : l'enfant XY est un garçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la détermination du sexe",
+          "stepTheme": "Retenir : relier la détermination du sexe",
+          "stepBadge": "Retenir : relier la détermination du sexe",
+          "paragraphText": "Le sexe de l'enfant se décide au moment de la fécondation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p06_relier",
+            "type": "match",
+            "prompt": "Détermination du sexe de l'enfant : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Parent qui détermine le sexe",
+                "right": "Le père"
+              },
+              {
+                "left": "Ovule X + spermatozoïde X",
+                "right": "Une fille XX"
+              },
+              {
+                "left": "Gamète toujours X",
+                "right": "L'ovule"
+              },
+              {
+                "left": "Union des gamètes",
+                "right": "Au hasard"
+              }
+            ],
+            "explanation": "L'ovule apporte toujours un X. Si le spermatozoïde apporte X, l'enfant est une fille (XX) ; s'il apporte Y, un garçon (XY). C'est donc le père qui détermine le sexe, au hasard de la fécondation."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const SVT_TLE_A_L05_HEREDITE_SEXE_GROUPE_SANGUIN: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Y apporté par le père et X apporté par la mère : l'enfant XY est un garçon."
+        },
+        {
+          "id": "terminale_a1_svt_l05_heredite_sexe_groupe_sanguin_p06_relier",
+          "type": "match",
+          "prompt": "Détermination du sexe de l'enfant : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Parent qui détermine le sexe",
+              "right": "Le père"
+            },
+            {
+              "left": "Ovule X + spermatozoïde X",
+              "right": "Une fille XX"
+            },
+            {
+              "left": "Gamète toujours X",
+              "right": "L'ovule"
+            },
+            {
+              "left": "Union des gamètes",
+              "right": "Au hasard"
+            }
+          ],
+          "explanation": "L'ovule apporte toujours un X. Si le spermatozoïde apporte X, l'enfant est une fille (XX) ; s'il apporte Y, un garçon (XY). C'est donc le père qui détermine le sexe, au hasard de la fécondation."
         }
       ]
     }

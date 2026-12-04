@@ -182,6 +182,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Avec 70 % de montagnes, le relief est une contrainte : les terres cultivables sont rares."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le territoire sud-coréen",
+          "stepTheme": "Retenir : relier le territoire sud-coréen",
+          "stepBadge": "Retenir : relier le territoire sud-coréen",
+          "paragraphText": "Un petit pays très montagneux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_relier",
+            "type": "match",
+            "prompt": "Un territoire restreint et montagneux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Péninsule",
+                "right": "Terre entourée d'eau de trois côtés"
+              },
+              {
+                "left": "Mer à l'ouest",
+                "right": "La mer Jaune"
+              },
+              {
+                "left": "Part des montagnes",
+                "right": "70 % du territoire"
+              },
+              {
+                "left": "Hallasan",
+                "right": "Plus haut sommet, sur l'île de Jeju"
+              }
+            ],
+            "explanation": "La Corée du Sud occupe la moitié sud d'une péninsule, bordée par la mer Jaune à l'ouest et la mer du Japon à l'est. Les montagnes couvrent 70 % du territoire ; les plaines, moins d'un cinquième, sont sur les côtes ouest et sud, où se concentrent les hommes. Le Hallasan, sur l'île de Jeju, est le plus haut sommet."
+          }
         }
       ],
       "exercises": [
@@ -275,6 +307,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Avec 70 % de montagnes, le relief est une contrainte : les terres cultivables sont rares."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_relier",
+          "type": "match",
+          "prompt": "Un territoire restreint et montagneux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Péninsule",
+              "right": "Terre entourée d'eau de trois côtés"
+            },
+            {
+              "left": "Mer à l'ouest",
+              "right": "La mer Jaune"
+            },
+            {
+              "left": "Part des montagnes",
+              "right": "70 % du territoire"
+            },
+            {
+              "left": "Hallasan",
+              "right": "Plus haut sommet, sur l'île de Jeju"
+            }
+          ],
+          "explanation": "La Corée du Sud occupe la moitié sud d'une péninsule, bordée par la mer Jaune à l'ouest et la mer du Japon à l'est. Les montagnes couvrent 70 % du territoire ; les plaines, moins d'un cinquième, sont sur les côtes ouest et sud, où se concentrent les hommes. Le Hallasan, sur l'île de Jeju, est le plus haut sommet."
         }
       ]
     },
@@ -421,6 +477,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La forêt a été dégradée sous l'occupation japonaise, puis reboisée par l'État."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier climat et végétation",
+          "stepTheme": "Retenir : relier climat et végétation",
+          "stepBadge": "Retenir : relier climat et végétation",
+          "paragraphText": "Hivers froids, étés de mousson, forêt reboisée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_relier",
+            "type": "match",
+            "prompt": "Le climat et la végétation de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Climat continental",
+                "right": "Saisons très contrastées"
+              },
+              {
+                "left": "Hiver coréen",
+                "right": "Froid et sec"
+              },
+              {
+                "left": "Conifères",
+                "right": "Arbres à aiguilles"
+              },
+              {
+                "left": "Reboisement de la forêt",
+                "right": "Œuvre de l'État sud-coréen"
+              }
+            ],
+            "explanation": "Le climat continental a des saisons contrastées : hiver froid et sec (−5 à 5 °C), été chaud avec la mousson. La végétation tempérée mêle conifères (arbres à aiguilles) et arbres à feuilles caduques. La forêt, dégradée pendant l'occupation japonaise, a été reboisée par l'État."
+          }
         }
       ],
       "exercises": [
@@ -501,6 +589,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La forêt a été dégradée sous l'occupation japonaise, puis reboisée par l'État."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_relier",
+          "type": "match",
+          "prompt": "Le climat et la végétation de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Climat continental",
+              "right": "Saisons très contrastées"
+            },
+            {
+              "left": "Hiver coréen",
+              "right": "Froid et sec"
+            },
+            {
+              "left": "Conifères",
+              "right": "Arbres à aiguilles"
+            },
+            {
+              "left": "Reboisement de la forêt",
+              "right": "Œuvre de l'État sud-coréen"
+            }
+          ],
+          "explanation": "Le climat continental a des saisons contrastées : hiver froid et sec (−5 à 5 °C), été chaud avec la mousson. La végétation tempérée mêle conifères (arbres à aiguilles) et arbres à feuilles caduques. La forêt, dégradée pendant l'occupation japonaise, a été reboisée par l'État."
         }
       ]
     },
@@ -647,6 +759,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les montagnes limitent les terres cultivables et le sous-sol est pauvre. Le littoral et les fleuves sont au contraire des atouts."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier mines et eau",
+          "stepTheme": "Retenir : relier mines et eau",
+          "stepBadge": "Retenir : relier mines et eau",
+          "paragraphText": "Un sous-sol pauvre, mais de l'eau en abondance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_relier",
+            "type": "match",
+            "prompt": "Les ressources minières et en eau de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sous-sol sud-coréen",
+                "right": "Pauvre, poids économique négligeable"
+              },
+              {
+                "left": "Nakdong",
+                "right": "Le plus long fleuve"
+              },
+              {
+                "left": "Littoral",
+                "right": "2 413 km"
+              },
+              {
+                "left": "Un usage de l'eau",
+                "right": "L'hydroélectricité"
+              }
+            ],
+            "explanation": "Le sous-sol (houille, zinc, tungstène…) a un poids économique négligeable : la Corée ne s'est pas développée grâce à ses mines. Elle a des fleuves, comme le Nakdong, le plus long, et 2 413 km de littoral. L'eau sert aux ports, à la navigation, à l'hydroélectricité et à la pêche."
+          }
         }
       ],
       "exercises": [
@@ -727,6 +871,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les montagnes limitent les terres cultivables et le sous-sol est pauvre. Le littoral et les fleuves sont au contraire des atouts."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_relier",
+          "type": "match",
+          "prompt": "Les ressources minières et en eau de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sous-sol sud-coréen",
+              "right": "Pauvre, poids économique négligeable"
+            },
+            {
+              "left": "Nakdong",
+              "right": "Le plus long fleuve"
+            },
+            {
+              "left": "Littoral",
+              "right": "2 413 km"
+            },
+            {
+              "left": "Un usage de l'eau",
+              "right": "L'hydroélectricité"
+            }
+          ],
+          "explanation": "Le sous-sol (houille, zinc, tungstène…) a un poids économique négligeable : la Corée ne s'est pas développée grâce à ses mines. Elle a des fleuves, comme le Nakdong, le plus long, et 2 413 km de littoral. L'eau sert aux ports, à la navigation, à l'hydroélectricité et à la pêche."
         }
       ]
     },
@@ -894,6 +1062,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le pays a formé ses propres dirigeants, ingénieurs et cadres."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le capital humain",
+          "stepTheme": "Retenir : relier le capital humain",
+          "stepBadge": "Retenir : relier le capital humain",
+          "paragraphText": "Sans ressources naturelles, la Corée a misé sur les hommes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_relier",
+            "type": "match",
+            "prompt": "Le capital humain de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Capital humain",
+                "right": "Connaissances et compétences de la population"
+              },
+              {
+                "left": "Espérance de vie",
+                "right": "82 ans"
+              },
+              {
+                "left": "Confucianisme",
+                "right": "Doctrine morale venue de Chine"
+              },
+              {
+                "left": "Park Chung-hee",
+                "right": "Dirige le pays de 1963 à 1979"
+              }
+            ],
+            "explanation": "Le capital humain, ce sont les connaissances et les compétences qui rendent une population productive. Espérance de vie : 82 ans, alphabétisation : 100 %, mais la natalité est très basse. Les valeurs du confucianisme (travail, respect) et la révolution éducative portée par Syngman Rhee puis Park Chung-hee (1963-1979) ont formé des cadres."
+          }
         }
       ],
       "exercises": [
@@ -987,6 +1187,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le pays a formé ses propres dirigeants, ingénieurs et cadres."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_relier",
+          "type": "match",
+          "prompt": "Le capital humain de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Capital humain",
+              "right": "Connaissances et compétences de la population"
+            },
+            {
+              "left": "Espérance de vie",
+              "right": "82 ans"
+            },
+            {
+              "left": "Confucianisme",
+              "right": "Doctrine morale venue de Chine"
+            },
+            {
+              "left": "Park Chung-hee",
+              "right": "Dirige le pays de 1963 à 1979"
+            }
+          ],
+          "explanation": "Le capital humain, ce sont les connaissances et les compétences qui rendent une population productive. Espérance de vie : 82 ans, alphabétisation : 100 %, mais la natalité est très basse. Les valeurs du confucianisme (travail, respect) et la révolution éducative portée par Syngman Rhee puis Park Chung-hee (1963-1979) ont formé des cadres."
         }
       ]
     },
@@ -1154,6 +1378,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les chaebols sont de grands groupes diversifiés, comme Samsung."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'État-développeur",
+          "stepTheme": "Retenir : relier l'État-développeur",
+          "stepBadge": "Retenir : relier l'État-développeur",
+          "paragraphText": "Aide extérieure et État stratège lancent le décollage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_relier",
+            "type": "match",
+            "prompt": "L'influence extérieure et l'État-développeur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Colonisation japonaise",
+                "right": "1910 - août 1945"
+              },
+              {
+                "left": "Aide américaine (1953-1961)",
+                "right": "64 % des investissements"
+              },
+              {
+                "left": "État-développeur",
+                "right": "Il oriente fortement l'économie de marché"
+              },
+              {
+                "left": "Chaebol",
+                "right": "Grand conglomérat sud-coréen"
+              }
+            ],
+            "explanation": "La Corée est colonisée par le Japon de 1910 à 1945. Pendant la guerre froide, les États-Unis deviennent son allié : de 1953 à 1961, leur aide représente 64 % des investissements. L'État-développeur planifie (Bureau de planification, 1961 ; KAIST, 1971) et s'appuie sur les chaebols, grands conglomérats."
+          }
         }
       ],
       "exercises": [
@@ -1247,6 +1503,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les chaebols sont de grands groupes diversifiés, comme Samsung."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_relier",
+          "type": "match",
+          "prompt": "L'influence extérieure et l'État-développeur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Colonisation japonaise",
+              "right": "1910 - août 1945"
+            },
+            {
+              "left": "Aide américaine (1953-1961)",
+              "right": "64 % des investissements"
+            },
+            {
+              "left": "État-développeur",
+              "right": "Il oriente fortement l'économie de marché"
+            },
+            {
+              "left": "Chaebol",
+              "right": "Grand conglomérat sud-coréen"
+            }
+          ],
+          "explanation": "La Corée est colonisée par le Japon de 1910 à 1945. Pendant la guerre froide, les États-Unis deviennent son allié : de 1953 à 1961, leur aide représente 64 % des investissements. L'État-développeur planifie (Bureau de planification, 1961 ; KAIST, 1971) et s'appuie sur les chaebols, grands conglomérats."
         }
       ]
     },
@@ -1414,6 +1694,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les « trois blancs » (coton, sucre, farine) relèvent de la première phase, 1953-1961."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les trois phases",
+          "stepTheme": "Retenir : relier les trois phases",
+          "stepBadge": "Retenir : relier les trois phases",
+          "paragraphText": "Remplacer les importations, exporter, puis l'industrie lourde.\nAvant de continuer, vérifie que tu sais relier chaque phase à ses dates, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_relier",
+            "type": "match",
+            "prompt": "Les trois phases du développement sud-coréen : relie chaque phase à ses dates.",
+            "pairs": [
+              {
+                "left": "Substitution aux importations",
+                "right": "1953-1961"
+              },
+              {
+                "left": "Promotion des exportations",
+                "right": "1961-1973"
+              },
+              {
+                "left": "Industries lourdes",
+                "right": "1973-1980"
+              },
+              {
+                "left": "Automobile et électronique grand public",
+                "right": "Après 1990"
+              }
+            ],
+            "explanation": "Phase 1 (1953-1961) : produire sur place ce qu'on importait ; l'agriculture développe les « trois blancs » (coton, sucre, farine). Phase 2 (1961-1973) : exporter les produits des industries légères. Phase 3 (1973-1980) : industrie lourde sous Park Chung-hee. Après 1990 : automobile et électronique grand public."
+          }
         }
       ],
       "exercises": [
@@ -1507,6 +1819,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les « trois blancs » (coton, sucre, farine) relèvent de la première phase, 1953-1961."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_relier",
+          "type": "match",
+          "prompt": "Les trois phases du développement sud-coréen : relie chaque phase à ses dates.",
+          "pairs": [
+            {
+              "left": "Substitution aux importations",
+              "right": "1953-1961"
+            },
+            {
+              "left": "Promotion des exportations",
+              "right": "1961-1973"
+            },
+            {
+              "left": "Industries lourdes",
+              "right": "1973-1980"
+            },
+            {
+              "left": "Automobile et électronique grand public",
+              "right": "Après 1990"
+            }
+          ],
+          "explanation": "Phase 1 (1953-1961) : produire sur place ce qu'on importait ; l'agriculture développe les « trois blancs » (coton, sucre, farine). Phase 2 (1961-1973) : exporter les produits des industries légères. Phase 3 (1973-1980) : industrie lourde sous Park Chung-hee. Après 1990 : automobile et électronique grand public."
         }
       ]
     },
@@ -1674,6 +2010,38 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La collaboration entre l'État et les chaebols est un pilier du modèle sud-coréen."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur la Corée",
+          "stepTheme": "Retenir : relier le sujet sur la Corée",
+          "stepBadge": "Retenir : relier le sujet sur la Corée",
+          "paragraphText": "Nommer, expliquer avec des faits, nuancer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_relier",
+            "type": "match",
+            "prompt": "Entraînement : les fondements du développement de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Qualité de vie élevée",
+                "right": "Espérance de vie et alphabétisation"
+              },
+              {
+                "left": "Recul démographique",
+                "right": "Natalité très basse"
+              },
+              {
+                "left": "« Grâce aux influences étrangères » ?",
+                "right": "En partie, mais surtout grâce aux Coréens"
+              },
+              {
+                "left": "L'État et les grandes entreprises",
+                "right": "Une étroite collaboration"
+              }
+            ],
+            "explanation": "La contradiction : qualité de vie très élevée (82 ans, 100 % d'alphabétisation) mais recul démographique, faute de naissances. L'aide américaine a compté, mais la réussite vient surtout de l'éducation et de l'effort des Coréens. L'État planifie, finance et oriente les grandes entreprises."
+          }
         }
       ],
       "exercises": [
@@ -1767,6 +2135,30 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La collaboration entre l'État et les chaebols est un pilier du modèle sud-coréen."
+        },
+        {
+          "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_relier",
+          "type": "match",
+          "prompt": "Entraînement : les fondements du développement de la Corée du Sud : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Qualité de vie élevée",
+              "right": "Espérance de vie et alphabétisation"
+            },
+            {
+              "left": "Recul démographique",
+              "right": "Natalité très basse"
+            },
+            {
+              "left": "« Grâce aux influences étrangères » ?",
+              "right": "En partie, mais surtout grâce aux Coréens"
+            },
+            {
+              "left": "L'État et les grandes entreprises",
+              "right": "Une étroite collaboration"
+            }
+          ],
+          "explanation": "La contradiction : qualité de vie très élevée (82 ans, 100 % d'alphabétisation) mais recul démographique, faute de naissances. L'aide américaine a compté, mais la réussite vient surtout de l'éducation et de l'effort des Coréens. L'État planifie, finance et oriente les grandes entreprises."
         }
       ]
     }

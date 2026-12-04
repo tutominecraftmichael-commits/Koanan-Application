@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le nombre de nucléons A est inchangé : l'écart de masse est l'équivalent, par E = Δm·c², de l'énergie de liaison."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du défaut de masse",
+          "stepTheme": "Retenir : relier les idées du défaut de masse",
+          "stepBadge": "Retenir : relier les idées du défaut de masse",
+          "paragraphText": "Un noyau pèse moins que ses nucléons séparés : c'est le défaut de masse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_relier",
+            "type": "match",
+            "prompt": "Défaut de masse d'un noyau ᴬZX : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Défaut de masse Δm",
+                "right": "Z·mp + (A − Z)·mn − m(noyau)"
+              },
+              {
+                "left": "Signe de Δm",
+                "right": "Toujours positif"
+              },
+              {
+                "left": "Premier réflexe du calcul",
+                "right": "Compter les neutrons : N = A − Z"
+              },
+              {
+                "left": "Unité de masse atomique u",
+                "right": "Un douzième de la masse du carbone 12"
+              }
+            ],
+            "explanation": "Δm = Z·mp + (A − Z)·mn − m(noyau) est toujours positif : le noyau est plus léger que ses nucléons séparés. Avant tout calcul, on compte les neutrons (A − Z). Les masses s'expriment en u, douzième de la masse du carbone 12."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le nombre de nucléons A est inchangé : l'écart de masse est l'équivalent, par E = Δm·c², de l'énergie de liaison."
+        },
+        {
+          "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_relier",
+          "type": "match",
+          "prompt": "Défaut de masse d'un noyau ᴬZX : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Défaut de masse Δm",
+              "right": "Z·mp + (A − Z)·mn − m(noyau)"
+            },
+            {
+              "left": "Signe de Δm",
+              "right": "Toujours positif"
+            },
+            {
+              "left": "Premier réflexe du calcul",
+              "right": "Compter les neutrons : N = A − Z"
+            },
+            {
+              "left": "Unité de masse atomique u",
+              "right": "Un douzième de la masse du carbone 12"
+            }
+          ],
+          "explanation": "Δm = Z·mp + (A − Z)·mn − m(noyau) est toujours positif : le noyau est plus léger que ses nucléons séparés. Avant tout calcul, on compte les neutrons (A − Z). Les masses s'expriment en u, douzième de la masse du carbone 12."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "EL augmente avec le nombre de nucléons ; seule l'énergie par nucléon EL/A permet de comparer des noyaux de tailles différentes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les énergies de liaison",
+          "stepTheme": "Retenir : relier les énergies de liaison",
+          "stepBadge": "Retenir : relier les énergies de liaison",
+          "paragraphText": "L'énergie de liaison mesure la solidité d'un noyau.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_relier",
+            "type": "match",
+            "prompt": "Énergie de liaison d'un noyau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie de liaison EL",
+                "right": "Δm·c²"
+              },
+              {
+                "left": "Énergie de liaison par nucléon",
+                "right": "EL/A"
+              },
+              {
+                "left": "EL/A plus grand",
+                "right": "Noyau plus stable"
+              },
+              {
+                "left": "1 MeV",
+                "right": "1,60 × 10⁻¹³ J"
+              }
+            ],
+            "explanation": "EL = Δm·c² est l'énergie à fournir pour séparer tous les nucléons. Pour comparer des noyaux de tailles différentes, on utilise EL/A : plus il est grand, plus le noyau est stable. À l'échelle du noyau, on compte en MeV (1 MeV = 1,60 × 10⁻¹³ J)."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "EL augmente avec le nombre de nucléons ; seule l'énergie par nucléon EL/A permet de comparer des noyaux de tailles différentes."
+        },
+        {
+          "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_relier",
+          "type": "match",
+          "prompt": "Énergie de liaison d'un noyau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie de liaison EL",
+              "right": "Δm·c²"
+            },
+            {
+              "left": "Énergie de liaison par nucléon",
+              "right": "EL/A"
+            },
+            {
+              "left": "EL/A plus grand",
+              "right": "Noyau plus stable"
+            },
+            {
+              "left": "1 MeV",
+              "right": "1,60 × 10⁻¹³ J"
+            }
+          ],
+          "explanation": "EL = Δm·c² est l'énergie à fournir pour séparer tous les nucléons. Pour comparer des noyaux de tailles différentes, on utilise EL/A : plus il est grand, plus le noyau est stable. À l'échelle du noyau, on compte en MeV (1 MeV = 1,60 × 10⁻¹³ J)."
         }
       ]
     },
@@ -630,6 +742,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le neutron incident est indispensable : sans lui, la fission ne se produit pas, c'est une réaction provoquée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la fission",
+          "stepTheme": "Retenir : relier les idées de la fission",
+          "stepBadge": "Retenir : relier les idées de la fission",
+          "paragraphText": "La fission alimente les centrales nucléaires.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_relier",
+            "type": "match",
+            "prompt": "Fission nucléaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fission",
+                "right": "Un noyau lourd se scinde en deux"
+              },
+              {
+                "left": "Projectile qui la provoque",
+                "right": "Un neutron lent"
+              },
+              {
+                "left": "Noyaux fissiles",
+                "right": "Uranium 235 et plutonium 239"
+              },
+              {
+                "left": "Réaction en chaîne contrôlée",
+                "right": "Réacteur nucléaire"
+              }
+            ],
+            "explanation": "Sous l'impact d'un neutron lent, un noyau fissile (uranium 235, plutonium 239) se scinde en deux noyaux moyens et libère 2 ou 3 neutrons, qui peuvent provoquer d'autres fissions. Contrôlée, cette réaction en chaîne alimente les réacteurs ; incontrôlée, c'est la bombe A."
+          }
         }
       ],
       "exercises": [
@@ -710,6 +854,30 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le neutron incident est indispensable : sans lui, la fission ne se produit pas, c'est une réaction provoquée."
+        },
+        {
+          "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_relier",
+          "type": "match",
+          "prompt": "Fission nucléaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fission",
+              "right": "Un noyau lourd se scinde en deux"
+            },
+            {
+              "left": "Projectile qui la provoque",
+              "right": "Un neutron lent"
+            },
+            {
+              "left": "Noyaux fissiles",
+              "right": "Uranium 235 et plutonium 239"
+            },
+            {
+              "left": "Réaction en chaîne contrôlée",
+              "right": "Réacteur nucléaire"
+            }
+          ],
+          "explanation": "Sous l'impact d'un neutron lent, un noyau fissile (uranium 235, plutonium 239) se scinde en deux noyaux moyens et libère 2 ou 3 neutrons, qui peuvent provoquer d'autres fissions. Contrôlée, cette réaction en chaîne alimente les réacteurs ; incontrôlée, c'est la bombe A."
         }
       ]
     },
@@ -857,6 +1025,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est le bilan des énergies de liaison du point 5, appliqué aux deux réactions."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fission et fusion",
+          "stepTheme": "Retenir : relier fission et fusion",
+          "stepBadge": "Retenir : relier fission et fusion",
+          "paragraphText": "Fission et fusion sont deux réactions opposées qui libèrent toutes deux de l'énergie.\nAvant de continuer, vérifie que tu sais les distinguer, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_relier",
+            "type": "match",
+            "prompt": "Réactions nucléaires provoquées : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fusion",
+                "right": "Deux noyaux légers s'unissent"
+              },
+              {
+                "left": "Condition de la fusion",
+                "right": "Températures de plusieurs millions de degrés"
+              },
+              {
+                "left": "Source d'énergie des étoiles",
+                "right": "La fusion"
+              },
+              {
+                "left": "Pourquoi l'énergie est libérée",
+                "right": "Les produits sont plus liés par nucléon"
+              }
+            ],
+            "explanation": "Dans la fusion, deux noyaux légers (par exemple ²₁H + ³₁H) forment un noyau plus lourd ; comme ils se repoussent, il faut des températures extrêmes : ce sont des réactions thermonucléaires, sources d'énergie des étoiles. Fission et fusion libèrent de l'énergie car les produits ont une énergie de liaison par nucléon plus grande."
+          }
         }
       ],
       "exercises": [
@@ -937,6 +1137,30 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le bilan des énergies de liaison du point 5, appliqué aux deux réactions."
+        },
+        {
+          "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_relier",
+          "type": "match",
+          "prompt": "Réactions nucléaires provoquées : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fusion",
+              "right": "Deux noyaux légers s'unissent"
+            },
+            {
+              "left": "Condition de la fusion",
+              "right": "Températures de plusieurs millions de degrés"
+            },
+            {
+              "left": "Source d'énergie des étoiles",
+              "right": "La fusion"
+            },
+            {
+              "left": "Pourquoi l'énergie est libérée",
+              "right": "Les produits sont plus liés par nucléon"
+            }
+          ],
+          "explanation": "Dans la fusion, deux noyaux légers (par exemple ²₁H + ³₁H) forment un noyau plus lourd ; comme ils se repoussent, il faut des températures extrêmes : ce sont des réactions thermonucléaires, sources d'énergie des étoiles. Fission et fusion libèrent de l'énergie car les produits ont une énergie de liaison par nucléon plus grande."
         }
       ]
     },
@@ -1090,6 +1314,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Avec cette convention, E = −177,5 MeV signifie que la réaction libère 177,5 MeV."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les éléments du bilan énergétique",
+          "stepTheme": "Retenir : relier les éléments du bilan énergétique",
+          "stepBadge": "Retenir : relier les éléments du bilan énergétique",
+          "paragraphText": "L'énergie libérée par une fission se calcule à partir des énergies de liaison.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_relier",
+            "type": "match",
+            "prompt": "Bilan énergétique d'une réaction nucléaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie libérée",
+                "right": "ΣEL(produits) − ΣEL(réactifs)"
+              },
+              {
+                "left": "Ordre de grandeur d'une fission",
+                "right": "Environ 200 MeV"
+              },
+              {
+                "left": "Ordre de grandeur d'une réaction chimique",
+                "right": "Quelques eV par atome"
+              },
+              {
+                "left": "Compléter une équation nucléaire",
+                "right": "Conserver A et Z"
+              }
+            ],
+            "explanation": "L'énergie libérée est l'énergie de liaison gagnée : ΣEL(produits) − ΣEL(réactifs). Une fission d'uranium 235 libère environ 200 MeV, des millions de fois plus qu'une réaction chimique (quelques eV). On complète toujours l'équation en conservant A et Z."
+          }
         }
       ],
       "exercises": [
@@ -1170,6 +1426,30 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec cette convention, E = −177,5 MeV signifie que la réaction libère 177,5 MeV."
+        },
+        {
+          "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_relier",
+          "type": "match",
+          "prompt": "Bilan énergétique d'une réaction nucléaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie libérée",
+              "right": "ΣEL(produits) − ΣEL(réactifs)"
+            },
+            {
+              "left": "Ordre de grandeur d'une fission",
+              "right": "Environ 200 MeV"
+            },
+            {
+              "left": "Ordre de grandeur d'une réaction chimique",
+              "right": "Quelques eV par atome"
+            },
+            {
+              "left": "Compléter une équation nucléaire",
+              "right": "Conserver A et Z"
+            }
+          ],
+          "explanation": "L'énergie libérée est l'énergie de liaison gagnée : ΣEL(produits) − ΣEL(réactifs). Une fission d'uranium 235 libère environ 200 MeV, des millions de fois plus qu'une réaction chimique (quelques eV). On complète toujours l'équation en conservant A et Z."
         }
       ]
     },
@@ -1317,6 +1597,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les neutrons de fission du plutonium transforment l'uranium 238 fertile en plutonium 239 : on régénère une partie du combustible."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier applications et dangers",
+          "stepTheme": "Retenir : relier applications et dangers",
+          "stepBadge": "Retenir : relier applications et dangers",
+          "paragraphText": "La radioactivité est utile, mais elle comporte des risques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_relier",
+            "type": "match",
+            "prompt": "Applications et dangers de la radioactivité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Médecine",
+                "right": "Traitement des tumeurs"
+              },
+              {
+                "left": "Industrie",
+                "right": "Contrôle des soudures sans les détruire"
+              },
+              {
+                "left": "Danger principal",
+                "right": "L'irradiation"
+              },
+              {
+                "left": "Uranium 238 (fertile)",
+                "right": "Devient du plutonium 239 fissile"
+              }
+            ],
+            "explanation": "La radioactivité sert en médecine (radiologie, traitement des tumeurs) et dans l'industrie (contrôle d'épaisseur et de soudures). Son danger principal est l'irradiation. L'uranium 238, fertile, capte un neutron puis subit deux désintégrations β⁻ pour donner du plutonium 239, fissile."
+          }
         }
       ],
       "exercises": [
@@ -1397,6 +1709,30 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les neutrons de fission du plutonium transforment l'uranium 238 fertile en plutonium 239 : on régénère une partie du combustible."
+        },
+        {
+          "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_relier",
+          "type": "match",
+          "prompt": "Applications et dangers de la radioactivité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Médecine",
+              "right": "Traitement des tumeurs"
+            },
+            {
+              "left": "Industrie",
+              "right": "Contrôle des soudures sans les détruire"
+            },
+            {
+              "left": "Danger principal",
+              "right": "L'irradiation"
+            },
+            {
+              "left": "Uranium 238 (fertile)",
+              "right": "Devient du plutonium 239 fissile"
+            }
+          ],
+          "explanation": "La radioactivité sert en médecine (radiologie, traitement des tumeurs) et dans l'industrie (contrôle d'épaisseur et de soudures). Son danger principal est l'irradiation. L'uranium 238, fertile, capte un neutron puis subit deux désintégrations β⁻ pour donner du plutonium 239, fissile."
         }
       ]
     }

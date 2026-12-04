@@ -165,6 +165,38 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Pour une fonction paire, $f(3) = f(-3) = 7$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions paires",
+          "stepTheme": "Retenir : relier les fonctions paires",
+          "stepBadge": "Retenir : relier les fonctions paires",
+          "paragraphText": "Une fonction paire a une courbe symétrique par rapport à un axe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_relier",
+            "type": "match",
+            "prompt": "Les fonctions paires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fonction paire",
+                "right": "$f(-x) = f(x)$ pour tout $x \\in D_f$"
+              },
+              {
+                "left": "Axe des ordonnées $(OJ)$",
+                "right": "Axe de symétrie de la courbe"
+              },
+              {
+                "left": "$f$ paire et $f(-3) = 7$",
+                "right": "$f(3) = 7$"
+              },
+              {
+                "left": "$D_f$ symétrique par rapport à $0$",
+                "right": "Condition préalable à vérifier"
+              }
+            ],
+            "explanation": "$f$ est paire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x) = f(x)$ : il faut d'abord un ensemble de définition symétrique par rapport à $0$. Sa courbe est alors symétrique par rapport à l'axe des ordonnées, et deux nombres opposés ont la même image : $f(3) = f(-3) = 7$."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Pour une fonction paire, $f(3) = f(-3) = 7$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_relier",
+          "type": "match",
+          "prompt": "Les fonctions paires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fonction paire",
+              "right": "$f(-x) = f(x)$ pour tout $x \\in D_f$"
+            },
+            {
+              "left": "Axe des ordonnées $(OJ)$",
+              "right": "Axe de symétrie de la courbe"
+            },
+            {
+              "left": "$f$ paire et $f(-3) = 7$",
+              "right": "$f(3) = 7$"
+            },
+            {
+              "left": "$D_f$ symétrique par rapport à $0$",
+              "right": "Condition préalable à vérifier"
+            }
+          ],
+          "explanation": "$f$ est paire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x) = f(x)$ : il faut d'abord un ensemble de définition symétrique par rapport à $0$. Sa courbe est alors symétrique par rapport à l'axe des ordonnées, et deux nombres opposés ont la même image : $f(3) = f(-3) = 7$."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour une fonction impaire, $f(3) = -f(-3) = -7$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions impaires",
+          "stepTheme": "Retenir : relier les fonctions impaires",
+          "stepBadge": "Retenir : relier les fonctions impaires",
+          "paragraphText": "Une fonction impaire a une courbe symétrique par rapport à un point.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_relier",
+            "type": "match",
+            "prompt": "Les fonctions impaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fonction impaire",
+                "right": "$f(-x) = -f(x)$ pour tout $x \\in D_f$"
+              },
+              {
+                "left": "Origine $O$ du repère",
+                "right": "Centre de symétrie de la courbe"
+              },
+              {
+                "left": "$f$ impaire et $f(-3) = 7$",
+                "right": "$f(3) = -7$"
+              },
+              {
+                "left": "$f(x) = 3x^2 - 2x$",
+                "right": "Ni paire ni impaire"
+              }
+            ],
+            "explanation": "$f$ est impaire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x) = -f(x)$ : sa courbe est symétrique par rapport à l'origine, et deux nombres opposés ont des images opposées. Pour $f(x) = 3x^2 - 2x$, $f(1) = 1$ et $f(-1) = 5$ : ni $f(-1) = f(1)$ ni $f(-1) = -f(1)$."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour une fonction impaire, $f(3) = -f(-3) = -7$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_relier",
+          "type": "match",
+          "prompt": "Les fonctions impaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fonction impaire",
+              "right": "$f(-x) = -f(x)$ pour tout $x \\in D_f$"
+            },
+            {
+              "left": "Origine $O$ du repère",
+              "right": "Centre de symétrie de la courbe"
+            },
+            {
+              "left": "$f$ impaire et $f(-3) = 7$",
+              "right": "$f(3) = -7$"
+            },
+            {
+              "left": "$f(x) = 3x^2 - 2x$",
+              "right": "Ni paire ni impaire"
+            }
+          ],
+          "explanation": "$f$ est impaire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x) = -f(x)$ : sa courbe est symétrique par rapport à l'origine, et deux nombres opposés ont des images opposées. Pour $f(x) = 3x^2 - 2x$, $f(1) = 1$ et $f(-1) = 5$ : ni $f(-1) = f(1)$ ni $f(-1) = -f(1)$."
         }
       ]
     },
@@ -631,6 +743,38 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On construit le symétrique de la partie connue par rapport à l'axe des ordonnées."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'axe de symétrie",
+          "stepTheme": "Retenir : relier l'axe de symétrie",
+          "stepBadge": "Retenir : relier l'axe de symétrie",
+          "paragraphText": "Une courbe peut avoir un axe de symétrie vertical autre que l'axe des ordonnées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_relier",
+            "type": "match",
+            "prompt": "Axe de symétrie d'une courbe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droite $x = a$ axe de symétrie",
+                "right": "$f(a + h) = f(a - h)$"
+              },
+              {
+                "left": "$f(x) = (x - 2)^2 + 1$",
+                "right": "Axe de symétrie $x = 2$"
+              },
+              {
+                "left": "Axe d'équation $x = 0$",
+                "right": "Cas d'une fonction paire"
+              },
+              {
+                "left": "Avant de calculer $f(a - h)$",
+                "right": "Vérifier que $a - h \\in D_f$"
+              }
+            ],
+            "explanation": "La droite $x = a$ est un axe de symétrie de la courbe de $f$ si et seulement si $f(a + h) = f(a - h)$, avec $a - h \\in D_f$. Pour $f(x) = (x - 2)^2 + 1$, $f(2 + h) = f(2 - h) = h^2 + 1$ : l'axe est $x = 2$. L'axe $x = 0$ correspond à une fonction paire."
+          }
         }
       ],
       "exercises": [
@@ -711,6 +855,30 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On construit le symétrique de la partie connue par rapport à l'axe des ordonnées."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_relier",
+          "type": "match",
+          "prompt": "Axe de symétrie d'une courbe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droite $x = a$ axe de symétrie",
+              "right": "$f(a + h) = f(a - h)$"
+            },
+            {
+              "left": "$f(x) = (x - 2)^2 + 1$",
+              "right": "Axe de symétrie $x = 2$"
+            },
+            {
+              "left": "Axe d'équation $x = 0$",
+              "right": "Cas d'une fonction paire"
+            },
+            {
+              "left": "Avant de calculer $f(a - h)$",
+              "right": "Vérifier que $a - h \\in D_f$"
+            }
+          ],
+          "explanation": "La droite $x = a$ est un axe de symétrie de la courbe de $f$ si et seulement si $f(a + h) = f(a - h)$, avec $a - h \\in D_f$. Pour $f(x) = (x - 2)^2 + 1$, $f(2 + h) = f(2 - h) = h^2 + 1$ : l'axe est $x = 2$. L'axe $x = 0$ correspond à une fonction paire."
         }
       ]
     },
@@ -864,6 +1032,38 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La remarque de la leçon conclut toujours par l'une de ces trois réponses."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le centre de symétrie",
+          "stepTheme": "Retenir : relier le centre de symétrie",
+          "stepBadge": "Retenir : relier le centre de symétrie",
+          "paragraphText": "Une courbe peut avoir un centre de symétrie autre que l'origine.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_relier",
+            "type": "match",
+            "prompt": "Centre de symétrie d'une courbe et parité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\Omega(a ; b)$ centre de symétrie",
+                "right": "$\\frac{f(a + h) + f(a - h)}{2} = b$"
+              },
+              {
+                "left": "Centre $O(0 ; 0)$",
+                "right": "Cas d'une fonction impaire"
+              },
+              {
+                "left": "Courbe sur $[-1 ; 3]$, centre $A(1 ; 1)$",
+                "right": "Fonction ni paire ni impaire"
+              },
+              {
+                "left": "Courbe sur $[-5 ; 5]$, axe $(OJ)$",
+                "right": "Fonction paire"
+              }
+            ],
+            "explanation": "$\\Omega(a ; b)$ est centre de symétrie si la demi-somme de $f(a + h)$ et $f(a - h)$ vaut $b$. Le centre $O$ correspond à une fonction impaire, l'axe $(OJ)$ à une fonction paire. Une courbe sur $[-1 ; 3]$ de centre $A(1 ; 1)$ : l'ensemble de définition n'est pas symétrique par rapport à $0$, donc la fonction n'est ni paire ni impaire."
+          }
         }
       ],
       "exercises": [
@@ -944,6 +1144,30 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La remarque de la leçon conclut toujours par l'une de ces trois réponses."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_relier",
+          "type": "match",
+          "prompt": "Centre de symétrie d'une courbe et parité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\Omega(a ; b)$ centre de symétrie",
+              "right": "$\\frac{f(a + h) + f(a - h)}{2} = b$"
+            },
+            {
+              "left": "Centre $O(0 ; 0)$",
+              "right": "Cas d'une fonction impaire"
+            },
+            {
+              "left": "Courbe sur $[-1 ; 3]$, centre $A(1 ; 1)$",
+              "right": "Fonction ni paire ni impaire"
+            },
+            {
+              "left": "Courbe sur $[-5 ; 5]$, axe $(OJ)$",
+              "right": "Fonction paire"
+            }
+          ],
+          "explanation": "$\\Omega(a ; b)$ est centre de symétrie si la demi-somme de $f(a + h)$ et $f(a - h)$ vaut $b$. Le centre $O$ correspond à une fonction impaire, l'axe $(OJ)$ à une fonction paire. Une courbe sur $[-1 ; 3]$ de centre $A(1 ; 1)$ : l'ensemble de définition n'est pas symétrique par rapport à $0$, donc la fonction n'est ni paire ni impaire."
         }
       ]
     }

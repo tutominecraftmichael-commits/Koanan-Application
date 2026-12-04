@@ -169,6 +169,38 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$e^{-x} + 1 > 0$ pour tout $x$ : seul $e^x - 2 = 0$ donne une solution, $x = \\ln 2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de exp",
+          "stepTheme": "Retenir : relier les propriétés de exp",
+          "stepBadge": "Retenir : relier les propriétés de exp",
+          "paragraphText": "L'exponentielle transforme les sommes en produits.\nAvant de continuer, vérifie que tu sais relier chaque expression à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l07_exponentielle_p01_relier",
+            "type": "match",
+            "prompt": "Propriétés algébriques de l'exponentielle : relie chaque expression à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$e^{x + \\ln 3}$",
+                "right": "$3e^x$"
+              },
+              {
+                "left": "$\\ln(\\sqrt{e})$",
+                "right": "$\\frac{1}{2}$"
+              },
+              {
+                "left": "Équation $e^x = 0$",
+                "right": "Aucune solution"
+              },
+              {
+                "left": "$e^a < e^b$",
+                "right": "$a < b$"
+              }
+            ],
+            "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$. $\\ln(\\sqrt{e}) = \\ln\\left(e^{\\frac{1}{2}}\\right) = \\frac{1}{2}$. Comme $e^x > 0$ pour tout $x$, l'équation $e^x = 0$ n'a pas de solution. L'exponentielle est strictement croissante : $e^a < e^b \\iff a < b$."
+          }
         }
       ],
       "exercises": [
@@ -249,6 +281,30 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$e^{-x} + 1 > 0$ pour tout $x$ : seul $e^x - 2 = 0$ donne une solution, $x = \\ln 2$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p01_relier",
+          "type": "match",
+          "prompt": "Propriétés algébriques de l'exponentielle : relie chaque expression à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$e^{x + \\ln 3}$",
+              "right": "$3e^x$"
+            },
+            {
+              "left": "$\\ln(\\sqrt{e})$",
+              "right": "$\\frac{1}{2}$"
+            },
+            {
+              "left": "Équation $e^x = 0$",
+              "right": "Aucune solution"
+            },
+            {
+              "left": "$e^a < e^b$",
+              "right": "$a < b$"
+            }
+          ],
+          "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$. $\\ln(\\sqrt{e}) = \\ln\\left(e^{\\frac{1}{2}}\\right) = \\frac{1}{2}$. Comme $e^x > 0$ pour tout $x$, l'équation $e^x = 0$ n'a pas de solution. L'exponentielle est strictement croissante : $e^a < e^b \\iff a < b$."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "En posant $X = e^x$, $X^2 - 5X + 6 \\geq 0$ donne $X \\leq 2$ ou $X \\geq 3$, soit $x \\leq \\ln 2$ ou $x \\geq \\ln 3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations avec exp",
+          "stepTheme": "Retenir : relier les équations avec exp",
+          "stepBadge": "Retenir : relier les équations avec exp",
+          "paragraphText": "On compare les exposants, ou on pose X = e^x.\nAvant de continuer, vérifie que tu sais relier chaque équation à ses solutions, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l07_exponentielle_p02_relier",
+            "type": "match",
+            "prompt": "Équations et inéquations avec l'exponentielle : relie chaque énoncé à ses solutions.",
+            "pairs": [
+              {
+                "left": "$e^{2x-1} = e^{x+5}$",
+                "right": "$x = 6$"
+              },
+              {
+                "left": "$e^{x-2} = 5$",
+                "right": "$x = 2 + \\ln 5$"
+              },
+              {
+                "left": "$e^{2x} - 3e^x + 2 = 0$",
+                "right": "$x = 0$ ou $x = \\ln 2$"
+              },
+              {
+                "left": "$e^{2x-1} < 8$",
+                "right": "$x < \\frac{1 + \\ln 8}{2}$"
+              }
+            ],
+            "explanation": "$e^a = e^b \\iff a = b$ : $2x - 1 = x + 5$ donne $x = 6$. $e^{x-2} = 5$ donne $x - 2 = \\ln 5$. Avec $X = e^x$, $X^2 - 3X + 2 = 0$ donne $X = 1$ ou $2$, soit $x = 0$ ou $\\ln 2$. Pour l'inéquation, on prend le logarithme : $2x - 1 < \\ln 8$."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "En posant $X = e^x$, $X^2 - 5X + 6 \\geq 0$ donne $X \\leq 2$ ou $X \\geq 3$, soit $x \\leq \\ln 2$ ou $x \\geq \\ln 3$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p02_relier",
+          "type": "match",
+          "prompt": "Équations et inéquations avec l'exponentielle : relie chaque énoncé à ses solutions.",
+          "pairs": [
+            {
+              "left": "$e^{2x-1} = e^{x+5}$",
+              "right": "$x = 6$"
+            },
+            {
+              "left": "$e^{x-2} = 5$",
+              "right": "$x = 2 + \\ln 5$"
+            },
+            {
+              "left": "$e^{2x} - 3e^x + 2 = 0$",
+              "right": "$x = 0$ ou $x = \\ln 2$"
+            },
+            {
+              "left": "$e^{2x-1} < 8$",
+              "right": "$x < \\frac{1 + \\ln 8}{2}$"
+            }
+          ],
+          "explanation": "$e^a = e^b \\iff a = b$ : $2x - 1 = x + 5$ donne $x = 6$. $e^{x-2} = 5$ donne $x - 2 = \\ln 5$. Avec $X = e^x$, $X^2 - 3X + 2 = 0$ donne $X = 1$ ou $2$, soit $x = 0$ ou $\\ln 2$. Pour l'inéquation, on prend le logarithme : $2x - 1 < \\ln 8$."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$f'(x) = (x - 1)e^x$ s'annule en $1$ en changeant de signe de $-$ vers $+$ : le minimum est $f(1) = -e$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites et étude de exp",
+          "stepTheme": "Retenir : relier limites et étude de exp",
+          "stepBadge": "Retenir : relier limites et étude de exp",
+          "paragraphText": "Les limites de référence de exp servent dans toutes les études.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l07_exponentielle_p03_relier",
+            "type": "match",
+            "prompt": "Limites et étude de $f(x) = (x - 2)e^x$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to -\\infty} e^x$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} \\frac{e^x}{x}$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "$f'(x)$",
+                "right": "$(x - 1)e^x$"
+              },
+              {
+                "left": "Minimum de $f$",
+                "right": "$-e$, atteint en $1$"
+              }
+            ],
+            "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et l'emporte sur $x$ en $+\\infty$ : $\\frac{e^x}{x} \\to +\\infty$. Pour $f(x) = (x - 2)e^x$ : $f'(x) = e^x + (x - 2)e^x = (x - 1)e^x$, négative puis positive. Le minimum est $f(1) = -e$."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$f'(x) = (x - 1)e^x$ s'annule en $1$ en changeant de signe de $-$ vers $+$ : le minimum est $f(1) = -e$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p03_relier",
+          "type": "match",
+          "prompt": "Limites et étude de $f(x) = (x - 2)e^x$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to -\\infty} e^x$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} \\frac{e^x}{x}$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "$f'(x)$",
+              "right": "$(x - 1)e^x$"
+            },
+            {
+              "left": "Minimum de $f$",
+              "right": "$-e$, atteint en $1$"
+            }
+          ],
+          "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et l'emporte sur $x$ en $+\\infty$ : $\\frac{e^x}{x} \\to +\\infty$. Pour $f(x) = (x - 2)e^x$ : $f'(x) = e^x + (x - 2)e^x = (x - 1)e^x$, négative puis positive. Le minimum est $f(1) = -e$."
         }
       ]
     },
@@ -878,6 +1046,38 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Avec $\\alpha = \\frac{1}{2}$, $\\beta = -\\frac{1}{2}$, $\\gamma = -\\frac{7}{4}$, on a $F(0) = -\\frac{7}{4} + C = 0$ donc $C = \\frac{7}{4}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivées et primitives de e^u",
+          "stepTheme": "Retenir : relier dérivées et primitives de e^u",
+          "stepBadge": "Retenir : relier dérivées et primitives de e^u",
+          "paragraphText": "On reconnaît u' devant e^u.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l07_exponentielle_p04_relier",
+            "type": "match",
+            "prompt": "Dérivées et primitives de $e^u$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$(e^u)'$",
+                "right": "$u'e^u$"
+              },
+              {
+                "left": "$(e^{2\\cos x})'$",
+                "right": "$-2\\sin x \\times e^{2\\cos x}$"
+              },
+              {
+                "left": "Primitives de $u'e^u$",
+                "right": "$e^u + c$"
+              },
+              {
+                "left": "Une primitive de $xe^{x^2}$",
+                "right": "$\\frac{1}{2}e^{x^2}$"
+              }
+            ],
+            "explanation": "$(e^u)' = u'e^u$ : pour $e^{2\\cos x}$, $u' = -2\\sin x$. Réciproquement, $u'e^u$ a pour primitives $e^u + c$. $xe^{x^2} = \\frac{1}{2} \\times 2x e^{x^2}$ : une primitive est $\\frac{1}{2}e^{x^2}$."
+          }
         }
       ],
       "exercises": [
@@ -958,6 +1158,30 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Avec $\\alpha = \\frac{1}{2}$, $\\beta = -\\frac{1}{2}$, $\\gamma = -\\frac{7}{4}$, on a $F(0) = -\\frac{7}{4} + C = 0$ donc $C = \\frac{7}{4}$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p04_relier",
+          "type": "match",
+          "prompt": "Dérivées et primitives de $e^u$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$(e^u)'$",
+              "right": "$u'e^u$"
+            },
+            {
+              "left": "$(e^{2\\cos x})'$",
+              "right": "$-2\\sin x \\times e^{2\\cos x}$"
+            },
+            {
+              "left": "Primitives de $u'e^u$",
+              "right": "$e^u + c$"
+            },
+            {
+              "left": "Une primitive de $xe^{x^2}$",
+              "right": "$\\frac{1}{2}e^{x^2}$"
+            }
+          ],
+          "explanation": "$(e^u)' = u'e^u$ : pour $e^{2\\cos x}$, $u' = -2\\sin x$. Réciproquement, $u'e^u$ a pour primitives $e^u + c$. $xe^{x^2} = \\frac{1}{2} \\times 2x e^{x^2}$ : une primitive est $\\frac{1}{2}e^{x^2}$."
         }
       ]
     },
@@ -1116,6 +1340,38 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'exponentielle croît plus vite que toute puissance : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier base a et puissances",
+          "stepTheme": "Retenir : relier base a et puissances",
+          "stepBadge": "Retenir : relier base a et puissances",
+          "paragraphText": "Toute puissance réelle se ramène à l'exponentielle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l07_exponentielle_p05_relier",
+            "type": "match",
+            "prompt": "Exponentielle de base $a > 0$ et fonctions puissances : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$a^x$",
+                "right": "$e^{x\\ln a}$"
+              },
+              {
+                "left": "$(a^x)'$",
+                "right": "$\\ln(a) \\times a^x$"
+              },
+              {
+                "left": "$2^{x-9} = 8^{3x+1}$",
+                "right": "$x = -\\frac{3}{2}$"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^\\alpha}$, $\\alpha > 0$",
+                "right": "$0$"
+              }
+            ],
+            "explanation": "$a^x = e^{x\\ln a}$, donc $(a^x)' = \\ln(a) \\times a^x$. $8 = 2^3$, donc $x - 9 = 3(3x + 1)$, soit $-8x = 12$ et $x = -\\frac{3}{2}$. Par croissances comparées, $\\ln x$ est dominé par $x^\\alpha$ : le quotient tend vers $0$."
+          }
         }
       ],
       "exercises": [
@@ -1196,6 +1452,30 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'exponentielle croît plus vite que toute puissance : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p05_relier",
+          "type": "match",
+          "prompt": "Exponentielle de base $a > 0$ et fonctions puissances : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$a^x$",
+              "right": "$e^{x\\ln a}$"
+            },
+            {
+              "left": "$(a^x)'$",
+              "right": "$\\ln(a) \\times a^x$"
+            },
+            {
+              "left": "$2^{x-9} = 8^{3x+1}$",
+              "right": "$x = -\\frac{3}{2}$"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^\\alpha}$, $\\alpha > 0$",
+              "right": "$0$"
+            }
+          ],
+          "explanation": "$a^x = e^{x\\ln a}$, donc $(a^x)' = \\ln(a) \\times a^x$. $8 = 2^3$, donc $x - 9 = 3(3x + 1)$, soit $-8x = 12$ et $x = -\\frac{3}{2}$. Par croissances comparées, $\\ln x$ est dominé par $x^\\alpha$ : le quotient tend vers $0$."
         }
       ]
     },
@@ -1344,6 +1624,38 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On divise par $-0{,}21$, un nombre négatif : le sens de l'inégalité s'inverse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les applications",
+          "stepTheme": "Retenir : relier les applications",
+          "stepBadge": "Retenir : relier les applications",
+          "paragraphText": "On modélise avec e^(kt), puis on résout avec le logarithme.\nAvant de continuer, vérifie que tu sais relier chaque situation à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l07_exponentielle_p06_relier",
+            "type": "match",
+            "prompt": "Médicament $M(t) = 50e^{-0{,}75t}$, publicité $P(t) = 1 - e^{-0{,}21t}$, pouvoir d'achat $0{,}95^t$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$M(0)$",
+                "right": "$50$ mg"
+              },
+              {
+                "left": "$P(t) \\geq 0{,}9$",
+                "right": "Au moins $11$ jours"
+              },
+              {
+                "left": "Diviser par $-0{,}21$",
+                "right": "Le sens de l'inégalité change"
+              },
+              {
+                "left": "Pouvoir d'achat divisé par $2$",
+                "right": "Environ $13{,}5$ années"
+              }
+            ],
+            "explanation": "$M(0) = 50e^0 = 50$ mg. $P(t) \\geq 0{,}9$ donne $-0{,}21t \\leq \\ln(0{,}1)$ : on divise par un négatif, le sens change, et $t \\geq 10{,}96$, soit $11$ jours. $0{,}95^t = 0{,}5$ donne $t = \\frac{\\ln(0{,}5)}{\\ln(0{,}95)} \\approx 13{,}5$ années."
+          }
         }
       ],
       "exercises": [
@@ -1424,6 +1736,30 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On divise par $-0{,}21$, un nombre négatif : le sens de l'inégalité s'inverse."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l07_exponentielle_p06_relier",
+          "type": "match",
+          "prompt": "Médicament $M(t) = 50e^{-0{,}75t}$, publicité $P(t) = 1 - e^{-0{,}21t}$, pouvoir d'achat $0{,}95^t$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$M(0)$",
+              "right": "$50$ mg"
+            },
+            {
+              "left": "$P(t) \\geq 0{,}9$",
+              "right": "Au moins $11$ jours"
+            },
+            {
+              "left": "Diviser par $-0{,}21$",
+              "right": "Le sens de l'inégalité change"
+            },
+            {
+              "left": "Pouvoir d'achat divisé par $2$",
+              "right": "Environ $13{,}5$ années"
+            }
+          ],
+          "explanation": "$M(0) = 50e^0 = 50$ mg. $P(t) \\geq 0{,}9$ donne $-0{,}21t \\leq \\ln(0{,}1)$ : on divise par un négatif, le sens change, et $t \\geq 10{,}96$, soit $11$ jours. $0{,}95^t = 0{,}5$ donne $t = \\frac{\\ln(0{,}5)}{\\ln(0{,}95)} \\approx 13{,}5$ années."
         }
       ]
     }

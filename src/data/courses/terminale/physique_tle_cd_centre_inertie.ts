@@ -158,6 +158,38 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un solide en mouvement rectiligne uniforme par rapport à un référentiel galiléen peut lui-même servir de référentiel galiléen."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les référentiels",
+          "stepTheme": "Retenir : relier les référentiels",
+          "stepBadge": "Retenir : relier les référentiels",
+          "paragraphText": "Tu connais maintenant les référentiels utilisés en mécanique.\nAvant de continuer, vérifie que tu sais ce qui caractérise chacun, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l02_centre_inertie_p01_relier",
+            "type": "match",
+            "prompt": "Relie chaque référentiel à ce qui le caractérise.",
+            "pairs": [
+              {
+                "left": "Référentiel galiléen",
+                "right": "Le principe de l'inertie y est vérifié"
+              },
+              {
+                "left": "Référentiel de Copernic",
+                "right": "Origine au centre du système solaire"
+              },
+              {
+                "left": "Référentiel géocentrique",
+                "right": "Origine au centre de la Terre"
+              },
+              {
+                "left": "Référentiel terrestre",
+                "right": "Galiléen pour des expériences courtes"
+              }
+            ],
+            "explanation": "Un référentiel est galiléen si le principe de l'inertie y est vérifié. Copernic : centre du système solaire ; géocentrique : centre de la Terre ; terrestre (laboratoire) : supposé galiléen pour des expériences de courte durée."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un solide en mouvement rectiligne uniforme par rapport à un référentiel galiléen peut lui-même servir de référentiel galiléen."
+        },
+        {
+          "id": "terminale_c_physique_l02_centre_inertie_p01_relier",
+          "type": "match",
+          "prompt": "Relie chaque référentiel à ce qui le caractérise.",
+          "pairs": [
+            {
+              "left": "Référentiel galiléen",
+              "right": "Le principe de l'inertie y est vérifié"
+            },
+            {
+              "left": "Référentiel de Copernic",
+              "right": "Origine au centre du système solaire"
+            },
+            {
+              "left": "Référentiel géocentrique",
+              "right": "Origine au centre de la Terre"
+            },
+            {
+              "left": "Référentiel terrestre",
+              "right": "Galiléen pour des expériences courtes"
+            }
+          ],
+          "explanation": "Un référentiel est galiléen si le principe de l'inertie y est vérifié. Copernic : centre du système solaire ; géocentrique : centre de la Terre ; terrestre (laboratoire) : supposé galiléen pour des expériences de courte durée."
         }
       ]
     },
@@ -396,6 +452,38 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La seule force est le poids, dirigé vers le bas comme g⃗ : a⃗ = g⃗, même pendant la montée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées clés du TCI",
+          "stepTheme": "Retenir : relier les idées clés du TCI",
+          "stepBadge": "Retenir : relier les idées clés du TCI",
+          "paragraphText": "Le théorème du centre d'inertie est l'outil central de la mécanique de Terminale.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conséquence, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l02_centre_inertie_p02_relier",
+            "type": "match",
+            "prompt": "Théorème du centre d'inertie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ΣFext = m·aG",
+                "right": "Théorème du centre d'inertie"
+              },
+              {
+                "left": "ΣFext = 0",
+                "right": "Repos ou mouvement rectiligne uniforme"
+              },
+              {
+                "left": "Chute libre",
+                "right": "a = g"
+              },
+              {
+                "left": "Forces intérieures",
+                "right": "N'entrent pas dans la somme"
+              }
+            ],
+            "explanation": "Dans un référentiel galiléen, ΣFext = m·aG. Si ΣFext = 0, aG = 0 : repos ou MRU (principe de l'inertie). En chute libre, seul le poids agit, donc a = g. Seules les forces extérieures comptent."
+          }
         }
       ],
       "exercises": [
@@ -476,6 +564,30 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La seule force est le poids, dirigé vers le bas comme g⃗ : a⃗ = g⃗, même pendant la montée."
+        },
+        {
+          "id": "terminale_c_physique_l02_centre_inertie_p02_relier",
+          "type": "match",
+          "prompt": "Théorème du centre d'inertie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ΣFext = m·aG",
+              "right": "Théorème du centre d'inertie"
+            },
+            {
+              "left": "ΣFext = 0",
+              "right": "Repos ou mouvement rectiligne uniforme"
+            },
+            {
+              "left": "Chute libre",
+              "right": "a = g"
+            },
+            {
+              "left": "Forces intérieures",
+              "right": "N'entrent pas dans la somme"
+            }
+          ],
+          "explanation": "Dans un référentiel galiléen, ΣFext = m·aG. Si ΣFext = 0, aG = 0 : repos ou MRU (principe de l'inertie). En chute libre, seul le poids agit, donc a = g. Seules les forces extérieures comptent."
         }
       ]
     },
@@ -634,6 +746,38 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le théorème de l'énergie cinétique relie ΔEC aux travaux, donc aux positions, sans faire intervenir le temps."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées clés du TEC",
+          "stepTheme": "Retenir : relier les idées clés du TEC",
+          "stepBadge": "Retenir : relier les idées clés du TEC",
+          "paragraphText": "Le théorème de l'énergie cinétique parle de travaux, pas de forces.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l02_centre_inertie_p03_relier",
+            "type": "match",
+            "prompt": "Théorème de l'énergie cinétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ΔEC = ΣW(Fext)",
+                "right": "Théorème de l'énergie cinétique"
+              },
+              {
+                "left": "EC = ½mv²",
+                "right": "Énergie cinétique d'un solide en translation"
+              },
+              {
+                "left": "Force perpendiculaire au déplacement",
+                "right": "Travail nul"
+              },
+              {
+                "left": "Frottements",
+                "right": "Travail négatif (résistant)"
+              }
+            ],
+            "explanation": "ΔEC est égale à la somme des travaux des forces extérieures ; EC = ½mv² ; une force perpendiculaire au déplacement (réaction d'une piste lisse) ne travaille pas ; une force opposée au déplacement, comme les frottements, a un travail négatif."
+          }
         }
       ],
       "exercises": [
@@ -714,6 +858,30 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le théorème de l'énergie cinétique relie ΔEC aux travaux, donc aux positions, sans faire intervenir le temps."
+        },
+        {
+          "id": "terminale_c_physique_l02_centre_inertie_p03_relier",
+          "type": "match",
+          "prompt": "Théorème de l'énergie cinétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ΔEC = ΣW(Fext)",
+              "right": "Théorème de l'énergie cinétique"
+            },
+            {
+              "left": "EC = ½mv²",
+              "right": "Énergie cinétique d'un solide en translation"
+            },
+            {
+              "left": "Force perpendiculaire au déplacement",
+              "right": "Travail nul"
+            },
+            {
+              "left": "Frottements",
+              "right": "Travail négatif (résistant)"
+            }
+          ],
+          "explanation": "ΔEC est égale à la somme des travaux des forces extérieures ; EC = ½mv² ; une force perpendiculaire au déplacement (réaction d'une piste lisse) ne travaille pas ; une force opposée au déplacement, comme les frottements, a un travail négatif."
         }
       ]
     },
@@ -872,6 +1040,38 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les résultats du plan incliné",
+          "stepTheme": "Retenir : relier les résultats du plan incliné",
+          "stepBadge": "Retenir : relier les résultats du plan incliné",
+          "paragraphText": "Sur un plan incliné sans frottements, quelques résultats reviennent sans cesse.\nAvant de continuer, vérifie que tu les associes à la bonne situation, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l02_centre_inertie_p04_relier",
+            "type": "match",
+            "prompt": "Plan incliné d'un angle θ, sans frottements. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ax = g·sinθ",
+                "right": "Accélération le long de la pente"
+              },
+              {
+                "left": "vB = √(2gl·sinθ)",
+                "right": "Vitesse en bas, départ au repos"
+              },
+              {
+                "left": "Réaction R projetée sur la pente",
+                "right": "Donne 0"
+              },
+              {
+                "left": "Masse du mobile",
+                "right": "Se simplifie : n'intervient pas"
+              }
+            ],
+            "explanation": "En projetant P + R = m·a sur la pente, R (perpendiculaire) donne 0 et m se simplifie : ax = g·sinθ. Le TEC depuis le repos donne ½mvB² = mgl·sinθ, soit vB = √(2gl·sinθ)."
+          }
         }
       ],
       "exercises": [
@@ -952,6 +1152,30 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
+        },
+        {
+          "id": "terminale_c_physique_l02_centre_inertie_p04_relier",
+          "type": "match",
+          "prompt": "Plan incliné d'un angle θ, sans frottements. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ax = g·sinθ",
+              "right": "Accélération le long de la pente"
+            },
+            {
+              "left": "vB = √(2gl·sinθ)",
+              "right": "Vitesse en bas, départ au repos"
+            },
+            {
+              "left": "Réaction R projetée sur la pente",
+              "right": "Donne 0"
+            },
+            {
+              "left": "Masse du mobile",
+              "right": "Se simplifie : n'intervient pas"
+            }
+          ],
+          "explanation": "En projetant P + R = m·a sur la pente, R (perpendiculaire) donne 0 et m se simplifie : ax = g·sinθ. Le TEC depuis le repos donne ½mvB² = mgl·sinθ, soit vB = √(2gl·sinθ)."
         }
       ]
     },
@@ -1110,6 +1334,38 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "d = m·vA²/(2f) = 800 × 225 / (2 × 2501,4) ≈ 36 m."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque formule à son rôle",
+          "stepTheme": "Retenir : relier chaque formule à son rôle",
+          "stepBadge": "Retenir : relier chaque formule à son rôle",
+          "paragraphText": "Avec des frottements, chaque formule de cette mini-leçon sert à trouver une grandeur précise.\nAvant de continuer, vérifie que tu sais à quoi sert chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l02_centre_inertie_p05_relier",
+            "type": "match",
+            "prompt": "Plan incliné d'un angle α avec frottements f. Relie chaque formule à ce qu'elle donne.",
+            "pairs": [
+              {
+                "left": "ax = g·sinα − f/m",
+                "right": "L'accélération avec frottements"
+              },
+              {
+                "left": "Δv² = 2·ax·Δx",
+                "right": "ax sans connaître la durée"
+              },
+              {
+                "left": "f = m(g·sinα − ax)",
+                "right": "La valeur des frottements"
+              },
+              {
+                "left": "d = m·vA²/(2f)",
+                "right": "La distance d'arrêt sur le plat"
+              }
+            ],
+            "explanation": "Le TCI projeté donne ax = g·sinα − f/m, d'où f = m(g·sinα − ax). La relation Δv² = 2·ax·Δx donne ax à partir des vitesses et de la distance. Sur le plat, le TEC donne 0 − ½m·vA² = −f·d, soit d = m·vA²/(2f)."
+          }
         }
       ],
       "exercises": [
@@ -1190,6 +1446,30 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "d = m·vA²/(2f) = 800 × 225 / (2 × 2501,4) ≈ 36 m."
+        },
+        {
+          "id": "terminale_c_physique_l02_centre_inertie_p05_relier",
+          "type": "match",
+          "prompt": "Plan incliné d'un angle α avec frottements f. Relie chaque formule à ce qu'elle donne.",
+          "pairs": [
+            {
+              "left": "ax = g·sinα − f/m",
+              "right": "L'accélération avec frottements"
+            },
+            {
+              "left": "Δv² = 2·ax·Δx",
+              "right": "ax sans connaître la durée"
+            },
+            {
+              "left": "f = m(g·sinα − ax)",
+              "right": "La valeur des frottements"
+            },
+            {
+              "left": "d = m·vA²/(2f)",
+              "right": "La distance d'arrêt sur le plat"
+            }
+          ],
+          "explanation": "Le TCI projeté donne ax = g·sinα − f/m, d'où f = m(g·sinα − ax). La relation Δv² = 2·ax·Δx donne ax à partir des vitesses et de la distance. Sur le plat, le TEC donne 0 − ½m·vA² = −f·d, soit d = m·vA²/(2f)."
         }
       ]
     },
@@ -1353,6 +1633,38 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Sans contact, plus de réaction : la condition RK = 0 en θ = 90° donne F₀ = mgr/L."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque théorème à son résultat",
+          "stepTheme": "Retenir : relier chaque théorème à son résultat",
+          "stepBadge": "Retenir : relier chaque théorème à son résultat",
+          "paragraphText": "Dans ce problème de piste avec demi-cercle, chaque théorème donne un résultat précis.\nAvant de continuer, vérifie que tu sais lequel utiliser, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l02_centre_inertie_p06_relier",
+            "type": "match",
+            "prompt": "Piste A → B (force motrice F sur la longueur L), B → C lisse et horizontale, puis demi-cercle de rayon r. Relie chaque méthode à son résultat.",
+            "pairs": [
+              {
+                "left": "TEC entre A et B",
+                "right": "vB = √(2FL/m)"
+              },
+              {
+                "left": "TCI sur BC lisse et horizontal",
+                "right": "vC = vB"
+              },
+              {
+                "left": "TCI selon la normale de Frenet",
+                "right": "La réaction R au point M"
+              },
+              {
+                "left": "R = 0 au point K",
+                "right": "Le solide quitte la piste"
+              }
+            ],
+            "explanation": "Le TEC entre A et B donne ½m·vB² = F·L ; sur BC, aucune force horizontale : vitesse constante ; en M, le TCI projeté sur la normale donne R ; le solide décolle quand la réaction s'annule (R = 0)."
+          }
         }
       ],
       "exercises": [
@@ -1433,6 +1745,30 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Sans contact, plus de réaction : la condition RK = 0 en θ = 90° donne F₀ = mgr/L."
+        },
+        {
+          "id": "terminale_c_physique_l02_centre_inertie_p06_relier",
+          "type": "match",
+          "prompt": "Piste A → B (force motrice F sur la longueur L), B → C lisse et horizontale, puis demi-cercle de rayon r. Relie chaque méthode à son résultat.",
+          "pairs": [
+            {
+              "left": "TEC entre A et B",
+              "right": "vB = √(2FL/m)"
+            },
+            {
+              "left": "TCI sur BC lisse et horizontal",
+              "right": "vC = vB"
+            },
+            {
+              "left": "TCI selon la normale de Frenet",
+              "right": "La réaction R au point M"
+            },
+            {
+              "left": "R = 0 au point K",
+              "right": "Le solide quitte la piste"
+            }
+          ],
+          "explanation": "Le TEC entre A et B donne ½m·vB² = F·L ; sur BC, aucune force horizontale : vitesse constante ; en M, le TCI projeté sur la normale donne R ; le solide décolle quand la réaction s'annule (R = 0)."
         }
       ]
     }

@@ -175,6 +175,38 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "I = P divisé par U = 1 000 divisé par 220, soit environ 4,5 A."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le conducteur ohmique",
+          "stepTheme": "Retenir : relier le conducteur ohmique",
+          "stepBadge": "Retenir : relier le conducteur ohmique",
+          "paragraphText": "Dans un résistor, toute l'énergie devient chaleur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_relier",
+            "type": "match",
+            "prompt": "Le conducteur ohmique (exemple : R = 20 Ω reçoit 540 J en 5 min) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi d'Ohm d'un résistor",
+                "right": "$U = R \\times I$"
+              },
+              {
+                "left": "Conductance $G$",
+                "right": "$\\frac{1}{R}$"
+              },
+              {
+                "left": "Énergie reçue par le résistor",
+                "right": "$R \\times I^2 \\times t$"
+              },
+              {
+                "left": "Intensité dans l'exemple",
+                "right": "0,3 A"
+              }
+            ],
+            "explanation": "Pour un résistor, $U = R \\times I$ et la conductance vaut $G = \\frac{1}{R}$. L'énergie reçue $E = R I^2 t$ est entièrement transformée en chaleur : c'est l'effet Joule. Exemple : 5 min = 300 s, $540 = 20 \\times I^2 \\times 300$, donc $I^2 = 0{,}09$ et $I = 0{,}3$ A."
+          }
         }
       ],
       "exercises": [
@@ -255,6 +287,30 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "I = P divisé par U = 1 000 divisé par 220, soit environ 4,5 A."
+        },
+        {
+          "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_relier",
+          "type": "match",
+          "prompt": "Le conducteur ohmique (exemple : R = 20 Ω reçoit 540 J en 5 min) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi d'Ohm d'un résistor",
+              "right": "$U = R \\times I$"
+            },
+            {
+              "left": "Conductance $G$",
+              "right": "$\\frac{1}{R}$"
+            },
+            {
+              "left": "Énergie reçue par le résistor",
+              "right": "$R \\times I^2 \\times t$"
+            },
+            {
+              "left": "Intensité dans l'exemple",
+              "right": "0,3 A"
+            }
+          ],
+          "explanation": "Pour un résistor, $U = R \\times I$ et la conductance vaut $G = \\frac{1}{R}$. L'énergie reçue $E = R I^2 t$ est entièrement transformée en chaleur : c'est l'effet Joule. Exemple : 5 min = 300 s, $540 = 20 \\times I^2 \\times 300$, donc $I^2 = 0{,}09$ et $I = 0{,}3$ A."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "Par identification avec U = E − rI : E = 2 V et r = 0,01 Ω."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan du générateur",
+          "stepTheme": "Retenir : relier le bilan du générateur",
+          "stepBadge": "Retenir : relier le bilan du générateur",
+          "paragraphText": "Le générateur perd une partie de sa puissance en chaleur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_relier",
+            "type": "match",
+            "prompt": "Le générateur (exemple : caractéristique $U_{PN} = -0{,}01 \\times I + 2$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Puissance engendrée",
+                "right": "$e \\times I$"
+              },
+              {
+                "left": "Puissance disponible",
+                "right": "$U_{PN} \\times I$"
+              },
+              {
+                "left": "Perte Joule interne",
+                "right": "$r \\times I^2$"
+              },
+              {
+                "left": "Force électromotrice de l'exemple",
+                "right": "2 V"
+              }
+            ],
+            "explanation": "Loi d'Ohm du générateur : $U_{PN} = e - rI$. Il engendre $P_e = eI$, fournit $P_d = U_{PN} I$ et perd $rI^2$ par effet Joule. Par identification avec $U = E - rI$ : $E = 2$ V et $r = 0{,}01$ Ω."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par identification avec U = E − rI : E = 2 V et r = 0,01 Ω."
+        },
+        {
+          "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_relier",
+          "type": "match",
+          "prompt": "Le générateur (exemple : caractéristique $U_{PN} = -0{,}01 \\times I + 2$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Puissance engendrée",
+              "right": "$e \\times I$"
+            },
+            {
+              "left": "Puissance disponible",
+              "right": "$U_{PN} \\times I$"
+            },
+            {
+              "left": "Perte Joule interne",
+              "right": "$r \\times I^2$"
+            },
+            {
+              "left": "Force électromotrice de l'exemple",
+              "right": "2 V"
+            }
+          ],
+          "explanation": "Loi d'Ohm du générateur : $U_{PN} = e - rI$. Il engendre $P_e = eI$, fournit $P_d = U_{PN} I$ et perd $rI^2$ par effet Joule. Par identification avec $U = E - rI$ : $E = 2$ V et $r = 0{,}01$ Ω."
         }
       ]
     },
@@ -651,6 +763,38 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "Er = (E' + r'I) × I × t = 7 × 0,5 × 30 = 105 J ; 3,5 W est la puissance reçue, pas l'énergie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan de l'électrolyseur",
+          "stepTheme": "Retenir : relier le bilan de l'électrolyseur",
+          "stepBadge": "Retenir : relier le bilan de l'électrolyseur",
+          "paragraphText": "Un récepteur actif reçoit de l'énergie utile et de la chaleur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_relier",
+            "type": "match",
+            "prompt": "L'électrolyseur (exemple : E' = 6 V, r' = 2 Ω, I = 0,5 A) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi d'Ohm d'un électrolyseur",
+                "right": "$U = E' + r' \\times I$"
+              },
+              {
+                "left": "Énergie utile",
+                "right": "$E' \\times I \\times \\Delta t$"
+              },
+              {
+                "left": "Énergie thermique",
+                "right": "$r' \\times I^2 \\times \\Delta t$"
+              },
+              {
+                "left": "Rendement dans l'exemple",
+                "right": "Environ 86 %"
+              }
+            ],
+            "explanation": "Pour un récepteur, $U = E' + r'I$ : le terme en I s'ajoute. L'énergie reçue se partage en énergie utile $E' I \\Delta t$ et en chaleur $r' I^2 \\Delta t$. Exemple : $U = 6 + 2 \\times 0{,}5 = 7$ V, puissance reçue 3,5 W, rendement $\\frac{6}{7} \\approx 86$ %."
+          }
         }
       ],
       "exercises": [
@@ -731,6 +875,30 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "Er = (E' + r'I) × I × t = 7 × 0,5 × 30 = 105 J ; 3,5 W est la puissance reçue, pas l'énergie."
+        },
+        {
+          "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_relier",
+          "type": "match",
+          "prompt": "L'électrolyseur (exemple : E' = 6 V, r' = 2 Ω, I = 0,5 A) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi d'Ohm d'un électrolyseur",
+              "right": "$U = E' + r' \\times I$"
+            },
+            {
+              "left": "Énergie utile",
+              "right": "$E' \\times I \\times \\Delta t$"
+            },
+            {
+              "left": "Énergie thermique",
+              "right": "$r' \\times I^2 \\times \\Delta t$"
+            },
+            {
+              "left": "Rendement dans l'exemple",
+              "right": "Environ 86 %"
+            }
+          ],
+          "explanation": "Pour un récepteur, $U = E' + r'I$ : le terme en I s'ajoute. L'énergie reçue se partage en énergie utile $E' I \\Delta t$ et en chaleur $r' I^2 \\Delta t$. Exemple : $U = 6 + 2 \\times 0{,}5 = 7$ V, puissance reçue 3,5 W, rendement $\\frac{6}{7} \\approx 86$ %."
         }
       ]
     },
@@ -889,6 +1057,38 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "Pu = (e1 + e') × I = (7 + 1,5) × 0,1 = 0,85 W."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la loi de Pouillet",
+          "stepTheme": "Retenir : relier la loi de Pouillet",
+          "stepBadge": "Retenir : relier la loi de Pouillet",
+          "paragraphText": "Une seule maille, une seule intensité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_relier",
+            "type": "match",
+            "prompt": "La loi de Pouillet dans un circuit série : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi de Pouillet",
+                "right": "$I = \\frac{\\sum E - \\sum E'}{\\sum R}$"
+              },
+              {
+                "left": "Générateur (E, r), récepteur (E', r') et R",
+                "right": "$I = \\frac{E - E'}{R + r + r'}$"
+              },
+              {
+                "left": "Deux piles en opposition",
+                "right": "La plus grande f.é.m. est le générateur"
+              },
+              {
+                "left": "L'autre pile en opposition",
+                "right": "Se comporte en récepteur"
+              }
+            ],
+            "explanation": "Dans un circuit série à une seule maille, $I = \\frac{\\sum E - \\sum E'}{\\sum R}$. Avec un générateur, un récepteur et un résistor : $I = \\frac{E - E'}{R + r + r'}$. Pour deux piles en opposition, celle qui a la plus grande force électromotrice est le générateur ; l'autre est un récepteur."
+          }
         }
       ],
       "exercises": [
@@ -969,6 +1169,30 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pu = (e1 + e') × I = (7 + 1,5) × 0,1 = 0,85 W."
+        },
+        {
+          "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_relier",
+          "type": "match",
+          "prompt": "La loi de Pouillet dans un circuit série : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi de Pouillet",
+              "right": "$I = \\frac{\\sum E - \\sum E'}{\\sum R}$"
+            },
+            {
+              "left": "Générateur (E, r), récepteur (E', r') et R",
+              "right": "$I = \\frac{E - E'}{R + r + r'}$"
+            },
+            {
+              "left": "Deux piles en opposition",
+              "right": "La plus grande f.é.m. est le générateur"
+            },
+            {
+              "left": "L'autre pile en opposition",
+              "right": "Se comporte en récepteur"
+            }
+          ],
+          "explanation": "Dans un circuit série à une seule maille, $I = \\frac{\\sum E - \\sum E'}{\\sum R}$. Avec un générateur, un récepteur et un résistor : $I = \\frac{E - E'}{R + r + r'}$. Pour deux piles en opposition, celle qui a la plus grande force électromotrice est le générateur ; l'autre est un récepteur."
         }
       ]
     },
@@ -1127,6 +1351,38 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
             "correctAnswerIndex": 1,
             "explanation": "Avec E' = 0, la loi de Pouillet donne I = E divisé par (R0 + r') = 120 divisé par 40 = 3 A."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le rendement",
+          "stepTheme": "Retenir : relier le rendement",
+          "stepBadge": "Retenir : relier le rendement",
+          "paragraphText": "Le rendement est toujours inférieur à 1.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_relier",
+            "type": "match",
+            "prompt": "Le rendement électrique (exemples : R1 = 40 Ω et R2 = 24 Ω en parallèle ; moteur de f.c.é.m. 100 V sous 107,5 V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rendement d'un récepteur",
+                "right": "$\\frac{E'}{U}$"
+              },
+              {
+                "left": "Rendement d'un générateur",
+                "right": "$\\frac{U_{PN}}{E}$"
+              },
+              {
+                "left": "Résistance équivalente de R1 et R2",
+                "right": "15 Ω"
+              },
+              {
+                "left": "Rendement du moteur",
+                "right": "Environ 93,02 %"
+              }
+            ],
+            "explanation": "Rendement d'un récepteur : $\\eta = \\frac{E'}{U}$ ; d'un générateur : $\\eta = \\frac{U_{PN}}{E}$. Toujours inférieur à 1 à cause des pertes Joule. En parallèle : $\\frac{40 \\times 24}{40 + 24} = 15$ Ω. Moteur : $\\frac{100}{107{,}5} \\approx 93{,}02$ %. Moteur bloqué : f.c.é.m. nulle."
+          }
         }
       ],
       "exercises": [
@@ -1207,6 +1463,30 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec E' = 0, la loi de Pouillet donne I = E divisé par (R0 + r') = 120 divisé par 40 = 3 A."
+        },
+        {
+          "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_relier",
+          "type": "match",
+          "prompt": "Le rendement électrique (exemples : R1 = 40 Ω et R2 = 24 Ω en parallèle ; moteur de f.c.é.m. 100 V sous 107,5 V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rendement d'un récepteur",
+              "right": "$\\frac{E'}{U}$"
+            },
+            {
+              "left": "Rendement d'un générateur",
+              "right": "$\\frac{U_{PN}}{E}$"
+            },
+            {
+              "left": "Résistance équivalente de R1 et R2",
+              "right": "15 Ω"
+            },
+            {
+              "left": "Rendement du moteur",
+              "right": "Environ 93,02 %"
+            }
+          ],
+          "explanation": "Rendement d'un récepteur : $\\eta = \\frac{E'}{U}$ ; d'un générateur : $\\eta = \\frac{U_{PN}}{E}$. Toujours inférieur à 1 à cause des pertes Joule. En parallèle : $\\frac{40 \\times 24}{40 + 24} = 15$ Ω. Moteur : $\\frac{100}{107{,}5} \\approx 93{,}02$ %. Moteur bloqué : f.c.é.m. nulle."
         }
       ]
     }

@@ -172,6 +172,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les ions produits par les deux demi-équations de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la combustion du magnésium",
+          "stepTheme": "Retenir : relier la combustion du magnésium",
+          "stepBadge": "Retenir : relier la combustion du magnésium",
+          "paragraphText": "Une oxydoréduction peut se faire sans eau.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_relier",
+            "type": "match",
+            "prompt": "Oxydation du magnésium par le dioxygène : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Voie sèche",
+                "right": "Oxydoréduction hors du milieu aqueux"
+              },
+              {
+                "left": "Magnésium",
+                "right": "Cède 2 électrons : il est oxydé"
+              },
+              {
+                "left": "Dioxygène",
+                "right": "Capte 4 électrons : il est réduit"
+              },
+              {
+                "left": "Oxyde de magnésium",
+                "right": "Empilement d'ions $Mg^{2+}$ et $O^{2-}$"
+              }
+            ],
+            "explanation": "La combustion du magnésium est une oxydoréduction par voie sèche, hors de l'eau. $Mg \\to Mg^{2+} + 2e^-$ (oxydation) et $O_2 + 4e^- \\to 2O^{2-}$ (réduction) ; bilan $2Mg + O_2 \\to 2Mg^{2+} + 2O^{2-}$. L'oxyde formé, fumée blanche, est un cristal ionique, pas une molécule."
+          }
         }
       ],
       "exercises": [
@@ -252,6 +284,30 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les ions produits par les deux demi-équations de la leçon."
+        },
+        {
+          "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_relier",
+          "type": "match",
+          "prompt": "Oxydation du magnésium par le dioxygène : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Voie sèche",
+              "right": "Oxydoréduction hors du milieu aqueux"
+            },
+            {
+              "left": "Magnésium",
+              "right": "Cède 2 électrons : il est oxydé"
+            },
+            {
+              "left": "Dioxygène",
+              "right": "Capte 4 électrons : il est réduit"
+            },
+            {
+              "left": "Oxyde de magnésium",
+              "right": "Empilement d'ions $Mg^{2+}$ et $O^{2-}$"
+            }
+          ],
+          "explanation": "La combustion du magnésium est une oxydoréduction par voie sèche, hors de l'eau. $Mg \\to Mg^{2+} + 2e^-$ (oxydation) et $O_2 + 4e^- \\to 2O^{2-}$ (réduction) ; bilan $2Mg + O_2 \\to 2Mg^{2+} + 2O^{2-}$. L'oxyde formé, fumée blanche, est un cristal ionique, pas une molécule."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L'oxyde de cuivre et le carbone sont deux solides chauffés ensemble, sans eau ni solution : la réaction se fait donc par voie sèche."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réduction de l'oxyde de cuivre",
+          "stepTheme": "Retenir : relier la réduction de l'oxyde de cuivre",
+          "stepBadge": "Retenir : relier la réduction de l'oxyde de cuivre",
+          "paragraphText": "Le carbone arrache l'oxygène de l'oxyde.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_relier",
+            "type": "match",
+            "prompt": "Réduction de l'oxyde de cuivre II par le carbone : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dépôt rouge dans le tube",
+                "right": "Le cuivre"
+              },
+              {
+                "left": "Gaz qui trouble l'eau de chaux",
+                "right": "Le dioxyde de carbone"
+              },
+              {
+                "left": "Rôle de $CuO$",
+                "right": "Oxydant"
+              },
+              {
+                "left": "Bilan",
+                "right": "$2CuO + C \\to 2Cu + CO_2$"
+              }
+            ],
+            "explanation": "Chauffés ensemble, l'oxyde de cuivre II et le carbone donnent un dépôt rouge de cuivre et du dioxyde de carbone, qui trouble l'eau de chaux. $CuO$ perd son oxygène : il est réduit, c'est l'oxydant ; le carbone est le réducteur. Bilan : $2CuO + C \\to 2Cu + CO_2$."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L'oxyde de cuivre et le carbone sont deux solides chauffés ensemble, sans eau ni solution : la réaction se fait donc par voie sèche."
+        },
+        {
+          "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_relier",
+          "type": "match",
+          "prompt": "Réduction de l'oxyde de cuivre II par le carbone : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dépôt rouge dans le tube",
+              "right": "Le cuivre"
+            },
+            {
+              "left": "Gaz qui trouble l'eau de chaux",
+              "right": "Le dioxyde de carbone"
+            },
+            {
+              "left": "Rôle de $CuO$",
+              "right": "Oxydant"
+            },
+            {
+              "left": "Bilan",
+              "right": "$2CuO + C \\to 2Cu + CO_2$"
+            }
+          ],
+          "explanation": "Chauffés ensemble, l'oxyde de cuivre II et le carbone donnent un dépôt rouge de cuivre et du dioxyde de carbone, qui trouble l'eau de chaux. $CuO$ perd son oxygène : il est réduit, c'est l'oxydant ; le carbone est le réducteur. Bilan : $2CuO + C \\to 2Cu + CO_2$."
         }
       ]
     },
@@ -643,6 +755,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$M(Cr_2O_3) = 2 \\times 52 + 3 \\times 16 = 152$ g par mol, donc $n = 5{,}0 / 152 \\approx 0{,}0329$ mol d'oxyde. On forme $2n \\approx 0{,}0658$ mol de chrome, soit $0{,}0658 \\times 52 \\approx 3{,}42$ g."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'aluminothermie",
+          "stepTheme": "Retenir : relier l'aluminothermie",
+          "stepBadge": "Retenir : relier l'aluminothermie",
+          "paragraphText": "L'aluminium, réducteur fort, réduit les oxydes métalliques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_relier",
+            "type": "match",
+            "prompt": "L'aluminothermie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aluminothermie",
+                "right": "Réduire un oxyde métallique par l'aluminium"
+              },
+              {
+                "left": "Demi-équation de l'aluminium",
+                "right": "$Al \\to Al^{3+} + 3e^-$"
+              },
+              {
+                "left": "Bilan avec l'oxyde ferrique",
+                "right": "$Fe_2O_3 + 2Al \\to 2Fe + Al_2O_3$"
+              },
+              {
+                "left": "Oxydant dans une aluminothermie",
+                "right": "L'oxyde métallique"
+              }
+            ],
+            "explanation": "L'aluminothermie réduit un oxyde métallique par l'aluminium : $Fe_2O_3 + 2Al \\to 2Fe + Al_2O_3$. L'aluminium cède 3 électrons : il est oxydé, c'est le réducteur ; l'oxyde métallique est l'oxydant. On prépare ainsi le chrome : $Cr_2O_3 + 2Al \\to 2Cr + Al_2O_3$."
+          }
         }
       ],
       "exercises": [
@@ -723,6 +867,30 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$M(Cr_2O_3) = 2 \\times 52 + 3 \\times 16 = 152$ g par mol, donc $n = 5{,}0 / 152 \\approx 0{,}0329$ mol d'oxyde. On forme $2n \\approx 0{,}0658$ mol de chrome, soit $0{,}0658 \\times 52 \\approx 3{,}42$ g."
+        },
+        {
+          "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_relier",
+          "type": "match",
+          "prompt": "L'aluminothermie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aluminothermie",
+              "right": "Réduire un oxyde métallique par l'aluminium"
+            },
+            {
+              "left": "Demi-équation de l'aluminium",
+              "right": "$Al \\to Al^{3+} + 3e^-$"
+            },
+            {
+              "left": "Bilan avec l'oxyde ferrique",
+              "right": "$Fe_2O_3 + 2Al \\to 2Fe + Al_2O_3$"
+            },
+            {
+              "left": "Oxydant dans une aluminothermie",
+              "right": "L'oxyde métallique"
+            }
+          ],
+          "explanation": "L'aluminothermie réduit un oxyde métallique par l'aluminium : $Fe_2O_3 + 2Al \\to 2Fe + Al_2O_3$. L'aluminium cède 3 électrons : il est oxydé, c'est le réducteur ; l'oxyde métallique est l'oxydant. On prépare ainsi le chrome : $Cr_2O_3 + 2Al \\to 2Cr + Al_2O_3$."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Sauf dans $O_2$ et $H_2$ (corps purs simples, de nombre d'oxydation 0), l'oxygène vaut -II et l'hydrogène +I dans les composés : ces valeurs servent de référence dans tous les calculs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le nombre d'oxydation",
+          "stepTheme": "Retenir : relier le nombre d'oxydation",
+          "stepBadge": "Retenir : relier le nombre d'oxydation",
+          "paragraphText": "La somme des nombres d'oxydation dépend de la charge.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_relier",
+            "type": "match",
+            "prompt": "Le nombre d'oxydation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Somme des n.o dans une molécule",
+                "right": "Zéro"
+              },
+              {
+                "left": "Somme des n.o dans un ion",
+                "right": "La charge de l'ion"
+              },
+              {
+                "left": "n.o du soufre dans $H_2SO_4$",
+                "right": "+VI"
+              },
+              {
+                "left": "n.o du carbone dans $CO_2$",
+                "right": "+IV"
+              }
+            ],
+            "explanation": "Le nombre d'oxydation s'écrit en chiffres romains. Il est nul pour un corps pur simple et égal à la charge pour un ion monoatomique. La somme vaut zéro dans une molécule et la charge dans un ion. Avec O à −II et H à +I : S vaut +VI dans $H_2SO_4$, C vaut +IV dans $CO_2$."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sauf dans $O_2$ et $H_2$ (corps purs simples, de nombre d'oxydation 0), l'oxygène vaut -II et l'hydrogène +I dans les composés : ces valeurs servent de référence dans tous les calculs."
+        },
+        {
+          "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_relier",
+          "type": "match",
+          "prompt": "Le nombre d'oxydation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Somme des n.o dans une molécule",
+              "right": "Zéro"
+            },
+            {
+              "left": "Somme des n.o dans un ion",
+              "right": "La charge de l'ion"
+            },
+            {
+              "left": "n.o du soufre dans $H_2SO_4$",
+              "right": "+VI"
+            },
+            {
+              "left": "n.o du carbone dans $CO_2$",
+              "right": "+IV"
+            }
+          ],
+          "explanation": "Le nombre d'oxydation s'écrit en chiffres romains. Il est nul pour un corps pur simple et égal à la charge pour un ion monoatomique. La somme vaut zéro dans une molécule et la charge dans un ion. Avec O à −II et H à +I : S vaut +VI dans $H_2SO_4$, C vaut +IV dans $CO_2$."
         }
       ]
     },
@@ -1119,6 +1343,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le réducteur est oxydé : son nombre d'oxydation augmente pendant qu'il fait réduire l'oxydant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variation du n.o et rôle",
+          "stepTheme": "Retenir : relier variation du n.o et rôle",
+          "stepBadge": "Retenir : relier variation du n.o et rôle",
+          "paragraphText": "Le n.o monte pour le réducteur, descend pour l'oxydant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_relier",
+            "type": "match",
+            "prompt": "Repérer oxydation et réduction grâce au nombre d'oxydation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Le n.o augmente",
+                "right": "Oxydation : c'est le réducteur"
+              },
+              {
+                "left": "Le n.o diminue",
+                "right": "Réduction : c'est l'oxydant"
+              },
+              {
+                "left": "Magnésium dans sa combustion",
+                "right": "De 0 à +II"
+              },
+              {
+                "left": "Oxygène dans cette combustion",
+                "right": "De 0 à −II"
+              }
+            ],
+            "explanation": "Une augmentation du nombre d'oxydation traduit une perte d'électrons : oxydation, l'espèce est le réducteur. Une diminution traduit un gain : réduction, l'espèce est l'oxydant. Dans la combustion du magnésium, Mg passe de 0 à +II et O de 0 à −II. L'oxydant n'est pas l'espèce oxydée."
+          }
         }
       ],
       "exercises": [
@@ -1199,6 +1455,30 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le réducteur est oxydé : son nombre d'oxydation augmente pendant qu'il fait réduire l'oxydant."
+        },
+        {
+          "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_relier",
+          "type": "match",
+          "prompt": "Repérer oxydation et réduction grâce au nombre d'oxydation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Le n.o augmente",
+              "right": "Oxydation : c'est le réducteur"
+            },
+            {
+              "left": "Le n.o diminue",
+              "right": "Réduction : c'est l'oxydant"
+            },
+            {
+              "left": "Magnésium dans sa combustion",
+              "right": "De 0 à +II"
+            },
+            {
+              "left": "Oxygène dans cette combustion",
+              "right": "De 0 à −II"
+            }
+          ],
+          "explanation": "Une augmentation du nombre d'oxydation traduit une perte d'électrons : oxydation, l'espèce est le réducteur. Une diminution traduit un gain : réduction, l'espèce est l'oxydant. Dans la combustion du magnésium, Mg passe de 0 à +II et O de 0 à −II. L'oxydant n'est pas l'espèce oxydée."
         }
       ]
     },
@@ -1355,6 +1635,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le bilan équilibré est $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier carbone, acide et haut fourneau",
+          "stepTheme": "Retenir : relier carbone, acide et haut fourneau",
+          "stepBadge": "Retenir : relier carbone, acide et haut fourneau",
+          "paragraphText": "Les variations de n.o fixent les coefficients.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_relier",
+            "type": "match",
+            "prompt": "Applications : carbone et acide sulfurique, haut fourneau (exemple : 18 g de carbone, M(C) = 12 g/mol) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Soufre de $H_2SO_4$ vers $SO_2$",
+                "right": "De +VI à +IV"
+              },
+              {
+                "left": "Fer dans le haut fourneau",
+                "right": "De +III à 0"
+              },
+              {
+                "left": "CO pour un $Fe_2O_3$",
+                "right": "3"
+              },
+              {
+                "left": "$CO_2$ formé par 18 g de carbone",
+                "right": "1,5 mol"
+              }
+            ],
+            "explanation": "$C + 2H_2SO_4 \\to 2SO_2 + CO_2 + 2H_2O$ : le soufre passe de +VI à +IV (2 unités), le carbone de 0 à +IV (4 unités), d'où deux acides pour un carbone. 18 g de carbone font 1,5 mol et donnent 1,5 mol de $CO_2$. Haut fourneau : $Fe_2O_3 + 3CO \\to 2Fe + 3CO_2$, le fer passe de +III à 0."
+          }
         }
       ],
       "exercises": [
@@ -1435,6 +1747,30 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le bilan équilibré est $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+        },
+        {
+          "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_relier",
+          "type": "match",
+          "prompt": "Applications : carbone et acide sulfurique, haut fourneau (exemple : 18 g de carbone, M(C) = 12 g/mol) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Soufre de $H_2SO_4$ vers $SO_2$",
+              "right": "De +VI à +IV"
+            },
+            {
+              "left": "Fer dans le haut fourneau",
+              "right": "De +III à 0"
+            },
+            {
+              "left": "CO pour un $Fe_2O_3$",
+              "right": "3"
+            },
+            {
+              "left": "$CO_2$ formé par 18 g de carbone",
+              "right": "1,5 mol"
+            }
+          ],
+          "explanation": "$C + 2H_2SO_4 \\to 2SO_2 + CO_2 + 2H_2O$ : le soufre passe de +VI à +IV (2 unités), le carbone de 0 à +IV (4 unités), d'où deux acides pour un carbone. 18 g de carbone font 1,5 mol et donnent 1,5 mol de $CO_2$. Haut fourneau : $Fe_2O_3 + 3CO \\to 2Fe + 3CO_2$, le fer passe de +III à 0."
         }
       ]
     }

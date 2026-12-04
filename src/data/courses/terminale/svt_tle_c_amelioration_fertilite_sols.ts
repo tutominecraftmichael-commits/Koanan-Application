@@ -157,6 +157,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est le diagnostic du professeur encadreur qui lance le projet d'amélioration de la production du jardin."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les engrais chimiques",
+          "stepTheme": "Retenir : relier les engrais chimiques",
+          "stepBadge": "Retenir : relier les engrais chimiques",
+          "paragraphText": "Les engrais chimiques apportent des éléments que la plante absorbe tout de suite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_relier",
+            "type": "match",
+            "prompt": "Les engrais chimiques ou minéraux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Macronutriments",
+                "right": "Azote, phosphore, potassium"
+              },
+              {
+                "left": "Éléments secondaires",
+                "right": "Calcium, soufre, magnésium"
+              },
+              {
+                "left": "Avantage des engrais chimiques",
+                "right": "Éléments directement assimilables"
+              },
+              {
+                "left": "Abus d'engrais chimiques",
+                "right": "Toxicité et pollution"
+              }
+            ],
+            "explanation": "Les engrais chimiques apportent surtout N, P et K (macronutriments), parfois du calcium, du soufre et du magnésium (éléments secondaires). Directement assimilables, ils agissent vite ; mais à fortes doses, ils deviennent toxiques et polluent : leur usage doit être raisonné."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le diagnostic du professeur encadreur qui lance le projet d'amélioration de la production du jardin."
+        },
+        {
+          "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_relier",
+          "type": "match",
+          "prompt": "Les engrais chimiques ou minéraux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Macronutriments",
+              "right": "Azote, phosphore, potassium"
+            },
+            {
+              "left": "Éléments secondaires",
+              "right": "Calcium, soufre, magnésium"
+            },
+            {
+              "left": "Avantage des engrais chimiques",
+              "right": "Éléments directement assimilables"
+            },
+            {
+              "left": "Abus d'engrais chimiques",
+              "right": "Toxicité et pollution"
+            }
+          ],
+          "explanation": "Les engrais chimiques apportent surtout N, P et K (macronutriments), parfois du calcium, du soufre et du magnésium (éléments secondaires). Directement assimilables, ils agissent vite ; mais à fortes doses, ils deviennent toxiques et polluent : leur usage doit être raisonné."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le premier rôle listé pour les engrais verts est la couverture rapide du sol et sa protection contre la battance des pluies et l'érosion."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier engrais organiques et engrais verts",
+          "stepTheme": "Retenir : relier engrais organiques et engrais verts",
+          "stepBadge": "Retenir : relier engrais organiques et engrais verts",
+          "paragraphText": "Les engrais organiques et les engrais verts agissent plus lentement mais durablement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_relier",
+            "type": "match",
+            "prompt": "Engrais organiques et engrais verts : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Engrais organique",
+                "right": "D'origine animale ou végétale"
+              },
+              {
+                "left": "Effet sur la microflore du sol",
+                "right": "Multiplication rapide"
+              },
+              {
+                "left": "Engrais vert",
+                "right": "Plante incorporée au sol"
+              },
+              {
+                "left": "Légumineuses et Rhizobium",
+                "right": "Enrichissent le sol en azote"
+              }
+            ],
+            "explanation": "Les engrais organiques, d'origine animale ou végétale, doivent être minéralisés avant d'être utilisés ; ils stimulent la microflore du sol. Un engrais vert est une plante incorporée au sol ; les légumineuses, associées aux bactéries Rhizobium, l'enrichissent en azote assimilable."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le premier rôle listé pour les engrais verts est la couverture rapide du sol et sa protection contre la battance des pluies et l'érosion."
+        },
+        {
+          "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_relier",
+          "type": "match",
+          "prompt": "Engrais organiques et engrais verts : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Engrais organique",
+              "right": "D'origine animale ou végétale"
+            },
+            {
+              "left": "Effet sur la microflore du sol",
+              "right": "Multiplication rapide"
+            },
+            {
+              "left": "Engrais vert",
+              "right": "Plante incorporée au sol"
+            },
+            {
+              "left": "Légumineuses et Rhizobium",
+              "right": "Enrichissent le sol en azote"
+            }
+          ],
+          "explanation": "Les engrais organiques, d'origine animale ou végétale, doivent être minéralisés avant d'être utilisés ; ils stimulent la microflore du sol. Un engrais vert est une plante incorporée au sol ; les légumineuses, associées aux bactéries Rhizobium, l'enrichissent en azote assimilable."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le schéma réactionnel de la leçon montre les ions hydroxydes se combinant aux H+ pour donner de l'eau, ce qui élève le pH."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'amendement calcaire",
+          "stepTheme": "Retenir : relier l'amendement calcaire",
+          "stepBadge": "Retenir : relier l'amendement calcaire",
+          "paragraphText": "L'amendement calcaire transforme un sol acide et compact.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_relier",
+            "type": "match",
+            "prompt": "L'amendement calcaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "pH du sol avant amendement",
+                "right": "4 à 5"
+              },
+              {
+                "left": "pH du sol après amendement",
+                "right": "6 à 7"
+              },
+              {
+                "left": "Structure après amendement",
+                "right": "Grumeleuse, perméable, aérée"
+              },
+              {
+                "left": "Ions Ca²⁺",
+                "right": "Floculent argile et humus"
+              }
+            ],
+            "explanation": "Avant l'amendement, le sol est compact, acide (pH 4 à 5) et peu actif. Les ions Ca²⁺ apportés floculent l'argile et l'humus en grumeaux et remplacent les ions H⁺ : le sol devient grumeleux, perméable, aéré, de pH 6 à 7, avec une activité biologique intense."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le schéma réactionnel de la leçon montre les ions hydroxydes se combinant aux H+ pour donner de l'eau, ce qui élève le pH."
+        },
+        {
+          "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_relier",
+          "type": "match",
+          "prompt": "L'amendement calcaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "pH du sol avant amendement",
+              "right": "4 à 5"
+            },
+            {
+              "left": "pH du sol après amendement",
+              "right": "6 à 7"
+            },
+            {
+              "left": "Structure après amendement",
+              "right": "Grumeleuse, perméable, aérée"
+            },
+            {
+              "left": "Ions Ca²⁺",
+              "right": "Floculent argile et humus"
+            }
+          ],
+          "explanation": "Avant l'amendement, le sol est compact, acide (pH 4 à 5) et peu actif. Les ions Ca²⁺ apportés floculent l'argile et l'humus en grumeaux et remplacent les ions H⁺ : le sol devient grumeleux, perméable, aéré, de pH 6 à 7, avec une activité biologique intense."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'humus apporte des sucres et des matières azotées qui nourrissent les micro-organismes et les vers de terre : il leur sert de support et d'aliment. Les ions calcium et la chaux vive relèvent de l'amendement calcaire, l'évacuation de l'eau relève du drainage."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'amendement humifère",
+          "stepTheme": "Retenir : relier l'amendement humifère",
+          "stepBadge": "Retenir : relier l'amendement humifère",
+          "paragraphText": "L'humus restaure la structure et la vie du sol.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_relier",
+            "type": "match",
+            "prompt": "L'amendement humifère : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amendement humifère",
+                "right": "Apport d'humus au sol"
+              },
+              {
+                "left": "Complexe argilo-humique",
+                "right": "Association de l'humus et de l'argile"
+              },
+              {
+                "left": "Humus, colloïde électronégatif",
+                "right": "Fixe puis libère les ions"
+              },
+              {
+                "left": "Sol avant l'apport d'humus",
+                "right": "Compact et instable"
+              }
+            ],
+            "explanation": "L'amendement humifère consiste à apporter de l'humus. Avant, le sol est compact et instable, son complexe argilo-humique dispersé. L'humus, associé à l'argile, reforme des agrégats stables ; colloïde électronégatif, il fixe les ions en excès puis les libère. Il nourrit aussi la vie du sol."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'humus apporte des sucres et des matières azotées qui nourrissent les micro-organismes et les vers de terre : il leur sert de support et d'aliment. Les ions calcium et la chaux vive relèvent de l'amendement calcaire, l'évacuation de l'eau relève du drainage."
+        },
+        {
+          "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_relier",
+          "type": "match",
+          "prompt": "L'amendement humifère : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amendement humifère",
+              "right": "Apport d'humus au sol"
+            },
+            {
+              "left": "Complexe argilo-humique",
+              "right": "Association de l'humus et de l'argile"
+            },
+            {
+              "left": "Humus, colloïde électronégatif",
+              "right": "Fixe puis libère les ions"
+            },
+            {
+              "left": "Sol avant l'apport d'humus",
+              "right": "Compact et instable"
+            }
+          ],
+          "explanation": "L'amendement humifère consiste à apporter de l'humus. Avant, le sol est compact et instable, son complexe argilo-humique dispersé. L'humus, associé à l'argile, reforme des agrégats stables ; colloïde électronégatif, il fixe les ions en excès puis les libère. Il nourrit aussi la vie du sol."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La conclusion de la partie III regroupe drainage, irrigation et labour comme techniques de régulation de l'humidité et de l'aération."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les techniques pour l'eau et l'air",
+          "stepTheme": "Retenir : relier les techniques pour l'eau et l'air",
+          "stepBadge": "Retenir : relier les techniques pour l'eau et l'air",
+          "paragraphText": "Chaque problème d'eau ou de tassement a sa technique.\nAvant de continuer, vérifie que tu sais relier chaque problème à sa solution, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_relier",
+            "type": "match",
+            "prompt": "Drainage, irrigation et labour : relie chaque problème du sol à sa solution.",
+            "pairs": [
+              {
+                "left": "Sol trop humide ou inondé",
+                "right": "Drainage"
+              },
+              {
+                "left": "Pluies insuffisantes",
+                "right": "Irrigation"
+              },
+              {
+                "left": "Sol tassé",
+                "right": "Labour"
+              },
+              {
+                "left": "Effet du labour",
+                "right": "Améliore porosité et perméabilité"
+              }
+            ],
+            "explanation": "Le drainage évacue l'excès d'eau d'un sol trop humide ; l'irrigation apporte de l'eau quand les pluies ne suffisent pas. Le labour retourne et ameublit un sol tassé : il améliore sa porosité et sa perméabilité."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La conclusion de la partie III regroupe drainage, irrigation et labour comme techniques de régulation de l'humidité et de l'aération."
+        },
+        {
+          "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_relier",
+          "type": "match",
+          "prompt": "Drainage, irrigation et labour : relie chaque problème du sol à sa solution.",
+          "pairs": [
+            {
+              "left": "Sol trop humide ou inondé",
+              "right": "Drainage"
+            },
+            {
+              "left": "Pluies insuffisantes",
+              "right": "Irrigation"
+            },
+            {
+              "left": "Sol tassé",
+              "right": "Labour"
+            },
+            {
+              "left": "Effet du labour",
+              "right": "Améliore porosité et perméabilité"
+            }
+          ],
+          "explanation": "Le drainage évacue l'excès d'eau d'un sol trop humide ; l'irrigation apporte de l'eau quand les pluies ne suffisent pas. Le labour retourne et ameublit un sol tassé : il améliore sa porosité et sa perméabilité."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La conclusion générale énumère les trois familles de techniques validées dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier jachère et assolement",
+          "stepTheme": "Retenir : relier jachère et assolement",
+          "stepBadge": "Retenir : relier jachère et assolement",
+          "paragraphText": "Les techniques culturales préservent la fertilité du sol dans le temps.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_relier",
+            "type": "match",
+            "prompt": "Jachère et assolement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Jachère",
+                "right": "Mise au repos du sol"
+              },
+              {
+                "left": "Assolement",
+                "right": "Alternance des cultures sur un sol"
+              },
+              {
+                "left": "Intérêt de l'assolement",
+                "right": "Éviter d'épuiser un même élément"
+              },
+              {
+                "left": "Pendant la jachère",
+                "right": "Le sol n'est pas cultivé"
+              }
+            ],
+            "explanation": "La jachère est la mise au repos du sol, qui n'est pas cultivé : il se reconstitue naturellement. L'assolement fait alterner sur un même sol des cultures aux besoins minéraux différents, ce qui évite d'épuiser un même élément."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La conclusion générale énumère les trois familles de techniques validées dans la leçon."
+        },
+        {
+          "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_relier",
+          "type": "match",
+          "prompt": "Jachère et assolement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Jachère",
+              "right": "Mise au repos du sol"
+            },
+            {
+              "left": "Assolement",
+              "right": "Alternance des cultures sur un sol"
+            },
+            {
+              "left": "Intérêt de l'assolement",
+              "right": "Éviter d'épuiser un même élément"
+            },
+            {
+              "left": "Pendant la jachère",
+              "right": "Le sol n'est pas cultivé"
+            }
+          ],
+          "explanation": "La jachère est la mise au repos du sol, qui n'est pas cultivé : il se reconstitue naturellement. L'assolement fait alterner sur un même sol des cultures aux besoins minéraux différents, ce qui évite d'épuiser un même élément."
         }
       ]
     }

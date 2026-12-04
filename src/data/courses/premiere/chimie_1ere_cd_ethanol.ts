@@ -170,6 +170,38 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le vin de palme est un jus sucré : son glucose est transformé en éthanol par fermentation, sous l'action des enzymes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'obtention de l'éthanol",
+          "stepTheme": "Retenir : relier l'obtention de l'éthanol",
+          "stepBadge": "Retenir : relier l'obtention de l'éthanol",
+          "paragraphText": "Deux procédés : l'un naturel, l'autre industriel.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l06_ethanol_p01_relier",
+            "type": "match",
+            "prompt": "Obtention de l'éthanol : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fermentation du glucose",
+                "right": "Éthanol et dioxyde de carbone"
+              },
+              {
+                "left": "Hydratation de l'éthylène",
+                "right": "Éthylène + eau donne éthanol"
+              },
+              {
+                "left": "Catalyseur de l'hydratation",
+                "right": "L'acide sulfurique"
+              },
+              {
+                "left": "Agents de la fermentation",
+                "right": "Les enzymes"
+              }
+            ],
+            "explanation": "Fermentation : sous l'action des enzymes, $\\mathrm{C_6H_{12}O_6 \\to 2\\,C_2H_5OH + 2\\,CO_2}$ ; c'est ainsi qu'on fabrique les boissons alcoolisées. Hydratation : $\\mathrm{CH_2=CH_2 + H_2O \\to CH_3-CH_2-OH}$, catalysée par l'acide sulfurique. Seule la fermentation produit du dioxyde de carbone."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le vin de palme est un jus sucré : son glucose est transformé en éthanol par fermentation, sous l'action des enzymes."
+        },
+        {
+          "id": "premiere_c_chimie_l06_ethanol_p01_relier",
+          "type": "match",
+          "prompt": "Obtention de l'éthanol : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fermentation du glucose",
+              "right": "Éthanol et dioxyde de carbone"
+            },
+            {
+              "left": "Hydratation de l'éthylène",
+              "right": "Éthylène + eau donne éthanol"
+            },
+            {
+              "left": "Catalyseur de l'hydratation",
+              "right": "L'acide sulfurique"
+            },
+            {
+              "left": "Agents de la fermentation",
+              "right": "Les enzymes"
+            }
+          ],
+          "explanation": "Fermentation : sous l'action des enzymes, $\\mathrm{C_6H_{12}O_6 \\to 2\\,C_2H_5OH + 2\\,CO_2}$ ; c'est ainsi qu'on fabrique les boissons alcoolisées. Hydratation : $\\mathrm{CH_2=CH_2 + H_2O \\to CH_3-CH_2-OH}$, catalysée par l'acide sulfurique. Seule la fermentation produit du dioxyde de carbone."
         }
       ]
     },
@@ -404,6 +460,38 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Il faut 3 mol de dioxygène par mole d'éthanol : $V = 3 \\times \\frac{4{,}5}{46} \\times 22{,}4$, soit $6{,}57$ L."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la combustion de l'éthanol",
+          "stepTheme": "Retenir : relier la combustion de l'éthanol",
+          "stepBadge": "Retenir : relier la combustion de l'éthanol",
+          "paragraphText": "La combustion complète détruit la chaîne carbonée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l06_ethanol_p02_relier",
+            "type": "match",
+            "prompt": "Combustion de l'éthanol (exemple : 4,5 g d'éthanol, M = 46 g/mol) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dioxygène pour 1 mol d'éthanol",
+                "right": "3 mol"
+              },
+              {
+                "left": "Produits de la combustion complète",
+                "right": "$\\mathrm{CO_2}$ et $\\mathrm{H_2O}$"
+              },
+              {
+                "left": "Quantité d'éthanol brûlée",
+                "right": "Environ 0,098 mol"
+              },
+              {
+                "left": "Dioxygène consommé dans l'exemple",
+                "right": "Environ 0,29 mol"
+              }
+            ],
+            "explanation": "$\\mathrm{C_2H_6O + 3\\,O_2 \\to 2\\,CO_2 + 3\\,H_2O}$ : 1 mol d'éthanol consomme 3 mol de dioxygène. La combustion complète détruit la chaîne carbonée et ne produit pas de monoxyde de carbone. 4,5 g : $\\frac{4{,}5}{46} \\approx 0{,}098$ mol, donc $3 \\times 0{,}098 \\approx 0{,}29$ mol de dioxygène."
+          }
         }
       ],
       "exercises": [
@@ -484,6 +572,30 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Il faut 3 mol de dioxygène par mole d'éthanol : $V = 3 \\times \\frac{4{,}5}{46} \\times 22{,}4$, soit $6{,}57$ L."
+        },
+        {
+          "id": "premiere_c_chimie_l06_ethanol_p02_relier",
+          "type": "match",
+          "prompt": "Combustion de l'éthanol (exemple : 4,5 g d'éthanol, M = 46 g/mol) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dioxygène pour 1 mol d'éthanol",
+              "right": "3 mol"
+            },
+            {
+              "left": "Produits de la combustion complète",
+              "right": "$\\mathrm{CO_2}$ et $\\mathrm{H_2O}$"
+            },
+            {
+              "left": "Quantité d'éthanol brûlée",
+              "right": "Environ 0,098 mol"
+            },
+            {
+              "left": "Dioxygène consommé dans l'exemple",
+              "right": "Environ 0,29 mol"
+            }
+          ],
+          "explanation": "$\\mathrm{C_2H_6O + 3\\,O_2 \\to 2\\,CO_2 + 3\\,H_2O}$ : 1 mol d'éthanol consomme 3 mol de dioxygène. La combustion complète détruit la chaîne carbonée et ne produit pas de monoxyde de carbone. 4,5 g : $\\frac{4{,}5}{46} \\approx 0{,}098$ mol, donc $3 \\times 0{,}098 \\approx 0{,}29$ mol de dioxygène."
         }
       ]
     },
@@ -642,6 +754,38 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L'éthanol et l'acide éthanoïque ont tous deux 2 atomes de carbone : la chaîne est conservée, c'est donc une oxydation ménagée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'oxydation ménagée",
+          "stepTheme": "Retenir : relier l'oxydation ménagée",
+          "stepBadge": "Retenir : relier l'oxydation ménagée",
+          "paragraphText": "L'oxydation ménagée garde la chaîne carbonée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l06_ethanol_p03_relier",
+            "type": "match",
+            "prompt": "Oxydation ménagée de l'éthanol : la lampe sans flamme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Premier produit de l'oxydation",
+                "right": "L'éthanal"
+              },
+              {
+                "left": "Second produit de l'oxydation",
+                "right": "L'acide éthanoïque"
+              },
+              {
+                "left": "Réactif de Schiff rose",
+                "right": "Révèle l'éthanal"
+              },
+              {
+                "left": "Fil de cuivre incandescent",
+                "right": "Réaction très exothermique"
+              }
+            ],
+            "explanation": "L'oxydation ménagée conserve la chaîne carbonée. Sur le cuivre, l'éthanol donne d'abord l'éthanal, révélé par le réactif de Schiff qui rosit, puis l'acide éthanoïque, qui rougit le papier pH. Le fil de cuivre reste incandescent sans être chauffé : la réaction est très exothermique."
+          }
         }
       ],
       "exercises": [
@@ -722,6 +866,30 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L'éthanol et l'acide éthanoïque ont tous deux 2 atomes de carbone : la chaîne est conservée, c'est donc une oxydation ménagée."
+        },
+        {
+          "id": "premiere_c_chimie_l06_ethanol_p03_relier",
+          "type": "match",
+          "prompt": "Oxydation ménagée de l'éthanol : la lampe sans flamme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Premier produit de l'oxydation",
+              "right": "L'éthanal"
+            },
+            {
+              "left": "Second produit de l'oxydation",
+              "right": "L'acide éthanoïque"
+            },
+            {
+              "left": "Réactif de Schiff rose",
+              "right": "Révèle l'éthanal"
+            },
+            {
+              "left": "Fil de cuivre incandescent",
+              "right": "Réaction très exothermique"
+            }
+          ],
+          "explanation": "L'oxydation ménagée conserve la chaîne carbonée. Sur le cuivre, l'éthanol donne d'abord l'éthanal, révélé par le réactif de Schiff qui rosit, puis l'acide éthanoïque, qui rougit le papier pH. Le fil de cuivre reste incandescent sans être chauffé : la réaction est très exothermique."
         }
       ]
     },
@@ -885,6 +1053,38 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le groupe hydroxyle –OH doit apparaître : $\\mathrm{CH_3-CH_2-OH}$ est l'éthanol. Les autres propositions sont un aldéhyde, un acide et un alcène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier masse molaire et formule",
+          "stepTheme": "Retenir : relier masse molaire et formule",
+          "stepBadge": "Retenir : relier masse molaire et formule",
+          "paragraphText": "La masse molaire donne n, puis la formule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l06_ethanol_p04_relier",
+            "type": "match",
+            "prompt": "Identifier un composé à partir de sa masse molaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Masse molaire d'un alcool",
+                "right": "$M = 14n + 18$"
+              },
+              {
+                "left": "Masse molaire d'un acide carboxylique",
+                "right": "$M = 14n + 32$"
+              },
+              {
+                "left": "Alcool de masse molaire 46 g/mol",
+                "right": "L'éthanol"
+              },
+              {
+                "left": "Formule brute d'un aldéhyde",
+                "right": "$\\mathrm{C_nH_{2n}O}$"
+              }
+            ],
+            "explanation": "Un alcool $\\mathrm{C_nH_{2n+2}O}$ a pour masse molaire $12n + (2n + 2) + 16 = 14n + 18$. Pour M = 46 : n = 2, $\\mathrm{C_2H_6O}$, l'éthanol. Un acide $\\mathrm{C_nH_{2n}O_2}$ : $M = 14n + 32$. Attention : un aldéhyde $\\mathrm{C_nH_{2n}O}$ a deux hydrogènes de moins qu'un alcool."
+          }
         }
       ],
       "exercises": [
@@ -965,6 +1165,30 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le groupe hydroxyle –OH doit apparaître : $\\mathrm{CH_3-CH_2-OH}$ est l'éthanol. Les autres propositions sont un aldéhyde, un acide et un alcène."
+        },
+        {
+          "id": "premiere_c_chimie_l06_ethanol_p04_relier",
+          "type": "match",
+          "prompt": "Identifier un composé à partir de sa masse molaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Masse molaire d'un alcool",
+              "right": "$M = 14n + 18$"
+            },
+            {
+              "left": "Masse molaire d'un acide carboxylique",
+              "right": "$M = 14n + 32$"
+            },
+            {
+              "left": "Alcool de masse molaire 46 g/mol",
+              "right": "L'éthanol"
+            },
+            {
+              "left": "Formule brute d'un aldéhyde",
+              "right": "$\\mathrm{C_nH_{2n}O}$"
+            }
+          ],
+          "explanation": "Un alcool $\\mathrm{C_nH_{2n+2}O}$ a pour masse molaire $12n + (2n + 2) + 16 = 14n + 18$. Pour M = 46 : n = 2, $\\mathrm{C_2H_6O}$, l'éthanol. Un acide $\\mathrm{C_nH_{2n}O_2}$ : $M = 14n + 32$. Attention : un aldéhyde $\\mathrm{C_nH_{2n}O}$ a deux hydrogènes de moins qu'un alcool."
         }
       ]
     },
@@ -1112,6 +1336,38 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les concentrations d'éthanol dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dangers de l'alcool",
+          "stepTheme": "Retenir : relier les dangers de l'alcool",
+          "stepBadge": "Retenir : relier les dangers de l'alcool",
+          "paragraphText": "À forte dose, l'éthanol est dangereux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l06_ethanol_p05_relier",
+            "type": "match",
+            "prompt": "Dangers liés à la consommation d'alcool : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Alcootest",
+                "right": "Déceler l'excès d'éthanol chez un conducteur"
+              },
+              {
+                "left": "Organe qui élimine 95 % de l'alcool",
+                "right": "Le foie"
+              },
+              {
+                "left": "Maladie du foie liée à l'alcool",
+                "right": "La cirrhose"
+              },
+              {
+                "left": "Lieu d'absorption de l'éthanol",
+                "right": "Duodénum et jéjunum"
+              }
+            ],
+            "explanation": "L'éthanol est un produit psychoactif, dangereux à forte dose : troubles de la mémoire, diabète, cirrhose du foie. Il est absorbé à 70-80 % au niveau du duodénum et du jéjunum, puis éliminé à 95 % par le foie. L'alcootest décèle l'excès d'alcool chez les conducteurs."
+          }
         }
       ],
       "exercises": [
@@ -1192,6 +1448,30 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les concentrations d'éthanol dans le liquide amniotique et chez le fœtus sont proches des concentrations plasmatiques de la mère."
+        },
+        {
+          "id": "premiere_c_chimie_l06_ethanol_p05_relier",
+          "type": "match",
+          "prompt": "Dangers liés à la consommation d'alcool : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Alcootest",
+              "right": "Déceler l'excès d'éthanol chez un conducteur"
+            },
+            {
+              "left": "Organe qui élimine 95 % de l'alcool",
+              "right": "Le foie"
+            },
+            {
+              "left": "Maladie du foie liée à l'alcool",
+              "right": "La cirrhose"
+            },
+            {
+              "left": "Lieu d'absorption de l'éthanol",
+              "right": "Duodénum et jéjunum"
+            }
+          ],
+          "explanation": "L'éthanol est un produit psychoactif, dangereux à forte dose : troubles de la mémoire, diabète, cirrhose du foie. Il est absorbé à 70-80 % au niveau du duodénum et du jéjunum, puis éliminé à 95 % par le foie. L'alcootest décèle l'excès d'alcool chez les conducteurs."
         }
       ]
     }

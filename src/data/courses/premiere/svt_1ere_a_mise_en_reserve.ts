@@ -158,6 +158,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Même sans repas, l'organisme puise dans ses réserves (glycogène, graisses) l'énergie de l'effort."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lieux de stockage",
+          "stepTheme": "Retenir : relier les lieux de stockage",
+          "stepBadge": "Retenir : relier les lieux de stockage",
+          "paragraphText": "Chaque organe de réserve a sa propre forme de stockage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_relier",
+            "type": "match",
+            "prompt": "Les lieux et les formes de stockage des nutriments : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Foie",
+                "right": "Premier organe de stockage, en glycogène"
+              },
+              {
+                "left": "Muscles",
+                "right": "Glycogène directement mobilisable"
+              },
+              {
+                "left": "Tissus adipeux",
+                "right": "Triglycérides, c'est-à-dire graisses"
+              },
+              {
+                "left": "Nutriments absorbés dans l'intestin",
+                "right": "Transportés par le sang"
+              }
+            ],
+            "explanation": "Digérés, les aliments deviennent des nutriments, absorbés dans l'intestin puis transportés par le sang. Le foie et les muscles les stockent en glycogène ; les tissus adipeux en triglycérides, c'est-à-dire en graisses. Ces réserves expliquent qu'une élève privée de déjeuner reste performante en sport."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Même sans repas, l'organisme puise dans ses réserves (glycogène, graisses) l'énergie de l'effort."
+        },
+        {
+          "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_relier",
+          "type": "match",
+          "prompt": "Les lieux et les formes de stockage des nutriments : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Foie",
+              "right": "Premier organe de stockage, en glycogène"
+            },
+            {
+              "left": "Muscles",
+              "right": "Glycogène directement mobilisable"
+            },
+            {
+              "left": "Tissus adipeux",
+              "right": "Triglycérides, c'est-à-dire graisses"
+            },
+            {
+              "left": "Nutriments absorbés dans l'intestin",
+              "right": "Transportés par le sang"
+            }
+          ],
+          "explanation": "Digérés, les aliments deviennent des nutriments, absorbés dans l'intestin puis transportés par le sang. Le foie et les muscles les stockent en glycogène ; les tissus adipeux en triglycérides, c'est-à-dire en graisses. Ces réserves expliquent qu'une élève privée de déjeuner reste performante en sport."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Synthèse de l'analyse de la partie I."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'origine des nutriments stockés",
+          "stepTheme": "Retenir : relier l'origine des nutriments stockés",
+          "stepBadge": "Retenir : relier l'origine des nutriments stockés",
+          "paragraphText": "Chaque nutriment vient de la digestion d'une famille d'aliments.\nAvant de continuer, vérifie que tu sais relier chaque aliment à son nutriment, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_relier",
+            "type": "match",
+            "prompt": "Quel nutriment vient de quel aliment, et où va-t-il ? Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Glucides",
+                "right": "Donnent le glucose"
+              },
+              {
+                "left": "Protides",
+                "right": "Donnent les acides aminés"
+              },
+              {
+                "left": "Lipides",
+                "right": "Donnent les acides gras et le glycérol"
+              },
+              {
+                "left": "Glucose en excès dans les tissus adipeux",
+                "right": "Stocké en triglycérides"
+              }
+            ],
+            "explanation": "Les glucides donnent le glucose, les protides les acides aminés, les lipides les acides gras et le glycérol. Le foie et les muscles stockent glucose et acides aminés en glycogène ; les tissus adipeux stockent acides gras et glycérol, et aussi une partie du glucose, en triglycérides. La forme dépend de l'organe."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Synthèse de l'analyse de la partie I."
+        },
+        {
+          "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_relier",
+          "type": "match",
+          "prompt": "Quel nutriment vient de quel aliment, et où va-t-il ? Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Glucides",
+              "right": "Donnent le glucose"
+            },
+            {
+              "left": "Protides",
+              "right": "Donnent les acides aminés"
+            },
+            {
+              "left": "Lipides",
+              "right": "Donnent les acides gras et le glycérol"
+            },
+            {
+              "left": "Glucose en excès dans les tissus adipeux",
+              "right": "Stocké en triglycérides"
+            }
+          ],
+          "explanation": "Les glucides donnent le glucose, les protides les acides aminés, les lipides les acides gras et le glycérol. Le foie et les muscles stockent glucose et acides aminés en glycogène ; les tissus adipeux stockent acides gras et glycérol, et aussi une partie du glucose, en triglycérides. La forme dépend de l'organe."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Interprétation des expériences de la partie II."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les expériences sur le pancréas",
+          "stepTheme": "Retenir : relier les expériences sur le pancréas",
+          "stepBadge": "Retenir : relier les expériences sur le pancréas",
+          "paragraphText": "Une greffe qui marche n'importe où prouve une action par le sang.\nAvant de continuer, vérifie que tu sais relier chaque expérience à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_relier",
+            "type": "match",
+            "prompt": "Le rôle du pancréas chez le chien : relie chaque expérience ou notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pancréatectomie",
+                "right": "La glycémie augmente"
+              },
+              {
+                "left": "Greffe de pancréas sous la peau",
+                "right": "La glycémie redevient normale"
+              },
+              {
+                "left": "Voie d'action du pancréas",
+                "right": "Par le sang (et non par un canal)"
+              },
+              {
+                "left": "Hormone",
+                "right": "Substance véhiculée par le sang"
+              }
+            ],
+            "explanation": "Sans pancréas, la glycémie monte. Une greffe de pancréas n'importe où sous la peau, ou de simples extraits pancréatiques, la ramènent à la normale. Le pancréas agit donc par des substances déversées dans le sang, des hormones, et non par un canal."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Interprétation des expériences de la partie II."
+        },
+        {
+          "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_relier",
+          "type": "match",
+          "prompt": "Le rôle du pancréas chez le chien : relie chaque expérience ou notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pancréatectomie",
+              "right": "La glycémie augmente"
+            },
+            {
+              "left": "Greffe de pancréas sous la peau",
+              "right": "La glycémie redevient normale"
+            },
+            {
+              "left": "Voie d'action du pancréas",
+              "right": "Par le sang (et non par un canal)"
+            },
+            {
+              "left": "Hormone",
+              "right": "Substance véhiculée par le sang"
+            }
+          ],
+          "explanation": "Sans pancréas, la glycémie monte. Une greffe de pancréas n'importe où sous la peau, ou de simples extraits pancréatiques, la ramènent à la normale. Le pancréas agit donc par des substances déversées dans le sang, des hormones, et non par un canal."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une substance du pancréas qui fait baisser la glycémie est l'insuline, hormone hypoglycémiante."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier insuline et glucagon",
+          "stepTheme": "Retenir : relier insuline et glucagon",
+          "stepBadge": "Retenir : relier insuline et glucagon",
+          "paragraphText": "Une hormone fait baisser la glycémie, l'autre la fait monter.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_relier",
+            "type": "match",
+            "prompt": "La régulation de la glycémie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Glycémie normale",
+                "right": "1 gramme par litre"
+              },
+              {
+                "left": "Cellules alpha",
+                "right": "Glucagon, hyperglycémiant"
+              },
+              {
+                "left": "Cellules bêta",
+                "right": "Insuline, hypoglycémiante"
+              },
+              {
+                "left": "Diabète",
+                "right": "Glycémie trop forte, faute d'insuline"
+              }
+            ],
+            "explanation": "La glycémie normale est de 1 g/L. En hypoglycémie, les cellules alpha des îlots de Langerhans sécrètent le glucagon, qui fait libérer du glucose. En hyperglycémie, les cellules bêta sécrètent l'insuline, qui fait stocker le glucose. Sans insuline, le glucose n'est pas stocké : c'est le diabète."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une substance du pancréas qui fait baisser la glycémie est l'insuline, hormone hypoglycémiante."
+        },
+        {
+          "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_relier",
+          "type": "match",
+          "prompt": "La régulation de la glycémie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Glycémie normale",
+              "right": "1 gramme par litre"
+            },
+            {
+              "left": "Cellules alpha",
+              "right": "Glucagon, hyperglycémiant"
+            },
+            {
+              "left": "Cellules bêta",
+              "right": "Insuline, hypoglycémiante"
+            },
+            {
+              "left": "Diabète",
+              "right": "Glycémie trop forte, faute d'insuline"
+            }
+          ],
+          "explanation": "La glycémie normale est de 1 g/L. En hypoglycémie, les cellules alpha des îlots de Langerhans sécrètent le glucagon, qui fait libérer du glucose. En hyperglycémie, les cellules bêta sécrètent l'insuline, qui fait stocker le glucose. Sans insuline, le glucose n'est pas stocké : c'est le diabète."
         }
       ]
     }

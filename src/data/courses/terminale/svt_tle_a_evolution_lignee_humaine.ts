@@ -160,6 +160,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On compare les formes dans l'ordre de l'évolution, des australopithèques jusqu'aux Homo sapiens."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'évolution du crâne",
+          "stepTheme": "Retenir : relier l'évolution du crâne",
+          "stepBadge": "Retenir : relier l'évolution du crâne",
+          "paragraphText": "Le crâne et le cerveau se sont transformés au cours de l'évolution humaine.\nAvant de continuer, vérifie que tu sais relier chaque élément à son évolution, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_relier",
+            "type": "match",
+            "prompt": "Des australopithèques aux Homo sapiens, crâne et cerveau : relie chaque élément à son évolution.",
+            "pairs": [
+              {
+                "left": "Volume de la boîte crânienne",
+                "right": "Augmente"
+              },
+              {
+                "left": "Vascularisation du cerveau",
+                "right": "S'accentue"
+              },
+              {
+                "left": "Circonvolutions",
+                "right": "Augmentent"
+              },
+              {
+                "left": "Rythme des transformations",
+                "right": "Progressif"
+              }
+            ],
+            "explanation": "Des australopithèques aux Homo sapiens, les transformations sont progressives : la boîte crânienne et le cerveau grandissent, la vascularisation s'accentue, les circonvolutions augmentent et la morphologie du crâne se modifie."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +272,30 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On compare les formes dans l'ordre de l'évolution, des australopithèques jusqu'aux Homo sapiens."
+        },
+        {
+          "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_relier",
+          "type": "match",
+          "prompt": "Des australopithèques aux Homo sapiens, crâne et cerveau : relie chaque élément à son évolution.",
+          "pairs": [
+            {
+              "left": "Volume de la boîte crânienne",
+              "right": "Augmente"
+            },
+            {
+              "left": "Vascularisation du cerveau",
+              "right": "S'accentue"
+            },
+            {
+              "left": "Circonvolutions",
+              "right": "Augmentent"
+            },
+            {
+              "left": "Rythme des transformations",
+              "right": "Progressif"
+            }
+          ],
+          "explanation": "Des australopithèques aux Homo sapiens, les transformations sont progressives : la boîte crânienne et le cerveau grandissent, la vascularisation s'accentue, les circonvolutions augmentent et la morphologie du crâne se modifie."
         }
       ]
     },
@@ -386,6 +442,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la démarche d'analyse suivie dans la leçon pour ce tableau."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier colonne et bassin",
+          "stepTheme": "Retenir : relier colonne et bassin",
+          "stepBadge": "Retenir : relier colonne et bassin",
+          "paragraphText": "La colonne vertébrale et le bassin distinguent l'Homme du chimpanzé.\nAvant de continuer, vérifie que tu sais relier chaque caractère à l'espèce, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_relier",
+            "type": "match",
+            "prompt": "Stature du chimpanzé et de l'Homme : relie chaque caractère à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Colonne du chimpanzé",
+                "right": "Une seule courbure"
+              },
+              {
+                "left": "Colonne de l'Homme",
+                "right": "Quatre courbures"
+              },
+              {
+                "left": "Bassin du chimpanzé",
+                "right": "Étroit et allongé"
+              },
+              {
+                "left": "Bassin de l'Homme",
+                "right": "Large et court"
+              }
+            ],
+            "explanation": "La colonne vertébrale du chimpanzé n'a qu'une courbure, celle de l'Homme en a quatre. Le bassin du chimpanzé est étroit et allongé, celui de l'Homme large et court."
+          }
         }
       ],
       "exercises": [
@@ -466,6 +554,30 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la démarche d'analyse suivie dans la leçon pour ce tableau."
+        },
+        {
+          "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_relier",
+          "type": "match",
+          "prompt": "Stature du chimpanzé et de l'Homme : relie chaque caractère à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Colonne du chimpanzé",
+              "right": "Une seule courbure"
+            },
+            {
+              "left": "Colonne de l'Homme",
+              "right": "Quatre courbures"
+            },
+            {
+              "left": "Bassin du chimpanzé",
+              "right": "Étroit et allongé"
+            },
+            {
+              "left": "Bassin de l'Homme",
+              "right": "Large et court"
+            }
+          ],
+          "explanation": "La colonne vertébrale du chimpanzé n'a qu'une courbure, celle de l'Homme en a quatre. Le bassin du chimpanzé est étroit et allongé, celui de l'Homme large et court."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ligne membre inférieur du tableau comparatif, côté Homme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les membres",
+          "stepTheme": "Retenir : relier les membres",
+          "stepBadge": "Retenir : relier les membres",
+          "paragraphText": "Les membres de l'Homme et du chimpanzé diffèrent nettement.\nAvant de continuer, vérifie que tu sais relier chaque caractère à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_relier",
+            "type": "match",
+            "prompt": "Membres du chimpanzé et de l'Homme : relie chaque caractère à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Main de l'Homme",
+                "right": "Paume mince, doigts longs"
+              },
+              {
+                "left": "Main du chimpanzé",
+                "right": "Paume large, doigts courts"
+              },
+              {
+                "left": "Orteils de l'Homme",
+                "right": "Tous parallèles"
+              },
+              {
+                "left": "Voûte plantaire de l'Homme",
+                "right": "Plus développée"
+              }
+            ],
+            "explanation": "L'Homme a un bras long, une paume mince et des doigts longs ; le chimpanzé un bras court, une paume large et des doigts courts. Au pied, les orteils de l'Homme sont parallèles et sa voûte plantaire plus développée ; le chimpanzé a un pouce du pied opposable."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ligne membre inférieur du tableau comparatif, côté Homme."
+        },
+        {
+          "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_relier",
+          "type": "match",
+          "prompt": "Membres du chimpanzé et de l'Homme : relie chaque caractère à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Main de l'Homme",
+              "right": "Paume mince, doigts longs"
+            },
+            {
+              "left": "Main du chimpanzé",
+              "right": "Paume large, doigts courts"
+            },
+            {
+              "left": "Orteils de l'Homme",
+              "right": "Tous parallèles"
+            },
+            {
+              "left": "Voûte plantaire de l'Homme",
+              "right": "Plus développée"
+            }
+          ],
+          "explanation": "L'Homme a un bras long, une paume mince et des doigts longs ; le chimpanzé un bras court, une paume large et des doigts courts. Au pied, les orteils de l'Homme sont parallèles et sa voûte plantaire plus développée ; le chimpanzé a un pouce du pied opposable."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "En position 4, la thréonine (THR) de l'Homme est remplacée chez le porc par la sérine (SER)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les différences moléculaires",
+          "stepTheme": "Retenir : relier les différences moléculaires",
+          "stepBadge": "Retenir : relier les différences moléculaires",
+          "paragraphText": "Comparer une protéine permet de mesurer la parenté entre espèces.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_relier",
+            "type": "match",
+            "prompt": "19 premiers acides aminés de la chaîne bêta de l'hémoglobine comparés à ceux de l'Homme : relie chaque espèce à son nombre de différences.",
+            "pairs": [
+              {
+                "left": "Gorille",
+                "right": "0 différence"
+              },
+              {
+                "left": "Porc",
+                "right": "2 différences"
+              },
+              {
+                "left": "Cheval",
+                "right": "4 différences"
+              },
+              {
+                "left": "Beaucoup de différences",
+                "right": "Séparation plus ancienne"
+              }
+            ],
+            "explanation": "Sur les 19 premiers acides aminés de la chaîne bêta, le gorille a 0 différence avec l'Homme, le porc 2 et le cheval 4. Plus les différences sont nombreuses, plus la séparation des espèces est ancienne."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "En position 4, la thréonine (THR) de l'Homme est remplacée chez le porc par la sérine (SER)."
+        },
+        {
+          "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_relier",
+          "type": "match",
+          "prompt": "19 premiers acides aminés de la chaîne bêta de l'hémoglobine comparés à ceux de l'Homme : relie chaque espèce à son nombre de différences.",
+          "pairs": [
+            {
+              "left": "Gorille",
+              "right": "0 différence"
+            },
+            {
+              "left": "Porc",
+              "right": "2 différences"
+            },
+            {
+              "left": "Cheval",
+              "right": "4 différences"
+            },
+            {
+              "left": "Beaucoup de différences",
+              "right": "Séparation plus ancienne"
+            }
+          ],
+          "explanation": "Sur les 19 premiers acides aminés de la chaîne bêta, le gorille a 0 différence avec l'Homme, le porc 2 et le cheval 4. Plus les différences sont nombreuses, plus la séparation des espèces est ancienne."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la formulation de l'interprétation pour la théorie de Darwin."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Lamarck et Darwin",
+          "stepTheme": "Retenir : relier Lamarck et Darwin",
+          "stepBadge": "Retenir : relier Lamarck et Darwin",
+          "paragraphText": "Deux grandes théories ont d'abord expliqué l'évolution.\nAvant de continuer, vérifie que tu sais relier chaque idée à son auteur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_relier",
+            "type": "match",
+            "prompt": "Théories de Lamarck et de Darwin : relie chaque idée à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lamarck",
+                "right": "Le besoin crée l'organe"
+              },
+              {
+                "left": "Darwin",
+                "right": "La sélection naturelle"
+              },
+              {
+                "left": "Modifications acquises",
+                "right": "Conservées par la descendance"
+              },
+              {
+                "left": "Individus trop nombreux",
+                "right": "Seuls les plus aptes survivent"
+              }
+            ],
+            "explanation": "Pour Lamarck, le besoin crée l'organe et les modifications acquises se transmettent à la descendance. Pour Darwin, parmi des individus trop nombreux, la sélection naturelle favorise ceux qui ont des variations avantageuses : les plus faibles meurent, les plus forts survivent."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la formulation de l'interprétation pour la théorie de Darwin."
+        },
+        {
+          "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_relier",
+          "type": "match",
+          "prompt": "Théories de Lamarck et de Darwin : relie chaque idée à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lamarck",
+              "right": "Le besoin crée l'organe"
+            },
+            {
+              "left": "Darwin",
+              "right": "La sélection naturelle"
+            },
+            {
+              "left": "Modifications acquises",
+              "right": "Conservées par la descendance"
+            },
+            {
+              "left": "Individus trop nombreux",
+              "right": "Seuls les plus aptes survivent"
+            }
+          ],
+          "explanation": "Pour Lamarck, le besoin crée l'organe et les modifications acquises se transmettent à la descendance. Pour Darwin, parmi des individus trop nombreux, la sélection naturelle favorise ceux qui ont des variations avantageuses : les plus faibles meurent, les plus forts survivent."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est le sort des individus fragiles décrit dans l'interprétation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les théories modernes",
+          "stepTheme": "Retenir : relier les théories modernes",
+          "stepBadge": "Retenir : relier les théories modernes",
+          "paragraphText": "Les théories modernes ont complété celles de Lamarck et de Darwin.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_relier",
+            "type": "match",
+            "prompt": "Du mutationnisme à la théorie synthétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mutationnisme",
+                "right": "Passage brutal par mutation"
+              },
+              {
+                "left": "Généticiens modernes",
+                "right": "Changement de fréquence des gènes"
+              },
+              {
+                "left": "Théorie synthétique",
+                "right": "Mutation, sélection et temps"
+              },
+              {
+                "left": "Grandes transformations",
+                "right": "Progressives et lentes"
+              }
+            ],
+            "explanation": "Le mutationnisme (De Vries, Morgan) explique le passage d'une espèce à l'autre par une mutation brutale. Les généticiens modernes y voient un changement de fréquence des gènes dans les populations. La théorie synthétique combine mutation, sélection naturelle et temps : les grandes transformations sont progressives."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le sort des individus fragiles décrit dans l'interprétation."
+        },
+        {
+          "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_relier",
+          "type": "match",
+          "prompt": "Du mutationnisme à la théorie synthétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mutationnisme",
+              "right": "Passage brutal par mutation"
+            },
+            {
+              "left": "Généticiens modernes",
+              "right": "Changement de fréquence des gènes"
+            },
+            {
+              "left": "Théorie synthétique",
+              "right": "Mutation, sélection et temps"
+            },
+            {
+              "left": "Grandes transformations",
+              "right": "Progressives et lentes"
+            }
+          ],
+          "explanation": "Le mutationnisme (De Vries, Morgan) explique le passage d'une espèce à l'autre par une mutation brutale. Les généticiens modernes y voient un changement de fréquence des gènes dans les populations. La théorie synthétique combine mutation, sélection naturelle et temps : les grandes transformations sont progressives."
         }
       ]
     }

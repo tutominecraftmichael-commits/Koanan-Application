@@ -157,6 +157,38 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La fibre nerveuse est une portion du neurone : son axone et ses enveloppes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les parties du neurone",
+          "stepTheme": "Retenir : relier les parties du neurone",
+          "stepBadge": "Retenir : relier les parties du neurone",
+          "paragraphText": "Le neurone est l'unité fonctionnelle du tissu nerveux.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l01_communication_nerveuse_p01_relier",
+            "type": "match",
+            "prompt": "Le neurone et le nerf : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Neurone",
+                "right": "Unité fonctionnelle du tissu nerveux"
+              },
+              {
+                "left": "Péricaryon",
+                "right": "Corps cellulaire qui contient le noyau"
+              },
+              {
+                "left": "Nerf",
+                "right": "Ensemble de faisceaux de fibres nerveuses"
+              },
+              {
+                "left": "Fibre nerveuse",
+                "right": "Portion du neurone"
+              }
+            ],
+            "explanation": "Le neurone, cellule nerveuse allongée, est l'unité fonctionnelle du tissu nerveux ; son corps cellulaire (péricaryon) contient le noyau. Le nerf n'est pas une cellule : c'est un ensemble de faisceaux de fibres nerveuses, chaque fibre étant une portion d'un neurone."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La fibre nerveuse est une portion du neurone : son axone et ses enveloppes."
+        },
+        {
+          "id": "terminale_c_svt_l01_communication_nerveuse_p01_relier",
+          "type": "match",
+          "prompt": "Le neurone et le nerf : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Neurone",
+              "right": "Unité fonctionnelle du tissu nerveux"
+            },
+            {
+              "left": "Péricaryon",
+              "right": "Corps cellulaire qui contient le noyau"
+            },
+            {
+              "left": "Nerf",
+              "right": "Ensemble de faisceaux de fibres nerveuses"
+            },
+            {
+              "left": "Fibre nerveuse",
+              "right": "Portion du neurone"
+            }
+          ],
+          "explanation": "Le neurone, cellule nerveuse allongée, est l'unité fonctionnelle du tissu nerveux ; son corps cellulaire (péricaryon) contient le noyau. Le nerf n'est pas une cellule : c'est un ensemble de faisceaux de fibres nerveuses, chaque fibre étant une portion d'un neurone."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est le résultat de l’expérience 2 : stabilisation à -70 mV."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du potentiel de repos",
+          "stepTheme": "Retenir : relier les idées du potentiel de repos",
+          "stepBadge": "Retenir : relier les idées du potentiel de repos",
+          "paragraphText": "Au repos, la membrane de l'axone est polarisée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l01_communication_nerveuse_p02_relier",
+            "type": "match",
+            "prompt": "Le potentiel de repos de l'axone : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Potentiel de repos",
+                "right": "−70 mV"
+              },
+              {
+                "left": "Deux électrodes à la surface, sans excitation",
+                "right": "0 mV : potentiel de référence"
+              },
+              {
+                "left": "Ion le plus concentré dans l'axone",
+                "right": "K⁺"
+              },
+              {
+                "left": "Pompe Na⁺/K⁺",
+                "right": "Maintient activement l'inégalité des ions"
+              }
+            ],
+            "explanation": "Au repos, l'intérieur de l'axone est négatif : −70 mV. Deux électrodes posées à la surface donnent 0 mV, le potentiel de référence. L'intérieur est riche en K⁺, l'extérieur en Na⁺ ; la pompe Na⁺/K⁺ maintient activement cette inégale répartition."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est le résultat de l’expérience 2 : stabilisation à -70 mV."
+        },
+        {
+          "id": "terminale_c_svt_l01_communication_nerveuse_p02_relier",
+          "type": "match",
+          "prompt": "Le potentiel de repos de l'axone : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Potentiel de repos",
+              "right": "−70 mV"
+            },
+            {
+              "left": "Deux électrodes à la surface, sans excitation",
+              "right": "0 mV : potentiel de référence"
+            },
+            {
+              "left": "Ion le plus concentré dans l'axone",
+              "right": "K⁺"
+            },
+            {
+              "left": "Pompe Na⁺/K⁺",
+              "right": "Maintient activement l'inégalité des ions"
+            }
+          ],
+          "explanation": "Au repos, l'intérieur de l'axone est négatif : −70 mV. Deux électrodes posées à la surface donnent 0 mV, le potentiel de référence. L'intérieur est riche en K⁺, l'extérieur en Na⁺ ; la pompe Na⁺/K⁺ maintient activement cette inégale répartition."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La restauration du potentiel de repos est assurée par la pompe ionique Na+/K+."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases du potentiel d'action",
+          "stepTheme": "Retenir : relier les phases du potentiel d'action",
+          "stepBadge": "Retenir : relier les phases du potentiel d'action",
+          "paragraphText": "Le potentiel d'action monophasique se lit phase par phase.\nAvant de continuer, vérifie que tu sais relier chaque phase à ce qui l'explique, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l01_communication_nerveuse_p03_relier",
+            "type": "match",
+            "prompt": "Potentiel d'action monophasique : relie chaque phase à ce qui l'explique.",
+            "pairs": [
+              {
+                "left": "Temps de latence",
+                "right": "Trajet de l'influx jusqu'à l'électrode"
+              },
+              {
+                "left": "Dépolarisation",
+                "right": "Entrée massive de Na⁺"
+              },
+              {
+                "left": "Repolarisation",
+                "right": "Sortie de K⁺"
+              },
+              {
+                "left": "Retour au potentiel de repos",
+                "right": "Action de la pompe Na⁺/K⁺"
+              }
+            ],
+            "explanation": "Le temps de latence est le temps mis par l'influx pour atteindre l'électrode. La dépolarisation est due à l'entrée massive de Na⁺, la repolarisation à la sortie de K⁺. Enfin, la pompe Na⁺/K⁺ restaure le potentiel de repos initial."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La restauration du potentiel de repos est assurée par la pompe ionique Na+/K+."
+        },
+        {
+          "id": "terminale_c_svt_l01_communication_nerveuse_p03_relier",
+          "type": "match",
+          "prompt": "Potentiel d'action monophasique : relie chaque phase à ce qui l'explique.",
+          "pairs": [
+            {
+              "left": "Temps de latence",
+              "right": "Trajet de l'influx jusqu'à l'électrode"
+            },
+            {
+              "left": "Dépolarisation",
+              "right": "Entrée massive de Na⁺"
+            },
+            {
+              "left": "Repolarisation",
+              "right": "Sortie de K⁺"
+            },
+            {
+              "left": "Retour au potentiel de repos",
+              "right": "Action de la pompe Na⁺/K⁺"
+            }
+          ],
+          "explanation": "Le temps de latence est le temps mis par l'influx pour atteindre l'électrode. La dépolarisation est due à l'entrée massive de Na⁺, la repolarisation à la sortie de K⁺. Enfin, la pompe Na⁺/K⁺ restaure le potentiel de repos initial."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La piqûre fait naître un influx nerveux qui se propage rapidement le long des neurones jusqu’aux muscles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier montage et enregistrement",
+          "stepTheme": "Retenir : relier montage et enregistrement",
+          "stepBadge": "Retenir : relier montage et enregistrement",
+          "paragraphText": "La forme du potentiel enregistré dépend de la position des électrodes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l01_communication_nerveuse_p04_relier",
+            "type": "match",
+            "prompt": "Enregistrement et propagation de l'influx nerveux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Une électrode dans l'axone, une en surface",
+                "right": "Potentiel monophasique"
+              },
+              {
+                "left": "Deux électrodes à la surface",
+                "right": "Potentiel diphasique"
+              },
+              {
+                "left": "Influx nerveux",
+                "right": "Onde de négativité qui se propage"
+              },
+              {
+                "left": "Sens de l'influx dans un neurone",
+                "right": "Du corps cellulaire vers l'axone"
+              }
+            ],
+            "explanation": "Une électrode enfoncée dans l'axone et une à sa surface donnent un potentiel monophasique ; deux électrodes en surface, un potentiel diphasique. L'influx est une onde de négativité propagée par courants locaux, dans un seul sens : du corps cellulaire vers l'extrémité de l'axone."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La piqûre fait naître un influx nerveux qui se propage rapidement le long des neurones jusqu’aux muscles."
+        },
+        {
+          "id": "terminale_c_svt_l01_communication_nerveuse_p04_relier",
+          "type": "match",
+          "prompt": "Enregistrement et propagation de l'influx nerveux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Une électrode dans l'axone, une en surface",
+              "right": "Potentiel monophasique"
+            },
+            {
+              "left": "Deux électrodes à la surface",
+              "right": "Potentiel diphasique"
+            },
+            {
+              "left": "Influx nerveux",
+              "right": "Onde de négativité qui se propage"
+            },
+            {
+              "left": "Sens de l'influx dans un neurone",
+              "right": "Du corps cellulaire vers l'axone"
+            }
+          ],
+          "explanation": "Une électrode enfoncée dans l'axone et une à sa surface donnent un potentiel monophasique ; deux électrodes en surface, un potentiel diphasique. L'influx est une onde de négativité propagée par courants locaux, dans un seul sens : du corps cellulaire vers l'extrémité de l'axone."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "De nombreuses vésicules synaptiques et d’exocytose dans le bouton présynaptique signalent une synapse en activité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types de synapses",
+          "stepTheme": "Retenir : relier les types de synapses",
+          "stepBadge": "Retenir : relier les types de synapses",
+          "paragraphText": "Les synapses se nomment selon les structures qu'elles relient.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l01_communication_nerveuse_p05_relier",
+            "type": "match",
+            "prompt": "Les synapses : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Synapse axo-dendritique",
+                "right": "Entre un axone et une dendrite"
+              },
+              {
+                "left": "Synapse axo-somatique",
+                "right": "Entre un axone et un corps cellulaire"
+              },
+              {
+                "left": "Plaque motrice",
+                "right": "Entre un neurone et une cellule musculaire"
+              },
+              {
+                "left": "Nombreuses vésicules d'exocytose",
+                "right": "Synapse en activité"
+              }
+            ],
+            "explanation": "Une synapse est nommée selon les structures en contact : axo-axonique, axo-dendritique (axone et dendrite) ou axo-somatique (axone et corps cellulaire). La plaque motrice relie un neurone et une cellule musculaire. Des vésicules d'exocytose nombreuses montrent une synapse en activité."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "De nombreuses vésicules synaptiques et d’exocytose dans le bouton présynaptique signalent une synapse en activité."
+        },
+        {
+          "id": "terminale_c_svt_l01_communication_nerveuse_p05_relier",
+          "type": "match",
+          "prompt": "Les synapses : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Synapse axo-dendritique",
+              "right": "Entre un axone et une dendrite"
+            },
+            {
+              "left": "Synapse axo-somatique",
+              "right": "Entre un axone et un corps cellulaire"
+            },
+            {
+              "left": "Plaque motrice",
+              "right": "Entre un neurone et une cellule musculaire"
+            },
+            {
+              "left": "Nombreuses vésicules d'exocytose",
+              "right": "Synapse en activité"
+            }
+          ],
+          "explanation": "Une synapse est nommée selon les structures en contact : axo-axonique, axo-dendritique (axone et dendrite) ou axo-somatique (axone et corps cellulaire). La plaque motrice relie un neurone et une cellule musculaire. Des vésicules d'exocytose nombreuses montrent une synapse en activité."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’acétylcholinestérase hydrolyse l’acétylcholine en acétate et en choline : la transmission s’arrête."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acteurs de la synapse chimique",
+          "stepTheme": "Retenir : relier les acteurs de la synapse chimique",
+          "stepBadge": "Retenir : relier les acteurs de la synapse chimique",
+          "paragraphText": "À la synapse, le message nerveux devient chimique.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l01_communication_nerveuse_p06_relier",
+            "type": "match",
+            "prompt": "Fonctionnement d'une synapse chimique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ions Ca²⁺",
+                "right": "Entrent dans le bouton présynaptique"
+              },
+              {
+                "left": "Neurotransmetteur",
+                "right": "Libéré par exocytose dans la fente"
+              },
+              {
+                "left": "PPSE",
+                "right": "Dépolarisation de la membrane postsynaptique"
+              },
+              {
+                "left": "Acétylcholinestérase",
+                "right": "Hydrolyse l'acétylcholine"
+              }
+            ],
+            "explanation": "L'arrivée de l'influx ouvre les canaux à Ca²⁺ : le calcium entre dans le bouton présynaptique et déclenche l'exocytose du neurotransmetteur. Sa fixation sur les récepteurs peut dépolariser la membrane postsynaptique (PPSE). À la plaque motrice, l'acétylcholinestérase hydrolyse l'acétylcholine et arrête le message."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’acétylcholinestérase hydrolyse l’acétylcholine en acétate et en choline : la transmission s’arrête."
+        },
+        {
+          "id": "terminale_c_svt_l01_communication_nerveuse_p06_relier",
+          "type": "match",
+          "prompt": "Fonctionnement d'une synapse chimique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ions Ca²⁺",
+              "right": "Entrent dans le bouton présynaptique"
+            },
+            {
+              "left": "Neurotransmetteur",
+              "right": "Libéré par exocytose dans la fente"
+            },
+            {
+              "left": "PPSE",
+              "right": "Dépolarisation de la membrane postsynaptique"
+            },
+            {
+              "left": "Acétylcholinestérase",
+              "right": "Hydrolyse l'acétylcholine"
+            }
+          ],
+          "explanation": "L'arrivée de l'influx ouvre les canaux à Ca²⁺ : le calcium entre dans le bouton présynaptique et déclenche l'exocytose du neurotransmetteur. Sa fixation sur les récepteurs peut dépolariser la membrane postsynaptique (PPSE). À la plaque motrice, l'acétylcholinestérase hydrolyse l'acétylcholine et arrête le message."
         }
       ]
     }

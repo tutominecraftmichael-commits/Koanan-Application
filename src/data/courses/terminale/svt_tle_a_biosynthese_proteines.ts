@@ -159,6 +159,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une protéine est un assemblage d'acides aminés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acteurs de la synthèse",
+          "stepTheme": "Retenir : relier les acteurs de la synthèse",
+          "stepBadge": "Retenir : relier les acteurs de la synthèse",
+          "paragraphText": "Plusieurs molécules participent à la fabrication des protéines.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_relier",
+            "type": "match",
+            "prompt": "Acteurs de la biosynthèse des protéines : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "ADN",
+                "right": "Deux brins, dans le noyau"
+              },
+              {
+                "left": "ARN",
+                "right": "Un seul brin, trois types"
+              },
+              {
+                "left": "Ribosome",
+                "right": "Deux sous-unités"
+              },
+              {
+                "left": "Base absente de l'ARN",
+                "right": "La thymine"
+              }
+            ],
+            "explanation": "L'ADN est bicaténaire et se trouve dans le noyau. L'ARN est monocaténaire et existe en trois types : messager, de transfert et ribosomique ; il contient l'uracile à la place de la thymine. Le ribosome comprend une petite et une grande sous-unité."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une protéine est un assemblage d'acides aminés."
+        },
+        {
+          "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_relier",
+          "type": "match",
+          "prompt": "Acteurs de la biosynthèse des protéines : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "ADN",
+              "right": "Deux brins, dans le noyau"
+            },
+            {
+              "left": "ARN",
+              "right": "Un seul brin, trois types"
+            },
+            {
+              "left": "Ribosome",
+              "right": "Deux sous-unités"
+            },
+            {
+              "left": "Base absente de l'ARN",
+              "right": "La thymine"
+            }
+          ],
+          "explanation": "L'ADN est bicaténaire et se trouve dans le noyau. L'ARN est monocaténaire et existe en trois types : messager, de transfert et ribosomique ; il contient l'uracile à la place de la thymine. Le ribosome comprend une petite et une grande sous-unité."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Analyse des résultats de la partie II : méthionine en exemple du cas à un seul codon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le code génétique",
+          "stepTheme": "Retenir : relier le code génétique",
+          "stepBadge": "Retenir : relier le code génétique",
+          "paragraphText": "Le code génétique fait correspondre des triplets et des acides aminés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_relier",
+            "type": "match",
+            "prompt": "Codons et code génétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Codon",
+                "right": "Triplet de bases de l'ARNm"
+              },
+              {
+                "left": "Anticodon",
+                "right": "Triplet porté par l'ARNt"
+              },
+              {
+                "left": "UAA, UAG, UGA",
+                "right": "Codons stop"
+              },
+              {
+                "left": "AUG",
+                "right": "Codon initiateur"
+              }
+            ],
+            "explanation": "Un codon est un triplet de bases de l'ARNm ; l'anticodon, complémentaire, est porté par l'ARNt. Sur les 64 codons, 61 codent les 20 acides aminés et 3 sont des codons stop (UAA, UAG, UGA). AUG est le codon initiateur, qui code la méthionine."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Analyse des résultats de la partie II : méthionine en exemple du cas à un seul codon."
+        },
+        {
+          "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_relier",
+          "type": "match",
+          "prompt": "Codons et code génétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Codon",
+              "right": "Triplet de bases de l'ARNm"
+            },
+            {
+              "left": "Anticodon",
+              "right": "Triplet porté par l'ARNt"
+            },
+            {
+              "left": "UAA, UAG, UGA",
+              "right": "Codons stop"
+            },
+            {
+              "left": "AUG",
+              "right": "Codon initiateur"
+            }
+          ],
+          "explanation": "Un codon est un triplet de bases de l'ARNm ; l'anticodon, complémentaire, est porté par l'ARNt. Sur les 64 codons, 61 codent les 20 acides aminés et 3 sont des codons stop (UAA, UAG, UGA). AUG est le codon initiateur, qui code la méthionine."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Analyse des résultats de la partie II : leucine, glutamine, isoleucine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés du code",
+          "stepTheme": "Retenir : relier les propriétés du code",
+          "stepBadge": "Retenir : relier les propriétés du code",
+          "paragraphText": "Le code génétique a trois propriétés à connaître.\nAvant de continuer, vérifie que tu sais relier chaque propriété à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_relier",
+            "type": "match",
+            "prompt": "Propriétés du code génétique : relie chaque propriété à sa définition.",
+            "pairs": [
+              {
+                "left": "Code redondant",
+                "right": "Plusieurs codons pour un acide aminé"
+              },
+              {
+                "left": "Code non ambigu",
+                "right": "Un codon pour un seul acide aminé"
+              },
+              {
+                "left": "Code universel",
+                "right": "Le même pour tous les êtres vivants"
+              },
+              {
+                "left": "Leucine",
+                "right": "Codée par plusieurs codons"
+              }
+            ],
+            "explanation": "Le code est redondant : plusieurs codons peuvent coder un même acide aminé, comme la leucine. Il est non ambigu : un codon ne code qu'un seul acide aminé. Il est universel : le même pour tous les êtres vivants."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Analyse des résultats de la partie II : leucine, glutamine, isoleucine."
+        },
+        {
+          "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_relier",
+          "type": "match",
+          "prompt": "Propriétés du code génétique : relie chaque propriété à sa définition.",
+          "pairs": [
+            {
+              "left": "Code redondant",
+              "right": "Plusieurs codons pour un acide aminé"
+            },
+            {
+              "left": "Code non ambigu",
+              "right": "Un codon pour un seul acide aminé"
+            },
+            {
+              "left": "Code universel",
+              "right": "Le même pour tous les êtres vivants"
+            },
+            {
+              "left": "Leucine",
+              "right": "Codée par plusieurs codons"
+            }
+          ],
+          "explanation": "Le code est redondant : plusieurs codons peuvent coder un même acide aminé, comme la leucine. Il est non ambigu : un codon ne code qu'un seul acide aminé. Il est universel : le même pour tous les êtres vivants."
         }
       ]
     },
@@ -842,6 +1010,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Résultats de l'observation du schéma des étapes de la biosynthèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la transcription",
+          "stepTheme": "Retenir : relier la transcription",
+          "stepBadge": "Retenir : relier la transcription",
+          "paragraphText": "La transcription copie un gène en ARN messager.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_relier",
+            "type": "match",
+            "prompt": "La transcription : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gène",
+                "right": "Portion d'ADN qui code une protéine"
+              },
+              {
+                "left": "Lieu de la transcription",
+                "right": "Le noyau"
+              },
+              {
+                "left": "Remplace la thymine dans l'ARN",
+                "right": "L'uracile"
+              },
+              {
+                "left": "ARNm formé",
+                "right": "Sort du noyau"
+              }
+            ],
+            "explanation": "Un gène est une portion d'ADN qui code une protéine. Dans le noyau, l'ADN s'ouvre et un brin sert de matrice : l'ARNm se forme par complémentarité, avec U à la place de T. L'ARNm sort ensuite du noyau. La transcription précède la traduction."
+          }
         }
       ],
       "exercises": [
@@ -922,6 +1122,30 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Résultats de l'observation du schéma des étapes de la biosynthèse."
+        },
+        {
+          "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_relier",
+          "type": "match",
+          "prompt": "La transcription : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gène",
+              "right": "Portion d'ADN qui code une protéine"
+            },
+            {
+              "left": "Lieu de la transcription",
+              "right": "Le noyau"
+            },
+            {
+              "left": "Remplace la thymine dans l'ARN",
+              "right": "L'uracile"
+            },
+            {
+              "left": "ARNm formé",
+              "right": "Sort du noyau"
+            }
+          ],
+          "explanation": "Un gène est une portion d'ADN qui code une protéine. Dans le noyau, l'ADN s'ouvre et un brin sert de matrice : l'ARNm se forme par complémentarité, avec U à la place de T. L'ARNm sort ensuite du noyau. La transcription précède la traduction."
         }
       ]
     },
@@ -1070,6 +1294,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Résultats et analyse de la partie III."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier initiation et élongation",
+          "stepTheme": "Retenir : relier initiation et élongation",
+          "stepBadge": "Retenir : relier initiation et élongation",
+          "paragraphText": "La traduction se déroule sur le ribosome, étape par étape.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_relier",
+            "type": "match",
+            "prompt": "La traduction, initiation et élongation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Site P à l'initiation",
+                "right": "ARNt de la méthionine"
+              },
+              {
+                "left": "Site A",
+                "right": "Reçoit l'ARNt suivant"
+              },
+              {
+                "left": "Liaison peptidique",
+                "right": "Relie les acides aminés"
+              },
+              {
+                "left": "Lieu de la traduction",
+                "right": "Le cytoplasme"
+              }
+            ],
+            "explanation": "La traduction a lieu dans le cytoplasme. À l'initiation, sur le codon AUG, l'ARNt de la méthionine se place au site P. Pendant l'élongation, l'ARNt suivant arrive au site A, une liaison peptidique relie les acides aminés, l'ARNt déchargé est libéré et le ribosome avance."
+          }
         }
       ],
       "exercises": [
@@ -1150,6 +1406,30 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Résultats et analyse de la partie III."
+        },
+        {
+          "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_relier",
+          "type": "match",
+          "prompt": "La traduction, initiation et élongation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Site P à l'initiation",
+              "right": "ARNt de la méthionine"
+            },
+            {
+              "left": "Site A",
+              "right": "Reçoit l'ARNt suivant"
+            },
+            {
+              "left": "Liaison peptidique",
+              "right": "Relie les acides aminés"
+            },
+            {
+              "left": "Lieu de la traduction",
+              "right": "Le cytoplasme"
+            }
+          ],
+          "explanation": "La traduction a lieu dans le cytoplasme. À l'initiation, sur le codon AUG, l'ARNt de la méthionine se place au site P. Pendant l'élongation, l'ARNt suivant arrive au site A, une liaison peptidique relie les acides aminés, l'ARNt déchargé est libéré et le ribosome avance."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Dernière phrase de la conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la fin de la synthèse",
+          "stepTheme": "Retenir : relier la fin de la synthèse",
+          "stepBadge": "Retenir : relier la fin de la synthèse",
+          "paragraphText": "La synthèse s'arrête à un signal précis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_relier",
+            "type": "match",
+            "prompt": "Terminaison de la traduction et expression des caractères : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Terminaison",
+                "right": "Rencontre d'un codon stop"
+              },
+              {
+                "left": "Codon stop",
+                "right": "Aucun acide aminé"
+              },
+              {
+                "left": "Deux grandes étapes",
+                "right": "Transcription puis traduction"
+              },
+              {
+                "left": "Protéine obtenue",
+                "right": "Exprime un caractère"
+              }
+            ],
+            "explanation": "La terminaison survient au codon stop, qui ne correspond à aucun acide aminé : l'ARNm et la chaîne polypeptidique se séparent. La biosynthèse comprend deux grandes étapes, la transcription puis la traduction. La protéine obtenue exprime le caractère déterminé par le gène."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dernière phrase de la conclusion générale de la leçon."
+        },
+        {
+          "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_relier",
+          "type": "match",
+          "prompt": "Terminaison de la traduction et expression des caractères : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Terminaison",
+              "right": "Rencontre d'un codon stop"
+            },
+            {
+              "left": "Codon stop",
+              "right": "Aucun acide aminé"
+            },
+            {
+              "left": "Deux grandes étapes",
+              "right": "Transcription puis traduction"
+            },
+            {
+              "left": "Protéine obtenue",
+              "right": "Exprime un caractère"
+            }
+          ],
+          "explanation": "La terminaison survient au codon stop, qui ne correspond à aucun acide aminé : l'ARNm et la chaîne polypeptidique se séparent. La biosynthèse comprend deux grandes étapes, la transcription puis la traduction. La protéine obtenue exprime le caractère déterminé par le gène."
         }
       ]
     }

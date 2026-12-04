@@ -162,6 +162,38 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les deux temps sont obligatoires : dégager la tonalité dominante, puis repérer les procédés caractéristiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la démarche d'identification",
+          "stepTheme": "Retenir : relier la démarche d'identification",
+          "stepBadge": "Retenir : relier la démarche d'identification",
+          "paragraphText": "Une tonalité se prouve par des indices du texte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_relier",
+            "type": "match",
+            "prompt": "Identifier une tonalité dans « Un condamné à mort » de Victor Hugo : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Indices et procédés",
+                "right": "Preuves de la tonalité"
+              },
+              {
+                "left": "Locuteur du texte de Hugo",
+                "right": "Un condamné qui rédige son journal"
+              },
+              {
+                "left": "« Je laisse une mère, je laisse une femme… »",
+                "right": "Répétition avec énumération"
+              },
+              {
+                "left": "Dernière étape de l'identification",
+                "right": "Nommer l'effet visé chez le lecteur"
+              }
+            ],
+            "explanation": "Pour identifier une tonalité, on repère ses indices et procédés (champs lexicaux, figures, ponctuation…), puis on nomme l'effet produit sur le lecteur. Dans Le dernier jour d'un condamné, un condamné à mort écrit ; la répétition « Je laisse une mère, je laisse une femme… » est un indice repérable dès la première lecture."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les deux temps sont obligatoires : dégager la tonalité dominante, puis repérer les procédés caractéristiques."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_relier",
+          "type": "match",
+          "prompt": "Identifier une tonalité dans « Un condamné à mort » de Victor Hugo : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Indices et procédés",
+              "right": "Preuves de la tonalité"
+            },
+            {
+              "left": "Locuteur du texte de Hugo",
+              "right": "Un condamné qui rédige son journal"
+            },
+            {
+              "left": "« Je laisse une mère, je laisse une femme… »",
+              "right": "Répétition avec énumération"
+            },
+            {
+              "left": "Dernière étape de l'identification",
+              "right": "Nommer l'effet visé chez le lecteur"
+            }
+          ],
+          "explanation": "Pour identifier une tonalité, on repère ses indices et procédés (champs lexicaux, figures, ponctuation…), puis on nomme l'effet produit sur le lecteur. Dans Le dernier jour d'un condamné, un condamné à mort écrit ; la répétition « Je laisse une mère, je laisse une femme… » est un indice repérable dès la première lecture."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La fonction du tragique est de provoquer l’effroi et la pitié."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité tragique",
+          "stepTheme": "Retenir : relier la tonalité tragique",
+          "stepBadge": "Retenir : relier la tonalité tragique",
+          "paragraphText": "Dans le tragique, il n'y a plus d'issue.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_relier",
+            "type": "match",
+            "prompt": "La tonalité tragique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tonalité tragique",
+                "right": "Un destin fatal, sans issue"
+              },
+              {
+                "left": "« mon testament »",
+                "right": "Champ lexical de la mort"
+              },
+              {
+                "left": "Forces implacables",
+                "right": "Passionnelles, politiques, juridiques…"
+              },
+              {
+                "left": "Effet du tragique",
+                "right": "Effroi et pitié"
+              }
+            ],
+            "explanation": "Le tragique naît de la conviction qu'il n'y a plus d'issue : un héros souvent seul est écrasé par un destin fatal. Ses indices : champs lexicaux de la mort et de la souffrance (« mon testament »), forces implacables d'ordre passionnel, politique, juridique, social ou moral. Il vise l'effroi et la pitié."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La fonction du tragique est de provoquer l’effroi et la pitié."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_relier",
+          "type": "match",
+          "prompt": "La tonalité tragique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tonalité tragique",
+              "right": "Un destin fatal, sans issue"
+            },
+            {
+              "left": "« mon testament »",
+              "right": "Champ lexical de la mort"
+            },
+            {
+              "left": "Forces implacables",
+              "right": "Passionnelles, politiques, juridiques…"
+            },
+            {
+              "left": "Effet du tragique",
+              "right": "Effroi et pitié"
+            }
+          ],
+          "explanation": "Le tragique naît de la conviction qu'il n'y a plus d'issue : un héros souvent seul est écrasé par un destin fatal. Ses indices : champs lexicaux de la mort et de la souffrance (« mon testament »), forces implacables d'ordre passionnel, politique, juridique, social ou moral. Il vise l'effroi et la pitié."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La fonction écrite pour le pathétique est de provoquer la compassion et la pitié ; l’effroi appartient au tragique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité pathétique",
+          "stepTheme": "Retenir : relier la tonalité pathétique",
+          "stepBadge": "Retenir : relier la tonalité pathétique",
+          "paragraphText": "Le pathétique veut émouvoir, parfois jusqu'aux larmes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_relier",
+            "type": "match",
+            "prompt": "La tonalité pathétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tonalité pathétique",
+                "right": "Fait compatir à la souffrance"
+              },
+              {
+                "left": "« ma fille, mon enfant »",
+                "right": "Lexique de l'affectivité"
+              },
+              {
+                "left": "« sans fils, sans mari, sans père »",
+                "right": "Forme négative répétée"
+              },
+              {
+                "left": "Effet du pathétique",
+                "right": "Attendrissement et compassion"
+              }
+            ],
+            "explanation": "Le pathétique fait compatir à la souffrance. Il s'appuie sur le lexique de l'affectivité et de la souffrance, les exclamations et questions émotives, les formes négatives et emphatiques (« trois femmes, sans fils, sans mari, sans père »). Le tragique insiste sur le destin, le pathétique sur la souffrance."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La fonction écrite pour le pathétique est de provoquer la compassion et la pitié ; l’effroi appartient au tragique."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_relier",
+          "type": "match",
+          "prompt": "La tonalité pathétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tonalité pathétique",
+              "right": "Fait compatir à la souffrance"
+            },
+            {
+              "left": "« ma fille, mon enfant »",
+              "right": "Lexique de l'affectivité"
+            },
+            {
+              "left": "« sans fils, sans mari, sans père »",
+              "right": "Forme négative répétée"
+            },
+            {
+              "left": "Effet du pathétique",
+              "right": "Attendrissement et compassion"
+            }
+          ],
+          "explanation": "Le pathétique fait compatir à la souffrance. Il s'appuie sur le lexique de l'affectivité et de la souffrance, les exclamations et questions émotives, les formes négatives et emphatiques (« trois femmes, sans fils, sans mari, sans père »). Le tragique insiste sur le destin, le pathétique sur la souffrance."
         }
       ]
     },
@@ -849,6 +1017,38 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La définition de la séance réserve le lyrisme à l’expression des sentiments et des émotions du locuteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité lyrique",
+          "stepTheme": "Retenir : relier la tonalité lyrique",
+          "stepBadge": "Retenir : relier la tonalité lyrique",
+          "paragraphText": "Le lyrisme donne la parole aux sentiments du locuteur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_relier",
+            "type": "match",
+            "prompt": "La tonalité lyrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lyrisme",
+                "right": "Expression des sentiments du locuteur"
+              },
+              {
+                "left": "Thèmes lyriques",
+                "right": "Amour, nature, solitude, fuite du temps"
+              },
+              {
+                "left": "« J'ai trop vu, trop senti, trop aimé »",
+                "right": "Lamartine, Méditations poétiques"
+              },
+              {
+                "left": "« seul, inconnu, le dos courbé »",
+                "right": "Tristesse du locuteur chez Hugo"
+              }
+            ],
+            "explanation": "Le lyrisme exprime les sentiments du locuteur (passion, mélancolie, regret…) à travers l'amour, la nature, la solitude ou la fuite du temps. Il se repère au « je », au lexique affectif, à la ponctuation forte et à la musicalité, comme chez Lamartine ou dans « Demain dès l'aube » de Hugo."
+          }
         }
       ],
       "exercises": [
@@ -929,6 +1129,30 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La définition de la séance réserve le lyrisme à l’expression des sentiments et des émotions du locuteur."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_relier",
+          "type": "match",
+          "prompt": "La tonalité lyrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lyrisme",
+              "right": "Expression des sentiments du locuteur"
+            },
+            {
+              "left": "Thèmes lyriques",
+              "right": "Amour, nature, solitude, fuite du temps"
+            },
+            {
+              "left": "« J'ai trop vu, trop senti, trop aimé »",
+              "right": "Lamartine, Méditations poétiques"
+            },
+            {
+              "left": "« seul, inconnu, le dos courbé »",
+              "right": "Tristesse du locuteur chez Hugo"
+            }
+          ],
+          "explanation": "Le lyrisme exprime les sentiments du locuteur (passion, mélancolie, regret…) à travers l'amour, la nature, la solitude ou la fuite du temps. Il se repère au « je », au lexique affectif, à la ponctuation forte et à la musicalité, comme chez Lamartine ou dans « Demain dès l'aube » de Hugo."
         }
       ]
     },
@@ -1078,6 +1302,38 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La séance écrit que le héros épique suscite chez le lecteur un sentiment d’admiration."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité épique",
+          "stepTheme": "Retenir : relier la tonalité épique",
+          "stepBadge": "Retenir : relier la tonalité épique",
+          "paragraphText": "L'épique grandit le héros et ses exploits.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_relier",
+            "type": "match",
+            "prompt": "La tonalité épique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Héros épique",
+                "right": "Hors du commun, face à l'extraordinaire"
+              },
+              {
+                "left": "« tel un lion dans une bergerie »",
+                "right": "Comparaison qui amplifie Djata"
+              },
+              {
+                "left": "Hyperbole et accumulation",
+                "right": "Figures d'amplification"
+              },
+              {
+                "left": "Effet de l'épique",
+                "right": "L'admiration"
+              }
+            ],
+            "explanation": "Venue de l'épopée, la tonalité épique montre un héros hors du commun dans des situations extraordinaires. Elle amplifie (hyperbole, comparaison, accumulation), recourt au merveilleux, au pluriel et au superlatif : Djata est « tel un lion dans une bergerie ». Elle vise l'admiration."
+          }
         }
       ],
       "exercises": [
@@ -1158,6 +1414,30 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La séance écrit que le héros épique suscite chez le lecteur un sentiment d’admiration."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_relier",
+          "type": "match",
+          "prompt": "La tonalité épique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Héros épique",
+              "right": "Hors du commun, face à l'extraordinaire"
+            },
+            {
+              "left": "« tel un lion dans une bergerie »",
+              "right": "Comparaison qui amplifie Djata"
+            },
+            {
+              "left": "Hyperbole et accumulation",
+              "right": "Figures d'amplification"
+            },
+            {
+              "left": "Effet de l'épique",
+              "right": "L'admiration"
+            }
+          ],
+          "explanation": "Venue de l'épopée, la tonalité épique montre un héros hors du commun dans des situations extraordinaires. Elle amplifie (hyperbole, comparaison, accumulation), recourt au merveilleux, au pluriel et au superlatif : Djata est « tel un lion dans une bergerie ». Elle vise l'admiration."
         }
       ]
     }

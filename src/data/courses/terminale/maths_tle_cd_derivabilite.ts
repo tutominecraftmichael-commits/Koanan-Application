@@ -170,6 +170,38 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les nombres dérivés à gauche et à droite sont égaux (2) : $f$ est dérivable en $-1$ et $f'(-1) = 2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la dérivabilité à gauche et à droite",
+          "stepTheme": "Retenir : relier la dérivabilité à gauche et à droite",
+          "stepBadge": "Retenir : relier la dérivabilité à gauche et à droite",
+          "paragraphText": "Une fonction est dérivable en un point si les deux côtés sont d'accord.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l03_derivabilite_p01_relier",
+            "type": "match",
+            "prompt": "Dérivabilité à gauche et à droite en $x_0$ : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$f_g'(x_0) = f_d'(x_0)$",
+                "right": "$f$ dérivable en $x_0$"
+              },
+              {
+                "left": "Taux de limite infinie",
+                "right": "Demi-tangente verticale"
+              },
+              {
+                "left": "$f_g'(x_0) \\neq f_d'(x_0)$",
+                "right": "Non dérivable : point anguleux"
+              },
+              {
+                "left": "$x^2$ si $x < 0$, $x^3$ si $x \\geq 0$, en $0$",
+                "right": "Dérivable, nombre dérivé $0$"
+              }
+            ],
+            "explanation": "$f$ est dérivable en $x_0$ si elle l'est à gauche et à droite avec le même nombre dérivé ; sinon la courbe a un point anguleux. Une limite infinie du taux donne une demi-tangente verticale. Pour $x^2$ puis $x^3$, les deux nombres dérivés en $0$ valent $0$ : $f$ est dérivable en $0$."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les nombres dérivés à gauche et à droite sont égaux (2) : $f$ est dérivable en $-1$ et $f'(-1) = 2$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l03_derivabilite_p01_relier",
+          "type": "match",
+          "prompt": "Dérivabilité à gauche et à droite en $x_0$ : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$f_g'(x_0) = f_d'(x_0)$",
+              "right": "$f$ dérivable en $x_0$"
+            },
+            {
+              "left": "Taux de limite infinie",
+              "right": "Demi-tangente verticale"
+            },
+            {
+              "left": "$f_g'(x_0) \\neq f_d'(x_0)$",
+              "right": "Non dérivable : point anguleux"
+            },
+            {
+              "left": "$x^2$ si $x < 0$, $x^3$ si $x \\geq 0$, en $0$",
+              "right": "Dérivable, nombre dérivé $0$"
+            }
+          ],
+          "explanation": "$f$ est dérivable en $x_0$ si elle l'est à gauche et à droite avec le même nombre dérivé ; sinon la courbe a un point anguleux. Une limite infinie du taux donne une demi-tangente verticale. Pour $x^2$ puis $x^3$, les deux nombres dérivés en $0$ valent $0$ : $f$ est dérivable en $0$."
         }
       ]
     },
@@ -409,6 +465,38 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On dérive l'extérieure ($\\cos(\\sin x)$) puis on multiplie par la dérivée de l'intérieure ($\\cos x$) : $f'(x) = \\cos x \\times \\cos(\\sin x)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dérivées composées",
+          "stepTheme": "Retenir : relier les dérivées composées",
+          "stepBadge": "Retenir : relier les dérivées composées",
+          "paragraphText": "On dérive l'extérieur, puis on multiplie par la dérivée de l'intérieur.\nAvant de continuer, vérifie que tu sais relier chaque fonction à sa dérivée, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l03_derivabilite_p02_relier",
+            "type": "match",
+            "prompt": "Dérivée d'une fonction composée : relie chaque fonction à sa dérivée.",
+            "pairs": [
+              {
+                "left": "$(\\sqrt{u})'$",
+                "right": "$\\frac{u'}{2\\sqrt{u}}$"
+              },
+              {
+                "left": "$(u^n)'$",
+                "right": "$nu'u^{n-1}$"
+              },
+              {
+                "left": "$(\\cos(x^2))'$",
+                "right": "$-2x\\sin(x^2)$"
+              },
+              {
+                "left": "$(\\sin(\\sin x))'$",
+                "right": "$\\cos x \\times \\cos(\\sin x)$"
+              }
+            ],
+            "explanation": "$(f \\circ g)' = g' \\times f' \\circ g$ : on n'oublie jamais le facteur intérieur. $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ et $(u^n)' = nu'u^{n-1}$. $(\\cos(x^2))' = -2x\\sin(x^2)$ et $(\\sin(\\sin x))' = \\cos x \\times \\cos(\\sin x)$."
+          }
         }
       ],
       "exercises": [
@@ -489,6 +577,30 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On dérive l'extérieure ($\\cos(\\sin x)$) puis on multiplie par la dérivée de l'intérieure ($\\cos x$) : $f'(x) = \\cos x \\times \\cos(\\sin x)$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l03_derivabilite_p02_relier",
+          "type": "match",
+          "prompt": "Dérivée d'une fonction composée : relie chaque fonction à sa dérivée.",
+          "pairs": [
+            {
+              "left": "$(\\sqrt{u})'$",
+              "right": "$\\frac{u'}{2\\sqrt{u}}$"
+            },
+            {
+              "left": "$(u^n)'$",
+              "right": "$nu'u^{n-1}$"
+            },
+            {
+              "left": "$(\\cos(x^2))'$",
+              "right": "$-2x\\sin(x^2)$"
+            },
+            {
+              "left": "$(\\sin(\\sin x))'$",
+              "right": "$\\cos x \\times \\cos(\\sin x)$"
+            }
+          ],
+          "explanation": "$(f \\circ g)' = g' \\times f' \\circ g$ : on n'oublie jamais le facteur intérieur. $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ et $(u^n)' = nu'u^{n-1}$. $(\\cos(x^2))' = -2x\\sin(x^2)$ et $(\\sin(\\sin x))' = \\cos x \\times \\cos(\\sin x)$."
         }
       ]
     },
@@ -642,6 +754,38 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$(f^{-1})'(1) = \\frac{1}{f'(0)} = \\frac{1}{-1} = -1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier réciproque et dérivées successives",
+          "stepTheme": "Retenir : relier réciproque et dérivées successives",
+          "stepBadge": "Retenir : relier réciproque et dérivées successives",
+          "paragraphText": "La dérivée de la réciproque s'obtient en inversant une dérivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l03_derivabilite_p03_relier",
+            "type": "match",
+            "prompt": "Bijection réciproque et dérivées successives : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$(f^{-1})'(y_0)$",
+                "right": "$\\frac{1}{f'(x_0)}$ avec $y_0 = f(x_0)$"
+              },
+              {
+                "left": "Dérivée de Arctan",
+                "right": "$x \\mapsto \\frac{1}{1 + x^2}$"
+              },
+              {
+                "left": "$\\cos^{(n)}(x)$",
+                "right": "$\\cos\\left(x + n\\frac{\\pi}{2}\\right)$"
+              },
+              {
+                "left": "$f'(x_0) = 0$",
+                "right": "$f^{-1}$ non dérivable en $y_0$"
+              }
+            ],
+            "explanation": "$(f^{-1})'(y_0) = \\frac{1}{f'(x_0)}$ : on cherche d'abord l'antécédent $x_0$ de $y_0$, et il faut $f'(x_0) \\neq 0$. Pour $\\tan$, on obtient $\\text{Arctan}'(x) = \\frac{1}{1 + x^2}$. Chaque dérivation du cosinus ajoute $\\frac{\\pi}{2}$ : $\\cos^{(n)}(x) = \\cos\\left(x + n\\frac{\\pi}{2}\\right)$."
+          }
         }
       ],
       "exercises": [
@@ -722,6 +866,30 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$(f^{-1})'(1) = \\frac{1}{f'(0)} = \\frac{1}{-1} = -1$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l03_derivabilite_p03_relier",
+          "type": "match",
+          "prompt": "Bijection réciproque et dérivées successives : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$(f^{-1})'(y_0)$",
+              "right": "$\\frac{1}{f'(x_0)}$ avec $y_0 = f(x_0)$"
+            },
+            {
+              "left": "Dérivée de Arctan",
+              "right": "$x \\mapsto \\frac{1}{1 + x^2}$"
+            },
+            {
+              "left": "$\\cos^{(n)}(x)$",
+              "right": "$\\cos\\left(x + n\\frac{\\pi}{2}\\right)$"
+            },
+            {
+              "left": "$f'(x_0) = 0$",
+              "right": "$f^{-1}$ non dérivable en $y_0$"
+            }
+          ],
+          "explanation": "$(f^{-1})'(y_0) = \\frac{1}{f'(x_0)}$ : on cherche d'abord l'antécédent $x_0$ de $y_0$, et il faut $f'(x_0) \\neq 0$. Pour $\\tan$, on obtient $\\text{Arctan}'(x) = \\frac{1}{1 + x^2}$. Chaque dérivation du cosinus ajoute $\\frac{\\pi}{2}$ : $\\cos^{(n)}(x) = \\cos\\left(x + n\\frac{\\pi}{2}\\right)$."
         }
       ]
     },
@@ -881,6 +1049,38 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'IAF donne un encadrement de l'accroissement $f(b) - f(a)$ à partir de l'encadrement de la dérivée, pas sa valeur exacte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les accroissements finis",
+          "stepTheme": "Retenir : relier les accroissements finis",
+          "stepBadge": "Retenir : relier les accroissements finis",
+          "paragraphText": "Encadrer la dérivée permet d'encadrer l'accroissement.\nAvant de continuer, vérifie que tu sais relier chaque hypothèse à sa conséquence, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l03_derivabilite_p04_relier",
+            "type": "match",
+            "prompt": "Inégalités des accroissements finis : relie chaque hypothèse à sa conséquence.",
+            "pairs": [
+              {
+                "left": "$m \\leq f' \\leq M$ sur $[a ; b]$",
+                "right": "$m(b-a) \\leq f(b) - f(a) \\leq M(b-a)$"
+              },
+              {
+                "left": "$|f'| \\leq M$ sur $I$",
+                "right": "$|f(b) - f(a)| \\leq M|b - a|$"
+              },
+              {
+                "left": "$|\\cos a - \\cos b|$",
+                "right": "Au plus $|a - b|$"
+              },
+              {
+                "left": "$\\sqrt{19} - \\sqrt{17}$",
+                "right": "Entre $\\frac{1}{\\sqrt{19}}$ et $\\frac{1}{\\sqrt{17}}$"
+              }
+            ],
+            "explanation": "On multiplie l'encadrement de la dérivée par $b - a$. Comme $|\\cos'| = |\\sin| \\leq 1$, on a $|\\cos a - \\cos b| \\leq |a - b|$. Pour $\\sqrt{x}$ sur $[17 ; 19]$, $f'(x) = \\frac{1}{2\\sqrt{x}}$ et $b - a = 2$ : $\\frac{1}{\\sqrt{19}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{17}}$. L'IAF donne un encadrement, pas la valeur exacte."
+          }
         }
       ],
       "exercises": [
@@ -961,6 +1161,30 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'IAF donne un encadrement de l'accroissement $f(b) - f(a)$ à partir de l'encadrement de la dérivée, pas sa valeur exacte."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l03_derivabilite_p04_relier",
+          "type": "match",
+          "prompt": "Inégalités des accroissements finis : relie chaque hypothèse à sa conséquence.",
+          "pairs": [
+            {
+              "left": "$m \\leq f' \\leq M$ sur $[a ; b]$",
+              "right": "$m(b-a) \\leq f(b) - f(a) \\leq M(b-a)$"
+            },
+            {
+              "left": "$|f'| \\leq M$ sur $I$",
+              "right": "$|f(b) - f(a)| \\leq M|b - a|$"
+            },
+            {
+              "left": "$|\\cos a - \\cos b|$",
+              "right": "Au plus $|a - b|$"
+            },
+            {
+              "left": "$\\sqrt{19} - \\sqrt{17}$",
+              "right": "Entre $\\frac{1}{\\sqrt{19}}$ et $\\frac{1}{\\sqrt{17}}$"
+            }
+          ],
+          "explanation": "On multiplie l'encadrement de la dérivée par $b - a$. Comme $|\\cos'| = |\\sin| \\leq 1$, on a $|\\cos a - \\cos b| \\leq |a - b|$. Pour $\\sqrt{x}$ sur $[17 ; 19]$, $f'(x) = \\frac{1}{2\\sqrt{x}}$ et $b - a = 2$ : $\\frac{1}{\\sqrt{19}} \\leq \\sqrt{19} - \\sqrt{17} \\leq \\frac{1}{\\sqrt{17}}$. L'IAF donne un encadrement, pas la valeur exacte."
         }
       ]
     },
@@ -1109,6 +1333,38 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La continuité n'implique pas la dérivabilité : ici $f_g'(0) = 1$ mais le taux à droite tend vers $+\\infty$ (demi-tangente verticale), donc $f$ n'est pas dérivable en $0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'étude de fonctions",
+          "stepTheme": "Retenir : relier l'étude de fonctions",
+          "stepBadge": "Retenir : relier l'étude de fonctions",
+          "paragraphText": "Une étude de fonction fait apparaître asymptotes et demi-tangentes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l03_derivabilite_p05_relier",
+            "type": "match",
+            "prompt": "Étude de $h(x) = x + \\sqrt{|x^2 - 1|}$ et de $\\tan\\left(\\frac{\\pi}{2}x\\right)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$h$ en $-\\infty$",
+                "right": "Limite $0$ : asymptote $(OI)$"
+              },
+              {
+                "left": "$h$ en $-1$ et en $1$",
+                "right": "Demi-tangentes verticales"
+              },
+              {
+                "left": "Domaine de $\\tan\\left(\\frac{\\pi}{2}x\\right)$",
+                "right": "$\\mathbb{R} \\setminus \\{1 + 2k, k \\in \\mathbb{Z}\\}$"
+              },
+              {
+                "left": "Fonction continue en un point",
+                "right": "Pas forcément dérivable"
+              }
+            ],
+            "explanation": "$\\lim_{x \\to -\\infty} h(x) = 0$ : l'axe $(OI)$ est asymptote. En $-1$ et $1$, le taux d'accroissement de $h$ tend vers l'infini : demi-tangentes verticales. $\\tan\\left(\\frac{\\pi}{2}x\\right)$ n'existe pas quand $\\frac{\\pi}{2}x = \\frac{\\pi}{2} + k\\pi$, soit $x = 1 + 2k$. Une fonction continue n'est pas forcément dérivable."
+          }
         }
       ],
       "exercises": [
@@ -1189,6 +1445,30 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La continuité n'implique pas la dérivabilité : ici $f_g'(0) = 1$ mais le taux à droite tend vers $+\\infty$ (demi-tangente verticale), donc $f$ n'est pas dérivable en $0$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l03_derivabilite_p05_relier",
+          "type": "match",
+          "prompt": "Étude de $h(x) = x + \\sqrt{|x^2 - 1|}$ et de $\\tan\\left(\\frac{\\pi}{2}x\\right)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$h$ en $-\\infty$",
+              "right": "Limite $0$ : asymptote $(OI)$"
+            },
+            {
+              "left": "$h$ en $-1$ et en $1$",
+              "right": "Demi-tangentes verticales"
+            },
+            {
+              "left": "Domaine de $\\tan\\left(\\frac{\\pi}{2}x\\right)$",
+              "right": "$\\mathbb{R} \\setminus \\{1 + 2k, k \\in \\mathbb{Z}\\}$"
+            },
+            {
+              "left": "Fonction continue en un point",
+              "right": "Pas forcément dérivable"
+            }
+          ],
+          "explanation": "$\\lim_{x \\to -\\infty} h(x) = 0$ : l'axe $(OI)$ est asymptote. En $-1$ et $1$, le taux d'accroissement de $h$ tend vers l'infini : demi-tangentes verticales. $\\tan\\left(\\frac{\\pi}{2}x\\right)$ n'existe pas quand $\\frac{\\pi}{2}x = \\frac{\\pi}{2} + k\\pi$, soit $x = 1 + 2k$. Une fonction continue n'est pas forcément dérivable."
         }
       ]
     },
@@ -1337,6 +1617,38 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$B(3) = 20$ est supérieur aux valeurs aux bornes : c'est le maximum global de $B$ sur $[1 ; 5]$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'optimisation",
+          "stepTheme": "Retenir : relier l'optimisation",
+          "stepBadge": "Retenir : relier l'optimisation",
+          "paragraphText": "Pour trouver un maximum, on étudie le signe de la dérivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l03_derivabilite_p06_relier",
+            "type": "match",
+            "prompt": "Bénéfice $B(x) = -\\frac{1}{3}x^3 + 9x + 2$ sur $[1 ; 5]$, et $f(x) = \\sqrt{\\frac{1 - x}{1 + x}}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$B'(x)$ factorisée",
+                "right": "$-(x - 3)(x + 3)$"
+              },
+              {
+                "left": "Signe de $B'$ sur $[3 ; 5]$",
+                "right": "Négatif : $B$ décroît"
+              },
+              {
+                "left": "Maximum de $B$",
+                "right": "$B(3) = 20$"
+              },
+              {
+                "left": "Domaine de $f$",
+                "right": "$]-1 ; 1]$"
+              }
+            ],
+            "explanation": "$B'(x) = -x^2 + 9 = -(x - 3)(x + 3)$ : positive sur $[1 ; 3]$, négative sur $[3 ; 5]$. Le maximum est atteint en $3$ : $B(3) = -9 + 27 + 2 = 20$. Pour $f$, il faut $\\frac{1 - x}{1 + x} \\geq 0$ et $x \\neq -1$ : $D_f = ]-1 ; 1]$."
+          }
         }
       ],
       "exercises": [
@@ -1417,6 +1729,30 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$B(3) = 20$ est supérieur aux valeurs aux bornes : c'est le maximum global de $B$ sur $[1 ; 5]$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l03_derivabilite_p06_relier",
+          "type": "match",
+          "prompt": "Bénéfice $B(x) = -\\frac{1}{3}x^3 + 9x + 2$ sur $[1 ; 5]$, et $f(x) = \\sqrt{\\frac{1 - x}{1 + x}}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$B'(x)$ factorisée",
+              "right": "$-(x - 3)(x + 3)$"
+            },
+            {
+              "left": "Signe de $B'$ sur $[3 ; 5]$",
+              "right": "Négatif : $B$ décroît"
+            },
+            {
+              "left": "Maximum de $B$",
+              "right": "$B(3) = 20$"
+            },
+            {
+              "left": "Domaine de $f$",
+              "right": "$]-1 ; 1]$"
+            }
+          ],
+          "explanation": "$B'(x) = -x^2 + 9 = -(x - 3)(x + 3)$ : positive sur $[1 ; 3]$, négative sur $[3 ; 5]$. Le maximum est atteint en $3$ : $B(3) = -9 + 27 + 2 = 20$. Pour $f$, il faut $\\frac{1 - x}{1 + x} \\geq 0$ et $x \\neq -1$ : $D_f = ]-1 ; 1]$."
         }
       ]
     }

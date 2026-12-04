@@ -162,6 +162,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C’est la remarque admise dans la leçon : la limite en un point, si elle existe, est unique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la notion de limite",
+          "stepTheme": "Retenir : relier la notion de limite",
+          "stepBadge": "Retenir : relier la notion de limite",
+          "paragraphText": "Une limite décrit vers quoi s'approchent les valeurs de $f(x)$.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_relier",
+            "type": "match",
+            "prompt": "Notion de limite en un point : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to 2} x^2$",
+                "right": "$4$"
+              },
+              {
+                "left": "$\\lim_{x \\to 5} (2x - 1)$",
+                "right": "$9$"
+              },
+              {
+                "left": "$f(x)$ proche de $l$ quand $x$ proche de $a$",
+                "right": "$\\lim_{x \\to a} f(x) = l$"
+              },
+              {
+                "left": "Limite de $f$ en $a$, si elle existe",
+                "right": "Unique"
+              }
+            ],
+            "explanation": "Quand $x$ se rapproche de $2$, $x^2$ se rapproche de $4$ ; pour $2x - 1$ en $5$, on obtient $2 \\times 5 - 1 = 9$. On écrit $\\lim_{x \\to a} f(x) = l$. Quand une fonction admet une limite en $a$, cette limite est unique."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C’est la remarque admise dans la leçon : la limite en un point, si elle existe, est unique."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_relier",
+          "type": "match",
+          "prompt": "Notion de limite en un point : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to 2} x^2$",
+              "right": "$4$"
+            },
+            {
+              "left": "$\\lim_{x \\to 5} (2x - 1)$",
+              "right": "$9$"
+            },
+            {
+              "left": "$f(x)$ proche de $l$ quand $x$ proche de $a$",
+              "right": "$\\lim_{x \\to a} f(x) = l$"
+            },
+            {
+              "left": "Limite de $f$ en $a$, si elle existe",
+              "right": "Unique"
+            }
+          ],
+          "explanation": "Quand $x$ se rapproche de $2$, $x^2$ se rapproche de $4$ ; pour $2x - 1$ en $5$, on obtient $2 \\times 5 - 1 = 9$. On écrit $\\lim_{x \\to a} f(x) = l$. Quand une fonction admet une limite en $a$, cette limite est unique."
         }
       ]
     },
@@ -395,6 +451,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "En $1$, c’est la première expression qui s’applique : $f(1) = 1^2 = 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la continuité",
+          "stepTheme": "Retenir : relier la continuité",
+          "stepBadge": "Retenir : relier la continuité",
+          "paragraphText": "Une fonction continue en $a$ est définie en $a$ et sa limite y vaut son image.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_relier",
+            "type": "match",
+            "prompt": "Notion de continuité en un point : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f$ continue en $a$",
+                "right": "$\\lim_{x \\to a} f(x) = f(a)$"
+              },
+              {
+                "left": "$x \\mapsto \\frac{1}{x}$ en $0$",
+                "right": "Pas continue : pas d'image en $0$"
+              },
+              {
+                "left": "Courbe sans rupture au point d'abscisse $a$",
+                "right": "Lecture graphique de la continuité"
+              },
+              {
+                "left": "$x^2$ sur $]-\\infty ; 1]$, $x + 2$ après $1$",
+                "right": "Discontinue en $1$"
+              }
+            ],
+            "explanation": "$f$ est continue en $a$ si elle est définie en $a$ et si sa limite en $a$ vaut $f(a)$ : $\\frac{1}{x}$ n'a pas d'image en $0$, elle n'y est pas continue. Pour la fonction par morceaux, $1^2 = 1$ à gauche mais $1 + 2 = 3$ à droite : la courbe se coupe en deux, donc discontinuité en $1$."
+          }
         }
       ],
       "exercises": [
@@ -475,6 +563,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "En $1$, c’est la première expression qui s’applique : $f(1) = 1^2 = 1$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_relier",
+          "type": "match",
+          "prompt": "Notion de continuité en un point : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f$ continue en $a$",
+              "right": "$\\lim_{x \\to a} f(x) = f(a)$"
+            },
+            {
+              "left": "$x \\mapsto \\frac{1}{x}$ en $0$",
+              "right": "Pas continue : pas d'image en $0$"
+            },
+            {
+              "left": "Courbe sans rupture au point d'abscisse $a$",
+              "right": "Lecture graphique de la continuité"
+            },
+            {
+              "left": "$x^2$ sur $]-\\infty ; 1]$, $x + 2$ après $1$",
+              "right": "Discontinue en $1$"
+            }
+          ],
+          "explanation": "$f$ est continue en $a$ si elle est définie en $a$ et si sa limite en $a$ vaut $f(a)$ : $\\frac{1}{x}$ n'a pas d'image en $0$, elle n'y est pas continue. Pour la fonction par morceaux, $1^2 = 1$ à gauche mais $1 + 2 = 3$ à droite : la courbe se coupe en deux, donc discontinuité en $1$."
         }
       ]
     },
@@ -633,6 +745,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Sans la condition $g(a) \\neq 0$, la propriété 2 ne s’applique pas au quotient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fonctions continues",
+          "stepTheme": "Retenir : relier les fonctions continues",
+          "stepBadge": "Retenir : relier les fonctions continues",
+          "paragraphText": "Une fonction élémentaire est continue là où elle est définie.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_relier",
+            "type": "match",
+            "prompt": "Continuité des fonctions élémentaires et opérations : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to 49} \\sqrt{x}$",
+                "right": "$7$"
+              },
+              {
+                "left": "$\\lim_{x \\to -3} x^2$",
+                "right": "$9$"
+              },
+              {
+                "left": "$\\lim_{x \\to 3} \\frac{1}{x}$",
+                "right": "$\\frac{1}{3}$"
+              },
+              {
+                "left": "$\\frac{f}{g}$ continue en $a$",
+                "right": "Si $f$, $g$ continues et $g(a) \\neq 0$"
+              }
+            ],
+            "explanation": "Une fonction élémentaire est continue sur son ensemble de définition : sa limite en $a$ est son image. $\\sqrt{49} = 7$, $(-3)^2 = 9$, $\\frac{1}{3}$. Sommes, produits et multiples de fonctions continues sont continus ; un quotient l'est si le dénominateur ne s'annule pas en $a$."
+          }
         }
       ],
       "exercises": [
@@ -713,6 +857,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sans la condition $g(a) \\neq 0$, la propriété 2 ne s’applique pas au quotient."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_relier",
+          "type": "match",
+          "prompt": "Continuité des fonctions élémentaires et opérations : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to 49} \\sqrt{x}$",
+              "right": "$7$"
+            },
+            {
+              "left": "$\\lim_{x \\to -3} x^2$",
+              "right": "$9$"
+            },
+            {
+              "left": "$\\lim_{x \\to 3} \\frac{1}{x}$",
+              "right": "$\\frac{1}{3}$"
+            },
+            {
+              "left": "$\\frac{f}{g}$ continue en $a$",
+              "right": "Si $f$, $g$ continues et $g(a) \\neq 0$"
+            }
+          ],
+          "explanation": "Une fonction élémentaire est continue sur son ensemble de définition : sa limite en $a$ est son image. $\\sqrt{49} = 7$, $(-3)^2 = 9$, $\\frac{1}{3}$. Sommes, produits et multiples de fonctions continues sont continus ; un quotient l'est si le dénominateur ne s'annule pas en $a$."
         }
       ]
     },
@@ -868,6 +1036,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "À droite de $3$, c’est-à-dire pour $x > 3$, la fonction est définie par $2x + 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites latérales",
+          "stepTheme": "Retenir : relier les limites latérales",
+          "stepBadge": "Retenir : relier les limites latérales",
+          "paragraphText": "À gauche ou à droite, on choisit l'expression valable du bon côté.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_relier",
+            "type": "match",
+            "prompt": "Limites à gauche et à droite, avec $f(x) = x^2$ pour $x < 3$ et $f(x) = 2x + 1$ pour $x > 3$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Limite à gauche en $a$",
+                "right": "Condition $x < a$ sous la limite"
+              },
+              {
+                "left": "Limite à droite en $a$",
+                "right": "Condition $x > a$ sous la limite"
+              },
+              {
+                "left": "Limite à gauche en $3$",
+                "right": "$3^2 = 9$"
+              },
+              {
+                "left": "Limite à droite en $3$",
+                "right": "$2 \\times 3 + 1 = 7$"
+              }
+            ],
+            "explanation": "À gauche de $a$, on prend des $x$ plus petits que $a$ (condition $x < a$) ; à droite, des $x$ plus grands ($x > a$). À gauche de $3$, on utilise $x^2$ : limite $9$. À droite, on utilise $2x + 1$ : limite $7$."
+          }
         }
       ],
       "exercises": [
@@ -948,6 +1148,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "À droite de $3$, c’est-à-dire pour $x > 3$, la fonction est définie par $2x + 1$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_relier",
+          "type": "match",
+          "prompt": "Limites à gauche et à droite, avec $f(x) = x^2$ pour $x < 3$ et $f(x) = 2x + 1$ pour $x > 3$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Limite à gauche en $a$",
+              "right": "Condition $x < a$ sous la limite"
+            },
+            {
+              "left": "Limite à droite en $a$",
+              "right": "Condition $x > a$ sous la limite"
+            },
+            {
+              "left": "Limite à gauche en $3$",
+              "right": "$3^2 = 9$"
+            },
+            {
+              "left": "Limite à droite en $3$",
+              "right": "$2 \\times 3 + 1 = 7$"
+            }
+          ],
+          "explanation": "À gauche de $a$, on prend des $x$ plus petits que $a$ (condition $x < a$) ; à droite, des $x$ plus grands ($x > a$). À gauche de $3$, on utilise $x^2$ : limite $9$. À droite, on utilise $2x + 1$ : limite $7$."
         }
       ]
     },
@@ -1099,6 +1323,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "À gauche, on utilise $3x - 1$ : $3 \\times 1 - 1 = 2$, différent de la limite à droite qui vaut $0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites latérales et continuité",
+          "stepTheme": "Retenir : relier limites latérales et continuité",
+          "stepBadge": "Retenir : relier limites latérales et continuité",
+          "paragraphText": "On compare les limites latérales entre elles, puis à $f(a)$.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_relier",
+            "type": "match",
+            "prompt": "Limite en un point, limites latérales et continuité : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$f$ continue en $a$",
+                "right": "Limites latérales égales à $f(a)$"
+              },
+              {
+                "left": "$f$ non définie en $a$, limites latérales $l$",
+                "right": "Limite $l$ en $a$"
+              },
+              {
+                "left": "Limites latérales $7$ et $7$, mais $f(1) = 3$",
+                "right": "Pas de limite en $1$"
+              },
+              {
+                "left": "Limites latérales différentes",
+                "right": "Aucune limite en ce point"
+              }
+            ],
+            "explanation": "Si $f$ est définie en $a$, elle a une limite en $a$ si et seulement si ses deux limites latérales valent $f(a)$ : c'est alors la continuité. Avec $7$, $7$ et $f(1) = 3$, ce n'est pas le cas. Si $f$ n'est pas définie en $a$, il suffit que les deux limites latérales soient égales."
+          }
         }
       ],
       "exercises": [
@@ -1179,6 +1435,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "À gauche, on utilise $3x - 1$ : $3 \\times 1 - 1 = 2$, différent de la limite à droite qui vaut $0$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_relier",
+          "type": "match",
+          "prompt": "Limite en un point, limites latérales et continuité : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$f$ continue en $a$",
+              "right": "Limites latérales égales à $f(a)$"
+            },
+            {
+              "left": "$f$ non définie en $a$, limites latérales $l$",
+              "right": "Limite $l$ en $a$"
+            },
+            {
+              "left": "Limites latérales $7$ et $7$, mais $f(1) = 3$",
+              "right": "Pas de limite en $1$"
+            },
+            {
+              "left": "Limites latérales différentes",
+              "right": "Aucune limite en ce point"
+            }
+          ],
+          "explanation": "Si $f$ est définie en $a$, elle a une limite en $a$ si et seulement si ses deux limites latérales valent $f(a)$ : c'est alors la continuité. Avec $7$, $7$ et $f(1) = 3$, ce n'est pas le cas. Si $f$ n'est pas définie en $a$, il suffit que les deux limites latérales soient égales."
         }
       ]
     },
@@ -1361,6 +1641,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Après simplification, on calcule $\\frac{3 - 1}{3 + 2} = \\frac{2}{5}$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les calculs de limites",
+          "stepTheme": "Retenir : relier les calculs de limites",
+          "stepBadge": "Retenir : relier les calculs de limites",
+          "paragraphText": "On substitue d'abord ; si le calcul se bloque, on simplifie.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_relier",
+            "type": "match",
+            "prompt": "Calcul de limites : relie chaque limite à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\frac{f}{g}$ en $3$, avec $\\lim f = -5$ et $\\lim g = 2$",
+                "right": "$-\\frac{5}{2}$"
+              },
+              {
+                "left": "$\\frac{x^2 - 2x + 3}{x - 2}$ en $-5$",
+                "right": "$-\\frac{38}{7}$"
+              },
+              {
+                "left": "$\\frac{x^2 - 4}{x + 2}$ en $-2$",
+                "right": "$-4$"
+              },
+              {
+                "left": "$\\frac{x^2 - 4x + 3}{x^2 - x - 6}$ en $3$",
+                "right": "$\\frac{2}{5}$"
+              }
+            ],
+            "explanation": "$\\frac{-5}{2}$ par quotient des limites. En $-5$ : $\\frac{25 + 10 + 3}{-7} = -\\frac{38}{7}$. En $-2$ : $\\frac{(x - 2)(x + 2)}{x + 2} = x - 2$, qui tend vers $-4$. En $3$ : $\\frac{(x - 1)(x - 3)}{(x - 3)(x + 2)} = \\frac{x - 1}{x + 2}$, qui tend vers $\\frac{2}{5}$."
+          }
         }
       ],
       "exercises": [
@@ -1454,6 +1766,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Après simplification, on calcule $\\frac{3 - 1}{3 + 2} = \\frac{2}{5}$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_relier",
+          "type": "match",
+          "prompt": "Calcul de limites : relie chaque limite à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\frac{f}{g}$ en $3$, avec $\\lim f = -5$ et $\\lim g = 2$",
+              "right": "$-\\frac{5}{2}$"
+            },
+            {
+              "left": "$\\frac{x^2 - 2x + 3}{x - 2}$ en $-5$",
+              "right": "$-\\frac{38}{7}$"
+            },
+            {
+              "left": "$\\frac{x^2 - 4}{x + 2}$ en $-2$",
+              "right": "$-4$"
+            },
+            {
+              "left": "$\\frac{x^2 - 4x + 3}{x^2 - x - 6}$ en $3$",
+              "right": "$\\frac{2}{5}$"
+            }
+          ],
+          "explanation": "$\\frac{-5}{2}$ par quotient des limites. En $-5$ : $\\frac{25 + 10 + 3}{-7} = -\\frac{38}{7}$. En $-2$ : $\\frac{(x - 2)(x + 2)}{x + 2} = x - 2$, qui tend vers $-4$. En $3$ : $\\frac{(x - 1)(x - 3)}{(x - 3)(x + 2)} = \\frac{x - 1}{x + 2}$, qui tend vers $\\frac{2}{5}$."
         }
       ]
     },
@@ -1610,6 +1946,38 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les limites latérales égalent l'image en $5$ comme en $30$ : la fonction est continue en ces deux points, le petit frère a raison."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tarif téléphonique",
+          "stepTheme": "Retenir : relier le tarif téléphonique",
+          "stepBadge": "Retenir : relier le tarif téléphonique",
+          "paragraphText": "Pour une fonction par morceaux, on teste la continuité aux jonctions.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_relier",
+            "type": "match",
+            "prompt": "Coût en francs CFA d'une communication de $x$ minutes : $150x$ sur $[0 ; 5]$, $750$ sur $]5 ; 10[$, $100x$ sur $[10 ; 30]$, $3000 + 50(x - 30)$ au-delà. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f(5) = 150 \\times 5$",
+                "right": "$750$"
+              },
+              {
+                "left": "$f(30) = 100 \\times 30$",
+                "right": "$3000$"
+              },
+              {
+                "left": "Continuité en $5$",
+                "right": "Oui : limite $750$ des deux côtés"
+              },
+              {
+                "left": "Continuité en $30$",
+                "right": "Oui : limite $3000$ des deux côtés"
+              }
+            ],
+            "explanation": "En $5$ : $150 \\times 5 = 750$ à gauche, coût constant $750$ à droite, et $f(5) = 750$ : continue. En $30$ : $100 \\times 30 = 3000$ à gauche, $3000 + 50 \\times 0 = 3000$ à droite, et $f(30) = 3000$ : continue aussi."
+          }
         }
       ],
       "exercises": [
@@ -1690,6 +2058,30 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les limites latérales égalent l'image en $5$ comme en $30$ : la fonction est continue en ces deux points, le petit frère a raison."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_relier",
+          "type": "match",
+          "prompt": "Coût en francs CFA d'une communication de $x$ minutes : $150x$ sur $[0 ; 5]$, $750$ sur $]5 ; 10[$, $100x$ sur $[10 ; 30]$, $3000 + 50(x - 30)$ au-delà. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f(5) = 150 \\times 5$",
+              "right": "$750$"
+            },
+            {
+              "left": "$f(30) = 100 \\times 30$",
+              "right": "$3000$"
+            },
+            {
+              "left": "Continuité en $5$",
+              "right": "Oui : limite $750$ des deux côtés"
+            },
+            {
+              "left": "Continuité en $30$",
+              "right": "Oui : limite $3000$ des deux côtés"
+            }
+          ],
+          "explanation": "En $5$ : $150 \\times 5 = 750$ à gauche, coût constant $750$ à droite, et $f(5) = 750$ : continue. En $30$ : $100 \\times 30 = 3000$ à gauche, $3000 + 50 \\times 0 = 3000$ à droite, et $f(30) = 3000$ : continue aussi."
         }
       ]
     }

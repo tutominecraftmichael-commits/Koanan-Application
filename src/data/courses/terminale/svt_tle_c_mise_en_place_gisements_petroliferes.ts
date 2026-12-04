@@ -157,6 +157,38 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "C'est la réponse du chauffeur interrogé par les élèves, point de départ de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la localisation des gisements",
+          "stepTheme": "Retenir : relier la localisation des gisements",
+          "stepBadge": "Retenir : relier la localisation des gisements",
+          "paragraphText": "Les gisements pétrolifères se trouvent dans un type de terrain précis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_relier",
+            "type": "match",
+            "prompt": "Localisation des gisements pétrolifères : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bassin sédimentaire",
+                "right": "Roches sédimentaires à gisements"
+              },
+              {
+                "left": "Partie qui contient l'essentiel des gisements",
+                "right": "Le bassin marin"
+              },
+              {
+                "left": "Largeur du plateau continental",
+                "right": "30 km"
+              },
+              {
+                "left": "Roches encaissantes",
+                "right": "Roches qui contiennent pétrole et gaz"
+              }
+            ],
+            "explanation": "Les gisements se trouvent dans le bassin sédimentaire côtier, formé de roches sédimentaires. L'essentiel est dans le bassin marin, sur le plateau continental large de 30 km. Les roches sédimentaires qui contiennent le pétrole et le gaz sont les roches encaissantes."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la réponse du chauffeur interrogé par les élèves, point de départ de la leçon."
+        },
+        {
+          "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_relier",
+          "type": "match",
+          "prompt": "Localisation des gisements pétrolifères : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bassin sédimentaire",
+              "right": "Roches sédimentaires à gisements"
+            },
+            {
+              "left": "Partie qui contient l'essentiel des gisements",
+              "right": "Le bassin marin"
+            },
+            {
+              "left": "Largeur du plateau continental",
+              "right": "30 km"
+            },
+            {
+              "left": "Roches encaissantes",
+              "right": "Roches qui contiennent pétrole et gaz"
+            }
+          ],
+          "explanation": "Les gisements se trouvent dans le bassin sédimentaire côtier, formé de roches sédimentaires. L'essentiel est dans le bassin marin, sur le plateau continental large de 30 km. Les roches sédimentaires qui contiennent le pétrole et le gaz sont les roches encaissantes."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "La leçon indique que le kérogène est logé dans une roche appelée roche mère."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la formation du kérogène",
+          "stepTheme": "Retenir : relier la formation du kérogène",
+          "stepBadge": "Retenir : relier la formation du kérogène",
+          "paragraphText": "Le pétrole commence par l'accumulation de débris d'êtres vivants.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_relier",
+            "type": "match",
+            "prompt": "Dépôt de la matière organique et kérogène : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Origine du pétrole",
+                "right": "Débris d'êtres vivants"
+              },
+              {
+                "left": "Kérogène",
+                "right": "Boue noirâtre issue de la matière organique"
+              },
+              {
+                "left": "Agents de la transformation",
+                "right": "Bactéries anaérobies"
+              },
+              {
+                "left": "Roche mère",
+                "right": "Roche où le kérogène est logé"
+              }
+            ],
+            "explanation": "Les débris animaux et végétaux se déposent avec les sédiments. Sous l'action des bactéries anaérobies, de la chaleur et de la pression, ils deviennent le kérogène, boue noirâtre logée dans la roche mère, souvent une argile. Ce n'est pas encore du pétrole."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon indique que le kérogène est logé dans une roche appelée roche mère."
+        },
+        {
+          "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_relier",
+          "type": "match",
+          "prompt": "Dépôt de la matière organique et kérogène : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Origine du pétrole",
+              "right": "Débris d'êtres vivants"
+            },
+            {
+              "left": "Kérogène",
+              "right": "Boue noirâtre issue de la matière organique"
+            },
+            {
+              "left": "Agents de la transformation",
+              "right": "Bactéries anaérobies"
+            },
+            {
+              "left": "Roche mère",
+              "right": "Roche où le kérogène est logé"
+            }
+          ],
+          "explanation": "Les débris animaux et végétaux se déposent avec les sédiments. Sous l'action des bactéries anaérobies, de la chaleur et de la pression, ils deviennent le kérogène, boue noirâtre logée dans la roche mère, souvent une argile. Ce n'est pas encore du pétrole."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "L'ordre est : d'abord le dépôt des organismes, puis leur enfouissement et la transformation de la matière organique (kérogène, pyrolyse), enfin la remontée et le piégeage du pétrole et du gaz. Le forage n'est pas une étape de formation : c'est l'exploitation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la pyrolyse",
+          "stepTheme": "Retenir : relier la pyrolyse",
+          "stepBadge": "Retenir : relier la pyrolyse",
+          "paragraphText": "Le kérogène se transforme en hydrocarbures en s'enfonçant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_relier",
+            "type": "match",
+            "prompt": "Formation des hydrocarbures par pyrolyse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hydrocarbures",
+                "right": "Composés de carbone et d'hydrogène"
+              },
+              {
+                "left": "Pyrolyse",
+                "right": "Craquage thermique du kérogène"
+              },
+              {
+                "left": "Éléments perdus par le kérogène",
+                "right": "Azote et oxygène"
+              },
+              {
+                "left": "Durée de la formation",
+                "right": "Plusieurs millions d'années"
+              }
+            ],
+            "explanation": "En s'enfonçant, à température et pression très élevées, le kérogène subit la pyrolyse (craquage thermique) : il perd azote et oxygène et donne les hydrocarbures, pétrole et gaz, faits de carbone et d'hydrogène. Ce processus prend plusieurs millions d'années."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'ordre est : d'abord le dépôt des organismes, puis leur enfouissement et la transformation de la matière organique (kérogène, pyrolyse), enfin la remontée et le piégeage du pétrole et du gaz. Le forage n'est pas une étape de formation : c'est l'exploitation."
+        },
+        {
+          "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_relier",
+          "type": "match",
+          "prompt": "Formation des hydrocarbures par pyrolyse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hydrocarbures",
+              "right": "Composés de carbone et d'hydrogène"
+            },
+            {
+              "left": "Pyrolyse",
+              "right": "Craquage thermique du kérogène"
+            },
+            {
+              "left": "Éléments perdus par le kérogène",
+              "right": "Azote et oxygène"
+            },
+            {
+              "left": "Durée de la formation",
+              "right": "Plusieurs millions d'années"
+            }
+          ],
+          "explanation": "En s'enfonçant, à température et pression très élevées, le kérogène subit la pyrolyse (craquage thermique) : il perd azote et oxygène et donne les hydrocarbures, pétrole et gaz, faits de carbone et d'hydrogène. Ce processus prend plusieurs millions d'années."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "Le pétrole se forme dans les argiles, roche mère imperméable et de faible porosité ; les grès et les sables sont les roches poreuses où il migre ensuite."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les migrations",
+          "stepTheme": "Retenir : relier les migrations",
+          "stepBadge": "Retenir : relier les migrations",
+          "paragraphText": "Une fois formés, les hydrocarbures se déplacent dans les roches.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_relier",
+            "type": "match",
+            "prompt": "Migrations des hydrocarbures : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Migration primaire",
+                "right": "De la roche mère vers les roches poreuses"
+              },
+              {
+                "left": "Migration secondaire",
+                "right": "Au sein même des roches poreuses"
+              },
+              {
+                "left": "Roche réservoir",
+                "right": "Roche poreuse qui stocke"
+              },
+              {
+                "left": "Ordre de bas en haut",
+                "right": "Eau, pétrole, gaz"
+              }
+            ],
+            "explanation": "La migration primaire fait passer les hydrocarbures de la roche mère vers les roches poreuses voisines ; la migration secondaire les fait circuler au sein de ces roches. La roche réservoir les stocke. Ils se classent par densité : l'eau en bas, puis le pétrole, puis le gaz."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le pétrole se forme dans les argiles, roche mère imperméable et de faible porosité ; les grès et les sables sont les roches poreuses où il migre ensuite."
+        },
+        {
+          "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_relier",
+          "type": "match",
+          "prompt": "Migrations des hydrocarbures : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Migration primaire",
+              "right": "De la roche mère vers les roches poreuses"
+            },
+            {
+              "left": "Migration secondaire",
+              "right": "Au sein même des roches poreuses"
+            },
+            {
+              "left": "Roche réservoir",
+              "right": "Roche poreuse qui stocke"
+            },
+            {
+              "left": "Ordre de bas en haut",
+              "right": "Eau, pétrole, gaz"
+            }
+          ],
+          "explanation": "La migration primaire fait passer les hydrocarbures de la roche mère vers les roches poreuses voisines ; la migration secondaire les fait circuler au sein de ces roches. La roche réservoir les stocke. Ils se classent par densité : l'eau en bas, puis le pétrole, puis le gaz."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "Le pétrole migre avec le gaz et l'eau de formation ; dans le piège, ces trois fluides se séparent ensuite selon leur densité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les pièges",
+          "stepTheme": "Retenir : relier les pièges",
+          "stepBadge": "Retenir : relier les pièges",
+          "paragraphText": "Sans obstacle, le pétrole s'échapperait vers la surface.\nAvant de continuer, vérifie que tu sais relier chaque piège à son origine, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_relier",
+            "type": "match",
+            "prompt": "Piégeage des hydrocarbures : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Roche couverture",
+                "right": "Roche imperméable qui bloque"
+              },
+              {
+                "left": "Piège stratigraphique",
+                "right": "Disposition des couches de roches"
+              },
+              {
+                "left": "Piège structural",
+                "right": "Pli ou faille"
+              },
+              {
+                "left": "Piège mixte",
+                "right": "Stratigraphique et structural à la fois"
+              }
+            ],
+            "explanation": "Les hydrocarbures sont arrêtés par une roche imperméable, la roche couverture. Le piège peut venir de la disposition des couches (stratigraphique), de déformations tectoniques comme un pli ou une faille (structural), ou des deux (mixte)."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le pétrole migre avec le gaz et l'eau de formation ; dans le piège, ces trois fluides se séparent ensuite selon leur densité."
+        },
+        {
+          "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_relier",
+          "type": "match",
+          "prompt": "Piégeage des hydrocarbures : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Roche couverture",
+              "right": "Roche imperméable qui bloque"
+            },
+            {
+              "left": "Piège stratigraphique",
+              "right": "Disposition des couches de roches"
+            },
+            {
+              "left": "Piège structural",
+              "right": "Pli ou faille"
+            },
+            {
+              "left": "Piège mixte",
+              "right": "Stratigraphique et structural à la fois"
+            }
+          ],
+          "explanation": "Les hydrocarbures sont arrêtés par une roche imperméable, la roche couverture. Le piège peut venir de la disposition des couches (stratigraphique), de déformations tectoniques comme un pli ou une faille (structural), ou des deux (mixte)."
         }
       ]
     }

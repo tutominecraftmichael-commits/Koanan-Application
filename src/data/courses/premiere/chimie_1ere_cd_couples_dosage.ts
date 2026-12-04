@@ -172,6 +172,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Avec la soude, les ions $Fe^{3+}$ donnent un précipité d'hydroxyde de fer III jaune orangé, alors que $Fe^{2+}$ donne un hydroxyde vert."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fer et permanganate",
+          "stepTheme": "Retenir : relier fer et permanganate",
+          "stepBadge": "Retenir : relier fer et permanganate",
+          "paragraphText": "Celui qui est oxydé est le réducteur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l09_couples_dosage_p01_relier",
+            "type": "match",
+            "prompt": "Le couple du fer et le couple du permanganate : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$Fe^{2+}$ dans la réaction",
+                "right": "Le réducteur, qui est oxydé"
+              },
+              {
+                "left": "$MnO_4^-$ dans la réaction",
+                "right": "L'oxydant, qui est réduit"
+              },
+              {
+                "left": "Électrons captés par $MnO_4^-$",
+                "right": "5"
+              },
+              {
+                "left": "Ions $Fe^{3+}$ avec la soude",
+                "right": "Précipité jaune orangé"
+              }
+            ],
+            "explanation": "$Fe^{2+}$ perd un électron : il est oxydé, c'est le réducteur. $MnO_4^-$ capte 5 électrons en milieu acide : il est réduit, c'est l'oxydant. On multiplie l'oxydation du fer par 5 : $5Fe^{2+} + MnO_4^- + 8H^+ \\to 5Fe^{3+} + Mn^{2+} + 4H_2O$. Les ions $Fe^{3+}$ donnent avec la soude un précipité jaune orangé."
+          }
         }
       ],
       "exercises": [
@@ -252,6 +284,30 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec la soude, les ions $Fe^{3+}$ donnent un précipité d'hydroxyde de fer III jaune orangé, alors que $Fe^{2+}$ donne un hydroxyde vert."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p01_relier",
+          "type": "match",
+          "prompt": "Le couple du fer et le couple du permanganate : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$Fe^{2+}$ dans la réaction",
+              "right": "Le réducteur, qui est oxydé"
+            },
+            {
+              "left": "$MnO_4^-$ dans la réaction",
+              "right": "L'oxydant, qui est réduit"
+            },
+            {
+              "left": "Électrons captés par $MnO_4^-$",
+              "right": "5"
+            },
+            {
+              "left": "Ions $Fe^{3+}$ avec la soude",
+              "right": "Précipité jaune orangé"
+            }
+          ],
+          "explanation": "$Fe^{2+}$ perd un électron : il est oxydé, c'est le réducteur. $MnO_4^-$ capte 5 électrons en milieu acide : il est réduit, c'est l'oxydant. On multiplie l'oxydation du fer par 5 : $5Fe^{2+} + MnO_4^- + 8H^+ \\to 5Fe^{3+} + Mn^{2+} + 4H_2O$. Les ions $Fe^{3+}$ donnent avec la soude un précipité jaune orangé."
         }
       ]
     },
@@ -412,6 +468,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$1{,}33$ V est la valeur du couple du dichromate ; $0{,}04$ V est celle du couple de l'éthanol."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le dichromate et l'éthanol",
+          "stepTheme": "Retenir : relier le dichromate et l'éthanol",
+          "stepBadge": "Retenir : relier le dichromate et l'éthanol",
+          "paragraphText": "Le dichromate, oxydant fort, oxyde l'éthanol.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l09_couples_dosage_p02_relier",
+            "type": "match",
+            "prompt": "Le dichromate oxyde l'éthanol : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Électrons captés par $Cr_2O_7^{2-}$",
+                "right": "6"
+              },
+              {
+                "left": "Électrons libérés par une molécule d'éthanol",
+                "right": "4"
+              },
+              {
+                "left": "Produit de l'oxydation de l'éthanol",
+                "right": "L'acide éthanoïque"
+              },
+              {
+                "left": "Application de cette réaction",
+                "right": "L'alcooltest"
+              }
+            ],
+            "explanation": "$Cr_2O_7^{2-}$ capte 6 électrons ; l'éthanol en libère 4 en devenant acide éthanoïque. Le plus petit multiple commun est 12 : 2 dichromates pour 3 éthanols. La réaction exige un milieu acide. Le potentiel du dichromate (1,33 V) dépasse largement celui de l'éthanol (0,04 V). C'est le principe de l'alcooltest."
+          }
         }
       ],
       "exercises": [
@@ -492,6 +580,30 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$1{,}33$ V est la valeur du couple du dichromate ; $0{,}04$ V est celle du couple de l'éthanol."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p02_relier",
+          "type": "match",
+          "prompt": "Le dichromate oxyde l'éthanol : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Électrons captés par $Cr_2O_7^{2-}$",
+              "right": "6"
+            },
+            {
+              "left": "Électrons libérés par une molécule d'éthanol",
+              "right": "4"
+            },
+            {
+              "left": "Produit de l'oxydation de l'éthanol",
+              "right": "L'acide éthanoïque"
+            },
+            {
+              "left": "Application de cette réaction",
+              "right": "L'alcooltest"
+            }
+          ],
+          "explanation": "$Cr_2O_7^{2-}$ capte 6 électrons ; l'éthanol en libère 4 en devenant acide éthanoïque. Le plus petit multiple commun est 12 : 2 dichromates pour 3 éthanols. La réaction exige un milieu acide. Le potentiel du dichromate (1,33 V) dépasse largement celui de l'éthanol (0,04 V). C'est le principe de l'alcooltest."
         }
       ]
     },
@@ -648,6 +760,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le critère de la leçon exige un écart supérieur ou égal à $0{,}3$ V pour parler de réaction totale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la règle du gamma",
+          "stepTheme": "Retenir : relier la règle du gamma",
+          "stepBadge": "Retenir : relier la règle du gamma",
+          "paragraphText": "Les potentiels normaux permettent de prévoir.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l09_couples_dosage_p03_relier",
+            "type": "match",
+            "prompt": "Prévoir une réaction grâce aux potentiels normaux (diiode 0,54 V ; thiosulfate 0,08 V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Règle du gamma",
+                "right": "Oxydant le plus fort + réducteur le plus fort"
+              },
+              {
+                "left": "Réaction totale",
+                "right": "Écart de potentiels d'au moins 0,3 V"
+              },
+              {
+                "left": "Oxydant le plus fort de l'exemple",
+                "right": "Le diiode"
+              },
+              {
+                "left": "Écart de potentiels de l'exemple",
+                "right": "0,46 V"
+              }
+            ],
+            "explanation": "Règle du gamma : l'oxydant du couple de plus haut potentiel réagit avec le réducteur du couple de plus bas potentiel. La réaction est totale si l'écart atteint 0,3 V. Diiode et thiosulfate : $0{,}54 - 0{,}08 = 0{,}46$ V, donc $I_2 + 2S_2O_3^{2-} \\to 2I^- + S_4O_6^{2-}$, totale."
+          }
         }
       ],
       "exercises": [
@@ -728,6 +872,30 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le critère de la leçon exige un écart supérieur ou égal à $0{,}3$ V pour parler de réaction totale."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p03_relier",
+          "type": "match",
+          "prompt": "Prévoir une réaction grâce aux potentiels normaux (diiode 0,54 V ; thiosulfate 0,08 V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Règle du gamma",
+              "right": "Oxydant le plus fort + réducteur le plus fort"
+            },
+            {
+              "left": "Réaction totale",
+              "right": "Écart de potentiels d'au moins 0,3 V"
+            },
+            {
+              "left": "Oxydant le plus fort de l'exemple",
+              "right": "Le diiode"
+            },
+            {
+              "left": "Écart de potentiels de l'exemple",
+              "right": "0,46 V"
+            }
+          ],
+          "explanation": "Règle du gamma : l'oxydant du couple de plus haut potentiel réagit avec le réducteur du couple de plus bas potentiel. La réaction est totale si l'écart atteint 0,3 V. Diiode et thiosulfate : $0{,}54 - 0{,}08 = 0{,}46$ V, donc $I_2 + 2S_2O_3^{2-} \\to 2I^- + S_4O_6^{2-}$, totale."
         }
       ]
     },
@@ -882,6 +1050,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Totale, rapide et spécifique : sinon le volume équivalent serait faux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le dosage",
+          "stepTheme": "Retenir : relier le dosage",
+          "stepBadge": "Retenir : relier le dosage",
+          "paragraphText": "Doser, c'est trouver une concentration inconnue.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l09_couples_dosage_p04_relier",
+            "type": "match",
+            "prompt": "Le dosage par oxydoréduction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Burette",
+                "right": "Solution dosante de concentration connue"
+              },
+              {
+                "left": "Bécher",
+                "right": "Volume connu de la solution à doser"
+              },
+              {
+                "left": "Équivalence",
+                "right": "Réactifs en proportions stœchiométriques"
+              },
+              {
+                "left": "Réaction de dosage",
+                "right": "Totale, rapide et spécifique"
+              }
+            ],
+            "explanation": "Doser, c'est déterminer une concentration molaire. La burette contient la solution dosante, de concentration connue ; le bécher, un volume connu de solution à doser. À l'équivalence, les réactifs ont été introduits dans les proportions stœchiométriques ; on la repère à un changement de couleur. La réaction doit être totale, rapide et spécifique."
+          }
         }
       ],
       "exercises": [
@@ -962,6 +1162,30 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Totale, rapide et spécifique : sinon le volume équivalent serait faux."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p04_relier",
+          "type": "match",
+          "prompt": "Le dosage par oxydoréduction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Burette",
+              "right": "Solution dosante de concentration connue"
+            },
+            {
+              "left": "Bécher",
+              "right": "Volume connu de la solution à doser"
+            },
+            {
+              "left": "Équivalence",
+              "right": "Réactifs en proportions stœchiométriques"
+            },
+            {
+              "left": "Réaction de dosage",
+              "right": "Totale, rapide et spécifique"
+            }
+          ],
+          "explanation": "Doser, c'est déterminer une concentration molaire. La burette contient la solution dosante, de concentration connue ; le bécher, un volume connu de solution à doser. À l'équivalence, les réactifs ont été introduits dans les proportions stœchiométriques ; on la repère à un changement de couleur. La réaction doit être totale, rapide et spécifique."
         }
       ]
     },
@@ -1119,6 +1343,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le schéma du montage précise « solution de permanganate de potassium acidifiée »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le dosage du fer II",
+          "stepTheme": "Retenir : relier le dosage du fer II",
+          "stepBadge": "Retenir : relier le dosage du fer II",
+          "paragraphText": "N'oublie jamais le facteur 5.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l09_couples_dosage_p05_relier",
+            "type": "match",
+            "prompt": "Dosage des ions fer II par le permanganate (exemple : 16,5 mL de permanganate à 0,0126 mol/L versés dans 12 mL de solution de fer II) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bilan à l'équivalence",
+                "right": "$n(Fe^{2+}) = 5 \\times n(MnO_4^-)$"
+              },
+              {
+                "left": "Signal de l'équivalence",
+                "right": "La teinte violette persiste"
+              },
+              {
+                "left": "Concentration en fer II de l'exemple",
+                "right": "Environ 0,087 mol/L"
+              },
+              {
+                "left": "Pourquoi acidifier ?",
+                "right": "La réduction consomme des ions $H^+$"
+              }
+            ],
+            "explanation": "5 ions fer II réagissent avec 1 ion permanganate : $n(Fe^{2+}) = 5\\,n(MnO_4^-)$. Le permanganate, violet, sert d'indicateur : à l'équivalence, sa teinte persiste. $C_r = \\frac{5 \\times 0{,}0126 \\times 16{,}5}{12} \\approx 0{,}087$ mol/L. La solution est acidifiée car la réduction du permanganate consomme des ions $H^+$."
+          }
         }
       ],
       "exercises": [
@@ -1199,6 +1455,30 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le schéma du montage précise « solution de permanganate de potassium acidifiée »."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p05_relier",
+          "type": "match",
+          "prompt": "Dosage des ions fer II par le permanganate (exemple : 16,5 mL de permanganate à 0,0126 mol/L versés dans 12 mL de solution de fer II) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bilan à l'équivalence",
+              "right": "$n(Fe^{2+}) = 5 \\times n(MnO_4^-)$"
+            },
+            {
+              "left": "Signal de l'équivalence",
+              "right": "La teinte violette persiste"
+            },
+            {
+              "left": "Concentration en fer II de l'exemple",
+              "right": "Environ 0,087 mol/L"
+            },
+            {
+              "left": "Pourquoi acidifier ?",
+              "right": "La réduction consomme des ions $H^+$"
+            }
+          ],
+          "explanation": "5 ions fer II réagissent avec 1 ion permanganate : $n(Fe^{2+}) = 5\\,n(MnO_4^-)$. Le permanganate, violet, sert d'indicateur : à l'équivalence, sa teinte persiste. $C_r = \\frac{5 \\times 0{,}0126 \\times 16{,}5}{12} \\approx 0{,}087$ mol/L. La solution est acidifiée car la réduction du permanganate consomme des ions $H^+$."
         }
       ]
     },
@@ -1359,6 +1639,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$n(I_2) = 1{,}0 \\times 10^{-3}$ mol, donc $n(Cr_2O_7^{2-}) = \\frac{1{,}0 \\times 10^{-3}}{3} \\approx 3{,}3 \\times 10^{-4}$ mol, et $C = \\frac{3{,}3 \\times 10^{-4}}{0{,}020} \\approx 0{,}017$ mol par litre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la chaîne de dosage",
+          "stepTheme": "Retenir : relier la chaîne de dosage",
+          "stepBadge": "Retenir : relier la chaîne de dosage",
+          "paragraphText": "Le thiosulfate donne le diiode, qui donne le dichromate.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l09_couples_dosage_p06_relier",
+            "type": "match",
+            "prompt": "Du dichromate au diiode, puis au thiosulfate (20 mL de dichromate ; diiode dosé par 10 mL de thiosulfate à 0,2 mol/L) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thiosulfate versé",
+                "right": "$2 \\times 10^{-3}$ mol"
+              },
+              {
+                "left": "Diiode dosé",
+                "right": "$10^{-3}$ mol"
+              },
+              {
+                "left": "Diiode formé par un ion dichromate",
+                "right": "3 molécules"
+              },
+              {
+                "left": "Concentration du dichromate",
+                "right": "Environ $1{,}67 \\times 10^{-2}$ mol/L"
+              }
+            ],
+            "explanation": "$n(S_2O_3^{2-}) = 0{,}2 \\times 0{,}010 = 2 \\times 10^{-3}$ mol, donc $n(I_2) = \\frac{2 \\times 10^{-3}}{2} = 10^{-3}$ mol. Un dichromate donne 3 diiodes : $n = \\frac{10^{-3}}{3} \\approx 3{,}33 \\times 10^{-4}$ mol dans 20 mL, soit $\\approx 1{,}67 \\times 10^{-2}$ mol/L. Attention : 6 est le coefficient des iodures, pas du diiode."
+          }
         }
       ],
       "exercises": [
@@ -1439,6 +1751,30 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$n(I_2) = 1{,}0 \\times 10^{-3}$ mol, donc $n(Cr_2O_7^{2-}) = \\frac{1{,}0 \\times 10^{-3}}{3} \\approx 3{,}3 \\times 10^{-4}$ mol, et $C = \\frac{3{,}3 \\times 10^{-4}}{0{,}020} \\approx 0{,}017$ mol par litre."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p06_relier",
+          "type": "match",
+          "prompt": "Du dichromate au diiode, puis au thiosulfate (20 mL de dichromate ; diiode dosé par 10 mL de thiosulfate à 0,2 mol/L) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thiosulfate versé",
+              "right": "$2 \\times 10^{-3}$ mol"
+            },
+            {
+              "left": "Diiode dosé",
+              "right": "$10^{-3}$ mol"
+            },
+            {
+              "left": "Diiode formé par un ion dichromate",
+              "right": "3 molécules"
+            },
+            {
+              "left": "Concentration du dichromate",
+              "right": "Environ $1{,}67 \\times 10^{-2}$ mol/L"
+            }
+          ],
+          "explanation": "$n(S_2O_3^{2-}) = 0{,}2 \\times 0{,}010 = 2 \\times 10^{-3}$ mol, donc $n(I_2) = \\frac{2 \\times 10^{-3}}{2} = 10^{-3}$ mol. Un dichromate donne 3 diiodes : $n = \\frac{10^{-3}}{3} \\approx 3{,}33 \\times 10^{-4}$ mol dans 20 mL, soit $\\approx 1{,}67 \\times 10^{-2}$ mol/L. Attention : 6 est le coefficient des iodures, pas du diiode."
         }
       ]
     }

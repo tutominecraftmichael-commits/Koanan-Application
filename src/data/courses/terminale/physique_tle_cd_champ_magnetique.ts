@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les interactions magnétiques",
+          "stepTheme": "Retenir : relier les interactions magnétiques",
+          "stepBadge": "Retenir : relier les interactions magnétiques",
+          "paragraphText": "Aimants et bobines obéissent aux mêmes règles d'attraction et de répulsion.\nAvant de continuer, vérifie que tu sais ce qui se passe dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l06_champ_magnetique_p01_relier",
+            "type": "match",
+            "prompt": "Interactions magnétiques : relie chaque situation à ce qui se passe.",
+            "pairs": [
+              {
+                "left": "Deux pôles de même nom",
+                "right": "Se repoussent"
+              },
+              {
+                "left": "Deux pôles de noms différents",
+                "right": "S'attirent"
+              },
+              {
+                "left": "Bobine parcourue par un courant",
+                "right": "Se comporte comme un aimant"
+              },
+              {
+                "left": "Bobine sans courant",
+                "right": "Ne crée aucun champ"
+              }
+            ],
+            "explanation": "Même nom : répulsion ; noms différents : attraction. Une bobine parcourue par un courant a une face nord et une face sud comme un aimant ; c'est le courant qui crée le champ : sans courant, la bobine n'agit pas."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
+        },
+        {
+          "id": "terminale_c_physique_l06_champ_magnetique_p01_relier",
+          "type": "match",
+          "prompt": "Interactions magnétiques : relie chaque situation à ce qui se passe.",
+          "pairs": [
+            {
+              "left": "Deux pôles de même nom",
+              "right": "Se repoussent"
+            },
+            {
+              "left": "Deux pôles de noms différents",
+              "right": "S'attirent"
+            },
+            {
+              "left": "Bobine parcourue par un courant",
+              "right": "Se comporte comme un aimant"
+            },
+            {
+              "left": "Bobine sans courant",
+              "right": "Ne crée aucun champ"
+            }
+          ],
+          "explanation": "Même nom : répulsion ; noms différents : attraction. Une bobine parcourue par un courant a une face nord et une face sud comme un aimant ; c'est le courant qui crée le champ : sans courant, la bobine n'agit pas."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le champ magnétique est une grandeur définie en tout point de l'espace."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques de B",
+          "stepTheme": "Retenir : relier les caractéristiques de B",
+          "stepBadge": "Retenir : relier les caractéristiques de B",
+          "paragraphText": "Le vecteur champ magnétique se décrit comme tout vecteur : direction, sens, valeur.\nAvant de continuer, vérifie que tu sais comment on obtient chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l06_champ_magnetique_p02_relier",
+            "type": "match",
+            "prompt": "Vecteur champ magnétique B en un point M : relie chaque caractéristique à ce qui la donne.",
+            "pairs": [
+              {
+                "left": "Direction de B en M",
+                "right": "L'axe d'une aiguille aimantée placée en M"
+              },
+              {
+                "left": "Sens de B",
+                "right": "Du sud vers le nord de l'aiguille"
+              },
+              {
+                "left": "Unité de B",
+                "right": "Le tesla (T)"
+              },
+              {
+                "left": "Appareil de mesure de B",
+                "right": "Le teslamètre"
+              }
+            ],
+            "explanation": "En M, B a la direction de l'axe de l'aiguille aimantée et va de son pôle sud vers son pôle nord. Sa valeur s'exprime en tesla (T) et se mesure au teslamètre."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le champ magnétique est une grandeur définie en tout point de l'espace."
+        },
+        {
+          "id": "terminale_c_physique_l06_champ_magnetique_p02_relier",
+          "type": "match",
+          "prompt": "Vecteur champ magnétique B en un point M : relie chaque caractéristique à ce qui la donne.",
+          "pairs": [
+            {
+              "left": "Direction de B en M",
+              "right": "L'axe d'une aiguille aimantée placée en M"
+            },
+            {
+              "left": "Sens de B",
+              "right": "Du sud vers le nord de l'aiguille"
+            },
+            {
+              "left": "Unité de B",
+              "right": "Le tesla (T)"
+            },
+            {
+              "left": "Appareil de mesure de B",
+              "right": "Le teslamètre"
+            }
+          ],
+          "explanation": "En M, B a la direction de l'axe de l'aiguille aimantée et va de son pôle sud vers son pôle nord. Sa valeur s'exprime en tesla (T) et se mesure au teslamètre."
         }
       ]
     },
@@ -631,6 +743,38 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mots du spectre magnétique",
+          "stepTheme": "Retenir : relier les mots du spectre magnétique",
+          "stepBadge": "Retenir : relier les mots du spectre magnétique",
+          "paragraphText": "Lignes de champ et spectres permettent de « voir » un champ magnétique.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa propriété, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l06_champ_magnetique_p03_relier",
+            "type": "match",
+            "prompt": "Lignes de champ : relie chaque notion à sa propriété.",
+            "pairs": [
+              {
+                "left": "Ligne de champ",
+                "right": "Tangente à B en chacun de ses points"
+              },
+              {
+                "left": "Spectre magnétique",
+                "right": "Ensemble des lignes de champ d'une source"
+              },
+              {
+                "left": "À l'extérieur d'un aimant",
+                "right": "Les lignes vont du nord vers le sud"
+              },
+              {
+                "left": "Deux lignes de champ",
+                "right": "Ne se coupent jamais"
+              }
+            ],
+            "explanation": "Une ligne de champ est tangente à B et orientée comme lui ; le spectre est l'ensemble de ces lignes. Hors de l'aimant, elles vont du pôle nord vers le pôle sud. B étant unique en chaque point, deux lignes ne peuvent pas se croiser."
+          }
         }
       ],
       "exercises": [
@@ -711,6 +855,30 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
+        },
+        {
+          "id": "terminale_c_physique_l06_champ_magnetique_p03_relier",
+          "type": "match",
+          "prompt": "Lignes de champ : relie chaque notion à sa propriété.",
+          "pairs": [
+            {
+              "left": "Ligne de champ",
+              "right": "Tangente à B en chacun de ses points"
+            },
+            {
+              "left": "Spectre magnétique",
+              "right": "Ensemble des lignes de champ d'une source"
+            },
+            {
+              "left": "À l'extérieur d'un aimant",
+              "right": "Les lignes vont du nord vers le sud"
+            },
+            {
+              "left": "Deux lignes de champ",
+              "right": "Ne se coupent jamais"
+            }
+          ],
+          "explanation": "Une ligne de champ est tangente à B et orientée comme lui ; le spectre est l'ensemble de ces lignes. Hors de l'aimant, elles vont du pôle nord vers le pôle sud. B étant unique en chaque point, deux lignes ne peuvent pas se croiser."
         }
       ]
     },
@@ -864,6 +1032,38 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le sens de B est entièrement déterminé par celui du courant (règle du bonhomme d'Ampère)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés du solénoïde",
+          "stepTheme": "Retenir : relier les propriétés du solénoïde",
+          "stepBadge": "Retenir : relier les propriétés du solénoïde",
+          "paragraphText": "Le solénoïde est la source de champ uniforme la plus utilisée au laboratoire.\nAvant de continuer, vérifie que tu connais ses propriétés, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l06_champ_magnetique_p04_relier",
+            "type": "match",
+            "prompt": "Solénoïde parcouru par un courant : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solénoïde",
+                "right": "Bobine de longueur L ≥ 10 R"
+              },
+              {
+                "left": "Champ intérieur",
+                "right": "Uniforme, parallèle à l'axe"
+              },
+              {
+                "left": "Sens du champ intérieur",
+                "right": "Règle du bonhomme d'Ampère"
+              },
+              {
+                "left": "Face nord",
+                "right": "Face par où sortent les lignes de champ"
+              }
+            ],
+            "explanation": "Un solénoïde a une longueur au moins dix fois supérieure à son rayon ; son champ intérieur est uniforme et dirigé selon l'axe, avec un sens donné par le bonhomme d'Ampère. Les lignes sortent par la face nord et entrent par la face sud."
+          }
         }
       ],
       "exercises": [
@@ -944,6 +1144,30 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le sens de B est entièrement déterminé par celui du courant (règle du bonhomme d'Ampère)."
+        },
+        {
+          "id": "terminale_c_physique_l06_champ_magnetique_p04_relier",
+          "type": "match",
+          "prompt": "Solénoïde parcouru par un courant : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solénoïde",
+              "right": "Bobine de longueur L ≥ 10 R"
+            },
+            {
+              "left": "Champ intérieur",
+              "right": "Uniforme, parallèle à l'axe"
+            },
+            {
+              "left": "Sens du champ intérieur",
+              "right": "Règle du bonhomme d'Ampère"
+            },
+            {
+              "left": "Face nord",
+              "right": "Face par où sortent les lignes de champ"
+            }
+          ],
+          "explanation": "Un solénoïde a une longueur au moins dix fois supérieure à son rayon ; son champ intérieur est uniforme et dirigé selon l'axe, avec un sens donné par le bonhomme d'Ampère. Les lignes sortent par la face nord et entrent par la face sud."
         }
       ]
     },
@@ -1097,6 +1321,38 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par définition, n = N/L (spires par mètre) ; inversement N = n·L."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les termes de B = μ₀·n·I",
+          "stepTheme": "Retenir : relier les termes de B = μ₀·n·I",
+          "stepBadge": "Retenir : relier les termes de B = μ₀·n·I",
+          "paragraphText": "La formule du champ dans un solénoïde contient trois grandeurs à bien distinguer.\nAvant de continuer, vérifie que tu sais ce que représente chaque symbole, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l06_champ_magnetique_p05_relier",
+            "type": "match",
+            "prompt": "Champ dans un solénoïde, B = μ₀·n·I : relie chaque symbole à ce qu'il représente.",
+            "pairs": [
+              {
+                "left": "B",
+                "right": "Champ magnétique à l'intérieur (en T)"
+              },
+              {
+                "left": "μ₀",
+                "right": "Perméabilité du vide : 4π × 10⁻⁷ SI"
+              },
+              {
+                "left": "n = N/L",
+                "right": "Nombre de spires par mètre"
+              },
+              {
+                "left": "N",
+                "right": "Nombre total de spires"
+              }
+            ],
+            "explanation": "B = μ₀·n·I donne le champ intérieur en tesla ; μ₀ = 4π × 10⁻⁷ SI ; n est le nombre de spires par mètre, à ne pas confondre avec N, le nombre total de spires : n = N/L."
+          }
         }
       ],
       "exercises": [
@@ -1177,6 +1433,30 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par définition, n = N/L (spires par mètre) ; inversement N = n·L."
+        },
+        {
+          "id": "terminale_c_physique_l06_champ_magnetique_p05_relier",
+          "type": "match",
+          "prompt": "Champ dans un solénoïde, B = μ₀·n·I : relie chaque symbole à ce qu'il représente.",
+          "pairs": [
+            {
+              "left": "B",
+              "right": "Champ magnétique à l'intérieur (en T)"
+            },
+            {
+              "left": "μ₀",
+              "right": "Perméabilité du vide : 4π × 10⁻⁷ SI"
+            },
+            {
+              "left": "n = N/L",
+              "right": "Nombre de spires par mètre"
+            },
+            {
+              "left": "N",
+              "right": "Nombre total de spires"
+            }
+          ],
+          "explanation": "B = μ₀·n·I donne le champ intérieur en tesla ; μ₀ = 4π × 10⁻⁷ SI ; n est le nombre de spires par mètre, à ne pas confondre avec N, le nombre total de spires : n = N/L."
         }
       ]
     },
@@ -1335,6 +1615,38 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "B₀ = Bh·tan(30°) = 1,15 × 10⁻⁵ T ; 2,3 × 10⁻⁵ T est le champ résultant, somme vectorielle des deux champs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier mesures et compositions",
+          "stepTheme": "Retenir : relier mesures et compositions",
+          "stepBadge": "Retenir : relier mesures et compositions",
+          "paragraphText": "Mesurer un champ ou composer deux champs : chaque résultat a sa formule.\nAvant de continuer, vérifie que tu sais à quoi correspond chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l06_champ_magnetique_p06_relier",
+            "type": "match",
+            "prompt": "Solénoïde et champ terrestre horizontal Bh : relie chaque écriture à ce qu'elle représente.",
+            "pairs": [
+              {
+                "left": "Droite B = f(I) passant par l'origine",
+                "right": "B est proportionnel à I"
+              },
+              {
+                "left": "k = μ₀·n",
+                "right": "La pente de la droite B = f(I)"
+              },
+              {
+                "left": "B₀ = Bh·tan α",
+                "right": "Le champ du solénoïde"
+              },
+              {
+                "left": "√(B₀² + Bh²)",
+                "right": "Le champ résultant"
+              }
+            ],
+            "explanation": "Une droite passant par l'origine traduit B = k·I, et l'identification donne k = μ₀·n. Quand le champ du solénoïde B₀ est perpendiculaire à Bh, l'aiguille dévie de α : B₀ = Bh·tan α, et le champ résultant vaut √(B₀² + Bh²)."
+          }
         }
       ],
       "exercises": [
@@ -1415,6 +1727,30 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "B₀ = Bh·tan(30°) = 1,15 × 10⁻⁵ T ; 2,3 × 10⁻⁵ T est le champ résultant, somme vectorielle des deux champs."
+        },
+        {
+          "id": "terminale_c_physique_l06_champ_magnetique_p06_relier",
+          "type": "match",
+          "prompt": "Solénoïde et champ terrestre horizontal Bh : relie chaque écriture à ce qu'elle représente.",
+          "pairs": [
+            {
+              "left": "Droite B = f(I) passant par l'origine",
+              "right": "B est proportionnel à I"
+            },
+            {
+              "left": "k = μ₀·n",
+              "right": "La pente de la droite B = f(I)"
+            },
+            {
+              "left": "B₀ = Bh·tan α",
+              "right": "Le champ du solénoïde"
+            },
+            {
+              "left": "√(B₀² + Bh²)",
+              "right": "Le champ résultant"
+            }
+          ],
+          "explanation": "Une droite passant par l'origine traduit B = k·I, et l'identification donne k = μ₀·n. Quand le champ du solénoïde B₀ est perpendiculaire à Bh, l'aiguille dévie de α : B₀ = Bh·tan α, et le champ résultant vaut √(B₀² + Bh²)."
         }
       ]
     }

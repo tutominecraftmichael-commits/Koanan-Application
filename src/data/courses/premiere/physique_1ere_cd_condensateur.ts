@@ -165,6 +165,38 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le condensateur électrochimique est polarisé : il a un sens de branchement imposé."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier charge et décharge",
+          "stepTheme": "Retenir : relier charge et décharge",
+          "stepBadge": "Retenir : relier charge et décharge",
+          "paragraphText": "Deux armatures, des charges opposées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l04_condensateur_p01_relier",
+            "type": "match",
+            "prompt": "Généralités sur le condensateur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condensateur",
+                "right": "Deux conducteurs séparés par un isolant"
+              },
+              {
+                "left": "Diélectrique",
+                "right": "L'isolant entre les armatures"
+              },
+              {
+                "left": "Charge du condensateur",
+                "right": "$Q = Q_A = -Q_B$"
+              },
+              {
+                "left": "Courant de charge",
+                "right": "Transitoire"
+              }
+            ],
+            "explanation": "Un condensateur est formé de deux armatures conductrices proches, séparées par un isolant, le diélectrique. Chargé, il porte $Q_A = -Q_B$ ; sa charge est celle de l'armature positive, $Q = Q_A$. Le courant de charge est transitoire ; à la décharge, il circule en sens inverse."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le condensateur électrochimique est polarisé : il a un sens de branchement imposé."
+        },
+        {
+          "id": "premiere_c_physique_l04_condensateur_p01_relier",
+          "type": "match",
+          "prompt": "Généralités sur le condensateur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condensateur",
+              "right": "Deux conducteurs séparés par un isolant"
+            },
+            {
+              "left": "Diélectrique",
+              "right": "L'isolant entre les armatures"
+            },
+            {
+              "left": "Charge du condensateur",
+              "right": "$Q = Q_A = -Q_B$"
+            },
+            {
+              "left": "Courant de charge",
+              "right": "Transitoire"
+            }
+          ],
+          "explanation": "Un condensateur est formé de deux armatures conductrices proches, séparées par un isolant, le diélectrique. Chargé, il porte $Q_A = -Q_B$ ; sa charge est celle de l'armature positive, $Q = Q_A$. Le courant de charge est transitoire ; à la décharge, il circule en sens inverse."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "q = I0 × Δt = 5,5·10⁻³ × 20·10⁻³ = 110 µC, puis U = q divisé par C = 110 µC divisé par 2,2 µF = 50 V."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la capacité",
+          "stepTheme": "Retenir : relier la capacité",
+          "stepBadge": "Retenir : relier la capacité",
+          "paragraphText": "La charge est proportionnelle à la tension.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l04_condensateur_p02_relier",
+            "type": "match",
+            "prompt": "La capacité d'un condensateur (exemples : $Q = 10^{-7}$ C sous 20 V ; 0,5 µC sous 5 V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Relation charge-tension",
+                "right": "$Q = C \\times U$"
+              },
+              {
+                "left": "Unité de la capacité",
+                "right": "Le farad"
+              },
+              {
+                "left": "Capacité pour $10^{-7}$ C sous 20 V",
+                "right": "5 nF"
+              },
+              {
+                "left": "Capacité pour 0,5 µC sous 5 V",
+                "right": "0,1 µF"
+              }
+            ],
+            "explanation": "$Q = C \\times U$ : la capacité $C = \\frac{Q}{U}$ s'exprime en farads, une très grande unité. $C = \\frac{10^{-7}}{20} = 5 \\times 10^{-9}$ F = 5 nF. $C = \\frac{0{,}5 \\times 10^{-6}}{5} = 10^{-7}$ F = 0,1 µF. Attention aux exposants : µ = $10^{-6}$, n = $10^{-9}$."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "q = I0 × Δt = 5,5·10⁻³ × 20·10⁻³ = 110 µC, puis U = q divisé par C = 110 µC divisé par 2,2 µF = 50 V."
+        },
+        {
+          "id": "premiere_c_physique_l04_condensateur_p02_relier",
+          "type": "match",
+          "prompt": "La capacité d'un condensateur (exemples : $Q = 10^{-7}$ C sous 20 V ; 0,5 µC sous 5 V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Relation charge-tension",
+              "right": "$Q = C \\times U$"
+            },
+            {
+              "left": "Unité de la capacité",
+              "right": "Le farad"
+            },
+            {
+              "left": "Capacité pour $10^{-7}$ C sous 20 V",
+              "right": "5 nF"
+            },
+            {
+              "left": "Capacité pour 0,5 µC sous 5 V",
+              "right": "0,1 µF"
+            }
+          ],
+          "explanation": "$Q = C \\times U$ : la capacité $C = \\frac{Q}{U}$ s'exprime en farads, une très grande unité. $C = \\frac{10^{-7}}{20} = 5 \\times 10^{-9}$ F = 5 nF. $C = \\frac{0{,}5 \\times 10^{-6}}{5} = 10^{-7}$ F = 0,1 µF. Attention aux exposants : µ = $10^{-6}$, n = $10^{-9}$."
         }
       ]
     },
@@ -662,6 +774,38 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C = ε0 × εr × S divisé par d, soit εr fois la capacité à vide : la capacité est multipliée par 5."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le condensateur plan",
+          "stepTheme": "Retenir : relier le condensateur plan",
+          "stepBadge": "Retenir : relier le condensateur plan",
+          "paragraphText": "Surface, épaisseur et diélectrique fixent la capacité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l04_condensateur_p03_relier",
+            "type": "match",
+            "prompt": "Capacité d'un condensateur plan et limites d'utilisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Capacité d'un condensateur plan (vide)",
+                "right": "$\\frac{\\varepsilon_0 \\times S}{d}$"
+              },
+              {
+                "left": "Diélectrique de permittivité relative $\\varepsilon_r$",
+                "right": "Capacité multipliée par $\\varepsilon_r$"
+              },
+              {
+                "left": "Tension de claquage",
+                "right": "Au-delà, le condensateur est détruit"
+              },
+              {
+                "left": "Champ disruptif",
+                "right": "$E_d = \\frac{U_c}{d}$"
+              }
+            ],
+            "explanation": "Dans le vide, $C = \\frac{\\varepsilon_0 S}{d}$ : C croît avec S et diminue quand d augmente. Un diélectrique multiplie la capacité par $\\varepsilon_r$. La tension nominale est la tension de fonctionnement ; au-delà de la tension de claquage, le diélectrique est détruit. Champ disruptif : $E_d = \\frac{U_c}{d}$."
+          }
         }
       ],
       "exercises": [
@@ -755,6 +899,30 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C = ε0 × εr × S divisé par d, soit εr fois la capacité à vide : la capacité est multipliée par 5."
+        },
+        {
+          "id": "premiere_c_physique_l04_condensateur_p03_relier",
+          "type": "match",
+          "prompt": "Capacité d'un condensateur plan et limites d'utilisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Capacité d'un condensateur plan (vide)",
+              "right": "$\\frac{\\varepsilon_0 \\times S}{d}$"
+            },
+            {
+              "left": "Diélectrique de permittivité relative $\\varepsilon_r$",
+              "right": "Capacité multipliée par $\\varepsilon_r$"
+            },
+            {
+              "left": "Tension de claquage",
+              "right": "Au-delà, le condensateur est détruit"
+            },
+            {
+              "left": "Champ disruptif",
+              "right": "$E_d = \\frac{U_c}{d}$"
+            }
+          ],
+          "explanation": "Dans le vide, $C = \\frac{\\varepsilon_0 S}{d}$ : C croît avec S et diminue quand d augmente. Un diélectrique multiplie la capacité par $\\varepsilon_r$. La tension nominale est la tension de fonctionnement ; au-delà de la tension de claquage, le diélectrique est détruit. Champ disruptif : $E_d = \\frac{U_c}{d}$."
         }
       ]
     },
@@ -913,6 +1081,38 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C2 et C3 en dérivation donnent 6 µF ; en série avec 3 µF : (3 × 6) divisé par (3 + 6) = 2 µF."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les associations",
+          "stepTheme": "Retenir : relier les associations",
+          "stepBadge": "Retenir : relier les associations",
+          "paragraphText": "Parallèle : on additionne ; série : on additionne les inverses.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l04_condensateur_p04_relier",
+            "type": "match",
+            "prompt": "Association de condensateurs (exemples : 0,10 µF et 0,60 µF en parallèle ; 2 µF, 0,5 µF et 1,5 µF en série) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "En parallèle",
+                "right": "$C_{eq} = C_1 + C_2 + \\dots$"
+              },
+              {
+                "left": "En série",
+                "right": "$\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots$"
+              },
+              {
+                "left": "0,10 µF et 0,60 µF en parallèle",
+                "right": "0,70 µF"
+              },
+              {
+                "left": "2 µF, 0,5 µF et 1,5 µF en série",
+                "right": "Environ 0,32 µF"
+              }
+            ],
+            "explanation": "En parallèle, les capacités s'ajoutent : $0{,}10 + 0{,}60 = 0{,}70$ µF. En série, tous portent la même charge et les inverses s'ajoutent : $\\frac{1}{2} + \\frac{1}{0{,}5} + \\frac{1}{1{,}5} \\approx 3{,}17$, donc $C_{eq} \\approx 0{,}32$ µF, plus petite que la plus petite capacité."
+          }
         }
       ],
       "exercises": [
@@ -993,6 +1193,30 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C2 et C3 en dérivation donnent 6 µF ; en série avec 3 µF : (3 × 6) divisé par (3 + 6) = 2 µF."
+        },
+        {
+          "id": "premiere_c_physique_l04_condensateur_p04_relier",
+          "type": "match",
+          "prompt": "Association de condensateurs (exemples : 0,10 µF et 0,60 µF en parallèle ; 2 µF, 0,5 µF et 1,5 µF en série) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "En parallèle",
+              "right": "$C_{eq} = C_1 + C_2 + \\dots$"
+            },
+            {
+              "left": "En série",
+              "right": "$\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots$"
+            },
+            {
+              "left": "0,10 µF et 0,60 µF en parallèle",
+              "right": "0,70 µF"
+            },
+            {
+              "left": "2 µF, 0,5 µF et 1,5 µF en série",
+              "right": "Environ 0,32 µF"
+            }
+          ],
+          "explanation": "En parallèle, les capacités s'ajoutent : $0{,}10 + 0{,}60 = 0{,}70$ µF. En série, tous portent la même charge et les inverses s'ajoutent : $\\frac{1}{2} + \\frac{1}{0{,}5} + \\frac{1}{1{,}5} \\approx 3{,}17$, donc $C_{eq} \\approx 0{,}32$ µF, plus petite que la plus petite capacité."
         }
       ]
     },
@@ -1146,6 +1370,38 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La charge 5·10⁻⁴ C se conserve et se répartit sur 5 + 5 = 10 µF : U = 5·10⁻⁴ / 10·10⁻⁶ = 50 V."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie du condensateur",
+          "stepTheme": "Retenir : relier l'énergie du condensateur",
+          "stepBadge": "Retenir : relier l'énergie du condensateur",
+          "paragraphText": "Un condensateur chargé stocke de l'énergie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l04_condensateur_p05_relier",
+            "type": "match",
+            "prompt": "Énergie emmagasinée dans un condensateur (exemples : C = 2 200 µF stocke 58,19 J ; C = 2 µF sous 120 V) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie en fonction de C et U",
+                "right": "$\\frac{1}{2} \\times C \\times U^2$"
+              },
+              {
+                "left": "Énergie en fonction de Q et C",
+                "right": "$\\frac{Q^2}{2C}$"
+              },
+              {
+                "left": "Tension pour 58,19 J avec 2 200 µF",
+                "right": "230 V"
+              },
+              {
+                "left": "Énergie de 2 µF sous 120 V",
+                "right": "$1{,}44 \\times 10^{-2}$ J"
+              }
+            ],
+            "explanation": "$E = \\frac{1}{2} C U^2 = \\frac{Q^2}{2C} = \\frac{1}{2} Q U$. Avec 2 200 µF = $2{,}2 \\times 10^{-3}$ F : $U = \\sqrt{\\frac{2 \\times 58{,}19}{2{,}2 \\times 10^{-3}}} = \\sqrt{52\\,900} = 230$ V. Avec 2 µF sous 120 V : $E = \\frac{1}{2} \\times 2 \\times 10^{-6} \\times 120^2 = 1{,}44 \\times 10^{-2}$ J."
+          }
         }
       ],
       "exercises": [
@@ -1226,6 +1482,30 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La charge 5·10⁻⁴ C se conserve et se répartit sur 5 + 5 = 10 µF : U = 5·10⁻⁴ / 10·10⁻⁶ = 50 V."
+        },
+        {
+          "id": "premiere_c_physique_l04_condensateur_p05_relier",
+          "type": "match",
+          "prompt": "Énergie emmagasinée dans un condensateur (exemples : C = 2 200 µF stocke 58,19 J ; C = 2 µF sous 120 V) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie en fonction de C et U",
+              "right": "$\\frac{1}{2} \\times C \\times U^2$"
+            },
+            {
+              "left": "Énergie en fonction de Q et C",
+              "right": "$\\frac{Q^2}{2C}$"
+            },
+            {
+              "left": "Tension pour 58,19 J avec 2 200 µF",
+              "right": "230 V"
+            },
+            {
+              "left": "Énergie de 2 µF sous 120 V",
+              "right": "$1{,}44 \\times 10^{-2}$ J"
+            }
+          ],
+          "explanation": "$E = \\frac{1}{2} C U^2 = \\frac{Q^2}{2C} = \\frac{1}{2} Q U$. Avec 2 200 µF = $2{,}2 \\times 10^{-3}$ F : $U = \\sqrt{\\frac{2 \\times 58{,}19}{2{,}2 \\times 10^{-3}}} = \\sqrt{52\\,900} = 230$ V. Avec 2 µF sous 120 V : $E = \\frac{1}{2} \\times 2 \\times 10^{-6} \\times 120^2 = 1{,}44 \\times 10^{-2}$ J."
         }
       ]
     }

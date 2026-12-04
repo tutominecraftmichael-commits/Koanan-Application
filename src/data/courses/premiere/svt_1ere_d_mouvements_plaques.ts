@@ -157,6 +157,38 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’interprétation précise que ces zones instables subdivisent la lithosphère en vastes zones stables, les plaques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier zones actives et plaques",
+          "stepTheme": "Retenir : relier zones actives et plaques",
+          "stepBadge": "Retenir : relier zones actives et plaques",
+          "paragraphText": "Séismes et volcans dessinent les limites des plaques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_relier",
+            "type": "match",
+            "prompt": "Zones sismiques et volcaniques et plaques lithosphériques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Plaque lithosphérique",
+                "right": "Surface rigide, stable et mobile"
+              },
+              {
+                "left": "Bordures de plaques",
+                "right": "Zones actives et instables"
+              },
+              {
+                "left": "Zone circum-pacifique",
+                "right": "Autour de l'océan Pacifique"
+              },
+              {
+                "left": "Plaque arabique",
+                "right": "Exemple de plaque continentale"
+              }
+            ],
+            "explanation": "Séismes et volcans se concentrent dans les mêmes zones, comme la zone circum-pacifique. Ces zones actives et instables délimitent les plaques lithosphériques, vastes surfaces rigides, stables mais mobiles. Il existe des plaques continentales (arabique), océaniques (pacifique) et océano-continentales."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’interprétation précise que ces zones instables subdivisent la lithosphère en vastes zones stables, les plaques."
+        },
+        {
+          "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_relier",
+          "type": "match",
+          "prompt": "Zones sismiques et volcaniques et plaques lithosphériques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Plaque lithosphérique",
+              "right": "Surface rigide, stable et mobile"
+            },
+            {
+              "left": "Bordures de plaques",
+              "right": "Zones actives et instables"
+            },
+            {
+              "left": "Zone circum-pacifique",
+              "right": "Autour de l'océan Pacifique"
+            },
+            {
+              "left": "Plaque arabique",
+              "right": "Exemple de plaque continentale"
+            }
+          ],
+          "explanation": "Séismes et volcans se concentrent dans les mêmes zones, comme la zone circum-pacifique. Ces zones actives et instables délimitent les plaques lithosphériques, vastes surfaces rigides, stables mais mobiles. Il existe des plaques continentales (arabique), océaniques (pacifique) et océano-continentales."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Phrase de la leçon : la tectonique des plaques est le mouvement des plaques lithosphériques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'activité des fonds océaniques",
+          "stepTheme": "Retenir : relier l'activité des fonds océaniques",
+          "stepBadge": "Retenir : relier l'activité des fonds océaniques",
+          "paragraphText": "Au rift, l'océan fabrique sans cesse un nouveau plancher.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_relier",
+            "type": "match",
+            "prompt": "Dorsale, accrétion et expansion des fonds océaniques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rift",
+                "right": "Fossé au centre de la dorsale"
+              },
+              {
+                "left": "Accrétion",
+                "right": "Nouvelle croûte formée par du magma basaltique"
+              },
+              {
+                "left": "Âges du plancher océanique",
+                "right": "Symétriques par rapport au rift"
+              },
+              {
+                "left": "Plaines abyssales",
+                "right": "Reliefs plats des fonds océaniques"
+              }
+            ],
+            "explanation": "La dorsale médio-océanique porte en son centre un rift. Là, le magma basaltique forme sans cesse une nouvelle croûte océanique : c'est l'accrétion. Le plancher vieillit symétriquement de part et d'autre du rift, et les fonds océaniques s'élargissent : c'est l'expansion. Les plaines abyssales sont les reliefs plats."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Phrase de la leçon : la tectonique des plaques est le mouvement des plaques lithosphériques."
+        },
+        {
+          "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_relier",
+          "type": "match",
+          "prompt": "Dorsale, accrétion et expansion des fonds océaniques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rift",
+              "right": "Fossé au centre de la dorsale"
+            },
+            {
+              "left": "Accrétion",
+              "right": "Nouvelle croûte formée par du magma basaltique"
+            },
+            {
+              "left": "Âges du plancher océanique",
+              "right": "Symétriques par rapport au rift"
+            },
+            {
+              "left": "Plaines abyssales",
+              "right": "Reliefs plats des fonds océaniques"
+            }
+          ],
+          "explanation": "La dorsale médio-océanique porte en son centre un rift. Là, le magma basaltique forme sans cesse une nouvelle croûte océanique : c'est l'accrétion. Le plancher vieillit symétriquement de part et d'autre du rift, et les fonds océaniques s'élargissent : c'est l'expansion. Les plaines abyssales sont les reliefs plats."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’interprétation attribue le mouvement des grains à celui des molécules d’eau."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le moteur des plaques",
+          "stepTheme": "Retenir : relier le moteur des plaques",
+          "stepBadge": "Retenir : relier le moteur des plaques",
+          "paragraphText": "La chaleur interne fait tourner la matière comme dans une casserole.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_relier",
+            "type": "match",
+            "prompt": "Courants de convection et énergie interne du globe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Courant de convection",
+                "right": "Chaleur transportée d'une zone chaude à une froide"
+              },
+              {
+                "left": "Énergie interne du globe",
+                "right": "Désintégration d'éléments radioactifs"
+              },
+              {
+                "left": "Grains de riz dans l'eau bouillante",
+                "right": "Trajet circulaire"
+              },
+              {
+                "left": "Dorsale",
+                "right": "Siège de la tectonique, pas son moteur"
+              }
+            ],
+            "explanation": "Dans l'eau chauffée, les grains de riz décrivent des trajets circulaires : ce sont des courants de convection. De même, la désintégration de l'uranium, du thorium et du potassium radioactifs du manteau chauffe l'asthénosphère et y entretient des courants de convection, véritable moteur des plaques. La dorsale n'en est que le siège."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’interprétation attribue le mouvement des grains à celui des molécules d’eau."
+        },
+        {
+          "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_relier",
+          "type": "match",
+          "prompt": "Courants de convection et énergie interne du globe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Courant de convection",
+              "right": "Chaleur transportée d'une zone chaude à une froide"
+            },
+            {
+              "left": "Énergie interne du globe",
+              "right": "Désintégration d'éléments radioactifs"
+            },
+            {
+              "left": "Grains de riz dans l'eau bouillante",
+              "right": "Trajet circulaire"
+            },
+            {
+              "left": "Dorsale",
+              "right": "Siège de la tectonique, pas son moteur"
+            }
+          ],
+          "explanation": "Dans l'eau chauffée, les grains de riz décrivent des trajets circulaires : ce sont des courants de convection. De même, la désintégration de l'uranium, du thorium et du potassium radioactifs du manteau chauffe l'asthénosphère et y entretient des courants de convection, véritable moteur des plaques. La dorsale n'en est que le siège."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est l’exemple introductif de la leçon, une rencontre de plaques à l’origine d’une chaîne de montagnes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier subduction, obduction et collision",
+          "stepTheme": "Retenir : relier subduction, obduction et collision",
+          "stepBadge": "Retenir : relier subduction, obduction et collision",
+          "paragraphText": "Quand deux plaques se rapprochent, l'une doit céder.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_relier",
+            "type": "match",
+            "prompt": "Les conséquences des mouvements des plaques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Divergence",
+                "right": "Deux plaques s'écartent"
+              },
+              {
+                "left": "Subduction",
+                "right": "Plaque océanique qui plonge sous une autre"
+              },
+              {
+                "left": "Obduction",
+                "right": "Lithosphère océanique sur un continent"
+              },
+              {
+                "left": "Himalaya",
+                "right": "Collision entre l'Inde et l'Asie"
+              }
+            ],
+            "explanation": "La divergence sépare deux plaques et ouvre les océans. En convergence, une plaque océanique peut s'enfoncer sous une autre (subduction : fosses, volcans, séismes, métamorphisme) ou chevaucher un continent (obduction). Quand deux continents s'affrontent, c'est la collision, comme pour l'Himalaya, entre l'Inde et l'Asie."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est l’exemple introductif de la leçon, une rencontre de plaques à l’origine d’une chaîne de montagnes."
+        },
+        {
+          "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_relier",
+          "type": "match",
+          "prompt": "Les conséquences des mouvements des plaques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Divergence",
+              "right": "Deux plaques s'écartent"
+            },
+            {
+              "left": "Subduction",
+              "right": "Plaque océanique qui plonge sous une autre"
+            },
+            {
+              "left": "Obduction",
+              "right": "Lithosphère océanique sur un continent"
+            },
+            {
+              "left": "Himalaya",
+              "right": "Collision entre l'Inde et l'Asie"
+            }
+          ],
+          "explanation": "La divergence sépare deux plaques et ouvre les océans. En convergence, une plaque océanique peut s'enfoncer sous une autre (subduction : fosses, volcans, séismes, métamorphisme) ou chevaucher un continent (obduction). Quand deux continents s'affrontent, c'est la collision, comme pour l'Himalaya, entre l'Inde et l'Asie."
         }
       ]
     }

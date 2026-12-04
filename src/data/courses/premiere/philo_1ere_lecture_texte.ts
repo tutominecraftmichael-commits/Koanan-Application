@@ -162,6 +162,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le texte d’Epictète a pour thème la tenue du philosophe et de son disciple."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la méthode de lecture de texte",
+          "stepTheme": "Retenir : relier la méthode de lecture de texte",
+          "stepBadge": "Retenir : relier la méthode de lecture de texte",
+          "paragraphText": "On ne critique pas un texte qu'on n'a pas expliqué.\nAvant de continuer, vérifie que tu sais relier chaque étape à son rang, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l01_lecture_texte_p01_relier",
+            "type": "match",
+            "prompt": "Les étapes de la méthode de lecture de texte : relie chaque étape à son rang.",
+            "pairs": [
+              {
+                "left": "Explication littérale",
+                "right": "Première étape"
+              },
+              {
+                "left": "Problématique du texte",
+                "right": "Deuxième étape"
+              },
+              {
+                "left": "Explication méthodique",
+                "right": "Troisième étape"
+              },
+              {
+                "left": "Critique du texte",
+                "right": "Quatrième étape"
+              }
+            ],
+            "explanation": "La méthode de lecture de texte dégage le sens d'un texte en quatre étapes, dans cet ordre : explication littérale, problématique, explication méthodique, critique. On ne peut critiquer un texte qu'on n'a pas d'abord compris."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le texte d’Epictète a pour thème la tenue du philosophe et de son disciple."
+        },
+        {
+          "id": "premiere_philo_methodologie_l01_lecture_texte_p01_relier",
+          "type": "match",
+          "prompt": "Les étapes de la méthode de lecture de texte : relie chaque étape à son rang.",
+          "pairs": [
+            {
+              "left": "Explication littérale",
+              "right": "Première étape"
+            },
+            {
+              "left": "Problématique du texte",
+              "right": "Deuxième étape"
+            },
+            {
+              "left": "Explication méthodique",
+              "right": "Troisième étape"
+            },
+            {
+              "left": "Critique du texte",
+              "right": "Quatrième étape"
+            }
+          ],
+          "explanation": "La méthode de lecture de texte dégage le sens d'un texte en quatre étapes, dans cet ordre : explication littérale, problématique, explication méthodique, critique. On ne peut critiquer un texte qu'on n'a pas d'abord compris."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Beauté intérieure : qualité morale, vertu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'explication littérale",
+          "stepTheme": "Retenir : relier l'explication littérale",
+          "stepBadge": "Retenir : relier l'explication littérale",
+          "paragraphText": "Difficile et essentiel ne veulent pas dire la même chose.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l01_lecture_texte_p02_relier",
+            "type": "match",
+            "prompt": "L'explication littérale d'un texte d'Epictète sur le philosophe malpropre : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mot difficile",
+                "right": "Demande un effort de compréhension"
+              },
+              {
+                "left": "Mot essentiel",
+                "right": "Indispensable à la compréhension du texte"
+              },
+              {
+                "left": "« Cachot » chez Epictète",
+                "right": "Prison"
+              },
+              {
+                "left": "« Beauté intérieure » chez Epictète",
+                "right": "Qualité morale, vertu"
+              }
+            ],
+            "explanation": "L'explication littérale recense et définit, toujours selon le contexte, les mots et expressions essentiels ou difficiles. Un mot difficile exige un effort du lecteur ; un mot essentiel est indispensable au sens. Chez Epictète, « cachot » signifie prison et « beauté intérieure » la vertu."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Beauté intérieure : qualité morale, vertu."
+        },
+        {
+          "id": "premiere_philo_methodologie_l01_lecture_texte_p02_relier",
+          "type": "match",
+          "prompt": "L'explication littérale d'un texte d'Epictète sur le philosophe malpropre : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mot difficile",
+              "right": "Demande un effort de compréhension"
+            },
+            {
+              "left": "Mot essentiel",
+              "right": "Indispensable à la compréhension du texte"
+            },
+            {
+              "left": "« Cachot » chez Epictète",
+              "right": "Prison"
+            },
+            {
+              "left": "« Beauté intérieure » chez Epictète",
+              "right": "Qualité morale, vertu"
+            }
+          ],
+          "explanation": "L'explication littérale recense et définit, toujours selon le contexte, les mots et expressions essentiels ou difficiles. Un mot difficile exige un effort du lecteur ; un mot essentiel est indispensable au sens. Chez Epictète, « cachot » signifie prison et « beauté intérieure » la vertu."
         }
       ]
     },
@@ -621,6 +733,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "« Donc » introduit ce qui découle de ce qui précède : il marque la conséquence."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les connecteurs logiques",
+          "stepTheme": "Retenir : relier les connecteurs logiques",
+          "stepBadge": "Retenir : relier les connecteurs logiques",
+          "paragraphText": "Chaque connecteur a une fonction précise dans le texte.\nAvant de continuer, vérifie que tu sais relier chaque connecteur à sa fonction, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l01_lecture_texte_p03_relier",
+            "type": "match",
+            "prompt": "Connecteurs relevés dans un texte d'Epictète : relie chaque connecteur à sa fonction.",
+            "pairs": [
+              {
+                "left": "« Si »",
+                "right": "Supposition"
+              },
+              {
+                "left": "« Donc »",
+                "right": "Conséquence"
+              },
+              {
+                "left": "« Car »",
+                "right": "Justification"
+              },
+              {
+                "left": "« Ne… que »",
+                "right": "Restriction"
+              }
+            ],
+            "explanation": "Les connecteurs logiques relient mots, idées et paragraphes et assurent la cohérence du texte. Dans le texte d'Epictète : « si » marque la supposition, « donc » la conséquence, « car » la justification, « comme » la comparaison, « et » l'addition, « ne… que » la restriction."
+          }
         }
       ],
       "exercises": [
@@ -701,6 +845,30 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "« Donc » introduit ce qui découle de ce qui précède : il marque la conséquence."
+        },
+        {
+          "id": "premiere_philo_methodologie_l01_lecture_texte_p03_relier",
+          "type": "match",
+          "prompt": "Connecteurs relevés dans un texte d'Epictète : relie chaque connecteur à sa fonction.",
+          "pairs": [
+            {
+              "left": "« Si »",
+              "right": "Supposition"
+            },
+            {
+              "left": "« Donc »",
+              "right": "Conséquence"
+            },
+            {
+              "left": "« Car »",
+              "right": "Justification"
+            },
+            {
+              "left": "« Ne… que »",
+              "right": "Restriction"
+            }
+          ],
+          "explanation": "Les connecteurs logiques relient mots, idées et paragraphes et assurent la cohérence du texte. Dans le texte d'Epictète : « si » marque la supposition, « donc » la conséquence, « car » la justification, « comme » la comparaison, « et » l'addition, « ne… que » la restriction."
         }
       ]
     },
@@ -849,6 +1017,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le problème est une question ; la tenue du philosophe est le thème."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les items de la problématique",
+          "stepTheme": "Retenir : relier les items de la problématique",
+          "stepBadge": "Retenir : relier les items de la problématique",
+          "paragraphText": "Chaque item répond à une question de la grille de lecture.\nAvant de continuer, vérifie que tu sais relier chaque item à sa question, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l01_lecture_texte_p04_relier",
+            "type": "match",
+            "prompt": "La problématique : relie chaque item à la question ou à la définition qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thème",
+                "right": "De quoi parle le texte ?"
+              },
+              {
+                "left": "Problème",
+                "right": "Question à laquelle l'auteur répond"
+              },
+              {
+                "left": "Thèse",
+                "right": "Réponse de l'auteur"
+              },
+              {
+                "left": "Antithèse",
+                "right": "Point de vue opposé à celui de l'auteur"
+              }
+            ],
+            "explanation": "La problématique rassemble les items de la grille de lecture. Le thème dit de quoi parle le texte ; le problème est la question à laquelle l'auteur répond ; la thèse est sa réponse ; l'antithèse, un point de vue opposé ou différent. On s'appuie sur les indices du texte : mots fréquents, phrases clés, exemples."
+          }
         }
       ],
       "exercises": [
@@ -929,6 +1129,30 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le problème est une question ; la tenue du philosophe est le thème."
+        },
+        {
+          "id": "premiere_philo_methodologie_l01_lecture_texte_p04_relier",
+          "type": "match",
+          "prompt": "La problématique : relie chaque item à la question ou à la définition qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thème",
+              "right": "De quoi parle le texte ?"
+            },
+            {
+              "left": "Problème",
+              "right": "Question à laquelle l'auteur répond"
+            },
+            {
+              "left": "Thèse",
+              "right": "Réponse de l'auteur"
+            },
+            {
+              "left": "Antithèse",
+              "right": "Point de vue opposé à celui de l'auteur"
+            }
+          ],
+          "explanation": "La problématique rassemble les items de la grille de lecture. Le thème dit de quoi parle le texte ; le problème est la question à laquelle l'auteur répond ; la thèse est sa réponse ; l'antithèse, un point de vue opposé ou différent. On s'appuie sur les indices du texte : mots fréquents, phrases clés, exemples."
         }
       ]
     },
@@ -1077,6 +1301,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La valeur ou l’intérêt du texte, c’est l’enjeu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier intention, enjeu et structure",
+          "stepTheme": "Retenir : relier intention, enjeu et structure",
+          "stepBadge": "Retenir : relier intention, enjeu et structure",
+          "paragraphText": "L'intention est immédiate, l'enjeu lointain.\nAvant de continuer, vérifie que tu sais relier chaque item à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l01_lecture_texte_p05_relier",
+            "type": "match",
+            "prompt": "Intention, enjeu et structure logique d'un texte : relie chaque item à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Intention",
+                "right": "Objectif immédiat de l'auteur"
+              },
+              {
+                "left": "Enjeu",
+                "right": "Objectif lointain, intérêt du texte"
+              },
+              {
+                "left": "Structure logique",
+                "right": "Mouvements du texte et leurs idées"
+              },
+              {
+                "left": "Indice de l'intention chez Epictète",
+                "right": "Ton ironique et polémique"
+              }
+            ],
+            "explanation": "L'intention est l'objectif immédiat de l'auteur ; l'enjeu, son objectif lointain ou l'intérêt du texte. La structure logique identifie les mouvements et leurs idées principales. Chez Epictète, le ton ironique et polémique révèle l'intention ; le texte a deux mouvements."
+          }
         }
       ],
       "exercises": [
@@ -1157,6 +1413,30 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La valeur ou l’intérêt du texte, c’est l’enjeu."
+        },
+        {
+          "id": "premiere_philo_methodologie_l01_lecture_texte_p05_relier",
+          "type": "match",
+          "prompt": "Intention, enjeu et structure logique d'un texte : relie chaque item à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Intention",
+              "right": "Objectif immédiat de l'auteur"
+            },
+            {
+              "left": "Enjeu",
+              "right": "Objectif lointain, intérêt du texte"
+            },
+            {
+              "left": "Structure logique",
+              "right": "Mouvements du texte et leurs idées"
+            },
+            {
+              "left": "Indice de l'intention chez Epictète",
+              "right": "Ton ironique et polémique"
+            }
+          ],
+          "explanation": "L'intention est l'objectif immédiat de l'auteur ; l'enjeu, son objectif lointain ou l'intérêt du texte. La structure logique identifie les mouvements et leurs idées principales. Chez Epictète, le ton ironique et polémique révèle l'intention ; le texte a deux mouvements."
         }
       ]
     },
@@ -1326,6 +1606,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C’est l’un des deux arguments qui soutiennent l’idée de la nécessité de la décence."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier explication méthodique et critique",
+          "stepTheme": "Retenir : relier explication méthodique et critique",
+          "stepBadge": "Retenir : relier explication méthodique et critique",
+          "paragraphText": "La critique interne regarde le texte, l'externe le confronte aux autres.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l01_lecture_texte_p06_relier",
+            "type": "match",
+            "prompt": "Explication méthodique et critique du texte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Explication méthodique",
+                "right": "Clarifier les idées sans les déformer"
+              },
+              {
+                "left": "Idées secondaires",
+                "right": "Arguments qui soutiennent l'idée principale"
+              },
+              {
+                "left": "Critique interne",
+                "right": "Cohérence du texte en lui-même"
+              },
+              {
+                "left": "Critique externe",
+                "right": "Confrontation à d'autres auteurs"
+              }
+            ],
+            "explanation": "L'explication méthodique clarifie, dans l'ordre, idées principales, idées secondaires, illustrations, concepts et allusions. La critique évalue l'intérêt du texte : la critique interne examine sa cohérence ; la critique externe le confronte à d'autres auteurs et au vécu."
+          }
         }
       ],
       "exercises": [
@@ -1419,6 +1731,30 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C’est l’un des deux arguments qui soutiennent l’idée de la nécessité de la décence."
+        },
+        {
+          "id": "premiere_philo_methodologie_l01_lecture_texte_p06_relier",
+          "type": "match",
+          "prompt": "Explication méthodique et critique du texte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Explication méthodique",
+              "right": "Clarifier les idées sans les déformer"
+            },
+            {
+              "left": "Idées secondaires",
+              "right": "Arguments qui soutiennent l'idée principale"
+            },
+            {
+              "left": "Critique interne",
+              "right": "Cohérence du texte en lui-même"
+            },
+            {
+              "left": "Critique externe",
+              "right": "Confrontation à d'autres auteurs"
+            }
+          ],
+          "explanation": "L'explication méthodique clarifie, dans l'ordre, idées principales, idées secondaires, illustrations, concepts et allusions. La critique évalue l'intérêt du texte : la critique interne examine sa cohérence ; la critique externe le confronte à d'autres auteurs et au vécu."
         }
       ]
     }

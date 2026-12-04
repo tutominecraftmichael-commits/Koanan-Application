@@ -10,7 +10,9 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
     "terminale_d"
   ],
   "order": 6,
-  "orderForGrades": {"terminale_d":7},
+  "orderForGrades": {
+    "terminale_d": 7
+  },
   "title": "Leçon 6 : L'infection de l'organisme par le VIH",
   "summary": "On décrit la structure particulière du VIH, on explique comment il infecte et détruit les lymphocytes T4, puis on suit l'évolution de l'infection jusqu'aux maladies opportunistes et aux mesures de protection.",
   "contentVersion": 2,
@@ -160,6 +162,38 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La conclusion partielle le dit : la particularité vient de la présence de protéines spécifiques sur sa membrane."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structure du VIH",
+          "stepTheme": "Retenir : relier la structure du VIH",
+          "stepBadge": "Retenir : relier la structure du VIH",
+          "paragraphText": "Le VIH a une structure particulière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l06_infection_vih_p01_relier",
+            "type": "match",
+            "prompt": "Structure du VIH : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Capside",
+                "right": "Contient deux molécules d'ARN"
+              },
+              {
+                "left": "Transcriptase inverse",
+                "right": "Enzyme associée à l'ARN viral"
+              },
+              {
+                "left": "Enveloppe externe",
+                "right": "Lipidique, hérissée de protéines"
+              },
+              {
+                "left": "Gp120 et Gp41",
+                "right": "Glycoprotéines de l'enveloppe"
+              }
+            ],
+            "explanation": "Le cœur du VIH est une capside protéique contenant deux molécules d'ARN, chacune associée à une transcriptase inverse. Elle est entourée de protéines internes puis d'une enveloppe lipidique hérissée des glycoprotéines Gp120 et Gp41."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +274,30 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La conclusion partielle le dit : la particularité vient de la présence de protéines spécifiques sur sa membrane."
+        },
+        {
+          "id": "terminale_c_svt_l06_infection_vih_p01_relier",
+          "type": "match",
+          "prompt": "Structure du VIH : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Capside",
+              "right": "Contient deux molécules d'ARN"
+            },
+            {
+              "left": "Transcriptase inverse",
+              "right": "Enzyme associée à l'ARN viral"
+            },
+            {
+              "left": "Enveloppe externe",
+              "right": "Lipidique, hérissée de protéines"
+            },
+            {
+              "left": "Gp120 et Gp41",
+              "right": "Glycoprotéines de l'enveloppe"
+            }
+          ],
+          "explanation": "Le cœur du VIH est une capside protéique contenant deux molécules d'ARN, chacune associée à une transcriptase inverse. Elle est entourée de protéines internes puis d'une enveloppe lipidique hérissée des glycoprotéines Gp120 et Gp41."
         }
       ]
     },
@@ -388,6 +446,38 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Après la fixation (adsorption), le virus injecte son ARN et sa transcriptase inverse ; la transformation et l'intégration viennent ensuite."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'infection",
+          "stepTheme": "Retenir : relier les étapes de l'infection",
+          "stepBadge": "Retenir : relier les étapes de l'infection",
+          "paragraphText": "L'infection d'un lymphocyte T4 suit un ordre fixe.\nAvant de continuer, vérifie que tu sais relier chaque étape à ce qui la définit, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l06_infection_vih_p02_relier",
+            "type": "match",
+            "prompt": "Étapes de l'infection du lymphocyte T4 par le VIH : relie chaque étape à ce qui la définit.",
+            "pairs": [
+              {
+                "left": "Adsorption",
+                "right": "Fixation du VIH sur le LT4"
+              },
+              {
+                "left": "Transcription inverse",
+                "right": "ARN viral → ADN proviral"
+              },
+              {
+                "left": "Intégration",
+                "right": "ADN proviral inséré dans l'ADN du LT4"
+              },
+              {
+                "left": "Bourgeonnement",
+                "right": "Libération des nouveaux virus"
+              }
+            ],
+            "explanation": "Le VIH se fixe sur le LT4 (adsorption), injecte son ARN et sa transcriptase inverse, qui copie l'ARN en ADN proviral (transcription inverse). Cet ADN est intégré à l'ADN de la cellule. Après expression et assemblage, les nouveaux virus sortent par bourgeonnement."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +558,30 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Après la fixation (adsorption), le virus injecte son ARN et sa transcriptase inverse ; la transformation et l'intégration viennent ensuite."
+        },
+        {
+          "id": "terminale_c_svt_l06_infection_vih_p02_relier",
+          "type": "match",
+          "prompt": "Étapes de l'infection du lymphocyte T4 par le VIH : relie chaque étape à ce qui la définit.",
+          "pairs": [
+            {
+              "left": "Adsorption",
+              "right": "Fixation du VIH sur le LT4"
+            },
+            {
+              "left": "Transcription inverse",
+              "right": "ARN viral → ADN proviral"
+            },
+            {
+              "left": "Intégration",
+              "right": "ADN proviral inséré dans l'ADN du LT4"
+            },
+            {
+              "left": "Bourgeonnement",
+              "right": "Libération des nouveaux virus"
+            }
+          ],
+          "explanation": "Le VIH se fixe sur le LT4 (adsorption), injecte son ARN et sa transcriptase inverse, qui copie l'ARN en ADN proviral (transcription inverse). Cet ADN est intégré à l'ADN de la cellule. Après expression et assemblage, les nouveaux virus sortent par bourgeonnement."
         }
       ]
     },
@@ -616,6 +730,38 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le texte à compléter le précise : à ce stade, le sujet est dit séropositif et ne présente aucun symptôme, tout en pouvant transmettre le virus."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fixation et destruction",
+          "stepTheme": "Retenir : relier fixation et destruction",
+          "stepBadge": "Retenir : relier fixation et destruction",
+          "paragraphText": "Le VIH reconnaît précisément ses cellules cibles.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l06_infection_vih_p03_relier",
+            "type": "match",
+            "prompt": "Fixation du VIH sur le CD4 et destruction du LT4 : relie chaque élément à son rôle.",
+            "pairs": [
+              {
+                "left": "CD4",
+                "right": "Récepteur à la surface du LT4"
+              },
+              {
+                "left": "Gp120",
+                "right": "Adhère au récepteur CD4"
+              },
+              {
+                "left": "Intégrase",
+                "right": "Insère l'ADN proviral dans l'ADN hôte"
+              },
+              {
+                "left": "Sujet séropositif sans symptôme",
+                "right": "Peut transmettre le virus"
+              }
+            ],
+            "explanation": "Le VIH cible les LT4, qui portent le récepteur CD4. Sa Gp120 adhère au CD4, puis la Gp41 permet l'entrée. L'intégrase insère l'ADN proviral dans l'ADN du LT4, qui finit détruit. Un sujet séropositif sans symptôme peut transmettre le virus."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +842,30 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte à compléter le précise : à ce stade, le sujet est dit séropositif et ne présente aucun symptôme, tout en pouvant transmettre le virus."
+        },
+        {
+          "id": "terminale_c_svt_l06_infection_vih_p03_relier",
+          "type": "match",
+          "prompt": "Fixation du VIH sur le CD4 et destruction du LT4 : relie chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "CD4",
+              "right": "Récepteur à la surface du LT4"
+            },
+            {
+              "left": "Gp120",
+              "right": "Adhère au récepteur CD4"
+            },
+            {
+              "left": "Intégrase",
+              "right": "Insère l'ADN proviral dans l'ADN hôte"
+            },
+            {
+              "left": "Sujet séropositif sans symptôme",
+              "right": "Peut transmettre le virus"
+            }
+          ],
+          "explanation": "Le VIH cible les LT4, qui portent le récepteur CD4. Sa Gp120 adhère au CD4, puis la Gp41 permet l'entrée. L'intégrase insère l'ADN proviral dans l'ADN du LT4, qui finit détruit. Un sujet séropositif sans symptôme peut transmettre le virus."
         }
       ]
     },
@@ -843,6 +1013,38 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'analyse de la phase III indique une augmentation continue du VIH pendant que les taux d'anticorps anti-VIH et de LT4 tendent à s'annuler."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de l'infection",
+          "stepTheme": "Retenir : relier les phases de l'infection",
+          "stepBadge": "Retenir : relier les phases de l'infection",
+          "paragraphText": "L'infection par le VIH évolue en trois phases.\nAvant de continuer, vérifie que tu sais relier chaque phase à sa durée, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l06_infection_vih_p04_relier",
+            "type": "match",
+            "prompt": "Évolution de l'infection par le VIH : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Primo-infection",
+                "right": "0 à 6 mois"
+              },
+              {
+                "left": "Phase asymptomatique",
+                "right": "6 à 56 mois"
+              },
+              {
+                "left": "SIDA déclaré",
+                "right": "Au-delà de 56 mois"
+              },
+              {
+                "left": "Test ELISA",
+                "right": "Détecte les anticorps anti-VIH"
+              }
+            ],
+            "explanation": "La primo-infection dure de 0 à 6 mois ; dès l'apparition d'anticorps anti-VIH, détectés par le test ELISA, la personne est séropositive. La phase asymptomatique dure de 6 à 56 mois, sans symptôme mais sans guérison. Au-delà de 56 mois, c'est le SIDA déclaré."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1125,30 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'analyse de la phase III indique une augmentation continue du VIH pendant que les taux d'anticorps anti-VIH et de LT4 tendent à s'annuler."
+        },
+        {
+          "id": "terminale_c_svt_l06_infection_vih_p04_relier",
+          "type": "match",
+          "prompt": "Évolution de l'infection par le VIH : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Primo-infection",
+              "right": "0 à 6 mois"
+            },
+            {
+              "left": "Phase asymptomatique",
+              "right": "6 à 56 mois"
+            },
+            {
+              "left": "SIDA déclaré",
+              "right": "Au-delà de 56 mois"
+            },
+            {
+              "left": "Test ELISA",
+              "right": "Détecte les anticorps anti-VIH"
+            }
+          ],
+          "explanation": "La primo-infection dure de 0 à 6 mois ; dès l'apparition d'anticorps anti-VIH, détectés par le test ELISA, la personne est séropositive. La phase asymptomatique dure de 6 à 56 mois, sans symptôme mais sans guérison. Au-delà de 56 mois, c'est le SIDA déclaré."
         }
       ]
     },
@@ -1070,6 +1296,38 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le test ELISA révèle la présence d'anticorps anti-VIH dans le sang."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conséquences du VIH",
+          "stepTheme": "Retenir : relier les conséquences du VIH",
+          "stepBadge": "Retenir : relier les conséquences du VIH",
+          "paragraphText": "La destruction des LT4 a des conséquences sur tout l'organisme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l06_infection_vih_p05_relier",
+            "type": "match",
+            "prompt": "Conséquences de l'infection par le VIH : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Taux de LT4 effondré",
+                "right": "Système immunitaire déficient"
+              },
+              {
+                "left": "Maladies opportunistes",
+                "right": "Profitent de l'organisme affaibli"
+              },
+              {
+                "left": "Charge virale",
+                "right": "Virus par millilitre de plasma"
+              },
+              {
+                "left": "Lutter contre le VIH",
+                "right": "Mesures de protection"
+              }
+            ],
+            "explanation": "Quand les LT4 s'effondrent, le système immunitaire ne fonctionne plus : les maladies opportunistes profitent de l'organisme affaibli. La charge virale mesure le nombre de virus par millilitre de plasma. Pour éviter l'infection, il faut appliquer les mesures de protection."
+          }
         }
       ],
       "exercises": [
@@ -1150,6 +1408,30 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le test ELISA révèle la présence d'anticorps anti-VIH dans le sang."
+        },
+        {
+          "id": "terminale_c_svt_l06_infection_vih_p05_relier",
+          "type": "match",
+          "prompt": "Conséquences de l'infection par le VIH : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Taux de LT4 effondré",
+              "right": "Système immunitaire déficient"
+            },
+            {
+              "left": "Maladies opportunistes",
+              "right": "Profitent de l'organisme affaibli"
+            },
+            {
+              "left": "Charge virale",
+              "right": "Virus par millilitre de plasma"
+            },
+            {
+              "left": "Lutter contre le VIH",
+              "right": "Mesures de protection"
+            }
+          ],
+          "explanation": "Quand les LT4 s'effondrent, le système immunitaire ne fonctionne plus : les maladies opportunistes profitent de l'organisme affaibli. La charge virale mesure le nombre de virus par millilitre de plasma. Pour éviter l'infection, il faut appliquer les mesures de protection."
         }
       ]
     }

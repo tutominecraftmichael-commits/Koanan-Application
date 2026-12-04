@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "φu/i est le déphasage de la tension par rapport à l'intensité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la puissance instantanée",
+          "stepTheme": "Retenir : relier les idées de la puissance instantanée",
+          "stepBadge": "Retenir : relier les idées de la puissance instantanée",
+          "paragraphText": "La puissance instantanée varie sans cesse en régime sinusoïdal.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l15_puissance_p01_relier",
+            "type": "match",
+            "prompt": "Puissance en régime sinusoïdal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Puissance instantanée p(t)",
+                "right": "u(t) × i(t)"
+              },
+              {
+                "left": "p(t) négative",
+                "right": "Le dipôle rend de l'énergie"
+              },
+              {
+                "left": "Consommation réelle",
+                "right": "Donnée par la puissance moyenne"
+              },
+              {
+                "left": "Grandeur qui pilote les échanges",
+                "right": "Le déphasage φ"
+              }
+            ],
+            "explanation": "p(t) = u(t)·i(t) fluctue et peut être négative : le dipôle restitue alors de l'énergie. Ce sont la puissance moyenne et donc le déphasage φ entre u et i qui déterminent la consommation réelle."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "φu/i est le déphasage de la tension par rapport à l'intensité."
+        },
+        {
+          "id": "terminale_c_physique_l15_puissance_p01_relier",
+          "type": "match",
+          "prompt": "Puissance en régime sinusoïdal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Puissance instantanée p(t)",
+              "right": "u(t) × i(t)"
+            },
+            {
+              "left": "p(t) négative",
+              "right": "Le dipôle rend de l'énergie"
+            },
+            {
+              "left": "Consommation réelle",
+              "right": "Donnée par la puissance moyenne"
+            },
+            {
+              "left": "Grandeur qui pilote les échanges",
+              "right": "Le déphasage φ"
+            }
+          ],
+          "explanation": "p(t) = u(t)·i(t) fluctue et peut être négative : le dipôle restitue alors de l'énergie. Ce sont la puissance moyenne et donc le déphasage φ entre u et i qui déterminent la consommation réelle."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "P = U·I·cos φ : avec cos φ = 0,6, P représente 60 % de S."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les puissances",
+          "stepTheme": "Retenir : relier les puissances",
+          "stepBadge": "Retenir : relier les puissances",
+          "paragraphText": "Puissance moyenne, apparente et facteur de puissance ne se confondent pas.\nAvant de continuer, vérifie que tu sais relier chaque grandeur à sa formule, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l15_puissance_p02_relier",
+            "type": "match",
+            "prompt": "Dipôle sous tension efficace U, parcouru par l'intensité efficace I : relie chaque grandeur à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Puissance moyenne P",
+                "right": "U·I·cos φ (en W)"
+              },
+              {
+                "left": "Puissance apparente S",
+                "right": "U·I (en V.A)"
+              },
+              {
+                "left": "Facteur de puissance",
+                "right": "cos φ"
+              },
+              {
+                "left": "Circuit purement résistif",
+                "right": "cos φ = 1"
+              }
+            ],
+            "explanation": "P = U·I·cos φ en watts ; S = U·I en volt-ampères ; cos φ est le facteur de puissance, sans unité. Il vaut 1 quand u et i sont en phase (circuit résistif ou résonance) : alors P = S."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "P = U·I·cos φ : avec cos φ = 0,6, P représente 60 % de S."
+        },
+        {
+          "id": "terminale_c_physique_l15_puissance_p02_relier",
+          "type": "match",
+          "prompt": "Dipôle sous tension efficace U, parcouru par l'intensité efficace I : relie chaque grandeur à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Puissance moyenne P",
+              "right": "U·I·cos φ (en W)"
+            },
+            {
+              "left": "Puissance apparente S",
+              "right": "U·I (en V.A)"
+            },
+            {
+              "left": "Facteur de puissance",
+              "right": "cos φ"
+            },
+            {
+              "left": "Circuit purement résistif",
+              "right": "cos φ = 1"
+            }
+          ],
+          "explanation": "P = U·I·cos φ en watts ; S = U·I en volt-ampères ; cos φ est le facteur de puissance, sans unité. Il vaut 1 quand u et i sont en phase (circuit résistif ou résonance) : alors P = S."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "P = R·I² avec R = 30 Ω : 30 × 0,2² = 1,2 W en continu et 30 × 0,1² = 0,3 W en alternatif."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier puissance et résistance",
+          "stepTheme": "Retenir : relier puissance et résistance",
+          "stepBadge": "Retenir : relier puissance et résistance",
+          "paragraphText": "Dans un circuit RLC, toute la puissance moyenne part dans la résistance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l15_puissance_p03_relier",
+            "type": "match",
+            "prompt": "Circuit RLC série en régime sinusoïdal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Puissance moyenne",
+                "right": "P = R·I²"
+              },
+              {
+                "left": "Bobine et condensateur parfaits",
+                "right": "Ne consomment rien en moyenne"
+              },
+              {
+                "left": "Forme de l'énergie consommée",
+                "right": "Chaleur (effet Joule)"
+              },
+              {
+                "left": "Énergie consommée pendant Δt",
+                "right": "E = P × Δt"
+              }
+            ],
+            "explanation": "Avec cos φ = R/Z et U = Z·I, P = U·I·cos φ devient P = R·I² : seule la résistance consomme, sous forme de chaleur. Bobine et condensateur parfaits échangent de l'énergie sans en consommer. Pendant Δt, l'énergie consommée vaut E = P × Δt."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "P = R·I² avec R = 30 Ω : 30 × 0,2² = 1,2 W en continu et 30 × 0,1² = 0,3 W en alternatif."
+        },
+        {
+          "id": "terminale_c_physique_l15_puissance_p03_relier",
+          "type": "match",
+          "prompt": "Circuit RLC série en régime sinusoïdal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Puissance moyenne",
+              "right": "P = R·I²"
+            },
+            {
+              "left": "Bobine et condensateur parfaits",
+              "right": "Ne consomment rien en moyenne"
+            },
+            {
+              "left": "Forme de l'énergie consommée",
+              "right": "Chaleur (effet Joule)"
+            },
+            {
+              "left": "Énergie consommée pendant Δt",
+              "right": "E = P × Δt"
+            }
+          ],
+          "explanation": "Avec cos φ = R/Z et U = Z·I, P = U·I·cos φ devient P = R·I² : seule la résistance consomme, sous forme de chaleur. Bobine et condensateur parfaits échangent de l'énergie sans en consommer. Pendant Δt, l'énergie consommée vaut E = P × Δt."
         }
       ]
     },
@@ -879,6 +1047,38 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "À puissance utile constante, I = P/(U·cos φ) augmente quand cos φ diminue, et les pertes R·I² augmentent encore plus."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le facteur de puissance et les pertes",
+          "stepTheme": "Retenir : relier le facteur de puissance et les pertes",
+          "stepBadge": "Retenir : relier le facteur de puissance et les pertes",
+          "paragraphText": "Le facteur de puissance a un effet direct sur les pertes dans les lignes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l15_puissance_p04_relier",
+            "type": "match",
+            "prompt": "Installation de puissance P sous la tension U : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Intensité appelée",
+                "right": "I = P/(U·cos φ)"
+              },
+              {
+                "left": "Pertes en ligne",
+                "right": "R(ligne) × I²"
+              },
+              {
+                "left": "cos φ faible",
+                "right": "Courant plus fort, plus de pertes"
+              },
+              {
+                "left": "Relever cos φ d'un circuit inductif",
+                "right": "Ajouter un condensateur"
+              }
+            ],
+            "explanation": "À P et U fixés, I = P/(U·cos φ) : un cos φ faible augmente I, donc les pertes R·I² dans les lignes. Pour un circuit inductif, on relève cos φ avec un condensateur bien choisi."
+          }
         }
       ],
       "exercises": [
@@ -959,6 +1159,30 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "À puissance utile constante, I = P/(U·cos φ) augmente quand cos φ diminue, et les pertes R·I² augmentent encore plus."
+        },
+        {
+          "id": "terminale_c_physique_l15_puissance_p04_relier",
+          "type": "match",
+          "prompt": "Installation de puissance P sous la tension U : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Intensité appelée",
+              "right": "I = P/(U·cos φ)"
+            },
+            {
+              "left": "Pertes en ligne",
+              "right": "R(ligne) × I²"
+            },
+            {
+              "left": "cos φ faible",
+              "right": "Courant plus fort, plus de pertes"
+            },
+            {
+              "left": "Relever cos φ d'un circuit inductif",
+              "right": "Ajouter un condensateur"
+            }
+          ],
+          "explanation": "À P et U fixés, I = P/(U·cos φ) : un cos φ faible augmente I, donc les pertes R·I² dans les lignes. Pour un circuit inductif, on relève cos φ avec un condensateur bien choisi."
         }
       ]
     },
@@ -1112,6 +1336,38 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "À puissance égale, une tension élevée réduit l'intensité, donc les pertes par effet Joule le long des lignes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du transport",
+          "stepTheme": "Retenir : relier les idées du transport",
+          "stepBadge": "Retenir : relier les idées du transport",
+          "paragraphText": "Le transport de l'électricité se fait sous haute tension, pour une raison précise.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l15_puissance_p05_relier",
+            "type": "match",
+            "prompt": "Transport de l'énergie électrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tension plus élevée",
+                "right": "Intensité plus faible (I = P/U)"
+              },
+              {
+                "left": "Intensité plus faible",
+                "right": "Pertes Joule R·I² réduites"
+              },
+              {
+                "left": "Élever puis abaisser la tension",
+                "right": "Rôle des transformateurs"
+              },
+              {
+                "left": "Très haute tension (THT)",
+                "right": "Entre 225 000 et 400 000 V"
+              }
+            ],
+            "explanation": "À puissance transportée fixée, I = P/U : augmenter U diminue I, et les pertes R·I² chutent. Les transformateurs élèvent puis abaissent la tension, ce qui n'est possible qu'en alternatif. Le grand transport se fait en THT, de 225 000 à 400 000 V."
+          }
         }
       ],
       "exercises": [
@@ -1192,6 +1448,30 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "À puissance égale, une tension élevée réduit l'intensité, donc les pertes par effet Joule le long des lignes."
+        },
+        {
+          "id": "terminale_c_physique_l15_puissance_p05_relier",
+          "type": "match",
+          "prompt": "Transport de l'énergie électrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tension plus élevée",
+              "right": "Intensité plus faible (I = P/U)"
+            },
+            {
+              "left": "Intensité plus faible",
+              "right": "Pertes Joule R·I² réduites"
+            },
+            {
+              "left": "Élever puis abaisser la tension",
+              "right": "Rôle des transformateurs"
+            },
+            {
+              "left": "Très haute tension (THT)",
+              "right": "Entre 225 000 et 400 000 V"
+            }
+          ],
+          "explanation": "À puissance transportée fixée, I = P/U : augmenter U diminue I, et les pertes R·I² chutent. Les transformateurs élèvent puis abaissent la tension, ce qui n'est possible qu'en alternatif. Le grand transport se fait en THT, de 225 000 à 400 000 V."
         }
       ]
     },
@@ -1350,6 +1630,38 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Z = √(R² + (Lω − 1/(Cω))²) = √(36 + 36) ≈ 8,48 Ω et Im = Um/Z = 24√2 / (6√2) = 4 A."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier puissance et résonance",
+          "stepTheme": "Retenir : relier puissance et résonance",
+          "stepBadge": "Retenir : relier puissance et résonance",
+          "paragraphText": "La puissance consommée par un circuit RLC dépend de la fréquence.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l15_puissance_p06_relier",
+            "type": "match",
+            "prompt": "Circuit RLC série sous tension efficace U : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Puissance maximale",
+                "right": "À la résonance"
+              },
+              {
+                "left": "P₀ à la résonance",
+                "right": "U²/R"
+              },
+              {
+                "left": "Fréquences à mi-puissance",
+                "right": "Limites de la bande passante"
+              },
+              {
+                "left": "À mi-puissance, l'intensité vaut",
+                "right": "I₀/√2"
+              }
+            ],
+            "explanation": "P est maximale quand Lω = 1/(Cω) : à la résonance, P₀ = U²/R. Les fréquences où P = P₀/2 délimitent la bande passante ; comme P varie comme I², cela correspond à I = I₀/√2, pas à I₀/2."
+          }
         }
       ],
       "exercises": [
@@ -1430,6 +1742,30 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Z = √(R² + (Lω − 1/(Cω))²) = √(36 + 36) ≈ 8,48 Ω et Im = Um/Z = 24√2 / (6√2) = 4 A."
+        },
+        {
+          "id": "terminale_c_physique_l15_puissance_p06_relier",
+          "type": "match",
+          "prompt": "Circuit RLC série sous tension efficace U : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Puissance maximale",
+              "right": "À la résonance"
+            },
+            {
+              "left": "P₀ à la résonance",
+              "right": "U²/R"
+            },
+            {
+              "left": "Fréquences à mi-puissance",
+              "right": "Limites de la bande passante"
+            },
+            {
+              "left": "À mi-puissance, l'intensité vaut",
+              "right": "I₀/√2"
+            }
+          ],
+          "explanation": "P est maximale quand Lω = 1/(Cω) : à la résonance, P₀ = U²/R. Les fréquences où P = P₀/2 délimitent la bande passante ; comme P varie comme I², cela correspond à I = I₀/√2, pas à I₀/2."
         }
       ]
     }

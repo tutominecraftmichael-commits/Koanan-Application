@@ -166,6 +166,38 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "correctAnswerIndex": 0,
             "explanation": "On calcule $3 \\times 10 - 2 \\times 15 = 30 - 30 = 0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier systèmes et déterminants",
+          "stepTheme": "Retenir : relier systèmes et déterminants",
+          "stepBadge": "Retenir : relier systèmes et déterminants",
+          "paragraphText": "Le déterminant croise les coefficients : diagonale principale moins l'autre diagonale.\nAvant de continuer, vérifie que tu sais relier chaque système à son déterminant, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_relier",
+            "type": "match",
+            "prompt": "Systèmes de deux équations à deux inconnues $(x ; y)$ : relie chaque élément à son déterminant ou à sa propriété.",
+            "pairs": [
+              {
+                "left": "Système $ax + by = c$, $a'x + b'y = c'$",
+                "right": "$D = ab' - a'b$"
+              },
+              {
+                "left": "$2x + 3y = 1$ et $5x + y = 0$",
+                "right": "$D = -13$"
+              },
+              {
+                "left": "$3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$",
+                "right": "$D = 0$"
+              },
+              {
+                "left": "Échanger les deux équations",
+                "right": "Change le signe de $D$"
+              }
+            ],
+            "explanation": "$D = ab' - a'b$. Pour $2x + 3y = 1$ et $5x + y = 0$ : $2 \\times 1 - 5 \\times 3 = -13$. Pour le second : $3 \\times 10 - 2 \\times 15 = 0$, coefficients proportionnels. L'ordre des lignes compte."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +278,30 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 0,
           "explanation": "On calcule $3 \\times 10 - 2 \\times 15 = 30 - 30 = 0$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_relier",
+          "type": "match",
+          "prompt": "Systèmes de deux équations à deux inconnues $(x ; y)$ : relie chaque élément à son déterminant ou à sa propriété.",
+          "pairs": [
+            {
+              "left": "Système $ax + by = c$, $a'x + b'y = c'$",
+              "right": "$D = ab' - a'b$"
+            },
+            {
+              "left": "$2x + 3y = 1$ et $5x + y = 0$",
+              "right": "$D = -13$"
+            },
+            {
+              "left": "$3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$",
+              "right": "$D = 0$"
+            },
+            {
+              "left": "Échanger les deux équations",
+              "right": "Change le signe de $D$"
+            }
+          ],
+          "explanation": "$D = ab' - a'b$. Pour $2x + 3y = 1$ et $5x + y = 0$ : $2 \\times 1 - 5 \\times 3 = -13$. Pour le second : $3 \\times 10 - 2 \\times 15 = 0$, coefficients proportionnels. L'ordre des lignes compte."
         }
       ]
     },
@@ -397,6 +453,38 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "correctAnswerIndex": 3,
             "explanation": "Le déterminant nul laisse deux cas possibles ; seul le test d’un couple permet de trancher."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier déterminant et nombre de solutions",
+          "stepTheme": "Retenir : relier déterminant et nombre de solutions",
+          "stepBadge": "Retenir : relier déterminant et nombre de solutions",
+          "paragraphText": "Déterminant non nul : une seule solution. Déterminant nul : on teste un couple pour trancher.\nAvant de continuer, vérifie que tu sais relier chaque cas à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_relier",
+            "type": "match",
+            "prompt": "Système de deux équations à deux inconnues de déterminant $D$ : relie chaque cas à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$D \\neq 0$",
+                "right": "Une unique solution"
+              },
+              {
+                "left": "$D = 0$, couple valable dans les deux équations",
+                "right": "Une infinité de solutions"
+              },
+              {
+                "left": "$D = 0$, couple rejeté par une équation",
+                "right": "Aucune solution"
+              },
+              {
+                "left": "$x + 2y - 5 = 0$ et $3x - y + 2 = 0$",
+                "right": "$D = -7$, solution unique"
+              }
+            ],
+            "explanation": "Si $D \\neq 0$, la solution est unique. Si $D = 0$, on prend un couple qui vérifie une équation et on le teste dans l'autre : s'il convient, infinité de solutions ; sinon, aucune. Pour l'exemple : $1 \\times (-1) - 3 \\times 2 = -7$."
+          }
         }
       ],
       "exercises": [
@@ -477,6 +565,30 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le déterminant nul laisse deux cas possibles ; seul le test d’un couple permet de trancher."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_relier",
+          "type": "match",
+          "prompt": "Système de deux équations à deux inconnues de déterminant $D$ : relie chaque cas à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$D \\neq 0$",
+              "right": "Une unique solution"
+            },
+            {
+              "left": "$D = 0$, couple valable dans les deux équations",
+              "right": "Une infinité de solutions"
+            },
+            {
+              "left": "$D = 0$, couple rejeté par une équation",
+              "right": "Aucune solution"
+            },
+            {
+              "left": "$x + 2y - 5 = 0$ et $3x - y + 2 = 0$",
+              "right": "$D = -7$, solution unique"
+            }
+          ],
+          "explanation": "Si $D \\neq 0$, la solution est unique. Si $D = 0$, on prend un couple qui vérifie une équation et on le teste dans l'autre : s'il convient, infinité de solutions ; sinon, aucune. Pour l'exemple : $1 \\times (-1) - 3 \\times 2 = -7$."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "correctAnswerIndex": 0,
             "explanation": "La division par $D$ impose $D \\neq 0$ ; c’est la condition d’application des formules."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de Cramer",
+          "stepTheme": "Retenir : relier les formules de Cramer",
+          "stepBadge": "Retenir : relier les formules de Cramer",
+          "paragraphText": "$D$ décide ; $D_x$ et $D_y$ donnent les valeurs, à condition que $D$ ne soit pas nul.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa formule, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_relier",
+            "type": "match",
+            "prompt": "Système $ax + by = c$, $a'x + b'y = c'$, puis l'exemple $x + 2y = 5$ et $3x - y = -2$ : relie chaque élément à sa formule ou à sa valeur.",
+            "pairs": [
+              {
+                "left": "$D_x$",
+                "right": "$cb' - c'b$"
+              },
+              {
+                "left": "$D_y$",
+                "right": "$ac' - a'c$"
+              },
+              {
+                "left": "Solution de $x + 2y = 5$ et $3x - y = -2$",
+                "right": "$x = \\frac{1}{7}$ et $y = \\frac{17}{7}$"
+              },
+              {
+                "left": "Formules $\\frac{D_x}{D}$ et $\\frac{D_y}{D}$",
+                "right": "Interdites quand $D = 0$"
+              }
+            ],
+            "explanation": "Pour l'exemple : $D = -7$, $D_x = -1$, $D_y = -17$, donc $x = \\frac{-1}{-7} = \\frac{1}{7}$ et $y = \\frac{-17}{-7} = \\frac{17}{7}$. Les formules divisent par $D$ : si $D = 0$, on revient au test d'un couple."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 0,
           "explanation": "La division par $D$ impose $D \\neq 0$ ; c’est la condition d’application des formules."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_relier",
+          "type": "match",
+          "prompt": "Système $ax + by = c$, $a'x + b'y = c'$, puis l'exemple $x + 2y = 5$ et $3x - y = -2$ : relie chaque élément à sa formule ou à sa valeur.",
+          "pairs": [
+            {
+              "left": "$D_x$",
+              "right": "$cb' - c'b$"
+            },
+            {
+              "left": "$D_y$",
+              "right": "$ac' - a'c$"
+            },
+            {
+              "left": "Solution de $x + 2y = 5$ et $3x - y = -2$",
+              "right": "$x = \\frac{1}{7}$ et $y = \\frac{17}{7}$"
+            },
+            {
+              "left": "Formules $\\frac{D_x}{D}$ et $\\frac{D_y}{D}$",
+              "right": "Interdites quand $D = 0$"
+            }
+          ],
+          "explanation": "Pour l'exemple : $D = -7$, $D_x = -1$, $D_y = -17$, donc $x = \\frac{-1}{-7} = \\frac{1}{7}$ et $y = \\frac{-17}{-7} = \\frac{17}{7}$. Les formules divisent par $D$ : si $D = 0$, on revient au test d'un couple."
         }
       ]
     },
@@ -868,6 +1036,38 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "correctAnswerIndex": 3,
             "explanation": "On vérifie : $2 \\times 13 + 3 \\times (-8) = 2$ et $13 + 2 \\times (-8) = -3$. Le couple vérifie bien les deux équations."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier méthodes et solutions",
+          "stepTheme": "Retenir : relier méthodes et solutions",
+          "stepBadge": "Retenir : relier méthodes et solutions",
+          "paragraphText": "Substitution, combinaison ou graphique : le couple trouvé doit vérifier les deux équations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_relier",
+            "type": "match",
+            "prompt": "Résolution de systèmes de deux équations à deux inconnues : relie chaque méthode ou système à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Substitution",
+                "right": "Exprimer une inconnue puis la remplacer"
+              },
+              {
+                "left": "Méthode graphique",
+                "right": "Point d'intersection des deux droites"
+              },
+              {
+                "left": "$2x + 3y = 2$ et $x + 2y = -3$",
+                "right": "$(13 ; -8)$"
+              },
+              {
+                "left": "$3x - y = 1$ et $5x - 2y = -1$",
+                "right": "$(3 ; 8)$"
+              }
+            ],
+            "explanation": "Avec $x = -3 - 2y$ : $2(-3 - 2y) + 3y = 2$ donne $y = -8$ puis $x = 13$. Avec $y = 3x - 1$ : $5x - 2(3x - 1) = -1$ donne $x = 3$ puis $y = 8$. On vérifie toujours dans les deux équations."
+          }
         }
       ],
       "exercises": [
@@ -948,6 +1148,30 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 3,
           "explanation": "On vérifie : $2 \\times 13 + 3 \\times (-8) = 2$ et $13 + 2 \\times (-8) = -3$. Le couple vérifie bien les deux équations."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_relier",
+          "type": "match",
+          "prompt": "Résolution de systèmes de deux équations à deux inconnues : relie chaque méthode ou système à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Substitution",
+              "right": "Exprimer une inconnue puis la remplacer"
+            },
+            {
+              "left": "Méthode graphique",
+              "right": "Point d'intersection des deux droites"
+            },
+            {
+              "left": "$2x + 3y = 2$ et $x + 2y = -3$",
+              "right": "$(13 ; -8)$"
+            },
+            {
+              "left": "$3x - y = 1$ et $5x - 2y = -1$",
+              "right": "$(3 ; 8)$"
+            }
+          ],
+          "explanation": "Avec $x = -3 - 2y$ : $2(-3 - 2y) + 3y = 2$ donne $y = -8$ puis $x = 13$. Avec $y = 3x - 1$ : $5x - 2(3x - 1) = -1$ donne $x = 3$ puis $y = 8$. On vérifie toujours dans les deux équations."
         }
       ]
     },
@@ -1104,6 +1328,38 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "correctAnswerIndex": 3,
             "explanation": "On remonte : $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier systèmes de trois équations et solutions",
+          "stepTheme": "Retenir : relier systèmes de trois équations et solutions",
+          "stepBadge": "Retenir : relier systèmes de trois équations et solutions",
+          "paragraphText": "Dans $\\mathbb{R}^3$, on se ramène à un système triangulaire et on remonte depuis la dernière équation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_relier",
+            "type": "match",
+            "prompt": "Systèmes de trois équations à trois inconnues $(x ; y ; z)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Système triangulaire",
+                "right": "Se résout en remontant"
+              },
+              {
+                "left": "$x - 2y - 3z = -9$ résolue en $x$",
+                "right": "$x = 2y + 3z - 9$"
+              },
+              {
+                "left": "Dernière équation $3z = 6$",
+                "right": "$z = 2$"
+              },
+              {
+                "left": "$x + 2y + z = 8$, $-3y - 2z = -12$, $-22z = -66$",
+                "right": "$(1 ; 2 ; 3)$"
+              }
+            ],
+            "explanation": "Dans un système triangulaire, la dernière équation ne contient qu'une inconnue. Ici $-22z = -66$ donne $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
+          }
         }
       ],
       "exercises": [
@@ -1184,6 +1440,30 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 3,
           "explanation": "On remonte : $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_relier",
+          "type": "match",
+          "prompt": "Systèmes de trois équations à trois inconnues $(x ; y ; z)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Système triangulaire",
+              "right": "Se résout en remontant"
+            },
+            {
+              "left": "$x - 2y - 3z = -9$ résolue en $x$",
+              "right": "$x = 2y + 3z - 9$"
+            },
+            {
+              "left": "Dernière équation $3z = 6$",
+              "right": "$z = 2$"
+            },
+            {
+              "left": "$x + 2y + z = 8$, $-3y - 2z = -12$, $-22z = -66$",
+              "right": "$(1 ; 2 ; 3)$"
+            }
+          ],
+          "explanation": "Dans un système triangulaire, la dernière équation ne contient qu'une inconnue. Ici $-22z = -66$ donne $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
         }
       ]
     },
@@ -1331,6 +1611,38 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
             "correctAnswerIndex": 1,
             "explanation": "La notation des combinaisons permet de suivre les transformations et d’éviter les confusions entre anciennes et nouvelles lignes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes du pivot de Gauss",
+          "stepTheme": "Retenir : relier les étapes du pivot de Gauss",
+          "stepBadge": "Retenir : relier les étapes du pivot de Gauss",
+          "paragraphText": "Le pivot élimine une inconnue ligne après ligne jusqu'à la forme triangulaire.\nAvant de continuer, vérifie que tu sais relier chaque étape à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_relier",
+            "type": "match",
+            "prompt": "Pivot de Gauss sur le système de la leçon, de première ligne $x - 5y - 7z = 3$, et parabole passant par $(1 ; 0)$, $(2 ; -5)$, $(3 ; -12)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équation pivot",
+                "right": "Sert à éliminer $x$ des lignes suivantes"
+              },
+              {
+                "left": "Élimination de $x$ dans la leçon",
+                "right": "$L_2 - 5L_1$ et $L_3 - 3L_1$"
+              },
+              {
+                "left": "Dernière ligne $-22z = -44$",
+                "right": "$z = 2$"
+              },
+              {
+                "left": "Parabole $y = ax^2 + bx + c$ cherchée",
+                "right": "$y = -x^2 - 2x + 3$"
+              }
+            ],
+            "explanation": "On retranche des multiples de la ligne pivot : $L_2 - 5L_1$ et $L_3 - 3L_1$. En remontant : $z = 2$, $y = -3$, $x = 2$. Pour la parabole : $a + b + c = 0$, $4a + 2b + c = -5$, $9a + 3b + c = -12$ donnent $a = -1$, $b = -2$, $c = 3$."
+          }
         }
       ],
       "exercises": [
@@ -1411,6 +1723,30 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           ],
           "correctAnswerIndex": 1,
           "explanation": "La notation des combinaisons permet de suivre les transformations et d’éviter les confusions entre anciennes et nouvelles lignes."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_relier",
+          "type": "match",
+          "prompt": "Pivot de Gauss sur le système de la leçon, de première ligne $x - 5y - 7z = 3$, et parabole passant par $(1 ; 0)$, $(2 ; -5)$, $(3 ; -12)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équation pivot",
+              "right": "Sert à éliminer $x$ des lignes suivantes"
+            },
+            {
+              "left": "Élimination de $x$ dans la leçon",
+              "right": "$L_2 - 5L_1$ et $L_3 - 3L_1$"
+            },
+            {
+              "left": "Dernière ligne $-22z = -44$",
+              "right": "$z = 2$"
+            },
+            {
+              "left": "Parabole $y = ax^2 + bx + c$ cherchée",
+              "right": "$y = -x^2 - 2x + 3$"
+            }
+          ],
+          "explanation": "On retranche des multiples de la ligne pivot : $L_2 - 5L_1$ et $L_3 - 3L_1$. En remontant : $z = 2$, $y = -3$, $x = 2$. Pour la parabole : $a + b + c = 0$, $4a + 2b + c = -5$, $9a + 3b + c = -12$ donnent $a = -1$, $b = -2$, $c = 3$."
         }
       ]
     }

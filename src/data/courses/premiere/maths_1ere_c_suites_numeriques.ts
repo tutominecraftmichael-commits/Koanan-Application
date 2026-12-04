@@ -162,6 +162,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On remplace successivement $n$ par $0$, $1$, $2$, $3$ et $4$ dans $-5n + n^2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier indices et termes d'une suite",
+          "stepTheme": "Retenir : relier indices et termes d'une suite",
+          "stepBadge": "Retenir : relier indices et termes d'une suite",
+          "paragraphText": "L'indice donne la position du terme, pas sa valeur : deux indices différents peuvent donner la même valeur.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_relier",
+            "type": "match",
+            "prompt": "Suite de terme général $U_n = -5n + n^2$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Suite numérique",
+                "right": "Fonction de $\\mathbb{N}$ vers $\\mathbb{R}$"
+              },
+              {
+                "left": "$U_0$",
+                "right": "$0$"
+              },
+              {
+                "left": "$U_4 = -5 \\times 4 + 16$",
+                "right": "$-4$"
+              },
+              {
+                "left": "$U_2$ et $U_3$",
+                "right": "Même valeur $-6$"
+              }
+            ],
+            "explanation": "Une suite est une fonction de $\\mathbb{N}$ vers $\\mathbb{R}$. Pour $U_n = -5n + n^2$ : $U_0 = 0$, $U_1 = -4$, $U_2 = -6$, $U_3 = -6$, $U_4 = -20 + 16 = -4$."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On remplace successivement $n$ par $0$, $1$, $2$, $3$ et $4$ dans $-5n + n^2$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_relier",
+          "type": "match",
+          "prompt": "Suite de terme général $U_n = -5n + n^2$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Suite numérique",
+              "right": "Fonction de $\\mathbb{N}$ vers $\\mathbb{R}$"
+            },
+            {
+              "left": "$U_0$",
+              "right": "$0$"
+            },
+            {
+              "left": "$U_4 = -5 \\times 4 + 16$",
+              "right": "$-4$"
+            },
+            {
+              "left": "$U_2$ et $U_3$",
+              "right": "Même valeur $-6$"
+            }
+          ],
+          "explanation": "Une suite est une fonction de $\\mathbb{N}$ vers $\\mathbb{R}$. Pour $U_n = -5n + n^2$ : $U_0 = 0$, $U_1 = -4$, $U_2 = -6$, $U_3 = -6$, $U_4 = -20 + 16 = -4$."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La chaîne est $V_1 = 9$, $V_2 = 13$, $V_3 = 2 \\times 13 - 5 = 21$, puis $V_4 = 2 \\times 21 - 5 = 37$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier formule explicite et formule de récurrence",
+          "stepTheme": "Retenir : relier formule explicite et formule de récurrence",
+          "stepBadge": "Retenir : relier formule explicite et formule de récurrence",
+          "paragraphText": "Explicite : on remplace $n$. Récurrence : on avance pas à pas depuis le premier terme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_relier",
+            "type": "match",
+            "prompt": "Suites $W_n = -6 \\times (\\frac{1}{2})^n + 10$ et $V$ définie par $V_0 = 7$, $V_{n+1} = 2V_n - 5$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$U_n = f(n)$",
+                "right": "Formule explicite"
+              },
+              {
+                "left": "Premier terme et $U_{n+1} = f(U_n)$",
+                "right": "Formule de récurrence"
+              },
+              {
+                "left": "$W_0$",
+                "right": "$4$"
+              },
+              {
+                "left": "$V_1$",
+                "right": "$9$"
+              }
+            ],
+            "explanation": "$W$ est explicite : $W_0 = -6 \\times 1 + 10 = 4$. $V$ est définie par récurrence : $V_1 = 2 \\times 7 - 5 = 9$, puis $V_2 = 13$, $V_3 = 21$, $V_4 = 37$, sans pouvoir sauter d'étape."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La chaîne est $V_1 = 9$, $V_2 = 13$, $V_3 = 2 \\times 13 - 5 = 21$, puis $V_4 = 2 \\times 21 - 5 = 37$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_relier",
+          "type": "match",
+          "prompt": "Suites $W_n = -6 \\times (\\frac{1}{2})^n + 10$ et $V$ définie par $V_0 = 7$, $V_{n+1} = 2V_n - 5$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$U_n = f(n)$",
+              "right": "Formule explicite"
+            },
+            {
+              "left": "Premier terme et $U_{n+1} = f(U_n)$",
+              "right": "Formule de récurrence"
+            },
+            {
+              "left": "$W_0$",
+              "right": "$4$"
+            },
+            {
+              "left": "$V_1$",
+              "right": "$9$"
+            }
+          ],
+          "explanation": "$W$ est explicite : $W_0 = -6 \\times 1 + 10 = 4$. $V$ est définie par récurrence : $V_1 = 2 \\times 7 - 5 = 9$, puis $V_2 = 13$, $V_3 = 21$, $V_4 = 37$, sans pouvoir sauter d'étape."
         }
       ]
     },
@@ -625,6 +737,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Une suite n’est définie que sur $\\mathbb{N}$ : seuls les points d’abscisses entières correspondent à ses termes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les représentations d'une suite",
+          "stepTheme": "Retenir : relier les représentations d'une suite",
+          "stepBadge": "Retenir : relier les représentations d'une suite",
+          "paragraphText": "Une suite se dessine par des points isolés ; la bissectrice sert à reporter un terme sur l'axe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_relier",
+            "type": "match",
+            "prompt": "Représentation graphique des suites $U_n = 2n + 1$ et $U_0 = 1$, $U_{n+1} = 2U_n + 1$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droite d'équation $y = x$",
+                "right": "Première bissectrice"
+              },
+              {
+                "left": "$U_0$, $U_1$, $U_2$ de $U_n = 2n + 1$",
+                "right": "$1$, $3$ et $5$"
+              },
+              {
+                "left": "Quatre premiers termes de $U_{n+1} = 2U_n + 1$",
+                "right": "$1$, $3$, $7$ et $15$"
+              },
+              {
+                "left": "Termes d'une suite sur un graphique",
+                "right": "Points isolés d'abscisses entières"
+              }
+            ],
+            "explanation": "Pour une récurrence, on projette sur la courbe de $f$ puis sur la première bissectrice $y = x$ pour reporter le terme suivant. $2n + 1$ donne $1$, $3$, $5$ ; la récurrence $U_{n+1} = 2U_n + 1$ depuis $1$ donne $1$, $3$, $7$, $15$. Les termes sont des points isolés."
+          }
         }
       ],
       "exercises": [
@@ -705,6 +849,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une suite n’est définie que sur $\\mathbb{N}$ : seuls les points d’abscisses entières correspondent à ses termes."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_relier",
+          "type": "match",
+          "prompt": "Représentation graphique des suites $U_n = 2n + 1$ et $U_0 = 1$, $U_{n+1} = 2U_n + 1$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droite d'équation $y = x$",
+              "right": "Première bissectrice"
+            },
+            {
+              "left": "$U_0$, $U_1$, $U_2$ de $U_n = 2n + 1$",
+              "right": "$1$, $3$ et $5$"
+            },
+            {
+              "left": "Quatre premiers termes de $U_{n+1} = 2U_n + 1$",
+              "right": "$1$, $3$, $7$ et $15$"
+            },
+            {
+              "left": "Termes d'une suite sur un graphique",
+              "right": "Points isolés d'abscisses entières"
+            }
+          ],
+          "explanation": "Pour une récurrence, on projette sur la courbe de $f$ puis sur la première bissectrice $y = x$ pour reporter le terme suivant. $2n + 1$ donne $1$, $3$, $5$ ; la récurrence $U_{n+1} = 2U_n + 1$ depuis $1$ donne $1$, $3$, $7$, $15$. Les termes sont des points isolés."
         }
       ]
     },
@@ -868,6 +1036,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On résout $-3 + 3 \\times r = -6$, donc $3 \\times r = -3$ et $r = -1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier suites arithmétiques et termes généraux",
+          "stepTheme": "Retenir : relier suites arithmétiques et termes généraux",
+          "stepBadge": "Retenir : relier suites arithmétiques et termes généraux",
+          "paragraphText": "Arithmétique : on ajoute toujours la même raison ; le terme général compte les pas depuis le terme connu.\nAvant de continuer, vérifie que tu sais relier chaque donnée au résultat, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_relier",
+            "type": "match",
+            "prompt": "Suites arithmétiques de raison $r$ : relie chaque donnée au résultat.",
+            "pairs": [
+              {
+                "left": "Définition d'une suite arithmétique",
+                "right": "$U_{n+1} = U_n + r$"
+              },
+              {
+                "left": "$U_0 = 5$ et $r = -4$",
+                "right": "$U_n = 5 - 4n$"
+              },
+              {
+                "left": "$U_2 = 5$ et $r = -3$",
+                "right": "$U_n = -3n + 11$"
+              },
+              {
+                "left": "$U_6 = -3$ et $U_9 = -6$",
+                "right": "$r = -1$"
+              }
+            ],
+            "explanation": "$U_n = U_k + (n - k)r$. Avec $U_0 = 5$ : $U_n = 5 - 4n$. Avec $U_2 = 5$ : $U_n = 5 - 3(n - 2) = -3n + 11$. Entre les indices $6$ et $9$ il y a $3$ pas : $3r = -3$, donc $r = -1$."
+          }
         }
       ],
       "exercises": [
@@ -948,6 +1148,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On résout $-3 + 3 \\times r = -6$, donc $3 \\times r = -3$ et $r = -1$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_relier",
+          "type": "match",
+          "prompt": "Suites arithmétiques de raison $r$ : relie chaque donnée au résultat.",
+          "pairs": [
+            {
+              "left": "Définition d'une suite arithmétique",
+              "right": "$U_{n+1} = U_n + r$"
+            },
+            {
+              "left": "$U_0 = 5$ et $r = -4$",
+              "right": "$U_n = 5 - 4n$"
+            },
+            {
+              "left": "$U_2 = 5$ et $r = -3$",
+              "right": "$U_n = -3n + 11$"
+            },
+            {
+              "left": "$U_6 = -3$ et $U_9 = -6$",
+              "right": "$r = -1$"
+            }
+          ],
+          "explanation": "$U_n = U_k + (n - k)r$. Avec $U_0 = 5$ : $U_n = 5 - 4n$. Avec $U_2 = 5$ : $U_n = 5 - 3(n - 2) = -3n + 11$. Entre les indices $6$ et $9$ il y a $3$ pas : $3r = -3$, donc $r = -1$."
         }
       ]
     },
@@ -1103,6 +1327,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les termes extrêmes sont $U_3 = 25$ et $U_{77} = 691$ ; on calcule $75 \\times \\frac{25 + 691}{2} = 75 \\times 358 = 26\\ 850$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sommes arithmétiques et résultats",
+          "stepTheme": "Retenir : relier sommes arithmétiques et résultats",
+          "stepBadge": "Retenir : relier sommes arithmétiques et résultats",
+          "paragraphText": "Nombre de termes fois demi-somme des extrêmes : et le nombre de termes se compte avec le « plus un ».\nAvant de continuer, vérifie que tu sais relier chaque somme à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_relier",
+            "type": "match",
+            "prompt": "Sommes de termes consécutifs de suites arithmétiques : relie chaque somme ou notion à son résultat.",
+            "pairs": [
+              {
+                "left": "Nombre de termes d'indices $k$ à $j$",
+                "right": "$j - k + 1$"
+              },
+              {
+                "left": "$1 + 2 + \\ldots + 2020$",
+                "right": "$2\\ 041\\ 210$"
+              },
+              {
+                "left": "$2 + 4 + \\ldots + 2n$",
+                "right": "$n(n + 1)$"
+              },
+              {
+                "left": "$1 + 3 + \\ldots + 199$",
+                "right": "$10\\ 000$"
+              }
+            ],
+            "explanation": "$S = $ nombre de termes $\\times \\frac{\\text{premier} + \\text{dernier}}{2}$. $1$ à $2020$ : $2020 \\times \\frac{2021}{2} = 2\\ 041\\ 210$. Pairs : $n \\times \\frac{2 + 2n}{2} = n(n + 1)$. Les $100$ premiers impairs : $100 \\times \\frac{1 + 199}{2} = 10\\ 000$."
+          }
         }
       ],
       "exercises": [
@@ -1183,6 +1439,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les termes extrêmes sont $U_3 = 25$ et $U_{77} = 691$ ; on calcule $75 \\times \\frac{25 + 691}{2} = 75 \\times 358 = 26\\ 850$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_relier",
+          "type": "match",
+          "prompt": "Sommes de termes consécutifs de suites arithmétiques : relie chaque somme ou notion à son résultat.",
+          "pairs": [
+            {
+              "left": "Nombre de termes d'indices $k$ à $j$",
+              "right": "$j - k + 1$"
+            },
+            {
+              "left": "$1 + 2 + \\ldots + 2020$",
+              "right": "$2\\ 041\\ 210$"
+            },
+            {
+              "left": "$2 + 4 + \\ldots + 2n$",
+              "right": "$n(n + 1)$"
+            },
+            {
+              "left": "$1 + 3 + \\ldots + 199$",
+              "right": "$10\\ 000$"
+            }
+          ],
+          "explanation": "$S = $ nombre de termes $\\times \\frac{\\text{premier} + \\text{dernier}}{2}$. $1$ à $2020$ : $2020 \\times \\frac{2021}{2} = 2\\ 041\\ 210$. Pairs : $n \\times \\frac{2 + 2n}{2} = n(n + 1)$. Les $100$ premiers impairs : $100 \\times \\frac{1 + 199}{2} = 10\\ 000$."
         }
       ]
     },
@@ -1346,6 +1626,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "De $q^2 = 9$, on tire deux valeurs opposées : $q = 3$ ou $q = -3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier suites géométriques et raisons",
+          "stepTheme": "Retenir : relier suites géométriques et raisons",
+          "stepBadge": "Retenir : relier suites géométriques et raisons",
+          "paragraphText": "Géométrique : on multiplie toujours par la même raison ; l'exposant compte les pas.\nAvant de continuer, vérifie que tu sais relier chaque donnée au résultat, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_relier",
+            "type": "match",
+            "prompt": "Suites géométriques de raison $q$ : relie chaque donnée au résultat.",
+            "pairs": [
+              {
+                "left": "Définition d'une suite géométrique",
+                "right": "$U_{n+1} = q \\times U_n$"
+              },
+              {
+                "left": "$V_n = 3 \\times (\\frac{1}{4})^n$",
+                "right": "Raison $\\frac{1}{4}$ et $V_0 = 3$"
+              },
+              {
+                "left": "$V_1 = 3$ et raison $3$",
+                "right": "$V_n = 3^n$"
+              },
+              {
+                "left": "$V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$",
+                "right": "$q = 3$ ou $q = -3$"
+              }
+            ],
+            "explanation": "$U_n = q^{n - k} U_k$. $V_n = 3 \\times 3^{n - 1} = 3^n$. Entre $V_1$ et $V_3$ il y a deux multiplications : $q^2 = \\frac{-27/2}{-3/2} = 9$, donc deux raisons possibles, $3$ et $-3$."
+          }
         }
       ],
       "exercises": [
@@ -1426,6 +1738,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "De $q^2 = 9$, on tire deux valeurs opposées : $q = 3$ ou $q = -3$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_relier",
+          "type": "match",
+          "prompt": "Suites géométriques de raison $q$ : relie chaque donnée au résultat.",
+          "pairs": [
+            {
+              "left": "Définition d'une suite géométrique",
+              "right": "$U_{n+1} = q \\times U_n$"
+            },
+            {
+              "left": "$V_n = 3 \\times (\\frac{1}{4})^n$",
+              "right": "Raison $\\frac{1}{4}$ et $V_0 = 3$"
+            },
+            {
+              "left": "$V_1 = 3$ et raison $3$",
+              "right": "$V_n = 3^n$"
+            },
+            {
+              "left": "$V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$",
+              "right": "$q = 3$ ou $q = -3$"
+            }
+          ],
+          "explanation": "$U_n = q^{n - k} U_k$. $V_n = 3 \\times 3^{n - 1} = 3^n$. Entre $V_1$ et $V_3$ il y a deux multiplications : $q^2 = \\frac{-27/2}{-3/2} = 9$, donc deux raisons possibles, $3$ et $-3$."
         }
       ]
     },
@@ -1585,6 +1921,38 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le pourcentage s’applique chaque année à la valeur précédente : le coefficient multiplicateur constant caractérise une suite géométrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sommes géométriques et baisse en pourcentage",
+          "stepTheme": "Retenir : relier sommes géométriques et baisse en pourcentage",
+          "stepBadge": "Retenir : relier sommes géométriques et baisse en pourcentage",
+          "paragraphText": "Dans la somme géométrique, l'exposant est le nombre de termes ; une baisse en pourcentage donne un coefficient multiplicateur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_relier",
+            "type": "match",
+            "prompt": "Somme de $n$ termes de premier terme $a$, et production de $65\\ 000$ articles en $2010$ qui baisse de $3$ % par an : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Somme de $n$ termes, $q \\neq 1$",
+                "right": "$a \\times \\frac{1 - q^n}{1 - q}$"
+              },
+              {
+                "left": "Somme de $n$ termes, $q = 1$",
+                "right": "$n \\times a$"
+              },
+              {
+                "left": "Baisse de $3$ % chaque année",
+                "right": "Raison $\\frac{97}{100}$"
+              },
+              {
+                "left": "Production sous $56\\ 000$ articles",
+                "right": "À partir de $2015$"
+              }
+            ],
+            "explanation": "Si $q = 1$, tous les termes valent $a$. Une baisse de $3$ % multiplie par $\\frac{97}{100}$ : $U_n = 65\\ 000 \\times (\\frac{97}{100})^n$. On trouve $57\\ 544$ en $2014$ puis environ $55\\ 818$ en $2015$, première année sous $56\\ 000$."
+          }
         }
       ],
       "exercises": [
@@ -1665,6 +2033,30 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le pourcentage s’applique chaque année à la valeur précédente : le coefficient multiplicateur constant caractérise une suite géométrique."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_relier",
+          "type": "match",
+          "prompt": "Somme de $n$ termes de premier terme $a$, et production de $65\\ 000$ articles en $2010$ qui baisse de $3$ % par an : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Somme de $n$ termes, $q \\neq 1$",
+              "right": "$a \\times \\frac{1 - q^n}{1 - q}$"
+            },
+            {
+              "left": "Somme de $n$ termes, $q = 1$",
+              "right": "$n \\times a$"
+            },
+            {
+              "left": "Baisse de $3$ % chaque année",
+              "right": "Raison $\\frac{97}{100}$"
+            },
+            {
+              "left": "Production sous $56\\ 000$ articles",
+              "right": "À partir de $2015$"
+            }
+          ],
+          "explanation": "Si $q = 1$, tous les termes valent $a$. Une baisse de $3$ % multiplie par $\\frac{97}{100}$ : $U_n = 65\\ 000 \\times (\\frac{97}{100})^n$. On trouve $57\\ 544$ en $2014$ puis environ $55\\ 818$ en $2015$, première année sous $56\\ 000$."
         }
       ]
     }

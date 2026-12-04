@@ -162,6 +162,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "À San Francisco, 50 États adoptent la Charte de l'ONU, dont 4 pays africains : l'Afrique du Sud, l'Égypte, le Liberia et l'Éthiopie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la création de l'ONU",
+          "stepTheme": "Retenir : relier la création de l'ONU",
+          "stepBadge": "Retenir : relier la création de l'ONU",
+          "paragraphText": "L'ONU naît par étapes, pendant la guerre.\nAvant de continuer, vérifie que tu sais relier chaque rencontre à sa date, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p01_relier",
+            "type": "match",
+            "prompt": "La création de l'ONU : relie chaque rencontre à sa date.",
+            "pairs": [
+              {
+                "left": "Terre-Neuve",
+                "right": "14 août 1941"
+              },
+              {
+                "left": "Washington",
+                "right": "1er janvier 1942"
+              },
+              {
+                "left": "San Francisco",
+                "right": "26 avril - 26 juin 1945"
+              },
+              {
+                "left": "L'ONU fonctionne officiellement",
+                "right": "24 octobre 1945"
+              }
+            ],
+            "explanation": "L'ONU remplace la SDN, qui n'a pas empêché la guerre. Étapes : Terre-Neuve (14 août 1941), Washington (1er janvier 1942), Moscou et Téhéran (1943), Dumbarton Oaks (1944), Yalta et Potsdam (1945, droit de véto), San Francisco (26 avril - 26 juin 1945, 50 États). Elle fonctionne le 24 octobre 1945."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "À San Francisco, 50 États adoptent la Charte de l'ONU, dont 4 pays africains : l'Afrique du Sud, l'Égypte, le Liberia et l'Éthiopie."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p01_relier",
+          "type": "match",
+          "prompt": "La création de l'ONU : relie chaque rencontre à sa date.",
+          "pairs": [
+            {
+              "left": "Terre-Neuve",
+              "right": "14 août 1941"
+            },
+            {
+              "left": "Washington",
+              "right": "1er janvier 1942"
+            },
+            {
+              "left": "San Francisco",
+              "right": "26 avril - 26 juin 1945"
+            },
+            {
+              "left": "L'ONU fonctionne officiellement",
+              "right": "24 octobre 1945"
+            }
+          ],
+          "explanation": "L'ONU remplace la SDN, qui n'a pas empêché la guerre. Étapes : Terre-Neuve (14 août 1941), Washington (1er janvier 1942), Moscou et Téhéran (1943), Dumbarton Oaks (1944), Yalta et Potsdam (1945, droit de véto), San Francisco (26 avril - 26 juin 1945, 50 États). Elle fonctionne le 24 octobre 1945."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "En 2010, la Côte d'Ivoire sollicite l'ONU pour superviser les élections présidentielles et certifier les résultats du scrutin, dans le cadre de la crise post-électorale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier objectifs et principes",
+          "stepTheme": "Retenir : relier objectifs et principes",
+          "stepBadge": "Retenir : relier objectifs et principes",
+          "paragraphText": "Un objectif est un but ; un principe, une règle de conduite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p02_relier",
+            "type": "match",
+            "prompt": "Les objectifs et les principes de l'ONU : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Principal objectif de l'ONU",
+                "right": "Maintenir la paix et la sécurité"
+              },
+              {
+                "left": "Premier principe de la Charte",
+                "right": "Égalité souveraine des États"
+              },
+              {
+                "left": "Non-ingérence",
+                "right": "Ne pas se mêler des affaires internes"
+              },
+              {
+                "left": "Bonne foi",
+                "right": "Remplir ses obligations envers l'ONU"
+              }
+            ],
+            "explanation": "Objectifs : maintenir la paix et la sécurité, promouvoir la souveraineté des peuples, les droits de l'homme et la coopération. Principes : égalité souveraine, bonne foi, règlement pacifique, refus de la menace et de la force, non-ingérence. Piège : l'égalité souveraine et la non-ingérence sont des principes."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "En 2010, la Côte d'Ivoire sollicite l'ONU pour superviser les élections présidentielles et certifier les résultats du scrutin, dans le cadre de la crise post-électorale."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p02_relier",
+          "type": "match",
+          "prompt": "Les objectifs et les principes de l'ONU : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Principal objectif de l'ONU",
+              "right": "Maintenir la paix et la sécurité"
+            },
+            {
+              "left": "Premier principe de la Charte",
+              "right": "Égalité souveraine des États"
+            },
+            {
+              "left": "Non-ingérence",
+              "right": "Ne pas se mêler des affaires internes"
+            },
+            {
+              "left": "Bonne foi",
+              "right": "Remplir ses obligations envers l'ONU"
+            }
+          ],
+          "explanation": "Objectifs : maintenir la paix et la sécurité, promouvoir la souveraineté des peuples, les droits de l'homme et la coopération. Principes : égalité souveraine, bonne foi, règlement pacifique, refus de la menace et de la force, non-ingérence. Piège : l'égalité souveraine et la non-ingérence sont des principes."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le Secrétariat général est dirigé par un secrétaire général élu par l'Assemblée générale sur recommandation du Conseil de sécurité, pour un mandat de cinq ans renouvelable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les grands organes",
+          "stepTheme": "Retenir : relier les grands organes",
+          "stepBadge": "Retenir : relier les grands organes",
+          "paragraphText": "L'un délibère, l'autre exécute, le troisième administre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p03_relier",
+            "type": "match",
+            "prompt": "L'Assemblée générale, le Conseil de sécurité et le Secrétariat général : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Assemblée générale",
+                "right": "Délibère : 193 États, une voix chacun"
+              },
+              {
+                "left": "Conseil de sécurité",
+                "right": "Organe exécutif"
+              },
+              {
+                "left": "Membres permanents",
+                "right": "Disposent du droit de véto"
+              },
+              {
+                "left": "Secrétaire général",
+                "right": "Mandat de cinq ans renouvelable"
+              }
+            ],
+            "explanation": "L'Assemblée générale délibère : 193 États, une voix chacun, décisions non contraignantes. Le Conseil de sécurité exécute : 5 membres permanents avec droit de véto et 10 non permanents ; sa réaction est graduelle. Le Secrétariat général administre ; le secrétaire général a un mandat de cinq ans renouvelable."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le Secrétariat général est dirigé par un secrétaire général élu par l'Assemblée générale sur recommandation du Conseil de sécurité, pour un mandat de cinq ans renouvelable."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p03_relier",
+          "type": "match",
+          "prompt": "L'Assemblée générale, le Conseil de sécurité et le Secrétariat général : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Assemblée générale",
+              "right": "Délibère : 193 États, une voix chacun"
+            },
+            {
+              "left": "Conseil de sécurité",
+              "right": "Organe exécutif"
+            },
+            {
+              "left": "Membres permanents",
+              "right": "Disposent du droit de véto"
+            },
+            {
+              "left": "Secrétaire général",
+              "right": "Mandat de cinq ans renouvelable"
+            }
+          ],
+          "explanation": "L'Assemblée générale délibère : 193 États, une voix chacun, décisions non contraignantes. Le Conseil de sécurité exécute : 5 membres permanents avec droit de véto et 10 non permanents ; sa réaction est graduelle. Le Secrétariat général administre ; le secrétaire général a un mandat de cinq ans renouvelable."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le siège de l'UNESCO (Organisation des Nations Unies pour l'éducation, la science et la culture) est à Paris."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les institutions spécialisées",
+          "stepTheme": "Retenir : relier les institutions spécialisées",
+          "stepBadge": "Retenir : relier les institutions spécialisées",
+          "paragraphText": "Chaque institution a son domaine et son siège.\nAvant de continuer, vérifie que tu sais relier chaque institution à son siège, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p04_relier",
+            "type": "match",
+            "prompt": "Les autres organes et les institutions spécialisées de l'ONU : relie chaque élément à son siège.",
+            "pairs": [
+              {
+                "left": "UNESCO (éducation, science, culture)",
+                "right": "Paris"
+              },
+              {
+                "left": "FAO (alimentation)",
+                "right": "Rome"
+              },
+              {
+                "left": "OMS (santé)",
+                "right": "Genève"
+              },
+              {
+                "left": "Cour internationale de justice",
+                "right": "La Haye"
+              }
+            ],
+            "explanation": "Six organes principaux : Assemblée générale, Conseil de sécurité, Secrétariat général, Conseil économique et social, Cour internationale de justice (15 juges, La Haye) et Conseil de tutelle. Institutions spécialisées : UNESCO (Paris, 1946), FAO (Rome, 1945), OMS (Genève, 1948), AIEA (Vienne, 1957)."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le siège de l'UNESCO (Organisation des Nations Unies pour l'éducation, la science et la culture) est à Paris."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p04_relier",
+          "type": "match",
+          "prompt": "Les autres organes et les institutions spécialisées de l'ONU : relie chaque élément à son siège.",
+          "pairs": [
+            {
+              "left": "UNESCO (éducation, science, culture)",
+              "right": "Paris"
+            },
+            {
+              "left": "FAO (alimentation)",
+              "right": "Rome"
+            },
+            {
+              "left": "OMS (santé)",
+              "right": "Genève"
+            },
+            {
+              "left": "Cour internationale de justice",
+              "right": "La Haye"
+            }
+          ],
+          "explanation": "Six organes principaux : Assemblée générale, Conseil de sécurité, Secrétariat général, Conseil économique et social, Cour internationale de justice (15 juges, La Haye) et Conseil de tutelle. Institutions spécialisées : UNESCO (Paris, 1946), FAO (Rome, 1945), OMS (Genève, 1948), AIEA (Vienne, 1957)."
         }
       ]
     },
@@ -1077,6 +1301,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'ONU obtient le prix Nobel de la paix en 1988, en reconnaissance de son action pour le maintien de la paix."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les succès de l'ONU",
+          "stepTheme": "Retenir : relier les succès de l'ONU",
+          "stepBadge": "Retenir : relier les succès de l'ONU",
+          "paragraphText": "L'ONU a de vrais succès à son actif.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p05_relier",
+            "type": "match",
+            "prompt": "Les succès de l'ONU : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Déclaration universelle des droits de l'homme",
+                "right": "10 décembre 1948"
+              },
+              {
+                "left": "Prix Nobel de la paix de l'ONU",
+                "right": "1988"
+              },
+              {
+                "left": "Observateurs électoraux",
+                "right": "Promotion de la démocratie"
+              },
+              {
+                "left": "« Persistance de la pauvreté »",
+                "right": "Un échec, pas un succès"
+              }
+            ],
+            "explanation": "Succès de l'ONU : prévention et règlement des conflits (casques bleus), droits de l'homme (DUDH du 10 décembre 1948), démocratie (observateurs électoraux), progrès humanitaire. Elle reçoit le prix Nobel de la paix en 1988. Piège : tout ce qui commence par « persistance » est un échec."
+          }
         }
       ],
       "exercises": [
@@ -1157,6 +1413,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'ONU obtient le prix Nobel de la paix en 1988, en reconnaissance de son action pour le maintien de la paix."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p05_relier",
+          "type": "match",
+          "prompt": "Les succès de l'ONU : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Déclaration universelle des droits de l'homme",
+              "right": "10 décembre 1948"
+            },
+            {
+              "left": "Prix Nobel de la paix de l'ONU",
+              "right": "1988"
+            },
+            {
+              "left": "Observateurs électoraux",
+              "right": "Promotion de la démocratie"
+            },
+            {
+              "left": "« Persistance de la pauvreté »",
+              "right": "Un échec, pas un succès"
+            }
+          ],
+          "explanation": "Succès de l'ONU : prévention et règlement des conflits (casques bleus), droits de l'homme (DUDH du 10 décembre 1948), démocratie (observateurs électoraux), progrès humanitaire. Elle reçoit le prix Nobel de la paix en 1988. Piège : tout ce qui commence par « persistance » est un échec."
         }
       ]
     },
@@ -1307,6 +1587,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Au niveau économique, le cours constate un écart de plus en plus grand entre pays riches et pays pauvres, et une pauvreté grandissante au niveau social."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites de l'ONU",
+          "stepTheme": "Retenir : relier les limites de l'ONU",
+          "stepBadge": "Retenir : relier les limites de l'ONU",
+          "paragraphText": "L'ONU reste souvent impuissante.\nAvant de continuer, vérifie que tu sais relier chaque type de limite à un exemple, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p06_relier",
+            "type": "match",
+            "prompt": "Les limites de l'ONU : relie chaque type de limite à un exemple.",
+            "pairs": [
+              {
+                "left": "Problème institutionnel",
+                "right": "Usage abusif du droit de véto"
+              },
+              {
+                "left": "Échec des casques bleus",
+                "right": "La Somalie"
+              },
+              {
+                "left": "Limite économique",
+                "right": "Écart croissant riches-pauvres"
+              },
+              {
+                "left": "Limite sécuritaire",
+                "right": "Le terrorisme international"
+              }
+            ],
+            "explanation": "Limites de l'ONU : décisions non respectées, véto abusif et retards de cotisation, échecs des casques bleus (Somalie, crise israélo-palestinienne), conflits et terrorisme qui persistent, droits de l'homme bafoués, écart croissant entre pays riches et pays pauvres."
+          }
         }
       ],
       "exercises": [
@@ -1387,6 +1699,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Au niveau économique, le cours constate un écart de plus en plus grand entre pays riches et pays pauvres, et une pauvreté grandissante au niveau social."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p06_relier",
+          "type": "match",
+          "prompt": "Les limites de l'ONU : relie chaque type de limite à un exemple.",
+          "pairs": [
+            {
+              "left": "Problème institutionnel",
+              "right": "Usage abusif du droit de véto"
+            },
+            {
+              "left": "Échec des casques bleus",
+              "right": "La Somalie"
+            },
+            {
+              "left": "Limite économique",
+              "right": "Écart croissant riches-pauvres"
+            },
+            {
+              "left": "Limite sécuritaire",
+              "right": "Le terrorisme international"
+            }
+          ],
+          "explanation": "Limites de l'ONU : décisions non respectées, véto abusif et retards de cotisation, échecs des casques bleus (Somalie, crise israélo-palestinienne), conflits et terrorisme qui persistent, droits de l'homme bafoués, écart croissant entre pays riches et pays pauvres."
         }
       ]
     },
@@ -1535,6 +1871,38 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'ONU est née de la volonté des vainqueurs de 1945 : ses cinq membres permanents sont les grandes puissances de l'époque, alors que le monde a changé. D'où un bilan mitigé et la demande de réformes structurelles profondes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réformes de l'ONU",
+          "stepTheme": "Retenir : relier les réformes de l'ONU",
+          "stepBadge": "Retenir : relier les réformes de l'ONU",
+          "paragraphText": "Face aux limites, la réponse est la réforme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t1_l01_onu_p07_relier",
+            "type": "match",
+            "prompt": "Les réformes souhaitables et le bilan de l'ONU : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réforme du Conseil de sécurité",
+                "right": "Encadrer le droit de véto"
+              },
+              {
+                "left": "Démocratiser l'ONU",
+                "right": "Renforcer l'Assemblée générale"
+              },
+              {
+                "left": "Bilan de l'ONU",
+                "right": "Mitigé"
+              },
+              {
+                "left": "« L'ONU devrait disparaître »",
+                "right": "Un piège : il faut la réformer"
+              }
+            ],
+            "explanation": "Le bilan de l'ONU est mitigé : des succès certains, des problèmes qui demeurent. Les réformes souhaitables : encadrer le véto, renforcer l'Assemblée générale, privilégier la prévention et protéger les civils. Face à ses limites, la réponse du cours est la réforme, pas la disparition."
+          }
         }
       ],
       "exercises": [
@@ -1615,6 +1983,30 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'ONU est née de la volonté des vainqueurs de 1945 : ses cinq membres permanents sont les grandes puissances de l'époque, alors que le monde a changé. D'où un bilan mitigé et la demande de réformes structurelles profondes."
+        },
+        {
+          "id": "terminale_hg_histoire_t1_l01_onu_p07_relier",
+          "type": "match",
+          "prompt": "Les réformes souhaitables et le bilan de l'ONU : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réforme du Conseil de sécurité",
+              "right": "Encadrer le droit de véto"
+            },
+            {
+              "left": "Démocratiser l'ONU",
+              "right": "Renforcer l'Assemblée générale"
+            },
+            {
+              "left": "Bilan de l'ONU",
+              "right": "Mitigé"
+            },
+            {
+              "left": "« L'ONU devrait disparaître »",
+              "right": "Un piège : il faut la réformer"
+            }
+          ],
+          "explanation": "Le bilan de l'ONU est mitigé : des succès certains, des problèmes qui demeurent. Les réformes souhaitables : encadrer le véto, renforcer l'Assemblée générale, privilégier la prévention et protéger les civils. Face à ses limites, la réponse du cours est la réforme, pas la disparition."
         }
       ]
     }

@@ -164,6 +164,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le flux qui varie est le flux propre : il est créé par le courant de la bobine elle-même, pas par un aimant extérieur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les observations",
+          "stepTheme": "Retenir : relier les observations",
+          "stepBadge": "Retenir : relier les observations",
+          "paragraphText": "L'auto-induction se voit avec deux lampes, l'une en série avec une bobine.\nAvant de continuer, vérifie que tu sais relier chaque notion à ce qu'elle désigne, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l10_auto_induction_p01_relier",
+            "type": "match",
+            "prompt": "Auto-induction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lampe en série avec la bobine",
+                "right": "S'allume et s'éteint en retard"
+              },
+              {
+                "left": "Auto-induction",
+                "right": "La bobine s'oppose aux variations de son courant"
+              },
+              {
+                "left": "Régime transitoire",
+                "right": "L'intensité varie"
+              },
+              {
+                "left": "Régime permanent",
+                "right": "L'intensité est constante"
+              }
+            ],
+            "explanation": "La bobine s'oppose à l'établissement et à l'annulation du courant qui la traverse : la lampe en série avec elle s'allume et s'éteint en retard. Pendant le régime transitoire, i varie ; en régime permanent, i est constante."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le flux qui varie est le flux propre : il est créé par le courant de la bobine elle-même, pas par un aimant extérieur."
+        },
+        {
+          "id": "terminale_c_physique_l10_auto_induction_p01_relier",
+          "type": "match",
+          "prompt": "Auto-induction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lampe en série avec la bobine",
+              "right": "S'allume et s'éteint en retard"
+            },
+            {
+              "left": "Auto-induction",
+              "right": "La bobine s'oppose aux variations de son courant"
+            },
+            {
+              "left": "Régime transitoire",
+              "right": "L'intensité varie"
+            },
+            {
+              "left": "Régime permanent",
+              "right": "L'intensité est constante"
+            }
+          ],
+          "explanation": "La bobine s'oppose à l'établissement et à l'annulation du courant qui la traverse : la lampe en série avec elle s'allume et s'éteint en retard. Pendant le régime transitoire, i varie ; en régime permanent, i est constante."
         }
       ]
     },
@@ -402,6 +458,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L = Φp/I ne dépend que de la géométrie de la bobine : si I double, Φp double aussi et le rapport ne change pas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules de l'inductance",
+          "stepTheme": "Retenir : relier les formules de l'inductance",
+          "stepBadge": "Retenir : relier les formules de l'inductance",
+          "paragraphText": "L'inductance caractérise une bobine, comme la résistance caractérise un conducteur.\nAvant de continuer, vérifie que tu connais ses formules, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l10_auto_induction_p02_relier",
+            "type": "match",
+            "prompt": "Inductance d'une bobine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Inductance L",
+                "right": "L = Φp/I"
+              },
+              {
+                "left": "Inductance d'un solénoïde",
+                "right": "L = μ₀·N²·S/ℓ"
+              },
+              {
+                "left": "Unité de L",
+                "right": "Le henry (H)"
+              },
+              {
+                "left": "On double le courant",
+                "right": "L ne change pas"
+              }
+            ],
+            "explanation": "L = Φp/I, en henrys. Pour un solénoïde, L = μ₀·N²·S/ℓ : elle ne dépend que de sa géométrie. Doubler le courant double le flux propre, mais leur rapport L reste le même."
+          }
         }
       ],
       "exercises": [
@@ -482,6 +570,30 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L = Φp/I ne dépend que de la géométrie de la bobine : si I double, Φp double aussi et le rapport ne change pas."
+        },
+        {
+          "id": "terminale_c_physique_l10_auto_induction_p02_relier",
+          "type": "match",
+          "prompt": "Inductance d'une bobine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Inductance L",
+              "right": "L = Φp/I"
+            },
+            {
+              "left": "Inductance d'un solénoïde",
+              "right": "L = μ₀·N²·S/ℓ"
+            },
+            {
+              "left": "Unité de L",
+              "right": "Le henry (H)"
+            },
+            {
+              "left": "On double le courant",
+              "right": "L ne change pas"
+            }
+          ],
+          "explanation": "L = Φp/I, en henrys. Pour un solénoïde, L = μ₀·N²·S/ℓ : elle ne dépend que de sa géométrie. Doubler le courant double le flux propre, mais leur rapport L reste le même."
         }
       ]
     },
@@ -635,6 +747,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "e = −L·di/dt : seule la rapidité de la variation compte, pas la valeur du courant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque situation à la valeur de e",
+          "stepTheme": "Retenir : relier chaque situation à la valeur de e",
+          "stepBadge": "Retenir : relier chaque situation à la valeur de e",
+          "paragraphText": "La f.é.m. d'auto-induction dépend uniquement de la façon dont le courant varie.\nAvant de continuer, vérifie que tu sais ce qu'elle vaut dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l10_auto_induction_p03_relier",
+            "type": "match",
+            "prompt": "Bobine d'inductance L, e = −L·di/dt : relie chaque situation à la f.é.m. obtenue.",
+            "pairs": [
+              {
+                "left": "Courant constant",
+                "right": "e = 0"
+              },
+              {
+                "left": "Courant qui croît",
+                "right": "e < 0"
+              },
+              {
+                "left": "Courant qui décroît",
+                "right": "e > 0"
+              },
+              {
+                "left": "Rupture brutale du courant",
+                "right": "f.é.m. très grande"
+              }
+            ],
+            "explanation": "e = −L·di/dt : un courant constant donne e = 0 ; s'il croît (di/dt > 0), e < 0 ; s'il décroît, e > 0. Une rupture brutale rend di/dt très grand, donc e aussi : c'est l'origine de l'étincelle de rupture."
+          }
         }
       ],
       "exercises": [
@@ -715,6 +859,30 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "e = −L·di/dt : seule la rapidité de la variation compte, pas la valeur du courant."
+        },
+        {
+          "id": "terminale_c_physique_l10_auto_induction_p03_relier",
+          "type": "match",
+          "prompt": "Bobine d'inductance L, e = −L·di/dt : relie chaque situation à la f.é.m. obtenue.",
+          "pairs": [
+            {
+              "left": "Courant constant",
+              "right": "e = 0"
+            },
+            {
+              "left": "Courant qui croît",
+              "right": "e < 0"
+            },
+            {
+              "left": "Courant qui décroît",
+              "right": "e > 0"
+            },
+            {
+              "left": "Rupture brutale du courant",
+              "right": "f.é.m. très grande"
+            }
+          ],
+          "explanation": "e = −L·di/dt : un courant constant donne e = 0 ; s'il croît (di/dt > 0), e < 0 ; s'il décroît, e > 0. Une rupture brutale rend di/dt très grand, donc e aussi : c'est l'origine de l'étincelle de rupture."
         }
       ]
     },
@@ -868,6 +1036,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour une bobine réelle, u = r·i + L·di/dt : un terme ohmique et un terme d'auto-induction."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque cas à la tension",
+          "stepTheme": "Retenir : relier chaque cas à la tension",
+          "stepBadge": "Retenir : relier chaque cas à la tension",
+          "paragraphText": "La tension aux bornes d'une bobine change de forme selon le cas étudié.\nAvant de continuer, vérifie que tu sais l'écrire dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l10_auto_induction_p04_relier",
+            "type": "match",
+            "prompt": "Bobine d'inductance L et de résistance r parcourue par i : relie chaque cas à la tension à ses bornes.",
+            "pairs": [
+              {
+                "left": "Cas général",
+                "right": "u = r·i + L·di/dt"
+              },
+              {
+                "left": "Inductance pure (r = 0)",
+                "right": "u = L·di/dt"
+              },
+              {
+                "left": "Régime permanent (I constant)",
+                "right": "u = r·I"
+              },
+              {
+                "left": "Terme L·di/dt",
+                "right": "La part due à l'auto-induction"
+              }
+            ],
+            "explanation": "u = r·i + L·di/dt : r·i est la chute ohmique, L·di/dt la part d'auto-induction. Si r = 0, u = L·di/dt ; en régime permanent, di/dt = 0 et la bobine se comporte comme une résistance : u = r·I."
+          }
         }
       ],
       "exercises": [
@@ -948,6 +1148,30 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour une bobine réelle, u = r·i + L·di/dt : un terme ohmique et un terme d'auto-induction."
+        },
+        {
+          "id": "terminale_c_physique_l10_auto_induction_p04_relier",
+          "type": "match",
+          "prompt": "Bobine d'inductance L et de résistance r parcourue par i : relie chaque cas à la tension à ses bornes.",
+          "pairs": [
+            {
+              "left": "Cas général",
+              "right": "u = r·i + L·di/dt"
+            },
+            {
+              "left": "Inductance pure (r = 0)",
+              "right": "u = L·di/dt"
+            },
+            {
+              "left": "Régime permanent (I constant)",
+              "right": "u = r·I"
+            },
+            {
+              "left": "Terme L·di/dt",
+              "right": "La part due à l'auto-induction"
+            }
+          ],
+          "explanation": "u = r·i + L·di/dt : r·i est la chute ohmique, L·di/dt la part d'auto-induction. Si r = 0, u = L·di/dt ; en régime permanent, di/dt = 0 et la bobine se comporte comme une résistance : u = r·I."
         }
       ]
     },
@@ -1106,6 +1330,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'énergie stockée est rendue au circuit quand le courant s'annule : c'est elle qui entretient brièvement le courant après l'ouverture et peut produire une étincelle de rupture."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées sur l'énergie",
+          "stepTheme": "Retenir : relier les idées sur l'énergie",
+          "stepBadge": "Retenir : relier les idées sur l'énergie",
+          "paragraphText": "Une bobine stocke de l'énergie tant que le courant circule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l10_auto_induction_p05_relier",
+            "type": "match",
+            "prompt": "Énergie d'une bobine d'inductance L parcourue par i : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "E = ½·L·i²",
+                "right": "Énergie emmagasinée dans la bobine"
+              },
+              {
+                "left": "On double le courant",
+                "right": "L'énergie est multipliée par 4"
+              },
+              {
+                "left": "Terme r·i²",
+                "right": "Puissance perdue par effet Joule"
+              },
+              {
+                "left": "Rupture du courant",
+                "right": "L'énergie stockée est restituée"
+              }
+            ],
+            "explanation": "E = ½·L·i² : proportionnelle au carré du courant, elle est multipliée par 4 si i double. La puissance reçue se partage entre l'effet Joule r·i² et le stockage. À la rupture, la bobine restitue l'énergie stockée."
+          }
         }
       ],
       "exercises": [
@@ -1186,6 +1442,30 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'énergie stockée est rendue au circuit quand le courant s'annule : c'est elle qui entretient brièvement le courant après l'ouverture et peut produire une étincelle de rupture."
+        },
+        {
+          "id": "terminale_c_physique_l10_auto_induction_p05_relier",
+          "type": "match",
+          "prompt": "Énergie d'une bobine d'inductance L parcourue par i : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "E = ½·L·i²",
+              "right": "Énergie emmagasinée dans la bobine"
+            },
+            {
+              "left": "On double le courant",
+              "right": "L'énergie est multipliée par 4"
+            },
+            {
+              "left": "Terme r·i²",
+              "right": "Puissance perdue par effet Joule"
+            },
+            {
+              "left": "Rupture du courant",
+              "right": "L'énergie stockée est restituée"
+            }
+          ],
+          "explanation": "E = ½·L·i² : proportionnelle au carré du courant, elle est multipliée par 4 si i double. La puissance reçue se partage entre l'effet Joule r·i² et le stockage. À la rupture, la bobine restitue l'énergie stockée."
         }
       ]
     },
@@ -1344,6 +1624,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une étincelle émet des ondes électromagnétiques, qui sont captées par l'antenne des récepteurs radio et créent des parasites."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les notions pratiques",
+          "stepTheme": "Retenir : relier les notions pratiques",
+          "stepBadge": "Retenir : relier les notions pratiques",
+          "paragraphText": "Cette mini-leçon montre comment mesurer L et pourquoi des étincelles apparaissent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l10_auto_induction_p06_relier",
+            "type": "match",
+            "prompt": "Bobines en pratique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Φp = L·i",
+                "right": "Flux propre d'une bobine"
+              },
+              {
+                "left": "u = L·di/dt",
+                "right": "Tension aux bornes d'une inductance pure"
+              },
+              {
+                "left": "Étincelle de rupture",
+                "right": "Débranchement brusque d'un moteur"
+              },
+              {
+                "left": "Étincelles parasites",
+                "right": "Perturbent les récepteurs radio"
+              }
+            ],
+            "explanation": "Le flux propre vaut Φp = L·i ; pour une inductance pure, u = L·di/dt suit la pente du courant. Débrancher brusquement un appareil à bobine provoque une étincelle de rupture, dont les ondes perturbent les récepteurs radio."
+          }
         }
       ],
       "exercises": [
@@ -1424,6 +1736,30 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une étincelle émet des ondes électromagnétiques, qui sont captées par l'antenne des récepteurs radio et créent des parasites."
+        },
+        {
+          "id": "terminale_c_physique_l10_auto_induction_p06_relier",
+          "type": "match",
+          "prompt": "Bobines en pratique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Φp = L·i",
+              "right": "Flux propre d'une bobine"
+            },
+            {
+              "left": "u = L·di/dt",
+              "right": "Tension aux bornes d'une inductance pure"
+            },
+            {
+              "left": "Étincelle de rupture",
+              "right": "Débranchement brusque d'un moteur"
+            },
+            {
+              "left": "Étincelles parasites",
+              "right": "Perturbent les récepteurs radio"
+            }
+          ],
+          "explanation": "Le flux propre vaut Φp = L·i ; pour une inductance pure, u = L·di/dt suit la pente du courant. Débrancher brusquement un appareil à bobine provoque une étincelle de rupture, dont les ondes perturbent les récepteurs radio."
         }
       ]
     }

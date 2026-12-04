@@ -164,6 +164,38 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Pour n = 4, la formule générale CnH₂ₙ₊₃N donne C₄H₁₁N (2 × 4 + 3 = 11 hydrogènes)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées des amines",
+          "stepTheme": "Retenir : relier les idées des amines",
+          "stepBadge": "Retenir : relier les idées des amines",
+          "paragraphText": "Les amines sont des dérivés de l'ammoniac.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l03_amines_p01_relier",
+            "type": "match",
+            "prompt": "Les amines : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amine",
+                "right": "NH₃ dont des H sont remplacés par des alkyles"
+              },
+              {
+                "left": "Formule brute des amines saturées",
+                "right": "CₙH₂ₙ₊₃N"
+              },
+              {
+                "left": "Amine la plus simple",
+                "right": "CH₃–NH₂"
+              },
+              {
+                "left": "CH₃–CH₂–OH",
+                "right": "Un alcool, pas une amine"
+              }
+            ],
+            "explanation": "Une amine s'obtient en remplaçant un ou plusieurs H de l'ammoniac par des groupements alkyles ; une amine saturée a la formule CₙH₂ₙ₊₃N. La plus simple est la méthylamine CH₃–NH₂. Sans azote, ce n'est pas une amine : CH₃–CH₂–OH est un alcool."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour n = 4, la formule générale CnH₂ₙ₊₃N donne C₄H₁₁N (2 × 4 + 3 = 11 hydrogènes)."
+        },
+        {
+          "id": "terminale_c_chimie_l03_amines_p01_relier",
+          "type": "match",
+          "prompt": "Les amines : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amine",
+              "right": "NH₃ dont des H sont remplacés par des alkyles"
+            },
+            {
+              "left": "Formule brute des amines saturées",
+              "right": "CₙH₂ₙ₊₃N"
+            },
+            {
+              "left": "Amine la plus simple",
+              "right": "CH₃–NH₂"
+            },
+            {
+              "left": "CH₃–CH₂–OH",
+              "right": "Un alcool, pas une amine"
+            }
+          ],
+          "explanation": "Une amine s'obtient en remplaçant un ou plusieurs H de l'ammoniac par des groupements alkyles ; une amine saturée a la formule CₙH₂ₙ₊₃N. La plus simple est la méthylamine CH₃–NH₂. Sans azote, ce n'est pas une amine : CH₃–CH₂–OH est un alcool."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'azote de la diéthylamine porte deux groupements éthyle et un hydrogène : c'est une amine secondaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les classes d'amine",
+          "stepTheme": "Retenir : relier les classes d'amine",
+          "stepBadge": "Retenir : relier les classes d'amine",
+          "paragraphText": "La classe d'une amine se lit sur son atome d'azote.\nAvant de continuer, vérifie que tu sais relier chaque cas à la bonne classe, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l03_amines_p02_relier",
+            "type": "match",
+            "prompt": "Classes d'amine : relie chaque cas à la classe correspondante.",
+            "pairs": [
+              {
+                "left": "Azote lié à 1 groupement alkyle",
+                "right": "Amine primaire"
+              },
+              {
+                "left": "Azote lié à 2 groupements alkyles",
+                "right": "Amine secondaire"
+              },
+              {
+                "left": "Azote lié à 3 groupements alkyles",
+                "right": "Amine tertiaire"
+              },
+              {
+                "left": "N(CH₃)₃",
+                "right": "Amine tertiaire malgré ses chaînes courtes"
+              }
+            ],
+            "explanation": "On compte les groupements carbonés liés directement à l'azote : 1 → primaire (R–NH₂), 2 → secondaire (R₁–NH–R₂), 3 → tertiaire (R₁R₂R₃N). La longueur des chaînes ne compte pas : la triméthylamine N(CH₃)₃ est tertiaire."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'azote de la diéthylamine porte deux groupements éthyle et un hydrogène : c'est une amine secondaire."
+        },
+        {
+          "id": "terminale_c_chimie_l03_amines_p02_relier",
+          "type": "match",
+          "prompt": "Classes d'amine : relie chaque cas à la classe correspondante.",
+          "pairs": [
+            {
+              "left": "Azote lié à 1 groupement alkyle",
+              "right": "Amine primaire"
+            },
+            {
+              "left": "Azote lié à 2 groupements alkyles",
+              "right": "Amine secondaire"
+            },
+            {
+              "left": "Azote lié à 3 groupements alkyles",
+              "right": "Amine tertiaire"
+            },
+            {
+              "left": "N(CH₃)₃",
+              "right": "Amine tertiaire malgré ses chaînes courtes"
+            }
+          ],
+          "explanation": "On compte les groupements carbonés liés directement à l'azote : 1 → primaire (R–NH₂), 2 → secondaire (R₁–NH–R₂), 3 → tertiaire (R₁R₂R₃N). La longueur des chaînes ne compte pas : la triméthylamine N(CH₃)₃ est tertiaire."
         }
       ]
     },
@@ -635,6 +747,38 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Chaîne principale propanamine, avec un méthyle sur l'azote énoncé par N- : N-méthylpropanamine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les règles de nomenclature",
+          "stepTheme": "Retenir : relier les règles de nomenclature",
+          "stepBadge": "Retenir : relier les règles de nomenclature",
+          "paragraphText": "Le nom d'une amine indique sur quels atomes sont fixés les groupements.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l03_amines_p03_relier",
+            "type": "match",
+            "prompt": "Nomenclature des amines : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Préfixe N-",
+                "right": "Un groupement supplémentaire sur l'azote"
+              },
+              {
+                "left": "Préfixe N,N-",
+                "right": "Deux groupements supplémentaires sur l'azote"
+              },
+              {
+                "left": "CH₃–N(CH₃)–CH₂–CH₃",
+                "right": "N,N-diméthyléthanamine"
+              },
+              {
+                "left": "Carbone lié à l'azote",
+                "right": "Porte le numéro 1"
+              }
+            ],
+            "explanation": "On part de la chaîne la plus longue liée à l'azote, dont le carbone lié à N porte le numéro 1. Les autres groupements portés par l'azote sont précédés de N- (un groupement) ou N,N- (deux) : CH₃–N(CH₃)–CH₂–CH₃ est la N,N-diméthyléthanamine."
+          }
         }
       ],
       "exercises": [
@@ -715,6 +859,30 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Chaîne principale propanamine, avec un méthyle sur l'azote énoncé par N- : N-méthylpropanamine."
+        },
+        {
+          "id": "terminale_c_chimie_l03_amines_p03_relier",
+          "type": "match",
+          "prompt": "Nomenclature des amines : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Préfixe N-",
+              "right": "Un groupement supplémentaire sur l'azote"
+            },
+            {
+              "left": "Préfixe N,N-",
+              "right": "Deux groupements supplémentaires sur l'azote"
+            },
+            {
+              "left": "CH₃–N(CH₃)–CH₂–CH₃",
+              "right": "N,N-diméthyléthanamine"
+            },
+            {
+              "left": "Carbone lié à l'azote",
+              "right": "Porte le numéro 1"
+            }
+          ],
+          "explanation": "On part de la chaîne la plus longue liée à l'azote, dont le carbone lié à N porte le numéro 1. Les autres groupements portés par l'azote sont précédés de N- (un groupement) ou N,N- (deux) : CH₃–N(CH₃)–CH₂–CH₃ est la N,N-diméthyléthanamine."
         }
       ]
     },
@@ -873,6 +1041,38 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'azote capte un proton : CH₃–NH₂ devient l'ion méthylammonium CH₃–NH₃⁺."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du caractère basique",
+          "stepTheme": "Retenir : relier les idées du caractère basique",
+          "stepBadge": "Retenir : relier les idées du caractère basique",
+          "paragraphText": "Les amines sont des bases, grâce à leur atome d'azote.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l03_amines_p04_relier",
+            "type": "match",
+            "prompt": "Caractère basique des amines : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Doublet non liant de l'azote",
+                "right": "Capte un proton H⁺"
+              },
+              {
+                "left": "Force de la base",
+                "right": "Base faible"
+              },
+              {
+                "left": "Ions formés dans l'eau",
+                "right": "R–NH₃⁺ et OH⁻"
+              },
+              {
+                "left": "Flèche de l'équation avec l'eau",
+                "right": "Double flèche ⇌"
+              }
+            ],
+            "explanation": "Grâce au doublet non liant de l'azote, l'amine capte un proton : R–NH₂ + H₂O ⇌ R–NH₃⁺ + OH⁻. La réaction est limitée : les amines sont des bases faibles, et l'on écrit une double flèche."
+          }
         }
       ],
       "exercises": [
@@ -953,6 +1153,30 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'azote capte un proton : CH₃–NH₂ devient l'ion méthylammonium CH₃–NH₃⁺."
+        },
+        {
+          "id": "terminale_c_chimie_l03_amines_p04_relier",
+          "type": "match",
+          "prompt": "Caractère basique des amines : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Doublet non liant de l'azote",
+              "right": "Capte un proton H⁺"
+            },
+            {
+              "left": "Force de la base",
+              "right": "Base faible"
+            },
+            {
+              "left": "Ions formés dans l'eau",
+              "right": "R–NH₃⁺ et OH⁻"
+            },
+            {
+              "left": "Flèche de l'équation avec l'eau",
+              "right": "Double flèche ⇌"
+            }
+          ],
+          "explanation": "Grâce au doublet non liant de l'azote, l'amine capte un proton : R–NH₂ + H₂O ⇌ R–NH₃⁺ + OH⁻. La réaction est limitée : les amines sont des bases faibles, et l'on écrit une double flèche."
         }
       ]
     },
@@ -1111,6 +1335,38 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'action d'un dérivé halogéné révèle le caractère nucléophile ; l'action de l'eau révèle le caractère basique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la réaction d'Hofmann",
+          "stepTheme": "Retenir : relier les idées de la réaction d'Hofmann",
+          "stepBadge": "Retenir : relier les idées de la réaction d'Hofmann",
+          "paragraphText": "L'azote des amines peut aussi attaquer un carbone : c'est la réaction d'Hofmann.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l03_amines_p05_relier",
+            "type": "match",
+            "prompt": "Caractère nucléophile des amines : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nucléophile",
+                "right": "Donne son doublet pour créer une liaison"
+              },
+              {
+                "left": "Réaction d'Hofmann",
+                "right": "Alkylation d'une amine par R–X"
+              },
+              {
+                "left": "Amine primaire + CH₃Cl",
+                "right": "Amine secondaire"
+              },
+              {
+                "left": "Amine tertiaire + R–X",
+                "right": "Ion ammonium quaternaire"
+              }
+            ],
+            "explanation": "L'azote, grâce à son doublet non liant, est nucléophile : il attaque le carbone d'un dérivé halogéné R–X (réaction d'Hofmann). Chaque alkylation fait passer à la classe suivante : primaire → secondaire → tertiaire → ion ammonium quaternaire."
+          }
         }
       ],
       "exercises": [
@@ -1191,6 +1447,30 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'action d'un dérivé halogéné révèle le caractère nucléophile ; l'action de l'eau révèle le caractère basique."
+        },
+        {
+          "id": "terminale_c_chimie_l03_amines_p05_relier",
+          "type": "match",
+          "prompt": "Caractère nucléophile des amines : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nucléophile",
+              "right": "Donne son doublet pour créer une liaison"
+            },
+            {
+              "left": "Réaction d'Hofmann",
+              "right": "Alkylation d'une amine par R–X"
+            },
+            {
+              "left": "Amine primaire + CH₃Cl",
+              "right": "Amine secondaire"
+            },
+            {
+              "left": "Amine tertiaire + R–X",
+              "right": "Ion ammonium quaternaire"
+            }
+          ],
+          "explanation": "L'azote, grâce à son doublet non liant, est nucléophile : il attaque le carbone d'un dérivé halogéné R–X (réaction d'Hofmann). Chaque alkylation fait passer à la classe suivante : primaire → secondaire → tertiaire → ion ammonium quaternaire."
         }
       ]
     },
@@ -1345,6 +1625,38 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Parmi les isomères C₃H₉N, la seule amine secondaire est CH₃–CH₂–NH–CH₃, la N-méthyléthylamine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'identification",
+          "stepTheme": "Retenir : relier les étapes de l'identification",
+          "stepBadge": "Retenir : relier les étapes de l'identification",
+          "paragraphText": "Identifier une amine inconnue se fait à partir de sa composition.\nAvant de continuer, vérifie que tu sais ce que donne chaque indice, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l03_amines_p06_relier",
+            "type": "match",
+            "prompt": "Identification d'une amine primaire saturée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pourcentage d'azote",
+                "right": "La masse molaire (un seul atome N)"
+              },
+              {
+                "left": "M = 14x + 17",
+                "right": "Le nombre x de carbones"
+              },
+              {
+                "left": "C₃H₉N, amines primaires",
+                "right": "Propan-1-amine et propan-2-amine"
+              },
+              {
+                "left": "Propan-2-amine",
+                "right": "Ramifiée mais primaire"
+              }
+            ],
+            "explanation": "Avec un seul atome d'azote (14 g/mol), le pourcentage d'azote donne M ; pour une amine primaire saturée, M = 14x + 17 donne x. Pour C₃H₉N, les amines primaires sont la propan-1-amine et la propan-2-amine, qui est ramifiée mais reste primaire."
+          }
         }
       ],
       "exercises": [
@@ -1425,6 +1737,30 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Parmi les isomères C₃H₉N, la seule amine secondaire est CH₃–CH₂–NH–CH₃, la N-méthyléthylamine."
+        },
+        {
+          "id": "terminale_c_chimie_l03_amines_p06_relier",
+          "type": "match",
+          "prompt": "Identification d'une amine primaire saturée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pourcentage d'azote",
+              "right": "La masse molaire (un seul atome N)"
+            },
+            {
+              "left": "M = 14x + 17",
+              "right": "Le nombre x de carbones"
+            },
+            {
+              "left": "C₃H₉N, amines primaires",
+              "right": "Propan-1-amine et propan-2-amine"
+            },
+            {
+              "left": "Propan-2-amine",
+              "right": "Ramifiée mais primaire"
+            }
+          ],
+          "explanation": "Avec un seul atome d'azote (14 g/mol), le pourcentage d'azote donne M ; pour une amine primaire saturée, M = 14x + 17 donne x. Pour C₃H₉N, les amines primaires sont la propan-1-amine et la propan-2-amine, qui est ramifiée mais reste primaire."
         }
       ]
     }

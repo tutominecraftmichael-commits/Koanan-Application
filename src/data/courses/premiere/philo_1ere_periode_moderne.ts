@@ -161,6 +161,38 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les trois auteurs de la période moderne étudiés dans la leçon, du XVIe siècle au XVIIIe siècle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le cadre de la période moderne",
+          "stepTheme": "Retenir : relier le cadre de la période moderne",
+          "stepBadge": "Retenir : relier le cadre de la période moderne",
+          "paragraphText": "La question moderne : d'où vient la connaissance ?\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_relier",
+            "type": "match",
+            "prompt": "Le cadre de la période moderne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Période moderne",
+                "right": "Du XVIe au XVIIIe siècle"
+              },
+              {
+                "left": "Question centrale",
+                "right": "Le fondement de la connaissance"
+              },
+              {
+                "left": "Rationalisme",
+                "right": "Seule la raison mène à la connaissance"
+              },
+              {
+                "left": "Empirisme",
+                "right": "Toute connaissance vient de l'expérience"
+              }
+            ],
+            "explanation": "La période moderne va du XVIe au XVIIIe siècle. Elle cherche la source de la connaissance : la raison pour le rationalisme (Descartes), l'expérience pour l'empirisme (Locke), l'union des deux pour Kant."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les trois auteurs de la période moderne étudiés dans la leçon, du XVIe siècle au XVIIIe siècle."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_relier",
+          "type": "match",
+          "prompt": "Le cadre de la période moderne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Période moderne",
+              "right": "Du XVIe au XVIIIe siècle"
+            },
+            {
+              "left": "Question centrale",
+              "right": "Le fondement de la connaissance"
+            },
+            {
+              "left": "Rationalisme",
+              "right": "Seule la raison mène à la connaissance"
+            },
+            {
+              "left": "Empirisme",
+              "right": "Toute connaissance vient de l'expérience"
+            }
+          ],
+          "explanation": "La période moderne va du XVIe au XVIIIe siècle. Elle cherche la source de la connaissance : la raison pour le rationalisme (Descartes), l'expérience pour l'empirisme (Locke), l'union des deux pour Kant."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la phrase retenue par la leçon pour identifier la position de l'auteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées chez Descartes",
+          "stepTheme": "Retenir : relier les idées chez Descartes",
+          "stepBadge": "Retenir : relier les idées chez Descartes",
+          "paragraphText": "Les notions universelles ne viennent pas de mouvements particuliers.\nAvant de continuer, vérifie que tu sais relier chaque sorte d'idée à son origine, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_relier",
+            "type": "match",
+            "prompt": "Descartes et les trois sortes d'idées : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Idée adventice",
+                "right": "Vient de l'extérieur"
+              },
+              {
+                "left": "Idée factice",
+                "right": "Fabriquée par l'esprit"
+              },
+              {
+                "left": "Idée innée",
+                "right": "Présente en nous dès l'origine"
+              },
+              {
+                "left": "Idée de Dieu",
+                "right": "Exemple d'idée innée"
+              }
+            ],
+            "explanation": "Pour Descartes, l'idée (idea) est tout ce qui est dans notre pensée. Les idées adventices viennent de l'extérieur, les idées factices sont fabriquées, les idées innées sont en nous : Dieu, l'esprit, le corps, le triangle, et même le mouvement et les figures. Les notions universelles ne peuvent naître de mouvements particuliers."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la phrase retenue par la leçon pour identifier la position de l'auteur."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_relier",
+          "type": "match",
+          "prompt": "Descartes et les trois sortes d'idées : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Idée adventice",
+              "right": "Vient de l'extérieur"
+            },
+            {
+              "left": "Idée factice",
+              "right": "Fabriquée par l'esprit"
+            },
+            {
+              "left": "Idée innée",
+              "right": "Présente en nous dès l'origine"
+            },
+            {
+              "left": "Idée de Dieu",
+              "right": "Exemple d'idée innée"
+            }
+          ],
+          "explanation": "Pour Descartes, l'idée (idea) est tout ce qui est dans notre pensée. Les idées adventices viennent de l'extérieur, les idées factices sont fabriquées, les idées innées sont en nous : Dieu, l'esprit, le corps, le triangle, et même le mouvement et les figures. Les notions universelles ne peuvent naître de mouvements particuliers."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Intuition et déduction : ce sont, pour Descartes, les deux actes de l'entendement qui mènent à la connaissance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le rationalisme cartésien",
+          "stepTheme": "Retenir : relier le rationalisme cartésien",
+          "stepBadge": "Retenir : relier le rationalisme cartésien",
+          "paragraphText": "L'esprit se détache des sens pour atteindre la vérité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_relier",
+            "type": "match",
+            "prompt": "La raison et le rationalisme de Descartes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Raison selon Descartes",
+                "right": "Le bon sens, faculté de bien juger"
+              },
+              {
+                "left": "Raisonnement et déduction",
+                "right": "Détachent l'esprit des sens"
+              },
+              {
+                "left": "Deux actes de l'entendement",
+                "right": "Intuition et déduction"
+              },
+              {
+                "left": "Table rase",
+                "right": "Thèse de Locke, non de Descartes"
+              }
+            ],
+            "explanation": "Pour Descartes, la raison est le bon sens, la faculté de bien juger et de découvrir la vérité. Par le raisonnement et la déduction, l'esprit se détache des sens ; l'intuition et la déduction mènent à la connaissance. La table rase et l'expérience comme source de tout sont des thèses de Locke."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Intuition et déduction : ce sont, pour Descartes, les deux actes de l'entendement qui mènent à la connaissance."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_relier",
+          "type": "match",
+          "prompt": "La raison et le rationalisme de Descartes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Raison selon Descartes",
+              "right": "Le bon sens, faculté de bien juger"
+            },
+            {
+              "left": "Raisonnement et déduction",
+              "right": "Détachent l'esprit des sens"
+            },
+            {
+              "left": "Deux actes de l'entendement",
+              "right": "Intuition et déduction"
+            },
+            {
+              "left": "Table rase",
+              "right": "Thèse de Locke, non de Descartes"
+            }
+          ],
+          "explanation": "Pour Descartes, la raison est le bon sens, la faculté de bien juger et de découvrir la vérité. Par le raisonnement et la déduction, l'esprit se détache des sens ; l'intuition et la déduction mènent à la connaissance. La table rase et l'expérience comme source de tout sont des thèses de Locke."
         }
       ]
     },
@@ -843,6 +1011,38 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Locke sait que ce sentiment est généralement établi, mais sa réponse fait de l'expérience la source de tout."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'empirisme de Locke",
+          "stepTheme": "Retenir : relier l'empirisme de Locke",
+          "stepBadge": "Retenir : relier l'empirisme de Locke",
+          "paragraphText": "Pour Locke, l'âme commence vide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_relier",
+            "type": "match",
+            "prompt": "Locke : l'expérience, source de toutes nos connaissances : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Table rase",
+                "right": "L'âme vide d'idées au départ"
+              },
+              {
+                "left": "Fondement des connaissances selon Locke",
+                "right": "L'expérience"
+              },
+              {
+                "left": "Deux sources des idées",
+                "right": "Objets sensibles et réflexion"
+              },
+              {
+                "left": "Idées innées",
+                "right": "Thèse que Locke combat"
+              }
+            ],
+            "explanation": "Pour Locke, l'âme est au départ une table rase, sans aucune idée. Toutes nos idées viennent de l'expérience, par deux sources : l'observation des objets extérieurs sensibles et la réflexion sur nos opérations intérieures. C'est l'empirisme, opposé aux idées innées."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1123,30 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Locke sait que ce sentiment est généralement établi, mais sa réponse fait de l'expérience la source de tout."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_relier",
+          "type": "match",
+          "prompt": "Locke : l'expérience, source de toutes nos connaissances : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Table rase",
+              "right": "L'âme vide d'idées au départ"
+            },
+            {
+              "left": "Fondement des connaissances selon Locke",
+              "right": "L'expérience"
+            },
+            {
+              "left": "Deux sources des idées",
+              "right": "Objets sensibles et réflexion"
+            },
+            {
+              "left": "Idées innées",
+              "right": "Thèse que Locke combat"
+            }
+          ],
+          "explanation": "Pour Locke, l'âme est au départ une table rase, sans aucune idée. Toutes nos idées viennent de l'expérience, par deux sources : l'observation des objets extérieurs sensibles et la réflexion sur nos opérations intérieures. C'est l'empirisme, opposé aux idées innées."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Critique des deux dogmatismes et réconciliation des deux doctrines : c'est la définition du criticisme qui conclut la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le criticisme de Kant",
+          "stepTheme": "Retenir : relier le criticisme de Kant",
+          "stepBadge": "Retenir : relier le criticisme de Kant",
+          "paragraphText": "Commencer avec l'expérience ne veut pas dire en dériver entièrement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_relier",
+            "type": "match",
+            "prompt": "Kant et le criticisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Connaissance a priori",
+                "right": "Indépendante de toute expérience"
+              },
+              {
+                "left": "Connaissance a posteriori",
+                "right": "Possible seulement par l'expérience"
+              },
+              {
+                "left": "« Tout changement a une cause »",
+                "right": "A priori, mais pas pure"
+              },
+              {
+                "left": "Criticisme",
+                "right": "Union de la raison et de l'expérience"
+              }
+            ],
+            "explanation": "Pour Kant, toute connaissance commence avec l'expérience, mais n'en dérive pas entièrement : elle unit impressions sensibles et pouvoir propre de connaître. Une connaissance a priori est indépendante de l'expérience ; « Tout changement a une cause » est a priori mais pas pure, car la notion de changement vient de l'expérience."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Critique des deux dogmatismes et réconciliation des deux doctrines : c'est la définition du criticisme qui conclut la leçon."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_relier",
+          "type": "match",
+          "prompt": "Kant et le criticisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Connaissance a priori",
+              "right": "Indépendante de toute expérience"
+            },
+            {
+              "left": "Connaissance a posteriori",
+              "right": "Possible seulement par l'expérience"
+            },
+            {
+              "left": "« Tout changement a une cause »",
+              "right": "A priori, mais pas pure"
+            },
+            {
+              "left": "Criticisme",
+              "right": "Union de la raison et de l'expérience"
+            }
+          ],
+          "explanation": "Pour Kant, toute connaissance commence avec l'expérience, mais n'en dérive pas entièrement : elle unit impressions sensibles et pouvoir propre de connaître. Une connaissance a priori est indépendante de l'expérience ; « Tout changement a une cause » est a priori mais pas pure, car la notion de changement vient de l'expérience."
         }
       ]
     }

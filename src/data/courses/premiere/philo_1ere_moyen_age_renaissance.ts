@@ -161,6 +161,38 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Saint Augustin illustre le rapport philosophie et religion au Moyen Âge ; Machiavel illustre le rapport philosophie et politique à la Renaissance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le cadre du Moyen Âge et de la Renaissance",
+          "stepTheme": "Retenir : relier le cadre du Moyen Âge et de la Renaissance",
+          "stepBadge": "Retenir : relier le cadre du Moyen Âge et de la Renaissance",
+          "paragraphText": "Religion d'abord, politique ensuite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_relier",
+            "type": "match",
+            "prompt": "Le cadre de la période Moyen Âge et Renaissance : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bornes de la période",
+                "right": "Du VIe au XVe siècle après J.-C."
+              },
+              {
+                "left": "Moyen Âge",
+                "right": "Rapports entre philosophie et religion"
+              },
+              {
+                "left": "Renaissance",
+                "right": "Rapports entre philosophie et politique"
+              },
+              {
+                "left": "« Machiavélisme »",
+                "right": "Vient du nom de Machiavel"
+              }
+            ],
+            "explanation": "La période va du VIe au XVe siècle après J.-C. et succède à l'Antiquité. Au Moyen Âge, on étudie les rapports entre philosophie et religion (Saint Augustin, Saint Thomas d'Aquin) ; à la Renaissance, entre philosophie et politique (Machiavel, d'où le mot « machiavélisme »)."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Saint Augustin illustre le rapport philosophie et religion au Moyen Âge ; Machiavel illustre le rapport philosophie et politique à la Renaissance."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_relier",
+          "type": "match",
+          "prompt": "Le cadre de la période Moyen Âge et Renaissance : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bornes de la période",
+              "right": "Du VIe au XVe siècle après J.-C."
+            },
+            {
+              "left": "Moyen Âge",
+              "right": "Rapports entre philosophie et religion"
+            },
+            {
+              "left": "Renaissance",
+              "right": "Rapports entre philosophie et politique"
+            },
+            {
+              "left": "« Machiavélisme »",
+              "right": "Vient du nom de Machiavel"
+            }
+          ],
+          "explanation": "La période va du VIe au XVe siècle après J.-C. et succède à l'Antiquité. Au Moyen Âge, on étudie les rapports entre philosophie et religion (Saint Augustin, Saint Thomas d'Aquin) ; à la Renaissance, entre philosophie et politique (Machiavel, d'où le mot « machiavélisme »)."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L'amour de soi jusqu'au mépris de Dieu fait la cité terrestre, jamais la cité céleste."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les deux cités de Saint Augustin",
+          "stepTheme": "Retenir : relier les deux cités de Saint Augustin",
+          "stepBadge": "Retenir : relier les deux cités de Saint Augustin",
+          "paragraphText": "Deux amours ont fait deux cités.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_relier",
+            "type": "match",
+            "prompt": "Saint Augustin et les deux cités : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cité terrestre",
+                "right": "Née de l'amour de soi"
+              },
+              {
+                "left": "Cité céleste",
+                "right": "Née de l'amour de Dieu"
+              },
+              {
+                "left": "Passion de dominer",
+                "right": "Marque de la cité terrestre"
+              },
+              {
+                "left": "Charité",
+                "right": "Don de soi, principe de la cité céleste"
+              }
+            ],
+            "explanation": "Pour Saint Augustin (354-430), l'amour de soi jusqu'au mépris de Dieu fait la cité terrestre, dominée par les passions et la passion de dominer. L'amour de Dieu jusqu'au mépris de soi fait la cité céleste, fondée sur la charité, le don de soi."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L'amour de soi jusqu'au mépris de Dieu fait la cité terrestre, jamais la cité céleste."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_relier",
+          "type": "match",
+          "prompt": "Saint Augustin et les deux cités : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cité terrestre",
+              "right": "Née de l'amour de soi"
+            },
+            {
+              "left": "Cité céleste",
+              "right": "Née de l'amour de Dieu"
+            },
+            {
+              "left": "Passion de dominer",
+              "right": "Marque de la cité terrestre"
+            },
+            {
+              "left": "Charité",
+              "right": "Don de soi, principe de la cité céleste"
+            }
+          ],
+          "explanation": "Pour Saint Augustin (354-430), l'amour de soi jusqu'au mépris de Dieu fait la cité terrestre, dominée par les passions et la passion de dominer. L'amour de Dieu jusqu'au mépris de soi fait la cité céleste, fondée sur la charité, le don de soi."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La vraie philosophie contient des images et des préambules des vérités de foi ; la contradiction relève d'une perversion de la raison."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier foi et raison",
+          "stepTheme": "Retenir : relier foi et raison",
+          "stepBadge": "Retenir : relier foi et raison",
+          "paragraphText": "La foi ne détruit pas la raison, elle la perfectionne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_relier",
+            "type": "match",
+            "prompt": "Complémentarité entre philosophie et religion au Moyen Âge : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Religion",
+                "right": "Fondée sur la lumière de la foi"
+              },
+              {
+                "left": "Philosophie",
+                "right": "Fondée sur la lumière de la raison"
+              },
+              {
+                "left": "Philosophie selon Saint Augustin",
+                "right": "Amour de Dieu, vraie sagesse"
+              },
+              {
+                "left": "Contradiction entre foi et raison",
+                "right": "Impossible : Dieu ne trompe pas"
+              }
+            ],
+            "explanation": "Pour Saint Augustin, la philosophie est amour de la sagesse, et la vraie sagesse est l'amour de Dieu : foi et raison sont complémentaires. Pour Saint Thomas d'Aquin, la lumière de la foi ne détruit pas celle de la raison ; une vraie contradiction ferait de Dieu une source d'erreur, ce qui est impossible."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La vraie philosophie contient des images et des préambules des vérités de foi ; la contradiction relève d'une perversion de la raison."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_relier",
+          "type": "match",
+          "prompt": "Complémentarité entre philosophie et religion au Moyen Âge : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Religion",
+              "right": "Fondée sur la lumière de la foi"
+            },
+            {
+              "left": "Philosophie",
+              "right": "Fondée sur la lumière de la raison"
+            },
+            {
+              "left": "Philosophie selon Saint Augustin",
+              "right": "Amour de Dieu, vraie sagesse"
+            },
+            {
+              "left": "Contradiction entre foi et raison",
+              "right": "Impossible : Dieu ne trompe pas"
+            }
+          ],
+          "explanation": "Pour Saint Augustin, la philosophie est amour de la sagesse, et la vraie sagesse est l'amour de Dieu : foi et raison sont complémentaires. Pour Saint Thomas d'Aquin, la lumière de la foi ne détruit pas celle de la raison ; une vraie contradiction ferait de Dieu une source d'erreur, ce qui est impossible."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est l'identification de la position de l'auteur dans la leçon : primauté de la conservation du pouvoir et de l'ordre social."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le Prince de Machiavel",
+          "stepTheme": "Retenir : relier le Prince de Machiavel",
+          "stepBadge": "Retenir : relier le Prince de Machiavel",
+          "paragraphText": "Pour Machiavel, les apparences comptent autant que les actes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_relier",
+            "type": "match",
+            "prompt": "Machiavel, Le Prince et la conservation du pouvoir : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Le Prince",
+                "right": "Souverain qui incarne l'État"
+              },
+              {
+                "left": "Mot « État »",
+                "right": "Terme créé par Machiavel"
+              },
+              {
+                "left": "Règle de conduite du Prince",
+                "right": "Entrer dans le mal s'il y a nécessité"
+              },
+              {
+                "left": "Qualités morales du Prince",
+                "right": "Il doit surtout sembler les avoir"
+              }
+            ],
+            "explanation": "Pour Machiavel (1469-1527), le Prince, qui incarne l'État, doit conserver le pouvoir et l'ordre social. Il ne s'éloigne pas du bien s'il peut, mais sait entrer dans le mal s'il le faut, quitte à agir contre sa parole. Il doit surtout paraître vertueux aux yeux de tous."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'identification de la position de l'auteur dans la leçon : primauté de la conservation du pouvoir et de l'ordre social."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_relier",
+          "type": "match",
+          "prompt": "Machiavel, Le Prince et la conservation du pouvoir : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Le Prince",
+              "right": "Souverain qui incarne l'État"
+            },
+            {
+              "left": "Mot « État »",
+              "right": "Terme créé par Machiavel"
+            },
+            {
+              "left": "Règle de conduite du Prince",
+              "right": "Entrer dans le mal s'il y a nécessité"
+            },
+            {
+              "left": "Qualités morales du Prince",
+              "right": "Il doit surtout sembler les avoir"
+            }
+          ],
+          "explanation": "Pour Machiavel (1469-1527), le Prince, qui incarne l'État, doit conserver le pouvoir et l'ordre social. Il ne s'éloigne pas du bien s'il peut, mais sait entrer dans le mal s'il le faut, quitte à agir contre sa parole. Il doit surtout paraître vertueux aux yeux de tous."
         }
       ]
     },
@@ -1071,6 +1295,38 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Religion au Moyen Âge, politique à la Renaissance : ce sont les deux volets complémentaires du chapitre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier philosophie et politique",
+          "stepTheme": "Retenir : relier philosophie et politique",
+          "stepBadge": "Retenir : relier philosophie et politique",
+          "paragraphText": "La philosophie aide à gérer le pouvoir.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_relier",
+            "type": "match",
+            "prompt": "Complémentarité entre philosophie et politique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gestion du pouvoir politique",
+                "right": "Acquérir, exercer, conserver"
+              },
+              {
+                "left": "Le Prince de Machiavel",
+                "right": "Œuvre au service du gouvernement"
+              },
+              {
+                "left": "Saint Augustin et Saint Thomas",
+                "right": "Auteurs du Moyen Âge"
+              },
+              {
+                "left": "Nicolas Machiavel",
+                "right": "Auteur de la Renaissance"
+              }
+            ],
+            "explanation": "À la Renaissance, la philosophie doit contribuer efficacement à l'acquisition, à l'exercice et à la conservation du pouvoir : Le Prince, né de l'expérience politique de Machiavel, sert le gouvernement. La période associe donc deux complémentarités : philosophie et religion (Augustin, Thomas), philosophie et politique (Machiavel)."
+          }
         }
       ],
       "exercises": [
@@ -1151,6 +1407,30 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Religion au Moyen Âge, politique à la Renaissance : ce sont les deux volets complémentaires du chapitre."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_relier",
+          "type": "match",
+          "prompt": "Complémentarité entre philosophie et politique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gestion du pouvoir politique",
+              "right": "Acquérir, exercer, conserver"
+            },
+            {
+              "left": "Le Prince de Machiavel",
+              "right": "Œuvre au service du gouvernement"
+            },
+            {
+              "left": "Saint Augustin et Saint Thomas",
+              "right": "Auteurs du Moyen Âge"
+            },
+            {
+              "left": "Nicolas Machiavel",
+              "right": "Auteur de la Renaissance"
+            }
+          ],
+          "explanation": "À la Renaissance, la philosophie doit contribuer efficacement à l'acquisition, à l'exercice et à la conservation du pouvoir : Le Prince, né de l'expérience politique de Machiavel, sert le gouvernement. La période associe donc deux complémentarités : philosophie et religion (Augustin, Thomas), philosophie et politique (Machiavel)."
         }
       ]
     }

@@ -170,6 +170,38 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Par la formule du binôme : $(1 - 2i)^5 = 1 - 10i - 40 + 80i + 80 - 32i = 41 + 38i$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les calculs algébriques",
+          "stepTheme": "Retenir : relier les calculs algébriques",
+          "stepBadge": "Retenir : relier les calculs algébriques",
+          "paragraphText": "On calcule avec les complexes comme avec les réels, en remplaçant i² par −1.\nAvant de continuer, vérifie que tu sais relier chaque calcul à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l06_complexes_p01_relier",
+            "type": "match",
+            "prompt": "Calculs sous forme algébrique : relie chaque calcul à son résultat.",
+            "pairs": [
+              {
+                "left": "$(2 + 4i) + (-5 + i)$",
+                "right": "$-3 + 5i$"
+              },
+              {
+                "left": "$(2 - i)(3 + 2i)$",
+                "right": "$8 + i$"
+              },
+              {
+                "left": "$i^{2019}$",
+                "right": "$-i$"
+              },
+              {
+                "left": "$\\frac{1}{1 - 3i}$",
+                "right": "$\\frac{1}{10} + \\frac{3}{10}i$"
+              }
+            ],
+            "explanation": "On additionne parties réelles et imaginaires : $-3 + 5i$. $(2 - i)(3 + 2i) = 6 + 4i - 3i - 2i^2 = 8 + i$. $2019 = 4 \\times 504 + 3$, donc $i^{2019} = i^3 = -i$. Pour l'inverse, on multiplie par le conjugué : $\\frac{1 + 3i}{10}$."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Par la formule du binôme : $(1 - 2i)^5 = 1 - 10i - 40 + 80i + 80 - 32i = 41 + 38i$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l06_complexes_p01_relier",
+          "type": "match",
+          "prompt": "Calculs sous forme algébrique : relie chaque calcul à son résultat.",
+          "pairs": [
+            {
+              "left": "$(2 + 4i) + (-5 + i)$",
+              "right": "$-3 + 5i$"
+            },
+            {
+              "left": "$(2 - i)(3 + 2i)$",
+              "right": "$8 + i$"
+            },
+            {
+              "left": "$i^{2019}$",
+              "right": "$-i$"
+            },
+            {
+              "left": "$\\frac{1}{1 - 3i}$",
+              "right": "$\\frac{1}{10} + \\frac{3}{10}i$"
+            }
+          ],
+          "explanation": "On additionne parties réelles et imaginaires : $-3 + 5i$. $(2 - i)(3 + 2i) = 6 + 4i - 3i - 2i^2 = 8 + i$. $2019 = 4 \\times 504 + 3$, donc $i^{2019} = i^3 = -i$. Pour l'inverse, on multiplie par le conjugué : $\\frac{1 + 3i}{10}$."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$|z| = \\sqrt{9 + 16} = 5$, $\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = -4$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier conjugué et module",
+          "stepTheme": "Retenir : relier conjugué et module",
+          "stepBadge": "Retenir : relier conjugué et module",
+          "paragraphText": "Le conjugué et le module vont toujours ensemble.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l06_complexes_p02_relier",
+            "type": "match",
+            "prompt": "Conjugué et module d'un complexe $z = a + ib$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Conjugué $\\bar{z}$",
+                "right": "$a - ib$"
+              },
+              {
+                "left": "$z \\times \\bar{z}$",
+                "right": "$|z|^2 = a^2 + b^2$"
+              },
+              {
+                "left": "$z = -\\bar{z}$",
+                "right": "$z$ imaginaire pur"
+              },
+              {
+                "left": "$|3 - 4i|$",
+                "right": "$5$"
+              }
+            ],
+            "explanation": "Le conjugué change le signe de la partie imaginaire : $\\bar{z} = a - ib$. $z \\times \\bar{z} = a^2 + b^2 = |z|^2$, un réel positif. $z = \\bar{z}$ signifie $z$ réel ; $z = -\\bar{z}$, $z$ imaginaire pur. $|3 - 4i| = \\sqrt{9 + 16} = 5$."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$|z| = \\sqrt{9 + 16} = 5$, $\\mathcal{Re}(z) = 3$ et $\\mathcal{Im}(z) = -4$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l06_complexes_p02_relier",
+          "type": "match",
+          "prompt": "Conjugué et module d'un complexe $z = a + ib$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Conjugué $\\bar{z}$",
+              "right": "$a - ib$"
+            },
+            {
+              "left": "$z \\times \\bar{z}$",
+              "right": "$|z|^2 = a^2 + b^2$"
+            },
+            {
+              "left": "$z = -\\bar{z}$",
+              "right": "$z$ imaginaire pur"
+            },
+            {
+              "left": "$|3 - 4i|$",
+              "right": "$5$"
+            }
+          ],
+          "explanation": "Le conjugué change le signe de la partie imaginaire : $\\bar{z} = a - ib$. $z \\times \\bar{z} = a^2 + b^2 = |z|^2$, un réel positif. $z = \\bar{z}$ signifie $z$ réel ; $z = -\\bar{z}$, $z$ imaginaire pur. $|3 - 4i| = \\sqrt{9 + 16} = 5$."
         }
       ]
     },
@@ -645,6 +757,38 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$z_{\\overrightarrow{AB}} = -6 + 6i$ donc $z_{3\\overrightarrow{AB}} = 3 \\times (-6 + 6i) = -18 + 18i$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la représentation géométrique",
+          "stepTheme": "Retenir : relier la représentation géométrique",
+          "stepBadge": "Retenir : relier la représentation géométrique",
+          "paragraphText": "Chaque complexe correspond à un point ou à un vecteur du plan.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l06_complexes_p03_relier",
+            "type": "match",
+            "prompt": "Représentation géométrique dans le repère $(O ; \\vec{u}, \\vec{v})$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Affixe de $M(x ; y)$",
+                "right": "$x + iy$"
+              },
+              {
+                "left": "Affixe de $\\overrightarrow{MM'}$",
+                "right": "$z_{M'} - z_M$"
+              },
+              {
+                "left": "$|z_{M'} - z_M|$",
+                "right": "La distance $MM'$"
+              },
+              {
+                "left": "Point d'affixe réelle",
+                "right": "Sur l'axe $(O, \\vec{u})$"
+              }
+            ],
+            "explanation": "Le point $M(x ; y)$ a pour affixe $x + iy$. L'affixe de $\\overrightarrow{MM'}$ est la différence $z_{M'} - z_M$ (arrivée moins départ), et son module est la distance $MM'$. Les points d'affixe réelle sont sur l'axe réel $(O, \\vec{u})$."
+          }
         }
       ],
       "exercises": [
@@ -725,6 +869,30 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$z_{\\overrightarrow{AB}} = -6 + 6i$ donc $z_{3\\overrightarrow{AB}} = 3 \\times (-6 + 6i) = -18 + 18i$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l06_complexes_p03_relier",
+          "type": "match",
+          "prompt": "Représentation géométrique dans le repère $(O ; \\vec{u}, \\vec{v})$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Affixe de $M(x ; y)$",
+              "right": "$x + iy$"
+            },
+            {
+              "left": "Affixe de $\\overrightarrow{MM'}$",
+              "right": "$z_{M'} - z_M$"
+            },
+            {
+              "left": "$|z_{M'} - z_M|$",
+              "right": "La distance $MM'$"
+            },
+            {
+              "left": "Point d'affixe réelle",
+              "right": "Sur l'axe $(O, \\vec{u})$"
+            }
+          ],
+          "explanation": "Le point $M(x ; y)$ a pour affixe $x + iy$. L'affixe de $\\overrightarrow{MM'}$ est la différence $z_{M'} - z_M$ (arrivée moins départ), et son module est la distance $MM'$. Les points d'affixe réelle sont sur l'axe réel $(O, \\vec{u})$."
         }
       ]
     },
@@ -888,6 +1056,38 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Par la formule de Moivre : $\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)^{300} = \\cos(100\\pi) + i\\sin(100\\pi) = 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier argument et formes",
+          "stepTheme": "Retenir : relier argument et formes",
+          "stepBadge": "Retenir : relier argument et formes",
+          "paragraphText": "Les formes trigonométrique et exponentielle simplifient produits et puissances.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l06_complexes_p04_relier",
+            "type": "match",
+            "prompt": "Argument, forme exponentielle et formules : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$1 - i\\sqrt{3}$",
+                "right": "$2e^{-i\\frac{\\pi}{3}}$"
+              },
+              {
+                "left": "$\\arg(z \\times z')$",
+                "right": "$\\arg(z) + \\arg(z')$"
+              },
+              {
+                "left": "$(\\cos\\theta + i\\sin\\theta)^n$",
+                "right": "$\\cos(n\\theta) + i\\sin(n\\theta)$"
+              },
+              {
+                "left": "$\\cos\\theta$ (Euler)",
+                "right": "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2}$"
+              }
+            ],
+            "explanation": "$|1 - i\\sqrt{3}| = 2$, $\\cos\\varphi = \\frac{1}{2}$ et $\\sin\\varphi = -\\frac{\\sqrt{3}}{2}$, donc $\\varphi = -\\frac{\\pi}{3}$. L'argument d'un produit est la somme des arguments. La formule de Moivre donne $\\cos(n\\theta) + i\\sin(n\\theta)$, et Euler écrit $\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$."
+          }
         }
       ],
       "exercises": [
@@ -968,6 +1168,30 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Par la formule de Moivre : $\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)^{300} = \\cos(100\\pi) + i\\sin(100\\pi) = 1$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l06_complexes_p04_relier",
+          "type": "match",
+          "prompt": "Argument, forme exponentielle et formules : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$1 - i\\sqrt{3}$",
+              "right": "$2e^{-i\\frac{\\pi}{3}}$"
+            },
+            {
+              "left": "$\\arg(z \\times z')$",
+              "right": "$\\arg(z) + \\arg(z')$"
+            },
+            {
+              "left": "$(\\cos\\theta + i\\sin\\theta)^n$",
+              "right": "$\\cos(n\\theta) + i\\sin(n\\theta)$"
+            },
+            {
+              "left": "$\\cos\\theta$ (Euler)",
+              "right": "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2}$"
+            }
+          ],
+          "explanation": "$|1 - i\\sqrt{3}| = 2$, $\\cos\\varphi = \\frac{1}{2}$ et $\\sin\\varphi = -\\frac{\\sqrt{3}}{2}$, donc $\\varphi = -\\frac{\\pi}{3}$. L'argument d'un produit est la somme des arguments. La formule de Moivre donne $\\cos(n\\theta) + i\\sin(n\\theta)$, et Euler écrit $\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$."
         }
       ]
     },
@@ -1122,6 +1346,38 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour des coefficients réels et un discriminant strictement négatif, les deux solutions complexes sont conjuguées."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations dans ℂ",
+          "stepTheme": "Retenir : relier les équations dans ℂ",
+          "stepBadge": "Retenir : relier les équations dans ℂ",
+          "paragraphText": "Dans ℂ, toute équation du second degré a des solutions.\nAvant de continuer, vérifie que tu sais relier chaque équation à ses solutions, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l06_complexes_p05_relier",
+            "type": "match",
+            "prompt": "Équations dans $\\mathbb{C}$ : relie chaque équation à ses solutions.",
+            "pairs": [
+              {
+                "left": "$z^2 + 5z - 14 = 0$",
+                "right": "$-7$ et $2$"
+              },
+              {
+                "left": "$z^2 + 2iz + 3 = 0$",
+                "right": "$i$ et $-3i$"
+              },
+              {
+                "left": "$z^2 = -4$",
+                "right": "$2i$ et $-2i$"
+              },
+              {
+                "left": "$az^2 + bz + c = 0$ réelle, $\\Delta < 0$",
+                "right": "Deux solutions conjuguées"
+              }
+            ],
+            "explanation": "$z^2 + 5z - 14 = 0$ : $\\Delta = 81$, solutions $-7$ et $2$. $z^2 + 2iz + 3 = 0$ : $\\Delta = -16 = (4i)^2$, solutions $\\frac{-2i \\pm 4i}{2}$, soit $i$ et $-3i$. Les racines carrées de $-4$ sont $\\pm 2i$. Avec des coefficients réels et $\\Delta < 0$, les deux solutions sont conjuguées."
+          }
         }
       ],
       "exercises": [
@@ -1202,6 +1458,30 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour des coefficients réels et un discriminant strictement négatif, les deux solutions complexes sont conjuguées."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l06_complexes_p05_relier",
+          "type": "match",
+          "prompt": "Équations dans $\\mathbb{C}$ : relie chaque équation à ses solutions.",
+          "pairs": [
+            {
+              "left": "$z^2 + 5z - 14 = 0$",
+              "right": "$-7$ et $2$"
+            },
+            {
+              "left": "$z^2 + 2iz + 3 = 0$",
+              "right": "$i$ et $-3i$"
+            },
+            {
+              "left": "$z^2 = -4$",
+              "right": "$2i$ et $-2i$"
+            },
+            {
+              "left": "$az^2 + bz + c = 0$ réelle, $\\Delta < 0$",
+              "right": "Deux solutions conjuguées"
+            }
+          ],
+          "explanation": "$z^2 + 5z - 14 = 0$ : $\\Delta = 81$, solutions $-7$ et $2$. $z^2 + 2iz + 3 = 0$ : $\\Delta = -16 = (4i)^2$, solutions $\\frac{-2i \\pm 4i}{2}$, soit $i$ et $-3i$. Les racines carrées de $-4$ sont $\\pm 2i$. Avec des coefficients réels et $\\Delta < 0$, les deux solutions sont conjuguées."
         }
       ]
     },
@@ -1361,6 +1641,38 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Avec $z = x + iy$, $A = |z|^2$ et $z^n = x_n + iy_n$ (entiers par récurrence) : $A^n = |z^n|^2 = x_n^2 + y_n^2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier racines n-ièmes et géométrie",
+          "stepTheme": "Retenir : relier racines n-ièmes et géométrie",
+          "stepBadge": "Retenir : relier racines n-ièmes et géométrie",
+          "paragraphText": "Les complexes servent aussi à étudier des figures.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l06_complexes_p06_relier",
+            "type": "match",
+            "prompt": "Racines n-ièmes, et points $A(-1 - i)$, $B(2 - 2i)$, $C(2i)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Racines $n$-ièmes de $Re^{i\\theta}$",
+                "right": "Module $\\sqrt[n]{R}$, arguments $\\frac{\\theta + 2k\\pi}{n}$"
+              },
+              {
+                "left": "Racines cubiques de l'unité",
+                "right": "$1$ et $-\\frac{1}{2} \\pm i\\frac{\\sqrt{3}}{2}$"
+              },
+              {
+                "left": "$\\frac{z_B - z_A}{z_C - z_A} = -i$",
+                "right": "$ABC$ rectangle isocèle en $A$"
+              },
+              {
+                "left": "$D$ tel que $ABCD$ soit un parallélogramme",
+                "right": "$z_D = -3 + 3i$"
+              }
+            ],
+            "explanation": "Les racines $n$-ièmes de $Re^{i\\theta}$ ont pour module $\\sqrt[n]{R}$ et pour arguments $\\frac{\\theta + 2k\\pi}{n}$ ; pour $z^3 = 1$, on trouve $1$ et $-\\frac{1}{2} \\pm i\\frac{\\sqrt{3}}{2}$. Un quotient égal à $-i$ (module $1$, argument $-\\frac{\\pi}{2}$) donne un triangle rectangle isocèle en $A$. $z_D = z_A + z_C - z_B = -3 + 3i$."
+          }
         }
       ],
       "exercises": [
@@ -1441,6 +1753,30 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Avec $z = x + iy$, $A = |z|^2$ et $z^n = x_n + iy_n$ (entiers par récurrence) : $A^n = |z^n|^2 = x_n^2 + y_n^2$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l06_complexes_p06_relier",
+          "type": "match",
+          "prompt": "Racines n-ièmes, et points $A(-1 - i)$, $B(2 - 2i)$, $C(2i)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Racines $n$-ièmes de $Re^{i\\theta}$",
+              "right": "Module $\\sqrt[n]{R}$, arguments $\\frac{\\theta + 2k\\pi}{n}$"
+            },
+            {
+              "left": "Racines cubiques de l'unité",
+              "right": "$1$ et $-\\frac{1}{2} \\pm i\\frac{\\sqrt{3}}{2}$"
+            },
+            {
+              "left": "$\\frac{z_B - z_A}{z_C - z_A} = -i$",
+              "right": "$ABC$ rectangle isocèle en $A$"
+            },
+            {
+              "left": "$D$ tel que $ABCD$ soit un parallélogramme",
+              "right": "$z_D = -3 + 3i$"
+            }
+          ],
+          "explanation": "Les racines $n$-ièmes de $Re^{i\\theta}$ ont pour module $\\sqrt[n]{R}$ et pour arguments $\\frac{\\theta + 2k\\pi}{n}$ ; pour $z^3 = 1$, on trouve $1$ et $-\\frac{1}{2} \\pm i\\frac{\\sqrt{3}}{2}$. Un quotient égal à $-i$ (module $1$, argument $-\\frac{\\pi}{2}$) donne un triangle rectangle isocèle en $A$. $z_D = z_A + z_C - z_B = -3 + 3i$."
         }
       ]
     }

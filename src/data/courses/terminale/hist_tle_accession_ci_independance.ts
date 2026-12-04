@@ -184,6 +184,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les réformes de 1944 visent à garder l'Empire, pas à le dissoudre."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la conférence de Brazzaville",
+          "stepTheme": "Retenir : relier la conférence de Brazzaville",
+          "stepBadge": "Retenir : relier la conférence de Brazzaville",
+          "paragraphText": "Brazzaville assouplit la colonisation sans parler d'indépendance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_relier",
+            "type": "match",
+            "prompt": "La conférence de Brazzaville (1944) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Décolonisation",
+                "right": "Une colonie obtient son indépendance"
+              },
+              {
+                "left": "Phase de l'espoir",
+                "right": "1944-1947"
+              },
+              {
+                "left": "Conférence de Brazzaville",
+                "right": "30 janvier - 8 février 1944"
+              },
+              {
+                "left": "Code de l'indigénat",
+                "right": "Punir les « indigènes » sans jugement"
+              }
+            ],
+            "explanation": "La décolonisation est le processus par lequel une colonie devient indépendante. La conférence de Brazzaville (30 janvier - 8 février 1944), tenue sans Africains, recommande la fin progressive du travail forcé et du code de l'indigénat, mais refuse toute autonomie. Elle ouvre la phase de l'espoir (1944-1947)."
+          }
         }
       ],
       "exercises": [
@@ -277,6 +309,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les réformes de 1944 visent à garder l'Empire, pas à le dissoudre."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_relier",
+          "type": "match",
+          "prompt": "La conférence de Brazzaville (1944) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Décolonisation",
+              "right": "Une colonie obtient son indépendance"
+            },
+            {
+              "left": "Phase de l'espoir",
+              "right": "1944-1947"
+            },
+            {
+              "left": "Conférence de Brazzaville",
+              "right": "30 janvier - 8 février 1944"
+            },
+            {
+              "left": "Code de l'indigénat",
+              "right": "Punir les « indigènes » sans jugement"
+            }
+          ],
+          "explanation": "La décolonisation est le processus par lequel une colonie devient indépendante. La conférence de Brazzaville (30 janvier - 8 février 1944), tenue sans Africains, recommande la fin progressive du travail forcé et du code de l'indigénat, mais refuse toute autonomie. Elle ouvre la phase de l'espoir (1944-1947)."
         }
       ]
     },
@@ -424,6 +480,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le SAA défend les planteurs ; le PDCI mène le combat politique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase de l'espoir",
+          "stepTheme": "Retenir : relier la phase de l'espoir",
+          "stepBadge": "Retenir : relier la phase de l'espoir",
+          "paragraphText": "Un gouverneur ouvert, un syndicat, un député, un parti : l'espoir grandit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_relier",
+            "type": "match",
+            "prompt": "La phase de l'espoir (1944-1947) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "André Latrille",
+                "right": "Gouverneur qui applique Brazzaville"
+              },
+              {
+                "left": "SAA (1944)",
+                "right": "Syndicat qui défend les planteurs"
+              },
+              {
+                "left": "21 octobre 1945",
+                "right": "Houphouët-Boigny élu député"
+              },
+              {
+                "left": "PDCI",
+                "right": "Parti politique créé le 9 avril 1946"
+              }
+            ],
+            "explanation": "Le gouverneur Latrille applique sincèrement les recommandations de Brazzaville. Le SAA, créé en 1944 et dirigé par Houphouët-Boigny, est un syndicat qui défend les intérêts des planteurs. Houphouët-Boigny est élu député le 21 octobre 1945. Le PDCI, parti politique, naît le 9 avril 1946."
+          }
         }
       ],
       "exercises": [
@@ -504,6 +592,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le SAA défend les planteurs ; le PDCI mène le combat politique."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_relier",
+          "type": "match",
+          "prompt": "La phase de l'espoir (1944-1947) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "André Latrille",
+              "right": "Gouverneur qui applique Brazzaville"
+            },
+            {
+              "left": "SAA (1944)",
+              "right": "Syndicat qui défend les planteurs"
+            },
+            {
+              "left": "21 octobre 1945",
+              "right": "Houphouët-Boigny élu député"
+            },
+            {
+              "left": "PDCI",
+              "right": "Parti politique créé le 9 avril 1946"
+            }
+          ],
+          "explanation": "Le gouverneur Latrille applique sincèrement les recommandations de Brazzaville. Le SAA, créé en 1944 et dirigé par Houphouët-Boigny, est un syndicat qui défend les intérêts des planteurs. Houphouët-Boigny est élu député le 21 octobre 1945. Le PDCI, parti politique, naît le 9 avril 1946."
         }
       ]
     },
@@ -650,6 +762,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Houphouët-Boigny préside le RDA dès sa création en 1946."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'Union française et le RDA",
+          "stepTheme": "Retenir : relier l'Union française et le RDA",
+          "stepBadge": "Retenir : relier l'Union française et le RDA",
+          "paragraphText": "1946 apporte de grandes lois, mais pas l'indépendance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_relier",
+            "type": "match",
+            "prompt": "L'Union française et le RDA (1946) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi Houphouët-Boigny (11 avril 1946)",
+                "right": "Supprime le travail forcé"
+              },
+              {
+                "left": "Loi Lamine Guèye (7 mai 1946)",
+                "right": "Accorde la citoyenneté française"
+              },
+              {
+                "left": "Union française",
+                "right": "Assimiler les colonies à la France"
+              },
+              {
+                "left": "RDA",
+                "right": "Créé à Bamako le 18 octobre 1946"
+              }
+            ],
+            "explanation": "La loi Houphouët-Boigny supprime le travail forcé ; la loi Lamine Guèye accorde la citoyenneté française. L'Union française, créée par la constitution de 1946, est assimilationniste : elle ne prévoit pas l'indépendance. Le RDA naît à Bamako ; son président est Houphouët-Boigny, son secrétaire général Gabriel d'Arboussier."
+          }
         }
       ],
       "exercises": [
@@ -730,6 +874,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Houphouët-Boigny préside le RDA dès sa création en 1946."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_relier",
+          "type": "match",
+          "prompt": "L'Union française et le RDA (1946) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi Houphouët-Boigny (11 avril 1946)",
+              "right": "Supprime le travail forcé"
+            },
+            {
+              "left": "Loi Lamine Guèye (7 mai 1946)",
+              "right": "Accorde la citoyenneté française"
+            },
+            {
+              "left": "Union française",
+              "right": "Assimiler les colonies à la France"
+            },
+            {
+              "left": "RDA",
+              "right": "Créé à Bamako le 18 octobre 1946"
+            }
+          ],
+          "explanation": "La loi Houphouët-Boigny supprime le travail forcé ; la loi Lamine Guèye accorde la citoyenneté française. L'Union française, créée par la constitution de 1946, est assimilationniste : elle ne prévoit pas l'indépendance. Le RDA naît à Bamako ; son président est Houphouët-Boigny, son secrétaire général Gabriel d'Arboussier."
         }
       ]
     },
@@ -877,6 +1045,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le cours retient 52 morts ; le PDF parle aussi d'environ 3 000 blessés (d'autres sources parlent de 3 000 arrestations)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase de la lutte",
+          "stepTheme": "Retenir : relier la phase de la lutte",
+          "stepBadge": "Retenir : relier la phase de la lutte",
+          "paragraphText": "L'alliance avec les communistes déclenche la répression.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_relier",
+            "type": "match",
+            "prompt": "La phase de la lutte (1947-1950) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Apparentement",
+                "right": "Alliance du RDA avec le Parti communiste"
+              },
+              {
+                "left": "Laurent Péchoux",
+                "right": "Gouverneur de la répression"
+              },
+              {
+                "left": "Décembre 1949",
+                "right": "Marche des femmes sur la prison"
+              },
+              {
+                "left": "Bilan de janvier 1950",
+                "right": "52 morts et des milliers d'arrestations"
+              }
+            ],
+            "explanation": "En pleine guerre froide, l'apparentement du RDA au Parti communiste français inquiète la France. Latrille est remplacé par Péchoux, qui organise la répression. Après les incidents de Treichville, des dirigeants sont emprisonnés ; en décembre 1949, les femmes marchent sur la prison. En janvier 1950 : 52 morts."
+          }
         }
       ],
       "exercises": [
@@ -957,6 +1157,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le cours retient 52 morts ; le PDF parle aussi d'environ 3 000 blessés (d'autres sources parlent de 3 000 arrestations)."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_relier",
+          "type": "match",
+          "prompt": "La phase de la lutte (1947-1950) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Apparentement",
+              "right": "Alliance du RDA avec le Parti communiste"
+            },
+            {
+              "left": "Laurent Péchoux",
+              "right": "Gouverneur de la répression"
+            },
+            {
+              "left": "Décembre 1949",
+              "right": "Marche des femmes sur la prison"
+            },
+            {
+              "left": "Bilan de janvier 1950",
+              "right": "52 morts et des milliers d'arrestations"
+            }
+          ],
+          "explanation": "En pleine guerre froide, l'apparentement du RDA au Parti communiste français inquiète la France. Latrille est remplacé par Péchoux, qui organise la répression. Après les incidents de Treichville, des dirigeants sont emprisonnés ; en décembre 1949, les femmes marchent sur la prison. En janvier 1950 : 52 morts."
         }
       ]
     },
@@ -1104,6 +1328,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'alliance avec l'UDSR suit le désapparentement de 1950 : c'est la collaboration."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase de la collaboration",
+          "stepTheme": "Retenir : relier la phase de la collaboration",
+          "stepBadge": "Retenir : relier la phase de la collaboration",
+          "paragraphText": "Houphouët-Boigny change de méthode, pas d'objectif.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_relier",
+            "type": "match",
+            "prompt": "La phase de la collaboration (1950-1956) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Désapparentement (octobre 1950)",
+                "right": "Rupture avec le Parti communiste"
+              },
+              {
+                "left": "François Mitterrand",
+                "right": "Ministre de la France d'outre-mer"
+              },
+              {
+                "left": "Après le désapparentement",
+                "right": "Une lutte parlementaire"
+              },
+              {
+                "left": "Élections de 1956",
+                "right": "Victoire du PDCI et du RDA"
+              }
+            ],
+            "explanation": "En octobre 1950, le RDA rompt avec le Parti communiste : c'est le désapparentement, encouragé par Mitterrand, ministre de la France d'outre-mer. La lutte devient parlementaire. Aux élections de 1956, le PDCI et le RDA gagnent ; Houphouët-Boigny devient ministre. Collaborer n'est pas abandonner l'objectif."
+          }
         }
       ],
       "exercises": [
@@ -1184,6 +1440,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'alliance avec l'UDSR suit le désapparentement de 1950 : c'est la collaboration."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_relier",
+          "type": "match",
+          "prompt": "La phase de la collaboration (1950-1956) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Désapparentement (octobre 1950)",
+              "right": "Rupture avec le Parti communiste"
+            },
+            {
+              "left": "François Mitterrand",
+              "right": "Ministre de la France d'outre-mer"
+            },
+            {
+              "left": "Après le désapparentement",
+              "right": "Une lutte parlementaire"
+            },
+            {
+              "left": "Élections de 1956",
+              "right": "Victoire du PDCI et du RDA"
+            }
+          ],
+          "explanation": "En octobre 1950, le RDA rompt avec le Parti communiste : c'est le désapparentement, encouragé par Mitterrand, ministre de la France d'outre-mer. La lutte devient parlementaire. Aux élections de 1956, le PDCI et le RDA gagnent ; Houphouët-Boigny devient ministre. Collaborer n'est pas abandonner l'objectif."
         }
       ]
     },
@@ -1331,6 +1611,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Indépendance : 7 août 1960, avec Houphouët-Boigny comme premier président."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la route vers 1960",
+          "stepTheme": "Retenir : relier la route vers 1960",
+          "stepBadge": "Retenir : relier la route vers 1960",
+          "paragraphText": "Loi-cadre, Communauté, puis indépendance : trois étapes rapides.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_relier",
+            "type": "match",
+            "prompt": "De la loi-cadre à l'indépendance : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi-cadre Defferre",
+                "right": "23 juin 1956"
+              },
+              {
+                "left": "Communauté franco-africaine",
+                "right": "Républiques autonomes (1958)"
+              },
+              {
+                "left": "Fédéralistes",
+                "right": "Senghor"
+              },
+              {
+                "left": "Territorialistes",
+                "right": "Houphouët-Boigny"
+              }
+            ],
+            "explanation": "La loi-cadre Defferre (23 juin 1956) donne le suffrage universel et le collège unique. En 1958, de Gaulle crée la Communauté : les colonies deviennent des républiques autonomes, la France garde la défense et la monnaie. Senghor veut des fédérations, Houphouët-Boigny une évolution territoire par territoire. Indépendance : 7 août 1960."
+          }
         }
       ],
       "exercises": [
@@ -1411,6 +1723,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Indépendance : 7 août 1960, avec Houphouët-Boigny comme premier président."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_relier",
+          "type": "match",
+          "prompt": "De la loi-cadre à l'indépendance : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi-cadre Defferre",
+              "right": "23 juin 1956"
+            },
+            {
+              "left": "Communauté franco-africaine",
+              "right": "Républiques autonomes (1958)"
+            },
+            {
+              "left": "Fédéralistes",
+              "right": "Senghor"
+            },
+            {
+              "left": "Territorialistes",
+              "right": "Houphouët-Boigny"
+            }
+          ],
+          "explanation": "La loi-cadre Defferre (23 juin 1956) donne le suffrage universel et le collège unique. En 1958, de Gaulle crée la Communauté : les colonies deviennent des républiques autonomes, la France garde la défense et la monnaie. Senghor veut des fédérations, Houphouët-Boigny une évolution territoire par territoire. Indépendance : 7 août 1960."
         }
       ]
     },
@@ -1557,6 +1893,38 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La balkanisation morcelle un grand ensemble ; c'est l'inverse du fédéralisme de Senghor."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les arguments du sujet",
+          "stepTheme": "Retenir : relier les arguments du sujet",
+          "stepBadge": "Retenir : relier les arguments du sujet",
+          "paragraphText": "Réformes et résistances : la réponse doit montrer les deux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_relier",
+            "type": "match",
+            "prompt": "Entraînement : « l'indépendance a connu des résistances, mais aussi des réformes » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Un exemple de réforme",
+                "right": "La loi-cadre de 1956"
+              },
+              {
+                "left": "Un exemple de résistance",
+                "right": "Latrille remplacé par Péchoux"
+              },
+              {
+                "left": "« Réprimés dans le sang »",
+                "right": "Les troubles de janvier 1950"
+              },
+              {
+                "left": "Balkanisation",
+                "right": "Division en petits États séparés"
+              }
+            ],
+            "explanation": "Les réformes : fin du travail forcé, citoyenneté (1946), loi-cadre (1956), Communauté (1958). Les résistances viennent des colons et de l'administration : Latrille remplacé par Péchoux, répression sanglante de janvier 1950. La balkanisation est la division d'un grand ensemble en petits États séparés."
+          }
         }
       ],
       "exercises": [
@@ -1637,6 +2005,30 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La balkanisation morcelle un grand ensemble ; c'est l'inverse du fédéralisme de Senghor."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_relier",
+          "type": "match",
+          "prompt": "Entraînement : « l'indépendance a connu des résistances, mais aussi des réformes » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Un exemple de réforme",
+              "right": "La loi-cadre de 1956"
+            },
+            {
+              "left": "Un exemple de résistance",
+              "right": "Latrille remplacé par Péchoux"
+            },
+            {
+              "left": "« Réprimés dans le sang »",
+              "right": "Les troubles de janvier 1950"
+            },
+            {
+              "left": "Balkanisation",
+              "right": "Division en petits États séparés"
+            }
+          ],
+          "explanation": "Les réformes : fin du travail forcé, citoyenneté (1946), loi-cadre (1956), Communauté (1958). Les résistances viennent des colons et de l'administration : Latrille remplacé par Péchoux, répression sanglante de janvier 1950. La balkanisation est la division d'un grand ensemble en petits États séparés."
         }
       ]
     }

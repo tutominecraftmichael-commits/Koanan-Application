@@ -159,6 +159,38 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "correctAnswerIndex": 1,
             "explanation": "Le Soleil produit sa propre lumière : c'est la seule source primaire parmi ces six objets."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sources et récepteurs",
+          "stepTheme": "Retenir : relier sources et récepteurs",
+          "stepBadge": "Retenir : relier sources et récepteurs",
+          "paragraphText": "Produire, diffuser ou recevoir la lumière : trois rôles.\nAvant de continuer, vérifie que tu sais relier chaque exemple à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_relier",
+            "type": "match",
+            "prompt": "Sources et récepteurs de lumière : relie chaque exemple à son rôle.",
+            "pairs": [
+              {
+                "left": "Le Soleil",
+                "right": "Source primaire"
+              },
+              {
+                "left": "La Lune",
+                "right": "Source secondaire"
+              },
+              {
+                "left": "La photorésistance",
+                "right": "Récepteur de lumière"
+              },
+              {
+                "left": "Source primaire",
+                "right": "Produit la lumière qu'elle émet"
+              }
+            ],
+            "explanation": "Une source primaire produit sa lumière (Soleil, lampe allumée). Une source secondaire diffuse la lumière qu'elle reçoit : la Lune brille mais ne produit aucune lumière. Un récepteur est sensible à la lumière et transformé par elle : l'œil, la chlorophylle, la photorésistance."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le Soleil produit sa propre lumière : c'est la seule source primaire parmi ces six objets."
+        },
+        {
+          "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_relier",
+          "type": "match",
+          "prompt": "Sources et récepteurs de lumière : relie chaque exemple à son rôle.",
+          "pairs": [
+            {
+              "left": "Le Soleil",
+              "right": "Source primaire"
+            },
+            {
+              "left": "La Lune",
+              "right": "Source secondaire"
+            },
+            {
+              "left": "La photorésistance",
+              "right": "Récepteur de lumière"
+            },
+            {
+              "left": "Source primaire",
+              "right": "Produit la lumière qu'elle émet"
+            }
+          ],
+          "explanation": "Une source primaire produit sa lumière (Soleil, lampe allumée). Une source secondaire diffuse la lumière qu'elle reçoit : la Lune brille mais ne produit aucune lumière. Un récepteur est sensible à la lumière et transformé par elle : l'œil, la chlorophylle, la photorésistance."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "correctAnswerIndex": 3,
             "explanation": "D'après $n = \\frac{c}{v}$, $v$ et $n$ varient en sens inverse : le verre ($n$ jusqu'à $1{,}70$) ralentit plus la lumière que l'eau ($1{,}33$)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier indice et célérité",
+          "stepTheme": "Retenir : relier indice et célérité",
+          "stepBadge": "Retenir : relier indice et célérité",
+          "paragraphText": "Plus l'indice est grand, plus la lumière est lente.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_relier",
+            "type": "match",
+            "prompt": "Indice de réfraction et célérité (exemple : verre d'indice 1,6) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Indice de réfraction",
+                "right": "$n = \\frac{c}{v}$"
+              },
+              {
+                "left": "Célérité dans le vide",
+                "right": "$3 \\times 10^8$ m/s"
+              },
+              {
+                "left": "Célérité dans le verre d'indice 1,6",
+                "right": "$1{,}875 \\times 10^8$ m/s"
+              },
+              {
+                "left": "Indice élevé",
+                "right": "Lumière plus lente"
+              }
+            ],
+            "explanation": "Un milieu de propagation laisse passer la lumière ; il a un indice $n = \\frac{c}{v}$, avec $c = 3 \\times 10^8$ m/s dans le vide. Dans un verre d'indice 1,6 : $v = \\frac{3 \\times 10^8}{1{,}6} = 1{,}875 \\times 10^8$ m/s. L'indice n'est pas une vitesse : plus il est grand, plus la lumière est lente."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           ],
           "correctAnswerIndex": 3,
           "explanation": "D'après $n = \\frac{c}{v}$, $v$ et $n$ varient en sens inverse : le verre ($n$ jusqu'à $1{,}70$) ralentit plus la lumière que l'eau ($1{,}33$)."
+        },
+        {
+          "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_relier",
+          "type": "match",
+          "prompt": "Indice de réfraction et célérité (exemple : verre d'indice 1,6) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Indice de réfraction",
+              "right": "$n = \\frac{c}{v}$"
+            },
+            {
+              "left": "Célérité dans le vide",
+              "right": "$3 \\times 10^8$ m/s"
+            },
+            {
+              "left": "Célérité dans le verre d'indice 1,6",
+              "right": "$1{,}875 \\times 10^8$ m/s"
+            },
+            {
+              "left": "Indice élevé",
+              "right": "Lumière plus lente"
+            }
+          ],
+          "explanation": "Un milieu de propagation laisse passer la lumière ; il a un indice $n = \\frac{c}{v}$, avec $c = 3 \\times 10^8$ m/s dans le vide. Dans un verre d'indice 1,6 : $v = \\frac{3 \\times 10^8}{1{,}6} = 1{,}875 \\times 10^8$ m/s. L'indice n'est pas une vitesse : plus il est grand, plus la lumière est lente."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "correctAnswerIndex": 1,
             "explanation": "C'est le principe du retour inverse de la lumière : le trajet est le même dans les deux sens."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier rayons et faisceaux",
+          "stepTheme": "Retenir : relier rayons et faisceaux",
+          "stepBadge": "Retenir : relier rayons et faisceaux",
+          "paragraphText": "Dans un milieu homogène, la lumière va en ligne droite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_relier",
+            "type": "match",
+            "prompt": "Rayon lumineux et faisceaux lumineux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rayon lumineux",
+                "right": "Demi-droite fléchée"
+              },
+              {
+                "left": "Faisceau lumineux",
+                "right": "Rayons provenant d'une même source"
+              },
+              {
+                "left": "Faisceau convergent",
+                "right": "Rayons qui se rapprochent"
+              },
+              {
+                "left": "Éclair vu avant le tonnerre",
+                "right": "La lumière va bien plus vite que le son"
+              }
+            ],
+            "explanation": "Dans un milieu homogène, la lumière se propage en ligne droite. Un rayon est une demi-droite fléchée ; un faisceau est un ensemble de rayons d'une même source, parallèle, convergent ou divergent. On voit l'éclair avant d'entendre le tonnerre car la lumière est bien plus rapide que le son."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le principe du retour inverse de la lumière : le trajet est le même dans les deux sens."
+        },
+        {
+          "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_relier",
+          "type": "match",
+          "prompt": "Rayon lumineux et faisceaux lumineux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rayon lumineux",
+              "right": "Demi-droite fléchée"
+            },
+            {
+              "left": "Faisceau lumineux",
+              "right": "Rayons provenant d'une même source"
+            },
+            {
+              "left": "Faisceau convergent",
+              "right": "Rayons qui se rapprochent"
+            },
+            {
+              "left": "Éclair vu avant le tonnerre",
+              "right": "La lumière va bien plus vite que le son"
+            }
+          ],
+          "explanation": "Dans un milieu homogène, la lumière se propage en ligne droite. Un rayon est une demi-droite fléchée ; un faisceau est un ensemble de rayons d'une même source, parallèle, convergent ou divergent. On voit l'éclair avant d'entendre le tonnerre car la lumière est bien plus rapide que le son."
         }
       ]
     },
@@ -857,6 +1025,38 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "correctAnswerIndex": 1,
             "explanation": "En changeant de milieu, la fréquence reste la même, la longueur d'onde et la célérité varient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fréquence et longueur d'onde",
+          "stepTheme": "Retenir : relier fréquence et longueur d'onde",
+          "stepBadge": "Retenir : relier fréquence et longueur d'onde",
+          "paragraphText": "Pendant une période, l'onde avance d'une longueur d'onde.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_relier",
+            "type": "match",
+            "prompt": "L'onde lumineuse (exemple : $\\lambda = 600$ nm dans le vide, puis dans l'alcool d'indice 1,36) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fréquence",
+                "right": "$N = \\frac{1}{T}$"
+              },
+              {
+                "left": "Longueur d'onde dans le vide",
+                "right": "$\\lambda = \\frac{c}{N}$"
+              },
+              {
+                "left": "Fréquence pour 600 nm",
+                "right": "$5 \\times 10^{14}$ Hz"
+              },
+              {
+                "left": "Longueur d'onde dans l'alcool",
+                "right": "Environ 441,2 nm"
+              }
+            ],
+            "explanation": "$N = \\frac{1}{T}$ en hertz ; $\\lambda = c \\times T = \\frac{c}{N}$. Pour 600 nm : $N = \\frac{3 \\times 10^8}{600 \\times 10^{-9}} = 5 \\times 10^{14}$ Hz. Dans l'alcool : $\\lambda' = \\frac{600}{1{,}36} \\approx 441{,}2$ nm. En changeant de milieu, la fréquence ne change pas ; la longueur d'onde, si."
+          }
         }
       ],
       "exercises": [
@@ -937,6 +1137,30 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           ],
           "correctAnswerIndex": 1,
           "explanation": "En changeant de milieu, la fréquence reste la même, la longueur d'onde et la célérité varient."
+        },
+        {
+          "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_relier",
+          "type": "match",
+          "prompt": "L'onde lumineuse (exemple : $\\lambda = 600$ nm dans le vide, puis dans l'alcool d'indice 1,36) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fréquence",
+              "right": "$N = \\frac{1}{T}$"
+            },
+            {
+              "left": "Longueur d'onde dans le vide",
+              "right": "$\\lambda = \\frac{c}{N}$"
+            },
+            {
+              "left": "Fréquence pour 600 nm",
+              "right": "$5 \\times 10^{14}$ Hz"
+            },
+            {
+              "left": "Longueur d'onde dans l'alcool",
+              "right": "Environ 441,2 nm"
+            }
+          ],
+          "explanation": "$N = \\frac{1}{T}$ en hertz ; $\\lambda = c \\times T = \\frac{c}{N}$. Pour 600 nm : $N = \\frac{3 \\times 10^8}{600 \\times 10^{-9}} = 5 \\times 10^{14}$ Hz. Dans l'alcool : $\\lambda' = \\frac{600}{1{,}36} \\approx 441{,}2$ nm. En changeant de milieu, la fréquence ne change pas ; la longueur d'onde, si."
         }
       ]
     },
@@ -1090,6 +1314,38 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
             "correctAnswerIndex": 1,
             "explanation": "Le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lumières",
+          "stepTheme": "Retenir : relier les lumières",
+          "stepBadge": "Retenir : relier les lumières",
+          "paragraphText": "Une couleur, une longueur d'onde.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_relier",
+            "type": "match",
+            "prompt": "Lumière monochromatique et domaine visible (exemple : laser de 630 nm dans le vide) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lumière monochromatique",
+                "right": "Une seule longueur d'onde"
+              },
+              {
+                "left": "Lumière blanche",
+                "right": "Polychromatique"
+              },
+              {
+                "left": "Domaine visible",
+                "right": "De 400 à 800 nm"
+              },
+              {
+                "left": "Fréquence du laser de 630 nm",
+                "right": "Environ $4{,}76 \\times 10^{14}$ Hz"
+              }
+            ],
+            "explanation": "Une lumière monochromatique n'a qu'une couleur, donc une longueur d'onde ; la lumière blanche est polychromatique. Le visible va de 400 nm (violet) à 800 nm (rouge). Laser : $N = \\frac{3 \\times 10^8}{630 \\times 10^{-9}} \\approx 4{,}76 \\times 10^{14}$ Hz ; dans un milieu, $\\lambda = \\frac{\\lambda_0}{n}$."
+          }
         }
       ],
       "exercises": [
@@ -1170,6 +1426,30 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
+        },
+        {
+          "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_relier",
+          "type": "match",
+          "prompt": "Lumière monochromatique et domaine visible (exemple : laser de 630 nm dans le vide) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lumière monochromatique",
+              "right": "Une seule longueur d'onde"
+            },
+            {
+              "left": "Lumière blanche",
+              "right": "Polychromatique"
+            },
+            {
+              "left": "Domaine visible",
+              "right": "De 400 à 800 nm"
+            },
+            {
+              "left": "Fréquence du laser de 630 nm",
+              "right": "Environ $4{,}76 \\times 10^{14}$ Hz"
+            }
+          ],
+          "explanation": "Une lumière monochromatique n'a qu'une couleur, donc une longueur d'onde ; la lumière blanche est polychromatique. Le visible va de 400 nm (violet) à 800 nm (rouge). Laser : $N = \\frac{3 \\times 10^8}{630 \\times 10^{-9}} \\approx 4{,}76 \\times 10^{14}$ Hz ; dans un milieu, $\\lambda = \\frac{\\lambda_0}{n}$."
         }
       ]
     }

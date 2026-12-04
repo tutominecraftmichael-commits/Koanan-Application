@@ -170,6 +170,38 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$\\ln$ n'est définie que sur $]0 ; +\\infty[$ : $\\ln(-2)$ et $\\ln(-1)$ n'existent pas, et $\\ln 0$ n'existe pas non plus. Seul $\\ln 1 = 0$ est correct."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la fonction ln",
+          "stepTheme": "Retenir : relier la fonction ln",
+          "stepBadge": "Retenir : relier la fonction ln",
+          "paragraphText": "ln est la primitive de 1/x qui s'annule en 1.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l05_logarithmes_p01_relier",
+            "type": "match",
+            "prompt": "Définition et premières propriétés de la fonction $\\ln$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\ln 1$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\ln e$",
+                "right": "$1$"
+              },
+              {
+                "left": "$\\ln x < 0$",
+                "right": "$0 < x < 1$"
+              },
+              {
+                "left": "Ensemble de définition de $\\ln$",
+                "right": "$]0 ; +\\infty[$"
+              }
+            ],
+            "explanation": "Par définition, $\\ln 1 = 0$, et $e$ est le nombre tel que $\\ln e = 1$ (entre $2$ et $3$). Comme $\\ln$ est strictement croissante, $\\ln x < 0$ pour $0 < x < 1$ et $\\ln x > 0$ pour $x > 1$. $\\ln$ n'existe que sur $]0 ; +\\infty[$."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$\\ln$ n'est définie que sur $]0 ; +\\infty[$ : $\\ln(-2)$ et $\\ln(-1)$ n'existent pas, et $\\ln 0$ n'existe pas non plus. Seul $\\ln 1 = 0$ est correct."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l05_logarithmes_p01_relier",
+          "type": "match",
+          "prompt": "Définition et premières propriétés de la fonction $\\ln$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\ln 1$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\ln e$",
+              "right": "$1$"
+            },
+            {
+              "left": "$\\ln x < 0$",
+              "right": "$0 < x < 1$"
+            },
+            {
+              "left": "Ensemble de définition de $\\ln$",
+              "right": "$]0 ; +\\infty[$"
+            }
+          ],
+          "explanation": "Par définition, $\\ln 1 = 0$, et $e$ est le nombre tel que $\\ln e = 1$ (entre $2$ et $3$). Comme $\\ln$ est strictement croissante, $\\ln x < 0$ pour $0 < x < 1$ et $\\ln x > 0$ pour $x > 1$. $\\ln$ n'existe que sur $]0 ; +\\infty[$."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$\\ln(3 + 5) = \\ln 8$ : il n'y a pas de formule pour le logarithme d'une somme, on calcule d'abord la somme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de ln",
+          "stepTheme": "Retenir : relier les propriétés de ln",
+          "stepBadge": "Retenir : relier les propriétés de ln",
+          "paragraphText": "Le logarithme transforme les produits en sommes.\nAvant de continuer, vérifie que tu sais relier chaque expression à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l05_logarithmes_p02_relier",
+            "type": "match",
+            "prompt": "Propriétés algébriques de $\\ln$ ($a, b > 0$) : relie chaque expression à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\ln(ab)$",
+                "right": "$\\ln a + \\ln b$"
+              },
+              {
+                "left": "$\\ln\\left(\\frac{1}{b}\\right)$",
+                "right": "$-\\ln b$"
+              },
+              {
+                "left": "$\\ln(\\sqrt{a})$",
+                "right": "$\\frac{1}{2}\\ln a$"
+              },
+              {
+                "left": "$\\ln(7^{-3}) + 2\\ln 49$",
+                "right": "$\\ln 7$"
+              }
+            ],
+            "explanation": "$\\ln(ab) = \\ln a + \\ln b$, $\\ln\\left(\\frac{1}{b}\\right) = -\\ln b$ et $\\ln(a^r) = r\\ln a$, d'où $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a$. $\\ln(7^{-3}) + 2\\ln 49 = -3\\ln 7 + 4\\ln 7 = \\ln 7$. Attention : il n'y a pas de formule pour $\\ln(a + b)$."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$\\ln(3 + 5) = \\ln 8$ : il n'y a pas de formule pour le logarithme d'une somme, on calcule d'abord la somme."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l05_logarithmes_p02_relier",
+          "type": "match",
+          "prompt": "Propriétés algébriques de $\\ln$ ($a, b > 0$) : relie chaque expression à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\ln(ab)$",
+              "right": "$\\ln a + \\ln b$"
+            },
+            {
+              "left": "$\\ln\\left(\\frac{1}{b}\\right)$",
+              "right": "$-\\ln b$"
+            },
+            {
+              "left": "$\\ln(\\sqrt{a})$",
+              "right": "$\\frac{1}{2}\\ln a$"
+            },
+            {
+              "left": "$\\ln(7^{-3}) + 2\\ln 49$",
+              "right": "$\\ln 7$"
+            }
+          ],
+          "explanation": "$\\ln(ab) = \\ln a + \\ln b$, $\\ln\\left(\\frac{1}{b}\\right) = -\\ln b$ et $\\ln(a^r) = r\\ln a$, d'où $\\ln(\\sqrt{a}) = \\frac{1}{2}\\ln a$. $\\ln(7^{-3}) + 2\\ln 49 = -3\\ln 7 + 4\\ln 7 = \\ln 7$. Attention : il n'y a pas de formule pour $\\ln(a + b)$."
         }
       ]
     },
@@ -642,6 +754,38 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'ensemble de validité est $]-2 ; 3[$ et $2x + 4 \\geq 6 - 2x$ donne $x \\geq \\frac{1}{2}$ : $S_{\\mathbb{R}} = [\\frac{1}{2} ; 3[$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations avec ln",
+          "stepTheme": "Retenir : relier les équations avec ln",
+          "stepBadge": "Retenir : relier les équations avec ln",
+          "paragraphText": "D'abord l'ensemble de validité, ensuite on enlève les ln.\nAvant de continuer, vérifie que tu sais relier chaque énoncé à ses solutions, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l05_logarithmes_p03_relier",
+            "type": "match",
+            "prompt": "Équations et inéquations avec $\\ln$ : relie chaque énoncé à ses solutions.",
+            "pairs": [
+              {
+                "left": "$\\ln x = 3$",
+                "right": "$x = e^3$"
+              },
+              {
+                "left": "$\\ln(x + 1) \\leq 2$",
+                "right": "$]-1 ; e^2 - 1]$"
+              },
+              {
+                "left": "$\\ln(x^2 - 4) = \\ln(3x)$",
+                "right": "$x = 4$"
+              },
+              {
+                "left": "$\\ln(2x + 4) \\geq \\ln(6 - 2x)$",
+                "right": "$\\left[\\frac{1}{2} ; 3\\right[$"
+              }
+            ],
+            "explanation": "$\\ln x = 3 \\iff x = e^3$. $\\ln(x + 1) \\leq 2$ : $x > -1$ et $x + 1 \\leq e^2$. $\\ln(x^2 - 4) = \\ln(3x)$ sur $]2 ; +\\infty[$ : $x^2 - 3x - 4 = 0$ donne $4$ ou $-1$, et seul $4$ est valide. Sur $]-2 ; 3[$, $2x + 4 \\geq 6 - 2x$ donne $x \\geq \\frac{1}{2}$."
+          }
         }
       ],
       "exercises": [
@@ -722,6 +866,30 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'ensemble de validité est $]-2 ; 3[$ et $2x + 4 \\geq 6 - 2x$ donne $x \\geq \\frac{1}{2}$ : $S_{\\mathbb{R}} = [\\frac{1}{2} ; 3[$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l05_logarithmes_p03_relier",
+          "type": "match",
+          "prompt": "Équations et inéquations avec $\\ln$ : relie chaque énoncé à ses solutions.",
+          "pairs": [
+            {
+              "left": "$\\ln x = 3$",
+              "right": "$x = e^3$"
+            },
+            {
+              "left": "$\\ln(x + 1) \\leq 2$",
+              "right": "$]-1 ; e^2 - 1]$"
+            },
+            {
+              "left": "$\\ln(x^2 - 4) = \\ln(3x)$",
+              "right": "$x = 4$"
+            },
+            {
+              "left": "$\\ln(2x + 4) \\geq \\ln(6 - 2x)$",
+              "right": "$\\left[\\frac{1}{2} ; 3\\right[$"
+            }
+          ],
+          "explanation": "$\\ln x = 3 \\iff x = e^3$. $\\ln(x + 1) \\leq 2$ : $x > -1$ et $x + 1 \\leq e^2$. $\\ln(x^2 - 4) = \\ln(3x)$ sur $]2 ; +\\infty[$ : $x^2 - 3x - 4 = 0$ donne $4$ ou $-1$, et seul $4$ est valide. Sur $]-2 ; 3[$, $2x + 4 \\geq 6 - 2x$ donne $x \\geq \\frac{1}{2}$."
         }
       ]
     },
@@ -875,6 +1043,38 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "En factorisant par $x$ : $x\\left(2 - \\frac{3}{x} - \\frac{\\ln x}{x}\\right) \\to +\\infty \\times 2 = +\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites et étude de ln",
+          "stepTheme": "Retenir : relier limites et étude de ln",
+          "stepBadge": "Retenir : relier limites et étude de ln",
+          "paragraphText": "Le logarithme croît moins vite que x.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l05_logarithmes_p04_relier",
+            "type": "match",
+            "prompt": "Limites et étude de la fonction $\\ln$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to 0^+} \\ln x$",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} x\\ln\\left(1 + \\frac{2}{x}\\right)$",
+                "right": "$2$"
+              },
+              {
+                "left": "Tangente à la courbe de $\\ln$ en $1$",
+                "right": "$y = x - 1$"
+              }
+            ],
+            "explanation": "$\\ln x \\to -\\infty$ en $0^+$ : l'axe des ordonnées est asymptote. $\\frac{\\ln x}{x} \\to 0$ en $+\\infty$. $x\\ln\\left(1 + \\frac{2}{x}\\right) = 2 \\times \\frac{\\ln(1 + X)}{X}$ avec $X = \\frac{2}{x} \\to 0$ : limite $2$. La tangente en $1$ est $y = x - 1$, et $\\ln x \\leq x - 1$."
+          }
         }
       ],
       "exercises": [
@@ -955,6 +1155,30 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "En factorisant par $x$ : $x\\left(2 - \\frac{3}{x} - \\frac{\\ln x}{x}\\right) \\to +\\infty \\times 2 = +\\infty$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l05_logarithmes_p04_relier",
+          "type": "match",
+          "prompt": "Limites et étude de la fonction $\\ln$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to 0^+} \\ln x$",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} x\\ln\\left(1 + \\frac{2}{x}\\right)$",
+              "right": "$2$"
+            },
+            {
+              "left": "Tangente à la courbe de $\\ln$ en $1$",
+              "right": "$y = x - 1$"
+            }
+          ],
+          "explanation": "$\\ln x \\to -\\infty$ en $0^+$ : l'axe des ordonnées est asymptote. $\\frac{\\ln x}{x} \\to 0$ en $+\\infty$. $x\\ln\\left(1 + \\frac{2}{x}\\right) = 2 \\times \\frac{\\ln(1 + X)}{X}$ avec $X = \\frac{2}{x} \\to 0$ : limite $2$. La tangente en $1$ est $y = x - 1$, et $\\ln x \\leq x - 1$."
         }
       ]
     },
@@ -1112,6 +1336,38 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Par la dérivée d'un quotient : $f'(x) = \\frac{\\frac{1}{x}(1 - \\ln x) + \\frac{1}{x}(1 + \\ln x)}{(1 - \\ln x)^2} = \\frac{2}{x(1 - \\ln x)^2}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier ln u et u'/u",
+          "stepTheme": "Retenir : relier ln u et u'/u",
+          "stepBadge": "Retenir : relier ln u et u'/u",
+          "paragraphText": "On reconnaît la forme u'/u pour trouver une primitive.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l05_logarithmes_p05_relier",
+            "type": "match",
+            "prompt": "Dérivées de $\\ln u$ et primitives de $\\frac{u'}{u}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$(\\ln(x^2 + 1))'$",
+                "right": "$\\frac{2x}{x^2 + 1}$"
+              },
+              {
+                "left": "$(\\ln|2x - 1|)'$",
+                "right": "$\\frac{2}{2x - 1}$"
+              },
+              {
+                "left": "Primitives de $\\frac{u'}{u}$",
+                "right": "$\\ln|u| + c$"
+              },
+              {
+                "left": "Primitive de $2x - 7 + \\frac{4}{x - 9}$ sur $]9 ; +\\infty[$",
+                "right": "$x^2 - 7x + 4\\ln(x - 9)$"
+              }
+            ],
+            "explanation": "$(\\ln u)' = \\frac{u'}{u}$, même avec une valeur absolue : $(\\ln|2x - 1|)' = \\frac{2}{2x - 1}$. Réciproquement, $\\frac{u'}{u}$ a pour primitives $\\ln|u| + c$. On primitive terme à terme : $x^2 - 7x + 4\\ln(x - 9)$, car $x - 9 > 0$ sur $]9 ; +\\infty[$."
+          }
         }
       ],
       "exercises": [
@@ -1192,6 +1448,30 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Par la dérivée d'un quotient : $f'(x) = \\frac{\\frac{1}{x}(1 - \\ln x) + \\frac{1}{x}(1 + \\ln x)}{(1 - \\ln x)^2} = \\frac{2}{x(1 - \\ln x)^2}$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l05_logarithmes_p05_relier",
+          "type": "match",
+          "prompt": "Dérivées de $\\ln u$ et primitives de $\\frac{u'}{u}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$(\\ln(x^2 + 1))'$",
+              "right": "$\\frac{2x}{x^2 + 1}$"
+            },
+            {
+              "left": "$(\\ln|2x - 1|)'$",
+              "right": "$\\frac{2}{2x - 1}$"
+            },
+            {
+              "left": "Primitives de $\\frac{u'}{u}$",
+              "right": "$\\ln|u| + c$"
+            },
+            {
+              "left": "Primitive de $2x - 7 + \\frac{4}{x - 9}$ sur $]9 ; +\\infty[$",
+              "right": "$x^2 - 7x + 4\\ln(x - 9)$"
+            }
+          ],
+          "explanation": "$(\\ln u)' = \\frac{u'}{u}$, même avec une valeur absolue : $(\\ln|2x - 1|)' = \\frac{2}{2x - 1}$. Réciproquement, $\\frac{u'}{u}$ a pour primitives $\\ln|u| + c$. On primitive terme à terme : $x^2 - 7x + 4\\ln(x - 9)$, car $x - 9 > 0$ sur $]9 ; +\\infty[$."
         }
       ]
     },
@@ -1346,6 +1626,38 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On divise par $\\ln(0{,}325)$, qui est négatif (car $0 < 0{,}325 < 1$) : le sens de l'inégalité s'inverse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier logarithme de base a et applications",
+          "stepTheme": "Retenir : relier logarithme de base a et applications",
+          "stepBadge": "Retenir : relier logarithme de base a et applications",
+          "paragraphText": "Tout logarithme se ramène au logarithme népérien.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l05_logarithmes_p06_relier",
+            "type": "match",
+            "prompt": "Logarithme de base $a$, dépistage ($n\\ln(0{,}325) < \\ln(0{,}02)$) et recettes $r(x) = 3x - x\\ln\\left(\\frac{x}{2}\\right)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\log_a(x)$",
+                "right": "$\\frac{\\ln x}{\\ln a}$"
+              },
+              {
+                "left": "$\\log(10^n)$",
+                "right": "$n$"
+              },
+              {
+                "left": "Diviser par $\\ln(0{,}325)$",
+                "right": "Inverse le sens, car $\\ln(0{,}325) < 0$"
+              },
+              {
+                "left": "$r$ strictement croissante",
+                "right": "Pour $x < 2e^2$"
+              }
+            ],
+            "explanation": "$\\log_a(x) = \\frac{\\ln x}{\\ln a}$ ; le logarithme décimal vérifie $\\log(10^n) = n$. Comme $0{,}325 < 1$, $\\ln(0{,}325) < 0$ : diviser par ce nombre change le sens de l'inégalité. $r'(x) = 2 - \\ln\\left(\\frac{x}{2}\\right) > 0 \\iff x < 2e^2$."
+          }
         }
       ],
       "exercises": [
@@ -1426,6 +1738,30 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On divise par $\\ln(0{,}325)$, qui est négatif (car $0 < 0{,}325 < 1$) : le sens de l'inégalité s'inverse."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l05_logarithmes_p06_relier",
+          "type": "match",
+          "prompt": "Logarithme de base $a$, dépistage ($n\\ln(0{,}325) < \\ln(0{,}02)$) et recettes $r(x) = 3x - x\\ln\\left(\\frac{x}{2}\\right)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\log_a(x)$",
+              "right": "$\\frac{\\ln x}{\\ln a}$"
+            },
+            {
+              "left": "$\\log(10^n)$",
+              "right": "$n$"
+            },
+            {
+              "left": "Diviser par $\\ln(0{,}325)$",
+              "right": "Inverse le sens, car $\\ln(0{,}325) < 0$"
+            },
+            {
+              "left": "$r$ strictement croissante",
+              "right": "Pour $x < 2e^2$"
+            }
+          ],
+          "explanation": "$\\log_a(x) = \\frac{\\ln x}{\\ln a}$ ; le logarithme décimal vérifie $\\log(10^n) = n$. Comme $0{,}325 < 1$, $\\ln(0{,}325) < 0$ : diviser par ce nombre change le sens de l'inégalité. $r'(x) = 2 - \\ln\\left(\\frac{x}{2}\\right) > 0 \\iff x < 2e^2$."
         }
       ]
     }

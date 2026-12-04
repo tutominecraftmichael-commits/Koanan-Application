@@ -162,6 +162,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les premières villes sont antiques, dites gallo-romaines : l'ancienneté est le premier caractère du processus français."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les villes anciennes de France",
+          "stepTheme": "Retenir : relier les villes anciennes de France",
+          "stepBadge": "Retenir : relier les villes anciennes de France",
+          "paragraphText": "En France, le fait urbain est très ancien.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_relier",
+            "type": "match",
+            "prompt": "Les villes anciennes de France : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Marseille, Lyon, Paris",
+                "right": "Villes nées dans l'Antiquité"
+              },
+              {
+                "left": "Troyes, Metz, Lisieux",
+                "right": "Villes médiévales"
+              },
+              {
+                "left": "Activité commerciale",
+                "right": "Trait commun des premières villes"
+              },
+              {
+                "left": "Environ 80 %",
+                "right": "Taux d'urbanisation actuel en France"
+              }
+            ],
+            "explanation": "Les premières villes françaises datent de l'époque gallo-romaine : Marseille, Toulouse, Lyon, Paris… Une deuxième vague naît au Moyen Âge : Troyes, Vitré, Lisieux, Metz. Toutes sont marquées par le commerce. Aujourd'hui, le taux d'urbanisation est d'environ 80 %."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les premières villes sont antiques, dites gallo-romaines : l'ancienneté est le premier caractère du processus français."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_relier",
+          "type": "match",
+          "prompt": "Les villes anciennes de France : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Marseille, Lyon, Paris",
+              "right": "Villes nées dans l'Antiquité"
+            },
+            {
+              "left": "Troyes, Metz, Lisieux",
+              "right": "Villes médiévales"
+            },
+            {
+              "left": "Activité commerciale",
+              "right": "Trait commun des premières villes"
+            },
+            {
+              "left": "Environ 80 %",
+              "right": "Taux d'urbanisation actuel en France"
+            }
+          ],
+          "explanation": "Les premières villes françaises datent de l'époque gallo-romaine : Marseille, Toulouse, Lyon, Paris… Une deuxième vague naît au Moyen Âge : Troyes, Vitré, Lisieux, Metz. Toutes sont marquées par le commerce. Aujourd'hui, le taux d'urbanisation est d'environ 80 %."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "1850 : c'est la date repère donnée par la leçon pour la deuxième révolution industrielle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'accélération de l'urbanisation",
+          "stepTheme": "Retenir : relier l'accélération de l'urbanisation",
+          "stepBadge": "Retenir : relier l'accélération de l'urbanisation",
+          "paragraphText": "Les ports puis l'industrie accélèrent l'urbanisation française.\nAvant de continuer, vérifie que tu sais relier chaque date à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_relier",
+            "type": "match",
+            "prompt": "L'urbanisation française des temps modernes aux révolutions industrielles : relie chaque date à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "1492",
+                "right": "Découverte de l'Amérique, essor des ports"
+              },
+              {
+                "left": "Vers 1850",
+                "right": "Deuxième révolution industrielle"
+              },
+              {
+                "left": "1930",
+                "right": "Environ 50 % d'urbains"
+              },
+              {
+                "left": "1999",
+                "right": "79 % d'urbains"
+              }
+            ],
+            "explanation": "Après la découverte de l'Amérique en 1492, des villes portuaires se développent. L'urbanisation s'accélère avec l'industrie, surtout à partir de la deuxième révolution industrielle vers 1850 : l'exode rural et l'essor du secteur secondaire font passer la part des urbains d'environ 50 % en 1930 à 79 % en 1999."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "1850 : c'est la date repère donnée par la leçon pour la deuxième révolution industrielle."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_relier",
+          "type": "match",
+          "prompt": "L'urbanisation française des temps modernes aux révolutions industrielles : relie chaque date à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "1492",
+              "right": "Découverte de l'Amérique, essor des ports"
+            },
+            {
+              "left": "Vers 1850",
+              "right": "Deuxième révolution industrielle"
+            },
+            {
+              "left": "1930",
+              "right": "Environ 50 % d'urbains"
+            },
+            {
+              "left": "1999",
+              "right": "79 % d'urbains"
+            }
+          ],
+          "explanation": "Après la découverte de l'Amérique en 1492, des villes portuaires se développent. L'urbanisation s'accélère avec l'industrie, surtout à partir de la deuxième révolution industrielle vers 1850 : l'exode rural et l'essor du secteur secondaire font passer la part des urbains d'environ 50 % en 1930 à 79 % en 1999."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Train, autoroute et école sont les conditions recherchées : le périurbain reste lié à la ville."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'après-guerre et le périurbain",
+          "stepTheme": "Retenir : relier l'après-guerre et le périurbain",
+          "stepBadge": "Retenir : relier l'après-guerre et le périurbain",
+          "paragraphText": "Après 1945, la ville explose, puis les citadins partent vers sa périphérie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_relier",
+            "type": "match",
+            "prompt": "De l'après-guerre au périurbain en France : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Trente Glorieuses",
+                "right": "1945-1975, croissance urbaine accélérée"
+              },
+              {
+                "left": "Transition urbaine",
+                "right": "Exode rural ralenti, vers 1970"
+              },
+              {
+                "left": "Périurbain",
+                "right": "Communes rurales autour des agglomérations"
+              },
+              {
+                "left": "Depuis 1982",
+                "right": "Les communes urbaines perdent des habitants"
+              }
+            ],
+            "explanation": "Pendant les Trente Glorieuses (1945-1975), le baby-boom, la croissance économique et l'exode rural font exploser les villes. Vers 1970 s'ouvre la transition urbaine : l'exode rural ralentit. Depuis 1982, les communes urbaines perdent des habitants au profit du périurbain, où l'on vit tout en travaillant en ville."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Train, autoroute et école sont les conditions recherchées : le périurbain reste lié à la ville."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_relier",
+          "type": "match",
+          "prompt": "De l'après-guerre au périurbain en France : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Trente Glorieuses",
+              "right": "1945-1975, croissance urbaine accélérée"
+            },
+            {
+              "left": "Transition urbaine",
+              "right": "Exode rural ralenti, vers 1970"
+            },
+            {
+              "left": "Périurbain",
+              "right": "Communes rurales autour des agglomérations"
+            },
+            {
+              "left": "Depuis 1982",
+              "right": "Les communes urbaines perdent des habitants"
+            }
+          ],
+          "explanation": "Pendant les Trente Glorieuses (1945-1975), le baby-boom, la croissance économique et l'exode rural font exploser les villes. Vers 1970 s'ouvre la transition urbaine : l'exode rural ralentit. Depuis 1982, les communes urbaines perdent des habitants au profit du périurbain, où l'on vit tout en travaillant en ville."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Influence sans rivale et grandes villes reléguées en périphérie : voilà les conséquences de premier ordre citées."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la macrocéphalie parisienne",
+          "stepTheme": "Retenir : relier la macrocéphalie parisienne",
+          "stepBadge": "Retenir : relier la macrocéphalie parisienne",
+          "paragraphText": "Paris écrase le réseau urbain français.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_relier",
+            "type": "match",
+            "prompt": "La macrocéphalie parisienne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Macrocéphalie urbaine",
+                "right": "Suprématie d'une ville par sa taille"
+              },
+              {
+                "left": "Paris",
+                "right": "2 141 000 habitants en 2019"
+              },
+              {
+                "left": "Lyon",
+                "right": "1,8 million d'habitants"
+              },
+              {
+                "left": "Marseille",
+                "right": "1,6 million d'habitants"
+              }
+            ],
+            "explanation": "La macrocéphalie urbaine est la suprématie d'une ville par sa taille exceptionnelle. Paris (105,40 km², 2 141 000 habitants en 2019, 20 arrondissements) et sa banlieue regroupent près d'un sixième des Français. Lyon (1,8 million) et Marseille (1,6 million) sont loin derrière : aucune ville ne peut rivaliser."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Influence sans rivale et grandes villes reléguées en périphérie : voilà les conséquences de premier ordre citées."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_relier",
+          "type": "match",
+          "prompt": "La macrocéphalie parisienne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Macrocéphalie urbaine",
+              "right": "Suprématie d'une ville par sa taille"
+            },
+            {
+              "left": "Paris",
+              "right": "2 141 000 habitants en 2019"
+            },
+            {
+              "left": "Lyon",
+              "right": "1,8 million d'habitants"
+            },
+            {
+              "left": "Marseille",
+              "right": "1,6 million d'habitants"
+            }
+          ],
+          "explanation": "La macrocéphalie urbaine est la suprématie d'une ville par sa taille exceptionnelle. Paris (105,40 km², 2 141 000 habitants en 2019, 20 arrondissements) et sa banlieue regroupent près d'un sixième des Français. Lyon (1,8 million) et Marseille (1,6 million) sont loin derrière : aucune ville ne peut rivaliser."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'industrialisation orientale du XIXe siècle est l'origine donnée par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la dissymétrie Est-Ouest",
+          "stepTheme": "Retenir : relier la dissymétrie Est-Ouest",
+          "stepBadge": "Retenir : relier la dissymétrie Est-Ouest",
+          "paragraphText": "Le réseau urbain français est déséquilibré entre l'Est et l'Ouest.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_relier",
+            "type": "match",
+            "prompt": "La dissymétrie Est-Ouest en France : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dissymétrie Est-Ouest",
+                "right": "Est urbanisé, Ouest plus rural"
+              },
+              {
+                "left": "76 villes sur 116",
+                "right": "Villes de plus de 50 000 habitants à l'Est"
+              },
+              {
+                "left": "Bordeaux et Toulouse",
+                "right": "Grandes villes de l'Ouest, des exceptions"
+              },
+              {
+                "left": "1806",
+                "right": "Paris 5,5 fois plus peuplée que Lyon"
+              }
+            ],
+            "explanation": "L'industrialisation du XIXe siècle a urbanisé l'Est : 76 des 116 villes de plus de 50 000 habitants s'y trouvent, et 95 % de ses communes sont urbaines. À l'Ouest, seules Bordeaux et Toulouse se sont vraiment développées. En 1806, Paris n'était que 5,5 fois plus peuplée que Lyon : ces déséquilibres sont récents."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'industrialisation orientale du XIXe siècle est l'origine donnée par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_relier",
+          "type": "match",
+          "prompt": "La dissymétrie Est-Ouest en France : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dissymétrie Est-Ouest",
+              "right": "Est urbanisé, Ouest plus rural"
+            },
+            {
+              "left": "76 villes sur 116",
+              "right": "Villes de plus de 50 000 habitants à l'Est"
+            },
+            {
+              "left": "Bordeaux et Toulouse",
+              "right": "Grandes villes de l'Ouest, des exceptions"
+            },
+            {
+              "left": "1806",
+              "right": "Paris 5,5 fois plus peuplée que Lyon"
+            }
+          ],
+          "explanation": "L'industrialisation du XIXe siècle a urbanisé l'Est : 76 des 116 villes de plus de 50 000 habitants s'y trouvent, et 95 % de ses communes sont urbaines. À l'Ouest, seules Bordeaux et Toulouse se sont vraiment développées. En 1806, Paris n'était que 5,5 fois plus peuplée que Lyon : ces déséquilibres sont récents."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Plus de 5 000 emplois pour le pôle ; 500 000 habitants pour l'aire métropolitaine : ne pas confondre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types d'aires urbaines",
+          "stepTheme": "Retenir : relier les types d'aires urbaines",
+          "stepBadge": "Retenir : relier les types d'aires urbaines",
+          "paragraphText": "L'espace urbain français se découpe en aires et en communes de types différents.\nAvant de continuer, vérifie que tu sais relier chaque espace à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_relier",
+            "type": "match",
+            "prompt": "Les aires urbaines en France : relie chaque espace à sa définition.",
+            "pairs": [
+              {
+                "left": "Aire urbaine",
+                "right": "Pôle urbain et sa couronne périurbaine"
+              },
+              {
+                "left": "Pôle urbain",
+                "right": "Plus de 5 000 emplois"
+              },
+              {
+                "left": "Aire métropolitaine",
+                "right": "500 000 habitants et 20 000 cadres"
+              },
+              {
+                "left": "Commune multipolarisée",
+                "right": "Attirée par plusieurs aires urbaines"
+              }
+            ],
+            "explanation": "Une aire urbaine réunit un pôle urbain (plus de 5 000 emplois) et sa couronne périurbaine. Parmi les 354 aires urbaines, 12 sont métropolitaines : au moins 500 000 habitants et 20 000 cadres des fonctions métropolitaines. Une commune multipolarisée envoie au moins 40 % de ses actifs vers plusieurs aires urbaines."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Plus de 5 000 emplois pour le pôle ; 500 000 habitants pour l'aire métropolitaine : ne pas confondre."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_relier",
+          "type": "match",
+          "prompt": "Les aires urbaines en France : relie chaque espace à sa définition.",
+          "pairs": [
+            {
+              "left": "Aire urbaine",
+              "right": "Pôle urbain et sa couronne périurbaine"
+            },
+            {
+              "left": "Pôle urbain",
+              "right": "Plus de 5 000 emplois"
+            },
+            {
+              "left": "Aire métropolitaine",
+              "right": "500 000 habitants et 20 000 cadres"
+            },
+            {
+              "left": "Commune multipolarisée",
+              "right": "Attirée par plusieurs aires urbaines"
+            }
+          ],
+          "explanation": "Une aire urbaine réunit un pôle urbain (plus de 5 000 emplois) et sa couronne périurbaine. Parmi les 354 aires urbaines, 12 sont métropolitaines : au moins 500 000 habitants et 20 000 cadres des fonctions métropolitaines. Une commune multipolarisée envoie au moins 40 % de ses actifs vers plusieurs aires urbaines."
         }
       ]
     },
@@ -1530,6 +1866,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Montée de la criminalité et terrorisme figurent dans la liste des problèmes socio-économiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les problèmes urbains en France",
+          "stepTheme": "Retenir : relier les problèmes urbains en France",
+          "stepBadge": "Retenir : relier les problèmes urbains en France",
+          "paragraphText": "Les villes françaises connaissent des problèmes récurrents.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_relier",
+            "type": "match",
+            "prompt": "Les problèmes urbains en France : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vaulx-en-Velin, 1979",
+                "right": "Affrontements avec les forces de l'ordre"
+              },
+              {
+                "left": "7 %",
+                "right": "Mortalité liée aux pics de pollution à Paris"
+              },
+              {
+                "left": "93 %",
+                "right": "Mortalité liée à la pollution quotidienne"
+              },
+              {
+                "left": "Pénurie de logements",
+                "right": "Problème socio-économique"
+              }
+            ],
+            "explanation": "Les villes françaises souffrent de disparités, de pénurie de logements, de chômage et de violence urbaine : dès 1979 à Vaulx-en-Velin ont lieu les premiers affrontements avec les forces de l'ordre. La pollution est aérienne, lumineuse et sonore ; à Paris, entre 2007 et 2010, les pics ont causé 7 % de la mortalité liée à la pollution, la pollution quotidienne 93 %."
+          }
         }
       ],
       "exercises": [
@@ -1610,6 +1978,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Montée de la criminalité et terrorisme figurent dans la liste des problèmes socio-économiques."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_relier",
+          "type": "match",
+          "prompt": "Les problèmes urbains en France : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vaulx-en-Velin, 1979",
+              "right": "Affrontements avec les forces de l'ordre"
+            },
+            {
+              "left": "7 %",
+              "right": "Mortalité liée aux pics de pollution à Paris"
+            },
+            {
+              "left": "93 %",
+              "right": "Mortalité liée à la pollution quotidienne"
+            },
+            {
+              "left": "Pénurie de logements",
+              "right": "Problème socio-économique"
+            }
+          ],
+          "explanation": "Les villes françaises souffrent de disparités, de pénurie de logements, de chômage et de violence urbaine : dès 1979 à Vaulx-en-Velin ont lieu les premiers affrontements avec les forces de l'ordre. La pollution est aérienne, lumineuse et sonore ; à Paris, entre 2007 et 2010, les pics ont causé 7 % de la mortalité liée à la pollution, la pollution quotidienne 93 %."
         }
       ]
     },
@@ -1758,6 +2150,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Fin des années 1970 et quartiers en difficulté : ce sont la date et la cible de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les solutions urbaines en France",
+          "stepTheme": "Retenir : relier les solutions urbaines en France",
+          "stepBadge": "Retenir : relier les solutions urbaines en France",
+          "paragraphText": "La politique de la ville combine plusieurs dispositifs.\nAvant de continuer, vérifie que tu sais relier chaque dispositif à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_relier",
+            "type": "match",
+            "prompt": "Les solutions aux problèmes urbains en France : relie chaque dispositif à son rôle.",
+            "pairs": [
+              {
+                "left": "ZUS",
+                "right": "Quartiers en difficulté, 750 entre 2006 et 2014"
+              },
+              {
+                "left": "ANRU",
+                "right": "Rénovation urbaine et logements"
+              },
+              {
+                "left": "Zones franches",
+                "right": "Aides à la création d'emplois"
+              },
+              {
+                "left": "Réglementer chauffage et trafic",
+                "right": "Lutter contre la pollution"
+              }
+            ],
+            "explanation": "Les zones urbaines sensibles (750 pour 2006-2014) bénéficient de la politique de la ville, qui existe depuis la fin des années 1970. L'ANRU rénove les équipements et construit des logements ; les zones franches aident à créer des emplois. Contre la pollution, on réglemente le chauffage et le trafic routier."
+          }
         }
       ],
       "exercises": [
@@ -1838,6 +2262,30 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Fin des années 1970 et quartiers en difficulté : ce sont la date et la cible de la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_relier",
+          "type": "match",
+          "prompt": "Les solutions aux problèmes urbains en France : relie chaque dispositif à son rôle.",
+          "pairs": [
+            {
+              "left": "ZUS",
+              "right": "Quartiers en difficulté, 750 entre 2006 et 2014"
+            },
+            {
+              "left": "ANRU",
+              "right": "Rénovation urbaine et logements"
+            },
+            {
+              "left": "Zones franches",
+              "right": "Aides à la création d'emplois"
+            },
+            {
+              "left": "Réglementer chauffage et trafic",
+              "right": "Lutter contre la pollution"
+            }
+          ],
+          "explanation": "Les zones urbaines sensibles (750 pour 2006-2014) bénéficient de la politique de la ville, qui existe depuis la fin des années 1970. L'ANRU rénove les équipements et construit des logements ; les zones franches aident à créer des emplois. Contre la pollution, on réglemente le chauffage et le trafic routier."
         }
       ]
     }

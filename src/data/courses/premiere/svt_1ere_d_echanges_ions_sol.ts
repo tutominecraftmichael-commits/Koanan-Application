@@ -157,6 +157,38 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La leçon précise que les particules colorées du bleu de méthylène, chargées positivement, sont des cations."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les charges de l'argile et de l'humus",
+          "stepTheme": "Retenir : relier les charges de l'argile et de l'humus",
+          "stepBadge": "Retenir : relier les charges de l'argile et de l'humus",
+          "paragraphText": "Les charges de signes contraires s'attirent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l08_echanges_ions_sol_p01_relier",
+            "type": "match",
+            "prompt": "Terre argileuse ou humique et colorants : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bleu de méthylène",
+                "right": "Colorant à particules positives"
+              },
+              {
+                "left": "Éosine",
+                "right": "Colorant à particules négatives"
+              },
+              {
+                "left": "Filtrat décoloré",
+                "right": "Les cations sont retenus par la terre"
+              },
+              {
+                "left": "Particules d'argile et d'humus",
+                "right": "Chargées négativement"
+              }
+            ],
+            "explanation": "Le bleu de méthylène (cations) est retenu par la terre : le filtrat est décoloré. L'éosine (anions) passe : le filtrat reste rouge. Comme les charges contraires s'attirent, les particules d'argile et d'humus sont électronégatives."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon précise que les particules colorées du bleu de méthylène, chargées positivement, sont des cations."
+        },
+        {
+          "id": "premiere_d_svt_l08_echanges_ions_sol_p01_relier",
+          "type": "match",
+          "prompt": "Terre argileuse ou humique et colorants : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bleu de méthylène",
+              "right": "Colorant à particules positives"
+            },
+            {
+              "left": "Éosine",
+              "right": "Colorant à particules négatives"
+            },
+            {
+              "left": "Filtrat décoloré",
+              "right": "Les cations sont retenus par la terre"
+            },
+            {
+              "left": "Particules d'argile et d'humus",
+              "right": "Chargées négativement"
+            }
+          ],
+          "explanation": "Le bleu de méthylène (cations) est retenu par la terre : le filtrat est décoloré. L'éosine (anions) passe : le filtrat reste rouge. Comme les charges contraires s'attirent, les particules d'argile et d'humus sont électronégatives."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est l’argument de l’interprétation : des charges de même signe se repoussent, d’où le rôle du pont calcique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la formation du complexe",
+          "stepTheme": "Retenir : relier la formation du complexe",
+          "stepBadge": "Retenir : relier la formation du complexe",
+          "paragraphText": "Deux particules négatives ne s'unissent pas sans aide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l08_echanges_ions_sol_p02_relier",
+            "type": "match",
+            "prompt": "Le chlorure de calcium et le complexe argilo-humique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chlorure de calcium dans le filtrat",
+                "right": "Floculation"
+              },
+              {
+                "left": "Ions calcium",
+                "right": "Pont entre argile et humus"
+              },
+              {
+                "left": "Argile seule face à l'humus",
+                "right": "Se repoussent : charges de même signe"
+              },
+              {
+                "left": "Charges négatives des colloïdes",
+                "right": "Fixent les cations de la solution"
+              }
+            ],
+            "explanation": "Le chlorure de calcium fait floculer le filtrat de terre : ce sont les ions calcium qui forment un pont entre l'argile et l'humus, sinon repoussés car tous deux électronégatifs. Le complexe argilo-humique ainsi formé fixe par ses charges négatives les cations de la solution du sol."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est l’argument de l’interprétation : des charges de même signe se repoussent, d’où le rôle du pont calcique."
+        },
+        {
+          "id": "premiere_d_svt_l08_echanges_ions_sol_p02_relier",
+          "type": "match",
+          "prompt": "Le chlorure de calcium et le complexe argilo-humique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chlorure de calcium dans le filtrat",
+              "right": "Floculation"
+            },
+            {
+              "left": "Ions calcium",
+              "right": "Pont entre argile et humus"
+            },
+            {
+              "left": "Argile seule face à l'humus",
+              "right": "Se repoussent : charges de même signe"
+            },
+            {
+              "left": "Charges négatives des colloïdes",
+              "right": "Fixent les cations de la solution"
+            }
+          ],
+          "explanation": "Le chlorure de calcium fait floculer le filtrat de terre : ce sont les ions calcium qui forment un pont entre l'argile et l'humus, sinon repoussés car tous deux électronégatifs. Le complexe argilo-humique ainsi formé fixe par ses charges négatives les cations de la solution du sol."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "En cas d’excès d’ions dans la solution, le complexe fixe des ions pour rétablir l’équilibre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sol qui perd des ions",
+          "stepTheme": "Retenir : relier le sol qui perd des ions",
+          "stepBadge": "Retenir : relier le sol qui perd des ions",
+          "paragraphText": "Le complexe compense ce que la solution perd.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l08_echanges_ions_sol_p03_relier",
+            "type": "match",
+            "prompt": "Quand la solution du sol perd des ions : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Complexe adsorbant",
+                "right": "Colloïdes négatifs qui retiennent les ions"
+              },
+              {
+                "left": "Absorption par les racines",
+                "right": "Prélève des ions de la solution"
+              },
+              {
+                "left": "Lessivage",
+                "right": "Ions entraînés par l'eau"
+              },
+              {
+                "left": "Réponse du complexe au déficit",
+                "right": "Libération d'ions"
+              }
+            ],
+            "explanation": "Un équilibre existe entre les ions de la solution du sol et ceux du complexe. Si les plantes absorbent des ions ou si le lessivage les entraîne, la solution s'appauvrit : le complexe libère alors des ions pour rétablir l'équilibre."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "En cas d’excès d’ions dans la solution, le complexe fixe des ions pour rétablir l’équilibre."
+        },
+        {
+          "id": "premiere_d_svt_l08_echanges_ions_sol_p03_relier",
+          "type": "match",
+          "prompt": "Quand la solution du sol perd des ions : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Complexe adsorbant",
+              "right": "Colloïdes négatifs qui retiennent les ions"
+            },
+            {
+              "left": "Absorption par les racines",
+              "right": "Prélève des ions de la solution"
+            },
+            {
+              "left": "Lessivage",
+              "right": "Ions entraînés par l'eau"
+            },
+            {
+              "left": "Réponse du complexe au déficit",
+              "right": "Libération d'ions"
+            }
+          ],
+          "explanation": "Un équilibre existe entre les ions de la solution du sol et ceux du complexe. Si les plantes absorbent des ions ou si le lessivage les entraîne, la solution s'appauvrit : le complexe libère alors des ions pour rétablir l'équilibre."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Argile et humus sont unis par le pont calcique : les trois autres propositions sont incomplètes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sol qui reçoit des ions",
+          "stepTheme": "Retenir : relier le sol qui reçoit des ions",
+          "stepBadge": "Retenir : relier le sol qui reçoit des ions",
+          "paragraphText": "Le complexe stocke ce qui est en trop.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l08_echanges_ions_sol_p04_relier",
+            "type": "match",
+            "prompt": "Quand la solution du sol reçoit des ions : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Engrais ou amendements",
+                "right": "Apportent des ions à la solution"
+              },
+              {
+                "left": "Réponse du complexe à l'excès",
+                "right": "Fixation d'ions à sa surface"
+              },
+              {
+                "left": "Calcium et potassium",
+                "right": "Cations fixés par le complexe"
+              },
+              {
+                "left": "Composition du complexe",
+                "right": "Argile, humus et ions calcium"
+              }
+            ],
+            "explanation": "Un apport d'engrais ou d'amendements enrichit la solution du sol : le complexe fixe alors des ions à sa surface, comme le calcium et le potassium. Il les libérera quand les plantes en auront besoin. Le complexe associe argile, humus et ions calcium : ni l'un ni l'autre seul."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Argile et humus sont unis par le pont calcique : les trois autres propositions sont incomplètes."
+        },
+        {
+          "id": "premiere_d_svt_l08_echanges_ions_sol_p04_relier",
+          "type": "match",
+          "prompt": "Quand la solution du sol reçoit des ions : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Engrais ou amendements",
+              "right": "Apportent des ions à la solution"
+            },
+            {
+              "left": "Réponse du complexe à l'excès",
+              "right": "Fixation d'ions à sa surface"
+            },
+            {
+              "left": "Calcium et potassium",
+              "right": "Cations fixés par le complexe"
+            },
+            {
+              "left": "Composition du complexe",
+              "right": "Argile, humus et ions calcium"
+            }
+          ],
+          "explanation": "Un apport d'engrais ou d'amendements enrichit la solution du sol : le complexe fixe alors des ions à sa surface, comme le calcium et le potassium. Il les libérera quand les plantes en auront besoin. Le complexe associe argile, humus et ions calcium : ni l'un ni l'autre seul."
         }
       ]
     }

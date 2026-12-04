@@ -165,6 +165,38 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Après l'équivalence, la soude est en excès : le pH tend vers celui de la soude versée, pH = pKe + log Cb (asymptote horizontale)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réaction fort/fort",
+          "stepTheme": "Retenir : relier la réaction fort/fort",
+          "stepBadge": "Retenir : relier la réaction fort/fort",
+          "paragraphText": "La réaction entre un acide fort et une base forte a des caractères bien précis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_relier",
+            "type": "match",
+            "prompt": "Réaction acide fort + base forte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équation-bilan",
+                "right": "H₃O⁺ + OH⁻ → 2 H₂O"
+              },
+              {
+                "left": "Échange de chaleur",
+                "right": "Exothermique"
+              },
+              {
+                "left": "Avancement",
+                "right": "Totale"
+              },
+              {
+                "left": "Na⁺ et Cl⁻",
+                "right": "Ions spectateurs"
+              }
+            ],
+            "explanation": "La réaction entre un acide fort et une base forte se résume à H₃O⁺ + OH⁻ → 2 H₂O ; elle est totale et exothermique (la température monte). Na⁺ et Cl⁻ ne réagissent pas : ce sont des ions spectateurs, absents de l'équation."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Après l'équivalence, la soude est en excès : le pH tend vers celui de la soude versée, pH = pKe + log Cb (asymptote horizontale)."
+        },
+        {
+          "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_relier",
+          "type": "match",
+          "prompt": "Réaction acide fort + base forte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équation-bilan",
+              "right": "H₃O⁺ + OH⁻ → 2 H₂O"
+            },
+            {
+              "left": "Échange de chaleur",
+              "right": "Exothermique"
+            },
+            {
+              "left": "Avancement",
+              "right": "Totale"
+            },
+            {
+              "left": "Na⁺ et Cl⁻",
+              "right": "Ions spectateurs"
+            }
+          ],
+          "explanation": "La réaction entre un acide fort et une base forte se résume à H₃O⁺ + OH⁻ → 2 H₂O ; elle est totale et exothermique (la température monte). Na⁺ et Cl⁻ ne réagissent pas : ce sont des ions spectateurs, absents de l'équation."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "[Cl⁻] = Ca·Va/(Va + VbE) = 10⁻² × 20 / 40 = 5 × 10⁻³ mol/L, et [Na⁺] a la même valeur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de l'équivalence",
+          "stepTheme": "Retenir : relier les idées de l'équivalence",
+          "stepBadge": "Retenir : relier les idées de l'équivalence",
+          "paragraphText": "L'équivalence est le point clé de toute courbe de dosage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_relier",
+            "type": "match",
+            "prompt": "Équivalence d'un dosage acide fort / base forte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équivalence",
+                "right": "Réactifs en proportions stœchiométriques"
+              },
+              {
+                "left": "Relation d'équivalence",
+                "right": "Ca·Va = Cb·VbE"
+              },
+              {
+                "left": "Saut de pH",
+                "right": "Variation brusque autour de l'équivalence"
+              },
+              {
+                "left": "pH à l'équivalence fort/fort",
+                "right": "7 à 25 °C"
+              }
+            ],
+            "explanation": "À l'équivalence, les réactifs ont été mélangés dans les proportions de l'équation : n(H₃O⁺) = n(OH⁻), soit Ca·Va = Cb·VbE. Autour de ce point, le pH varie brusquement (saut de pH) ; pour un dosage fort/fort, pHE = 7 à 25 °C."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "[Cl⁻] = Ca·Va/(Va + VbE) = 10⁻² × 20 / 40 = 5 × 10⁻³ mol/L, et [Na⁺] a la même valeur."
+        },
+        {
+          "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_relier",
+          "type": "match",
+          "prompt": "Équivalence d'un dosage acide fort / base forte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équivalence",
+              "right": "Réactifs en proportions stœchiométriques"
+            },
+            {
+              "left": "Relation d'équivalence",
+              "right": "Ca·Va = Cb·VbE"
+            },
+            {
+              "left": "Saut de pH",
+              "right": "Variation brusque autour de l'équivalence"
+            },
+            {
+              "left": "pH à l'équivalence fort/fort",
+              "right": "7 à 25 °C"
+            }
+          ],
+          "explanation": "À l'équivalence, les réactifs ont été mélangés dans les proportions de l'équation : n(H₃O⁺) = n(OH⁻), soit Ca·Va = Cb·VbE. Autour de ce point, le pH varie brusquement (saut de pH) ; pour un dosage fort/fort, pHE = 7 à 25 °C."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "À l'équivalence, il reste l'acide conjugué de la base faible (par exemple NH₄⁺), d'où un mélange acide."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réaction faible/forte",
+          "stepTheme": "Retenir : relier la réaction faible/forte",
+          "stepBadge": "Retenir : relier la réaction faible/forte",
+          "paragraphText": "Doser un acide faible par une base forte donne une courbe différente.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_relier",
+            "type": "match",
+            "prompt": "Réaction acide faible + base forte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équation",
+                "right": "AH + OH⁻ → A⁻ + H₂O"
+              },
+              {
+                "left": "pH à l'équivalence",
+                "right": "Supérieur à 7"
+              },
+              {
+                "left": "Raison du pH basique",
+                "right": "Il reste la base conjuguée A⁻"
+              },
+              {
+                "left": "Points d'inflexion de la courbe",
+                "right": "Deux : E et F"
+              }
+            ],
+            "explanation": "La réaction AH + OH⁻ → A⁻ + H₂O est totale et exothermique. À l'équivalence, il reste la base conjuguée A⁻ : le pH est supérieur à 7 (8,7 pour l'acide éthanoïque). La courbe a quatre parties et deux points d'inflexion, E (équivalence) et F (demi-équivalence)."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "À l'équivalence, il reste l'acide conjugué de la base faible (par exemple NH₄⁺), d'où un mélange acide."
+        },
+        {
+          "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_relier",
+          "type": "match",
+          "prompt": "Réaction acide faible + base forte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équation",
+              "right": "AH + OH⁻ → A⁻ + H₂O"
+            },
+            {
+              "left": "pH à l'équivalence",
+              "right": "Supérieur à 7"
+            },
+            {
+              "left": "Raison du pH basique",
+              "right": "Il reste la base conjuguée A⁻"
+            },
+            {
+              "left": "Points d'inflexion de la courbe",
+              "right": "Deux : E et F"
+            }
+          ],
+          "explanation": "La réaction AH + OH⁻ → A⁻ + H₂O est totale et exothermique. À l'équivalence, il reste la base conjuguée A⁻ : le pH est supérieur à 7 (8,7 pour l'acide éthanoïque). La courbe a quatre parties et deux points d'inflexion, E (équivalence) et F (demi-équivalence)."
         }
       ]
     },
@@ -879,6 +1047,38 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Courbe décroissante : on verse un acide ; équivalence acide : il reste l'acide conjugué de la base dosée, donc la base dosée est faible."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la demi-équivalence",
+          "stepTheme": "Retenir : relier la demi-équivalence",
+          "stepBadge": "Retenir : relier la demi-équivalence",
+          "paragraphText": "La demi-équivalence permet de mesurer un pKa sur la courbe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_relier",
+            "type": "match",
+            "prompt": "Demi-équivalence d'un dosage : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Volume à la demi-équivalence",
+                "right": "VbE/2"
+              },
+              {
+                "left": "pH à la demi-équivalence",
+                "right": "Égal au pKa"
+              },
+              {
+                "left": "Concentrations plus faibles",
+                "right": "Saut de pH moins marqué"
+              },
+              {
+                "left": "Dosage d'une base faible par un acide fort",
+                "right": "Courbe décroissante"
+              }
+            ],
+            "explanation": "À la demi-équivalence, on a versé VbE/2 et [A] = [B] : le pH égale le pKa, quelle que soit la concentration. Diluer les solutions réduit le saut de pH. Le dosage d'une base faible par un acide fort donne une courbe décroissante."
+          }
         }
       ],
       "exercises": [
@@ -959,6 +1159,30 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Courbe décroissante : on verse un acide ; équivalence acide : il reste l'acide conjugué de la base dosée, donc la base dosée est faible."
+        },
+        {
+          "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_relier",
+          "type": "match",
+          "prompt": "Demi-équivalence d'un dosage : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Volume à la demi-équivalence",
+              "right": "VbE/2"
+            },
+            {
+              "left": "pH à la demi-équivalence",
+              "right": "Égal au pKa"
+            },
+            {
+              "left": "Concentrations plus faibles",
+              "right": "Saut de pH moins marqué"
+            },
+            {
+              "left": "Dosage d'une base faible par un acide fort",
+              "right": "Courbe décroissante"
+            }
+          ],
+          "explanation": "À la demi-équivalence, on a versé VbE/2 et [A] = [B] : le pH égale le pKa, quelle que soit la concentration. Diluer les solutions réduit le saut de pH. Le dosage d'une base faible par un acide fort donne une courbe décroissante."
         }
       ]
     },
@@ -1112,6 +1336,38 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "À la demi-équivalence, [acide] = [base conjuguée] : c'est la définition même d'une solution tampon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés d'un tampon",
+          "stepTheme": "Retenir : relier les propriétés d'un tampon",
+          "stepBadge": "Retenir : relier les propriétés d'un tampon",
+          "paragraphText": "Une solution tampon garde un pH presque constant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_relier",
+            "type": "match",
+            "prompt": "Solutions tampons : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Solution tampon",
+                "right": "Acide faible et base conjuguée en quantités égales"
+              },
+              {
+                "left": "pH d'un tampon",
+                "right": "pKa du couple"
+              },
+              {
+                "left": "Ajout modéré d'acide ou de base",
+                "right": "Le pH varie très peu"
+              },
+              {
+                "left": "Dilution modérée",
+                "right": "Le pH ne change presque pas"
+              }
+            ],
+            "explanation": "Un tampon est un mélange équimolaire d'un acide faible et de sa base conjuguée : pH = pKa. Il résiste aux ajouts modérés d'acide ou de base et à une dilution modérée ; au-delà, l'effet tampon disparaît."
+          }
         }
       ],
       "exercises": [
@@ -1192,6 +1448,30 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "À la demi-équivalence, [acide] = [base conjuguée] : c'est la définition même d'une solution tampon."
+        },
+        {
+          "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_relier",
+          "type": "match",
+          "prompt": "Solutions tampons : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Solution tampon",
+              "right": "Acide faible et base conjuguée en quantités égales"
+            },
+            {
+              "left": "pH d'un tampon",
+              "right": "pKa du couple"
+            },
+            {
+              "left": "Ajout modéré d'acide ou de base",
+              "right": "Le pH varie très peu"
+            },
+            {
+              "left": "Dilution modérée",
+              "right": "Le pH ne change presque pas"
+            }
+          ],
+          "explanation": "Un tampon est un mélange équimolaire d'un acide faible et de sa base conjuguée : pH = pKa. Il résiste aux ajouts modérés d'acide ou de base et à une dilution modérée ; au-delà, l'effet tampon disparaît."
         }
       ]
     },
@@ -1350,6 +1630,38 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les milieux biologiques ont besoin d'un pH stable : les tampons favorisent les réactions enzymatiques et l'assimilation des nutriments par le sang."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la préparation des tampons",
+          "stepTheme": "Retenir : relier la préparation des tampons",
+          "stepBadge": "Retenir : relier la préparation des tampons",
+          "paragraphText": "Il existe plusieurs façons de préparer une solution tampon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_relier",
+            "type": "match",
+            "prompt": "Préparation et intérêt des solutions tampons : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acide faible + base forte",
+                "right": "Jusqu'à la demi-équivalence"
+              },
+              {
+                "left": "Mélange équimolaire direct",
+                "right": "Ca·Va = Cb·Vb"
+              },
+              {
+                "left": "Équimolaire",
+                "right": "Mêmes quantités, pas forcément mêmes volumes"
+              },
+              {
+                "left": "Usage au laboratoire",
+                "right": "Étalonner un pH-mètre"
+              }
+            ],
+            "explanation": "On prépare un tampon en versant une base forte sur un acide faible jusqu'à la demi-équivalence (ou un acide fort sur une base faible), ou en mélangeant directement acide et base conjuguée avec Ca·Va = Cb·Vb : ce sont les quantités qui doivent être égales, pas les volumes. Les tampons servent à étalonner les pH-mètres."
+          }
         }
       ],
       "exercises": [
@@ -1430,6 +1742,30 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les milieux biologiques ont besoin d'un pH stable : les tampons favorisent les réactions enzymatiques et l'assimilation des nutriments par le sang."
+        },
+        {
+          "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_relier",
+          "type": "match",
+          "prompt": "Préparation et intérêt des solutions tampons : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acide faible + base forte",
+              "right": "Jusqu'à la demi-équivalence"
+            },
+            {
+              "left": "Mélange équimolaire direct",
+              "right": "Ca·Va = Cb·Vb"
+            },
+            {
+              "left": "Équimolaire",
+              "right": "Mêmes quantités, pas forcément mêmes volumes"
+            },
+            {
+              "left": "Usage au laboratoire",
+              "right": "Étalonner un pH-mètre"
+            }
+          ],
+          "explanation": "On prépare un tampon en versant une base forte sur un acide faible jusqu'à la demi-équivalence (ou un acide fort sur une base faible), ou en mélangeant directement acide et base conjuguée avec Ca·Va = Cb·Vb : ce sont les quantités qui doivent être égales, pas les volumes. Les tampons servent à étalonner les pH-mètres."
         }
       ]
     }

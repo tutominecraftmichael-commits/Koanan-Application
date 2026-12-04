@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La palmeraie, cultivée, compte beaucoup de palmiers mais peu d’espèces végétales."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier écosystème naturel et agrosystème",
+          "stepTheme": "Retenir : relier écosystème naturel et agrosystème",
+          "stepBadge": "Retenir : relier écosystème naturel et agrosystème",
+          "paragraphText": "La forêt et le champ de maïs ne fonctionnent pas de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_relier",
+            "type": "match",
+            "prompt": "Forêt naturelle et champ de maïs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Écosystème naturel",
+                "right": "Cycle de la matière fermé"
+              },
+              {
+                "left": "Agrosystème",
+                "right": "Cycle de la matière ouvert"
+              },
+              {
+                "left": "Monoculture",
+                "right": "Une seule espèce cultivée"
+              },
+              {
+                "left": "Transfert d'énergie",
+                "right": "Existe dans les deux milieux"
+              }
+            ],
+            "explanation": "La forêt, non exploitée, a une forte biodiversité, plusieurs strates, tous les niveaux trophiques et un cycle de la matière fermé. Le champ de maïs, exploité en monoculture, a un cycle ouvert car une partie de la matière est exportée par la récolte. Le transfert d'énergie existe dans les deux."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La palmeraie, cultivée, compte beaucoup de palmiers mais peu d’espèces végétales."
+        },
+        {
+          "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_relier",
+          "type": "match",
+          "prompt": "Forêt naturelle et champ de maïs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Écosystème naturel",
+              "right": "Cycle de la matière fermé"
+            },
+            {
+              "left": "Agrosystème",
+              "right": "Cycle de la matière ouvert"
+            },
+            {
+              "left": "Monoculture",
+              "right": "Une seule espèce cultivée"
+            },
+            {
+              "left": "Transfert d'énergie",
+              "right": "Existe dans les deux milieux"
+            }
+          ],
+          "explanation": "La forêt, non exploitée, a une forte biodiversité, plusieurs strates, tous les niveaux trophiques et un cycle de la matière fermé. Le champ de maïs, exploité en monoculture, a un cycle ouvert car une partie de la matière est exportée par la récolte. Le transfert d'énergie existe dans les deux."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "D’un niveau à l’autre, l’énergie se perd : moins il y a de maillons, plus la chaîne est rentable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier biomasses et énergies",
+          "stepTheme": "Retenir : relier biomasses et énergies",
+          "stepBadge": "Retenir : relier biomasses et énergies",
+          "paragraphText": "Plus on monte dans la chaîne alimentaire, moins il reste d'énergie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_relier",
+            "type": "match",
+            "prompt": "Biomasses et énergies des niveaux trophiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Biomasse",
+                "right": "Masse de matière organique sèche"
+              },
+              {
+                "left": "Producteurs",
+                "right": "La biomasse la plus élevée"
+              },
+              {
+                "left": "Niveau trophique supérieur",
+                "right": "Moins d'énergie que le niveau inférieur"
+              },
+              {
+                "left": "Chaîne alimentaire courte",
+                "right": "Moins de pertes d'énergie"
+              }
+            ],
+            "explanation": "La biomasse est la masse de matière organique sèche par unité de surface et par an. Les producteurs ont la biomasse la plus élevée. D'un niveau trophique à l'autre, l'énergie diminue : plus la chaîne est longue, plus les pertes sont grandes. Les chaînes courtes sont donc plus rentables."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "D’un niveau à l’autre, l’énergie se perd : moins il y a de maillons, plus la chaîne est rentable."
+        },
+        {
+          "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_relier",
+          "type": "match",
+          "prompt": "Biomasses et énergies des niveaux trophiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Biomasse",
+              "right": "Masse de matière organique sèche"
+            },
+            {
+              "left": "Producteurs",
+              "right": "La biomasse la plus élevée"
+            },
+            {
+              "left": "Niveau trophique supérieur",
+              "right": "Moins d'énergie que le niveau inférieur"
+            },
+            {
+              "left": "Chaîne alimentaire courte",
+              "right": "Moins de pertes d'énergie"
+            }
+          ],
+          "explanation": "La biomasse est la masse de matière organique sèche par unité de surface et par an. Les producteurs ont la biomasse la plus élevée. D'un niveau trophique à l'autre, l'énergie diminue : plus la chaîne est longue, plus les pertes sont grandes. Les chaînes courtes sont donc plus rentables."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les notes du protocole opposent production totale, part de respiration et reste disponible."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les productivités primaires",
+          "stepTheme": "Retenir : relier les productivités primaires",
+          "stepBadge": "Retenir : relier les productivités primaires",
+          "paragraphText": "Une part de ce que la plante fabrique ne sera jamais mangée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_relier",
+            "type": "match",
+            "prompt": "Productivités primaires brute et nette : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Productivité",
+                "right": "Production par unité de temps et de surface"
+              },
+              {
+                "left": "Productivité primaire brute",
+                "right": "Matière produite par la photosynthèse"
+              },
+              {
+                "left": "Production primaire nette",
+                "right": "Matière offerte aux herbivores"
+              },
+              {
+                "left": "Respiration des végétaux",
+                "right": "Utilise une part de la production"
+              }
+            ],
+            "explanation": "La productivité primaire brute est tout ce que les végétaux produisent par photosynthèse. Ils en utilisent une part pour leur respiration ; le reste, la production primaire nette, est disponible pour les consommateurs de premier ordre. La brute est plus forte dans l'écosystème naturel, la nette dans l'agrosystème."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les notes du protocole opposent production totale, part de respiration et reste disponible."
+        },
+        {
+          "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_relier",
+          "type": "match",
+          "prompt": "Productivités primaires brute et nette : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Productivité",
+              "right": "Production par unité de temps et de surface"
+            },
+            {
+              "left": "Productivité primaire brute",
+              "right": "Matière produite par la photosynthèse"
+            },
+            {
+              "left": "Production primaire nette",
+              "right": "Matière offerte aux herbivores"
+            },
+            {
+              "left": "Respiration des végétaux",
+              "right": "Utilise une part de la production"
+            }
+          ],
+          "explanation": "La productivité primaire brute est tout ce que les végétaux produisent par photosynthèse. Ils en utilisent une part pour leur respiration ; le reste, la production primaire nette, est disponible pour les consommateurs de premier ordre. La brute est plus forte dans l'écosystème naturel, la nette dans l'agrosystème."
         }
       ]
     },
@@ -849,6 +1017,38 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Grâce aux apports extérieurs, l’agrosystème fournit une récolte importante : il est productif."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rendements énergétiques",
+          "stepTheme": "Retenir : relier les rendements énergétiques",
+          "stepBadge": "Retenir : relier les rendements énergétiques",
+          "paragraphText": "Le rendement dépend de l'énergie à laquelle on compare la production.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_relier",
+            "type": "match",
+            "prompt": "Rendements énergétiques d'une forêt et d'un champ de maïs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rendement théorique",
+                "right": "Énergie produite / énergie solaire × 100"
+              },
+              {
+                "left": "Rendement réel",
+                "right": "Énergie produite / énergie ingérée × 100"
+              },
+              {
+                "left": "Engrais, eau et pesticides",
+                "right": "Abaissent le rendement réel du maïs"
+              },
+              {
+                "left": "Récolte exportée nulle en forêt",
+                "right": "La production n'est pas nulle pour autant"
+              }
+            ],
+            "explanation": "Rendement théorique : $R_{th} = \\frac{E_{produite}}{E_{solaire}} \\times 100$. Rendement réel : $R_r = \\frac{E_{produite}}{E_{ingérée}} \\times 100$. Le champ de maïs a un meilleur rendement théorique mais un moins bon rendement réel, à cause des apports d'engrais, d'eau et de pesticides. En forêt, rien n'est récolté, mais la production primaire existe bel et bien."
+          }
         }
       ],
       "exercises": [
@@ -929,6 +1129,30 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Grâce aux apports extérieurs, l’agrosystème fournit une récolte importante : il est productif."
+        },
+        {
+          "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_relier",
+          "type": "match",
+          "prompt": "Rendements énergétiques d'une forêt et d'un champ de maïs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rendement théorique",
+              "right": "Énergie produite / énergie solaire × 100"
+            },
+            {
+              "left": "Rendement réel",
+              "right": "Énergie produite / énergie ingérée × 100"
+            },
+            {
+              "left": "Engrais, eau et pesticides",
+              "right": "Abaissent le rendement réel du maïs"
+            },
+            {
+              "left": "Récolte exportée nulle en forêt",
+              "right": "La production n'est pas nulle pour autant"
+            }
+          ],
+          "explanation": "Rendement théorique : $R_{th} = \\frac{E_{produite}}{E_{solaire}} \\times 100$. Rendement réel : $R_r = \\frac{E_{produite}}{E_{ingérée}} \\times 100$. Le champ de maïs a un meilleur rendement théorique mais un moins bon rendement réel, à cause des apports d'engrais, d'eau et de pesticides. En forêt, rien n'est récolté, mais la production primaire existe bel et bien."
         }
       ]
     }

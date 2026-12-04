@@ -164,6 +164,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le panafricanisme vise l'unité et la solidarité des peuples africains."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'OUA et l'UA",
+          "stepTheme": "Retenir : relier l'OUA et l'UA",
+          "stepBadge": "Retenir : relier l'OUA et l'UA",
+          "paragraphText": "Même siège, nouvelle organisation, plus ambitieuse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_relier",
+            "type": "match",
+            "prompt": "De l'OUA à l'Union africaine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Création de l'OUA",
+                "right": "25 mai 1963"
+              },
+              {
+                "left": "Sommet de Syrte (1999)",
+                "right": "Décide de créer l'UA"
+              },
+              {
+                "left": "Lancement officiel de l'UA",
+                "right": "9 juillet 2002, Durban"
+              },
+              {
+                "left": "Siège de l'UA",
+                "right": "Addis-Abeba"
+              }
+            ],
+            "explanation": "L'OUA naît le 25 mai 1963 à Addis-Abeba. Ses échecs conduisent à l'UA : décision à Syrte (1999), Acte constitutif à Lomé (2000), lancement officiel à Durban le 9 juillet 2002. L'UA compte 55 États et garde le siège d'Addis-Abeba. Elle est née du panafricanisme."
+          }
         }
       ],
       "exercises": [
@@ -244,6 +276,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le panafricanisme vise l'unité et la solidarité des peuples africains."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_relier",
+          "type": "match",
+          "prompt": "De l'OUA à l'Union africaine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Création de l'OUA",
+              "right": "25 mai 1963"
+            },
+            {
+              "left": "Sommet de Syrte (1999)",
+              "right": "Décide de créer l'UA"
+            },
+            {
+              "left": "Lancement officiel de l'UA",
+              "right": "9 juillet 2002, Durban"
+            },
+            {
+              "left": "Siège de l'UA",
+              "right": "Addis-Abeba"
+            }
+          ],
+          "explanation": "L'OUA naît le 25 mai 1963 à Addis-Abeba. Ses échecs conduisent à l'UA : décision à Syrte (1999), Acte constitutif à Lomé (2000), lancement officiel à Durban le 9 juillet 2002. L'UA compte 55 États et garde le siège d'Addis-Abeba. Elle est née du panafricanisme."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Remettre en cause les frontières risquerait de provoquer des conflits partout en Afrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier objectifs et principes de l'UA",
+          "stepTheme": "Retenir : relier objectifs et principes de l'UA",
+          "stepBadge": "Retenir : relier objectifs et principes de l'UA",
+          "paragraphText": "L'UA ajoute la démocratie et un droit d'intervention.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_relier",
+            "type": "match",
+            "prompt": "Les objectifs et les principes de l'Union africaine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Intégration",
+                "right": "Rapprocher les économies et les politiques"
+              },
+              {
+                "left": "Droit d'intervention",
+                "right": "Seulement en cas de crimes graves"
+              },
+              {
+                "left": "Frontières héritées",
+                "right": "Respectées pour éviter les guerres"
+              },
+              {
+                "left": "Nouvel objectif de l'UA",
+                "right": "Démocratie et bonne gouvernance"
+              }
+            ],
+            "explanation": "L'UA vise l'unité, la paix, la démocratie, la bonne gouvernance et l'intégration, c'est-à-dire le rapprochement des économies et des politiques. Elle respecte la non-ingérence et les frontières héritées de la colonisation, mais peut intervenir en cas de crimes graves (génocide, crimes de guerre)."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Remettre en cause les frontières risquerait de provoquer des conflits partout en Afrique."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_relier",
+          "type": "match",
+          "prompt": "Les objectifs et les principes de l'Union africaine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Intégration",
+              "right": "Rapprocher les économies et les politiques"
+            },
+            {
+              "left": "Droit d'intervention",
+              "right": "Seulement en cas de crimes graves"
+            },
+            {
+              "left": "Frontières héritées",
+              "right": "Respectées pour éviter les guerres"
+            },
+            {
+              "left": "Nouvel objectif de l'UA",
+              "right": "Démocratie et bonne gouvernance"
+            }
+          ],
+          "explanation": "L'UA vise l'unité, la paix, la démocratie, la bonne gouvernance et l'intégration, c'est-à-dire le rapprochement des économies et des politiques. Elle respecte la non-ingérence et les frontières héritées de la colonisation, mais peut intervenir en cas de crimes graves (génocide, crimes de guerre)."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le Parlement panafricain siège à Midrand, en Afrique du Sud."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les organes de direction",
+          "stepTheme": "Retenir : relier les organes de direction",
+          "stepBadge": "Retenir : relier les organes de direction",
+          "paragraphText": "La Conférence décide, le Conseil exécutif contrôle, la Commission administre.\nAvant de continuer, vérifie que tu sais relier chaque organe à sa composition, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_relier",
+            "type": "match",
+            "prompt": "Les organes de direction de l'UA : relie chaque organe à sa composition.",
+            "pairs": [
+              {
+                "left": "Conférence de l'Union",
+                "right": "Chefs d'État et de gouvernement"
+              },
+              {
+                "left": "Conseil exécutif",
+                "right": "Ministres des États membres"
+              },
+              {
+                "left": "Comité des représentants permanents",
+                "right": "Ambassadeurs à Addis-Abeba"
+              },
+              {
+                "left": "Parlement panafricain",
+                "right": "5 représentants par pays"
+              }
+            ],
+            "explanation": "La Conférence de l'Union, organe suprême, réunit les chefs d'État ; sa présidence tourne chaque année. Le Conseil exécutif réunit des ministres et contrôle. La Commission administre. Le Comité des représentants permanents réunit les ambassadeurs. Le Parlement panafricain compte 5 représentants par pays."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le Parlement panafricain siège à Midrand, en Afrique du Sud."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_relier",
+          "type": "match",
+          "prompt": "Les organes de direction de l'UA : relie chaque organe à sa composition.",
+          "pairs": [
+            {
+              "left": "Conférence de l'Union",
+              "right": "Chefs d'État et de gouvernement"
+            },
+            {
+              "left": "Conseil exécutif",
+              "right": "Ministres des États membres"
+            },
+            {
+              "left": "Comité des représentants permanents",
+              "right": "Ambassadeurs à Addis-Abeba"
+            },
+            {
+              "left": "Parlement panafricain",
+              "right": "5 représentants par pays"
+            }
+          ],
+          "explanation": "La Conférence de l'Union, organe suprême, réunit les chefs d'État ; sa présidence tourne chaque année. Le Conseil exécutif réunit des ministres et contrôle. La Commission administre. Le Comité des représentants permanents réunit les ambassadeurs. Le Parlement panafricain compte 5 représentants par pays."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La Cour africaine juge les violations des droits de l'homme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les autres organes",
+          "stepTheme": "Retenir : relier les autres organes",
+          "stepBadge": "Retenir : relier les autres organes",
+          "paragraphText": "Paix, finances, justice : chaque domaine a ses organes.\nAvant de continuer, vérifie que tu sais relier chaque organe à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_relier",
+            "type": "match",
+            "prompt": "Les autres organes de l'Union africaine : relie chaque organe à son rôle.",
+            "pairs": [
+              {
+                "left": "Conseil de paix et de sécurité",
+                "right": "Prévenir et régler les conflits"
+              },
+              {
+                "left": "Banque centrale africaine",
+                "right": "Institution financière encore prévue"
+              },
+              {
+                "left": "ECOSOCC",
+                "right": "Organe consultatif"
+              },
+              {
+                "left": "Cour africaine des droits de l'homme",
+                "right": "Organe judiciaire"
+              }
+            ],
+            "explanation": "Le CPS, 15 membres, prévient, gère et règle les conflits. Trois institutions financières sont prévues mais pas encore en place : Banque centrale africaine, Fonds monétaire africain, Banque africaine d'investissement. L'ECOSOCC donne des avis. La Commission et la Cour africaines défendent les droits de l'homme."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La Cour africaine juge les violations des droits de l'homme."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_relier",
+          "type": "match",
+          "prompt": "Les autres organes de l'Union africaine : relie chaque organe à son rôle.",
+          "pairs": [
+            {
+              "left": "Conseil de paix et de sécurité",
+              "right": "Prévenir et régler les conflits"
+            },
+            {
+              "left": "Banque centrale africaine",
+              "right": "Institution financière encore prévue"
+            },
+            {
+              "left": "ECOSOCC",
+              "right": "Organe consultatif"
+            },
+            {
+              "left": "Cour africaine des droits de l'homme",
+              "right": "Organe judiciaire"
+            }
+          ],
+          "explanation": "Le CPS, 15 membres, prévient, gère et règle les conflits. Trois institutions financières sont prévues mais pas encore en place : Banque centrale africaine, Fonds monétaire africain, Banque africaine d'investissement. L'ECOSOCC donne des avis. La Commission et la Cour africaines défendent les droits de l'homme."
         }
       ]
     },
@@ -1070,6 +1294,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La ZLECAf veut développer les échanges à l'intérieur du continent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les succès de l'UA",
+          "stepTheme": "Retenir : relier les succès de l'UA",
+          "stepBadge": "Retenir : relier les succès de l'UA",
+          "paragraphText": "Missions de paix et refus des coups d'État.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_relier",
+            "type": "match",
+            "prompt": "Les succès de l'Union africaine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Comores (mars 2008)",
+                "right": "Légalité constitutionnelle rétablie"
+              },
+              {
+                "left": "Coup d'État au Mali (2012)",
+                "right": "Condamné par l'UA"
+              },
+              {
+                "left": "NEPAD",
+                "right": "Programme de développement lancé en 2001"
+              },
+              {
+                "left": "ZLECAf",
+                "right": "Zone de libre-échange continentale"
+              }
+            ],
+            "explanation": "Grâce au CPS, l'UA mène des missions de paix (Darfour, Somalie) ; en mars 2008, ses forces rétablissent la légalité aux Comores. Elle condamne les coups d'État, comme au Mali en 2012. Elle porte le NEPAD (2001) et la ZLECAf, grand marché commun africain."
+          }
         }
       ],
       "exercises": [
@@ -1150,6 +1406,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La ZLECAf veut développer les échanges à l'intérieur du continent."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_relier",
+          "type": "match",
+          "prompt": "Les succès de l'Union africaine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Comores (mars 2008)",
+              "right": "Légalité constitutionnelle rétablie"
+            },
+            {
+              "left": "Coup d'État au Mali (2012)",
+              "right": "Condamné par l'UA"
+            },
+            {
+              "left": "NEPAD",
+              "right": "Programme de développement lancé en 2001"
+            },
+            {
+              "left": "ZLECAf",
+              "right": "Zone de libre-échange continentale"
+            }
+          ],
+          "explanation": "Grâce au CPS, l'UA mène des missions de paix (Darfour, Somalie) ; en mars 2008, ses forces rétablissent la légalité aux Comores. Elle condamne les coups d'État, comme au Mali en 2012. Elle porte le NEPAD (2001) et la ZLECAf, grand marché commun africain."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le président de la Commission ne peut pas imposer ses décisions aux États."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les difficultés de l'UA",
+          "stepTheme": "Retenir : relier les difficultés de l'UA",
+          "stepBadge": "Retenir : relier les difficultés de l'UA",
+          "paragraphText": "L'UA dépend de l'extérieur et peine à garantir la paix.\nAvant de continuer, vérifie que tu sais relier chaque difficulté à un exemple, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_relier",
+            "type": "match",
+            "prompt": "Les difficultés de l'Union africaine : relie chaque difficulté à un exemple.",
+            "pairs": [
+              {
+                "left": "Instabilité politique",
+                "right": "Coups d'État et crises post-électorales"
+              },
+              {
+                "left": "Insécurité",
+                "right": "Guerres civiles et terrorisme"
+              },
+              {
+                "left": "Retards de cotisation",
+                "right": "17 pays à jour en 2012"
+              },
+              {
+                "left": "Faible intégration économique",
+                "right": "Environ 12 % d'échanges entre Africains"
+              }
+            ],
+            "explanation": "L'UA fait face à l'instabilité politique (coups d'État, crises post-électorales), à l'insécurité (Somalie, terrorisme au Sahel), à la dépendance financière (budget venu surtout de l'extérieur, 17 pays à jour en 2012) et à une faible intégration (environ 12 % d'échanges entre pays africains)."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le président de la Commission ne peut pas imposer ses décisions aux États."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_relier",
+          "type": "match",
+          "prompt": "Les difficultés de l'Union africaine : relie chaque difficulté à un exemple.",
+          "pairs": [
+            {
+              "left": "Instabilité politique",
+              "right": "Coups d'État et crises post-électorales"
+            },
+            {
+              "left": "Insécurité",
+              "right": "Guerres civiles et terrorisme"
+            },
+            {
+              "left": "Retards de cotisation",
+              "right": "17 pays à jour en 2012"
+            },
+            {
+              "left": "Faible intégration économique",
+              "right": "Environ 12 % d'échanges entre Africains"
+            }
+          ],
+          "explanation": "L'UA fait face à l'instabilité politique (coups d'État, crises post-électorales), à l'insécurité (Somalie, terrorisme au Sahel), à la dépendance financière (budget venu surtout de l'extérieur, 17 pays à jour en 2012) et à une faible intégration (environ 12 % d'échanges entre pays africains)."
         }
       ]
     },
@@ -1502,6 +1838,38 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les difficultés sont à la fois endogènes et exogènes ; les dirigeants africains en portent une large part."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur l'UA",
+          "stepTheme": "Retenir : relier le sujet sur l'UA",
+          "stepBadge": "Retenir : relier le sujet sur l'UA",
+          "paragraphText": "Les difficultés viennent de l'intérieur et de l'extérieur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_relier",
+            "type": "match",
+            "prompt": "Entraînement : l'efficacité de l'Union africaine face aux crises : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Endogène",
+                "right": "Qui vient de l'intérieur"
+              },
+              {
+                "left": "Exogène",
+                "right": "Qui vient de l'extérieur"
+              },
+              {
+                "left": "Une solution",
+                "right": "Financer l'UA par des ressources africaines"
+              },
+              {
+                "left": "Une réponse nuancée",
+                "right": "Dirigeants responsables, mais pas seuls"
+              }
+            ],
+            "explanation": "Endogène : qui vient de l'intérieur (États et dirigeants africains) ; exogène : qui vient de l'extérieur (financements, influences étrangères). Pour une UA plus efficace : se financer avec des ressources africaines, agir vite. Réponse nuancée : les dirigeants sont en grande partie responsables, mais pas seuls."
+          }
         }
       ],
       "exercises": [
@@ -1569,6 +1937,30 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les difficultés sont à la fois endogènes et exogènes ; les dirigeants africains en portent une large part."
+        },
+        {
+          "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_relier",
+          "type": "match",
+          "prompt": "Entraînement : l'efficacité de l'Union africaine face aux crises : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Endogène",
+              "right": "Qui vient de l'intérieur"
+            },
+            {
+              "left": "Exogène",
+              "right": "Qui vient de l'extérieur"
+            },
+            {
+              "left": "Une solution",
+              "right": "Financer l'UA par des ressources africaines"
+            },
+            {
+              "left": "Une réponse nuancée",
+              "right": "Dirigeants responsables, mais pas seuls"
+            }
+          ],
+          "explanation": "Endogène : qui vient de l'intérieur (États et dirigeants africains) ; exogène : qui vient de l'extérieur (financements, influences étrangères). Pour une UA plus efficace : se financer avec des ressources africaines, agir vite. Réponse nuancée : les dirigeants sont en grande partie responsables, mais pas seuls."
         }
       ]
     }

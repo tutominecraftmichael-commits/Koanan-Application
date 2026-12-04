@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Sans lumière, la chlorophylle n’est pas excitée : l’affirmation est fausse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'influence de la lumière",
+          "stepTheme": "Retenir : relier l'influence de la lumière",
+          "stepBadge": "Retenir : relier l'influence de la lumière",
+          "paragraphText": "Toutes les plantes n'ont pas besoin de la même lumière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l08_photosynthese_p01_relier",
+            "type": "match",
+            "prompt": "La lumière et l'intensité photosynthétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point de compensation",
+                "right": "Autant de dioxygène produit que consommé"
+              },
+              {
+                "left": "Plante sciaphile",
+                "right": "Plante d'ombre, comme la fougère"
+              },
+              {
+                "left": "Plante héliophile",
+                "right": "Plante de lumière, comme la tomate"
+              },
+              {
+                "left": "Intensité négative à faible lumière",
+                "right": "La respiration l'emporte"
+              }
+            ],
+            "explanation": "Au point de compensation, le dioxygène produit par la photosynthèse égale celui consommé par la respiration. En dessous, l'intensité est négative. La fougère, sciaphile, atteint son maximum vers 20 % d'éclairement puis baisse ; la tomate, héliophile, l'atteint vers 70 %."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sans lumière, la chlorophylle n’est pas excitée : l’affirmation est fausse."
+        },
+        {
+          "id": "premiere_c_svt_l08_photosynthese_p01_relier",
+          "type": "match",
+          "prompt": "La lumière et l'intensité photosynthétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point de compensation",
+              "right": "Autant de dioxygène produit que consommé"
+            },
+            {
+              "left": "Plante sciaphile",
+              "right": "Plante d'ombre, comme la fougère"
+            },
+            {
+              "left": "Plante héliophile",
+              "right": "Plante de lumière, comme la tomate"
+            },
+            {
+              "left": "Intensité négative à faible lumière",
+              "right": "La respiration l'emporte"
+            }
+          ],
+          "explanation": "Au point de compensation, le dioxygène produit par la photosynthèse égale celui consommé par la respiration. En dessous, l'intensité est négative. La fougère, sciaphile, atteint son maximum vers 20 % d'éclairement puis baisse ; la tomate, héliophile, l'atteint vers 70 %."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Lumière, teneur en dioxyde de carbone et température : les trois facteurs de la photosynthèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le CO₂ et la température",
+          "stepTheme": "Retenir : relier le CO₂ et la température",
+          "stepBadge": "Retenir : relier le CO₂ et la température",
+          "paragraphText": "Les enzymes de la photosynthèse sont sensibles à la température.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l08_photosynthese_p02_relier",
+            "type": "match",
+            "prompt": "Le dioxyde de carbone, la température et la photosynthèse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Facteur limitant",
+                "right": "Sa faible valeur freine la photosynthèse"
+              },
+              {
+                "left": "Plateau malgré plus de dioxyde de carbone",
+                "right": "Saturation des structures"
+              },
+              {
+                "left": "Température de 0 degré",
+                "right": "Enzymes inhibées, intensité nulle"
+              },
+              {
+                "left": "Température trop élevée",
+                "right": "Enzymes dénaturées par la chaleur"
+              }
+            ],
+            "explanation": "Le dioxyde de carbone peut être un facteur limitant : son augmentation accroît d'abord le dégagement de dioxygène, puis les structures saturent. À 0 degré, les enzymes sont inhibées ; l'intensité augmente avec la température jusqu'à un maximum, puis chute quand les enzymes sont dénaturées par la chaleur."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Lumière, teneur en dioxyde de carbone et température : les trois facteurs de la photosynthèse."
+        },
+        {
+          "id": "premiere_c_svt_l08_photosynthese_p02_relier",
+          "type": "match",
+          "prompt": "Le dioxyde de carbone, la température et la photosynthèse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Facteur limitant",
+              "right": "Sa faible valeur freine la photosynthèse"
+            },
+            {
+              "left": "Plateau malgré plus de dioxyde de carbone",
+              "right": "Saturation des structures"
+            },
+            {
+              "left": "Température de 0 degré",
+              "right": "Enzymes inhibées, intensité nulle"
+            },
+            {
+              "left": "Température trop élevée",
+              "right": "Enzymes dénaturées par la chaleur"
+            }
+          ],
+          "explanation": "Le dioxyde de carbone peut être un facteur limitant : son augmentation accroît d'abord le dégagement de dioxygène, puis les structures saturent. À 0 degré, les enzymes sont inhibées ; l'intensité augmente avec la température jusqu'à un maximum, puis chute quand les enzymes sont dénaturées par la chaleur."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la conclusion exacte de la partie II."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les structures de la photosynthèse",
+          "stepTheme": "Retenir : relier les structures de la photosynthèse",
+          "stepBadge": "Retenir : relier les structures de la photosynthèse",
+          "paragraphText": "Sans chlorophylle, pas d'amidon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l08_photosynthese_p03_relier",
+            "type": "match",
+            "prompt": "Chloroplaste, chlorophylle et pigments : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chloroplaste",
+                "right": "Organite qui renferme la chlorophylle"
+              },
+              {
+                "left": "Thylakoïdes",
+                "right": "Membranes internes du chloroplaste"
+              },
+              {
+                "left": "Coloration bleu violacé à l'eau iodée",
+                "right": "Présence d'amidon"
+              },
+              {
+                "left": "Chromatographie",
+                "right": "Sépare les pigments de la chlorophylle"
+              }
+            ],
+            "explanation": "La chlorophylle se trouve dans les thylakoïdes du chloroplaste ; les thylakoïdes sont des membranes, pas des pigments. Sur une feuille panachée, seule la partie verte se colore en bleu violacé à l'eau iodée : elle seule produit de l'amidon. La chromatographie sépare chlorophylles a et b, xanthophylles et carotènes."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la conclusion exacte de la partie II."
+        },
+        {
+          "id": "premiere_c_svt_l08_photosynthese_p03_relier",
+          "type": "match",
+          "prompt": "Chloroplaste, chlorophylle et pigments : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chloroplaste",
+              "right": "Organite qui renferme la chlorophylle"
+            },
+            {
+              "left": "Thylakoïdes",
+              "right": "Membranes internes du chloroplaste"
+            },
+            {
+              "left": "Coloration bleu violacé à l'eau iodée",
+              "right": "Présence d'amidon"
+            },
+            {
+              "left": "Chromatographie",
+              "right": "Sépare les pigments de la chlorophylle"
+            }
+          ],
+          "explanation": "La chlorophylle se trouve dans les thylakoïdes du chloroplaste ; les thylakoïdes sont des membranes, pas des pigments. Sur une feuille panachée, seule la partie verte se colore en bleu violacé à l'eau iodée : elle seule produit de l'amidon. La chromatographie sépare chlorophylles a et b, xanthophylles et carotènes."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’étape 1 dit : on obtient une chlorophylle oxydée et des électrons."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase lumineuse",
+          "stepTheme": "Retenir : relier la phase lumineuse",
+          "stepBadge": "Retenir : relier la phase lumineuse",
+          "paragraphText": "La phase lumineuse se déroule dans les membranes des thylakoïdes.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l08_photosynthese_p04_relier",
+            "type": "match",
+            "prompt": "La phase lumineuse de la photosynthèse : relie chaque élément à son rôle.",
+            "pairs": [
+              {
+                "left": "Photolyse de l'eau",
+                "right": "Fournit des électrons et libère du dioxygène"
+              },
+              {
+                "left": "Chaîne photosynthétique",
+                "right": "Transporte les électrons"
+              },
+              {
+                "left": "Sphère pédonculée",
+                "right": "Transforme l'ADP en ATP"
+              },
+              {
+                "left": "Transporteur final",
+                "right": "Réduit par les électrons et les protons"
+              }
+            ],
+            "explanation": "Excitée par la lumière, la chlorophylle perd des électrons ; la photolyse de l'eau les remplace et libère du dioxygène : $\\mathrm{H_2O \\to 2H^+ + \\frac{1}{2}O_2 + 2e^-}$. La chaîne photosynthétique conduit les électrons jusqu'à la sphère pédonculée, où l'ADP devient ATP. Enfin, électrons et protons réduisent le transporteur final."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’étape 1 dit : on obtient une chlorophylle oxydée et des électrons."
+        },
+        {
+          "id": "premiere_c_svt_l08_photosynthese_p04_relier",
+          "type": "match",
+          "prompt": "La phase lumineuse de la photosynthèse : relie chaque élément à son rôle.",
+          "pairs": [
+            {
+              "left": "Photolyse de l'eau",
+              "right": "Fournit des électrons et libère du dioxygène"
+            },
+            {
+              "left": "Chaîne photosynthétique",
+              "right": "Transporte les électrons"
+            },
+            {
+              "left": "Sphère pédonculée",
+              "right": "Transforme l'ADP en ATP"
+            },
+            {
+              "left": "Transporteur final",
+              "right": "Réduit par les électrons et les protons"
+            }
+          ],
+          "explanation": "Excitée par la lumière, la chlorophylle perd des électrons ; la photolyse de l'eau les remplace et libère du dioxygène : $\\mathrm{H_2O \\to 2H^+ + \\frac{1}{2}O_2 + 2e^-}$. La chaîne photosynthétique conduit les électrons jusqu'à la sphère pédonculée, où l'ADP devient ATP. Enfin, électrons et protons réduisent le transporteur final."
         }
       ]
     },
@@ -1077,6 +1301,38 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’équation globale produit un glucose, C₆H₁₂O₆, comme matière organique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase sombre",
+          "stepTheme": "Retenir : relier la phase sombre",
+          "stepBadge": "Retenir : relier la phase sombre",
+          "paragraphText": "Sombre veut dire indépendante de la lumière, pas forcément la nuit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l08_photosynthese_p05_relier",
+            "type": "match",
+            "prompt": "La phase sombre et le cycle de Calvin : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ribulose diphosphate",
+                "right": "Sucre à 5 carbones qui accepte le CO₂"
+              },
+              {
+                "left": "Carboxylase",
+                "right": "Enzyme de la fixation du CO₂"
+              },
+              {
+                "left": "Acide phosphoglycérique",
+                "right": "Triose formé après la fixation"
+              },
+              {
+                "left": "Équation globale",
+                "right": "$\\mathrm{6CO_2 + 6H_2O \\to C_6H_{12}O_6 + 6O_2}$"
+              }
+            ],
+            "explanation": "Dans le stroma, le dioxyde de carbone se fixe sur le ribulose diphosphate grâce à la carboxylase. Le sucre à 6 carbones obtenu, instable, donne deux molécules d'acide phosphoglycérique. Le cycle de Calvin régénère le ribulose diphosphate et produit la matière organique. Bilan : $\\mathrm{6CO_2 + 6H_2O \\to C_6H_{12}O_6 + 6O_2}$."
+          }
         }
       ],
       "exercises": [
@@ -1157,6 +1413,30 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’équation globale produit un glucose, C₆H₁₂O₆, comme matière organique."
+        },
+        {
+          "id": "premiere_c_svt_l08_photosynthese_p05_relier",
+          "type": "match",
+          "prompt": "La phase sombre et le cycle de Calvin : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ribulose diphosphate",
+              "right": "Sucre à 5 carbones qui accepte le CO₂"
+            },
+            {
+              "left": "Carboxylase",
+              "right": "Enzyme de la fixation du CO₂"
+            },
+            {
+              "left": "Acide phosphoglycérique",
+              "right": "Triose formé après la fixation"
+            },
+            {
+              "left": "Équation globale",
+              "right": "$\\mathrm{6CO_2 + 6H_2O \\to C_6H_{12}O_6 + 6O_2}$"
+            }
+          ],
+          "explanation": "Dans le stroma, le dioxyde de carbone se fixe sur le ribulose diphosphate grâce à la carboxylase. Le sucre à 6 carbones obtenu, instable, donne deux molécules d'acide phosphoglycérique. Le cycle de Calvin régénère le ribulose diphosphate et produit la matière organique. Bilan : $\\mathrm{6CO_2 + 6H_2O \\to C_6H_{12}O_6 + 6O_2}$."
         }
       ]
     }

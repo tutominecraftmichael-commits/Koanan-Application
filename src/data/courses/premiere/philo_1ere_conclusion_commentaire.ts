@@ -140,6 +140,38 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Éléments constitutifs, agencement et construction : comme pour l’introduction dans la leçon précédente."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la conclusion du commentaire",
+          "stepTheme": "Retenir : relier la conclusion du commentaire",
+          "stepBadge": "Retenir : relier la conclusion du commentaire",
+          "paragraphText": "Le bilan vient toujours avant la prise de position.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_relier",
+            "type": "match",
+            "prompt": "Définir la conclusion du commentaire de texte philosophique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Conclusion du commentaire",
+                "right": "Dernière partie du devoir"
+              },
+              {
+                "left": "Premier temps de la conclusion",
+                "right": "Bilan du débat engagé"
+              },
+              {
+                "left": "Second temps de la conclusion",
+                "right": "Solution personnelle"
+              },
+              {
+                "left": "Opinion donnée sans bilan",
+                "right": "Conclusion mal construite"
+              }
+            ],
+            "explanation": "La conclusion est la dernière partie du commentaire. Elle fait d'abord le bilan du débat engagé dans la critique externe, puis propose une prise de position personnelle sur l'intérêt du texte. Donner son opinion sans bilan est une erreur."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Éléments constitutifs, agencement et construction : comme pour l’introduction dans la leçon précédente."
+        },
+        {
+          "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_relier",
+          "type": "match",
+          "prompt": "Définir la conclusion du commentaire de texte philosophique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Conclusion du commentaire",
+              "right": "Dernière partie du devoir"
+            },
+            {
+              "left": "Premier temps de la conclusion",
+              "right": "Bilan du débat engagé"
+            },
+            {
+              "left": "Second temps de la conclusion",
+              "right": "Solution personnelle"
+            },
+            {
+              "left": "Opinion donnée sans bilan",
+              "right": "Conclusion mal construite"
+            }
+          ],
+          "explanation": "La conclusion est la dernière partie du commentaire. Elle fait d'abord le bilan du débat engagé dans la critique externe, puis propose une prise de position personnelle sur l'intérêt du texte. Donner son opinion sans bilan est une erreur."
         }
       ]
     },
@@ -334,6 +390,38 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les éléments essentiels sont le bilan de la discussion et la prise de position personnelle, non la thèse et l’enjeu."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les éléments de la conclusion",
+          "stepTheme": "Retenir : relier les éléments de la conclusion",
+          "stepBadge": "Retenir : relier les éléments de la conclusion",
+          "paragraphText": "Deux éléments seulement, ni plus ni moins.\nAvant de continuer, vérifie que tu sais relier chaque proposition à son jugement, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_relier",
+            "type": "match",
+            "prompt": "Quels éléments composent la conclusion du commentaire ? Relie chaque proposition à son jugement.",
+            "pairs": [
+              {
+                "left": "Bilan, position personnelle",
+                "right": "Vrai : les deux éléments essentiels"
+              },
+              {
+                "left": "Bilan, ouverture du débat",
+                "right": "Faux : la position personnelle manque"
+              },
+              {
+                "left": "Thème, problème, thèse, bilan",
+                "right": "Faux : mélange avec l'introduction"
+              },
+              {
+                "left": "Thèse, bilan, enjeu",
+                "right": "Faux : éléments en trop"
+              }
+            ],
+            "explanation": "La conclusion du commentaire comporte deux éléments essentiels : le bilan de la discussion et la prise de position personnelle. L'ouverture ne remplace pas la position ; le thème, le problème et la thèse appartiennent à l'introduction ; l'enjeu relève de la problématique."
+          }
         }
       ],
       "exercises": [
@@ -401,6 +489,30 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les éléments essentiels sont le bilan de la discussion et la prise de position personnelle, non la thèse et l’enjeu."
+        },
+        {
+          "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_relier",
+          "type": "match",
+          "prompt": "Quels éléments composent la conclusion du commentaire ? Relie chaque proposition à son jugement.",
+          "pairs": [
+            {
+              "left": "Bilan, position personnelle",
+              "right": "Vrai : les deux éléments essentiels"
+            },
+            {
+              "left": "Bilan, ouverture du débat",
+              "right": "Faux : la position personnelle manque"
+            },
+            {
+              "left": "Thème, problème, thèse, bilan",
+              "right": "Faux : mélange avec l'introduction"
+            },
+            {
+              "left": "Thèse, bilan, enjeu",
+              "right": "Faux : éléments en trop"
+            }
+          ],
+          "explanation": "La conclusion du commentaire comporte deux éléments essentiels : le bilan de la discussion et la prise de position personnelle. L'ouverture ne remplace pas la position ; le thème, le problème et la thèse appartiennent à l'introduction ; l'enjeu relève de la problématique."
         }
       ]
     },
@@ -527,6 +639,38 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Sans expression de fin, le conseil de construction n’est pas appliqué."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la construction de la conclusion",
+          "stepTheme": "Retenir : relier la construction de la conclusion",
+          "stepBadge": "Retenir : relier la construction de la conclusion",
+          "paragraphText": "Le lecteur doit sentir que le travail se termine.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_relier",
+            "type": "match",
+            "prompt": "Construire la conclusion du commentaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« En définitive »",
+                "right": "Expression d'ouverture de la conclusion"
+              },
+              {
+                "left": "Rôle de cette expression",
+                "right": "Signaler la fin du travail"
+              },
+              {
+                "left": "Construction de la conclusion",
+                "right": "Bilan puis position, agencés avec cohérence"
+              },
+              {
+                "left": "Conclusion collée au développement",
+                "right": "Le lecteur ne voit pas la fin"
+              }
+            ],
+            "explanation": "On ouvre la conclusion par « en définitive », « au terme de notre travail » ou une expression équivalente, pour signaler la fin du devoir. On agence ensuite avec cohérence le bilan de la discussion et la prise de position personnelle."
+          }
         }
       ],
       "exercises": [
@@ -594,6 +738,30 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sans expression de fin, le conseil de construction n’est pas appliqué."
+        },
+        {
+          "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_relier",
+          "type": "match",
+          "prompt": "Construire la conclusion du commentaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« En définitive »",
+              "right": "Expression d'ouverture de la conclusion"
+            },
+            {
+              "left": "Rôle de cette expression",
+              "right": "Signaler la fin du travail"
+            },
+            {
+              "left": "Construction de la conclusion",
+              "right": "Bilan puis position, agencés avec cohérence"
+            },
+            {
+              "left": "Conclusion collée au développement",
+              "right": "Le lecteur ne voit pas la fin"
+            }
+          ],
+          "explanation": "On ouvre la conclusion par « en définitive », « au terme de notre travail » ou une expression équivalente, pour signaler la fin du devoir. On agence ensuite avec cohérence le bilan de la discussion et la prise de position personnelle."
         }
       ]
     },
@@ -741,6 +909,38 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Elle fait partie du bilan, avant la position personnelle sur conscience et inconscient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conclusions sur Epictète et Pascal",
+          "stepTheme": "Retenir : relier les conclusions sur Epictète et Pascal",
+          "stepBadge": "Retenir : relier les conclusions sur Epictète et Pascal",
+          "paragraphText": "Dans une conclusion, la psychanalyse relève du bilan, pas de l'opinion.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_relier",
+            "type": "match",
+            "prompt": "Conclusions de commentaires sur Epictète (la propreté du philosophe) et sur Pascal (la pensée) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Position sur Epictète",
+                "right": "Propreté du corps et de l'âme vont ensemble"
+              },
+              {
+                "left": "Pascal dans le bilan",
+                "right": "La pensée, seul trait distinctif de l'homme"
+              },
+              {
+                "left": "La psychanalyse freudienne",
+                "right": "Élément du bilan, pas l'opinion du candidat"
+              },
+              {
+                "left": "Position sur Pascal",
+                "right": "L'homme est un être pluridimensionnel"
+              }
+            ],
+            "explanation": "Sur Epictète, le bilan oppose deux versants, puis la position affirme que la propreté du corps va de pair avec celle de l'âme. Sur Pascal, le bilan présente la pensée comme le propre de l'homme, nuancée par la psychanalyse ; la position fait de l'homme un être pluridimensionnel, conscient mais aussi déterminé par l'inconscient."
+          }
         }
       ],
       "exercises": [
@@ -821,6 +1021,30 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Elle fait partie du bilan, avant la position personnelle sur conscience et inconscient."
+        },
+        {
+          "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_relier",
+          "type": "match",
+          "prompt": "Conclusions de commentaires sur Epictète (la propreté du philosophe) et sur Pascal (la pensée) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Position sur Epictète",
+              "right": "Propreté du corps et de l'âme vont ensemble"
+            },
+            {
+              "left": "Pascal dans le bilan",
+              "right": "La pensée, seul trait distinctif de l'homme"
+            },
+            {
+              "left": "La psychanalyse freudienne",
+              "right": "Élément du bilan, pas l'opinion du candidat"
+            },
+            {
+              "left": "Position sur Pascal",
+              "right": "L'homme est un être pluridimensionnel"
+            }
+          ],
+          "explanation": "Sur Epictète, le bilan oppose deux versants, puis la position affirme que la propreté du corps va de pair avec celle de l'âme. Sur Pascal, le bilan présente la pensée comme le propre de l'homme, nuancée par la psychanalyse ; la position fait de l'homme un être pluridimensionnel, conscient mais aussi déterminé par l'inconscient."
         }
       ]
     }

@@ -163,6 +163,38 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La problématique interroge le rapport littérature et société, puis la limite de la thèse : c’est l’effet du verbe « discutez »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'analyse du sujet",
+          "stepTheme": "Retenir : relier l'analyse du sujet",
+          "stepBadge": "Retenir : relier l'analyse du sujet",
+          "paragraphText": "Chaque étape de l'analyse prépare la suivante.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_relier",
+            "type": "match",
+            "prompt": "Analyser un sujet de dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mots-clés",
+                "right": "À expliquer dans leur contexte"
+              },
+              {
+                "left": "Thème du sujet",
+                "right": "Répond à « De quoi s'agit-il ? »"
+              },
+              {
+                "left": "Problématique",
+                "right": "Tient compte du verbe de la consigne"
+              },
+              {
+                "left": "« Battements d'un cœur »",
+                "right": "Métonymie du sentiment"
+              }
+            ],
+            "explanation": "On repère l'information et la consigne, on explique les mots-clés en contexte, on reformule, puis on dégage le thème (« De quoi s'agit-il ? »), la thèse et la problématique, qui doit intégrer le verbe de la consigne. « Battements d'un cœur » est une métonymie pour le sentiment."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La problématique interroge le rapport littérature et société, puis la limite de la thèse : c’est l’effet du verbe « discutez »."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_relier",
+          "type": "match",
+          "prompt": "Analyser un sujet de dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mots-clés",
+              "right": "À expliquer dans leur contexte"
+            },
+            {
+              "left": "Thème du sujet",
+              "right": "Répond à « De quoi s'agit-il ? »"
+            },
+            {
+              "left": "Problématique",
+              "right": "Tient compte du verbe de la consigne"
+            },
+            {
+              "left": "« Battements d'un cœur »",
+              "right": "Métonymie du sentiment"
+            }
+          ],
+          "explanation": "On repère l'information et la consigne, on explique les mots-clés en contexte, on reformule, puis on dégage le thème (« De quoi s'agit-il ? »), la thèse et la problématique, qui doit intégrer le verbe de la consigne. « Battements d'un cœur » est une métonymie pour le sentiment."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’exemple précis donne à l’idée sa valeur et sa force de conviction : idée et exemple sont inséparables."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la recherche des idées",
+          "stepTheme": "Retenir : relier la recherche des idées",
+          "stepBadge": "Retenir : relier la recherche des idées",
+          "paragraphText": "Une idée sans exemple ne prouve rien.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_relier",
+            "type": "match",
+            "prompt": "Rechercher les idées d'une dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bonne idée",
+                "right": "Précise, pertinente, liée au sujet"
+              },
+              {
+                "left": "Idée sans exemple",
+                "right": "Affirmation générale non prouvée"
+              },
+              {
+                "left": "« Prières aux masques »",
+                "right": "Valorise une culture méconnue"
+              },
+              {
+                "left": "Recherche des idées",
+                "right": "Puise dans plusieurs domaines littéraires"
+              }
+            ],
+            "explanation": "Les idées se cherchent dans différents domaines (idéologique, politique, culturel…). Une idée vaut si elle est précise, pertinente et liée au sujet, et toujours illustrée : la littérature dénonce les dictatures, ou valorise une culture méconnue, comme « Prières aux masques »."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’exemple précis donne à l’idée sa valeur et sa force de conviction : idée et exemple sont inséparables."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_relier",
+          "type": "match",
+          "prompt": "Rechercher les idées d'une dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bonne idée",
+              "right": "Précise, pertinente, liée au sujet"
+            },
+            {
+              "left": "Idée sans exemple",
+              "right": "Affirmation générale non prouvée"
+            },
+            {
+              "left": "« Prières aux masques »",
+              "right": "Valorise une culture méconnue"
+            },
+            {
+              "left": "Recherche des idées",
+              "right": "Puise dans plusieurs domaines littéraires"
+            }
+          ],
+          "explanation": "Les idées se cherchent dans différents domaines (idéologique, politique, culturel…). Une idée vaut si elle est précise, pertinente et liée au sujet, et toujours illustrée : la littérature dénonce les dictatures, ou valorise une culture méconnue, comme « Prières aux masques »."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Idées directrices, arguments, exemples : ce classement est la définition même du plan détaillé dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le plan du développement",
+          "stepTheme": "Retenir : relier le plan du développement",
+          "stepBadge": "Retenir : relier le plan du développement",
+          "paragraphText": "Le plan classe les idées vers la réponse à la problématique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_relier",
+            "type": "match",
+            "prompt": "Élaborer le plan d'une dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Plan dialectique",
+                "right": "Deux temps opposés et complémentaires"
+              },
+              {
+                "left": "Ordre des grandes parties",
+                "right": "Du plus évident au moins évident"
+              },
+              {
+                "left": "Plan détaillé",
+                "right": "Idées, arguments, exemples précisés"
+              },
+              {
+                "left": "L'aventure ambiguë",
+                "right": "Illustre l'acculturation du Noir"
+              }
+            ],
+            "explanation": "Le plan s'adapte à la problématique ; le plan dialectique oppose deux temps complémentaires. Les parties vont du plus évident au moins évident. Un plan détaillé donne idées directrices, arguments et exemples précisés, comme Samba Diallo dans L'aventure ambiguë de Cheikh Hamidou Kane."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Idées directrices, arguments, exemples : ce classement est la définition même du plan détaillé dans la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_relier",
+          "type": "match",
+          "prompt": "Élaborer le plan d'une dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Plan dialectique",
+              "right": "Deux temps opposés et complémentaires"
+            },
+            {
+              "left": "Ordre des grandes parties",
+              "right": "Du plus évident au moins évident"
+            },
+            {
+              "left": "Plan détaillé",
+              "right": "Idées, arguments, exemples précisés"
+            },
+            {
+              "left": "L'aventure ambiguë",
+              "right": "Illustre l'acculturation du Noir"
+            }
+          ],
+          "explanation": "Le plan s'adapte à la problématique ; le plan dialectique oppose deux temps complémentaires. Les parties vont du plus évident au moins évident. Un plan détaillé donne idées directrices, arguments et exemples précisés, comme Samba Diallo dans L'aventure ambiguë de Cheikh Hamidou Kane."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une idée directrice par paragraphe : le changement d’idée impose le changement de paragraphe."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rédaction d'une partie",
+          "stepTheme": "Retenir : relier la rédaction d'une partie",
+          "stepBadge": "Retenir : relier la rédaction d'une partie",
+          "paragraphText": "Un paragraphe, une idée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_relier",
+            "type": "match",
+            "prompt": "Rédiger une partie du développement de la dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Raisonnement déductif",
+                "right": "Idée, arguments, puis exemples"
+              },
+              {
+                "left": "« d'abord », « ensuite », « enfin »",
+                "right": "Enchaînent les arguments"
+              },
+              {
+                "left": "« Ainsi… », « C'est ainsi que… »",
+                "right": "Introduisent un exemple"
+              },
+              {
+                "left": "Deux idées directrices",
+                "right": "Deux paragraphes distincts"
+              }
+            ],
+            "explanation": "Le paragraphe argumentatif annonce une idée directrice, enchaîne les arguments par des connecteurs et insère les exemples avec des formules (« Ainsi… »). En raisonnement déductif, on va de l'idée aux exemples. Une nouvelle idée exige un nouveau paragraphe."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une idée directrice par paragraphe : le changement d’idée impose le changement de paragraphe."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_relier",
+          "type": "match",
+          "prompt": "Rédiger une partie du développement de la dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Raisonnement déductif",
+              "right": "Idée, arguments, puis exemples"
+            },
+            {
+              "left": "« d'abord », « ensuite », « enfin »",
+              "right": "Enchaînent les arguments"
+            },
+            {
+              "left": "« Ainsi… », « C'est ainsi que… »",
+              "right": "Introduisent un exemple"
+            },
+            {
+              "left": "Deux idées directrices",
+              "right": "Deux paragraphes distincts"
+            }
+          ],
+          "explanation": "Le paragraphe argumentatif annonce une idée directrice, enchaîne les arguments par des connecteurs et insère les exemples avec des formules (« Ainsi… »). En raisonnement déductif, on va de l'idée aux exemples. Une nouvelle idée exige un nouveau paragraphe."
         }
       ]
     },
@@ -1077,6 +1301,38 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’ouverture élargit le débat vers l’attente du lecteur : une question qui découle de la réponse donnée, comme le prévoit la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier introduction et conclusion de dissertation",
+          "stepTheme": "Retenir : relier introduction et conclusion de dissertation",
+          "stepBadge": "Retenir : relier introduction et conclusion de dissertation",
+          "paragraphText": "La conclusion doit prendre position.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_relier",
+            "type": "match",
+            "prompt": "L'introduction et la conclusion de la dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amorce",
+                "right": "Premier moment de l'introduction"
+              },
+              {
+                "left": "Présentation du sujet",
+                "right": "Citer ou reformuler l'opinion"
+              },
+              {
+                "left": "Bilan des analyses",
+                "right": "Résumé des conclusions partielles"
+              },
+              {
+                "left": "Prise de position",
+                "right": "Obligatoire en conclusion"
+              }
+            ],
+            "explanation": "L'introduction comprend l'amorce, la présentation fidèle du sujet (citation intégrale si elle est courte, sinon reformulation) et l'annonce du plan sans conclure d'avance. La conclusion fait le bilan, prend clairement position et peut s'ouvrir par une question."
+          }
         }
       ],
       "exercises": [
@@ -1157,6 +1413,30 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’ouverture élargit le débat vers l’attente du lecteur : une question qui découle de la réponse donnée, comme le prévoit la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_relier",
+          "type": "match",
+          "prompt": "L'introduction et la conclusion de la dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amorce",
+              "right": "Premier moment de l'introduction"
+            },
+            {
+              "left": "Présentation du sujet",
+              "right": "Citer ou reformuler l'opinion"
+            },
+            {
+              "left": "Bilan des analyses",
+              "right": "Résumé des conclusions partielles"
+            },
+            {
+              "left": "Prise de position",
+              "right": "Obligatoire en conclusion"
+            }
+          ],
+          "explanation": "L'introduction comprend l'amorce, la présentation fidèle du sujet (citation intégrale si elle est courte, sinon reformulation) et l'annonce du plan sans conclure d'avance. La conclusion fait le bilan, prend clairement position et peut s'ouvrir par une question."
         }
       ]
     }

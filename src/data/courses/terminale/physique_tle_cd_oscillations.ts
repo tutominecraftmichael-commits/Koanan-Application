@@ -170,6 +170,38 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "N = 1/T = 1/0,05 = 20 Hz."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les grandeurs des oscillations",
+          "stepTheme": "Retenir : relier les grandeurs des oscillations",
+          "stepBadge": "Retenir : relier les grandeurs des oscillations",
+          "paragraphText": "Période, fréquence et pulsation décrivent toutes les oscillations.\nAvant de continuer, vérifie que tu sais relier chaque grandeur à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l05_oscillations_p01_relier",
+            "type": "match",
+            "prompt": "Oscillations : relie chaque grandeur à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Période T",
+                "right": "Durée d'une oscillation complète (s)"
+              },
+              {
+                "left": "Fréquence N",
+                "right": "Oscillations par seconde (Hz)"
+              },
+              {
+                "left": "Pulsation ω",
+                "right": "ω = 2π/T (rad/s)"
+              },
+              {
+                "left": "Oscillateur non amorti",
+                "right": "Aucune force dissipative"
+              }
+            ],
+            "explanation": "T est la durée d'un aller-retour complet, en secondes ; N = 1/T est le nombre d'oscillations par seconde, en hertz ; ω = 2πN = 2π/T, en rad/s. Sans frottements, l'oscillateur est non amorti."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "N = 1/T = 1/0,05 = 20 Hz."
+        },
+        {
+          "id": "terminale_c_physique_l05_oscillations_p01_relier",
+          "type": "match",
+          "prompt": "Oscillations : relie chaque grandeur à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Période T",
+              "right": "Durée d'une oscillation complète (s)"
+            },
+            {
+              "left": "Fréquence N",
+              "right": "Oscillations par seconde (Hz)"
+            },
+            {
+              "left": "Pulsation ω",
+              "right": "ω = 2π/T (rad/s)"
+            },
+            {
+              "left": "Oscillateur non amorti",
+              "right": "Aucune force dissipative"
+            }
+          ],
+          "explanation": "T est la durée d'un aller-retour complet, en secondes ; N = 1/T est le nombre d'oscillations par seconde, en hertz ; ω = 2πN = 2π/T, en rad/s. Sans frottements, l'oscillateur est non amorti."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Poids et réaction se compensent : la projection sur (x'x) donne directement −k·x = m·ẍ."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les éléments du pendule élastique",
+          "stepTheme": "Retenir : relier les éléments du pendule élastique",
+          "stepBadge": "Retenir : relier les éléments du pendule élastique",
+          "paragraphText": "Le pendule élastique horizontal mène à une équation différentielle à connaître par cœur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l05_oscillations_p02_relier",
+            "type": "match",
+            "prompt": "Pendule élastique horizontal (ressort de raideur k, solide de masse m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tension du ressort",
+                "right": "T = −k·x"
+              },
+              {
+                "left": "Équation différentielle",
+                "right": "ẍ + (k/m)·x = 0"
+              },
+              {
+                "left": "Poids et réaction du support",
+                "right": "Se compensent"
+              },
+              {
+                "left": "Hypothèse indispensable",
+                "right": "Frottements négligés"
+              }
+            ],
+            "explanation": "Le poids et la réaction se compensent ; seule la tension T = −k·x agit selon l'axe. Le TCI donne m·ẍ = −k·x, soit ẍ + (k/m)·x = 0, à condition de négliger les frottements."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Poids et réaction se compensent : la projection sur (x'x) donne directement −k·x = m·ẍ."
+        },
+        {
+          "id": "terminale_c_physique_l05_oscillations_p02_relier",
+          "type": "match",
+          "prompt": "Pendule élastique horizontal (ressort de raideur k, solide de masse m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tension du ressort",
+              "right": "T = −k·x"
+            },
+            {
+              "left": "Équation différentielle",
+              "right": "ẍ + (k/m)·x = 0"
+            },
+            {
+              "left": "Poids et réaction du support",
+              "right": "Se compensent"
+            },
+            {
+              "left": "Hypothèse indispensable",
+              "right": "Frottements négligés"
+            }
+          ],
+          "explanation": "Le poids et la réaction se compensent ; seule la tension T = −k·x agit selon l'axe. Le TCI donne m·ẍ = −k·x, soit ẍ + (k/m)·x = 0, à condition de négliger les frottements."
         }
       ]
     },
@@ -646,6 +758,38 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "ω₀ = √(10/0,1) = 10 rad/s ; Xm = 2,82 cm et φ = π/4 viennent des conditions initiales x₀ = 2 cm, v₀ = −0,2 m/s."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques de la solution",
+          "stepTheme": "Retenir : relier les caractéristiques de la solution",
+          "stepBadge": "Retenir : relier les caractéristiques de la solution",
+          "paragraphText": "La solution de l'équation différentielle est une sinusoïde dont chaque terme a un sens.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l05_oscillations_p03_relier",
+            "type": "match",
+            "prompt": "Oscillateur de raideur k et de masse m, x(t) = Xm·cos(ω₀t + φ) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pulsation propre ω₀",
+                "right": "√(k/m)"
+              },
+              {
+                "left": "Période propre T₀",
+                "right": "2π√(m/k)"
+              },
+              {
+                "left": "Xm",
+                "right": "Amplitude (élongation maximale)"
+              },
+              {
+                "left": "φ",
+                "right": "Phase à l'origine des dates"
+              }
+            ],
+            "explanation": "ω₀ = √(k/m) et T₀ = 2π√(m/k) ne dépendent que de k et m. Xm est l'élongation maximale (positive) ; φ, la phase à t = 0, se détermine par les conditions initiales."
+          }
         }
       ],
       "exercises": [
@@ -726,6 +870,30 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "ω₀ = √(10/0,1) = 10 rad/s ; Xm = 2,82 cm et φ = π/4 viennent des conditions initiales x₀ = 2 cm, v₀ = −0,2 m/s."
+        },
+        {
+          "id": "terminale_c_physique_l05_oscillations_p03_relier",
+          "type": "match",
+          "prompt": "Oscillateur de raideur k et de masse m, x(t) = Xm·cos(ω₀t + φ) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pulsation propre ω₀",
+              "right": "√(k/m)"
+            },
+            {
+              "left": "Période propre T₀",
+              "right": "2π√(m/k)"
+            },
+            {
+              "left": "Xm",
+              "right": "Amplitude (élongation maximale)"
+            },
+            {
+              "left": "φ",
+              "right": "Phase à l'origine des dates"
+            }
+          ],
+          "explanation": "ω₀ = √(k/m) et T₀ = 2π√(m/k) ne dépendent que de k et m. Xm est l'élongation maximale (positive) ; φ, la phase à t = 0, se détermine par les conditions initiales."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est l'équation différentielle ẍ + ω₀²x = 0 réécrite : a est opposée et proportionnelle à x."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier vitesse et position",
+          "stepTheme": "Retenir : relier vitesse et position",
+          "stepBadge": "Retenir : relier vitesse et position",
+          "paragraphText": "Vitesse et position de l'oscillateur ne sont jamais maximales en même temps.\nAvant de continuer, vérifie que tu sais ce qui se passe à chaque endroit, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l05_oscillations_p04_relier",
+            "type": "match",
+            "prompt": "Oscillateur x(t) = Xm·cos(ω₀t + φ) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "v(t)",
+                "right": "−ω₀·Xm·sin(ω₀t + φ)"
+              },
+              {
+                "left": "Vitesse maximale Vm",
+                "right": "ω₀·Xm, au passage à l'équilibre"
+              },
+              {
+                "left": "Aux extrémités x = ±Xm",
+                "right": "v = 0"
+              },
+              {
+                "left": "Accélération",
+                "right": "a = −ω₀²·x"
+              }
+            ],
+            "explanation": "En dérivant x(t), on obtient v(t) = −ω₀·Xm·sin(ω₀t + φ) : sa valeur maximale ω₀·Xm est atteinte à l'équilibre, et v = 0 aux extrémités. L'équation différentielle donne a = −ω₀²·x : l'accélération est opposée à l'élongation."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'équation différentielle ẍ + ω₀²x = 0 réécrite : a est opposée et proportionnelle à x."
+        },
+        {
+          "id": "terminale_c_physique_l05_oscillations_p04_relier",
+          "type": "match",
+          "prompt": "Oscillateur x(t) = Xm·cos(ω₀t + φ) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "v(t)",
+              "right": "−ω₀·Xm·sin(ω₀t + φ)"
+            },
+            {
+              "left": "Vitesse maximale Vm",
+              "right": "ω₀·Xm, au passage à l'équilibre"
+            },
+            {
+              "left": "Aux extrémités x = ±Xm",
+              "right": "v = 0"
+            },
+            {
+              "left": "Accélération",
+              "right": "a = −ω₀²·x"
+            }
+          ],
+          "explanation": "En dérivant x(t), on obtient v(t) = −ω₀·Xm·sin(ω₀t + φ) : sa valeur maximale ω₀·Xm est atteinte à l'équilibre, et v = 0 aux extrémités. L'équation différentielle donne a = −ω₀²·x : l'accélération est opposée à l'élongation."
         }
       ]
     },
@@ -1122,6 +1346,38 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Vitesse nulle : toute l'énergie est potentielle, X = ±√(2Em/k) = ±√(8 × 10⁻⁴) ≈ ±0,028 m, c'est-à-dire ±Xm."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les énergies de l'oscillateur",
+          "stepTheme": "Retenir : relier les énergies de l'oscillateur",
+          "stepBadge": "Retenir : relier les énergies de l'oscillateur",
+          "paragraphText": "Sans frottements, l'énergie de l'oscillateur passe d'une forme à l'autre sans se perdre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l05_oscillations_p05_relier",
+            "type": "match",
+            "prompt": "Oscillateur non amorti (raideur k, masse m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Epe = ½·k·x²",
+                "right": "Énergie potentielle élastique"
+              },
+              {
+                "left": "Em = ½·k·Xm²",
+                "right": "Énergie mécanique, constante"
+              },
+              {
+                "left": "À la position d'équilibre",
+                "right": "Toute l'énergie est cinétique"
+              },
+              {
+                "left": "Aux extrémités",
+                "right": "Toute l'énergie est potentielle"
+              }
+            ],
+            "explanation": "Epe = ½·k·x² est nulle à l'équilibre ; Em = Ec + Epe = ½·k·Xm² = ½·m·Vm² reste constante. À l'équilibre, l'énergie est entièrement cinétique ; aux extrémités, où v = 0, elle est entièrement potentielle."
+          }
         }
       ],
       "exercises": [
@@ -1202,6 +1458,30 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Vitesse nulle : toute l'énergie est potentielle, X = ±√(2Em/k) = ±√(8 × 10⁻⁴) ≈ ±0,028 m, c'est-à-dire ±Xm."
+        },
+        {
+          "id": "terminale_c_physique_l05_oscillations_p05_relier",
+          "type": "match",
+          "prompt": "Oscillateur non amorti (raideur k, masse m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Epe = ½·k·x²",
+              "right": "Énergie potentielle élastique"
+            },
+            {
+              "left": "Em = ½·k·Xm²",
+              "right": "Énergie mécanique, constante"
+            },
+            {
+              "left": "À la position d'équilibre",
+              "right": "Toute l'énergie est cinétique"
+            },
+            {
+              "left": "Aux extrémités",
+              "right": "Toute l'énergie est potentielle"
+            }
+          ],
+          "explanation": "Epe = ½·k·x² est nulle à l'équilibre ; Em = Ec + Epe = ½·k·Xm² = ½·m·Vm² reste constante. À l'équilibre, l'énergie est entièrement cinétique ; aux extrémités, où v = 0, elle est entièrement potentielle."
         }
       ]
     },
@@ -1355,6 +1635,38 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La fréquence se compte en périodes par seconde, d'où l'unité hertz (1 Hz = 1 oscillation par seconde)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier amortissement et suspension",
+          "stepTheme": "Retenir : relier amortissement et suspension",
+          "stepBadge": "Retenir : relier amortissement et suspension",
+          "paragraphText": "Dans la réalité, les oscillations s'amortissent : c'est ce qu'utilisent les voitures.\nAvant de continuer, vérifie que tu sais relier chaque élément à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l05_oscillations_p06_relier",
+            "type": "match",
+            "prompt": "Oscillations amorties et suspension automobile : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Oscillateur amorti",
+                "right": "Em et amplitude diminuent"
+              },
+              {
+                "left": "Oscillations entretenues",
+                "right": "Un apport d'énergie compense les pertes"
+              },
+              {
+                "left": "Ressort de suspension",
+                "right": "Garde les roues en contact avec le sol"
+              },
+              {
+                "left": "Amortisseur",
+                "right": "Empêche le ressort d'osciller longtemps"
+              }
+            ],
+            "explanation": "Avec des frottements, Em = ½·k·Xm² diminue, donc l'amplitude aussi. Pour entretenir les oscillations, il faut fournir de l'énergie. Dans une voiture, le ressort absorbe les irrégularités de la route et l'amortisseur dissipe l'énergie pour arrêter les oscillations."
+          }
         }
       ],
       "exercises": [
@@ -1435,6 +1747,30 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La fréquence se compte en périodes par seconde, d'où l'unité hertz (1 Hz = 1 oscillation par seconde)."
+        },
+        {
+          "id": "terminale_c_physique_l05_oscillations_p06_relier",
+          "type": "match",
+          "prompt": "Oscillations amorties et suspension automobile : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Oscillateur amorti",
+              "right": "Em et amplitude diminuent"
+            },
+            {
+              "left": "Oscillations entretenues",
+              "right": "Un apport d'énergie compense les pertes"
+            },
+            {
+              "left": "Ressort de suspension",
+              "right": "Garde les roues en contact avec le sol"
+            },
+            {
+              "left": "Amortisseur",
+              "right": "Empêche le ressort d'osciller longtemps"
+            }
+          ],
+          "explanation": "Avec des frottements, Em = ½·k·Xm² diminue, donc l'amplitude aussi. Pour entretenir les oscillations, il faut fournir de l'énergie. Dans une voiture, le ressort absorbe les irrégularités de la route et l'amortisseur dissipe l'énergie pour arrêter les oscillations."
         }
       ]
     }

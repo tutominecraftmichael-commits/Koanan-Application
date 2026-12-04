@@ -163,6 +163,38 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le libellé de « Maturité » ordonne : d’abord le bonheur de l’enfance, puis les réalités de l’âge adulte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les parties du libellé",
+          "stepTheme": "Retenir : relier les parties du libellé",
+          "stepBadge": "Retenir : relier les parties du libellé",
+          "paragraphText": "Le libellé dit quoi faire et sur quelles pistes travailler.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_relier",
+            "type": "match",
+            "prompt": "Analyser le libellé d'un commentaire composé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Consigne",
+                "right": "Ce qui doit être fait"
+              },
+              {
+                "left": "Information",
+                "right": "Présente les centres d'intérêt"
+              },
+              {
+                "left": "Centres d'intérêt",
+                "right": "Pistes à expliquer puis à traiter"
+              },
+              {
+                "left": "« d'abord », « puis »",
+                "right": "Marquent l'ordre des centres"
+              }
+            ],
+            "explanation": "Le libellé se lit en deux temps : la consigne (« Faites un commentaire composé de ce texte ») dit le travail ; l'information livre les centres d'intérêt, à traiter dans l'ordre donné, souvent marqué par « d'abord » et « puis ». Ces indications guident sans enfermer."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le libellé de « Maturité » ordonne : d’abord le bonheur de l’enfance, puis les réalités de l’âge adulte."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_relier",
+          "type": "match",
+          "prompt": "Analyser le libellé d'un commentaire composé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Consigne",
+              "right": "Ce qui doit être fait"
+            },
+            {
+              "left": "Information",
+              "right": "Présente les centres d'intérêt"
+            },
+            {
+              "left": "Centres d'intérêt",
+              "right": "Pistes à expliquer puis à traiter"
+            },
+            {
+              "left": "« d'abord », « puis »",
+              "right": "Marquent l'ordre des centres"
+            }
+          ],
+          "explanation": "Le libellé se lit en deux temps : la consigne (« Faites un commentaire composé de ce texte ») dit le travail ; l'information livre les centres d'intérêt, à traiter dans l'ordre donné, souvent marqué par « d'abord » et « puis ». Ces indications guident sans enfermer."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’âge adulte est expliqué comme la période de prise de conscience, avec ses difficultés existentielles, par contraste avec l’insouciance de l’enfance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les outils du sens du texte",
+          "stepTheme": "Retenir : relier les outils du sens du texte",
+          "stepBadge": "Retenir : relier les outils du sens du texte",
+          "paragraphText": "On n'organise un centre qu'après l'avoir expliqué.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_relier",
+            "type": "match",
+            "prompt": "Construire le sens d'un texte à commenter : relie chaque notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thème",
+                "right": "Ce dont parle le texte"
+              },
+              {
+                "left": "Idée générale",
+                "right": "Sens d'ensemble dégagé par la lecture"
+              },
+              {
+                "left": "Expliquer un centre",
+                "right": "Dire en une phrase ce qu'il recouvre"
+              },
+              {
+                "left": "Centre 2 de « Lettres de France »",
+                "right": "Le regret du pays natal"
+              }
+            ],
+            "explanation": "Thème, nature, tonalité et idée générale donnent le sens global du texte ; le thème est unique, les centres d'intérêt en sont des pistes. Expliquer un centre, c'est dire clairement ce qu'il recouvre : dans « Lettres de France », Nafi est victime d'un leurre, puis regrette son pays."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’âge adulte est expliqué comme la période de prise de conscience, avec ses difficultés existentielles, par contraste avec l’insouciance de l’enfance."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_relier",
+          "type": "match",
+          "prompt": "Construire le sens d'un texte à commenter : relie chaque notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thème",
+              "right": "Ce dont parle le texte"
+            },
+            {
+              "left": "Idée générale",
+              "right": "Sens d'ensemble dégagé par la lecture"
+            },
+            {
+              "left": "Expliquer un centre",
+              "right": "Dire en une phrase ce qu'il recouvre"
+            },
+            {
+              "left": "Centre 2 de « Lettres de France »",
+              "right": "Le regret du pays natal"
+            }
+          ],
+          "explanation": "Thème, nature, tonalité et idée générale donnent le sens global du texte ; le thème est unique, les centres d'intérêt en sont des pistes. Expliquer un centre, c'est dire clairement ce qu'il recouvre : dans « Lettres de France », Nafi est victime d'un leurre, puis regrette son pays."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Sans analyse ni interprétation, l’indice reste une citation brute : le tableau doit toujours comporter les trois temps."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tableau d'organisation",
+          "stepTheme": "Retenir : relier le tableau d'organisation",
+          "stepBadge": "Retenir : relier le tableau d'organisation",
+          "paragraphText": "Un indice ne vaut rien sans procédé ni effet de sens.\nAvant de continuer, vérifie que tu sais relier chaque colonne à son contenu, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_relier",
+            "type": "match",
+            "prompt": "Le tableau d'organisation d'un centre d'intérêt : relie chaque colonne à son contenu.",
+            "pairs": [
+              {
+                "left": "Sous-centre",
+                "right": "Un aspect du centre d'intérêt"
+              },
+              {
+                "left": "Indice",
+                "right": "Élément relevé dans le texte"
+              },
+              {
+                "left": "Analyse",
+                "right": "Nom du procédé employé"
+              },
+              {
+                "left": "Interprétation",
+                "right": "Effet de sens produit"
+              }
+            ],
+            "explanation": "Chaque ligne du tableau suit l'ordre sous-centre, indice, analyse du procédé, interprétation. Par exemple, « la France », « Paris », « des rues illuminées » (indices) forment un champ lexical (procédé) qui montre un Paris rêvé devenu un enfer (interprétation)."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Sans analyse ni interprétation, l’indice reste une citation brute : le tableau doit toujours comporter les trois temps."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_relier",
+          "type": "match",
+          "prompt": "Le tableau d'organisation d'un centre d'intérêt : relie chaque colonne à son contenu.",
+          "pairs": [
+            {
+              "left": "Sous-centre",
+              "right": "Un aspect du centre d'intérêt"
+            },
+            {
+              "left": "Indice",
+              "right": "Élément relevé dans le texte"
+            },
+            {
+              "left": "Analyse",
+              "right": "Nom du procédé employé"
+            },
+            {
+              "left": "Interprétation",
+              "right": "Effet de sens produit"
+            }
+          ],
+          "explanation": "Chaque ligne du tableau suit l'ordre sous-centre, indice, analyse du procédé, interprétation. Par exemple, « la France », « Paris », « des rues illuminées » (indices) forment un champ lexical (procédé) qui montre un Paris rêvé devenu un enfer (interprétation)."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ces groupes nominaux relèvent du champ lexical de la nature et fondent le premier aspect du centre : les plaisirs savourés pendant l’enfance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rédaction d'un centre",
+          "stepTheme": "Retenir : relier la rédaction d'un centre",
+          "stepBadge": "Retenir : relier la rédaction d'un centre",
+          "paragraphText": "Chaque paragraphe suit le même circuit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_relier",
+            "type": "match",
+            "prompt": "Rédiger un centre d'intérêt du commentaire composé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Développement",
+                "right": "Lieu de l'analyse et de l'interprétation"
+              },
+              {
+                "left": "Paragraphe d'un centre",
+                "right": "Idée, indices cités, analysés, interprétés"
+              },
+              {
+                "left": "Fin d'un centre",
+                "right": "Transition vers la suite"
+              },
+              {
+                "left": "Paraphrase",
+                "right": "Redire le texte sans l'analyser"
+              }
+            ],
+            "explanation": "Le développement compte en moyenne deux parties, une par centre, avec au moins deux paragraphes chacune. Chaque paragraphe énonce une idée, cite des indices, les analyse et les interprète ; une transition mène à la suite. Paraphraser, c'est redire le texte sans l'analyser : à éviter."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ces groupes nominaux relèvent du champ lexical de la nature et fondent le premier aspect du centre : les plaisirs savourés pendant l’enfance."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_relier",
+          "type": "match",
+          "prompt": "Rédiger un centre d'intérêt du commentaire composé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Développement",
+              "right": "Lieu de l'analyse et de l'interprétation"
+            },
+            {
+              "left": "Paragraphe d'un centre",
+              "right": "Idée, indices cités, analysés, interprétés"
+            },
+            {
+              "left": "Fin d'un centre",
+              "right": "Transition vers la suite"
+            },
+            {
+              "left": "Paraphrase",
+              "right": "Redire le texte sans l'analyser"
+            }
+          ],
+          "explanation": "Le développement compte en moyenne deux parties, une par centre, avec au moins deux paragraphes chacune. Chaque paragraphe énonce une idée, cite des indices, les analyse et les interprète ; une transition mène à la suite. Paraphraser, c'est redire le texte sans l'analyser : à éviter."
         }
       ]
     },
@@ -1077,6 +1301,38 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La conclusion bilan et juge, elle n’analyse plus : toute nouvelle étude d’indices appartient au développement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier introduction et conclusion",
+          "stepTheme": "Retenir : relier introduction et conclusion",
+          "stepBadge": "Retenir : relier introduction et conclusion",
+          "paragraphText": "Introduction et conclusion tiennent chacune en un paragraphe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_relier",
+            "type": "match",
+            "prompt": "L'introduction et la conclusion du commentaire composé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Perspective générale",
+                "right": "Situe le texte dans un cadre large"
+              },
+              {
+                "left": "Annonce du plan",
+                "right": "Dernier moment de l'introduction"
+              },
+              {
+                "left": "Bilan",
+                "right": "Première composante de la conclusion"
+              },
+              {
+                "left": "Ouverture",
+                "right": "Rapprochement avec une autre œuvre"
+              }
+            ],
+            "explanation": "L'introduction donne une perspective générale, présente le texte puis annonce le plan. La conclusion fait le bilan, donne un jugement personnel puis ouvre, par exemple sur Sous le voile de la mariée de Goli Bi Irié. Elle n'ajoute pas de nouvelle analyse."
+          }
         }
       ],
       "exercises": [
@@ -1157,6 +1413,30 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La conclusion bilan et juge, elle n’analyse plus : toute nouvelle étude d’indices appartient au développement."
+        },
+        {
+          "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_relier",
+          "type": "match",
+          "prompt": "L'introduction et la conclusion du commentaire composé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Perspective générale",
+              "right": "Situe le texte dans un cadre large"
+            },
+            {
+              "left": "Annonce du plan",
+              "right": "Dernier moment de l'introduction"
+            },
+            {
+              "left": "Bilan",
+              "right": "Première composante de la conclusion"
+            },
+            {
+              "left": "Ouverture",
+              "right": "Rapprochement avec une autre œuvre"
+            }
+          ],
+          "explanation": "L'introduction donne une perspective générale, présente le texte puis annonce le plan. La conclusion fait le bilan, donne un jugement personnel puis ouvre, par exemple sur Sous le voile de la mariée de Goli Bi Irié. Elle n'ajoute pas de nouvelle analyse."
         }
       ]
     }

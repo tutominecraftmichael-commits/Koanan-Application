@@ -165,6 +165,38 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'équation générale montre un ion OH⁻ pour un ester : R–COOR' + OH⁻ → R–COO⁻ + R'–OH."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de la saponification",
+          "stepTheme": "Retenir : relier les idées de la saponification",
+          "stepBadge": "Retenir : relier les idées de la saponification",
+          "paragraphText": "La saponification est la réaction qui fabrique les savons.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l05_savon_p01_relier",
+            "type": "match",
+            "prompt": "Saponification d'un ester : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Saponification",
+                "right": "Ester + OH⁻ → carboxylate + alcool"
+              },
+              {
+                "left": "Caractères de la saponification",
+                "right": "Lente et totale"
+              },
+              {
+                "left": "Hydrolyse d'un ester",
+                "right": "Lente, limitée, redonne l'acide"
+              },
+              {
+                "left": "Base forte utilisée au laboratoire",
+                "right": "La soude"
+              }
+            ],
+            "explanation": "La saponification R–COOR' + OH⁻ → R–COO⁻ + R'–OH est lente mais totale ; l'ion carboxylate associé à Na⁺ est un savon. L'hydrolyse par l'eau, elle, est limitée et redonne l'acide. Au laboratoire, on utilise la soude."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'équation générale montre un ion OH⁻ pour un ester : R–COOR' + OH⁻ → R–COO⁻ + R'–OH."
+        },
+        {
+          "id": "terminale_c_chimie_l05_savon_p01_relier",
+          "type": "match",
+          "prompt": "Saponification d'un ester : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Saponification",
+              "right": "Ester + OH⁻ → carboxylate + alcool"
+            },
+            {
+              "left": "Caractères de la saponification",
+              "right": "Lente et totale"
+            },
+            {
+              "left": "Hydrolyse d'un ester",
+              "right": "Lente, limitée, redonne l'acide"
+            },
+            {
+              "left": "Base forte utilisée au laboratoire",
+              "right": "La soude"
+            }
+          ],
+          "explanation": "La saponification R–COOR' + OH⁻ → R–COO⁻ + R'–OH est lente mais totale ; l'ion carboxylate associé à Na⁺ est un savon. L'hydrolyse par l'eau, elle, est limitée et redonne l'acide. Au laboratoire, on utilise la soude."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le glycérol est le propane-1,2,3-triol, de formule HO–CH₂–CH(OH)–CH₂–OH : il porte trois groupes –OH, c'est un trialcool."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les mots des corps gras",
+          "stepTheme": "Retenir : relier les mots des corps gras",
+          "stepBadge": "Retenir : relier les mots des corps gras",
+          "paragraphText": "Les corps gras sont des triesters du glycérol.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l05_savon_p02_relier",
+            "type": "match",
+            "prompt": "Les triglycérides : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Triglycéride",
+                "right": "Triester du glycérol et de 3 acides gras"
+              },
+              {
+                "left": "Acide gras",
+                "right": "Acide carboxylique à longue chaîne"
+              },
+              {
+                "left": "Glycérol",
+                "right": "Propane-1,2,3-triol"
+              },
+              {
+                "left": "Palmitine",
+                "right": "Triglycéride de l'acide palmitique"
+              }
+            ],
+            "explanation": "Un triglycéride est un triester formé par le glycérol (propane-1,2,3-triol, trois –OH) et trois acides gras, acides carboxyliques à longue chaîne. Son nom vient de l'acide gras : la palmitine dérive de l'acide palmitique."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le glycérol est le propane-1,2,3-triol, de formule HO–CH₂–CH(OH)–CH₂–OH : il porte trois groupes –OH, c'est un trialcool."
+        },
+        {
+          "id": "terminale_c_chimie_l05_savon_p02_relier",
+          "type": "match",
+          "prompt": "Les triglycérides : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Triglycéride",
+              "right": "Triester du glycérol et de 3 acides gras"
+            },
+            {
+              "left": "Acide gras",
+              "right": "Acide carboxylique à longue chaîne"
+            },
+            {
+              "left": "Glycérol",
+              "right": "Propane-1,2,3-triol"
+            },
+            {
+              "left": "Palmitine",
+              "right": "Triglycéride de l'acide palmitique"
+            }
+          ],
+          "explanation": "Un triglycéride est un triester formé par le glycérol (propane-1,2,3-triol, trois –OH) et trois acides gras, acides carboxyliques à longue chaîne. Son nom vient de l'acide gras : la palmitine dérive de l'acide palmitique."
         }
       ]
     },
@@ -636,6 +748,38 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le stéarate de sodium est le carboxylate de sodium d'un acide gras (l'acide stéarique) : son nom d'usage est un savon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'équation de fabrication",
+          "stepTheme": "Retenir : relier l'équation de fabrication",
+          "stepBadge": "Retenir : relier l'équation de fabrication",
+          "paragraphText": "L'équation de saponification d'un triglycéride a des coefficients à connaître.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l05_savon_p03_relier",
+            "type": "match",
+            "prompt": "Saponification d'un triglycéride par la soude : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ions OH⁻ pour 1 triglycéride",
+                "right": "3"
+              },
+              {
+                "left": "Savon",
+                "right": "Carboxylate de sodium d'un acide gras"
+              },
+              {
+                "left": "Glycérol",
+                "right": "Un produit de la réaction"
+              },
+              {
+                "left": "Relation des quantités",
+                "right": "n(savon) = 3 n(huile)"
+              }
+            ],
+            "explanation": "Un triglycéride a trois fonctions ester : il réagit avec 3 OH⁻ et donne 1 glycérol (produit) et 3 carboxylates de sodium, qui sont le savon. D'où n(savon) = 3 n(huile) et n(glycérol) = n(huile)."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +860,30 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le stéarate de sodium est le carboxylate de sodium d'un acide gras (l'acide stéarique) : son nom d'usage est un savon."
+        },
+        {
+          "id": "terminale_c_chimie_l05_savon_p03_relier",
+          "type": "match",
+          "prompt": "Saponification d'un triglycéride par la soude : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ions OH⁻ pour 1 triglycéride",
+              "right": "3"
+            },
+            {
+              "left": "Savon",
+              "right": "Carboxylate de sodium d'un acide gras"
+            },
+            {
+              "left": "Glycérol",
+              "right": "Un produit de la réaction"
+            },
+            {
+              "left": "Relation des quantités",
+              "right": "n(savon) = 3 n(huile)"
+            }
+          ],
+          "explanation": "Un triglycéride a trois fonctions ester : il réagit avec 3 OH⁻ et donne 1 glycérol (produit) et 3 carboxylates de sodium, qui sont le savon. D'où n(savon) = 3 n(huile) et n(glycérol) = n(huile)."
         }
       ]
     },
@@ -863,6 +1031,38 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La saponification industrielle sert à fabriquer des savons, des résines glycérophtaliques, des produits cosmétiques et des explosifs."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de la préparation",
+          "stepTheme": "Retenir : relier les étapes de la préparation",
+          "stepBadge": "Retenir : relier les étapes de la préparation",
+          "paragraphText": "La préparation d'un savon au laboratoire suit plusieurs étapes.\nAvant de continuer, vérifie que tu sais à quoi sert chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_chimie_l05_savon_p04_relier",
+            "type": "match",
+            "prompt": "Préparation d'un savon au laboratoire : relie chaque étape à son rôle.",
+            "pairs": [
+              {
+                "left": "Chauffage à reflux",
+                "right": "Accélérer sans perdre de matière"
+              },
+              {
+                "left": "Soude dissoute dans l'alcool",
+                "right": "Mettre l'huile au contact de la base"
+              },
+              {
+                "left": "Relargage dans l'eau salée",
+                "right": "Faire précipiter le savon"
+              },
+              {
+                "left": "Filtration et rinçage",
+                "right": "Récupérer le savon solide"
+              }
+            ],
+            "explanation": "La saponification est lente : on chauffe à reflux pour l'accélérer sans perte de vapeurs. L'alcool favorise le contact entre l'huile et la soude. Dans l'eau salée concentrée, le savon, peu soluble, précipite : c'est le relargage. On filtre puis on rince."
+          }
         }
       ],
       "exercises": [
@@ -943,6 +1143,30 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La saponification industrielle sert à fabriquer des savons, des résines glycérophtaliques, des produits cosmétiques et des explosifs."
+        },
+        {
+          "id": "terminale_c_chimie_l05_savon_p04_relier",
+          "type": "match",
+          "prompt": "Préparation d'un savon au laboratoire : relie chaque étape à son rôle.",
+          "pairs": [
+            {
+              "left": "Chauffage à reflux",
+              "right": "Accélérer sans perdre de matière"
+            },
+            {
+              "left": "Soude dissoute dans l'alcool",
+              "right": "Mettre l'huile au contact de la base"
+            },
+            {
+              "left": "Relargage dans l'eau salée",
+              "right": "Faire précipiter le savon"
+            },
+            {
+              "left": "Filtration et rinçage",
+              "right": "Récupérer le savon solide"
+            }
+          ],
+          "explanation": "La saponification est lente : on chauffe à reflux pour l'accélérer sans perte de vapeurs. L'alcool favorise le contact entre l'huile et la soude. Dans l'eau salée concentrée, le savon, peu soluble, précipite : c'est le relargage. On filtre puis on rince."
         }
       ]
     }

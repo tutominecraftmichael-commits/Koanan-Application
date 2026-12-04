@@ -162,6 +162,38 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "La remarque de la leçon autorise l’étude sur la partie positive, complétée par la symétrie axiale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier parité et symétrie",
+          "stepTheme": "Retenir : relier parité et symétrie",
+          "stepBadge": "Retenir : relier parité et symétrie",
+          "paragraphText": "La parité se vérifie en deux temps : un ensemble symétrique d'abord, le calcul de $f(-x)$ ensuite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_relier",
+            "type": "match",
+            "prompt": "Fonctions paires dans un repère orthogonal $(O, I, J)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Définition d'une fonction paire",
+                "right": "$-x \\in D_f$ et $f(-x) = f(x)$"
+              },
+              {
+                "left": "Courbe d'une fonction paire",
+                "right": "Symétrique par rapport à $(OJ)$"
+              },
+              {
+                "left": "$f(x) = \\frac{x^2}{x - 1}$",
+                "right": "$D_f$ non symétrique : ni paire ni impaire"
+              },
+              {
+                "left": "Étude d'une fonction paire",
+                "right": "Sur $D_f \\cap [0 ; +\\infty[$ seulement"
+              }
+            ],
+            "explanation": "Une fonction paire vérifie $f(-x) = f(x)$ sur un ensemble symétrique ; sa courbe est symétrique par rapport à l'axe des ordonnées, donc on l'étudie sur les positifs. Pour $\\frac{x^2}{x - 1}$, $-1 \\in D_f$ mais $1 \\notin D_f$ : inutile de calculer."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "La remarque de la leçon autorise l’étude sur la partie positive, complétée par la symétrie axiale."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_relier",
+          "type": "match",
+          "prompt": "Fonctions paires dans un repère orthogonal $(O, I, J)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Définition d'une fonction paire",
+              "right": "$-x \\in D_f$ et $f(-x) = f(x)$"
+            },
+            {
+              "left": "Courbe d'une fonction paire",
+              "right": "Symétrique par rapport à $(OJ)$"
+            },
+            {
+              "left": "$f(x) = \\frac{x^2}{x - 1}$",
+              "right": "$D_f$ non symétrique : ni paire ni impaire"
+            },
+            {
+              "left": "Étude d'une fonction paire",
+              "right": "Sur $D_f \\cap [0 ; +\\infty[$ seulement"
+            }
+          ],
+          "explanation": "Une fonction paire vérifie $f(-x) = f(x)$ sur un ensemble symétrique ; sa courbe est symétrique par rapport à l'axe des ordonnées, donc on l'étudie sur les positifs. Pour $\\frac{x^2}{x - 1}$, $-1 \\in D_f$ mais $1 \\notin D_f$ : inutile de calculer."
         }
       ]
     },
@@ -394,6 +450,38 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "On compare $f(-x) = x^2 - 4x - 8$ à $f(x)$ et à $-f(x)$ : aucune des deux égalités n’est vraie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier imparité et centre de symétrie",
+          "stepTheme": "Retenir : relier imparité et centre de symétrie",
+          "stepBadge": "Retenir : relier imparité et centre de symétrie",
+          "paragraphText": "Impaire : le signe moins devant $f(x)$ fait toute la différence avec la parité.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_relier",
+            "type": "match",
+            "prompt": "Fonctions impaires dans un repère $(O, I, J)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Définition d'une fonction impaire",
+                "right": "$-x \\in D_f$ et $f(-x) = -f(x)$"
+              },
+              {
+                "left": "Courbe d'une fonction impaire",
+                "right": "Symétrique par rapport à $O$"
+              },
+              {
+                "left": "$f(x) = \\frac{x^3}{x^2 - 1}$",
+                "right": "Impaire sur $\\mathbb{R}$ privé de $-1$ et $1$"
+              },
+              {
+                "left": "$f(x) = x^2 + 4x - 8$",
+                "right": "Ni paire ni impaire"
+              }
+            ],
+            "explanation": "$\\frac{(-x)^3}{(-x)^2 - 1} = \\frac{-x^3}{x^2 - 1} = -f(x)$ sur un ensemble symétrique : impaire. Pour $x^2 + 4x - 8$, $f(-x) = x^2 - 4x - 8$, qui n'est ni $f(x)$ ni $-f(x)$."
+          }
         }
       ],
       "exercises": [
@@ -474,6 +562,30 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "On compare $f(-x) = x^2 - 4x - 8$ à $f(x)$ et à $-f(x)$ : aucune des deux égalités n’est vraie."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_relier",
+          "type": "match",
+          "prompt": "Fonctions impaires dans un repère $(O, I, J)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Définition d'une fonction impaire",
+              "right": "$-x \\in D_f$ et $f(-x) = -f(x)$"
+            },
+            {
+              "left": "Courbe d'une fonction impaire",
+              "right": "Symétrique par rapport à $O$"
+            },
+            {
+              "left": "$f(x) = \\frac{x^3}{x^2 - 1}$",
+              "right": "Impaire sur $\\mathbb{R}$ privé de $-1$ et $1$"
+            },
+            {
+              "left": "$f(x) = x^2 + 4x - 8$",
+              "right": "Ni paire ni impaire"
+            }
+          ],
+          "explanation": "$\\frac{(-x)^3}{(-x)^2 - 1} = \\frac{-x^3}{x^2 - 1} = -f(x)$ sur un ensemble symétrique : impaire. Pour $x^2 + 4x - 8$, $f(-x) = x^2 - 4x - 8$, qui n'est ni $f(x)$ ni $-f(x)$."
         }
       ]
     },
@@ -632,6 +744,38 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 3,
             "explanation": "La somme vaut $6 = 2 \\times 3$ : c’est la condition d’un centre de symétrie d’ordonnée $3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier axes et centres de symétrie",
+          "stepTheme": "Retenir : relier axes et centres de symétrie",
+          "stepBadge": "Retenir : relier axes et centres de symétrie",
+          "paragraphText": "Un axe demande des images égales ; un centre demande une somme d'images constante.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_relier",
+            "type": "match",
+            "prompt": "Symétries de la courbe d'une fonction $f$ (axe d'équation $x = a$, centre $A(a ; b)$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Droite $x = a$ axe de symétrie",
+                "right": "$f(2a - x) = f(x)$"
+              },
+              {
+                "left": "Point $A(a ; b)$ centre de symétrie",
+                "right": "$f(2a - x) + f(x) = 2b$"
+              },
+              {
+                "left": "$f(x) = -2(x - 3)^2 + 5$",
+                "right": "Axe d'équation $x = 3$"
+              },
+              {
+                "left": "$g(x) = (x - 2)^3 + 3$",
+                "right": "Centre de symétrie $(2 ; 3)$"
+              }
+            ],
+            "explanation": "Pour $-2(x - 3)^2 + 5$, on vérifie $f(6 - x) = f(x)$. Pour $(x - 2)^3 + 3$, $g(4 - x) + g(x) = (2 - x)^3 + (x - 2)^3 + 6 = 6 = 2 \\times 3$."
+          }
         }
       ],
       "exercises": [
@@ -712,6 +856,30 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 3,
           "explanation": "La somme vaut $6 = 2 \\times 3$ : c’est la condition d’un centre de symétrie d’ordonnée $3$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_relier",
+          "type": "match",
+          "prompt": "Symétries de la courbe d'une fonction $f$ (axe d'équation $x = a$, centre $A(a ; b)$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Droite $x = a$ axe de symétrie",
+              "right": "$f(2a - x) = f(x)$"
+            },
+            {
+              "left": "Point $A(a ; b)$ centre de symétrie",
+              "right": "$f(2a - x) + f(x) = 2b$"
+            },
+            {
+              "left": "$f(x) = -2(x - 3)^2 + 5$",
+              "right": "Axe d'équation $x = 3$"
+            },
+            {
+              "left": "$g(x) = (x - 2)^3 + 3$",
+              "right": "Centre de symétrie $(2 ; 3)$"
+            }
+          ],
+          "explanation": "Pour $-2(x - 3)^2 + 5$, on vérifie $f(6 - x) = f(x)$. Pour $(x - 2)^3 + 3$, $g(4 - x) + g(x) = (2 - x)^3 + (x - 2)^3 + 6 = 6 = 2 \\times 3$."
         }
       ]
     },
@@ -865,6 +1033,38 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 0,
             "explanation": "Ajouter $\\frac{2\\pi}{3}$ à $x$ ajoute $2\\pi$ à l’argument du cosinus : $f$ est périodique de période $\\frac{2\\pi}{3}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fonctions et périodes",
+          "stepTheme": "Retenir : relier fonctions et périodes",
+          "stepBadge": "Retenir : relier fonctions et périodes",
+          "paragraphText": "Une fonction périodique se répète : il suffit de l'étudier sur une seule période.\nAvant de continuer, vérifie que tu sais relier chaque fonction à sa période, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_relier",
+            "type": "match",
+            "prompt": "Fonctions périodiques définies sur $\\mathbb{R}$ (ou sur leur ensemble de définition) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Période de $\\cos$ et de $\\sin$",
+                "right": "$2\\pi$"
+              },
+              {
+                "left": "Période de $\\tan$",
+                "right": "$\\pi$"
+              },
+              {
+                "left": "Période de $\\cos(3x - \\frac{\\pi}{5})$",
+                "right": "$\\frac{2\\pi}{3}$"
+              },
+              {
+                "left": "Étude d'une fonction $T$-périodique",
+                "right": "Sur un intervalle de longueur $T$"
+              }
+            ],
+            "explanation": "$\\cos(3(x + \\frac{2\\pi}{3}) - \\frac{\\pi}{5}) = \\cos(3x - \\frac{\\pi}{5} + 2\\pi)$ : la période est $\\frac{2\\pi}{3}$. On étudie sur $[a ; a + T[$ puis on complète par translations de $\\pm T\\overrightarrow{OI}$."
+          }
         }
       ],
       "exercises": [
@@ -945,6 +1145,30 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ajouter $\\frac{2\\pi}{3}$ à $x$ ajoute $2\\pi$ à l’argument du cosinus : $f$ est périodique de période $\\frac{2\\pi}{3}$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_relier",
+          "type": "match",
+          "prompt": "Fonctions périodiques définies sur $\\mathbb{R}$ (ou sur leur ensemble de définition) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Période de $\\cos$ et de $\\sin$",
+              "right": "$2\\pi$"
+            },
+            {
+              "left": "Période de $\\tan$",
+              "right": "$\\pi$"
+            },
+            {
+              "left": "Période de $\\cos(3x - \\frac{\\pi}{5})$",
+              "right": "$\\frac{2\\pi}{3}$"
+            },
+            {
+              "left": "Étude d'une fonction $T$-périodique",
+              "right": "Sur un intervalle de longueur $T$"
+            }
+          ],
+          "explanation": "$\\cos(3(x + \\frac{2\\pi}{3}) - \\frac{\\pi}{5}) = \\cos(3x - \\frac{\\pi}{5} + 2\\pi)$ : la période est $\\frac{2\\pi}{3}$. On étudie sur $[a ; a + T[$ puis on complète par translations de $\\pm T\\overrightarrow{OI}$."
         }
       ]
     },
@@ -1098,6 +1322,38 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "Une asymptote oblique a une pente $a$ non nulle ; $y = 2$ est une droite horizontale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fonctions rationnelles et asymptotes obliques",
+          "stepTheme": "Retenir : relier fonctions rationnelles et asymptotes obliques",
+          "stepBadge": "Retenir : relier fonctions rationnelles et asymptotes obliques",
+          "paragraphText": "La division euclidienne fait apparaître la droite asymptote et l'écart qui tend vers $0$.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_relier",
+            "type": "match",
+            "prompt": "Asymptotes obliques $y = ax + b$ ($a \\neq 0$) de courbes de fonctions rationnelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\frac{2x^2 + 3x - 1}{x - 1}$",
+                "right": "Asymptote $y = 2x + 5$"
+              },
+              {
+                "left": "$\\frac{x^2 - 3x + 3}{x - 2}$",
+                "right": "Asymptote $y = x - 1$"
+              },
+              {
+                "left": "Écart $\\frac{1}{x - 2}$ positif pour $x > 2$",
+                "right": "Courbe au-dessus de la droite"
+              },
+              {
+                "left": "Écart vers $0$ avec $a = 0$",
+                "right": "Asymptote horizontale"
+              }
+            ],
+            "explanation": "$\\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$ et $\\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$ : les restes tendent vers $0$. Le signe de l'écart donne la position ; une droite de pente nulle est horizontale, pas oblique."
+          }
         }
       ],
       "exercises": [
@@ -1178,6 +1434,30 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une asymptote oblique a une pente $a$ non nulle ; $y = 2$ est une droite horizontale."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_relier",
+          "type": "match",
+          "prompt": "Asymptotes obliques $y = ax + b$ ($a \\neq 0$) de courbes de fonctions rationnelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\frac{2x^2 + 3x - 1}{x - 1}$",
+              "right": "Asymptote $y = 2x + 5$"
+            },
+            {
+              "left": "$\\frac{x^2 - 3x + 3}{x - 2}$",
+              "right": "Asymptote $y = x - 1$"
+            },
+            {
+              "left": "Écart $\\frac{1}{x - 2}$ positif pour $x > 2$",
+              "right": "Courbe au-dessus de la droite"
+            },
+            {
+              "left": "Écart vers $0$ avec $a = 0$",
+              "right": "Asymptote horizontale"
+            }
+          ],
+          "explanation": "$\\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$ et $\\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$ : les restes tendent vers $0$. Le signe de l'écart donne la position ; une droite de pente nulle est horizontale, pas oblique."
         }
       ]
     },
@@ -1335,6 +1615,38 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "La dérivée s’annule en $30$ et change de signe de moins à plus : le coût minimal est atteint pour $30$ ampoules."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier études de fonctions et résultats",
+          "stepTheme": "Retenir : relier études de fonctions et résultats",
+          "stepBadge": "Retenir : relier études de fonctions et résultats",
+          "paragraphText": "Une étude complète suit toujours le même plan, et l'optimisation se lit sur le tableau de variation.\nAvant de continuer, vérifie que tu sais relier chaque élément à son résultat, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_relier",
+            "type": "match",
+            "prompt": "Études de $f(x) = x^3 - 3x - 1$, de $\\frac{2x - 1}{x + 1}$ et du coût $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$ : relie chaque élément à son résultat.",
+            "pairs": [
+              {
+                "left": "Extremums de $x^3 - 3x - 1$",
+                "right": "Maximum $1$ en $-1$, minimum $-3$ en $1$"
+              },
+              {
+                "left": "Tangente en $0$ à $x^3 - 3x - 1$",
+                "right": "$y = -3x - 1$"
+              },
+              {
+                "left": "Dérivée de $\\frac{2x - 1}{x + 1}$",
+                "right": "$\\frac{3}{(x + 1)^2}$"
+              },
+              {
+                "left": "Coût minimal $U$",
+                "right": "$50$, atteint en $x = 30$"
+              }
+            ],
+            "explanation": "$f'(x) = 3(x^2 - 1)$ : $f(-1) = 1$ et $f(1) = -3$ ; $f(0) = -1$, $f'(0) = -3$. Pour le quotient : $2(x + 1) - (2x - 1) = 3$. $U'(x) = \\frac{(x - 30)(x + 30)}{x^2}$ et $U(30) = 30 - 10 + 30 = 50$."
+          }
         }
       ],
       "exercises": [
@@ -1415,6 +1727,30 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "La dérivée s’annule en $30$ et change de signe de moins à plus : le coût minimal est atteint pour $30$ ampoules."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_relier",
+          "type": "match",
+          "prompt": "Études de $f(x) = x^3 - 3x - 1$, de $\\frac{2x - 1}{x + 1}$ et du coût $U(x) = x - 10 + \\frac{900}{x}$ sur $[10 ; 100]$ : relie chaque élément à son résultat.",
+          "pairs": [
+            {
+              "left": "Extremums de $x^3 - 3x - 1$",
+              "right": "Maximum $1$ en $-1$, minimum $-3$ en $1$"
+            },
+            {
+              "left": "Tangente en $0$ à $x^3 - 3x - 1$",
+              "right": "$y = -3x - 1$"
+            },
+            {
+              "left": "Dérivée de $\\frac{2x - 1}{x + 1}$",
+              "right": "$\\frac{3}{(x + 1)^2}$"
+            },
+            {
+              "left": "Coût minimal $U$",
+              "right": "$50$, atteint en $x = 30$"
+            }
+          ],
+          "explanation": "$f'(x) = 3(x^2 - 1)$ : $f(-1) = 1$ et $f(1) = -3$ ; $f(0) = -1$, $f'(0) = -3$. Pour le quotient : $2(x + 1) - (2x - 1) = 3$. $U'(x) = \\frac{(x - 30)(x + 30)}{x^2}$ et $U(30) = 30 - 10 + 30 = 50$."
         }
       ]
     }

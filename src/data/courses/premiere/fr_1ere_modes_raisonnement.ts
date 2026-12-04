@@ -140,6 +140,38 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le raisonnement argumentatif",
+          "stepTheme": "Retenir : relier le raisonnement argumentatif",
+          "stepBadge": "Retenir : relier le raisonnement argumentatif",
+          "paragraphText": "Le mode de raisonnement révèle la stratégie du locuteur.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_relier",
+            "type": "match",
+            "prompt": "Le raisonnement dans l'argumentation : relie chaque notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Raisonnement",
+                "right": "Manière d'organiser un discours argumentatif"
+              },
+              {
+                "left": "Thèse",
+                "right": "Idée défendue par l'auteur"
+              },
+              {
+                "left": "Cas particulier cité",
+                "right": "Sert à appuyer la thèse"
+              },
+              {
+                "left": "Repérer le mode de raisonnement",
+                "right": "Comprendre la stratégie du locuteur"
+              }
+            ],
+            "explanation": "Raisonner, c'est organiser son discours pour argumenter. Pour analyser un texte, on identifie la thèse (l'idée défendue), on retrace la logique de la démonstration et on situe la position de l'auteur. Les cas cités servent la thèse : ils ne sont pas la thèse."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_relier",
+          "type": "match",
+          "prompt": "Le raisonnement dans l'argumentation : relie chaque notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Raisonnement",
+              "right": "Manière d'organiser un discours argumentatif"
+            },
+            {
+              "left": "Thèse",
+              "right": "Idée défendue par l'auteur"
+            },
+            {
+              "left": "Cas particulier cité",
+              "right": "Sert à appuyer la thèse"
+            },
+            {
+              "left": "Repérer le mode de raisonnement",
+              "right": "Comprendre la stratégie du locuteur"
+            }
+          ],
+          "explanation": "Raisonner, c'est organiser son discours pour argumenter. Pour analyser un texte, on identifie la thèse (l'idée défendue), on retrace la logique de la démonstration et on situe la position de l'auteur. Les cas cités servent la thèse : ils ne sont pas la thèse."
         }
       ]
     },
@@ -333,6 +389,38 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Des observations particulières dans les rues, l’auteur monte à une conclusion générale sur l’homme moderne : induction."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'induction",
+          "stepTheme": "Retenir : relier l'induction",
+          "stepBadge": "Retenir : relier l'induction",
+          "paragraphText": "L'induction monte du particulier vers le général.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_relier",
+            "type": "match",
+            "prompt": "Le raisonnement par induction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point de départ de l'induction",
+                "right": "Un ou plusieurs cas particuliers"
+              },
+              {
+                "left": "Point d'arrivée de l'induction",
+                "right": "Une conclusion générale"
+              },
+              {
+                "left": "Le mot « tous »",
+                "right": "Signale souvent la généralisation"
+              },
+              {
+                "left": "L'homme pressé d'Ionesco",
+                "right": "Exemple d'induction"
+              }
+            ],
+            "explanation": "L'induction part de cas particuliers observés pour aboutir à une conclusion générale ; plus les cas convergent, plus elle convainc. Ionesco observe des gens pressés dans la rue et en tire une conclusion sur l'homme moderne. Si l'on part du général, c'est une déduction."
+          }
         }
       ],
       "exercises": [
@@ -400,6 +488,30 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Des observations particulières dans les rues, l’auteur monte à une conclusion générale sur l’homme moderne : induction."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_relier",
+          "type": "match",
+          "prompt": "Le raisonnement par induction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point de départ de l'induction",
+              "right": "Un ou plusieurs cas particuliers"
+            },
+            {
+              "left": "Point d'arrivée de l'induction",
+              "right": "Une conclusion générale"
+            },
+            {
+              "left": "Le mot « tous »",
+              "right": "Signale souvent la généralisation"
+            },
+            {
+              "left": "L'homme pressé d'Ionesco",
+              "right": "Exemple d'induction"
+            }
+          ],
+          "explanation": "L'induction part de cas particuliers observés pour aboutir à une conclusion générale ; plus les cas convergent, plus elle convainc. Ionesco observe des gens pressés dans la rue et en tire une conclusion sur l'homme moderne. Si l'on part du général, c'est une déduction."
         }
       ]
     },
@@ -526,6 +638,38 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la déduction tirée de la remarque générale : pas de comique hors de l’humain."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la déduction",
+          "stepTheme": "Retenir : relier la déduction",
+          "stepBadge": "Retenir : relier la déduction",
+          "paragraphText": "La déduction descend du général vers le particulier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_relier",
+            "type": "match",
+            "prompt": "Le raisonnement par déduction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point de départ de la déduction",
+                "right": "Une remarque générale"
+              },
+              {
+                "left": "« Or »",
+                "right": "Rattache le cas particulier à la règle"
+              },
+              {
+                "left": "« Donc »",
+                "right": "Introduit la conclusion particulière"
+              },
+              {
+                "left": "Bergson et le comique",
+                "right": "Un paysage ne peut pas être risible"
+              }
+            ],
+            "explanation": "La déduction énonce une règle générale, rattache un cas avec « or », puis conclut avec « donc ». Bergson pose qu'il n'y a de comique que dans ce qui est humain ; il en déduit qu'un paysage n'est jamais risible en lui-même. On ne conclut jamais au-delà de ce que contient la règle."
+          }
         }
       ],
       "exercises": [
@@ -593,6 +737,30 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la déduction tirée de la remarque générale : pas de comique hors de l’humain."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_relier",
+          "type": "match",
+          "prompt": "Le raisonnement par déduction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point de départ de la déduction",
+              "right": "Une remarque générale"
+            },
+            {
+              "left": "« Or »",
+              "right": "Rattache le cas particulier à la règle"
+            },
+            {
+              "left": "« Donc »",
+              "right": "Introduit la conclusion particulière"
+            },
+            {
+              "left": "Bergson et le comique",
+              "right": "Un paysage ne peut pas être risible"
+            }
+          ],
+          "explanation": "La déduction énonce une règle générale, rattache un cas avec « or », puis conclut avec « donc ». Bergson pose qu'il n'y a de comique que dans ce qui est humain ; il en déduit qu'un paysage n'est jamais risible en lui-même. On ne conclut jamais au-delà de ce que contient la règle."
         }
       ]
     },
@@ -719,6 +887,38 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’auteur compare les hommes au monde animal : c’est le fonctionnement de l’analogie."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'analogie",
+          "stepTheme": "Retenir : relier l'analogie",
+          "stepBadge": "Retenir : relier l'analogie",
+          "paragraphText": "L'analogie ne vaut que si les deux réalités se ressemblent vraiment.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_relier",
+            "type": "match",
+            "prompt": "Le raisonnement par analogie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Analogie",
+                "right": "Comparer deux réalités pour conclure"
+              },
+              {
+                "left": "« comme »",
+                "right": "Introduit souvent la réalité comparée"
+              },
+              {
+                "left": "Comparaison sans vraie ressemblance",
+                "right": "Ne démontre rien"
+              },
+              {
+                "left": "Hiérarchies du monde animal",
+                "right": "Comparées aux sociétés humaines"
+              }
+            ],
+            "explanation": "L'analogie compare deux réalités et tire une conclusion de leur ressemblance. On repère la réalité dont on parle et celle à laquelle on la compare, souvent après « comme ». Le texte cité justifie l'obéissance chez les hommes par les hiérarchies animales : l'analogie ne vaut que si la ressemblance est pertinente."
+          }
         }
       ],
       "exercises": [
@@ -786,6 +986,30 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’auteur compare les hommes au monde animal : c’est le fonctionnement de l’analogie."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_relier",
+          "type": "match",
+          "prompt": "Le raisonnement par analogie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Analogie",
+              "right": "Comparer deux réalités pour conclure"
+            },
+            {
+              "left": "« comme »",
+              "right": "Introduit souvent la réalité comparée"
+            },
+            {
+              "left": "Comparaison sans vraie ressemblance",
+              "right": "Ne démontre rien"
+            },
+            {
+              "left": "Hiérarchies du monde animal",
+              "right": "Comparées aux sociétés humaines"
+            }
+          ],
+          "explanation": "L'analogie compare deux réalités et tire une conclusion de leur ressemblance. On repère la réalité dont on parle et celle à laquelle on la compare, souvent après « comme ». Le texte cité justifie l'obéissance chez les hommes par les hiérarchies animales : l'analogie ne vaut que si la ressemblance est pertinente."
         }
       ]
     },
@@ -912,6 +1136,38 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "« Il n’y a pas de raison que nous n’ayons pas nous aussi » : la comparaison des deux situations porte la revendication, démarche analogique."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque extrait à son mode",
+          "stepTheme": "Retenir : relier chaque extrait à son mode",
+          "stepBadge": "Retenir : relier chaque extrait à son mode",
+          "paragraphText": "Le point de départ décide du mode, pas un seul mot.\nAvant de continuer, vérifie que tu sais relier chaque extrait à son mode de raisonnement, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_relier",
+            "type": "match",
+            "prompt": "Identifier le mode de raisonnement : relie chaque extrait ou règle à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Inès dort, Affiba ne fait rien… la catastrophe »",
+                "right": "Induction"
+              },
+              {
+                "left": "Ouvriers de Clermont augmentés, donc nous aussi",
+                "right": "Analogie"
+              },
+              {
+                "left": "Du général vers le particulier",
+                "right": "Déduction"
+              },
+              {
+                "left": "Le seul mot « donc »",
+                "right": "Ne suffit pas à identifier le mode"
+              }
+            ],
+            "explanation": "On identifie le mode par le point de départ : des cas particuliers (Inès, Affiba, Yacouba) menant à « la catastrophe » font une induction ; comparer sa situation à celle des ouvriers de Clermont, c'est une analogie ; partir d'une règle générale, c'est une déduction. « Donc » apparaît dans plusieurs modes."
+          }
         }
       ],
       "exercises": [
@@ -979,6 +1235,30 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Il n’y a pas de raison que nous n’ayons pas nous aussi » : la comparaison des deux situations porte la revendication, démarche analogique."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_relier",
+          "type": "match",
+          "prompt": "Identifier le mode de raisonnement : relie chaque extrait ou règle à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Inès dort, Affiba ne fait rien… la catastrophe »",
+              "right": "Induction"
+            },
+            {
+              "left": "Ouvriers de Clermont augmentés, donc nous aussi",
+              "right": "Analogie"
+            },
+            {
+              "left": "Du général vers le particulier",
+              "right": "Déduction"
+            },
+            {
+              "left": "Le seul mot « donc »",
+              "right": "Ne suffit pas à identifier le mode"
+            }
+          ],
+          "explanation": "On identifie le mode par le point de départ : des cas particuliers (Inès, Affiba, Yacouba) menant à « la catastrophe » font une induction ; comparer sa situation à celle des ouvriers de Clermont, c'est une analogie ; partir d'une règle générale, c'est une déduction. « Donc » apparaît dans plusieurs modes."
         }
       ]
     }

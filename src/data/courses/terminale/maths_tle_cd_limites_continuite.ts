@@ -166,6 +166,38 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Quand $x$ tend vers $-\\infty$, $x^2$ tend vers $+\\infty$ et $f$ tend vers $1$ en $+\\infty$ : par composition, la limite vaut $1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la limite d'une composée",
+          "stepTheme": "Retenir : relier la limite d'une composée",
+          "stepBadge": "Retenir : relier la limite d'une composée",
+          "paragraphText": "Pour une composée, on calcule d'abord la limite intérieure.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_relier",
+            "type": "match",
+            "prompt": "Limite d'une fonction composée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fonction intérieure",
+                "right": "Sa limite se calcule en premier"
+              },
+              {
+                "left": "Fonction extérieure",
+                "right": "Limite prise en la valeur trouvée"
+              },
+              {
+                "left": "$\\sqrt{4 + \\frac{2}{x^2 + 1}}$ en $+\\infty$",
+                "right": "$2$"
+              },
+              {
+                "left": "$\\frac{\\sin(2x)}{x}$ en $0$",
+                "right": "Écrire $2 \\times \\frac{\\sin(2x)}{2x}$"
+              }
+            ],
+            "explanation": "Si $f \\to b$ et $g \\to \\ell$ en $b$, alors $g \\circ f \\to \\ell$. $4 + \\frac{2}{x^2 + 1} \\to 4$, puis $\\sqrt{4} = 2$. Pour $\\frac{\\sin(2x)}{x}$, on fait apparaître $\\frac{\\sin X}{X}$ avec $X = 2x \\to 0$ : la limite est $2 \\times 1 = 2$."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +278,30 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Quand $x$ tend vers $-\\infty$, $x^2$ tend vers $+\\infty$ et $f$ tend vers $1$ en $+\\infty$ : par composition, la limite vaut $1$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_relier",
+          "type": "match",
+          "prompt": "Limite d'une fonction composée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fonction intérieure",
+              "right": "Sa limite se calcule en premier"
+            },
+            {
+              "left": "Fonction extérieure",
+              "right": "Limite prise en la valeur trouvée"
+            },
+            {
+              "left": "$\\sqrt{4 + \\frac{2}{x^2 + 1}}$ en $+\\infty$",
+              "right": "$2$"
+            },
+            {
+              "left": "$\\frac{\\sin(2x)}{x}$ en $0$",
+              "right": "Écrire $2 \\times \\frac{\\sin(2x)}{2x}$"
+            }
+          ],
+          "explanation": "Si $f \\to b$ et $g \\to \\ell$ en $b$, alors $g \\circ f \\to \\ell$. $4 + \\frac{2}{x^2 + 1} \\to 4$, puis $\\sqrt{4} = 2$. Pour $\\frac{\\sin(2x)}{x}$, on fait apparaître $\\frac{\\sin X}{X}$ avec $X = 2x \\to 0$ : la limite est $2 \\times 1 = 2$."
         }
       ]
     },
@@ -410,6 +466,38 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$\\frac{h(x)}{x} = \\frac{2}{\\sqrt{x}} - \\frac{1}{x\\sqrt{x}}$ tend vers $0$ : la courbe admet en $+\\infty$ une branche parabolique de direction $(OI)$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier monotonie et branches",
+          "stepTheme": "Retenir : relier monotonie et branches",
+          "stepBadge": "Retenir : relier monotonie et branches",
+          "paragraphText": "La monotonie garantit une limite ; f(x)/x donne la direction d'une branche.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_relier",
+            "type": "match",
+            "prompt": "Fonctions monotones et branches paraboliques : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "Croissante, majorée par $M$ sur $]a ; b[$",
+                "right": "Limite finie $\\ell \\leq M$ en $b$"
+              },
+              {
+                "left": "Décroissante, minorée par $m$ sur $]a ; b[$",
+                "right": "Limite finie $\\ell \\geq m$ en $b$"
+              },
+              {
+                "left": "$g(x) = 2x^2 - 2x$ en $+\\infty$",
+                "right": "Branche de direction $(OJ)$"
+              },
+              {
+                "left": "$h(x) = \\frac{2x - 1}{\\sqrt{x}}$ en $+\\infty$",
+                "right": "Branche de direction $(OI)$"
+              }
+            ],
+            "explanation": "Une fonction monotone et bornée du bon côté a une limite finie. Quand $f \\to \\infty$, on étudie $\\frac{f(x)}{x}$ : $\\frac{g(x)}{x} = 2x - 2 \\to +\\infty$, direction $(OJ)$ ; $\\frac{h(x)}{x} = \\frac{2x - 1}{x\\sqrt{x}} \\to 0$, direction $(OI)$."
+          }
         }
       ],
       "exercises": [
@@ -490,6 +578,30 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$\\frac{h(x)}{x} = \\frac{2}{\\sqrt{x}} - \\frac{1}{x\\sqrt{x}}$ tend vers $0$ : la courbe admet en $+\\infty$ une branche parabolique de direction $(OI)$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_relier",
+          "type": "match",
+          "prompt": "Fonctions monotones et branches paraboliques : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "Croissante, majorée par $M$ sur $]a ; b[$",
+              "right": "Limite finie $\\ell \\leq M$ en $b$"
+            },
+            {
+              "left": "Décroissante, minorée par $m$ sur $]a ; b[$",
+              "right": "Limite finie $\\ell \\geq m$ en $b$"
+            },
+            {
+              "left": "$g(x) = 2x^2 - 2x$ en $+\\infty$",
+              "right": "Branche de direction $(OJ)$"
+            },
+            {
+              "left": "$h(x) = \\frac{2x - 1}{\\sqrt{x}}$ en $+\\infty$",
+              "right": "Branche de direction $(OI)$"
+            }
+          ],
+          "explanation": "Une fonction monotone et bornée du bon côté a une limite finie. Quand $f \\to \\infty$, on étudie $\\frac{f(x)}{x}$ : $\\frac{g(x)}{x} = 2x - 2 \\to +\\infty$, direction $(OJ)$ ; $\\frac{h(x)}{x} = \\frac{2x - 1}{x\\sqrt{x}} \\to 0$, direction $(OI)$."
         }
       ]
     },
@@ -644,6 +756,38 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La fonction $x \\mapsto x^2-1$ est continue et positive sur $]-\\infty ; -1]$, donc $\\sqrt{x^2-1}$ y est continue."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le prolongement par continuité",
+          "stepTheme": "Retenir : relier le prolongement par continuité",
+          "stepBadge": "Retenir : relier le prolongement par continuité",
+          "paragraphText": "Une limite finie en un point interdit permet de prolonger la fonction.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_relier",
+            "type": "match",
+            "prompt": "Continuité et prolongement par continuité : relie chaque situation à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$a \\notin D_f$, limite finie $\\ell$ en $a$",
+                "right": "Prolongeable : on pose $g(a) = \\ell$"
+              },
+              {
+                "left": "$\\frac{x - 9}{\\sqrt{x - 5} - 2}$ en $9$",
+                "right": "Limite $4$"
+              },
+              {
+                "left": "Limites à gauche et à droite différentes",
+                "right": "Pas de prolongement"
+              },
+              {
+                "left": "Forme indéterminée avec une racine",
+                "right": "Multiplier par la quantité conjuguée"
+              }
+            ],
+            "explanation": "Si $f$ a une limite finie $\\ell$ en $a \\notin D_f$, on la prolonge en posant $g(a) = \\ell$. Avec la quantité conjuguée : $\\frac{(x - 9)(\\sqrt{x - 5} + 2)}{x - 9} = \\sqrt{x - 5} + 2 \\to 4$. Si les limites à gauche et à droite diffèrent, il n'y a pas de limite, donc pas de prolongement."
+          }
         }
       ],
       "exercises": [
@@ -724,6 +868,30 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La fonction $x \\mapsto x^2-1$ est continue et positive sur $]-\\infty ; -1]$, donc $\\sqrt{x^2-1}$ y est continue."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_relier",
+          "type": "match",
+          "prompt": "Continuité et prolongement par continuité : relie chaque situation à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$a \\notin D_f$, limite finie $\\ell$ en $a$",
+              "right": "Prolongeable : on pose $g(a) = \\ell$"
+            },
+            {
+              "left": "$\\frac{x - 9}{\\sqrt{x - 5} - 2}$ en $9$",
+              "right": "Limite $4$"
+            },
+            {
+              "left": "Limites à gauche et à droite différentes",
+              "right": "Pas de prolongement"
+            },
+            {
+              "left": "Forme indéterminée avec une racine",
+              "right": "Multiplier par la quantité conjuguée"
+            }
+          ],
+          "explanation": "Si $f$ a une limite finie $\\ell$ en $a \\notin D_f$, on la prolonge en posant $g(a) = \\ell$. Avec la quantité conjuguée : $\\frac{(x - 9)(\\sqrt{x - 5} + 2)}{x - 9} = \\sqrt{x - 5} + 2 \\to 4$. Si les limites à gauche et à droite diffèrent, il n'y a pas de limite, donc pas de prolongement."
         }
       ]
     },
@@ -878,6 +1046,38 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le cosinus est continu sur $]-\\pi ; \\pi]$, il prend toutes les valeurs entre $-1$ et $1$, et les deux bornes sont atteintes ($\\cos(\\pi) = -1$, $\\cos(0) = 1$) : l'image est $[-1 ; 1]$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'image d'un intervalle",
+          "stepTheme": "Retenir : relier l'image d'un intervalle",
+          "stepBadge": "Retenir : relier l'image d'un intervalle",
+          "paragraphText": "Les bornes de l'image se lisent sur le tableau de variation.\nAvant de continuer, vérifie que tu sais relier chaque cas à l'image, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_relier",
+            "type": "match",
+            "prompt": "Image d'un intervalle par une fonction continue $f$ : relie chaque cas à l'image correspondante.",
+            "pairs": [
+              {
+                "left": "$[a ; b]$, $f$ strictement croissante",
+                "right": "$[f(a) ; f(b)]$"
+              },
+              {
+                "left": "$[a ; b]$, $f$ strictement décroissante",
+                "right": "$[f(b) ; f(a)]$"
+              },
+              {
+                "left": "Borne ouverte du domaine",
+                "right": "Borne ouverte, égale à la limite"
+              },
+              {
+                "left": "$]-\\pi ; \\pi]$ par le cosinus",
+                "right": "$[-1 ; 1]$"
+              }
+            ],
+            "explanation": "Une fonction continue transforme un intervalle en intervalle. Croissante : $[f(a) ; f(b)]$ ; décroissante : les bornes s'échangent. Une borne ouverte donne une borne ouverte égale à la limite. Le cosinus prend toutes les valeurs de $-1$ (en $\\pi$) à $1$ (en $0$) : $[-1 ; 1]$."
+          }
         }
       ],
       "exercises": [
@@ -958,6 +1158,30 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cosinus est continu sur $]-\\pi ; \\pi]$, il prend toutes les valeurs entre $-1$ et $1$, et les deux bornes sont atteintes ($\\cos(\\pi) = -1$, $\\cos(0) = 1$) : l'image est $[-1 ; 1]$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_relier",
+          "type": "match",
+          "prompt": "Image d'un intervalle par une fonction continue $f$ : relie chaque cas à l'image correspondante.",
+          "pairs": [
+            {
+              "left": "$[a ; b]$, $f$ strictement croissante",
+              "right": "$[f(a) ; f(b)]$"
+            },
+            {
+              "left": "$[a ; b]$, $f$ strictement décroissante",
+              "right": "$[f(b) ; f(a)]$"
+            },
+            {
+              "left": "Borne ouverte du domaine",
+              "right": "Borne ouverte, égale à la limite"
+            },
+            {
+              "left": "$]-\\pi ; \\pi]$ par le cosinus",
+              "right": "$[-1 ; 1]$"
+            }
+          ],
+          "explanation": "Une fonction continue transforme un intervalle en intervalle. Croissante : $[f(a) ; f(b)]$ ; décroissante : les bornes s'échangent. Une borne ouverte donne une borne ouverte égale à la limite. Le cosinus prend toutes les valeurs de $-1$ (en $\\pi$) à $1$ (en $0$) : $[-1 ; 1]$."
         }
       ]
     },
@@ -1117,6 +1341,38 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$f(0{,}3)$ et $f(0{,}4)$ sont de signes contraires, donc $0{,}3 < \\alpha < 0{,}4$ : une valeur approchée de $\\alpha$ à $10^{-1}$ près est $0{,}3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier bijection et TVI",
+          "stepTheme": "Retenir : relier bijection et TVI",
+          "stepBadge": "Retenir : relier bijection et TVI",
+          "paragraphText": "Continuité et stricte monotonie donnent une bijection et des solutions uniques.\nAvant de continuer, vérifie que tu sais relier chaque hypothèse à sa conséquence, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_relier",
+            "type": "match",
+            "prompt": "Bijection, réciproque et théorème des valeurs intermédiaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Continue, strictement monotone sur $I$",
+                "right": "Bijection de $I$ sur $f(I)$"
+              },
+              {
+                "left": "Sens de variation de $f^{-1}$",
+                "right": "Le même que celui de $f$"
+              },
+              {
+                "left": "Continue, monotone, $f(a) \\times f(b) < 0$",
+                "right": "Une unique solution de $f(x) = 0$"
+              },
+              {
+                "left": "Balayage avec un pas de $0{,}1$",
+                "right": "Un encadrement de la solution"
+              }
+            ],
+            "explanation": "Une fonction continue et strictement monotone sur $I$ est une bijection de $I$ sur $f(I)$ ; sa réciproque a le même sens de variation. Si de plus $f(a)$ et $f(b)$ sont de signes contraires, $f(x) = 0$ a une unique solution entre $a$ et $b$. Le balayage l'encadre au dixième."
+          }
         }
       ],
       "exercises": [
@@ -1197,6 +1453,30 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$f(0{,}3)$ et $f(0{,}4)$ sont de signes contraires, donc $0{,}3 < \\alpha < 0{,}4$ : une valeur approchée de $\\alpha$ à $10^{-1}$ près est $0{,}3$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_relier",
+          "type": "match",
+          "prompt": "Bijection, réciproque et théorème des valeurs intermédiaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Continue, strictement monotone sur $I$",
+              "right": "Bijection de $I$ sur $f(I)$"
+            },
+            {
+              "left": "Sens de variation de $f^{-1}$",
+              "right": "Le même que celui de $f$"
+            },
+            {
+              "left": "Continue, monotone, $f(a) \\times f(b) < 0$",
+              "right": "Une unique solution de $f(x) = 0$"
+            },
+            {
+              "left": "Balayage avec un pas de $0{,}1$",
+              "right": "Un encadrement de la solution"
+            }
+          ],
+          "explanation": "Une fonction continue et strictement monotone sur $I$ est une bijection de $I$ sur $f(I)$ ; sa réciproque a le même sens de variation. Si de plus $f(a)$ et $f(b)$ sont de signes contraires, $f(x) = 0$ a une unique solution entre $a$ et $b$. Le balayage l'encadre au dixième."
         }
       ]
     },
@@ -1361,6 +1641,38 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Quand $t$ tend vers $+\\infty$, $\\frac{200}{t}$ tend vers $0$ : la température tend vers $10$ °C."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier racines et exposants rationnels",
+          "stepTheme": "Retenir : relier racines et exposants rationnels",
+          "stepBadge": "Retenir : relier racines et exposants rationnels",
+          "paragraphText": "Les exposants rationnels suivent les mêmes règles que les exposants entiers.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_relier",
+            "type": "match",
+            "prompt": "Racine $n$-ième et puissances d'exposant rationnel ($a > 0$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$x^3 = 5$",
+                "right": "$x = \\sqrt[3]{5}$"
+              },
+              {
+                "left": "$a^{\\frac{p}{q}}$",
+                "right": "$\\sqrt[q]{a^p}$"
+              },
+              {
+                "left": "$a^r \\times a^{r'}$",
+                "right": "$a^{r + r'}$"
+              },
+              {
+                "left": "Température $\\frac{200}{t} + 10$, $t$ très grand",
+                "right": "Tend vers $10$ °C"
+              }
+            ],
+            "explanation": "La racine cubique est la réciproque de $x \\mapsto x^3$ : $x^3 = 5 \\iff x = \\sqrt[3]{5}$. $a^{\\frac{p}{q}} = \\sqrt[q]{a^p} = (\\sqrt[q]{a})^p$. On additionne les exposants quand on multiplie. Quand $t \\to +\\infty$, $\\frac{200}{t} \\to 0$ : la température tend vers $10$ °C."
+          }
         }
       ],
       "exercises": [
@@ -1441,6 +1753,30 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Quand $t$ tend vers $+\\infty$, $\\frac{200}{t}$ tend vers $0$ : la température tend vers $10$ °C."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_relier",
+          "type": "match",
+          "prompt": "Racine $n$-ième et puissances d'exposant rationnel ($a > 0$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$x^3 = 5$",
+              "right": "$x = \\sqrt[3]{5}$"
+            },
+            {
+              "left": "$a^{\\frac{p}{q}}$",
+              "right": "$\\sqrt[q]{a^p}$"
+            },
+            {
+              "left": "$a^r \\times a^{r'}$",
+              "right": "$a^{r + r'}$"
+            },
+            {
+              "left": "Température $\\frac{200}{t} + 10$, $t$ très grand",
+              "right": "Tend vers $10$ °C"
+            }
+          ],
+          "explanation": "La racine cubique est la réciproque de $x \\mapsto x^3$ : $x^3 = 5 \\iff x = \\sqrt[3]{5}$. $a^{\\frac{p}{q}} = \\sqrt[q]{a^p} = (\\sqrt[q]{a})^p$. On additionne les exposants quand on multiplie. Quand $t \\to +\\infty$, $\\frac{200}{t} \\to 0$ : la température tend vers $10$ °C."
         }
       ]
     }

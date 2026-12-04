@@ -165,6 +165,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale, perpendiculaire à la surface : $i = 90° - 30° = 60°$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réflexion",
+          "stepTheme": "Retenir : relier la réflexion",
+          "stepBadge": "Retenir : relier la réflexion",
+          "paragraphText": "Le rayon rebondit avec le même angle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l13_reflexion_refraction_p01_relier",
+            "type": "match",
+            "prompt": "La réflexion de la lumière et ses lois (exemple : incidence de 45° sur un miroir plan) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réflexion",
+                "right": "Changement de direction sans changer de milieu"
+              },
+              {
+                "left": "Deuxième loi de la réflexion",
+                "right": "$r = i$"
+              },
+              {
+                "left": "Angles d'incidence et de réflexion",
+                "right": "Mesurés depuis la normale"
+              },
+              {
+                "left": "Angle de réflexion pour 45°",
+                "right": "45°"
+              }
+            ],
+            "explanation": "La réflexion change la direction et le sens de la lumière, qui reste dans le même milieu. Première loi : rayons incident et réfléchi dans le plan d'incidence. Deuxième loi : $r = i$. Les angles se mesurent depuis la normale, pas depuis la surface : 45° donne 45°."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale, perpendiculaire à la surface : $i = 90° - 30° = 60°$."
+        },
+        {
+          "id": "premiere_c_physique_l13_reflexion_refraction_p01_relier",
+          "type": "match",
+          "prompt": "La réflexion de la lumière et ses lois (exemple : incidence de 45° sur un miroir plan) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réflexion",
+              "right": "Changement de direction sans changer de milieu"
+            },
+            {
+              "left": "Deuxième loi de la réflexion",
+              "right": "$r = i$"
+            },
+            {
+              "left": "Angles d'incidence et de réflexion",
+              "right": "Mesurés depuis la normale"
+            },
+            {
+              "left": "Angle de réflexion pour 45°",
+              "right": "45°"
+            }
+          ],
+          "explanation": "La réflexion change la direction et le sens de la lumière, qui reste dans le même milieu. Première loi : rayons incident et réfléchi dans le plan d'incidence. Deuxième loi : $r = i$. Les angles se mesurent depuis la normale, pas depuis la surface : 45° donne 45°."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la première ligne du tableau expérimental : incidence nulle, réfraction nulle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réfraction",
+          "stepTheme": "Retenir : relier la réfraction",
+          "stepBadge": "Retenir : relier la réfraction",
+          "paragraphText": "En changeant de milieu, la lumière change de direction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l13_reflexion_refraction_p02_relier",
+            "type": "match",
+            "prompt": "La réfraction : étude expérimentale air-verre (incidence de 30° : réfraction de 19,5°) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réfraction",
+                "right": "Changement de direction en changeant de milieu"
+              },
+              {
+                "left": "De l'air vers le verre",
+                "right": "Le rayon se rapproche de la normale"
+              },
+              {
+                "left": "$\\frac{\\sin i_1}{\\sin i_2}$ air-verre",
+                "right": "Constant, environ 1,5"
+              },
+              {
+                "left": "Incidence nulle",
+                "right": "Aucune déviation"
+              }
+            ],
+            "explanation": "La réfraction est le changement de direction de la lumière qui traverse la surface de séparation de deux milieux. De l'air vers le verre, le rayon se rapproche de la normale : 30° donne 19,5°. Le rapport $\\frac{\\sin i_1}{\\sin i_2} = \\frac{n_2}{n_1}$ est constant, environ 1,5. Sous incidence nulle, aucune déviation."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la première ligne du tableau expérimental : incidence nulle, réfraction nulle."
+        },
+        {
+          "id": "premiere_c_physique_l13_reflexion_refraction_p02_relier",
+          "type": "match",
+          "prompt": "La réfraction : étude expérimentale air-verre (incidence de 30° : réfraction de 19,5°) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réfraction",
+              "right": "Changement de direction en changeant de milieu"
+            },
+            {
+              "left": "De l'air vers le verre",
+              "right": "Le rayon se rapproche de la normale"
+            },
+            {
+              "left": "$\\frac{\\sin i_1}{\\sin i_2}$ air-verre",
+              "right": "Constant, environ 1,5"
+            },
+            {
+              "left": "Incidence nulle",
+              "right": "Aucune déviation"
+            }
+          ],
+          "explanation": "La réfraction est le changement de direction de la lumière qui traverse la surface de séparation de deux milieux. De l'air vers le verre, le rayon se rapproche de la normale : 30° donne 19,5°. Le rapport $\\frac{\\sin i_1}{\\sin i_2} = \\frac{n_2}{n_1}$ est constant, environ 1,5. Sous incidence nulle, aucune déviation."
         }
       ]
     },
@@ -631,6 +743,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}5} \\approx 0{,}333$, donc $i_2 \\approx 19{,}5°$, ce que confirme la mesure expérimentale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Snell-Descartes",
+          "stepTheme": "Retenir : relier Snell-Descartes",
+          "stepBadge": "Retenir : relier Snell-Descartes",
+          "paragraphText": "Une seule relation pour tous les calculs de réfraction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l13_reflexion_refraction_p03_relier",
+            "type": "match",
+            "prompt": "Les lois de Snell-Descartes pour la réfraction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Deuxième loi de la réfraction",
+                "right": "$n_1 \\sin i_1 = n_2 \\sin i_2$"
+              },
+              {
+                "left": "Milieu le plus réfringent",
+                "right": "Celui qui a le plus grand indice"
+              },
+              {
+                "left": "$\\sin i_2$",
+                "right": "$\\frac{n_1 \\sin i_1}{n_2}$"
+              },
+              {
+                "left": "Première loi",
+                "right": "Rayons incident et réfracté dans un même plan"
+              }
+            ],
+            "explanation": "Première loi : rayon incident et rayon réfracté sont dans le plan d'incidence. Deuxième loi : $n_1 \\sin i_1 = n_2 \\sin i_2$. Le milieu le plus réfringent a le plus grand indice. Méthode : $\\sin i_2 = \\frac{n_1 \\sin i_1}{n_2}$, puis arcsinus. Ne pas confondre avec $r = i$ de la réflexion."
+          }
         }
       ],
       "exercises": [
@@ -711,6 +855,30 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}5} \\approx 0{,}333$, donc $i_2 \\approx 19{,}5°$, ce que confirme la mesure expérimentale."
+        },
+        {
+          "id": "premiere_c_physique_l13_reflexion_refraction_p03_relier",
+          "type": "match",
+          "prompt": "Les lois de Snell-Descartes pour la réfraction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Deuxième loi de la réfraction",
+              "right": "$n_1 \\sin i_1 = n_2 \\sin i_2$"
+            },
+            {
+              "left": "Milieu le plus réfringent",
+              "right": "Celui qui a le plus grand indice"
+            },
+            {
+              "left": "$\\sin i_2$",
+              "right": "$\\frac{n_1 \\sin i_1}{n_2}$"
+            },
+            {
+              "left": "Première loi",
+              "right": "Rayons incident et réfracté dans un même plan"
+            }
+          ],
+          "explanation": "Première loi : rayon incident et rayon réfracté sont dans le plan d'incidence. Deuxième loi : $n_1 \\sin i_1 = n_2 \\sin i_2$. Le milieu le plus réfringent a le plus grand indice. Méthode : $\\sin i_2 = \\frac{n_1 \\sin i_1}{n_2}$, puis arcsinus. Ne pas confondre avec $r = i$ de la réflexion."
         }
       ]
     },
@@ -864,6 +1032,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'eau étant plus réfringente ($n_2 > n_1$), $i_2 < i_1$ : le rayon se rapproche de la normale, dans le même plan d'incidence."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'angle limite",
+          "stepTheme": "Retenir : relier l'angle limite",
+          "stepBadge": "Retenir : relier l'angle limite",
+          "paragraphText": "Vers un milieu plus réfringent, l'angle réfracté a un maximum.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l13_reflexion_refraction_p04_relier",
+            "type": "match",
+            "prompt": "L'angle limite de réfraction, de l'air ($n_1 = 1$) vers l'eau ($n_2 = 1{,}33$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Angle limite",
+                "right": "$\\sin L = \\frac{n_1}{n_2}$"
+              },
+              {
+                "left": "Angle limite air-eau",
+                "right": "Environ 48,8°"
+              },
+              {
+                "left": "Angle réfracté pour 45°",
+                "right": "Environ 32,1°"
+              },
+              {
+                "left": "Incidence qui donne l'angle limite",
+                "right": "Rasante, 90°"
+              }
+            ],
+            "explanation": "Quand la lumière va vers un milieu plus réfringent, l'angle réfracté est maximal pour une incidence rasante de 90° : $\\sin L = \\frac{n_1}{n_2} = \\frac{1}{1{,}33} \\approx 0{,}752$, donc $L \\approx 48{,}8°$. Sous 45° : $\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$."
+          }
         }
       ],
       "exercises": [
@@ -944,6 +1144,30 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'eau étant plus réfringente ($n_2 > n_1$), $i_2 < i_1$ : le rayon se rapproche de la normale, dans le même plan d'incidence."
+        },
+        {
+          "id": "premiere_c_physique_l13_reflexion_refraction_p04_relier",
+          "type": "match",
+          "prompt": "L'angle limite de réfraction, de l'air ($n_1 = 1$) vers l'eau ($n_2 = 1{,}33$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Angle limite",
+              "right": "$\\sin L = \\frac{n_1}{n_2}$"
+            },
+            {
+              "left": "Angle limite air-eau",
+              "right": "Environ 48,8°"
+            },
+            {
+              "left": "Angle réfracté pour 45°",
+              "right": "Environ 32,1°"
+            },
+            {
+              "left": "Incidence qui donne l'angle limite",
+              "right": "Rasante, 90°"
+            }
+          ],
+          "explanation": "Quand la lumière va vers un milieu plus réfringent, l'angle réfracté est maximal pour une incidence rasante de 90° : $\\sin L = \\frac{n_1}{n_2} = \\frac{1}{1{,}33} \\approx 0{,}752$, donc $L \\approx 48{,}8°$. Sous 45° : $\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$."
         }
       ]
     },
@@ -1097,6 +1321,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La fibre optique sert en télécommunications, en audiovisuel, en médecine (endoscopie, chirurgie au laser), en éclairage et en signalisation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réflexion totale",
+          "stepTheme": "Retenir : relier la réflexion totale",
+          "stepBadge": "Retenir : relier la réflexion totale",
+          "paragraphText": "Au-delà de l'angle limite, plus rien ne sort.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l13_reflexion_refraction_p05_relier",
+            "type": "match",
+            "prompt": "La réflexion totale, de l'eau ($n_1 = 1{,}33$) vers l'air ($n_2 = 1$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition sur les indices",
+                "right": "$n_1 > n_2$"
+              },
+              {
+                "left": "Incidence limite",
+                "right": "$\\sin L = \\frac{n_2}{n_1}$"
+              },
+              {
+                "left": "Incidence de 60° depuis l'eau",
+                "right": "Réflexion totale"
+              },
+              {
+                "left": "Application de la réflexion totale",
+                "right": "La fibre optique"
+              }
+            ],
+            "explanation": "La réflexion totale n'est possible que du milieu le plus réfringent vers le moins réfringent ($n_1 > n_2$), avec une incidence supérieure à la limite $\\sin L = \\frac{n_2}{n_1}$. Eau vers air : $L \\approx 48{,}8°$, donc 60° donne une réflexion totale. À l'incidence limite exacte, il reste un rayon rasant. Application : la fibre optique."
+          }
         }
       ],
       "exercises": [
@@ -1177,6 +1433,30 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La fibre optique sert en télécommunications, en audiovisuel, en médecine (endoscopie, chirurgie au laser), en éclairage et en signalisation."
+        },
+        {
+          "id": "premiere_c_physique_l13_reflexion_refraction_p05_relier",
+          "type": "match",
+          "prompt": "La réflexion totale, de l'eau ($n_1 = 1{,}33$) vers l'air ($n_2 = 1$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition sur les indices",
+              "right": "$n_1 > n_2$"
+            },
+            {
+              "left": "Incidence limite",
+              "right": "$\\sin L = \\frac{n_2}{n_1}$"
+            },
+            {
+              "left": "Incidence de 60° depuis l'eau",
+              "right": "Réflexion totale"
+            },
+            {
+              "left": "Application de la réflexion totale",
+              "right": "La fibre optique"
+            }
+          ],
+          "explanation": "La réflexion totale n'est possible que du milieu le plus réfringent vers le moins réfringent ($n_1 > n_2$), avec une incidence supérieure à la limite $\\sin L = \\frac{n_2}{n_1}$. Eau vers air : $L \\approx 48{,}8°$, donc 60° donne une réflexion totale. À l'incidence limite exacte, il reste un rayon rasant. Application : la fibre optique."
         }
       ]
     },
@@ -1331,6 +1611,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ ne correspond pas à ce calcul."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le trajet complet",
+          "stepTheme": "Retenir : relier le trajet complet",
+          "stepBadge": "Retenir : relier le trajet complet",
+          "paragraphText": "On suit le rayon loi après loi.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l13_reflexion_refraction_p06_relier",
+            "type": "match",
+            "prompt": "Applications : cuve d'eau ($n = 1{,}33$) avec miroir au fond, rayon entrant sous 60° ; prisme en verre ($n = 1{,}52$) sous 30° : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Angle réfracté à l'entrée de la cuve",
+                "right": "Environ 40,6°"
+              },
+              {
+                "left": "Réflexion sur le miroir du fond",
+                "right": "Même angle, environ 40,6°"
+              },
+              {
+                "left": "Angle de sortie de la cuve",
+                "right": "60°"
+              },
+              {
+                "left": "Angle réfracté dans le prisme",
+                "right": "Environ 19,2°"
+              }
+            ],
+            "explanation": "Entrée : $\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, donc $i_2 \\approx 40{,}6°$. Le miroir réfléchit avec le même angle. À la sortie, par retour inverse, le rayon repart à 60°. Prisme : $\\sin i_2 = \\frac{\\sin 30°}{1{,}52} \\approx 0{,}329$, donc $i_2 \\approx 19{,}2°$ ; en sortant dans l'air, il retrouve 30°."
+          }
         }
       ],
       "exercises": [
@@ -1411,6 +1723,30 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ ne correspond pas à ce calcul."
+        },
+        {
+          "id": "premiere_c_physique_l13_reflexion_refraction_p06_relier",
+          "type": "match",
+          "prompt": "Applications : cuve d'eau ($n = 1{,}33$) avec miroir au fond, rayon entrant sous 60° ; prisme en verre ($n = 1{,}52$) sous 30° : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Angle réfracté à l'entrée de la cuve",
+              "right": "Environ 40,6°"
+            },
+            {
+              "left": "Réflexion sur le miroir du fond",
+              "right": "Même angle, environ 40,6°"
+            },
+            {
+              "left": "Angle de sortie de la cuve",
+              "right": "60°"
+            },
+            {
+              "left": "Angle réfracté dans le prisme",
+              "right": "Environ 19,2°"
+            }
+          ],
+          "explanation": "Entrée : $\\sin i_2 = \\frac{\\sin 60°}{1{,}33} \\approx 0{,}651$, donc $i_2 \\approx 40{,}6°$. Le miroir réfléchit avec le même angle. À la sortie, par retour inverse, le rayon repart à 60°. Prisme : $\\sin i_2 = \\frac{\\sin 30°}{1{,}52} \\approx 0{,}329$, donc $i_2 \\approx 19{,}2°$ ; en sortant dans l'air, il retrouve 30°."
         }
       ]
     }

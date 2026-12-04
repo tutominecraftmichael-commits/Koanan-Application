@@ -160,6 +160,38 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
             "correctAnswerIndex": 3,
             "explanation": "Le refus de perdre les avantages commerciaux explique la résistance ; les trois autres propositions décrivent des manières de résister."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les causes des résistances",
+          "stepTheme": "Retenir : relier les causes des résistances",
+          "stepBadge": "Retenir : relier les causes des résistances",
+          "paragraphText": "On résiste pour sa souveraineté, son commerce ou sa foi.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_relier",
+            "type": "match",
+            "prompt": "Les causes des résistances à la conquête en Côte d'Ivoire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Défense de la souveraineté",
+                "right": "Cause politique"
+              },
+              {
+                "left": "Perte du rôle d'intermédiaires",
+                "right": "Cause commerciale"
+              },
+              {
+                "left": "Peuples islamisés contre les « infidèles »",
+                "right": "Cause religieuse"
+              },
+              {
+                "left": "Fermeture de la lagune Ébrié",
+                "right": "Une forme, pas une cause"
+              }
+            ],
+            "explanation": "Les peuples résistent pour défendre leur souveraineté, menacée par les postes de douane et les convocations des chefs ; pour garder leurs avantages d'intermédiaires, comme les Alladian et les Abouré ; et, pour les peuples islamisés, pour défendre l'islam. Fermer la lagune est une forme de résistance, pas une cause."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +272,30 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le refus de perdre les avantages commerciaux explique la résistance ; les trois autres propositions décrivent des manières de résister."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_relier",
+          "type": "match",
+          "prompt": "Les causes des résistances à la conquête en Côte d'Ivoire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Défense de la souveraineté",
+              "right": "Cause politique"
+            },
+            {
+              "left": "Perte du rôle d'intermédiaires",
+              "right": "Cause commerciale"
+            },
+            {
+              "left": "Peuples islamisés contre les « infidèles »",
+              "right": "Cause religieuse"
+            },
+            {
+              "left": "Fermeture de la lagune Ébrié",
+              "right": "Une forme, pas une cause"
+            }
+          ],
+          "explanation": "Les peuples résistent pour défendre leur souveraineté, menacée par les postes de douane et les convocations des chefs ; pour garder leurs avantages d'intermédiaires, comme les Alladian et les Abouré ; et, pour les peuples islamisés, pour défendre l'islam. Fermer la lagune est une forme de résistance, pas une cause."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "Les exercices de la leçon corrigent cette confusion : la capture à Guélémou et la déportation au Gabon concernent Samory."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les résistances lagunaires et samoriennes",
+          "stepTheme": "Retenir : relier les résistances lagunaires et samoriennes",
+          "stepBadge": "Retenir : relier les résistances lagunaires et samoriennes",
+          "paragraphText": "Résister peut être pacifique ou violent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_relier",
+            "type": "match",
+            "prompt": "Les résistances passives, lagunaires et samoriennes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Abouré de Yaou, 1885",
+                "right": "Ferment le Comoé aux Français"
+              },
+              {
+                "left": "1890",
+                "right": "Postes de Lahou et Jacqueville attaqués"
+              },
+              {
+                "left": "Terre brûlée",
+                "right": "Tout détruire pour affamer l'ennemi"
+              },
+              {
+                "left": "Capture de Samory",
+                "right": "À Guélémou, puis déportation au Gabon"
+              }
+            ],
+            "explanation": "En 1885, les Abouré de Yaou ferment le Comoé ; en 1886, les Ébrié ferment la lagune : ce sont des résistances passives. En 1890, les postes de Lahou et de Jacqueville sont attaqués. Samory Touré pratique la terre brûlée de 1893 à 1898 ; il est capturé à Guélémou et déporté au Gabon."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les exercices de la leçon corrigent cette confusion : la capture à Guélémou et la déportation au Gabon concernent Samory."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_relier",
+          "type": "match",
+          "prompt": "Les résistances passives, lagunaires et samoriennes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Abouré de Yaou, 1885",
+              "right": "Ferment le Comoé aux Français"
+            },
+            {
+              "left": "1890",
+              "right": "Postes de Lahou et Jacqueville attaqués"
+            },
+            {
+              "left": "Terre brûlée",
+              "right": "Tout détruire pour affamer l'ennemi"
+            },
+            {
+              "left": "Capture de Samory",
+              "right": "À Guélémou, puis déportation au Gabon"
+            }
+          ],
+          "explanation": "En 1885, les Abouré de Yaou ferment le Comoé ; en 1886, les Ébrié ferment la lagune : ce sont des résistances passives. En 1890, les postes de Lahou et de Jacqueville sont attaqués. Samory Touré pratique la terre brûlée de 1893 à 1898 ; il est capturé à Guélémou et déporté au Gabon."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
             "correctAnswerIndex": 2,
             "explanation": "C'est l'affirmation validée dans les exercices : les résistances couvrent la forêt comme la savane."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les résistances Akan et forestières",
+          "stepTheme": "Retenir : relier les résistances Akan et forestières",
+          "stepBadge": "Retenir : relier les résistances Akan et forestières",
+          "paragraphText": "Les résistances ont eu lieu en savane comme en forêt.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_relier",
+            "type": "match",
+            "prompt": "Les résistances Akan et en zone de forêt : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Baoulé",
+                "right": "Attaquent les convois de 1894 à 1899"
+              },
+              {
+                "left": "Kassi Dihyé",
+                "right": "Roi du Ndényé déporté après 1898"
+              },
+              {
+                "left": "Zokou Gbeli",
+                "right": "Chef de la résistance à Daloa"
+              },
+              {
+                "left": "Tactique en zone de forêt",
+                "right": "La guérilla"
+              }
+            ],
+            "explanation": "Chez les Akan, les Baoulé harcèlent les convois français de 1894 à 1899 ; en 1898, le Ndényé se soulève et son roi Kassi Dihyé est déporté ; les Agni combattent à Assikasso. En forêt, la guérilla frappe Daloa (1906), Man (1908), Agboville et Adzopé, avec des chefs comme Zokou Gbeli."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est l'affirmation validée dans les exercices : les résistances couvrent la forêt comme la savane."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_relier",
+          "type": "match",
+          "prompt": "Les résistances Akan et en zone de forêt : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Baoulé",
+              "right": "Attaquent les convois de 1894 à 1899"
+            },
+            {
+              "left": "Kassi Dihyé",
+              "right": "Roi du Ndényé déporté après 1898"
+            },
+            {
+              "left": "Zokou Gbeli",
+              "right": "Chef de la résistance à Daloa"
+            },
+            {
+              "left": "Tactique en zone de forêt",
+              "right": "La guérilla"
+            }
+          ],
+          "explanation": "Chez les Akan, les Baoulé harcèlent les convois français de 1894 à 1899 ; en 1898, le Ndényé se soulève et son roi Kassi Dihyé est déporté ; les Agni combattent à Assikasso. En forêt, la guérilla frappe Daloa (1906), Man (1908), Agboville et Adzopé, avec des chefs comme Zokou Gbeli."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "La leçon parle d'un échec : l'occupation se limite au Nord, au littoral sud-est et à la frontière orientale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la conquête pacifique",
+          "stepTheme": "Retenir : relier la conquête pacifique",
+          "stepBadge": "Retenir : relier la conquête pacifique",
+          "paragraphText": "La pénétration pacifique prend trois formes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_relier",
+            "type": "match",
+            "prompt": "La conquête pacifique de la Côte d'Ivoire (1893-1908) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Binger",
+                "right": "Premier gouverneur de la colonie"
+              },
+              {
+                "left": "Comptoirs d'Assinie, Grand-Bassam, Dabou",
+                "right": "Forme économique de la conquête"
+              },
+              {
+                "left": "Traités d'amitié et protectorats",
+                "right": "Forme politique de la conquête"
+              },
+              {
+                "left": "Création de la colonie",
+                "right": "10 mars 1893"
+              }
+            ],
+            "explanation": "Binger, premier gouverneur, puis Clozel appliquent la pénétration pacifique, en collaborant avec les populations. Elle prend une forme économique (comptoirs, 1843-1875), politique (missions, traités, protectorats) et diplomatique (convention du 26 juin 1891, colonie créée le 10 mars 1893), mais n'achève pas la conquête."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon parle d'un échec : l'occupation se limite au Nord, au littoral sud-est et à la frontière orientale."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_relier",
+          "type": "match",
+          "prompt": "La conquête pacifique de la Côte d'Ivoire (1893-1908) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Binger",
+              "right": "Premier gouverneur de la colonie"
+            },
+            {
+              "left": "Comptoirs d'Assinie, Grand-Bassam, Dabou",
+              "right": "Forme économique de la conquête"
+            },
+            {
+              "left": "Traités d'amitié et protectorats",
+              "right": "Forme politique de la conquête"
+            },
+            {
+              "left": "Création de la colonie",
+              "right": "10 mars 1893"
+            }
+          ],
+          "explanation": "Binger, premier gouverneur, puis Clozel appliquent la pénétration pacifique, en collaborant avec les populations. Elle prend une forme économique (comptoirs, 1843-1875), politique (missions, traités, protectorats) et diplomatique (convention du 26 juin 1891, colonie créée le 10 mars 1893), mais n'achève pas la conquête."
         }
       ]
     },
@@ -1068,6 +1292,38 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
             "correctAnswerIndex": 1,
             "explanation": "Angoulvant choisit une action rapide pour soumettre les éléments hostiles et rendre l'autorité indiscutable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la conquête brutale",
+          "stepTheme": "Retenir : relier la conquête brutale",
+          "stepBadge": "Retenir : relier la conquête brutale",
+          "paragraphText": "Avec Angoulvant, la manière forte remplace la persuasion.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_relier",
+            "type": "match",
+            "prompt": "La conquête brutale de la Côte d'Ivoire (1908-1920) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Angoulvant",
+                "right": "Gouverneur de la manière forte"
+              },
+              {
+                "left": "Effectifs en 1910",
+                "right": "2001 militaires, contre 840 sous Clozel"
+              },
+              {
+                "left": "Cercles militaires",
+                "right": "Installés dans les régions insoumises"
+              },
+              {
+                "left": "Fin de la conquête",
+                "right": "1920"
+              }
+            ],
+            "explanation": "De 1908 à 1916, le gouverneur Angoulvant applique la manière forte : les effectifs passent de 840 militaires sous Clozel à 2001 en 1910, les sanctions s'aggravent (internement, déportation des chefs) et des cercles militaires sont installés dans les régions insoumises (Bouna, Man…). La conquête est totale en 1920."
+          }
         }
       ],
       "exercises": [
@@ -1148,6 +1404,30 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           ],
           "correctAnswerIndex": 1,
           "explanation": "Angoulvant choisit une action rapide pour soumettre les éléments hostiles et rendre l'autorité indiscutable."
+        },
+        {
+          "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_relier",
+          "type": "match",
+          "prompt": "La conquête brutale de la Côte d'Ivoire (1908-1920) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Angoulvant",
+              "right": "Gouverneur de la manière forte"
+            },
+            {
+              "left": "Effectifs en 1910",
+              "right": "2001 militaires, contre 840 sous Clozel"
+            },
+            {
+              "left": "Cercles militaires",
+              "right": "Installés dans les régions insoumises"
+            },
+            {
+              "left": "Fin de la conquête",
+              "right": "1920"
+            }
+          ],
+          "explanation": "De 1908 à 1916, le gouverneur Angoulvant applique la manière forte : les effectifs passent de 840 militaires sous Clozel à 2001 en 1910, les sanctions s'aggravent (internement, déportation des chefs) et des cercles militaires sont installés dans les régions insoumises (Bouna, Man…). La conquête est totale en 1920."
         }
       ]
     }

@@ -157,6 +157,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$x$ est un antécédent de $y$, car $y$ est l’image de $x$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier applications, images et antécédents",
+          "stepTheme": "Retenir : relier applications, images et antécédents",
+          "stepBadge": "Retenir : relier applications, images et antécédents",
+          "paragraphText": "Dans une application, chaque élément de départ a une image et une seule ; l'inverse n'est pas exigé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p01_relier",
+            "type": "match",
+            "prompt": "Correspondance qui associe son salaire à chaque personne d'une PME (directeur $200\\ 000$ F, comptable $150\\ 000$ F, autres employés $70\\ 000$ F) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Application de $E$ dans $F$",
+                "right": "Une image et une seule pour chaque $x$"
+              },
+              {
+                "left": "$y = f(x)$",
+                "right": "$x$ est un antécédent de $y$"
+              },
+              {
+                "left": "Plusieurs employés payés $70\\ 000$ F",
+                "right": "Plusieurs antécédents : c'est permis"
+              },
+              {
+                "left": "Élément de départ sans image",
+                "right": "Ce n'est pas une application"
+              }
+            ],
+            "explanation": "Chaque personne a un unique salaire : c'est une application. Un même salaire peut avoir plusieurs antécédents. En revanche, si un élément de départ n'a pas d'image, ou en a plusieurs, la correspondance n'est pas une application."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$x$ est un antécédent de $y$, car $y$ est l’image de $x$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p01_relier",
+          "type": "match",
+          "prompt": "Correspondance qui associe son salaire à chaque personne d'une PME (directeur $200\\ 000$ F, comptable $150\\ 000$ F, autres employés $70\\ 000$ F) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Application de $E$ dans $F$",
+              "right": "Une image et une seule pour chaque $x$"
+            },
+            {
+              "left": "$y = f(x)$",
+              "right": "$x$ est un antécédent de $y$"
+            },
+            {
+              "left": "Plusieurs employés payés $70\\ 000$ F",
+              "right": "Plusieurs antécédents : c'est permis"
+            },
+            {
+              "left": "Élément de départ sans image",
+              "right": "Ce n'est pas une application"
+            }
+          ],
+          "explanation": "Chaque personne a un unique salaire : c'est une application. Un même salaire peut avoir plusieurs antécédents. En revanche, si un élément de départ n'a pas d'image, ou en a plusieurs, la correspondance n'est pas une application."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’injectivité interdit les doublons, pas les éléments d’arrivée sans antécédent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier injections et démonstrations",
+          "stepTheme": "Retenir : relier injections et démonstrations",
+          "stepBadge": "Retenir : relier injections et démonstrations",
+          "paragraphText": "Une injection n'autorise jamais deux antécédents pour une même image.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_relier",
+            "type": "match",
+            "prompt": "Applications injectives de $E$ dans $F$, exemples $\\sqrt{x} + 1$ sur $[0 ; +\\infty[$ et $\\frac{2x + 1}{x - 1}$ sur $\\mathbb{R}$ privé de $1$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équation $f(x) = b$ pour une injection",
+                "right": "Au plus une solution"
+              },
+              {
+                "left": "« Au plus un » antécédent",
+                "right": "Zéro ou un seul"
+              },
+              {
+                "left": "$\\sqrt{x} + 1 = y$ avec $y \\geq 1$",
+                "right": "Unique $x = (y - 1)^2$"
+              },
+              {
+                "left": "$f(a) = f(b)$ pour $\\frac{2x + 1}{x - 1}$",
+                "right": "Conduit à $3a = 3b$"
+              }
+            ],
+            "explanation": "$f$ est injective si $f(x) = b$ a au plus une solution, c'est-à-dire zéro ou une. $\\sqrt{x} = y - 1$ donne une seule valeur $x = (y - 1)^2$. Pour le quotient, $f(a) = f(b)$ mène à $3a = 3b$, donc $a = b$."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’injectivité interdit les doublons, pas les éléments d’arrivée sans antécédent."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_relier",
+          "type": "match",
+          "prompt": "Applications injectives de $E$ dans $F$, exemples $\\sqrt{x} + 1$ sur $[0 ; +\\infty[$ et $\\frac{2x + 1}{x - 1}$ sur $\\mathbb{R}$ privé de $1$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équation $f(x) = b$ pour une injection",
+              "right": "Au plus une solution"
+            },
+            {
+              "left": "« Au plus un » antécédent",
+              "right": "Zéro ou un seul"
+            },
+            {
+              "left": "$\\sqrt{x} + 1 = y$ avec $y \\geq 1$",
+              "right": "Unique $x = (y - 1)^2$"
+            },
+            {
+              "left": "$f(a) = f(b)$ pour $\\frac{2x + 1}{x - 1}$",
+              "right": "Conduit à $3a = 3b$"
+            }
+          ],
+          "explanation": "$f$ est injective si $f(x) = b$ a au plus une solution, c'est-à-dire zéro ou une. $\\sqrt{x} = y - 1$ donne une seule valeur $x = (y - 1)^2$. Pour le quotient, $f(a) = f(b)$ mène à $3a = 3b$, donc $a = b$."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On résout $x^2 = 1 - b$, possible car $b \\leq 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier surjections et antécédents",
+          "stepTheme": "Retenir : relier surjections et antécédents",
+          "stepBadge": "Retenir : relier surjections et antécédents",
+          "paragraphText": "Surjective : aucune valeur d'arrivée n'est oubliée, mais plusieurs antécédents sont permis.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p03_relier",
+            "type": "match",
+            "prompt": "Applications surjectives, exemples $x^2 + 1$ de $\\mathbb{R}$ vers $[1 ; +\\infty[$ et $1 - x^2$ de $\\mathbb{R}$ vers $]-\\infty ; 1]$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Application surjective",
+                "right": "Au moins un antécédent pour tout $b$"
+              },
+              {
+                "left": "Antécédents de $y > 1$ par $x^2 + 1$",
+                "right": "$\\sqrt{y - 1}$ et $-\\sqrt{y - 1}$"
+              },
+              {
+                "left": "Antécédents de $b \\leq 1$ par $1 - x^2$",
+                "right": "$\\sqrt{1 - b}$ et $-\\sqrt{1 - b}$"
+              },
+              {
+                "left": "Un seul élément d'arrivée sans antécédent",
+                "right": "La surjectivité échoue"
+              }
+            ],
+            "explanation": "Pour $x^2 + 1 = y$ : $x^2 = y - 1 \\geq 0$. Pour $1 - x^2 = b$ : $x^2 = 1 - b \\geq 0$. Chaque élément d'arrivée est atteint, parfois deux fois : c'est permis pour une surjection, pas pour une bijection."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On résout $x^2 = 1 - b$, possible car $b \\leq 1$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p03_relier",
+          "type": "match",
+          "prompt": "Applications surjectives, exemples $x^2 + 1$ de $\\mathbb{R}$ vers $[1 ; +\\infty[$ et $1 - x^2$ de $\\mathbb{R}$ vers $]-\\infty ; 1]$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Application surjective",
+              "right": "Au moins un antécédent pour tout $b$"
+            },
+            {
+              "left": "Antécédents de $y > 1$ par $x^2 + 1$",
+              "right": "$\\sqrt{y - 1}$ et $-\\sqrt{y - 1}$"
+            },
+            {
+              "left": "Antécédents de $b \\leq 1$ par $1 - x^2$",
+              "right": "$\\sqrt{1 - b}$ et $-\\sqrt{1 - b}$"
+            },
+            {
+              "left": "Un seul élément d'arrivée sans antécédent",
+              "right": "La surjectivité échoue"
+            }
+          ],
+          "explanation": "Pour $x^2 + 1 = y$ : $x^2 = y - 1 \\geq 0$. Pour $1 - x^2 = b$ : $x^2 = 1 - b \\geq 0$. Chaque élément d'arrivée est atteint, parfois deux fois : c'est permis pour une surjection, pas pour une bijection."
         }
       ]
     },
@@ -865,6 +1033,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Comme $x \\leq 1$, on choisit la racine négative : $x - 1 = -\\sqrt{y + 4}$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier bijections et ensembles",
+          "stepTheme": "Retenir : relier bijections et ensembles",
+          "stepBadge": "Retenir : relier bijections et ensembles",
+          "paragraphText": "La même formule peut être bijective ou non : tout dépend des ensembles de départ et d'arrivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p04_relier",
+            "type": "match",
+            "prompt": "Applications bijectives, exemple $f(x) = x^2 - 2x - 3$ de $]-\\infty ; 1]$ vers $[-4 ; +\\infty[$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Application bijective",
+                "right": "Injective et surjective"
+              },
+              {
+                "left": "Droite $y = b$ et courbe d'une bijection",
+                "right": "Un unique point d'intersection"
+              },
+              {
+                "left": "Antécédent de $y$ par $x^2 - 2x - 3$",
+                "right": "$1 - \\sqrt{y + 4}$"
+              },
+              {
+                "left": "$x^2$ de $\\mathbb{R}$ vers $\\mathbb{R}$",
+                "right": "Ni injective ni surjective"
+              }
+            ],
+            "explanation": "Une bijection donne exactement un antécédent à chaque élément d'arrivée. $x^2 - 2x - 3 = (x - 1)^2 - 4$, et avec $x \\leq 1$ on garde $x = 1 - \\sqrt{y + 4}$. Sur $\\mathbb{R}$, $x^2$ donne la même image à $1$ et $-1$, et les négatifs n'ont pas d'antécédent."
+          }
         }
       ],
       "exercises": [
@@ -958,6 +1158,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Comme $x \\leq 1$, on choisit la racine négative : $x - 1 = -\\sqrt{y + 4}$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p04_relier",
+          "type": "match",
+          "prompt": "Applications bijectives, exemple $f(x) = x^2 - 2x - 3$ de $]-\\infty ; 1]$ vers $[-4 ; +\\infty[$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Application bijective",
+              "right": "Injective et surjective"
+            },
+            {
+              "left": "Droite $y = b$ et courbe d'une bijection",
+              "right": "Un unique point d'intersection"
+            },
+            {
+              "left": "Antécédent de $y$ par $x^2 - 2x - 3$",
+              "right": "$1 - \\sqrt{y + 4}$"
+            },
+            {
+              "left": "$x^2$ de $\\mathbb{R}$ vers $\\mathbb{R}$",
+              "right": "Ni injective ni surjective"
+            }
+          ],
+          "explanation": "Une bijection donne exactement un antécédent à chaque élément d'arrivée. $x^2 - 2x - 3 = (x - 1)^2 - 4$, et avec $x \\leq 1$ on garde $x = 1 - \\sqrt{y + 4}$. Sur $\\mathbb{R}$, $x^2$ donne la même image à $1$ et $-1$, et les négatifs n'ont pas d'antécédent."
         }
       ]
     },
@@ -1111,6 +1335,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "$f^{-1}$ est la bijection réciproque, construite à partir des antécédents."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier bijections et réciproques",
+          "stepTheme": "Retenir : relier bijections et réciproques",
+          "stepBadge": "Retenir : relier bijections et réciproques",
+          "paragraphText": "La réciproque échange départ et arrivée ; ce n'est pas la fonction inverse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p05_relier",
+            "type": "match",
+            "prompt": "Bijection $f$ de $E$ dans $F$ et sa bijection réciproque $f^{-1}$, dans un repère orthonormé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f^{-1}(y)$",
+                "right": "L'unique antécédent de $y$ par $f$"
+              },
+              {
+                "left": "Réciproque de $x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$",
+                "right": "$x \\mapsto -\\sqrt{x}$"
+              },
+              {
+                "left": "Réciproque de $\\sqrt{x}$ sur $\\mathbb{R}_+$",
+                "right": "$x \\mapsto x^2$"
+              },
+              {
+                "left": "Courbes de $f$ et de $f^{-1}$",
+                "right": "Symétriques par rapport à $y = x$"
+              }
+            ],
+            "explanation": "$f^{-1}$ va de $F$ dans $E$ et renvoie chaque image sur son antécédent. Sur les négatifs, la réciproque de $x^2$ est $-\\sqrt{x}$ ; celle de $\\sqrt{x}$ est $x^2$. Les deux courbes sont symétriques par rapport à la première bissectrice. $f^{-1}$ n'est pas $\\frac{1}{f}$."
+          }
         }
       ],
       "exercises": [
@@ -1191,6 +1447,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "$f^{-1}$ est la bijection réciproque, construite à partir des antécédents."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p05_relier",
+          "type": "match",
+          "prompt": "Bijection $f$ de $E$ dans $F$ et sa bijection réciproque $f^{-1}$, dans un repère orthonormé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f^{-1}(y)$",
+              "right": "L'unique antécédent de $y$ par $f$"
+            },
+            {
+              "left": "Réciproque de $x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$",
+              "right": "$x \\mapsto -\\sqrt{x}$"
+            },
+            {
+              "left": "Réciproque de $\\sqrt{x}$ sur $\\mathbb{R}_+$",
+              "right": "$x \\mapsto x^2$"
+            },
+            {
+              "left": "Courbes de $f$ et de $f^{-1}$",
+              "right": "Symétriques par rapport à $y = x$"
+            }
+          ],
+          "explanation": "$f^{-1}$ va de $F$ dans $E$ et renvoie chaque image sur son antécédent. Sur les négatifs, la réciproque de $x^2$ est $-\\sqrt{x}$ ; celle de $\\sqrt{x}$ est $x^2$. Les deux courbes sont symétriques par rapport à la première bissectrice. $f^{-1}$ n'est pas $\\frac{1}{f}$."
         }
       ]
     },
@@ -1365,6 +1645,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Sur $]-\\infty ; 2]$, $|2 - x| = 2 - x$, donc $h(x) = 3 - (2 - x) = x + 1$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier restrictions et ensembles de définition",
+          "stepTheme": "Retenir : relier restrictions et ensembles de définition",
+          "stepBadge": "Retenir : relier restrictions et ensembles de définition",
+          "paragraphText": "Une restriction garde la formule ; une opération entre fonctions impose une intersection.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_relier",
+            "type": "match",
+            "prompt": "Restrictions et opérations sur des fonctions $f$ et $g$ d'ensembles de définition $D_f$ et $D_g$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Restriction de $f$ à une partie $A$",
+                "right": "Même formule, départ réduit à $A$"
+              },
+              {
+                "left": "$D_{f + g}$ et $D_{fg}$",
+                "right": "$D_f \\cap D_g$"
+              },
+              {
+                "left": "Ensemble de définition de $\\frac{f}{g}$",
+                "right": "$D_f \\cap D_g$ privé des zéros de $g$"
+              },
+              {
+                "left": "$3 - |2 - x|$ restreinte à $]-\\infty ; 2]$",
+                "right": "$x \\mapsto x + 1$"
+              }
+            ],
+            "explanation": "La restriction change seulement l'ensemble de départ. Somme et produit sont définis sur $D_f \\cap D_g$ ; le quotient exige en plus $g(x) \\neq 0$. Sur $]-\\infty ; 2]$, $|2 - x| = 2 - x$, donc $3 - (2 - x) = x + 1$."
+          }
         }
       ],
       "exercises": [
@@ -1458,6 +1770,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Sur $]-\\infty ; 2]$, $|2 - x| = 2 - x$, donc $h(x) = 3 - (2 - x) = x + 1$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_relier",
+          "type": "match",
+          "prompt": "Restrictions et opérations sur des fonctions $f$ et $g$ d'ensembles de définition $D_f$ et $D_g$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Restriction de $f$ à une partie $A$",
+              "right": "Même formule, départ réduit à $A$"
+            },
+            {
+              "left": "$D_{f + g}$ et $D_{fg}$",
+              "right": "$D_f \\cap D_g$"
+            },
+            {
+              "left": "Ensemble de définition de $\\frac{f}{g}$",
+              "right": "$D_f \\cap D_g$ privé des zéros de $g$"
+            },
+            {
+              "left": "$3 - |2 - x|$ restreinte à $]-\\infty ; 2]$",
+              "right": "$x \\mapsto x + 1$"
+            }
+          ],
+          "explanation": "La restriction change seulement l'ensemble de départ. Somme et produit sont définis sur $D_f \\cap D_g$ ; le quotient exige en plus $g(x) \\neq 0$. Sur $]-\\infty ; 2]$, $|2 - x| = 2 - x$, donc $3 - (2 - x) = x + 1$."
         }
       ]
     },
@@ -1632,6 +1968,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On lit la composition de droite à gauche : $f$ d’abord, $g$ ensuite."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier comparaison et composition",
+          "stepTheme": "Retenir : relier comparaison et composition",
+          "stepBadge": "Retenir : relier comparaison et composition",
+          "paragraphText": "Comparer, c'est étudier le signe d'une différence ; composer, c'est appliquer une fonction après l'autre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p07_relier",
+            "type": "match",
+            "prompt": "Comparaison de fonctions sur un intervalle $I$, et composée de $f(x) = \\frac{1}{x^2}$ par $g(x) = \\frac{x + 2}{x - 1}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f \\leq g$ sur $I$",
+                "right": "$f(x) - g(x) \\leq 0$ sur tout $I$"
+              },
+              {
+                "left": "$x^2 + 1 - 2x$",
+                "right": "$(x - 1)^2$, toujours positif ou nul"
+              },
+              {
+                "left": "$g \\circ f(x)$",
+                "right": "$g[f(x)]$ : $f$ s'applique d'abord"
+              },
+              {
+                "left": "$D_{g \\circ f}$ pour ces deux fonctions",
+                "right": "$\\mathbb{R}$ privé de $-1$, $0$ et $1$"
+              }
+            ],
+            "explanation": "$x^2 + 1 - 2x = (x - 1)^2 \\geq 0$ prouve $x^2 + 1 \\geq 2x$. Pour $g \\circ f$ : $x \\neq 0$ pour $f$, et $f(x) \\neq 1$ pour $g$, soit $x^2 \\neq 1$. D'où $\\mathbb{R}$ privé de $-1$, $0$ et $1$."
+          }
         }
       ],
       "exercises": [
@@ -1725,6 +2093,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On lit la composition de droite à gauche : $f$ d’abord, $g$ ensuite."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p07_relier",
+          "type": "match",
+          "prompt": "Comparaison de fonctions sur un intervalle $I$, et composée de $f(x) = \\frac{1}{x^2}$ par $g(x) = \\frac{x + 2}{x - 1}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f \\leq g$ sur $I$",
+              "right": "$f(x) - g(x) \\leq 0$ sur tout $I$"
+            },
+            {
+              "left": "$x^2 + 1 - 2x$",
+              "right": "$(x - 1)^2$, toujours positif ou nul"
+            },
+            {
+              "left": "$g \\circ f(x)$",
+              "right": "$g[f(x)]$ : $f$ s'applique d'abord"
+            },
+            {
+              "left": "$D_{g \\circ f}$ pour ces deux fonctions",
+              "right": "$\\mathbb{R}$ privé de $-1$, $0$ et $1$"
+            }
+          ],
+          "explanation": "$x^2 + 1 - 2x = (x - 1)^2 \\geq 0$ prouve $x^2 + 1 \\geq 2x$. Pour $g \\circ f$ : $x \\neq 0$ pour $f$, et $f(x) \\neq 1$ pour $g$, soit $x^2 \\neq 1$. D'où $\\mathbb{R}$ privé de $-1$, $0$ et $1$."
         }
       ]
     },
@@ -1893,6 +2285,38 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Avec $a = 3$ et $b = 1$, le vecteur de translation a pour coordonnées $(3 ; 1)$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fonctions associées et transformations",
+          "stepTheme": "Retenir : relier fonctions associées et transformations",
+          "stepBadge": "Retenir : relier fonctions associées et transformations",
+          "paragraphText": "Un décalage dans la formule devient une translation ; un changement de signe devient une symétrie.\nAvant de continuer, vérifie que tu sais relier chaque courbe à sa transformation, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p08_relier",
+            "type": "match",
+            "prompt": "Courbe $(C_f)$ d'une fonction $f$ dans un repère $(O, I, J)$ et courbes des fonctions associées : relie chaque courbe à la transformation qui la donne.",
+            "pairs": [
+              {
+                "left": "Courbe de $x \\mapsto f(x - a)$",
+                "right": "Translation de vecteur $a\\overrightarrow{OI}$"
+              },
+              {
+                "left": "Courbe de $x \\mapsto f(x) + b$",
+                "right": "Translation de vecteur $b\\overrightarrow{OJ}$"
+              },
+              {
+                "left": "Courbe de $x \\mapsto -f(x)$",
+                "right": "Symétrie d'axe $(OI)$"
+              },
+              {
+                "left": "Courbe de $x \\mapsto -f(-x)$",
+                "right": "Symétrie de centre $O$"
+              }
+            ],
+            "explanation": "$f(x - a)$ décale la courbe de $a$ vers la droite si $a > 0$ ; $f(x) + b$ la décale verticalement. $-f(x)$ change le signe des ordonnées (axe $(OI)$), $f(-x)$ celui des abscisses (axe $(OJ)$), et $-f(-x)$ les deux : symétrie de centre $O$."
+          }
         }
       ],
       "exercises": [
@@ -1986,6 +2410,30 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec $a = 3$ et $b = 1$, le vecteur de translation a pour coordonnées $(3 ; 1)$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p08_relier",
+          "type": "match",
+          "prompt": "Courbe $(C_f)$ d'une fonction $f$ dans un repère $(O, I, J)$ et courbes des fonctions associées : relie chaque courbe à la transformation qui la donne.",
+          "pairs": [
+            {
+              "left": "Courbe de $x \\mapsto f(x - a)$",
+              "right": "Translation de vecteur $a\\overrightarrow{OI}$"
+            },
+            {
+              "left": "Courbe de $x \\mapsto f(x) + b$",
+              "right": "Translation de vecteur $b\\overrightarrow{OJ}$"
+            },
+            {
+              "left": "Courbe de $x \\mapsto -f(x)$",
+              "right": "Symétrie d'axe $(OI)$"
+            },
+            {
+              "left": "Courbe de $x \\mapsto -f(-x)$",
+              "right": "Symétrie de centre $O$"
+            }
+          ],
+          "explanation": "$f(x - a)$ décale la courbe de $a$ vers la droite si $a > 0$ ; $f(x) + b$ la décale verticalement. $-f(x)$ change le signe des ordonnées (axe $(OI)$), $f(-x)$ celui des abscisses (axe $(OJ)$), et $-f(-x)$ les deux : symétrie de centre $O$."
         }
       ]
     }

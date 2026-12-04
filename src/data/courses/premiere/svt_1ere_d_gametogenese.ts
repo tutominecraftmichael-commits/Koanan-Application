@@ -137,6 +137,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Analyse de la leçon : la spermatogenèse est continue à partir de la puberté."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de la spermatogenèse",
+          "stepTheme": "Retenir : relier les phases de la spermatogenèse",
+          "stepBadge": "Retenir : relier les phases de la spermatogenèse",
+          "paragraphText": "Quatre phases, sans interruption depuis la puberté.\nAvant de continuer, vérifie que tu sais relier chaque phase à ce qui s'y passe, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l03_gametogenese_p01_relier",
+            "type": "match",
+            "prompt": "Les quatre phases de la spermatogenèse : relie chaque phase à ce qui s'y passe.",
+            "pairs": [
+              {
+                "left": "Multiplication",
+                "right": "Les spermatogonies se divisent par mitose"
+              },
+              {
+                "left": "Accroissement",
+                "right": "Les spermatogonies deviennent spermatocytes I"
+              },
+              {
+                "left": "Maturation",
+                "right": "Méiose : spermatocytes I en spermatides"
+              },
+              {
+                "left": "Différenciation",
+                "right": "Spermatides transformées en spermatozoïdes"
+              }
+            ],
+            "explanation": "Les spermatogonies (2n), à la périphérie du tube séminifère, se multiplient par mitoses, grossissent un peu et deviennent des spermatocytes I. La méiose les transforme en spermatides haploïdes, que la spermiogenèse différencie en spermatozoïdes. La spermatogenèse est continue à partir de la puberté."
+          }
         }
       ],
       "exercises": [
@@ -204,6 +236,30 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Analyse de la leçon : la spermatogenèse est continue à partir de la puberté."
+        },
+        {
+          "id": "premiere_d_svt_l03_gametogenese_p01_relier",
+          "type": "match",
+          "prompt": "Les quatre phases de la spermatogenèse : relie chaque phase à ce qui s'y passe.",
+          "pairs": [
+            {
+              "left": "Multiplication",
+              "right": "Les spermatogonies se divisent par mitose"
+            },
+            {
+              "left": "Accroissement",
+              "right": "Les spermatogonies deviennent spermatocytes I"
+            },
+            {
+              "left": "Maturation",
+              "right": "Méiose : spermatocytes I en spermatides"
+            },
+            {
+              "left": "Différenciation",
+              "right": "Spermatides transformées en spermatozoïdes"
+            }
+          ],
+          "explanation": "Les spermatogonies (2n), à la périphérie du tube séminifère, se multiplient par mitoses, grossissent un peu et deviennent des spermatocytes I. La méiose les transforme en spermatides haploïdes, que la spermiogenèse différencie en spermatozoïdes. La spermatogenèse est continue à partir de la puberté."
         }
       ]
     },
@@ -330,6 +386,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Conclusion de la leçon : l’ovogenèse se déroule de façon discontinue, la spermatogenèse de façon continue."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'ovogenèse",
+          "stepTheme": "Retenir : relier les étapes de l'ovogenèse",
+          "stepBadge": "Retenir : relier les étapes de l'ovogenèse",
+          "paragraphText": "L'ovogenèse commence avant la naissance puis fait une longue pause.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l03_gametogenese_p02_relier",
+            "type": "match",
+            "prompt": "L'ovogenèse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Début de l'ovogenèse",
+                "right": "Dans l'ovaire embryonnaire"
+              },
+              {
+                "left": "Accroissement de l'ovogonie",
+                "right": "Accumulation de réserves nutritives"
+              },
+              {
+                "left": "1re division de méiose de l'ovocyte I",
+                "right": "Ovocyte II et premier globule polaire"
+              },
+              {
+                "left": "Différenciation",
+                "right": "Absente de l'ovogenèse"
+              }
+            ],
+            "explanation": "L'ovogenèse n'a que trois phases : multiplication, accroissement, maturation. Elle commence dans l'ovaire embryonnaire, s'arrête avant la naissance et ne reprend qu'à la puberté : elle est discontinue. L'ovocyte I grossit en accumulant des réserves ; sa première division, inégale, donne un ovocyte II et un petit globule polaire."
+          }
         }
       ],
       "exercises": [
@@ -397,6 +485,30 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Conclusion de la leçon : l’ovogenèse se déroule de façon discontinue, la spermatogenèse de façon continue."
+        },
+        {
+          "id": "premiere_d_svt_l03_gametogenese_p02_relier",
+          "type": "match",
+          "prompt": "L'ovogenèse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Début de l'ovogenèse",
+              "right": "Dans l'ovaire embryonnaire"
+            },
+            {
+              "left": "Accroissement de l'ovogonie",
+              "right": "Accumulation de réserves nutritives"
+            },
+            {
+              "left": "1re division de méiose de l'ovocyte I",
+              "right": "Ovocyte II et premier globule polaire"
+            },
+            {
+              "left": "Différenciation",
+              "right": "Absente de l'ovogenèse"
+            }
+          ],
+          "explanation": "L'ovogenèse n'a que trois phases : multiplication, accroissement, maturation. Elle commence dans l'ovaire embryonnaire, s'arrête avant la naissance et ne reprend qu'à la puberté : elle est discontinue. L'ovocyte I grossit en accumulant des réserves ; sa première division, inégale, donne un ovocyte II et un petit globule polaire."
         }
       ]
     },
@@ -523,6 +635,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Définition de la leçon : la deuxième division donne des haploïdes à partir d’haploïdes."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le bilan de la méiose",
+          "stepTheme": "Retenir : relier le bilan de la méiose",
+          "stepBadge": "Retenir : relier le bilan de la méiose",
+          "paragraphText": "La méiose fait passer de cellules diploïdes à des cellules haploïdes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l03_gametogenese_p03_relier",
+            "type": "match",
+            "prompt": "Le bilan de la méiose chez le mâle et chez la femelle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Division réductionnelle",
+                "right": "De diploïde à haploïde"
+              },
+              {
+                "left": "Division équationnelle",
+                "right": "D'haploïde à haploïde"
+              },
+              {
+                "left": "Un spermatocyte I",
+                "right": "Quatre spermatides"
+              },
+              {
+                "left": "Un ovocyte I",
+                "right": "Un ovule et deux globules polaires"
+              }
+            ],
+            "explanation": "La première division de méiose est réductionnelle : elle fait passer de 2n à n chromosomes. La deuxième est équationnelle : elle donne des cellules haploïdes à partir de cellules haploïdes. Chez le mâle, un spermatocyte I donne quatre spermatides ; chez la femelle, un ovocyte I donne un ovule et deux globules polaires."
+          }
         }
       ],
       "exercises": [
@@ -590,6 +734,30 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Définition de la leçon : la deuxième division donne des haploïdes à partir d’haploïdes."
+        },
+        {
+          "id": "premiere_d_svt_l03_gametogenese_p03_relier",
+          "type": "match",
+          "prompt": "Le bilan de la méiose chez le mâle et chez la femelle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Division réductionnelle",
+              "right": "De diploïde à haploïde"
+            },
+            {
+              "left": "Division équationnelle",
+              "right": "D'haploïde à haploïde"
+            },
+            {
+              "left": "Un spermatocyte I",
+              "right": "Quatre spermatides"
+            },
+            {
+              "left": "Un ovocyte I",
+              "right": "Un ovule et deux globules polaires"
+            }
+          ],
+          "explanation": "La première division de méiose est réductionnelle : elle fait passer de 2n à n chromosomes. La deuxième est équationnelle : elle donne des cellules haploïdes à partir de cellules haploïdes. Chez le mâle, un spermatocyte I donne quatre spermatides ; chez la femelle, un ovocyte I donne un ovule et deux globules polaires."
         }
       ]
     },
@@ -717,6 +885,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Conclusion de la leçon : quatre cellules filles haploïdes au terme de la méiose."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de la méiose",
+          "stepTheme": "Retenir : relier les phases de la méiose",
+          "stepBadge": "Retenir : relier les phases de la méiose",
+          "paragraphText": "Les centromères ne se clivent qu'à la deuxième division.\nAvant de continuer, vérifie que tu sais relier chaque phase à ce qui s'y passe, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l03_gametogenese_p04_relier",
+            "type": "match",
+            "prompt": "Le déroulement de la méiose : relie chaque phase à ce qui s'y passe.",
+            "pairs": [
+              {
+                "left": "Prophase I",
+                "right": "Appariement des homologues en bivalents"
+              },
+              {
+                "left": "Métaphase I",
+                "right": "Homologues de part et d'autre de l'équateur"
+              },
+              {
+                "left": "Anaphase I",
+                "right": "Homologues séparés, centromères intacts"
+              },
+              {
+                "left": "Anaphase II",
+                "right": "Clivage des centromères"
+              }
+            ],
+            "explanation": "En prophase I, les homologues s'apparient en bivalents. En métaphase I, chaque paire se place de part et d'autre du plan équatorial. En anaphase I, les homologues se séparent sans clivage des centromères. En anaphase II, les centromères se clivent et les chromatides se séparent ; la télophase II donne quatre cellules haploïdes."
+          }
         }
       ],
       "exercises": [
@@ -784,6 +984,30 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conclusion de la leçon : quatre cellules filles haploïdes au terme de la méiose."
+        },
+        {
+          "id": "premiere_d_svt_l03_gametogenese_p04_relier",
+          "type": "match",
+          "prompt": "Le déroulement de la méiose : relie chaque phase à ce qui s'y passe.",
+          "pairs": [
+            {
+              "left": "Prophase I",
+              "right": "Appariement des homologues en bivalents"
+            },
+            {
+              "left": "Métaphase I",
+              "right": "Homologues de part et d'autre de l'équateur"
+            },
+            {
+              "left": "Anaphase I",
+              "right": "Homologues séparés, centromères intacts"
+            },
+            {
+              "left": "Anaphase II",
+              "right": "Clivage des centromères"
+            }
+          ],
+          "explanation": "En prophase I, les homologues s'apparient en bivalents. En métaphase I, chaque paire se place de part et d'autre du plan équatorial. En anaphase I, les homologues se séparent sans clivage des centromères. En anaphase II, les centromères se clivent et les chromatides se séparent ; la télophase II donne quatre cellules haploïdes."
         }
       ]
     },
@@ -909,6 +1133,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Conclusion de la leçon : les brassages assurent la diversité biologique."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les brassages chromosomiques",
+          "stepTheme": "Retenir : relier les brassages chromosomiques",
+          "stepBadge": "Retenir : relier les brassages chromosomiques",
+          "paragraphText": "Les brassages font que chaque gamète est unique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l03_gametogenese_p05_relier",
+            "type": "match",
+            "prompt": "Les brassages chromosomiques et la diversité des gamètes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Brassage interchromosomique",
+                "right": "Répartition aléatoire en métaphase I"
+              },
+              {
+                "left": "Brassage intrachromosomique",
+                "right": "Échange de segments de chromatides"
+              },
+              {
+                "left": "Gamètes recombinés",
+                "right": "Nouvelles combinaisons d'allèles"
+              },
+              {
+                "left": "Conséquence des brassages",
+                "right": "Diversité biologique"
+              }
+            ],
+            "explanation": "En métaphase I, les chromosomes homologues se répartissent au hasard : c'est le brassage interchromosomique. Les crossing-over échangent des segments de chromatides entre homologues : c'est le brassage intrachromosomique. Ils produisent, en plus des gamètes parentaux, des gamètes recombinés, source de biodiversité."
+          }
         }
       ],
       "exercises": [
@@ -976,6 +1232,30 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conclusion de la leçon : les brassages assurent la diversité biologique."
+        },
+        {
+          "id": "premiere_d_svt_l03_gametogenese_p05_relier",
+          "type": "match",
+          "prompt": "Les brassages chromosomiques et la diversité des gamètes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Brassage interchromosomique",
+              "right": "Répartition aléatoire en métaphase I"
+            },
+            {
+              "left": "Brassage intrachromosomique",
+              "right": "Échange de segments de chromatides"
+            },
+            {
+              "left": "Gamètes recombinés",
+              "right": "Nouvelles combinaisons d'allèles"
+            },
+            {
+              "left": "Conséquence des brassages",
+              "right": "Diversité biologique"
+            }
+          ],
+          "explanation": "En métaphase I, les chromosomes homologues se répartissent au hasard : c'est le brassage interchromosomique. Les crossing-over échangent des segments de chromatides entre homologues : c'est le brassage intrachromosomique. Ils produisent, en plus des gamètes parentaux, des gamètes recombinés, source de biodiversité."
         }
       ]
     },
@@ -1102,6 +1382,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon cite la délétion du bras court du chromosome 5 comme cause de la maladie du cri du chat."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les aberrations chromosomiques",
+          "stepTheme": "Retenir : relier les aberrations chromosomiques",
+          "stepBadge": "Retenir : relier les aberrations chromosomiques",
+          "paragraphText": "Une méiose atypique produit des gamètes anormaux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l03_gametogenese_p06_relier",
+            "type": "match",
+            "prompt": "Méiose atypique et aberrations chromosomiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Non-disjonction",
+                "right": "Anomalie du nombre de chromosomes"
+              },
+              {
+                "left": "Trisomie 21",
+                "right": "Trois chromosomes 21"
+              },
+              {
+                "left": "Délétion du bras court du chromosome 5",
+                "right": "Maladie du cri du chat"
+              },
+              {
+                "left": "Translocation",
+                "right": "Fragment transféré sur un chromosome"
+              }
+            ],
+            "explanation": "La non-disjonction des homologues (1re division) ou des chromatides (2e division) donne des anomalies de nombre : trisomie 21, syndromes de Klinefelter, triplo-X, Turner. La délétion (perte d'un fragment, comme pour la maladie du cri du chat) et la translocation (transfert d'un fragment) sont des anomalies de structure."
+          }
         }
       ],
       "exercises": [
@@ -1169,6 +1481,30 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon cite la délétion du bras court du chromosome 5 comme cause de la maladie du cri du chat."
+        },
+        {
+          "id": "premiere_d_svt_l03_gametogenese_p06_relier",
+          "type": "match",
+          "prompt": "Méiose atypique et aberrations chromosomiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Non-disjonction",
+              "right": "Anomalie du nombre de chromosomes"
+            },
+            {
+              "left": "Trisomie 21",
+              "right": "Trois chromosomes 21"
+            },
+            {
+              "left": "Délétion du bras court du chromosome 5",
+              "right": "Maladie du cri du chat"
+            },
+            {
+              "left": "Translocation",
+              "right": "Fragment transféré sur un chromosome"
+            }
+          ],
+          "explanation": "La non-disjonction des homologues (1re division) ou des chromatides (2e division) donne des anomalies de nombre : trisomie 21, syndromes de Klinefelter, triplo-X, Turner. La délétion (perte d'un fragment, comme pour la maladie du cri du chat) et la translocation (transfert d'un fragment) sont des anomalies de structure."
         }
       ]
     }

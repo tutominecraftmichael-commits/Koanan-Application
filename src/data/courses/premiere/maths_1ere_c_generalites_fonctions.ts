@@ -162,6 +162,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C'est la définition de la surjection, étudiée au point suivant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier applications et injections",
+          "stepTheme": "Retenir : relier applications et injections",
+          "stepBadge": "Retenir : relier applications et injections",
+          "paragraphText": "Une injection n'envoie jamais deux éléments différents sur la même image.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_relier",
+            "type": "match",
+            "prompt": "Applications et applications injectives de $E$ dans $F$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Image de $x$ par $f$",
+                "right": "Le nombre $y = f(x)$"
+              },
+              {
+                "left": "Antécédent de $y$ par $f$",
+                "right": "Un $x$ de $E$ tel que $f(x) = y$"
+              },
+              {
+                "left": "Application injective",
+                "right": "Au plus un antécédent pour tout élément de $F$"
+              },
+              {
+                "left": "$f(a) = f(b)$ implique $a = b$",
+                "right": "Caractérisation de l'injection"
+              }
+            ],
+            "explanation": "Une application associe à tout $x$ de $E$ une image $f(x)$ dans $F$ ; $x$ est un antécédent de $f(x)$. $f$ est injective si tout élément de $F$ a au plus un antécédent, ce qui revient à : $f(a) = f(b)$ implique $a = b$. « Au moins un » caractérise la surjection."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est la définition de la surjection, étudiée au point suivant."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_relier",
+          "type": "match",
+          "prompt": "Applications et applications injectives de $E$ dans $F$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Image de $x$ par $f$",
+              "right": "Le nombre $y = f(x)$"
+            },
+            {
+              "left": "Antécédent de $y$ par $f$",
+              "right": "Un $x$ de $E$ tel que $f(x) = y$"
+            },
+            {
+              "left": "Application injective",
+              "right": "Au plus un antécédent pour tout élément de $F$"
+            },
+            {
+              "left": "$f(a) = f(b)$ implique $a = b$",
+              "right": "Caractérisation de l'injection"
+            }
+          ],
+          "explanation": "Une application associe à tout $x$ de $E$ une image $f(x)$ dans $F$ ; $x$ est un antécédent de $f(x)$. $f$ est injective si tout élément de $F$ a au plus un antécédent, ce qui revient à : $f(a) = f(b)$ implique $a = b$. « Au moins un » caractérise la surjection."
         }
       ]
     },
@@ -393,6 +449,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un élément de l'ensemble d'arrivée sans antécédent suffit à faire échouer la surjectivité : tout dépend donc de cet ensemble."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier surjections et bijections",
+          "stepTheme": "Retenir : relier surjections et bijections",
+          "stepBadge": "Retenir : relier surjections et bijections",
+          "paragraphText": "La bijection réunit le « au plus un » et le « au moins un ».\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_relier",
+            "type": "match",
+            "prompt": "Applications surjectives et bijectives de $E$ dans $F$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Application surjective",
+                "right": "Au moins un antécédent pour chaque élément"
+              },
+              {
+                "left": "Application bijective",
+                "right": "Un unique antécédent pour chaque élément"
+              },
+              {
+                "left": "$x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$",
+                "right": "Antécédent de $y$ : $-\\sqrt{y}$"
+              },
+              {
+                "left": "Même formule, autre ensemble d'arrivée",
+                "right": "Surjectivité qui peut changer"
+              }
+            ],
+            "explanation": "Surjective : tout élément de $F$ a au moins un antécédent ; bijective : exactement un, c'est-à-dire injective et surjective. $x \\mapsto x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ est bijective : l'unique antécédent négatif de $y \\geq 0$ est $-\\sqrt{y}$. La surjectivité dépend de l'ensemble d'arrivée."
+          }
         }
       ],
       "exercises": [
@@ -473,6 +561,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un élément de l'ensemble d'arrivée sans antécédent suffit à faire échouer la surjectivité : tout dépend donc de cet ensemble."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_relier",
+          "type": "match",
+          "prompt": "Applications surjectives et bijectives de $E$ dans $F$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Application surjective",
+              "right": "Au moins un antécédent pour chaque élément"
+            },
+            {
+              "left": "Application bijective",
+              "right": "Un unique antécédent pour chaque élément"
+            },
+            {
+              "left": "$x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$",
+              "right": "Antécédent de $y$ : $-\\sqrt{y}$"
+            },
+            {
+              "left": "Même formule, autre ensemble d'arrivée",
+              "right": "Surjectivité qui peut changer"
+            }
+          ],
+          "explanation": "Surjective : tout élément de $F$ a au moins un antécédent ; bijective : exactement un, c'est-à-dire injective et surjective. $x \\mapsto x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ est bijective : l'unique antécédent négatif de $y \\geq 0$ est $-\\sqrt{y}$. La surjectivité dépend de l'ensemble d'arrivée."
         }
       ]
     },
@@ -624,6 +736,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Il faut l'unicité de l'antécédent, c'est-à-dire la bijectivité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la bijection réciproque",
+          "stepTheme": "Retenir : relier la bijection réciproque",
+          "stepBadge": "Retenir : relier la bijection réciproque",
+          "paragraphText": "La réciproque renvoie chaque image vers son unique antécédent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_relier",
+            "type": "match",
+            "prompt": "Bijection réciproque d'une bijection $f$ de $E$ dans $F$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f^{-1}$",
+                "right": "Associe à chaque élément de $F$ son antécédent"
+              },
+              {
+                "left": "Courbes de $f$ et de $f^{-1}$",
+                "right": "Symétriques par rapport à la droite $y = x$"
+              },
+              {
+                "left": "Réciproque de $\\sqrt{x}$ sur $\\mathbb{R}_+$",
+                "right": "La fonction carré sur $\\mathbb{R}_+$"
+              },
+              {
+                "left": "Réciproque de $f^{-1}$",
+                "right": "La bijection $f$ elle-même"
+              }
+            ],
+            "explanation": "$f^{-1}$ va de $F$ vers $E$ et renvoie chaque élément vers son unique antécédent ; elle n'existe que si $f$ est bijective. Dans un repère orthonormé, les courbes de $f$ et $f^{-1}$ sont symétriques par rapport à la première bissectrice. La réciproque de $\\sqrt{x}$ sur $\\mathbb{R}_+$ est le carré, et $(f^{-1})^{-1} = f$."
+          }
         }
       ],
       "exercises": [
@@ -704,6 +848,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Il faut l'unicité de l'antécédent, c'est-à-dire la bijectivité."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_relier",
+          "type": "match",
+          "prompt": "Bijection réciproque d'une bijection $f$ de $E$ dans $F$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f^{-1}$",
+              "right": "Associe à chaque élément de $F$ son antécédent"
+            },
+            {
+              "left": "Courbes de $f$ et de $f^{-1}$",
+              "right": "Symétriques par rapport à la droite $y = x$"
+            },
+            {
+              "left": "Réciproque de $\\sqrt{x}$ sur $\\mathbb{R}_+$",
+              "right": "La fonction carré sur $\\mathbb{R}_+$"
+            },
+            {
+              "left": "Réciproque de $f^{-1}$",
+              "right": "La bijection $f$ elle-même"
+            }
+          ],
+          "explanation": "$f^{-1}$ va de $F$ vers $E$ et renvoie chaque élément vers son unique antécédent ; elle n'existe que si $f$ est bijective. Dans un repère orthonormé, les courbes de $f$ et $f^{-1}$ sont symétriques par rapport à la première bissectrice. La réciproque de $\\sqrt{x}$ sur $\\mathbb{R}_+$ est le carré, et $(f^{-1})^{-1} = f$."
         }
       ]
     },
@@ -859,6 +1027,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le domaine est celui des fonctions de départ, pas celui de l'expression simplifiée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier restriction et opérations",
+          "stepTheme": "Retenir : relier restriction et opérations",
+          "stepBadge": "Retenir : relier restriction et opérations",
+          "paragraphText": "Chaque opération sur les fonctions a son ensemble de définition.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_relier",
+            "type": "match",
+            "prompt": "Restriction et opérations sur les fonctions $f$ et $g$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Restriction de $f$ à $A$",
+                "right": "Même règle, sur $A$ seulement"
+              },
+              {
+                "left": "$D_{f + g}$",
+                "right": "$D_f \\cap D_g$"
+              },
+              {
+                "left": "Domaine de $\\frac{f}{g}$",
+                "right": "$D_f \\cap D_g$ privé des zéros de $g$"
+              },
+              {
+                "left": "$\\frac{x + 1}{x - 1} \\times (x - 1)$",
+                "right": "$x + 1$, pour $x \\neq 1$"
+              }
+            ],
+            "explanation": "La restriction garde la règle de calcul sur une partie $A$ de l'ensemble de définition. Somme et produit sont définis sur $D_f \\cap D_g$ ; le quotient exige en plus $g(x) \\neq 0$. Simplifier $\\frac{x + 1}{x - 1} \\times (x - 1)$ en $x + 1$ ne supprime pas la valeur interdite $1$."
+          }
         }
       ],
       "exercises": [
@@ -939,6 +1139,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le domaine est celui des fonctions de départ, pas celui de l'expression simplifiée."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_relier",
+          "type": "match",
+          "prompt": "Restriction et opérations sur les fonctions $f$ et $g$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Restriction de $f$ à $A$",
+              "right": "Même règle, sur $A$ seulement"
+            },
+            {
+              "left": "$D_{f + g}$",
+              "right": "$D_f \\cap D_g$"
+            },
+            {
+              "left": "Domaine de $\\frac{f}{g}$",
+              "right": "$D_f \\cap D_g$ privé des zéros de $g$"
+            },
+            {
+              "left": "$\\frac{x + 1}{x - 1} \\times (x - 1)$",
+              "right": "$x + 1$, pour $x \\neq 1$"
+            }
+          ],
+          "explanation": "La restriction garde la règle de calcul sur une partie $A$ de l'ensemble de définition. Somme et produit sont définis sur $D_f \\cap D_g$ ; le quotient exige en plus $g(x) \\neq 0$. Simplifier $\\frac{x + 1}{x - 1} \\times (x - 1)$ en $x + 1$ ne supprime pas la valeur interdite $1$."
         }
       ]
     },
@@ -1091,6 +1315,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La comparaison sur $I$ est une propriété valable en chaque point de $I$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la comparaison de fonctions",
+          "stepTheme": "Retenir : relier la comparaison de fonctions",
+          "stepBadge": "Retenir : relier la comparaison de fonctions",
+          "paragraphText": "Comparer deux fonctions, c'est étudier le signe de leur différence.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_relier",
+            "type": "match",
+            "prompt": "Comparaison de deux fonctions sur un intervalle $I$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f \\leq g$ sur $I$",
+                "right": "$f(x) \\leq g(x)$ pour tout $x$ de $I$"
+              },
+              {
+                "left": "$(C_f)$ au-dessous de $(C_g)$ sur $I$",
+                "right": "Lecture graphique de la comparaison"
+              },
+              {
+                "left": "$x^2 + 1 - 2x$",
+                "right": "$(x - 1)^2$, positif ou nul"
+              },
+              {
+                "left": "$x^2 + 1$ et $2x$ sur $\\mathbb{R}$",
+                "right": "$x^2 + 1 \\geq 2x$"
+              }
+            ],
+            "explanation": "$f \\leq g$ sur $I$ si l'inégalité vaut pour tout $x$ de $I$, pas en un seul point. On étudie le signe de $f(x) - g(x)$, ou la position des courbes. $x^2 + 1 - 2x = (x - 1)^2 \\geq 0$, donc $x^2 + 1 \\geq 2x$ pour tout réel $x$."
+          }
         }
       ],
       "exercises": [
@@ -1171,6 +1427,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La comparaison sur $I$ est une propriété valable en chaque point de $I$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_relier",
+          "type": "match",
+          "prompt": "Comparaison de deux fonctions sur un intervalle $I$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f \\leq g$ sur $I$",
+              "right": "$f(x) \\leq g(x)$ pour tout $x$ de $I$"
+            },
+            {
+              "left": "$(C_f)$ au-dessous de $(C_g)$ sur $I$",
+              "right": "Lecture graphique de la comparaison"
+            },
+            {
+              "left": "$x^2 + 1 - 2x$",
+              "right": "$(x - 1)^2$, positif ou nul"
+            },
+            {
+              "left": "$x^2 + 1$ et $2x$ sur $\\mathbb{R}$",
+              "right": "$x^2 + 1 \\geq 2x$"
+            }
+          ],
+          "explanation": "$f \\leq g$ sur $I$ si l'inégalité vaut pour tout $x$ de $I$, pas en un seul point. On étudie le signe de $f(x) - g(x)$, ou la position des courbes. $x^2 + 1 - 2x = (x - 1)^2 \\geq 0$, donc $x^2 + 1 \\geq 2x$ pour tout réel $x$."
         }
       ]
     },
@@ -1327,6 +1607,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On calcule d'abord $f(x)$, puis on applique $g$ au résultat."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la composition de fonctions",
+          "stepTheme": "Retenir : relier la composition de fonctions",
+          "stepBadge": "Retenir : relier la composition de fonctions",
+          "paragraphText": "Dans $g \\circ f$, on applique d'abord $f$, puis $g$.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_relier",
+            "type": "match",
+            "prompt": "Composition de fonctions, avec $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$g \\circ f(x)$ en général",
+                "right": "$g[f(x)]$"
+              },
+              {
+                "left": "$x \\in D_{g \\circ f}$",
+                "right": "$x \\in D_f$ et $f(x) \\in D_g$"
+              },
+              {
+                "left": "$g \\circ f(x)$ pour ces $f$ et $g$",
+                "right": "$\\frac{1 + 2x^2}{1 - x^2}$"
+              },
+              {
+                "left": "$f^{-1} \\circ f$, $f$ bijective",
+                "right": "L'application identique"
+              }
+            ],
+            "explanation": "$g \\circ f(x) = g[f(x)]$ : on applique $f$, puis $g$. Il faut $x \\neq 0$ et $\\frac{1}{x^2} \\neq 1$, soit $x \\neq \\pm 1$. Alors $g \\circ f(x) = \\frac{\\frac{1}{x^2} + 2}{\\frac{1}{x^2} - 1} = \\frac{1 + 2x^2}{1 - x^2}$. Une bijection composée avec sa réciproque donne l'identité."
+          }
         }
       ],
       "exercises": [
@@ -1407,6 +1719,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On calcule d'abord $f(x)$, puis on applique $g$ au résultat."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_relier",
+          "type": "match",
+          "prompt": "Composition de fonctions, avec $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$g \\circ f(x)$ en général",
+              "right": "$g[f(x)]$"
+            },
+            {
+              "left": "$x \\in D_{g \\circ f}$",
+              "right": "$x \\in D_f$ et $f(x) \\in D_g$"
+            },
+            {
+              "left": "$g \\circ f(x)$ pour ces $f$ et $g$",
+              "right": "$\\frac{1 + 2x^2}{1 - x^2}$"
+            },
+            {
+              "left": "$f^{-1} \\circ f$, $f$ bijective",
+              "right": "L'application identique"
+            }
+          ],
+          "explanation": "$g \\circ f(x) = g[f(x)]$ : on applique $f$, puis $g$. Il faut $x \\neq 0$ et $\\frac{1}{x^2} \\neq 1$, soit $x \\neq \\pm 1$. Alors $g \\circ f(x) = \\frac{\\frac{1}{x^2} + 2}{\\frac{1}{x^2} - 1} = \\frac{1 + 2x^2}{1 - x^2}$. Une bijection composée avec sa réciproque donne l'identité."
         }
       ]
     },
@@ -1563,6 +1899,38 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les deux changements de signe combinés donnent la symétrie centrale de centre $O$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les courbes associées",
+          "stepTheme": "Retenir : relier les courbes associées",
+          "stepBadge": "Retenir : relier les courbes associées",
+          "paragraphText": "Chaque modification de l'écriture se lit comme une transformation de la courbe.\nAvant de continuer, vérifie que tu sais relier chaque fonction à la transformation de $(C_f)$, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_relier",
+            "type": "match",
+            "prompt": "Représentations graphiques de fonctions associées à $f$ dans un repère $(O, I, J)$ : relie chaque fonction à la transformation de $(C_f)$.",
+            "pairs": [
+              {
+                "left": "$x \\mapsto f(x - a)$",
+                "right": "Translation de vecteur $a\\overrightarrow{OI}$"
+              },
+              {
+                "left": "$x \\mapsto f(x) + b$",
+                "right": "Translation de vecteur $b\\overrightarrow{OJ}$"
+              },
+              {
+                "left": "$x \\mapsto f(-x)$",
+                "right": "Symétrie orthogonale d'axe $(OJ)$"
+              },
+              {
+                "left": "$x \\mapsto -f(-x)$",
+                "right": "Symétrie de centre $O$"
+              }
+            ],
+            "explanation": "Un décalage dans la variable déplace la courbe horizontalement, un décalage ajouté verticalement. $f(-x)$ donne la symétrie d'axe $(OJ)$, $-f(x)$ celle d'axe $(OI)$, et $-f(-x)$ combine les deux : la symétrie de centre $O$. Ainsi $f(x - 3) + 1$ correspond à la translation de vecteur $3\\overrightarrow{OI} + \\overrightarrow{OJ}$."
+          }
         }
       ],
       "exercises": [
@@ -1643,6 +2011,30 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les deux changements de signe combinés donnent la symétrie centrale de centre $O$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_relier",
+          "type": "match",
+          "prompt": "Représentations graphiques de fonctions associées à $f$ dans un repère $(O, I, J)$ : relie chaque fonction à la transformation de $(C_f)$.",
+          "pairs": [
+            {
+              "left": "$x \\mapsto f(x - a)$",
+              "right": "Translation de vecteur $a\\overrightarrow{OI}$"
+            },
+            {
+              "left": "$x \\mapsto f(x) + b$",
+              "right": "Translation de vecteur $b\\overrightarrow{OJ}$"
+            },
+            {
+              "left": "$x \\mapsto f(-x)$",
+              "right": "Symétrie orthogonale d'axe $(OJ)$"
+            },
+            {
+              "left": "$x \\mapsto -f(-x)$",
+              "right": "Symétrie de centre $O$"
+            }
+          ],
+          "explanation": "Un décalage dans la variable déplace la courbe horizontalement, un décalage ajouté verticalement. $f(-x)$ donne la symétrie d'axe $(OJ)$, $-f(x)$ celle d'axe $(OI)$, et $-f(-x)$ combine les deux : la symétrie de centre $O$. Ainsi $f(x - 3) + 1$ correspond à la translation de vecteur $3\\overrightarrow{OI} + \\overrightarrow{OJ}$."
         }
       ]
     }

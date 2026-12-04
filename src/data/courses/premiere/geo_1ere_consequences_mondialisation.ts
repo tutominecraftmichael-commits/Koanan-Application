@@ -161,6 +161,38 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la place reconnue aux pays émergents et nouvellement industrialisés dans les échanges."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'essor des échanges",
+          "stepTheme": "Retenir : relier l'essor des échanges",
+          "stepBadge": "Retenir : relier l'essor des échanges",
+          "paragraphText": "Les échanges internationaux croissent vite, mais restent dominés par le Nord.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_relier",
+            "type": "match",
+            "prompt": "L'essor des échanges internationaux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Espace terrestre",
+                "right": "Devenu un unique marché"
+              },
+              {
+                "left": "70 %",
+                "right": "Part du commerce mondial des trois pôles"
+              },
+              {
+                "left": "Brésil, Mexique, Taïwan",
+                "right": "Nouveaux pays industrialisés"
+              },
+              {
+                "left": "Réseaux commerciaux",
+                "right": "Formés à l'échelle du monde"
+              }
+            ],
+            "explanation": "Avec la mondialisation, l'espace terrestre devient un unique marché et des réseaux commerciaux se forment à l'échelle du monde. Les échanges croissent plus vite que la production (près de +10 % d'importations en 2006). Mais 70 % du commerce se fait entre les trois pôles du Nord, même si des pays comme le Brésil, le Mexique ou Taïwan exportent des produits manufacturés."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la place reconnue aux pays émergents et nouvellement industrialisés dans les échanges."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_relier",
+          "type": "match",
+          "prompt": "L'essor des échanges internationaux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Espace terrestre",
+              "right": "Devenu un unique marché"
+            },
+            {
+              "left": "70 %",
+              "right": "Part du commerce mondial des trois pôles"
+            },
+            {
+              "left": "Brésil, Mexique, Taïwan",
+              "right": "Nouveaux pays industrialisés"
+            },
+            {
+              "left": "Réseaux commerciaux",
+              "right": "Formés à l'échelle du monde"
+            }
+          ],
+          "explanation": "Avec la mondialisation, l'espace terrestre devient un unique marché et des réseaux commerciaux se forment à l'échelle du monde. Les échanges croissent plus vite que la production (près de +10 % d'importations en 2006). Mais 70 % du commerce se fait entre les trois pôles du Nord, même si des pays comme le Brésil, le Mexique ou Taïwan exportent des produits manufacturés."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La France est donnée comme première destination touristique au monde."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier migrations et tourisme",
+          "stepTheme": "Retenir : relier migrations et tourisme",
+          "stepBadge": "Retenir : relier migrations et tourisme",
+          "paragraphText": "La mondialisation fait circuler des centaines de millions de personnes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_relier",
+            "type": "match",
+            "prompt": "La mobilité des hommes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Migration",
+                "right": "Transfert de la résidence vers un autre lieu"
+              },
+              {
+                "left": "Touriste selon l'OMT",
+                "right": "Séjourne au moins 24 heures"
+              },
+              {
+                "left": "800 millions",
+                "right": "Arrivées de touristes en 2005"
+              },
+              {
+                "left": "France",
+                "right": "Première destination touristique mondiale"
+              }
+            ],
+            "explanation": "Une migration transfère la résidence d'une personne vers un autre lieu. Pour l'OMT, le touriste séjourne au moins 24 heures dans le lieu visité. En 2005, on compte 800 millions d'arrivées de touristes, grâce à des niveaux de vie plus élevés et des transports plus performants. La France est la première destination ; les pays développés sont à la fois émetteurs et récepteurs."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La France est donnée comme première destination touristique au monde."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_relier",
+          "type": "match",
+          "prompt": "La mobilité des hommes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Migration",
+              "right": "Transfert de la résidence vers un autre lieu"
+            },
+            {
+              "left": "Touriste selon l'OMT",
+              "right": "Séjourne au moins 24 heures"
+            },
+            {
+              "left": "800 millions",
+              "right": "Arrivées de touristes en 2005"
+            },
+            {
+              "left": "France",
+              "right": "Première destination touristique mondiale"
+            }
+          ],
+          "explanation": "Une migration transfère la résidence d'une personne vers un autre lieu. Pour l'OMT, le touriste séjourne au moins 24 heures dans le lieu visité. En 2005, on compte 800 millions d'arrivées de touristes, grâce à des niveaux de vie plus élevés et des transports plus performants. La France est la première destination ; les pays développés sont à la fois émetteurs et récepteurs."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "CNN est citée en premier parmi les chaînes des membres de la triade."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier capitaux et information",
+          "stepTheme": "Retenir : relier capitaux et information",
+          "stepBadge": "Retenir : relier capitaux et information",
+          "paragraphText": "Capitaux et information circulent en permanence, mais restent concentrés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_relier",
+            "type": "match",
+            "prompt": "Les flux de capitaux et la circulation de l'information : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Moins de 25 %",
+                "right": "Part des IDE vers les pays pauvres"
+              },
+              {
+                "left": "CNN, BBC, France 24",
+                "right": "Chaînes de la triade"
+              },
+              {
+                "left": "Satellites",
+                "right": "Couverture médiatique planétaire"
+              },
+              {
+                "left": "Internet",
+                "right": "Rend l'information plus fluide"
+              }
+            ],
+            "explanation": "Moins de 25 % des investissements directs à l'étranger vont vers les pays pauvres. L'information est maîtrisée par la triade (CNN, Fox News, BBC, France 24). Les satellites donnent une couverture planétaire et Internet rend l'information plus fluide, mais certains espaces restent enclavés."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "CNN est citée en premier parmi les chaînes des membres de la triade."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_relier",
+          "type": "match",
+          "prompt": "Les flux de capitaux et la circulation de l'information : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Moins de 25 %",
+              "right": "Part des IDE vers les pays pauvres"
+            },
+            {
+              "left": "CNN, BBC, France 24",
+              "right": "Chaînes de la triade"
+            },
+            {
+              "left": "Satellites",
+              "right": "Couverture médiatique planétaire"
+            },
+            {
+              "left": "Internet",
+              "right": "Rend l'information plus fluide"
+            }
+          ],
+          "explanation": "Moins de 25 % des investissements directs à l'étranger vont vers les pays pauvres. L'information est maîtrisée par la triade (CNN, Fox News, BBC, France 24). Les satellites donnent une couverture planétaire et Internet rend l'information plus fluide, mais certains espaces restent enclavés."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois domaines cités par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les avantages de la mondialisation",
+          "stepTheme": "Retenir : relier les avantages de la mondialisation",
+          "stepBadge": "Retenir : relier les avantages de la mondialisation",
+          "paragraphText": "La mondialisation offre des marchés plus vastes et diffuse les technologies.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_relier",
+            "type": "match",
+            "prompt": "Les avantages de la mondialisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Depuis 1960",
+                "right": "Échanges de marchandises triplés"
+              },
+              {
+                "left": "Diffusion des technologies",
+                "right": "Rattrapage des pays en développement"
+              },
+              {
+                "left": "Asie de l'Est",
+                "right": "Devenue prospère grâce à l'ouverture"
+              },
+              {
+                "left": "Économies nationales",
+                "right": "Rendues interdépendantes"
+              }
+            ],
+            "explanation": "Les échanges de marchandises ont triplé depuis 1960. La diffusion des technologies permet le rattrapage de nombreux pays en développement : les pays d'Asie de l'Est, parmi les plus pauvres, sont devenus prospères grâce à des politiques tournées vers l'extérieur. La mondialisation rend les économies interdépendantes, et la concurrence persiste."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois domaines cités par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_relier",
+          "type": "match",
+          "prompt": "Les avantages de la mondialisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Depuis 1960",
+              "right": "Échanges de marchandises triplés"
+            },
+            {
+              "left": "Diffusion des technologies",
+              "right": "Rattrapage des pays en développement"
+            },
+            {
+              "left": "Asie de l'Est",
+              "right": "Devenue prospère grâce à l'ouverture"
+            },
+            {
+              "left": "Économies nationales",
+              "right": "Rendues interdépendantes"
+            }
+          ],
+          "explanation": "Les échanges de marchandises ont triplé depuis 1960. La diffusion des technologies permet le rattrapage de nombreux pays en développement : les pays d'Asie de l'Est, parmi les plus pauvres, sont devenus prospères grâce à des politiques tournées vers l'extérieur. La mondialisation rend les économies interdépendantes, et la concurrence persiste."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la précision ajoutée à la fin de cette partie de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la domination de la triade",
+          "stepTheme": "Retenir : relier la domination de la triade",
+          "stepBadge": "Retenir : relier la domination de la triade",
+          "paragraphText": "La triade concentre décisions, capitaux et échanges.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_relier",
+            "type": "match",
+            "prompt": "Une mondialisation déséquilibrée dominée par la triade : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Triade",
+                "right": "États-Unis, Union européenne, Japon"
+              },
+              {
+                "left": "New York, Londres, Tokyo",
+                "right": "Réseau financier actif 24 heures sur 24"
+              },
+              {
+                "left": "85 %",
+                "right": "Capitalisation boursière de la triade"
+              },
+              {
+                "left": "La moitié",
+                "right": "Échanges mondiaux entre pays développés"
+              }
+            ],
+            "explanation": "La triade (États-Unis, Union européenne, Japon) forme le centre du monde. New York, Londres et Tokyo constituent un réseau financier actif 24 heures sur 24. La triade concentre 85 % de la capitalisation boursière, et les échanges entre pays développés font à eux seuls la moitié des échanges mondiaux."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la précision ajoutée à la fin de cette partie de la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_relier",
+          "type": "match",
+          "prompt": "Une mondialisation déséquilibrée dominée par la triade : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Triade",
+              "right": "États-Unis, Union européenne, Japon"
+            },
+            {
+              "left": "New York, Londres, Tokyo",
+              "right": "Réseau financier actif 24 heures sur 24"
+            },
+            {
+              "left": "85 %",
+              "right": "Capitalisation boursière de la triade"
+            },
+            {
+              "left": "La moitié",
+              "right": "Échanges mondiaux entre pays développés"
+            }
+          ],
+          "explanation": "La triade (États-Unis, Union européenne, Japon) forme le centre du monde. New York, Londres et Tokyo constituent un réseau financier actif 24 heures sur 24. La triade concentre 85 % de la capitalisation boursière, et les échanges entre pays développés font à eux seuls la moitié des échanges mondiaux."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Elle est classée parmi les inconvénients, avec l'hégémonie de la triade."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les périphéries",
+          "stepTheme": "Retenir : relier les périphéries",
+          "stepBadge": "Retenir : relier les périphéries",
+          "paragraphText": "Intégrées ou enclavées, les périphéries restent dépendantes du Nord.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_relier",
+            "type": "match",
+            "prompt": "Les périphéries de la mondialisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Périphéries intégrées",
+                "right": "Littoraux et pays émergents"
+              },
+              {
+                "left": "Périphéries enclavées",
+                "right": "Pays enclavés d'Afrique ou d'Asie centrale"
+              },
+              {
+                "left": "Un quart",
+                "right": "Part des pays en développement aux échanges"
+              },
+              {
+                "left": "Un ou deux produits primaires",
+                "right": "Base des exportations des pays pauvres"
+              }
+            ],
+            "explanation": "Les périphéries intégrées (littoraux, pays émergents d'Asie ou d'Amérique latine) reçoivent des investissements. Les périphéries enclavées, souvent en Afrique, en Asie centrale ou en Amérique latine, gardent des relations limitées avec la triade. Les pays en développement font un quart des échanges pour trois quarts de la population et dépendent d'un ou deux produits primaires."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Elle est classée parmi les inconvénients, avec l'hégémonie de la triade."
+        },
+        {
+          "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_relier",
+          "type": "match",
+          "prompt": "Les périphéries de la mondialisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Périphéries intégrées",
+              "right": "Littoraux et pays émergents"
+            },
+            {
+              "left": "Périphéries enclavées",
+              "right": "Pays enclavés d'Afrique ou d'Asie centrale"
+            },
+            {
+              "left": "Un quart",
+              "right": "Part des pays en développement aux échanges"
+            },
+            {
+              "left": "Un ou deux produits primaires",
+              "right": "Base des exportations des pays pauvres"
+            }
+          ],
+          "explanation": "Les périphéries intégrées (littoraux, pays émergents d'Asie ou d'Amérique latine) reçoivent des investissements. Les périphéries enclavées, souvent en Afrique, en Asie centrale ou en Amérique latine, gardent des relations limitées avec la triade. Les pays en développement font un quart des échanges pour trois quarts de la population et dépendent d'un ou deux produits primaires."
         }
       ]
     }

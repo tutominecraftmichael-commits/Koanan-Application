@@ -10,7 +10,9 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
     "terminale_d"
   ],
   "order": 11,
-  "orderForGrades": {"terminale_c":11.5},
+  "orderForGrades": {
+    "terminale_c": 11.5
+  },
   "title": "Leçon 11 : Statistiques",
   "summary": "Série statistique double, tableaux de contingence et séries marginales, nuage de points et point moyen, covariance, coefficient de corrélation linéaire, droites de régression et estimation.",
   "contentVersion": 2,
@@ -176,6 +178,38 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Une série double croise deux caractères : les tableaux « poids / âge » définissent une série double, alors que « notes / effectif » est une série simple."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tableau de contingence",
+          "stepTheme": "Retenir : relier le tableau de contingence",
+          "stepBadge": "Retenir : relier le tableau de contingence",
+          "paragraphText": "Une série double se lit dans un tableau de contingence.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_statistiques_l11_statistiques_p01_relier",
+            "type": "match",
+            "prompt": "Série statistique double et tableau de contingence ($X$ en colonnes, $Y$ en lignes) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Effectif marginal de $X = x_i$",
+                "right": "Somme de la colonne $X = x_i$"
+              },
+              {
+                "left": "Série marginale de $Y$",
+                "right": "Sommes des lignes"
+              },
+              {
+                "left": "Fréquence marginale $f_i$",
+                "right": "$\\frac{n_i}{n}$"
+              },
+              {
+                "left": "Tableau « notes / effectif »",
+                "right": "Un seul caractère : pas une série double"
+              }
+            ],
+            "explanation": "Une série double porte sur deux caractères $X$ et $Y$ d'une même population. L'effectif marginal d'une valeur de $X$ est la somme de sa colonne ; la série marginale de $Y$ s'obtient avec les sommes des lignes. La fréquence marginale est $\\frac{n_i}{n}$."
+          }
         }
       ],
       "exercises": [
@@ -256,6 +290,30 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une série double croise deux caractères : les tableaux « poids / âge » définissent une série double, alors que « notes / effectif » est une série simple."
+        },
+        {
+          "id": "terminale_c_maths_statistiques_l11_statistiques_p01_relier",
+          "type": "match",
+          "prompt": "Série statistique double et tableau de contingence ($X$ en colonnes, $Y$ en lignes) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Effectif marginal de $X = x_i$",
+              "right": "Somme de la colonne $X = x_i$"
+            },
+            {
+              "left": "Série marginale de $Y$",
+              "right": "Sommes des lignes"
+            },
+            {
+              "left": "Fréquence marginale $f_i$",
+              "right": "$\\frac{n_i}{n}$"
+            },
+            {
+              "left": "Tableau « notes / effectif »",
+              "right": "Un seul caractère : pas une série double"
+            }
+          ],
+          "explanation": "Une série double porte sur deux caractères $X$ et $Y$ d'une même population. L'effectif marginal d'une valeur de $X$ est la somme de sa colonne ; la série marginale de $Y$ s'obtient avec les sommes des lignes. La fréquence marginale est $\\frac{n_i}{n}$."
         }
       ]
     },
@@ -414,6 +472,38 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le poids moyen est Ȳ = (15 + 20 + 25 + 30)/4 = 90/4 = 22,5."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le point moyen",
+          "stepTheme": "Retenir : relier le point moyen",
+          "stepBadge": "Retenir : relier le point moyen",
+          "paragraphText": "Le point moyen a pour coordonnées les deux moyennes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_statistiques_l11_statistiques_p02_relier",
+            "type": "match",
+            "prompt": "Nuage de points et point moyen ; âges $X = 7, 3, 12, 8$ et poids $Y = 15, 20, 25, 30$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point moyen $G$",
+                "right": "$(\\bar{X} ; \\bar{Y})$"
+              },
+              {
+                "left": "$(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+                "right": "$G(6 ; 8)$"
+              },
+              {
+                "left": "Âge moyen",
+                "right": "$7{,}5$"
+              },
+              {
+                "left": "Poids moyen",
+                "right": "$22{,}5$"
+              }
+            ],
+            "explanation": "$G$ a pour abscisse la moyenne de $X$ et pour ordonnée la moyenne de $Y$. Pour la série de 5 points : $\\bar{X} = \\frac{30}{5} = 6$ et $\\bar{Y} = \\frac{40}{5} = 8$. Âge moyen : $\\frac{30}{4} = 7{,}5$ ; poids moyen : $\\frac{90}{4} = 22{,}5$."
+          }
         }
       ],
       "exercises": [
@@ -494,6 +584,30 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le poids moyen est Ȳ = (15 + 20 + 25 + 30)/4 = 90/4 = 22,5."
+        },
+        {
+          "id": "terminale_c_maths_statistiques_l11_statistiques_p02_relier",
+          "type": "match",
+          "prompt": "Nuage de points et point moyen ; âges $X = 7, 3, 12, 8$ et poids $Y = 15, 20, 25, 30$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point moyen $G$",
+              "right": "$(\\bar{X} ; \\bar{Y})$"
+            },
+            {
+              "left": "$(1 ; 2), (4 ; 7), (7 ; 8), (8 ; 10), (10 ; 13)$",
+              "right": "$G(6 ; 8)$"
+            },
+            {
+              "left": "Âge moyen",
+              "right": "$7{,}5$"
+            },
+            {
+              "left": "Poids moyen",
+              "right": "$22{,}5$"
+            }
+          ],
+          "explanation": "$G$ a pour abscisse la moyenne de $X$ et pour ordonnée la moyenne de $Y$. Pour la série de 5 points : $\\bar{X} = \\frac{30}{5} = 6$ et $\\bar{Y} = \\frac{40}{5} = 8$. Âge moyen : $\\frac{30}{4} = 7{,}5$ ; poids moyen : $\\frac{90}{4} = 22{,}5$."
         }
       ]
     },
@@ -657,6 +771,38 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "r = 120/√(109×225) = 120/√24525 ≈ 120/156,6 ≈ 0,766."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier covariance et corrélation",
+          "stepTheme": "Retenir : relier covariance et corrélation",
+          "stepBadge": "Retenir : relier covariance et corrélation",
+          "paragraphText": "Le coefficient r mesure la force du lien linéaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_statistiques_l11_statistiques_p03_relier",
+            "type": "match",
+            "prompt": "Covariance et coefficient de corrélation linéaire $r$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$COV(X, Y)$",
+                "right": "$\\frac{\\sum x_i y_i}{n} - \\bar{X}\\bar{Y}$"
+              },
+              {
+                "left": "$r$",
+                "right": "$\\frac{COV(X, Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}}$"
+              },
+              {
+                "left": "$|r| \\geq 0{,}87$",
+                "right": "Forte corrélation linéaire"
+              },
+              {
+                "left": "Valeurs possibles de $r$",
+                "right": "Entre $-1$ et $1$"
+              }
+            ],
+            "explanation": "La covariance se calcule par $\\frac{\\sum x_i y_i}{n} - \\bar{X}\\bar{Y}$. $r$ divise la covariance par le produit des écarts types : il est compris entre $-1$ et $1$ et a le signe de la covariance. Si $|r| \\geq 0{,}87$, la corrélation linéaire est forte."
+          }
         }
       ],
       "exercises": [
@@ -737,6 +883,30 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "r = 120/√(109×225) = 120/√24525 ≈ 120/156,6 ≈ 0,766."
+        },
+        {
+          "id": "terminale_c_maths_statistiques_l11_statistiques_p03_relier",
+          "type": "match",
+          "prompt": "Covariance et coefficient de corrélation linéaire $r$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$COV(X, Y)$",
+              "right": "$\\frac{\\sum x_i y_i}{n} - \\bar{X}\\bar{Y}$"
+            },
+            {
+              "left": "$r$",
+              "right": "$\\frac{COV(X, Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}}$"
+            },
+            {
+              "left": "$|r| \\geq 0{,}87$",
+              "right": "Forte corrélation linéaire"
+            },
+            {
+              "left": "Valeurs possibles de $r$",
+              "right": "Entre $-1$ et $1$"
+            }
+          ],
+          "explanation": "La covariance se calcule par $\\frac{\\sum x_i y_i}{n} - \\bar{X}\\bar{Y}$. $r$ divise la covariance par le produit des écarts types : il est compris entre $-1$ et $1$ et a le signe de la covariance. Si $|r| \\geq 0{,}87$, la corrélation linéaire est forte."
         }
       ]
     },
@@ -901,6 +1071,38 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Une droite de régression passe par G : seule y = 2x − 3 vérifie 2×6 − 3 = 9."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les droites de régression",
+          "stepTheme": "Retenir : relier les droites de régression",
+          "stepBadge": "Retenir : relier les droites de régression",
+          "paragraphText": "Les deux droites de régression se calculent avec la covariance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_statistiques_l11_statistiques_p04_relier",
+            "type": "match",
+            "prompt": "Droites de régression par les moindres carrés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coefficient $a$ de $(D)$ : $Y$ en $X$",
+                "right": "$\\frac{COV(X, Y)}{V(X)}$"
+              },
+              {
+                "left": "Coefficient $a'$ de $(D')$ : $X$ en $Y$",
+                "right": "$\\frac{COV(X, Y)}{V(Y)}$"
+              },
+              {
+                "left": "Point commun à $(D)$ et $(D')$",
+                "right": "Le point moyen $G$"
+              },
+              {
+                "left": "$aa'$",
+                "right": "$r^2$"
+              }
+            ],
+            "explanation": "$(D) : y = ax + b$ avec $a = \\frac{COV}{V(X)}$ et $b = \\bar{Y} - a\\bar{X}$. $(D') : x = a'y + b'$ avec $a' = \\frac{COV}{V(Y)}$. Les deux droites passent par $G$, et $aa' = r^2$."
+          }
         }
       ],
       "exercises": [
@@ -981,6 +1183,30 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une droite de régression passe par G : seule y = 2x − 3 vérifie 2×6 − 3 = 9."
+        },
+        {
+          "id": "terminale_c_maths_statistiques_l11_statistiques_p04_relier",
+          "type": "match",
+          "prompt": "Droites de régression par les moindres carrés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coefficient $a$ de $(D)$ : $Y$ en $X$",
+              "right": "$\\frac{COV(X, Y)}{V(X)}$"
+            },
+            {
+              "left": "Coefficient $a'$ de $(D')$ : $X$ en $Y$",
+              "right": "$\\frac{COV(X, Y)}{V(Y)}$"
+            },
+            {
+              "left": "Point commun à $(D)$ et $(D')$",
+              "right": "Le point moyen $G$"
+            },
+            {
+              "left": "$aa'$",
+              "right": "$r^2$"
+            }
+          ],
+          "explanation": "$(D) : y = ax + b$ avec $a = \\frac{COV}{V(X)}$ et $b = \\bar{Y} - a\\bar{X}$. $(D') : x = a'y + b'$ avec $a' = \\frac{COV}{V(Y)}$. Les deux droites passent par $G$, et $aa' = r^2$."
         }
       ]
     },
@@ -1140,6 +1366,38 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "a' = −125,67/2570 = −0,049 et b' = 4 + 0,049×60 = 6,94 : (D') : x = −0,049y + 6,94."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les estimations",
+          "stepTheme": "Retenir : relier les estimations",
+          "stepBadge": "Retenir : relier les estimations",
+          "paragraphText": "On estime en remplaçant x dans l'équation de la droite de régression.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_statistiques_l11_statistiques_p05_relier",
+            "type": "match",
+            "prompt": "Estimations ; exploitations $y = 5{,}69x + 9{,}97$, club $y = 86{,}046x + 1014{,}868$ (rang $1$ = janvier 2020) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Estimer $y$ pour un $x$ donné",
+                "right": "Remplacer $x$ dans $y = ax + b$"
+              },
+              {
+                "left": "Exploitations pour $9$ ha",
+                "right": "Environ $61$"
+              },
+              {
+                "left": "Club : $y = 3000$",
+                "right": "$x \\approx 23{,}07$"
+              },
+              {
+                "left": "Rang $24$",
+                "right": "Décembre 2021"
+              }
+            ],
+            "explanation": "On remplace $x$ dans l'équation : $5{,}69 \\times 9 + 9{,}97 \\approx 61$. Pour le club, $86{,}046x + 1014{,}868 = 3000$ donne $x = \\frac{1985{,}132}{86{,}046} \\approx 23{,}07$. Les rangs $13$ à $24$ sont les mois de 2021 : le rang $24$ est décembre 2021."
+          }
         }
       ],
       "exercises": [
@@ -1220,6 +1478,30 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "a' = −125,67/2570 = −0,049 et b' = 4 + 0,049×60 = 6,94 : (D') : x = −0,049y + 6,94."
+        },
+        {
+          "id": "terminale_c_maths_statistiques_l11_statistiques_p05_relier",
+          "type": "match",
+          "prompt": "Estimations ; exploitations $y = 5{,}69x + 9{,}97$, club $y = 86{,}046x + 1014{,}868$ (rang $1$ = janvier 2020) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Estimer $y$ pour un $x$ donné",
+              "right": "Remplacer $x$ dans $y = ax + b$"
+            },
+            {
+              "left": "Exploitations pour $9$ ha",
+              "right": "Environ $61$"
+            },
+            {
+              "left": "Club : $y = 3000$",
+              "right": "$x \\approx 23{,}07$"
+            },
+            {
+              "left": "Rang $24$",
+              "right": "Décembre 2021"
+            }
+          ],
+          "explanation": "On remplace $x$ dans l'équation : $5{,}69 \\times 9 + 9{,}97 \\approx 61$. Pour le club, $86{,}046x + 1014{,}868 = 3000$ donne $x = \\frac{1985{,}132}{86{,}046} \\approx 23{,}07$. Les rangs $13$ à $24$ sont les mois de 2021 : le rang $24$ est décembre 2021."
         }
       ]
     },
@@ -1382,6 +1664,38 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "a = 5,37/4,18 = 1,28 et b = 7,75 − 1,28×5,63 = 0,54 : (D) : y = 1,28x + 0,54."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variances et hévéa",
+          "stepTheme": "Retenir : relier variances et hévéa",
+          "stepBadge": "Retenir : relier variances et hévéa",
+          "paragraphText": "La variance est la moyenne des carrés moins le carré de la moyenne.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_statistiques_l11_statistiques_p06_relier",
+            "type": "match",
+            "prompt": "Variances ($X = 7, 3, 12, 8$ ; $Y = 15, 20, 25, 30$) et hévéa ($COV = 5{,}37$, $V(X) = 4{,}18$, $V(Y) = 8{,}44$, $G(5{,}63 ; 7{,}75)$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$V(X)$",
+                "right": "$10{,}25$"
+              },
+              {
+                "left": "$V(Y)$",
+                "right": "$31{,}25$"
+              },
+              {
+                "left": "$r$ pour l'hévéa",
+                "right": "Environ $0{,}90$"
+              },
+              {
+                "left": "Droite $(D)$ pour l'hévéa",
+                "right": "$y = 1{,}28x + 0{,}54$"
+              }
+            ],
+            "explanation": "$V(X) = \\frac{266}{4} - 7{,}5^2 = 10{,}25$ et $V(Y) = \\frac{2150}{4} - 22{,}5^2 = 31{,}25$. Pour l'hévéa : $r = \\frac{5{,}37}{\\sqrt{4{,}18 \\times 8{,}44}} \\approx 0{,}90$, $a = \\frac{5{,}37}{4{,}18} \\approx 1{,}28$ et $b = 7{,}75 - 1{,}28 \\times 5{,}63 \\approx 0{,}54$."
+          }
         }
       ],
       "exercises": [
@@ -1462,6 +1776,30 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "a = 5,37/4,18 = 1,28 et b = 7,75 − 1,28×5,63 = 0,54 : (D) : y = 1,28x + 0,54."
+        },
+        {
+          "id": "terminale_c_maths_statistiques_l11_statistiques_p06_relier",
+          "type": "match",
+          "prompt": "Variances ($X = 7, 3, 12, 8$ ; $Y = 15, 20, 25, 30$) et hévéa ($COV = 5{,}37$, $V(X) = 4{,}18$, $V(Y) = 8{,}44$, $G(5{,}63 ; 7{,}75)$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$V(X)$",
+              "right": "$10{,}25$"
+            },
+            {
+              "left": "$V(Y)$",
+              "right": "$31{,}25$"
+            },
+            {
+              "left": "$r$ pour l'hévéa",
+              "right": "Environ $0{,}90$"
+            },
+            {
+              "left": "Droite $(D)$ pour l'hévéa",
+              "right": "$y = 1{,}28x + 0{,}54$"
+            }
+          ],
+          "explanation": "$V(X) = \\frac{266}{4} - 7{,}5^2 = 10{,}25$ et $V(Y) = \\frac{2150}{4} - 22{,}5^2 = 31{,}25$. Pour l'hévéa : $r = \\frac{5{,}37}{\\sqrt{4{,}18 \\times 8{,}44}} \\approx 0{,}90$, $a = \\frac{5{,}37}{4{,}18} \\approx 1{,}28$ et $b = 7{,}75 - 1{,}28 \\times 5{,}63 \\approx 0{,}54$."
         }
       ]
     }

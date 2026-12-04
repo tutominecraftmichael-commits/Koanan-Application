@@ -157,6 +157,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les résultats distinguent la figure 1 (follicules ovariens) de la figure 2 (muqueuse utérine)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase folliculaire",
+          "stepTheme": "Retenir : relier la phase folliculaire",
+          "stepBadge": "Retenir : relier la phase folliculaire",
+          "paragraphText": "Le cycle ovarien commence par la maturation des follicules.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_relier",
+            "type": "match",
+            "prompt": "Le cycle ovarien, phase folliculaire : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cycle ovarien",
+                "right": "Évolution cyclique des follicules"
+              },
+              {
+                "left": "Phase folliculaire",
+                "right": "Maturation de plusieurs follicules"
+              },
+              {
+                "left": "Follicule de De Graaf",
+                "right": "Follicule mûr, le plus souvent unique"
+              },
+              {
+                "left": "Atrésie",
+                "right": "Dégénérescence des autres follicules"
+              }
+            ],
+            "explanation": "Le cycle ovarien est l'évolution cyclique des follicules dans l'ovaire. Pendant la phase folliculaire, plusieurs follicules mûrissent, mais le plus souvent un seul devient follicule mûr de De Graaf ; les autres dégénèrent : c'est l'atrésie."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les résultats distinguent la figure 1 (follicules ovariens) de la figure 2 (muqueuse utérine)."
+        },
+        {
+          "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_relier",
+          "type": "match",
+          "prompt": "Le cycle ovarien, phase folliculaire : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cycle ovarien",
+              "right": "Évolution cyclique des follicules"
+            },
+            {
+              "left": "Phase folliculaire",
+              "right": "Maturation de plusieurs follicules"
+            },
+            {
+              "left": "Follicule de De Graaf",
+              "right": "Follicule mûr, le plus souvent unique"
+            },
+            {
+              "left": "Atrésie",
+              "right": "Dégénérescence des autres follicules"
+            }
+          ],
+          "explanation": "Le cycle ovarien est l'évolution cyclique des follicules dans l'ovaire. Pendant la phase folliculaire, plusieurs follicules mûrissent, mais le plus souvent un seul devient follicule mûr de De Graaf ; les autres dégénèrent : c'est l'atrésie."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'ovulation marque la fin de la phase folliculaire ; la phase lutéale commence avec la formation du corps jaune."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'ovulation et le corps jaune",
+          "stepTheme": "Retenir : relier l'ovulation et le corps jaune",
+          "stepBadge": "Retenir : relier l'ovulation et le corps jaune",
+          "paragraphText": "Après la maturation vient l'ovulation, puis la phase lutéale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_relier",
+            "type": "match",
+            "prompt": "Ovulation et phase lutéale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ovulation",
+                "right": "Libération d'un ovocyte II"
+              },
+              {
+                "left": "Moment de l'ovulation",
+                "right": "Vers le 14e jour du cycle"
+              },
+              {
+                "left": "Corps jaune",
+                "right": "Follicule rompu transformé"
+              },
+              {
+                "left": "Ovocyte II fécondé",
+                "right": "Le corps jaune persiste"
+              }
+            ],
+            "explanation": "Vers le 14e jour, le follicule mûr libère un ovocyte II : c'est l'ovulation. Le follicule rompu cicatrise et devient le corps jaune. Sans fécondation, il régresse rapidement ; si l'ovocyte II est fécondé, il persiste."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'ovulation marque la fin de la phase folliculaire ; la phase lutéale commence avec la formation du corps jaune."
+        },
+        {
+          "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_relier",
+          "type": "match",
+          "prompt": "Ovulation et phase lutéale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ovulation",
+              "right": "Libération d'un ovocyte II"
+            },
+            {
+              "left": "Moment de l'ovulation",
+              "right": "Vers le 14e jour du cycle"
+            },
+            {
+              "left": "Corps jaune",
+              "right": "Follicule rompu transformé"
+            },
+            {
+              "left": "Ovocyte II fécondé",
+              "right": "Le corps jaune persiste"
+            }
+          ],
+          "explanation": "Vers le 14e jour, le follicule mûr libère un ovocyte II : c'est l'ovulation. Le follicule rompu cicatrise et devient le corps jaune. Sans fécondation, il régresse rapidement ; si l'ovocyte II est fécondé, il persiste."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le texte situe l'épaississement maximal et l'aspect de dentelle à l'ovulation et lors de la phase lutéinique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases du cycle utérin",
+          "stepTheme": "Retenir : relier les phases du cycle utérin",
+          "stepBadge": "Retenir : relier les phases du cycle utérin",
+          "paragraphText": "L'endomètre change d'épaisseur tout au long du cycle.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_relier",
+            "type": "match",
+            "prompt": "Le cycle utérin : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Desquamation",
+                "right": "Élimination de l'endomètre : les règles"
+              },
+              {
+                "left": "Prolifération",
+                "right": "L'endomètre se reconstitue"
+              },
+              {
+                "left": "Dentelle utérine",
+                "right": "Endomètre à son épaisseur maximale"
+              },
+              {
+                "left": "Phase folliculaire de l'ovaire",
+                "right": "Desquamation puis prolifération"
+              }
+            ],
+            "explanation": "Au début du cycle, la partie supérieure de l'endomètre s'élimine : desquamation et menstrues. Puis l'endomètre se reconstitue (prolifération), jusqu'à son épaisseur maximale en dentelle utérine. La phase folliculaire de l'ovaire correspond à la desquamation puis à la prolifération."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le texte situe l'épaississement maximal et l'aspect de dentelle à l'ovulation et lors de la phase lutéinique."
+        },
+        {
+          "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_relier",
+          "type": "match",
+          "prompt": "Le cycle utérin : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Desquamation",
+              "right": "Élimination de l'endomètre : les règles"
+            },
+            {
+              "left": "Prolifération",
+              "right": "L'endomètre se reconstitue"
+            },
+            {
+              "left": "Dentelle utérine",
+              "right": "Endomètre à son épaisseur maximale"
+            },
+            {
+              "left": "Phase folliculaire de l'ovaire",
+              "right": "Desquamation puis prolifération"
+            }
+          ],
+          "explanation": "Au début du cycle, la partie supérieure de l'endomètre s'élimine : desquamation et menstrues. Puis l'endomètre se reconstitue (prolifération), jusqu'à son épaisseur maximale en dentelle utérine. La phase folliculaire de l'ovaire correspond à la desquamation puis à la prolifération."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La présentation de l'expérience 2 indique une castration (ovariectomie) suivie d'injections d'œstrogènes bien dosés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les expériences sur l'hypophyse",
+          "stepTheme": "Retenir : relier les expériences sur l'hypophyse",
+          "stepBadge": "Retenir : relier les expériences sur l'hypophyse",
+          "paragraphText": "Des expériences montrent qui commande l'ovaire.\nAvant de continuer, vérifie que tu sais relier chaque expérience à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_relier",
+            "type": "match",
+            "prompt": "Commande hypothalamo-hypophysaire de l'ovaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ablation de l'hypophyse",
+                "right": "Atrophie des ovaires"
+              },
+              {
+                "left": "Greffe d'hypophyse après ablation",
+                "right": "Les ovaires refonctionnent"
+              },
+              {
+                "left": "L'hypothalamus commande",
+                "right": "L'hypophyse"
+              },
+              {
+                "left": "L'hypophyse commande",
+                "right": "Les ovaires"
+              }
+            ],
+            "explanation": "L'ablation de l'hypophyse entraîne l'atrophie des ovaires ; une greffe d'hypophyse corrige ces effets. La stimulation de l'hypothalamus agit sur l'hypophyse : l'hypothalamus commande l'hypophyse, qui commande les ovaires. Les ovaires agissent en retour sur ce complexe."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La présentation de l'expérience 2 indique une castration (ovariectomie) suivie d'injections d'œstrogènes bien dosés."
+        },
+        {
+          "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_relier",
+          "type": "match",
+          "prompt": "Commande hypothalamo-hypophysaire de l'ovaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ablation de l'hypophyse",
+              "right": "Atrophie des ovaires"
+            },
+            {
+              "left": "Greffe d'hypophyse après ablation",
+              "right": "Les ovaires refonctionnent"
+            },
+            {
+              "left": "L'hypothalamus commande",
+              "right": "L'hypophyse"
+            },
+            {
+              "left": "L'hypophyse commande",
+              "right": "Les ovaires"
+            }
+          ],
+          "explanation": "L'ablation de l'hypophyse entraîne l'atrophie des ovaires ; une greffe d'hypophyse corrige ces effets. La stimulation de l'hypothalamus agit sur l'hypophyse : l'hypothalamus commande l'hypophyse, qui commande les ovaires. Les ovaires agissent en retour sur ce complexe."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La progestérone agit sur le complexe hypothalamo-hypophysaire en inhibant la sécrétion des gonadostimulines."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les hormones et leurs effets",
+          "stepTheme": "Retenir : relier les hormones et leurs effets",
+          "stepBadge": "Retenir : relier les hormones et leurs effets",
+          "paragraphText": "Les hormones du cycle agissent les unes sur les autres.\nAvant de continuer, vérifie que tu sais relier chaque hormone à son effet, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_relier",
+            "type": "match",
+            "prompt": "Hormones et rétrocontrôles du cycle sexuel : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "GnRH",
+                "right": "Hormone de l'hypothalamus"
+              },
+              {
+                "left": "FSH",
+                "right": "Développement des follicules"
+              },
+              {
+                "left": "Pic de LH",
+                "right": "Déclenche l'ovulation"
+              },
+              {
+                "left": "Progestérone en phase lutéale",
+                "right": "Rétrocontrôle négatif"
+              }
+            ],
+            "explanation": "L'hypothalamus agit sur l'antéhypophyse par la GnRH. La FSH fait se développer les follicules. Vers le 14e jour, le rétrocontrôle positif des œstrogènes provoque un pic de LH qui déclenche l'ovulation. En phase lutéale, la progestérone exerce un rétrocontrôle négatif."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La progestérone agit sur le complexe hypothalamo-hypophysaire en inhibant la sécrétion des gonadostimulines."
+        },
+        {
+          "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_relier",
+          "type": "match",
+          "prompt": "Hormones et rétrocontrôles du cycle sexuel : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "GnRH",
+              "right": "Hormone de l'hypothalamus"
+            },
+            {
+              "left": "FSH",
+              "right": "Développement des follicules"
+            },
+            {
+              "left": "Pic de LH",
+              "right": "Déclenche l'ovulation"
+            },
+            {
+              "left": "Progestérone en phase lutéale",
+              "right": "Rétrocontrôle négatif"
+            }
+          ],
+          "explanation": "L'hypothalamus agit sur l'antéhypophyse par la GnRH. La FSH fait se développer les follicules. Vers le 14e jour, le rétrocontrôle positif des œstrogènes provoque un pic de LH qui déclenche l'ovulation. En phase lutéale, la progestérone exerce un rétrocontrôle négatif."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La situation de départ constate un fonctionnement régulier à partir de la puberté, expliqué par les cycles et leur régulation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le schéma de régulation",
+          "stepTheme": "Retenir : relier le schéma de régulation",
+          "stepBadge": "Retenir : relier le schéma de régulation",
+          "paragraphText": "Le schéma de régulation se lit du haut vers le bas, puis par les flèches de retour.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa source, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_relier",
+            "type": "match",
+            "prompt": "Schéma de régulation du cycle sexuel de la femme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "FSH et LH",
+                "right": "Sécrétées par l'antéhypophyse"
+              },
+              {
+                "left": "Œstrogènes",
+                "right": "Sécrétés par les follicules"
+              },
+              {
+                "left": "Progestérone",
+                "right": "Sécrétée surtout par le corps jaune"
+              },
+              {
+                "left": "Régulation du cycle",
+                "right": "En boucle, par rétrocontrôles"
+              }
+            ],
+            "explanation": "L'hypothalamus libère la GnRH, l'antéhypophyse sécrète FSH et LH, qui commandent l'ovaire. Les follicules sécrètent les œstrogènes, le corps jaune surtout la progestérone. Ces hormones agissent en retour sur le complexe hypothalamo-hypophysaire : la régulation se fait en boucle."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La situation de départ constate un fonctionnement régulier à partir de la puberté, expliqué par les cycles et leur régulation."
+        },
+        {
+          "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_relier",
+          "type": "match",
+          "prompt": "Schéma de régulation du cycle sexuel de la femme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "FSH et LH",
+              "right": "Sécrétées par l'antéhypophyse"
+            },
+            {
+              "left": "Œstrogènes",
+              "right": "Sécrétés par les follicules"
+            },
+            {
+              "left": "Progestérone",
+              "right": "Sécrétée surtout par le corps jaune"
+            },
+            {
+              "left": "Régulation du cycle",
+              "right": "En boucle, par rétrocontrôles"
+            }
+          ],
+          "explanation": "L'hypothalamus libère la GnRH, l'antéhypophyse sécrète FSH et LH, qui commandent l'ovaire. Les follicules sécrètent les œstrogènes, le corps jaune surtout la progestérone. Ces hormones agissent en retour sur le complexe hypothalamo-hypophysaire : la régulation se fait en boucle."
         }
       ]
     }

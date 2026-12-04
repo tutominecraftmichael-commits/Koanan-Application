@@ -162,6 +162,38 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On commence par les indices de personne, avant les types de phrases et les indicateurs spatio-temporels."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les indices de personne",
+          "stepTheme": "Retenir : relier les indices de personne",
+          "stepBadge": "Retenir : relier les indices de personne",
+          "paragraphText": "Les pronoms révèlent la présence de celui qui parle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l14_enonciation_p01_relier",
+            "type": "match",
+            "prompt": "L'énonciation et les indices de personne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énonciation",
+                "right": "Un locuteur s'adresse à un destinataire"
+              },
+              {
+                "left": "Indices de personne",
+                "right": "« je », « tu » et leurs possessifs"
+              },
+              {
+                "left": "Valeur de ces indices",
+                "right": "Présence du locuteur, subjectivité"
+              },
+              {
+                "left": "Le pronom « on »",
+                "right": "Pas toujours un indice du locuteur"
+              }
+            ],
+            "explanation": "L'énonciation est l'acte par lequel un locuteur adresse un énoncé à un destinataire. « Je », « tu », leurs pluriels et leurs possessifs sont les indices de personne : ils marquent la présence du locuteur et la subjectivité. Tout « on » n'inclut pas le locuteur."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On commence par les indices de personne, avant les types de phrases et les indicateurs spatio-temporels."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l14_enonciation_p01_relier",
+          "type": "match",
+          "prompt": "L'énonciation et les indices de personne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énonciation",
+              "right": "Un locuteur s'adresse à un destinataire"
+            },
+            {
+              "left": "Indices de personne",
+              "right": "« je », « tu » et leurs possessifs"
+            },
+            {
+              "left": "Valeur de ces indices",
+              "right": "Présence du locuteur, subjectivité"
+            },
+            {
+              "left": "Le pronom « on »",
+              "right": "Pas toujours un indice du locuteur"
+            }
+          ],
+          "explanation": "L'énonciation est l'acte par lequel un locuteur adresse un énoncé à un destinataire. « Je », « tu », leurs pluriels et leurs possessifs sont les indices de personne : ils marquent la présence du locuteur et la subjectivité. Tout « on » n'inclut pas le locuteur."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le présent actualise l'énoncé du locuteur : ses conseils relèvent du moment de l'énonciation, contrairement à la thèse antérieure."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier phrases et repères",
+          "stepTheme": "Retenir : relier phrases et repères",
+          "stepBadge": "Retenir : relier phrases et repères",
+          "paragraphText": "Le type de phrase et les repères de temps et de lieu marquent l'énonciation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l14_enonciation_p02_relier",
+            "type": "match",
+            "prompt": "Types de phrases et indicateurs spatio-temporels : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Phrase impérative",
+                "right": "Ordre, défense ou supplication"
+              },
+              {
+                "left": "Phrase exclamative",
+                "right": "Sentiments du locuteur"
+              },
+              {
+                "left": "Temps de base du discours",
+                "right": "Le présent de l'indicatif"
+              },
+              {
+                "left": "« ici » et « maintenant »",
+                "right": "Lieu et moment de l'énonciation"
+              }
+            ],
+            "explanation": "L'impératif adresse un ordre, une défense ou une supplication ; l'interrogation pose une question ; l'exclamation traduit les sentiments du locuteur. Le présent de l'indicatif est le temps de base du discours, et « ici », « maintenant » situent l'énonciation."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le présent actualise l'énoncé du locuteur : ses conseils relèvent du moment de l'énonciation, contrairement à la thèse antérieure."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l14_enonciation_p02_relier",
+          "type": "match",
+          "prompt": "Types de phrases et indicateurs spatio-temporels : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Phrase impérative",
+              "right": "Ordre, défense ou supplication"
+            },
+            {
+              "left": "Phrase exclamative",
+              "right": "Sentiments du locuteur"
+            },
+            {
+              "left": "Temps de base du discours",
+              "right": "Le présent de l'indicatif"
+            },
+            {
+              "left": "« ici » et « maintenant »",
+              "right": "Lieu et moment de l'énonciation"
+            }
+          ],
+          "explanation": "L'impératif adresse un ordre, une défense ou une supplication ; l'interrogation pose une question ; l'exclamation traduit les sentiments du locuteur. Le présent de l'indicatif est le temps de base du discours, et « ici », « maintenant » situent l'énonciation."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Jugement de valeur : c'est le critère du vocabulaire évaluatif, à distinguer des sentiments (affectif) et des certitudes ou doutes (modalisateurs)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire évaluatif",
+          "stepTheme": "Retenir : relier le vocabulaire évaluatif",
+          "stepBadge": "Retenir : relier le vocabulaire évaluatif",
+          "paragraphText": "Le vocabulaire évaluatif juge en bien ou en mal.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l14_enonciation_p03_relier",
+            "type": "match",
+            "prompt": "Le vocabulaire évaluatif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vocabulaire évaluatif",
+                "right": "Jugement de valeur : bon ou mauvais"
+              },
+              {
+                "left": "Supports de l'appréciation",
+                "right": "Nom, adjectif, verbe ou expression"
+              },
+              {
+                "left": "« va jusqu'à la glorifier »",
+                "right": "Verbe mélioratif"
+              },
+              {
+                "left": "« les théories bellicistes »",
+                "right": "Groupe nominal dépréciatif"
+              }
+            ],
+            "explanation": "Le vocabulaire évaluatif porte un jugement de valeur, positif (mélioratif) ou négatif (dépréciatif). Il peut tenir dans un nom, un adjectif, un verbe ou une expression. « Glorifier » est un verbe mélioratif ; « bellicistes » rend le groupe nominal dépréciatif."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Jugement de valeur : c'est le critère du vocabulaire évaluatif, à distinguer des sentiments (affectif) et des certitudes ou doutes (modalisateurs)."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l14_enonciation_p03_relier",
+          "type": "match",
+          "prompt": "Le vocabulaire évaluatif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vocabulaire évaluatif",
+              "right": "Jugement de valeur : bon ou mauvais"
+            },
+            {
+              "left": "Supports de l'appréciation",
+              "right": "Nom, adjectif, verbe ou expression"
+            },
+            {
+              "left": "« va jusqu'à la glorifier »",
+              "right": "Verbe mélioratif"
+            },
+            {
+              "left": "« les théories bellicistes »",
+              "right": "Groupe nominal dépréciatif"
+            }
+          ],
+          "explanation": "Le vocabulaire évaluatif porte un jugement de valeur, positif (mélioratif) ou négatif (dépréciatif). Il peut tenir dans un nom, un adjectif, un verbe ou une expression. « Glorifier » est un verbe mélioratif ; « bellicistes » rend le groupe nominal dépréciatif."
         }
       ]
     },
@@ -843,6 +1011,38 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon utilise cet exemple deux fois : verbe évaluatif « glorifier », puis exemple de lexique affectif."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vocabulaire affectif",
+          "stepTheme": "Retenir : relier le vocabulaire affectif",
+          "stepBadge": "Retenir : relier le vocabulaire affectif",
+          "paragraphText": "Le vocabulaire affectif dit ce que ressent le locuteur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l14_enonciation_p04_relier",
+            "type": "match",
+            "prompt": "Le vocabulaire affectif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Vocabulaire affectif",
+                "right": "Les sentiments du locuteur"
+              },
+              {
+                "left": "Ce qu'il permet d'identifier",
+                "right": "Le point de vue du locuteur"
+              },
+              {
+                "left": "Cazeneuve face aux théories de la guerre",
+                "right": "L'indignation"
+              },
+              {
+                "left": "« ont parfois hasardé une comparaison »",
+                "right": "Une prudence, une audace risquée"
+              }
+            ],
+            "explanation": "Le vocabulaire affectif exprime les sentiments du locuteur et révèle son point de vue. Cazeneuve s'indigne des théories favorables à la guerre. « Hasarder une comparaison » suggère la prudence, voire l'audace risquée, prêtée aux sociologues. Un même passage peut relever de deux catégories."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1123,30 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon utilise cet exemple deux fois : verbe évaluatif « glorifier », puis exemple de lexique affectif."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l14_enonciation_p04_relier",
+          "type": "match",
+          "prompt": "Le vocabulaire affectif dans le texte de Jean Cazeneuve : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Vocabulaire affectif",
+              "right": "Les sentiments du locuteur"
+            },
+            {
+              "left": "Ce qu'il permet d'identifier",
+              "right": "Le point de vue du locuteur"
+            },
+            {
+              "left": "Cazeneuve face aux théories de la guerre",
+              "right": "L'indignation"
+            },
+            {
+              "left": "« ont parfois hasardé une comparaison »",
+              "right": "Une prudence, une audace risquée"
+            }
+          ],
+          "explanation": "Le vocabulaire affectif exprime les sentiments du locuteur et révèle son point de vue. Cazeneuve s'indigne des théories favorables à la guerre. « Hasarder une comparaison » suggère la prudence, voire l'audace risquée, prêtée aux sociologues. Un même passage peut relever de deux catégories."
         }
       ]
     },
@@ -1071,6 +1295,38 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le texte n'en contient aucun, pas plus que de conditionnel : on relève seulement les indices réellement présents."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modalisateurs",
+          "stepTheme": "Retenir : relier les modalisateurs",
+          "stepBadge": "Retenir : relier les modalisateurs",
+          "paragraphText": "Les modalisateurs disent si le locuteur est sûr ou s'il doute.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l14_enonciation_p05_relier",
+            "type": "match",
+            "prompt": "Les modalisateurs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Modalisateurs",
+                "right": "Certitudes ou doutes du locuteur"
+              },
+              {
+                "left": "« pouvoir », « devoir »",
+                "right": "Auxiliaires modaux"
+              },
+              {
+                "left": "« affirmer », « douter », « prétendre »",
+                "right": "Verbes d'opinion"
+              },
+              {
+                "left": "Un mot entre guillemets",
+                "right": "Modalisation par la ponctuation"
+              }
+            ],
+            "explanation": "Les modalisateurs portent sur la valeur de vérité de l'énoncé : ils montrent la certitude ou le doute. Ce sont les auxiliaires modaux (pouvoir, devoir), les verbes d'opinion, mais aussi des marques de ponctuation comme les guillemets ou les interrogations rhétoriques."
+          }
         }
       ],
       "exercises": [
@@ -1151,6 +1407,30 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le texte n'en contient aucun, pas plus que de conditionnel : on relève seulement les indices réellement présents."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l14_enonciation_p05_relier",
+          "type": "match",
+          "prompt": "Les modalisateurs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Modalisateurs",
+              "right": "Certitudes ou doutes du locuteur"
+            },
+            {
+              "left": "« pouvoir », « devoir »",
+              "right": "Auxiliaires modaux"
+            },
+            {
+              "left": "« affirmer », « douter », « prétendre »",
+              "right": "Verbes d'opinion"
+            },
+            {
+              "left": "Un mot entre guillemets",
+              "right": "Modalisation par la ponctuation"
+            }
+          ],
+          "explanation": "Les modalisateurs portent sur la valeur de vérité de l'énoncé : ils montrent la certitude ou le doute. Ce sont les auxiliaires modaux (pouvoir, devoir), les verbes d'opinion, mais aussi des marques de ponctuation comme les guillemets ou les interrogations rhétoriques."
         }
       ]
     },
@@ -1300,6 +1580,38 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "« Vocabulaire affectif : pas de cas » : la leçon montre qu'une famille d'indices peut être absente d'un texte, et qu'il faut le dire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'analyse d'un texte",
+          "stepTheme": "Retenir : relier l'analyse d'un texte",
+          "stepBadge": "Retenir : relier l'analyse d'un texte",
+          "paragraphText": "On relève chaque famille d'indices présente, sans inventer celles qui manquent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l14_enonciation_p06_relier",
+            "type": "match",
+            "prompt": "Marques de l'énonciation dans « Sous l'orage » (Sibiri et Birama) et chez Vialatte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Je te savais insolent, Birama »",
+                "right": "Indices de personne : je, te"
+              },
+              {
+                "left": "Le « nous » de Sibiri",
+                "right": "Oppose deux camps"
+              },
+              {
+                "left": "« peut-être » et conditionnel, chez Vialatte",
+                "right": "Modalisateurs"
+              },
+              {
+                "left": "Vocabulaire affectif chez Vialatte",
+                "right": "Aucun : on le dit"
+              }
+            ],
+            "explanation": "Sibiri s'adresse directement à Birama : « je » et « te » sont des indices de personne. Son « nous » oppose le camp de ceux qui décident à celui de Birama. Chez Vialatte, « peut-être » et le conditionnel sont des modalisateurs. Il n'y a pas de vocabulaire affectif : on l'écrit, sans en inventer."
+          }
         }
       ],
       "exercises": [
@@ -1380,6 +1692,30 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "« Vocabulaire affectif : pas de cas » : la leçon montre qu'une famille d'indices peut être absente d'un texte, et qu'il faut le dire."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l14_enonciation_p06_relier",
+          "type": "match",
+          "prompt": "Marques de l'énonciation dans « Sous l'orage » (Sibiri et Birama) et chez Vialatte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Je te savais insolent, Birama »",
+              "right": "Indices de personne : je, te"
+            },
+            {
+              "left": "Le « nous » de Sibiri",
+              "right": "Oppose deux camps"
+            },
+            {
+              "left": "« peut-être » et conditionnel, chez Vialatte",
+              "right": "Modalisateurs"
+            },
+            {
+              "left": "Vocabulaire affectif chez Vialatte",
+              "right": "Aucun : on le dit"
+            }
+          ],
+          "explanation": "Sibiri s'adresse directement à Birama : « je » et « te » sont des indices de personne. Son « nous » oppose le camp de ceux qui décident à celui de Birama. Chez Vialatte, « peut-être » et le conditionnel sont des modalisateurs. Il n'y a pas de vocabulaire affectif : on l'écrit, sans en inventer."
         }
       ]
     }

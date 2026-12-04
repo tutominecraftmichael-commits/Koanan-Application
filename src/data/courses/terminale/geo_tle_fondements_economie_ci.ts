@@ -188,6 +188,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est faux. La monotonie décrit la surface du sol, alors que la richesse minière dépend du sous-sol. Le pays a bien un sous-sol riche, mais ce n'est pas une conséquence de son relief."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le relief, un atout",
+          "stepTheme": "Retenir : relier le relief, un atout",
+          "stepBadge": "Retenir : relier le relief, un atout",
+          "paragraphText": "Un relief plat facilite presque tout.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_relier",
+            "type": "match",
+            "prompt": "Les fondements du développement : le relief : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fondements",
+                "right": "Bases du développement économique"
+              },
+              {
+                "left": "Plaines",
+                "right": "Au sud du pays"
+              },
+              {
+                "left": "Plateaux",
+                "right": "La majeure partie du territoire"
+              },
+              {
+                "left": "Relief plat",
+                "right": "Voies de communication faciles à construire"
+              }
+            ],
+            "explanation": "Les fondements sont les bases du développement : atouts naturels et humains. Le relief est fait de plaines au sud, de plateaux sur la majeure partie du territoire et de montagnes à l'ouest. Plat et monotone, il facilite le peuplement, l'agriculture et la construction des routes. Il ne dit rien de la richesse du sous-sol."
+          }
         }
       ],
       "exercises": [
@@ -281,6 +313,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est faux. La monotonie décrit la surface du sol, alors que la richesse minière dépend du sous-sol. Le pays a bien un sous-sol riche, mais ce n'est pas une conséquence de son relief."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_relier",
+          "type": "match",
+          "prompt": "Les fondements du développement : le relief : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fondements",
+              "right": "Bases du développement économique"
+            },
+            {
+              "left": "Plaines",
+              "right": "Au sud du pays"
+            },
+            {
+              "left": "Plateaux",
+              "right": "La majeure partie du territoire"
+            },
+            {
+              "left": "Relief plat",
+              "right": "Voies de communication faciles à construire"
+            }
+          ],
+          "explanation": "Les fondements sont les bases du développement : atouts naturels et humains. Le relief est fait de plaines au sud, de plateaux sur la majeure partie du territoire et de montagnes à l'ouest. Plat et monotone, il facilite le peuplement, l'agriculture et la construction des routes. Il ne dit rien de la richesse du sous-sol."
         }
       ]
     },
@@ -476,6 +532,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La forêt dense est la végétation du climat subéquatorial, le plus arrosé (1 500 à 2 300 mm par an). Elle ne couvre ni tout le pays ni le nord soudanais, et elle s'étend bien au-delà de la côte, jusqu'à l'ouest montagneux."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier climats et cultures",
+          "stepTheme": "Retenir : relier climats et cultures",
+          "stepBadge": "Retenir : relier climats et cultures",
+          "paragraphText": "Du sud au nord, il pleut de moins en moins.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_relier",
+            "type": "match",
+            "prompt": "Trois climats, trois paysages, trois agricultures : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Climat subéquatorial (attiéen)",
+                "right": "Très pluvieux : 1 500 à 2 300 mm"
+              },
+              {
+                "left": "Climat baouléen",
+                "right": "Climat de transition, au centre"
+              },
+              {
+                "left": "Climat soudanais",
+                "right": "La plus faible pluviométrie"
+              },
+              {
+                "left": "Forêt dense",
+                "right": "Pluies abondantes toute l'année"
+              }
+            ],
+            "explanation": "Le climat subéquatorial (attiéen), au sud, est très pluvieux : forêt dense, cacao, café, hévéa. Le climat baouléen, de transition, couvre le centre. Le climat soudanais, au nord, a la plus faible pluviométrie : savane, coton, anacarde. Le nord n'est pas sans intérêt : ses cultures alimentent l'industrie."
+          }
         }
       ],
       "exercises": [
@@ -582,6 +670,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La forêt dense est la végétation du climat subéquatorial, le plus arrosé (1 500 à 2 300 mm par an). Elle ne couvre ni tout le pays ni le nord soudanais, et elle s'étend bien au-delà de la côte, jusqu'à l'ouest montagneux."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_relier",
+          "type": "match",
+          "prompt": "Trois climats, trois paysages, trois agricultures : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Climat subéquatorial (attiéen)",
+              "right": "Très pluvieux : 1 500 à 2 300 mm"
+            },
+            {
+              "left": "Climat baouléen",
+              "right": "Climat de transition, au centre"
+            },
+            {
+              "left": "Climat soudanais",
+              "right": "La plus faible pluviométrie"
+            },
+            {
+              "left": "Forêt dense",
+              "right": "Pluies abondantes toute l'année"
+            }
+          ],
+          "explanation": "Le climat subéquatorial (attiéen), au sud, est très pluvieux : forêt dense, cacao, café, hévéa. Le climat baouléen, de transition, couvre le centre. Le climat soudanais, au nord, a la plus faible pluviométrie : savane, coton, anacarde. Le nord n'est pas sans intérêt : ses cultures alimentent l'industrie."
         }
       ]
     },
@@ -765,6 +877,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'affirmation est vraie. En plus des fleuves et des lagunes, le pays compte de nombreux lacs de retenue, dont 6 lacs de barrages : Kossou, Taabo, Buyo, Soubré, Ayamé 1 et 2."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'eau et ses usages",
+          "stepTheme": "Retenir : relier l'eau et ses usages",
+          "stepBadge": "Retenir : relier l'eau et ses usages",
+          "paragraphText": "Chaque élément du réseau d'eau a un usage économique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_relier",
+            "type": "match",
+            "prompt": "L'eau : fleuves, lagunes, lacs et océan : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Réseau hydrographique",
+                "right": "Ensemble des eaux de surface"
+              },
+              {
+                "left": "Barrages",
+                "right": "Production d'hydroélectricité"
+              },
+              {
+                "left": "Façade maritime",
+                "right": "Partie du pays bordée par la mer"
+              },
+              {
+                "left": "Part renouvelable des eaux souterraines",
+                "right": "37,7 sur 87,6 milliards de m³, soit 43 %"
+              }
+            ],
+            "explanation": "Le réseau hydrographique réunit fleuves, rivières, lagunes et lacs. Les barrages produisent l'hydroélectricité (6 lacs de barrages). Les eaux souterraines totalisent 87,6 milliards de m³, dont 37,7 renouvelables : 37,7 ÷ 87,6 ≈ 0,43, soit 43 %. La façade maritime, sur l'Atlantique, accueille les ports."
+          }
         }
       ],
       "exercises": [
@@ -858,6 +1002,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'affirmation est vraie. En plus des fleuves et des lagunes, le pays compte de nombreux lacs de retenue, dont 6 lacs de barrages : Kossou, Taabo, Buyo, Soubré, Ayamé 1 et 2."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_relier",
+          "type": "match",
+          "prompt": "L'eau : fleuves, lagunes, lacs et océan : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Réseau hydrographique",
+              "right": "Ensemble des eaux de surface"
+            },
+            {
+              "left": "Barrages",
+              "right": "Production d'hydroélectricité"
+            },
+            {
+              "left": "Façade maritime",
+              "right": "Partie du pays bordée par la mer"
+            },
+            {
+              "left": "Part renouvelable des eaux souterraines",
+              "right": "37,7 sur 87,6 milliards de m³, soit 43 %"
+            }
+          ],
+          "explanation": "Le réseau hydrographique réunit fleuves, rivières, lagunes et lacs. Les barrages produisent l'hydroélectricité (6 lacs de barrages). Les eaux souterraines totalisent 87,6 milliards de m³, dont 37,7 renouvelables : 37,7 ÷ 87,6 ≈ 0,43, soit 43 %. La façade maritime, sur l'Atlantique, accueille les ports."
         }
       ]
     },
@@ -1054,6 +1222,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le sous-sol ivoirien contient des richesses variées : des minerais (or, nickel, manganèse, diamant, fer, bauxite) et des ressources énergétiques (pétrole, gaz). Elles sont encore insuffisamment exploitées, mais bien présentes."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sous-sol",
+          "stepTheme": "Retenir : relier le sous-sol",
+          "stepBadge": "Retenir : relier le sous-sol",
+          "paragraphText": "Le sous-sol offre des minerais et de l'énergie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_relier",
+            "type": "match",
+            "prompt": "Un sous-sol riche : mines et énergie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ressource minière phare",
+                "right": "L'or"
+              },
+              {
+                "left": "Pétrole et gaz",
+                "right": "Ressources énergétiques, pas des minerais"
+              },
+              {
+                "left": "Bauxite",
+                "right": "Minerai dont on tire l'aluminium"
+              },
+              {
+                "left": "Exploitation artisanale",
+                "right": "Petits exploitants, moyens limités"
+              }
+            ],
+            "explanation": "Le sous-sol contient des ressources minières (or, nickel, manganèse, diamant, bauxite) et énergétiques (pétrole, gaz, exploités en mer). On ne trouve pas d'aluminium dans le sol : on l'obtient à partir de la bauxite. L'exploitation est industrielle (grandes mines) ou artisanale. C'est un atout encore insuffisamment exploité."
+          }
         }
       ],
       "exercises": [
@@ -1160,6 +1360,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le sous-sol ivoirien contient des richesses variées : des minerais (or, nickel, manganèse, diamant, fer, bauxite) et des ressources énergétiques (pétrole, gaz). Elles sont encore insuffisamment exploitées, mais bien présentes."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_relier",
+          "type": "match",
+          "prompt": "Un sous-sol riche : mines et énergie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ressource minière phare",
+              "right": "L'or"
+            },
+            {
+              "left": "Pétrole et gaz",
+              "right": "Ressources énergétiques, pas des minerais"
+            },
+            {
+              "left": "Bauxite",
+              "right": "Minerai dont on tire l'aluminium"
+            },
+            {
+              "left": "Exploitation artisanale",
+              "right": "Petits exploitants, moyens limités"
+            }
+          ],
+          "explanation": "Le sous-sol contient des ressources minières (or, nickel, manganèse, diamant, bauxite) et énergétiques (pétrole, gaz, exploités en mer). On ne trouve pas d'aluminium dans le sol : on l'obtient à partir de la bauxite. L'exploitation est industrielle (grandes mines) ou artisanale. C'est un atout encore insuffisamment exploité."
         }
       ]
     },
@@ -1355,6 +1579,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La façade maritime (l'ouverture du pays sur l'océan Atlantique) est un élément du milieu naturel. Les étrangers, la population dynamique et la diversité ethnique viennent des hommes : ce sont des atouts humains."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la population",
+          "stepTheme": "Retenir : relier la population",
+          "stepBadge": "Retenir : relier la population",
+          "paragraphText": "Une population nombreuse est un atout, et aussi une charge.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_relier",
+            "type": "match",
+            "prompt": "Une population jeune et dynamique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Population en 1960",
+                "right": "Environ 3,8 millions"
+              },
+              {
+                "left": "Densité",
+                "right": "Nombre d'habitants par km²"
+              },
+              {
+                "left": "Moins de 15 ans",
+                "right": "45 % des habitants"
+              },
+              {
+                "left": "Jeunesse de la population",
+                "right": "Atout et charge pour l'État"
+              }
+            ],
+            "explanation": "La population est passée d'environ 3,8 millions en 1960 à plus de 22,6 millions en 2014. La densité est le nombre d'habitants par km². Une population nombreuse forme un marché et une main-d'œuvre. Mais 45 % des habitants ont moins de 15 ans : il faut les scolariser, les soigner, leur trouver un emploi."
+          }
         }
       ],
       "exercises": [
@@ -1461,6 +1717,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La façade maritime (l'ouverture du pays sur l'océan Atlantique) est un élément du milieu naturel. Les étrangers, la population dynamique et la diversité ethnique viennent des hommes : ce sont des atouts humains."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_relier",
+          "type": "match",
+          "prompt": "Une population jeune et dynamique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Population en 1960",
+              "right": "Environ 3,8 millions"
+            },
+            {
+              "left": "Densité",
+              "right": "Nombre d'habitants par km²"
+            },
+            {
+              "left": "Moins de 15 ans",
+              "right": "45 % des habitants"
+            },
+            {
+              "left": "Jeunesse de la population",
+              "right": "Atout et charge pour l'État"
+            }
+          ],
+          "explanation": "La population est passée d'environ 3,8 millions en 1960 à plus de 22,6 millions en 2014. La densité est le nombre d'habitants par km². Une population nombreuse forme un marché et une main-d'œuvre. Mais 45 % des habitants ont moins de 15 ans : il faut les scolariser, les soigner, leur trouver un emploi."
         }
       ]
     },
@@ -1636,6 +1916,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Après une période de croissance entre 1960 et 1980, la crise économique des années 1980 pousse l'État à changer de politique économique. Les autres événements ne sont pas liés à ce changement."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le libéralisme dirigé",
+          "stepTheme": "Retenir : relier le libéralisme dirigé",
+          "stepBadge": "Retenir : relier le libéralisme dirigé",
+          "paragraphText": "De 1960 à 1980, l'économie est libérale, mais l'État la guide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_relier",
+            "type": "match",
+            "prompt": "1960-1980 : le libéralisme guidé par l'État : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Libéralisme économique",
+                "right": "Propriété privée et libre entreprise"
+              },
+              {
+                "left": "Capitalisme d'État",
+                "right": "L'État planifie et crée ses entreprises"
+              },
+              {
+                "left": "Plans décennaux",
+                "right": "1960-1970 et 1970-1980"
+              },
+              {
+                "left": "Code des investissements",
+                "right": "Attirer l'initiative privée"
+              }
+            ],
+            "explanation": "Dès 1960, le pays choisit le libéralisme : propriété privée, libre entreprise, économie de marché. Mais l'État planifie (plans décennaux 1960-1970 et 1970-1980, puis quinquennaux) et crée ses propres sociétés : c'est le capitalisme d'État. Il attire les investisseurs par un code des investissements et des allègements fiscaux."
+          }
         }
       ],
       "exercises": [
@@ -1729,6 +2041,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Après une période de croissance entre 1960 et 1980, la crise économique des années 1980 pousse l'État à changer de politique économique. Les autres événements ne sont pas liés à ce changement."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_relier",
+          "type": "match",
+          "prompt": "1960-1980 : le libéralisme guidé par l'État : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Libéralisme économique",
+              "right": "Propriété privée et libre entreprise"
+            },
+            {
+              "left": "Capitalisme d'État",
+              "right": "L'État planifie et crée ses entreprises"
+            },
+            {
+              "left": "Plans décennaux",
+              "right": "1960-1970 et 1970-1980"
+            },
+            {
+              "left": "Code des investissements",
+              "right": "Attirer l'initiative privée"
+            }
+          ],
+          "explanation": "Dès 1960, le pays choisit le libéralisme : propriété privée, libre entreprise, économie de marché. Mais l'État planifie (plans décennaux 1960-1970 et 1970-1980, puis quinquennaux) et crée ses propres sociétés : c'est le capitalisme d'État. Il attire les investisseurs par un code des investissements et des allègements fiscaux."
         }
       ]
     },
@@ -1903,6 +2239,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le capitalisme d'État domine de 1960 à 1980. Viennent ensuite les PAS (dès 1981), puis la privatisation (dès 1990)."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réformes",
+          "stepTheme": "Retenir : relier les réformes",
+          "stepBadge": "Retenir : relier les réformes",
+          "paragraphText": "Après la crise, l'État passe d'entrepreneur à arbitre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_relier",
+            "type": "match",
+            "prompt": "Les réformes : PAS, privatisation et État arbitre : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Premiers PAS",
+                "right": "Dès 1981"
+              },
+              {
+                "left": "Privatisation",
+                "right": "Dès 1990"
+              },
+              {
+                "left": "L'État arbitre",
+                "right": "Fixe les règles du jeu"
+              },
+              {
+                "left": "Secteurs régaliens",
+                "right": "Infrastructures, éducation, santé, sécurité"
+              }
+            ],
+            "explanation": "Face à la crise des années 1980, les PAS (programmes d'ajustement structurel) commencent dès 1981. Dès 1990, l'État privatise : il vend ses entreprises au secteur privé. Il devient arbitre : il ne produit plus, il fixe les règles et garantit la concurrence, en se recentrant sur ses secteurs régaliens."
+          }
         }
       ],
       "exercises": [
@@ -1996,6 +2364,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le capitalisme d'État domine de 1960 à 1980. Viennent ensuite les PAS (dès 1981), puis la privatisation (dès 1990)."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_relier",
+          "type": "match",
+          "prompt": "Les réformes : PAS, privatisation et État arbitre : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Premiers PAS",
+              "right": "Dès 1981"
+            },
+            {
+              "left": "Privatisation",
+              "right": "Dès 1990"
+            },
+            {
+              "left": "L'État arbitre",
+              "right": "Fixe les règles du jeu"
+            },
+            {
+              "left": "Secteurs régaliens",
+              "right": "Infrastructures, éducation, santé, sécurité"
+            }
+          ],
+          "explanation": "Face à la crise des années 1980, les PAS (programmes d'ajustement structurel) commencent dès 1981. Dès 1990, l'État privatise : il vend ses entreprises au secteur privé. Il devient arbitre : il ne produit plus, il fixe les règles et garantit la concurrence, en se recentrant sur ses secteurs régaliens."
         }
       ]
     },
@@ -2187,6 +2579,38 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le capitalisme d'État, pratiqué de 1960 à 1980, associe libre entreprise et forte présence de l'État (plans, sociétés d'État). Le libéralisme pur limite au contraire le rôle de l'État."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les consignes du BAC",
+          "stepTheme": "Retenir : relier les consignes du BAC",
+          "stepBadge": "Retenir : relier les consignes du BAC",
+          "paragraphText": "Chaque consigne du BAC a sa forme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_relier",
+            "type": "match",
+            "prompt": "Entraînement : les fondements du développement économique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« De quoi s'agit-il ? »",
+                "right": "Nommer le sujet en une phrase"
+              },
+              {
+                "left": "« Explique… »",
+                "right": "Citer des faits précis du cours"
+              },
+              {
+                "left": "« Partages-tu l'avis… ? »",
+                "right": "Prendre position et justifier"
+              },
+              {
+                "left": "Échelle de 1 cm pour 10 ans, origine 1960",
+                "right": "Abscisse = (année − 1960) ÷ 10"
+              }
+            ],
+            "explanation": "Au BAC : nommer le sujet en une phrase, expliquer avec des faits précis, puis prendre position et justifier. Pour un graphique avec 1 cm pour 10 ans et l'origine en 1960, l'abscisse vaut (année − 1960) ÷ 10 : 2014 se place à 5,4 cm. La puissance économique ne repose pas seulement sur la nature."
+          }
         }
       ],
       "exercises": [
@@ -2293,6 +2717,30 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le capitalisme d'État, pratiqué de 1960 à 1980, associe libre entreprise et forte présence de l'État (plans, sociétés d'État). Le libéralisme pur limite au contraire le rôle de l'État."
+        },
+        {
+          "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_relier",
+          "type": "match",
+          "prompt": "Entraînement : les fondements du développement économique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« De quoi s'agit-il ? »",
+              "right": "Nommer le sujet en une phrase"
+            },
+            {
+              "left": "« Explique… »",
+              "right": "Citer des faits précis du cours"
+            },
+            {
+              "left": "« Partages-tu l'avis… ? »",
+              "right": "Prendre position et justifier"
+            },
+            {
+              "left": "Échelle de 1 cm pour 10 ans, origine 1960",
+              "right": "Abscisse = (année − 1960) ÷ 10"
+            }
+          ],
+          "explanation": "Au BAC : nommer le sujet en une phrase, expliquer avec des faits précis, puis prendre position et justifier. Pour un graphique avec 1 cm pour 10 ans et l'origine en 1960, l'abscisse vaut (année − 1960) ÷ 10 : 2014 se place à 5,4 cm. La puissance économique ne repose pas seulement sur la nature."
         }
       ]
     }

@@ -140,6 +140,38 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L’essai de problématisation prépare la dissertation : il fournit le problème et ses aspects."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'introduction de la dissertation",
+          "stepTheme": "Retenir : relier l'introduction de la dissertation",
+          "stepBadge": "Retenir : relier l'introduction de la dissertation",
+          "paragraphText": "L'introduction de la dissertation n'a pas les mêmes éléments que celle du commentaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_relier",
+            "type": "match",
+            "prompt": "Définir l'introduction de la dissertation philosophique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Introduction de la dissertation",
+                "right": "Étape initiale qui pose le problème"
+              },
+              {
+                "left": "Éléments de cette introduction",
+                "right": "Amorce, problème, aspects"
+              },
+              {
+                "left": "Thème, problème, thèse, structure",
+                "right": "Introduction du commentaire"
+              },
+              {
+                "left": "Problème",
+                "right": "Difficulté intellectuelle à surmonter"
+              }
+            ],
+            "explanation": "L'introduction est l'étape initiale de la dissertation : elle pose clairement le problème, difficulté intellectuelle à surmonter. Elle comprend trois éléments : l'amorce, l'énoncé du problème et ses aspects. Thème, thèse et structure logique sont les éléments de l'introduction du commentaire."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’essai de problématisation prépare la dissertation : il fournit le problème et ses aspects."
+        },
+        {
+          "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_relier",
+          "type": "match",
+          "prompt": "Définir l'introduction de la dissertation philosophique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Introduction de la dissertation",
+              "right": "Étape initiale qui pose le problème"
+            },
+            {
+              "left": "Éléments de cette introduction",
+              "right": "Amorce, problème, aspects"
+            },
+            {
+              "left": "Thème, problème, thèse, structure",
+              "right": "Introduction du commentaire"
+            },
+            {
+              "left": "Problème",
+              "right": "Difficulté intellectuelle à surmonter"
+            }
+          ],
+          "explanation": "L'introduction est l'étape initiale de la dissertation : elle pose clairement le problème, difficulté intellectuelle à surmonter. Elle comprend trois éléments : l'amorce, l'énoncé du problème et ses aspects. Thème, thèse et structure logique sont les éléments de l'introduction du commentaire."
         }
       ]
     },
@@ -333,6 +389,38 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Idée, constat, définition et idées opposées sont les quatre formes prévues ; le bilan relève de la conclusion."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'amorce",
+          "stepTheme": "Retenir : relier l'amorce",
+          "stepBadge": "Retenir : relier l'amorce",
+          "paragraphText": "L'amorce doit situer le sujet.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_relier",
+            "type": "match",
+            "prompt": "L'amorce de l'introduction de dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Amorce",
+                "right": "Situe le sujet"
+              },
+              {
+                "left": "Autre nom de l'amorce",
+                "right": "La généralité"
+              },
+              {
+                "left": "Formes possibles de l'amorce",
+                "right": "Idée, constat, définition, idées opposées"
+              },
+              {
+                "left": "Amorce sur le progrès technique",
+                "right": "Constat de l'expérience quotidienne"
+              }
+            ],
+            "explanation": "L'amorce, ou généralité, situe le sujet : ce peut être une idée, un constat, une définition ou des idées opposées. Pour le progrès technique, on part du constat quotidien de son évolution vertigineuse. Une amorce sans rapport avec le sujet ne sert à rien."
+          }
         }
       ],
       "exercises": [
@@ -400,6 +488,30 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Idée, constat, définition et idées opposées sont les quatre formes prévues ; le bilan relève de la conclusion."
+        },
+        {
+          "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_relier",
+          "type": "match",
+          "prompt": "L'amorce de l'introduction de dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Amorce",
+              "right": "Situe le sujet"
+            },
+            {
+              "left": "Autre nom de l'amorce",
+              "right": "La généralité"
+            },
+            {
+              "left": "Formes possibles de l'amorce",
+              "right": "Idée, constat, définition, idées opposées"
+            },
+            {
+              "left": "Amorce sur le progrès technique",
+              "right": "Constat de l'expérience quotidienne"
+            }
+          ],
+          "explanation": "L'amorce, ou généralité, situe le sujet : ce peut être une idée, un constat, une définition ou des idées opposées. Pour le progrès technique, on part du constat quotidien de son évolution vertigineuse. Une amorce sans rapport avec le sujet ne sert à rien."
         }
       ]
     },
@@ -547,6 +659,38 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Un aspect est une question annonçant un axe, pas le développement de cet axe."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier problème et aspects de l'introduction",
+          "stepTheme": "Retenir : relier problème et aspects de l'introduction",
+          "stepBadge": "Retenir : relier problème et aspects de l'introduction",
+          "paragraphText": "Les aspects sont des questions, pas des réponses.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_relier",
+            "type": "match",
+            "prompt": "Le problème et ses aspects dans l'introduction de dissertation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ce qui annonce le problème",
+                "right": "L'amorce"
+              },
+              {
+                "left": "Aspects du problème",
+                "right": "Questions suscitées par le problème"
+              },
+              {
+                "left": "« Absolument » dans le sujet sur l'autre",
+                "right": "Forcément, toujours"
+              },
+              {
+                "left": "Rôle des aspects",
+                "right": "Annoncer les axes d'analyse"
+              }
+            ],
+            "explanation": "L'amorce conduit au problème, difficulté dont la résolution suscite une argumentation. Les aspects sont les questions que pose ce problème ; ils annoncent les axes d'analyse sans les développer. Dans « L'autre est-il absolument mon ennemi ? », « absolument » signifie forcément, toujours."
+          }
         }
       ],
       "exercises": [
@@ -627,6 +771,30 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Un aspect est une question annonçant un axe, pas le développement de cet axe."
+        },
+        {
+          "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_relier",
+          "type": "match",
+          "prompt": "Le problème et ses aspects dans l'introduction de dissertation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ce qui annonce le problème",
+              "right": "L'amorce"
+            },
+            {
+              "left": "Aspects du problème",
+              "right": "Questions suscitées par le problème"
+            },
+            {
+              "left": "« Absolument » dans le sujet sur l'autre",
+              "right": "Forcément, toujours"
+            },
+            {
+              "left": "Rôle des aspects",
+              "right": "Annoncer les axes d'analyse"
+            }
+          ],
+          "explanation": "L'amorce conduit au problème, difficulté dont la résolution suscite une argumentation. Les aspects sont les questions que pose ce problème ; ils annoncent les axes d'analyse sans les développer. Dans « L'autre est-il absolument mon ennemi ? », « absolument » signifie forcément, toujours."
         }
       ]
     },
@@ -775,6 +943,38 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les trois éléments constitutifs à vérifier après rédaction."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rédaction de l'introduction",
+          "stepTheme": "Retenir : relier la rédaction de l'introduction",
+          "stepBadge": "Retenir : relier la rédaction de l'introduction",
+          "paragraphText": "Amorce, problème, aspects : dans cet ordre, et rien d'autre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_relier",
+            "type": "match",
+            "prompt": "Rédiger l'introduction de « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ordre de rédaction",
+                "right": "Amorce, problème, aspects"
+              },
+              {
+                "left": "« Malheureusement, cette évolution… »",
+                "right": "Transition de l'amorce vers le problème"
+              },
+              {
+                "left": "« Dès lors »",
+                "right": "Introduit l'énoncé du problème"
+              },
+              {
+                "left": "Arguments des axes",
+                "right": "Absents de l'introduction"
+              }
+            ],
+            "explanation": "On rédige dans l'ordre amorce, problème, aspects, de façon cohérente. L'amorce sur le progrès technique se termine sur un renversement (« Malheureusement, cette évolution… »), puis « Dès lors » introduit le problème. Les aspects annoncent les axes en questions, sans développer leurs arguments."
+          }
         }
       ],
       "exercises": [
@@ -855,6 +1055,30 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les trois éléments constitutifs à vérifier après rédaction."
+        },
+        {
+          "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_relier",
+          "type": "match",
+          "prompt": "Rédiger l'introduction de « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ordre de rédaction",
+              "right": "Amorce, problème, aspects"
+            },
+            {
+              "left": "« Malheureusement, cette évolution… »",
+              "right": "Transition de l'amorce vers le problème"
+            },
+            {
+              "left": "« Dès lors »",
+              "right": "Introduit l'énoncé du problème"
+            },
+            {
+              "left": "Arguments des axes",
+              "right": "Absents de l'introduction"
+            }
+          ],
+          "explanation": "On rédige dans l'ordre amorce, problème, aspects, de façon cohérente. L'amorce sur le progrès technique se termine sur un renversement (« Malheureusement, cette évolution… »), puis « Dès lors » introduit le problème. Les aspects annoncent les axes en questions, sans développer leurs arguments."
         }
       ]
     }

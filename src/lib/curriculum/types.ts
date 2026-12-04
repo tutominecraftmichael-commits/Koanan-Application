@@ -869,7 +869,14 @@ export const STEM_SUBJECTS: Record<StemSubjectId, StemSubjectMeta> = {
 // MICRO-EXERCICES INTERACTIFS (STYLE DUOLINGO)
 // ============================================================================
 
-export type ExerciseType = 'mcq' | 'true_false' | 'formula_blank' | 'numeric_input';
+/** 'match' = « Relier » : l'élève relie chaque élément de gauche à sa paire de droite (voir `pairs`). */
+export type ExerciseType = 'mcq' | 'true_false' | 'formula_blank' | 'numeric_input' | 'match';
+
+/** Une paire à relier (exercice 'match') : `left` va avec `right`. Les deux colonnes sont mélangées à l'affichage. */
+export interface MatchPair {
+  left: string;
+  right: string;
+}
 
 export interface PointVisualSchema {
   type:
@@ -1041,6 +1048,8 @@ export interface InteractiveExercise {
   options?: string[]; // Pour QCM / Vrai-Faux
   correctAnswerIndex?: number; // Index de la bonne option (0, 1, 2, 3...)
   correctAnswerText?: string; // Pour les réponses numériques ou formules textuelles
+  /** Exercice « Relier » (type 'match') : 3 à 5 paires, textes courts (une formule, un mot, une date). */
+  pairs?: MatchPair[];
   explanation: string; // Explication pédagogique immédiate affichée après validation
   hint?: string;
   /** Figure affichée dans la FICHE DE COURS de l'étape qui pose cette question (elle enseigne la notion). */

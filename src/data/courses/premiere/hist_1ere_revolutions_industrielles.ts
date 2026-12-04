@@ -161,6 +161,38 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La leçon indique que ces capitaux financent la recherche et l'industrialisation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les facteurs de l'industrialisation",
+          "stepTheme": "Retenir : relier les facteurs de l'industrialisation",
+          "stepBadge": "Retenir : relier les facteurs de l'industrialisation",
+          "paragraphText": "Il faut des capitaux et des ressources abondantes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_relier",
+            "type": "match",
+            "prompt": "Les facteurs financiers et naturels des révolutions industrielles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Facteur financier",
+                "right": "Capitaux du grand commerce atlantique"
+              },
+              {
+                "left": "Houille",
+                "right": "Première source d'énergie"
+              },
+              {
+                "left": "Fer",
+                "right": "Remplace le bois dans la construction"
+              },
+              {
+                "left": "Coton",
+                "right": "Matière première de l'industrie textile"
+              }
+            ],
+            "explanation": "L'Europe a accumulé d'énormes capitaux grâce au grand commerce atlantique ; placés dans les banques, ils financent l'industrialisation. La houille, abondante, est la première source d'énergie ; le fer, produit grâce à la fonte au coke, remplace le bois ; le coton importé alimente le textile."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon indique que ces capitaux financent la recherche et l'industrialisation."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_relier",
+          "type": "match",
+          "prompt": "Les facteurs financiers et naturels des révolutions industrielles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Facteur financier",
+              "right": "Capitaux du grand commerce atlantique"
+            },
+            {
+              "left": "Houille",
+              "right": "Première source d'énergie"
+            },
+            {
+              "left": "Fer",
+              "right": "Remplace le bois dans la construction"
+            },
+            {
+              "left": "Coton",
+              "right": "Matière première de l'industrie textile"
+            }
+          ],
+          "explanation": "L'Europe a accumulé d'énormes capitaux grâce au grand commerce atlantique ; placés dans les banques, ils financent l'industrialisation. La houille, abondante, est la première source d'énergie ; le fer, produit grâce à la fonte au coke, remplace le bois ; le coton importé alimente le textile."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Ce sont les éléments de transport donnés par la leçon : canaux de Suez et de Panama et grands voiliers."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier inventions et inventeurs",
+          "stepTheme": "Retenir : relier inventions et inventeurs",
+          "stepBadge": "Retenir : relier inventions et inventeurs",
+          "paragraphText": "Chaque invention a son inventeur et sa date.\nAvant de continuer, vérifie que tu sais relier chaque invention à son auteur, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_relier",
+            "type": "match",
+            "prompt": "Les progrès techniques des révolutions industrielles : relie chaque invention à son auteur et sa date.",
+            "pairs": [
+              {
+                "left": "Machine à vapeur",
+                "right": "James Watt, 1769"
+              },
+              {
+                "left": "Courant électrique",
+                "right": "André-Marie Ampère, 1820"
+              },
+              {
+                "left": "Pasteurisation",
+                "right": "Louis Pasteur, 1867"
+              },
+              {
+                "left": "Radioactivité",
+                "right": "Henri Becquerel, 1896"
+              }
+            ],
+            "explanation": "James Watt invente la machine à vapeur en 1769. Ampère découvre le courant électrique en 1820. Pasteur met au point la pasteurisation en 1867, puis un vaccin en 1885. Becquerel découvre la radioactivité en 1896. Les transports progressent aussi, avec les canaux de Suez et de Panama."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ce sont les éléments de transport donnés par la leçon : canaux de Suez et de Panama et grands voiliers."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_relier",
+          "type": "match",
+          "prompt": "Les progrès techniques des révolutions industrielles : relie chaque invention à son auteur et sa date.",
+          "pairs": [
+            {
+              "left": "Machine à vapeur",
+              "right": "James Watt, 1769"
+            },
+            {
+              "left": "Courant électrique",
+              "right": "André-Marie Ampère, 1820"
+            },
+            {
+              "left": "Pasteurisation",
+              "right": "Louis Pasteur, 1867"
+            },
+            {
+              "left": "Radioactivité",
+              "right": "Henri Becquerel, 1896"
+            }
+          ],
+          "explanation": "James Watt invente la machine à vapeur en 1769. Ampère découvre le courant électrique en 1820. Pasteur met au point la pasteurisation en 1867, puis un vaccin en 1885. Becquerel découvre la radioactivité en 1896. Les transports progressent aussi, avec les canaux de Suez et de Panama."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la définition de l'introduction de la leçon : un passage de l'artisanat à la machine, parti de l'Angleterre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la première révolution industrielle",
+          "stepTheme": "Retenir : relier la première révolution industrielle",
+          "stepBadge": "Retenir : relier la première révolution industrielle",
+          "paragraphText": "La première révolution part d'Angleterre avec le charbon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_relier",
+            "type": "match",
+            "prompt": "La première révolution industrielle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pays de naissance",
+                "right": "L'Angleterre"
+              },
+              {
+                "left": "Période",
+                "right": "Dernier tiers du XVIIIe siècle"
+              },
+              {
+                "left": "Énergie dominante",
+                "right": "Le charbon et la vapeur"
+              },
+              {
+                "left": "Premier secteur mécanisé",
+                "right": "Le textile"
+              }
+            ],
+            "explanation": "La première révolution industrielle naît en Angleterre dans le dernier tiers du XVIIIe siècle. Elle repose sur le charbon et la machine à vapeur, et mécanise d'abord le textile. Elle s'accompagne d'exode rural et d'urbanisation rapide. Le pétrole et l'électricité appartiennent à la seconde."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la définition de l'introduction de la leçon : un passage de l'artisanat à la machine, parti de l'Angleterre."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_relier",
+          "type": "match",
+          "prompt": "La première révolution industrielle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pays de naissance",
+              "right": "L'Angleterre"
+            },
+            {
+              "left": "Période",
+              "right": "Dernier tiers du XVIIIe siècle"
+            },
+            {
+              "left": "Énergie dominante",
+              "right": "Le charbon et la vapeur"
+            },
+            {
+              "left": "Premier secteur mécanisé",
+              "right": "Le textile"
+            }
+          ],
+          "explanation": "La première révolution industrielle naît en Angleterre dans le dernier tiers du XVIIIe siècle. Elle repose sur le charbon et la machine à vapeur, et mécanise d'abord le textile. Elle s'accompagne d'exode rural et d'urbanisation rapide. Le pétrole et l'électricité appartiennent à la seconde."
         }
       ]
     },
@@ -843,6 +1011,38 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ce sont les traits du tableau : forte capitalisation, concentration, prédominance urbaine, essor des classes moyennes et hausse du niveau de vie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la deuxième révolution industrielle",
+          "stepTheme": "Retenir : relier la deuxième révolution industrielle",
+          "stepBadge": "Retenir : relier la deuxième révolution industrielle",
+          "paragraphText": "La seconde révolution change d'énergies et de pays moteurs.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_relier",
+            "type": "match",
+            "prompt": "La deuxième révolution industrielle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Début de la seconde révolution",
+                "right": "Seconde moitié du XIXe siècle"
+              },
+              {
+                "left": "Pays moteurs",
+                "right": "Amérique du Nord et Allemagne"
+              },
+              {
+                "left": "Nouvelles énergies",
+                "right": "Pétrole, électricité, moteur à explosion"
+              },
+              {
+                "left": "Activités dominantes",
+                "right": "Sidérurgie et automobile"
+              }
+            ],
+            "explanation": "La deuxième révolution industrielle débute dans la seconde moitié du XIXe siècle en Amérique du Nord et en Allemagne. Elle utilise le pétrole, l'électricité et le moteur à explosion, et non la seule électricité. Elle développe la sidérurgie, l'automobile, une forte capitalisation et les classes moyennes."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1123,30 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ce sont les traits du tableau : forte capitalisation, concentration, prédominance urbaine, essor des classes moyennes et hausse du niveau de vie."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_relier",
+          "type": "match",
+          "prompt": "La deuxième révolution industrielle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Début de la seconde révolution",
+              "right": "Seconde moitié du XIXe siècle"
+            },
+            {
+              "left": "Pays moteurs",
+              "right": "Amérique du Nord et Allemagne"
+            },
+            {
+              "left": "Nouvelles énergies",
+              "right": "Pétrole, électricité, moteur à explosion"
+            },
+            {
+              "left": "Activités dominantes",
+              "right": "Sidérurgie et automobile"
+            }
+          ],
+          "explanation": "La deuxième révolution industrielle débute dans la seconde moitié du XIXe siècle en Amérique du Nord et en Allemagne. Elle utilise le pétrole, l'électricité et le moteur à explosion, et non la seule électricité. Elle développe la sidérurgie, l'automobile, une forte capitalisation et les classes moyennes."
         }
       ]
     },
@@ -1070,6 +1294,38 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La leçon précise que Taylor invente la taylorisation pour obtenir un rendement maximum."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modes de production",
+          "stepTheme": "Retenir : relier les modes de production",
+          "stepBadge": "Retenir : relier les modes de production",
+          "paragraphText": "Spécialiser les tâches ou produire des objets identiques : ce n'est pas pareil.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_relier",
+            "type": "match",
+            "prompt": "Les nouveaux modes de production : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Taylorisation",
+                "right": "Tâches spécialisées, rendement maximum"
+              },
+              {
+                "left": "Standardisation",
+                "right": "Objets identiques en grand nombre"
+              },
+              {
+                "left": "Concentration verticale",
+                "right": "Entreprises complémentaires regroupées"
+              },
+              {
+                "left": "Concentration horizontale",
+                "right": "Entreprises du même produit regroupées"
+              }
+            ],
+            "explanation": "Taylor, dans les années 1880, spécialise chaque tâche (travail à la chaîne) pour un rendement maximum. La standardisation produit des objets identiques en grand nombre à partir d'un modèle. Les concentrations regroupent des entreprises complémentaires (verticale), du même produit (horizontale) ou proches des ressources (géographique)."
+          }
         }
       ],
       "exercises": [
@@ -1150,6 +1406,30 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon précise que Taylor invente la taylorisation pour obtenir un rendement maximum."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_relier",
+          "type": "match",
+          "prompt": "Les nouveaux modes de production : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Taylorisation",
+              "right": "Tâches spécialisées, rendement maximum"
+            },
+            {
+              "left": "Standardisation",
+              "right": "Objets identiques en grand nombre"
+            },
+            {
+              "left": "Concentration verticale",
+              "right": "Entreprises complémentaires regroupées"
+            },
+            {
+              "left": "Concentration horizontale",
+              "right": "Entreprises du même produit regroupées"
+            }
+          ],
+          "explanation": "Taylor, dans les années 1880, spécialise chaque tâche (travail à la chaîne) pour un rendement maximum. La standardisation produit des objets identiques en grand nombre à partir d'un modèle. Les concentrations regroupent des entreprises complémentaires (verticale), du même produit (horizontale) ou proches des ressources (géographique)."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon oppose la bourgeoisie, détentrice des moyens de production, au prolétariat, qui vend sa force de travail."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les transformations économiques et sociales",
+          "stepTheme": "Retenir : relier les transformations économiques et sociales",
+          "stepBadge": "Retenir : relier les transformations économiques et sociales",
+          "paragraphText": "L'industrie transforme les campagnes, les villes et la société.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_relier",
+            "type": "match",
+            "prompt": "Les transformations économiques et sociales de l'industrialisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Révolution agricole",
+                "right": "Mécanisation et engrais"
+              },
+              {
+                "left": "Explosion urbaine",
+                "right": "Croissance des villes par l'exode rural"
+              },
+              {
+                "left": "Révolution des transports",
+                "right": "Trains et bateaux à vapeur"
+              },
+              {
+                "left": "Prolétariat",
+                "right": "Ouvriers sans moyens de production"
+              }
+            ],
+            "explanation": "La mécanisation et les engrais font exploser la production agricole. La population augmente, l'exode rural fait grandir les villes industrielles, trains et bateaux à vapeur accélèrent les déplacements. La société se divise entre bourgeoisie, qui détient les moyens de production, et prolétariat."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon oppose la bourgeoisie, détentrice des moyens de production, au prolétariat, qui vend sa force de travail."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_relier",
+          "type": "match",
+          "prompt": "Les transformations économiques et sociales de l'industrialisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Révolution agricole",
+              "right": "Mécanisation et engrais"
+            },
+            {
+              "left": "Explosion urbaine",
+              "right": "Croissance des villes par l'exode rural"
+            },
+            {
+              "left": "Révolution des transports",
+              "right": "Trains et bateaux à vapeur"
+            },
+            {
+              "left": "Prolétariat",
+              "right": "Ouvriers sans moyens de production"
+            }
+          ],
+          "explanation": "La mécanisation et les engrais font exploser la production agricole. La population augmente, l'exode rural fait grandir les villes industrielles, trains et bateaux à vapeur accélèrent les déplacements. La société se divise entre bourgeoisie, qui détient les moyens de production, et prolétariat."
         }
       ]
     }

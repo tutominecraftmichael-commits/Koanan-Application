@@ -161,6 +161,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Un élément commun appartient aux deux ensembles : il est compté dans chacun des deux cardinaux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier réunion et intersection",
+          "stepTheme": "Retenir : relier réunion et intersection",
+          "stepBadge": "Retenir : relier réunion et intersection",
+          "paragraphText": "Dans une réunion, les éléments communs ne doivent être comptés qu'une fois.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p01_relier",
+            "type": "match",
+            "prompt": "Cardinal, réunion et intersection : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$A \\cup B$",
+                "right": "Éléments de $A$ ou de $B$"
+              },
+              {
+                "left": "$A \\cap B$",
+                "right": "Éléments à la fois de $A$ et de $B$"
+              },
+              {
+                "left": "$\\mathrm{Card}(A \\cup B)$",
+                "right": "$Card(A) + Card(B) - Card(A \\cap B)$"
+              },
+              {
+                "left": "$E$ et $F$ : $30$ et $25$ éléments, $15$ communs",
+                "right": "$\\mathrm{Card}(E \\cup F) = 40$"
+              }
+            ],
+            "explanation": "La réunion regroupe les éléments de $A$ ou de $B$, l'intersection ceux qui sont dans les deux. En additionnant les cardinaux, on compte deux fois les éléments communs : on les retire une fois. $30 + 25 - 15 = 40$."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Un élément commun appartient aux deux ensembles : il est compté dans chacun des deux cardinaux."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p01_relier",
+          "type": "match",
+          "prompt": "Cardinal, réunion et intersection : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$A \\cup B$",
+              "right": "Éléments de $A$ ou de $B$"
+            },
+            {
+              "left": "$A \\cap B$",
+              "right": "Éléments à la fois de $A$ et de $B$"
+            },
+            {
+              "left": "$\\mathrm{Card}(A \\cup B)$",
+              "right": "$Card(A) + Card(B) - Card(A \\cap B)$"
+            },
+            {
+              "left": "$E$ et $F$ : $30$ et $25$ éléments, $15$ communs",
+              "right": "$\\mathrm{Card}(E \\cup F) = 40$"
+            }
+          ],
+          "explanation": "La réunion regroupe les éléments de $A$ ou de $B$, l'intersection ceux qui sont dans les deux. En additionnant les cardinaux, on compte deux fois les éléments communs : on les retire une fois. $30 + 25 - 15 = 40$."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La définition commence par « soit $E$ un ensemble et $A$ une partie de $E$ »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le complémentaire",
+          "stepTheme": "Retenir : relier le complémentaire",
+          "stepBadge": "Retenir : relier le complémentaire",
+          "paragraphText": "Le complémentaire partage l'ensemble de référence en deux parties sans élément commun.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p02_relier",
+            "type": "match",
+            "prompt": "Complémentaire $\\bar{A}$ d'une partie $A$ d'un ensemble $E$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$A \\cup \\bar{A}$",
+                "right": "L'ensemble $E$ tout entier"
+              },
+              {
+                "left": "$A \\cap \\bar{A}$",
+                "right": "L'ensemble vide"
+              },
+              {
+                "left": "$\\mathrm{Card}(A) + \\mathrm{Card}(\\bar{A})$",
+                "right": "$\\mathrm{Card}(E)$"
+              },
+              {
+                "left": "$A = \\{2 ; 3 ; 6\\}$ et $\\bar{A} = \\{t ; 4 ; v ; y\\}$",
+                "right": "$E$ a $7$ éléments"
+              }
+            ],
+            "explanation": "$A$ et son complémentaire n'ont aucun élément commun et, réunis, redonnent $E$. Donc $\\mathrm{Card}(E) = \\mathrm{Card}(A) + \\mathrm{Card}(\\bar{A})$ : ici $3 + 4 = 7$. Un complémentaire dépend toujours de l'ensemble de référence $E$."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La définition commence par « soit $E$ un ensemble et $A$ une partie de $E$ »."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p02_relier",
+          "type": "match",
+          "prompt": "Complémentaire $\\bar{A}$ d'une partie $A$ d'un ensemble $E$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$A \\cup \\bar{A}$",
+              "right": "L'ensemble $E$ tout entier"
+            },
+            {
+              "left": "$A \\cap \\bar{A}$",
+              "right": "L'ensemble vide"
+            },
+            {
+              "left": "$\\mathrm{Card}(A) + \\mathrm{Card}(\\bar{A})$",
+              "right": "$\\mathrm{Card}(E)$"
+            },
+            {
+              "left": "$A = \\{2 ; 3 ; 6\\}$ et $\\bar{A} = \\{t ; 4 ; v ; y\\}$",
+              "right": "$E$ a $7$ éléments"
+            }
+          ],
+          "explanation": "$A$ et son complémentaire n'ont aucun élément commun et, réunis, redonnent $E$. Donc $\\mathrm{Card}(E) = \\mathrm{Card}(A) + \\mathrm{Card}(\\bar{A})$ : ici $3 + 4 = 7$. Un complémentaire dépend toujours de l'ensemble de référence $E$."
         }
       ]
     },
@@ -628,6 +740,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La propriété impose une multiplication des cardinaux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le produit cartésien",
+          "stepTheme": "Retenir : relier le produit cartésien",
+          "stepBadge": "Retenir : relier le produit cartésien",
+          "paragraphText": "Chaque élément du premier ensemble se combine avec chaque élément du second.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p03_relier",
+            "type": "match",
+            "prompt": "Produit cartésien d'ensembles finis : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$A \\times B$",
+                "right": "Couples $(a ; b)$ avec $a \\in A$ et $b \\in B$"
+              },
+              {
+                "left": "$\\mathrm{Card}(A^p)$",
+                "right": "$[\\mathrm{Card}(A)]^p$"
+              },
+              {
+                "left": "Trois lancers d'un dé à six faces",
+                "right": "$6^3 = 216$ triplets"
+              },
+              {
+                "left": "$A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$",
+                "right": "$\\mathrm{Card}(A \\times B) = 12$"
+              }
+            ],
+            "explanation": "$A \\times B$ est l'ensemble des couples ordonnés $(a ; b)$. Les cardinaux se multiplient : $3 \\times 4 = 12$. Pour une puissance, $\\mathrm{Card}(A^p) = [\\mathrm{Card}(A)]^p$ : trois lancers d'un dé donnent $6^3 = 216$ triplets."
+          }
         }
       ],
       "exercises": [
@@ -708,6 +852,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La propriété impose une multiplication des cardinaux."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p03_relier",
+          "type": "match",
+          "prompt": "Produit cartésien d'ensembles finis : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$A \\times B$",
+              "right": "Couples $(a ; b)$ avec $a \\in A$ et $b \\in B$"
+            },
+            {
+              "left": "$\\mathrm{Card}(A^p)$",
+              "right": "$[\\mathrm{Card}(A)]^p$"
+            },
+            {
+              "left": "Trois lancers d'un dé à six faces",
+              "right": "$6^3 = 216$ triplets"
+            },
+            {
+              "left": "$A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$",
+              "right": "$\\mathrm{Card}(A \\times B) = 12$"
+            }
+          ],
+          "explanation": "$A \\times B$ est l'ensemble des couples ordonnés $(a ; b)$. Les cardinaux se multiplient : $3 \\times 4 = 12$. Pour une puissance, $\\mathrm{Card}(A^p) = [\\mathrm{Card}(A)]^p$ : trois lancers d'un dé donnent $6^3 = 216$ triplets."
         }
       ]
     },
@@ -860,6 +1028,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'ordre des éléments fait partie de la liste : les deux triplets diffèrent."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les p-uplets",
+          "stepTheme": "Retenir : relier les p-uplets",
+          "stepBadge": "Retenir : relier les p-uplets",
+          "paragraphText": "Dans un $p$-uplet, l'ordre compte et les répétitions sont autorisées.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p04_relier",
+            "type": "match",
+            "prompt": "Les $p$-uplets d'un ensemble $E$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$p$-uplet de $E$",
+                "right": "Élément de $E^p$, liste ordonnée"
+              },
+              {
+                "left": "Nombre de $p$-uplets, $E$ à $n$ éléments",
+                "right": "$n^p$"
+              },
+              {
+                "left": "Numéros de téléphone de $8$ chiffres",
+                "right": "$10^8$"
+              },
+              {
+                "left": "Mêmes éléments dans un autre ordre",
+                "right": "Un autre $p$-uplet"
+              }
+            ],
+            "explanation": "Un $p$-uplet est une liste ordonnée de $p$ éléments de $E$, avec répétition possible : il y en a $n^p$. Un numéro de $8$ chiffres est un $8$-uplet des $10$ chiffres : $10^8$ numéros. Changer l'ordre donne un autre $p$-uplet."
+          }
         }
       ],
       "exercises": [
@@ -940,6 +1140,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'ordre des éléments fait partie de la liste : les deux triplets diffèrent."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p04_relier",
+          "type": "match",
+          "prompt": "Les $p$-uplets d'un ensemble $E$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$p$-uplet de $E$",
+              "right": "Élément de $E^p$, liste ordonnée"
+            },
+            {
+              "left": "Nombre de $p$-uplets, $E$ à $n$ éléments",
+              "right": "$n^p$"
+            },
+            {
+              "left": "Numéros de téléphone de $8$ chiffres",
+              "right": "$10^8$"
+            },
+            {
+              "left": "Mêmes éléments dans un autre ordre",
+              "right": "Un autre $p$-uplet"
+            }
+          ],
+          "explanation": "Un $p$-uplet est une liste ordonnée de $p$ éléments de $E$, avec répétition possible : il y en a $n^p$. Un numéro de $8$ chiffres est un $8$-uplet des $10$ chiffres : $10^8$ numéros. Changer l'ordre donne un autre $p$-uplet."
         }
       ]
     },
@@ -1096,6 +1320,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'élément $b$ y apparaît deux fois : la répétition interdit de parler d'arrangement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier arrangements et permutations",
+          "stepTheme": "Retenir : relier arrangements et permutations",
+          "stepBadge": "Retenir : relier arrangements et permutations",
+          "paragraphText": "Un arrangement est un $p$-uplet sans répétition.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p05_relier",
+            "type": "match",
+            "prompt": "Arrangements, permutations et factorielle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Arrangement",
+                "right": "$p$-uplet d'éléments deux à deux distincts"
+              },
+              {
+                "left": "$A_7^5$",
+                "right": "$7 \\times 6 \\times 5 \\times 4 \\times 3 = 2520$"
+              },
+              {
+                "left": "Permutation de $n$ éléments",
+                "right": "Arrangement des $n$ éléments"
+              },
+              {
+                "left": "$7!$",
+                "right": "$5040$"
+              }
+            ],
+            "explanation": "Un arrangement ne répète aucun élément. $A_n^p$ est le produit de $p$ entiers consécutifs dont le plus grand est $n$ : $A_7^5 = 7 \\times 6 \\times 5 \\times 4 \\times 3 = 2520$. Une permutation utilise tous les éléments : il y en a $n!$, et $7! = 2520 \\times 2 \\times 1 = 5040$."
+          }
         }
       ],
       "exercises": [
@@ -1176,6 +1432,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'élément $b$ y apparaît deux fois : la répétition interdit de parler d'arrangement."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p05_relier",
+          "type": "match",
+          "prompt": "Arrangements, permutations et factorielle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Arrangement",
+              "right": "$p$-uplet d'éléments deux à deux distincts"
+            },
+            {
+              "left": "$A_7^5$",
+              "right": "$7 \\times 6 \\times 5 \\times 4 \\times 3 = 2520$"
+            },
+            {
+              "left": "Permutation de $n$ éléments",
+              "right": "Arrangement des $n$ éléments"
+            },
+            {
+              "left": "$7!$",
+              "right": "$5040$"
+            }
+          ],
+          "explanation": "Un arrangement ne répète aucun élément. $A_n^p$ est le produit de $p$ entiers consécutifs dont le plus grand est $n$ : $A_7^5 = 7 \\times 6 \\times 5 \\times 4 \\times 3 = 2520$. Une permutation utilise tous les éléments : il y en a $n!$, et $7! = 2520 \\times 2 \\times 1 = 5040$."
         }
       ]
     },
@@ -1332,6 +1612,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La division par $p!$ supprime exactement les ordres possibles d'un même sous-ensemble."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les combinaisons",
+          "stepTheme": "Retenir : relier les combinaisons",
+          "stepBadge": "Retenir : relier les combinaisons",
+          "paragraphText": "Une combinaison est un sous-ensemble : ni ordre, ni répétition.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p06_relier",
+            "type": "match",
+            "prompt": "Les combinaisons de $p$ éléments d'un ensemble à $n$ éléments : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Combinaison",
+                "right": "Sous-ensemble à $p$ éléments"
+              },
+              {
+                "left": "$C_n^p$",
+                "right": "$\\frac{A_n^p}{p!}$"
+              },
+              {
+                "left": "$C_{11}^5$",
+                "right": "$462$"
+              },
+              {
+                "left": "Symétrie des combinaisons",
+                "right": "$C_n^{n - p} = C_n^p$"
+              }
+            ],
+            "explanation": "Chaque sous-ensemble à $p$ éléments correspond à $p!$ arrangements, d'où $C_n^p = \\frac{A_n^p}{p!} = \\frac{n!}{p!(n - p)!}$. $C_{11}^5 = \\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$. Choisir $p$ éléments revient à écarter les $n - p$ autres : $C_n^{n - p} = C_n^p$."
+          }
         }
       ],
       "exercises": [
@@ -1412,6 +1724,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La division par $p!$ supprime exactement les ordres possibles d'un même sous-ensemble."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p06_relier",
+          "type": "match",
+          "prompt": "Les combinaisons de $p$ éléments d'un ensemble à $n$ éléments : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Combinaison",
+              "right": "Sous-ensemble à $p$ éléments"
+            },
+            {
+              "left": "$C_n^p$",
+              "right": "$\\frac{A_n^p}{p!}$"
+            },
+            {
+              "left": "$C_{11}^5$",
+              "right": "$462$"
+            },
+            {
+              "left": "Symétrie des combinaisons",
+              "right": "$C_n^{n - p} = C_n^p$"
+            }
+          ],
+          "explanation": "Chaque sous-ensemble à $p$ éléments correspond à $p!$ arrangements, d'où $C_n^p = \\frac{A_n^p}{p!} = \\frac{n!}{p!(n - p)!}$. $C_{11}^5 = \\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$. Choisir $p$ éléments revient à écarter les $n - p$ autres : $C_n^{n - p} = C_n^p$."
         }
       ]
     },
@@ -1576,6 +1912,38 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "En dessous du seuil « au moins $n$ », on trouve au plus $n - 1$ éléments."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les tirages",
+          "stepTheme": "Retenir : relier les tirages",
+          "stepBadge": "Retenir : relier les tirages",
+          "paragraphText": "Le modèle de tirage dépend de l'ordre et de la remise.\nAvant de continuer, vérifie que tu sais relier chaque tirage de $2$ cartons parmi $4$ à son nombre de résultats, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l04_denombrement_p07_relier",
+            "type": "match",
+            "prompt": "On tire $2$ cartons parmi $4$ : relie chaque tirage ou événement à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tirage simultané",
+                "right": "$C_4^2 = 6$"
+              },
+              {
+                "left": "Tirage successif sans remise",
+                "right": "$A_4^2 = 12$"
+              },
+              {
+                "left": "Tirage successif avec remise",
+                "right": "$4^2 = 16$"
+              },
+              {
+                "left": "Contraire de « au moins $n$ »",
+                "right": "« Au plus $n - 1$ »"
+              }
+            ],
+            "explanation": "Simultané : pas d'ordre, combinaisons, $C_4^2 = 6$. Successif sans remise : ordre sans répétition, $A_4^2 = 4 \\times 3 = 12$. Successif avec remise : ordre et répétition, $4^2 = 16$. Le contraire de « tirer au moins $n$ éléments » est « tirer au plus $n - 1$ éléments »."
+          }
         }
       ],
       "exercises": [
@@ -1656,6 +2024,30 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "En dessous du seuil « au moins $n$ », on trouve au plus $n - 1$ éléments."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l04_denombrement_p07_relier",
+          "type": "match",
+          "prompt": "On tire $2$ cartons parmi $4$ : relie chaque tirage ou événement à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tirage simultané",
+              "right": "$C_4^2 = 6$"
+            },
+            {
+              "left": "Tirage successif sans remise",
+              "right": "$A_4^2 = 12$"
+            },
+            {
+              "left": "Tirage successif avec remise",
+              "right": "$4^2 = 16$"
+            },
+            {
+              "left": "Contraire de « au moins $n$ »",
+              "right": "« Au plus $n - 1$ »"
+            }
+          ],
+          "explanation": "Simultané : pas d'ordre, combinaisons, $C_4^2 = 6$. Successif sans remise : ordre sans répétition, $A_4^2 = 4 \\times 3 = 12$. Successif avec remise : ordre et répétition, $4^2 = 16$. Le contraire de « tirer au moins $n$ éléments » est « tirer au plus $n - 1$ éléments »."
         }
       ]
     }

@@ -140,6 +140,38 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On s’informe d’abord sur l’essai de problématisation, puis on l’applique à un sujet pour vérifier."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'essai de problématisation",
+          "stepTheme": "Retenir : relier l'essai de problématisation",
+          "stepBadge": "Retenir : relier l'essai de problématisation",
+          "paragraphText": "L'essai prépare la dissertation, il ne la remplace pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_relier",
+            "type": "match",
+            "prompt": "Définir l'essai de problématisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Essai de problématisation",
+                "right": "Procédés pour dégager le sens d'un sujet"
+              },
+              {
+                "left": "Place de l'essai",
+                "right": "Phase préparatoire de la dissertation"
+              },
+              {
+                "left": "Première étape",
+                "right": "Compréhension du sujet"
+              },
+              {
+                "left": "Troisième étape",
+                "right": "Structuration des axes d'analyse"
+              }
+            ],
+            "explanation": "L'essai de problématisation rassemble les procédés qui dégagent le sens d'un sujet. C'est la phase préparatoire de la dissertation, pas son synonyme. Il comporte trois étapes : comprendre le sujet, le problématiser, structurer les axes d'analyse."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On s’informe d’abord sur l’essai de problématisation, puis on l’applique à un sujet pour vérifier."
+        },
+        {
+          "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_relier",
+          "type": "match",
+          "prompt": "Définir l'essai de problématisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Essai de problématisation",
+              "right": "Procédés pour dégager le sens d'un sujet"
+            },
+            {
+              "left": "Place de l'essai",
+              "right": "Phase préparatoire de la dissertation"
+            },
+            {
+              "left": "Première étape",
+              "right": "Compréhension du sujet"
+            },
+            {
+              "left": "Troisième étape",
+              "right": "Structuration des axes d'analyse"
+            }
+          ],
+          "explanation": "L'essai de problématisation rassemble les procédés qui dégagent le sens d'un sujet. C'est la phase préparatoire de la dissertation, pas son synonyme. Il comporte trois étapes : comprendre le sujet, le problématiser, structurer les axes d'analyse."
         }
       ]
     },
@@ -356,6 +412,38 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Faut-il reprend doit-on, blâmer reprend condamner, avancées de la technique reprend progrès technique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la compréhension du sujet",
+          "stepTheme": "Retenir : relier la compréhension du sujet",
+          "stepBadge": "Retenir : relier la compréhension du sujet",
+          "paragraphText": "Reformuler, c'est dire autrement sans changer le sens.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_relier",
+            "type": "match",
+            "prompt": "« Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Étude parcellaire",
+                "right": "Définir les mots essentiels en contexte"
+              },
+              {
+                "left": "Reformulation",
+                "right": "Clarifier le sujet sans altérer son sens"
+              },
+              {
+                "left": "« Condamner »",
+                "right": "Blâmer, critiquer, désapprouver"
+              },
+              {
+                "left": "« Faut-il blâmer les avancées de la technique ? »",
+                "right": "Reformulation fidèle"
+              }
+            ],
+            "explanation": "On lit attentivement le sujet, on recense et définit en contexte ses mots et expressions essentiels (étude parcellaire), puis on le reformule. « Condamner » signifie blâmer, critiquer ; « Faut-il blâmer les avancées de la technique ? » reformule le sujet sans en changer le sens."
+          }
         }
       ],
       "exercises": [
@@ -436,6 +524,30 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Faut-il reprend doit-on, blâmer reprend condamner, avancées de la technique reprend progrès technique."
+        },
+        {
+          "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_relier",
+          "type": "match",
+          "prompt": "« Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Étude parcellaire",
+              "right": "Définir les mots essentiels en contexte"
+            },
+            {
+              "left": "Reformulation",
+              "right": "Clarifier le sujet sans altérer son sens"
+            },
+            {
+              "left": "« Condamner »",
+              "right": "Blâmer, critiquer, désapprouver"
+            },
+            {
+              "left": "« Faut-il blâmer les avancées de la technique ? »",
+              "right": "Reformulation fidèle"
+            }
+          ],
+          "explanation": "On lit attentivement le sujet, on recense et définit en contexte ses mots et expressions essentiels (étude parcellaire), puis on le reformule. « Condamner » signifie blâmer, critiquer ; « Faut-il blâmer les avancées de la technique ? » reformule le sujet sans en changer le sens."
         }
       ]
     },
@@ -584,6 +696,38 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est l’aspect 1 du problème, qui annonce l’axe 1 d’analyse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier problème et aspects",
+          "stepTheme": "Retenir : relier problème et aspects",
+          "stepBadge": "Retenir : relier problème et aspects",
+          "paragraphText": "On accède au problème par une bonne reformulation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_relier",
+            "type": "match",
+            "prompt": "Problématiser « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Problématisation",
+                "right": "Dégager le problème et ses aspects"
+              },
+              {
+                "left": "Problème",
+                "right": "Difficulté intellectuelle du sujet"
+              },
+              {
+                "left": "Aspects du problème",
+                "right": "Questions qui annoncent les axes"
+              },
+              {
+                "left": "Problème du sujet sur la technique",
+                "right": "La technique est-elle nuisible ?"
+              }
+            ],
+            "explanation": "La problématisation, deuxième étape, dégage le problème, difficulté intellectuelle du sujet, puis ses aspects, questions qui annoncent les axes d'analyse. Pour « Doit-on condamner le progrès technique ? », le problème est : la technique est-elle nuisible ?"
+          }
         }
       ],
       "exercises": [
@@ -664,6 +808,30 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est l’aspect 1 du problème, qui annonce l’axe 1 d’analyse."
+        },
+        {
+          "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_relier",
+          "type": "match",
+          "prompt": "Problématiser « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Problématisation",
+              "right": "Dégager le problème et ses aspects"
+            },
+            {
+              "left": "Problème",
+              "right": "Difficulté intellectuelle du sujet"
+            },
+            {
+              "left": "Aspects du problème",
+              "right": "Questions qui annoncent les axes"
+            },
+            {
+              "left": "Problème du sujet sur la technique",
+              "right": "La technique est-elle nuisible ?"
+            }
+          ],
+          "explanation": "La problématisation, deuxième étape, dégage le problème, difficulté intellectuelle du sujet, puis ses aspects, questions qui annoncent les axes d'analyse. Pour « Doit-on condamner le progrès technique ? », le problème est : la technique est-elle nuisible ?"
         }
       ]
     },
@@ -791,6 +959,38 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les aspects annoncent les axes : ils doivent donc être dégagés avant la structuration."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structuration des axes",
+          "stepTheme": "Retenir : relier la structuration des axes",
+          "stepBadge": "Retenir : relier la structuration des axes",
+          "paragraphText": "Sans aspects, pas d'axes où ranger les arguments.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_relier",
+            "type": "match",
+            "prompt": "Structurer les axes d'analyse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Structuration des axes",
+                "right": "Mettre en ordre les arguments"
+              },
+              {
+                "left": "Rang de la structuration",
+                "right": "Troisième et dernière étape"
+              },
+              {
+                "left": "Chaque aspect du problème",
+                "right": "Annonce un axe d'analyse"
+              },
+              {
+                "left": "Classer avant de problématiser",
+                "right": "Erreur : pas encore d'axes"
+              }
+            ],
+            "explanation": "Structurer, c'est ordonner les arguments sous chaque axe annoncé par un aspect du problème. C'est la troisième étape de l'essai, après la compréhension et la problématisation : on ne peut pas classer les arguments avant d'avoir dégagé le problème et ses aspects."
+          }
         }
       ],
       "exercises": [
@@ -858,6 +1058,30 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les aspects annoncent les axes : ils doivent donc être dégagés avant la structuration."
+        },
+        {
+          "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_relier",
+          "type": "match",
+          "prompt": "Structurer les axes d'analyse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Structuration des axes",
+              "right": "Mettre en ordre les arguments"
+            },
+            {
+              "left": "Rang de la structuration",
+              "right": "Troisième et dernière étape"
+            },
+            {
+              "left": "Chaque aspect du problème",
+              "right": "Annonce un axe d'analyse"
+            },
+            {
+              "left": "Classer avant de problématiser",
+              "right": "Erreur : pas encore d'axes"
+            }
+          ],
+          "explanation": "Structurer, c'est ordonner les arguments sous chaque axe annoncé par un aspect du problème. C'est la troisième étape de l'essai, après la compréhension et la problématisation : on ne peut pas classer les arguments avant d'avoir dégagé le problème et ses aspects."
         }
       ]
     },
@@ -1028,6 +1252,38 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Pervertir les mœurs est le premier argument de l’axe 2, avec Rabelais et Rousseau."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les axes du progrès technique",
+          "stepTheme": "Retenir : relier les axes du progrès technique",
+          "stepBadge": "Retenir : relier les axes du progrès technique",
+          "paragraphText": "Chaque argument va dans l'axe qui lui correspond.\nAvant de continuer, vérifie que tu sais relier chaque argument à son axe ou sa référence, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_relier",
+            "type": "match",
+            "prompt": "Axes d'analyse de « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pouvoir de l'homme sur la nature",
+                "right": "Axe 1 : facteur de développement"
+              },
+              {
+                "left": "Perversion des mœurs",
+                "right": "Axe 2 : source d'inquiétudes"
+              },
+              {
+                "left": "« Science sans conscience… »",
+                "right": "François Rabelais"
+              },
+              {
+                "left": "« Supplément d'âme »",
+                "right": "Henri Bergson"
+              }
+            ],
+            "explanation": "Axe 1 : le progrès technique est facteur de développement (pouvoir sur la nature, meilleures conditions de vie). Axe 2 : il suscite des inquiétudes (perversion des mœurs avec Rabelais, « Science sans conscience n'est que ruine de l'âme » ; manipulations génétiques ; négation de la dimension spirituelle selon Bergson)."
+          }
         }
       ],
       "exercises": [
@@ -1121,6 +1377,30 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Pervertir les mœurs est le premier argument de l’axe 2, avec Rabelais et Rousseau."
+        },
+        {
+          "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_relier",
+          "type": "match",
+          "prompt": "Axes d'analyse de « Doit-on condamner le progrès technique ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pouvoir de l'homme sur la nature",
+              "right": "Axe 1 : facteur de développement"
+            },
+            {
+              "left": "Perversion des mœurs",
+              "right": "Axe 2 : source d'inquiétudes"
+            },
+            {
+              "left": "« Science sans conscience… »",
+              "right": "François Rabelais"
+            },
+            {
+              "left": "« Supplément d'âme »",
+              "right": "Henri Bergson"
+            }
+          ],
+          "explanation": "Axe 1 : le progrès technique est facteur de développement (pouvoir sur la nature, meilleures conditions de vie). Axe 2 : il suscite des inquiétudes (perversion des mœurs avec Rabelais, « Science sans conscience n'est que ruine de l'âme » ; manipulations génétiques ; négation de la dimension spirituelle selon Bergson)."
         }
       ]
     }

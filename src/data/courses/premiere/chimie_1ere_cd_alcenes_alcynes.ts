@@ -170,6 +170,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La double liaison commence dès le carbone n°1 : c'est le but-1-ène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les alcènes",
+          "stepTheme": "Retenir : relier les alcènes",
+          "stepBadge": "Retenir : relier les alcènes",
+          "paragraphText": "Une double liaison rend la molécule plane et rigide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_relier",
+            "type": "match",
+            "prompt": "Structure et nomenclature des alcènes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Alcène",
+                "right": "Double liaison carbone-carbone"
+              },
+              {
+                "left": "Formule brute des alcènes",
+                "right": "$\\mathrm{C_nH_{2n}}$"
+              },
+              {
+                "left": "Carbone de la double liaison",
+                "right": "Trigonal"
+              },
+              {
+                "left": "Suffixe des alcènes",
+                "right": "« ène »"
+              }
+            ],
+            "explanation": "Un alcène possède une double liaison C=C : formule $\\mathrm{C_nH_{2n}}$, suffixe « ène ». Ses carbones sont trigonaux et la molécule d'éthylène est plane et rigide. On numérote la chaîne pour donner à la double liaison le plus petit indice : but-1-ène, but-2-ène."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La double liaison commence dès le carbone n°1 : c'est le but-1-ène."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_relier",
+          "type": "match",
+          "prompt": "Structure et nomenclature des alcènes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Alcène",
+              "right": "Double liaison carbone-carbone"
+            },
+            {
+              "left": "Formule brute des alcènes",
+              "right": "$\\mathrm{C_nH_{2n}}$"
+            },
+            {
+              "left": "Carbone de la double liaison",
+              "right": "Trigonal"
+            },
+            {
+              "left": "Suffixe des alcènes",
+              "right": "« ène »"
+            }
+          ],
+          "explanation": "Un alcène possède une double liaison C=C : formule $\\mathrm{C_nH_{2n}}$, suffixe « ène ». Ses carbones sont trigonaux et la molécule d'éthylène est plane et rigide. On numérote la chaîne pour donner à la double liaison le plus petit indice : but-1-ène, but-2-ène."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La double liaison est au même endroit (carbone n°2) : ce ne sont pas des isomères de position mais des isomères Z et E, le (Z)-hex-2-ène et le (E)-hex-2-ène."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les isoméries des alcènes",
+          "stepTheme": "Retenir : relier les isoméries des alcènes",
+          "stepBadge": "Retenir : relier les isoméries des alcènes",
+          "paragraphText": "Place de la double liaison ou disposition dans l'espace.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_relier",
+            "type": "match",
+            "prompt": "Les isoméries des alcènes ($\\mathrm{C_4H_8}$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "But-1-ène et but-2-ène",
+                "right": "Isomères de position"
+              },
+              {
+                "left": "(Z)-but-2-ène",
+                "right": "Méthyles du même côté"
+              },
+              {
+                "left": "(E)-but-2-ène",
+                "right": "Méthyles de côtés opposés"
+              },
+              {
+                "left": "Isomérie Z-E",
+                "right": "Disposition dans l'espace autour de C=C"
+              }
+            ],
+            "explanation": "Le but-1-ène et le but-2-ène diffèrent par la place de la double liaison : ce sont des isomères de position. Le but-2-ène existe sous deux formes : Z (cis), méthyles du même côté, et E (trans), méthyles de côtés opposés. L'isomérie Z-E porte sur la disposition dans l'espace."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La double liaison est au même endroit (carbone n°2) : ce ne sont pas des isomères de position mais des isomères Z et E, le (Z)-hex-2-ène et le (E)-hex-2-ène."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_relier",
+          "type": "match",
+          "prompt": "Les isoméries des alcènes ($\\mathrm{C_4H_8}$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "But-1-ène et but-2-ène",
+              "right": "Isomères de position"
+            },
+            {
+              "left": "(Z)-but-2-ène",
+              "right": "Méthyles du même côté"
+            },
+            {
+              "left": "(E)-but-2-ène",
+              "right": "Méthyles de côtés opposés"
+            },
+            {
+              "left": "Isomérie Z-E",
+              "right": "Disposition dans l'espace autour de C=C"
+            }
+          ],
+          "explanation": "Le but-1-ène et le but-2-ène diffèrent par la place de la double liaison : ce sont des isomères de position. Le but-2-ène existe sous deux formes : Z (cis), méthyles du même côté, et E (trans), méthyles de côtés opposés. L'isomérie Z-E porte sur la disposition dans l'espace."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Quatre carbones, triple liaison commençant en position 2 : but-2-yne."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les alcynes",
+          "stepTheme": "Retenir : relier les alcynes",
+          "stepBadge": "Retenir : relier les alcynes",
+          "paragraphText": "Une triple liaison rend la molécule linéaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_relier",
+            "type": "match",
+            "prompt": "Structure et nomenclature des alcynes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Formule brute des alcynes",
+                "right": "$\\mathrm{C_nH_{2n-2}}$"
+              },
+              {
+                "left": "Acétylène",
+                "right": "$\\mathrm{HC\\equiv CH}$"
+              },
+              {
+                "left": "Carbone de la triple liaison",
+                "right": "Digonal"
+              },
+              {
+                "left": "CH₃–C≡C–CH₃",
+                "right": "Le but-2-yne"
+              }
+            ],
+            "explanation": "Un alcyne possède une triple liaison : formule $\\mathrm{C_nH_{2n-2}}$, suffixe « yne ». L'acétylène $\\mathrm{HC\\equiv CH}$ est linéaire ; ses carbones sont digonaux. CH₃–C≡C–CH₃ est le but-2-yne."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Quatre carbones, triple liaison commençant en position 2 : but-2-yne."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_relier",
+          "type": "match",
+          "prompt": "Structure et nomenclature des alcynes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Formule brute des alcynes",
+              "right": "$\\mathrm{C_nH_{2n-2}}$"
+            },
+            {
+              "left": "Acétylène",
+              "right": "$\\mathrm{HC\\equiv CH}$"
+            },
+            {
+              "left": "Carbone de la triple liaison",
+              "right": "Digonal"
+            },
+            {
+              "left": "CH₃–C≡C–CH₃",
+              "right": "Le but-2-yne"
+            }
+          ],
+          "explanation": "Un alcyne possède une triple liaison : formule $\\mathrm{C_nH_{2n-2}}$, suffixe « yne ». L'acétylène $\\mathrm{HC\\equiv CH}$ est linéaire ; ses carbones sont digonaux. CH₃–C≡C–CH₃ est le but-2-yne."
         }
       ]
     },
@@ -879,6 +1047,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la combustion de l'acétylène, un alcyne, dans le dioxygène qui produit la flamme très chaude du chalumeau."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les combustions",
+          "stepTheme": "Retenir : relier les combustions",
+          "stepBadge": "Retenir : relier les combustions",
+          "paragraphText": "Mêmes produits, coefficients différents.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_relier",
+            "type": "match",
+            "prompt": "La combustion complète des alcènes et des alcynes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coefficient de $\\mathrm{O_2}$ pour un alcène",
+                "right": "$\\frac{3n}{2}$"
+              },
+              {
+                "left": "Molécules d'eau formées par un alcyne",
+                "right": "$n - 1$"
+              },
+              {
+                "left": "Coefficient de $\\mathrm{O_2}$ pour l'acétylène",
+                "right": "$\\frac{5}{2}$"
+              },
+              {
+                "left": "Chalumeau soudeur",
+                "right": "Acétylène et dioxygène"
+              }
+            ],
+            "explanation": "Alcène : $\\mathrm{C_nH_{2n} + \\frac{3n}{2} O_2 \\to n\\,CO_2 + n\\,H_2O}$. Alcyne : $\\mathrm{C_nH_{2n-2} + \\frac{3n-1}{2} O_2 \\to n\\,CO_2 + (n-1)\\,H_2O}$. Pour l'acétylène, n = 2 : $\\frac{3 \\times 2 - 1}{2} = \\frac{5}{2}$. Le chalumeau soudeur brûle l'acétylène dans le dioxygène."
+          }
         }
       ],
       "exercises": [
@@ -959,6 +1159,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la combustion de l'acétylène, un alcyne, dans le dioxygène qui produit la flamme très chaude du chalumeau."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_relier",
+          "type": "match",
+          "prompt": "La combustion complète des alcènes et des alcynes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coefficient de $\\mathrm{O_2}$ pour un alcène",
+              "right": "$\\frac{3n}{2}$"
+            },
+            {
+              "left": "Molécules d'eau formées par un alcyne",
+              "right": "$n - 1$"
+            },
+            {
+              "left": "Coefficient de $\\mathrm{O_2}$ pour l'acétylène",
+              "right": "$\\frac{5}{2}$"
+            },
+            {
+              "left": "Chalumeau soudeur",
+              "right": "Acétylène et dioxygène"
+            }
+          ],
+          "explanation": "Alcène : $\\mathrm{C_nH_{2n} + \\frac{3n}{2} O_2 \\to n\\,CO_2 + n\\,H_2O}$. Alcyne : $\\mathrm{C_nH_{2n-2} + \\frac{3n-1}{2} O_2 \\to n\\,CO_2 + (n-1)\\,H_2O}$. Pour l'acétylène, n = 2 : $\\frac{3 \\times 2 - 1}{2} = \\frac{5}{2}$. Le chalumeau soudeur brûle l'acétylène dans le dioxygène."
         }
       ]
     },
@@ -1117,6 +1341,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le groupe –OH se fixe sur le carbone le moins hydrogéné de la double liaison, ici le carbone n°2 : on obtient le butan-2-ol."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les additions sur les alcènes",
+          "stepTheme": "Retenir : relier les additions sur les alcènes",
+          "stepBadge": "Retenir : relier les additions sur les alcènes",
+          "paragraphText": "La double liaison s'ouvre pour accueillir une molécule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_relier",
+            "type": "match",
+            "prompt": "Les réactions d'addition sur les alcènes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hydrogénation d'un alcène",
+                "right": "Donne un alcane"
+              },
+              {
+                "left": "Catalyseur de l'hydrogénation",
+                "right": "Nickel ou palladium"
+              },
+              {
+                "left": "Test de la double liaison",
+                "right": "Décoloration de l'eau de brome"
+              },
+              {
+                "left": "Addition de HCl",
+                "right": "Cl sur le carbone le moins hydrogéné"
+              }
+            ],
+            "explanation": "Une addition ouvre la double liaison. Avec $\\mathrm{H_2}$ et un catalyseur (nickel ou palladium), l'alcène devient un alcane. La chloration d'un alcène n'est pas photochimique. Les alcènes décolorent l'eau de brome. Pour HCl ou l'eau, l'hydrogène va sur le carbone le plus hydrogéné, Cl ou OH sur l'autre."
+          }
         }
       ],
       "exercises": [
@@ -1197,6 +1453,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le groupe –OH se fixe sur le carbone le moins hydrogéné de la double liaison, ici le carbone n°2 : on obtient le butan-2-ol."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_relier",
+          "type": "match",
+          "prompt": "Les réactions d'addition sur les alcènes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hydrogénation d'un alcène",
+              "right": "Donne un alcane"
+            },
+            {
+              "left": "Catalyseur de l'hydrogénation",
+              "right": "Nickel ou palladium"
+            },
+            {
+              "left": "Test de la double liaison",
+              "right": "Décoloration de l'eau de brome"
+            },
+            {
+              "left": "Addition de HCl",
+              "right": "Cl sur le carbone le moins hydrogéné"
+            }
+          ],
+          "explanation": "Une addition ouvre la double liaison. Avec $\\mathrm{H_2}$ et un catalyseur (nickel ou palladium), l'alcène devient un alcane. La chloration d'un alcène n'est pas photochimique. Les alcènes décolorent l'eau de brome. Pour HCl ou l'eau, l'hydrogène va sur le carbone le plus hydrogéné, Cl ou OH sur l'autre."
         }
       ]
     },
@@ -1360,6 +1640,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "En présence d'ions $\\mathrm{Hg^{2+}}$, l'eau s'additionne sur l'acétylène et l'énol formé se réarrange aussitôt : on obtient l'éthanal $\\mathrm{CH_3-CHO}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les additions sur les alcynes",
+          "stepTheme": "Retenir : relier les additions sur les alcynes",
+          "stepBadge": "Retenir : relier les additions sur les alcynes",
+          "paragraphText": "Le catalyseur décide où s'arrête l'hydrogénation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_relier",
+            "type": "match",
+            "prompt": "Les réactions d'addition sur les alcynes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hydrogénation avec le palladium",
+                "right": "S'arrête à l'alcène"
+              },
+              {
+                "left": "Hydrogénation avec le nickel et 2 $\\mathrm{H_2}$",
+                "right": "Va jusqu'à l'alcane"
+              },
+              {
+                "left": "Acétylène + 2 $\\mathrm{Br_2}$",
+                "right": "1,1,2,2-tétrabromoéthane"
+              },
+              {
+                "left": "Hydratation de l'acétylène",
+                "right": "Donne l'éthanal"
+              }
+            ],
+            "explanation": "Avec le palladium, l'hydrogénation d'un alcyne s'arrête à l'alcène ; avec le nickel ou le platine et deux $\\mathrm{H_2}$, elle va jusqu'à l'alcane. L'acétylène fixe deux $\\mathrm{Br_2}$ : 1,1,2,2-tétrabromoéthane. Son hydratation, avec des ions $\\mathrm{Hg^{2+}}$, donne l'éthanal $\\mathrm{CH_3-CHO}$."
+          }
         }
       ],
       "exercises": [
@@ -1440,6 +1752,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "En présence d'ions $\\mathrm{Hg^{2+}}$, l'eau s'additionne sur l'acétylène et l'énol formé se réarrange aussitôt : on obtient l'éthanal $\\mathrm{CH_3-CHO}$."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_relier",
+          "type": "match",
+          "prompt": "Les réactions d'addition sur les alcynes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hydrogénation avec le palladium",
+              "right": "S'arrête à l'alcène"
+            },
+            {
+              "left": "Hydrogénation avec le nickel et 2 $\\mathrm{H_2}$",
+              "right": "Va jusqu'à l'alcane"
+            },
+            {
+              "left": "Acétylène + 2 $\\mathrm{Br_2}$",
+              "right": "1,1,2,2-tétrabromoéthane"
+            },
+            {
+              "left": "Hydratation de l'acétylène",
+              "right": "Donne l'éthanal"
+            }
+          ],
+          "explanation": "Avec le palladium, l'hydrogénation d'un alcyne s'arrête à l'alcène ; avec le nickel ou le platine et deux $\\mathrm{H_2}$, elle va jusqu'à l'alcane. L'acétylène fixe deux $\\mathrm{Br_2}$ : 1,1,2,2-tétrabromoéthane. Son hydratation, avec des ions $\\mathrm{Hg^{2+}}$, donne l'éthanal $\\mathrm{CH_3-CHO}$."
         }
       ]
     },
@@ -1598,6 +1934,38 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le polystyrène, léger et isolant, sert aux emballages anti-chocs, aux pots de yaourt et aux jouets ; la tuyauterie relève plutôt du PVC."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les polymères",
+          "stepTheme": "Retenir : relier les polymères",
+          "stepBadge": "Retenir : relier les polymères",
+          "paragraphText": "Un même monomère s'additionne des milliers de fois.\nAvant de continuer, vérifie que tu sais relier chaque monomère à son polymère, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_relier",
+            "type": "match",
+            "prompt": "Les réactions de polymérisation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Éthylène",
+                "right": "Polyéthylène"
+              },
+              {
+                "left": "Chlorure de vinyle",
+                "right": "PVC"
+              },
+              {
+                "left": "Styrène",
+                "right": "Polystyrène"
+              },
+              {
+                "left": "La lettre n dans $\\mathrm{(CH_2-CH_2)_n}$",
+                "right": "Degré de polymérisation"
+              }
+            ],
+            "explanation": "La polymérisation est l'addition répétée d'un même monomère. L'éthylène donne le polyéthylène (sacs, emballages), le chlorure de vinyle donne le PVC, le styrène donne le polystyrène (emballages anti-chocs). Le groupe qui se répète est le motif ; n est le degré de polymérisation."
+          }
         }
       ],
       "exercises": [
@@ -1678,6 +2046,30 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le polystyrène, léger et isolant, sert aux emballages anti-chocs, aux pots de yaourt et aux jouets ; la tuyauterie relève plutôt du PVC."
+        },
+        {
+          "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_relier",
+          "type": "match",
+          "prompt": "Les réactions de polymérisation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Éthylène",
+              "right": "Polyéthylène"
+            },
+            {
+              "left": "Chlorure de vinyle",
+              "right": "PVC"
+            },
+            {
+              "left": "Styrène",
+              "right": "Polystyrène"
+            },
+            {
+              "left": "La lettre n dans $\\mathrm{(CH_2-CH_2)_n}$",
+              "right": "Degré de polymérisation"
+            }
+          ],
+          "explanation": "La polymérisation est l'addition répétée d'un même monomère. L'éthylène donne le polyéthylène (sacs, emballages), le chlorure de vinyle donne le PVC, le styrène donne le polystyrène (emballages anti-chocs). Le groupe qui se répète est le motif ; n est le degré de polymérisation."
         }
       ]
     }

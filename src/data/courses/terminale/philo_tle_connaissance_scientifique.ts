@@ -161,6 +161,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La connaissance vulgaire, c'est celle du sens commun."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formes de connaissance",
+          "stepTheme": "Retenir : relier les formes de connaissance",
+          "stepBadge": "Retenir : relier les formes de connaissance",
+          "paragraphText": "Opinion, philosophie et science ne connaissent pas de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_relier",
+            "type": "match",
+            "prompt": "Les formes de la connaissance : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Connaissance vulgaire",
+                "right": "Opinions du sens commun"
+              },
+              {
+                "left": "« L'opinion pense mal »",
+                "right": "Bachelard"
+              },
+              {
+                "left": "Connaissance philosophique",
+                "right": "Savoir critique et désintéressé"
+              },
+              {
+                "left": "Connaissance scientifique",
+                "right": "Exacte, objective, prouvée"
+              }
+            ],
+            "explanation": "La connaissance vulgaire réunit les opinions reçues de l'expérience quotidienne ; Bachelard dit que « l'opinion pense mal ». La philosophie interroge de façon critique et désintéressée. La science démontre ou vérifie : elle est exacte et objective, tout le contraire de vulgaire."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La connaissance vulgaire, c'est celle du sens commun."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_relier",
+          "type": "match",
+          "prompt": "Les formes de la connaissance : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Connaissance vulgaire",
+              "right": "Opinions du sens commun"
+            },
+            {
+              "left": "« L'opinion pense mal »",
+              "right": "Bachelard"
+            },
+            {
+              "left": "Connaissance philosophique",
+              "right": "Savoir critique et désintéressé"
+            },
+            {
+              "left": "Connaissance scientifique",
+              "right": "Exacte, objective, prouvée"
+            }
+          ],
+          "explanation": "La connaissance vulgaire réunit les opinions reçues de l'expérience quotidienne ; Bachelard dit que « l'opinion pense mal ». La philosophie interroge de façon critique et désintéressée. La science démontre ou vérifie : elle est exacte et objective, tout le contraire de vulgaire."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Prêter de la colère à une rivière, c'est projeter la psychologie humaine sur la nature."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'esprit scientifique",
+          "stepTheme": "Retenir : relier l'esprit scientifique",
+          "stepBadge": "Retenir : relier l'esprit scientifique",
+          "paragraphText": "La science rompt avec l'opinion et vise l'universel.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_relier",
+            "type": "match",
+            "prompt": "La spécificité de la connaissance scientifique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Esprit scientifique",
+                "right": "Sens de la preuve, objectivité"
+              },
+              {
+                "left": "Connaissance universelle",
+                "right": "Valable pour tous les esprits"
+              },
+              {
+                "left": "« La mer est en colère »",
+                "right": "Anthropomorphisme"
+              },
+              {
+                "left": "Auguste Comte",
+                "right": "La science, maturité de l'esprit"
+              }
+            ],
+            "explanation": "La science rompt avec les préjugés ; elle repose sur la preuve et l'objectivité, et fait l'accord de tous les esprits. Prêter des intentions humaines aux choses est de l'anthropomorphisme. Pour Comte, la science n'est pas naturelle : elle marque la maturité de l'esprit."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Prêter de la colère à une rivière, c'est projeter la psychologie humaine sur la nature."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_relier",
+          "type": "match",
+          "prompt": "La spécificité de la connaissance scientifique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Esprit scientifique",
+              "right": "Sens de la preuve, objectivité"
+            },
+            {
+              "left": "Connaissance universelle",
+              "right": "Valable pour tous les esprits"
+            },
+            {
+              "left": "« La mer est en colère »",
+              "right": "Anthropomorphisme"
+            },
+            {
+              "left": "Auguste Comte",
+              "right": "La science, maturité de l'esprit"
+            }
+          ],
+          "explanation": "La science rompt avec les préjugés ; elle repose sur la preuve et l'objectivité, et fait l'accord de tous les esprits. Prêter des intentions humaines aux choses est de l'anthropomorphisme. Pour Comte, la science n'est pas naturelle : elle marque la maturité de l'esprit."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les mathématiques sont le langage commun des sciences de la nature."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types de sciences",
+          "stepTheme": "Retenir : relier les types de sciences",
+          "stepBadge": "Retenir : relier les types de sciences",
+          "paragraphText": "On range les sciences selon leur objet et leur méthode.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_relier",
+            "type": "match",
+            "prompt": "Les types de sciences et les sciences formelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Logique, mathématiques",
+                "right": "Sciences formelles"
+              },
+              {
+                "left": "Physique, chimie, biologie",
+                "right": "Sciences expérimentales"
+              },
+              {
+                "left": "Histoire, sociologie, psychologie",
+                "right": "Sciences humaines"
+              },
+              {
+                "left": "Axiome",
+                "right": "Proposition admise comme évidente"
+              }
+            ],
+            "explanation": "Les sciences formelles (logique, mathématiques) tiennent un discours vrai s'il est cohérent et démontré, à partir d'axiomes et de postulats. Les sciences expérimentales étudient la nature, les sciences humaines l'homme. Pour Galilée, la nature est écrite en langage mathématique."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les mathématiques sont le langage commun des sciences de la nature."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_relier",
+          "type": "match",
+          "prompt": "Les types de sciences et les sciences formelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Logique, mathématiques",
+              "right": "Sciences formelles"
+            },
+            {
+              "left": "Physique, chimie, biologie",
+              "right": "Sciences expérimentales"
+            },
+            {
+              "left": "Histoire, sociologie, psychologie",
+              "right": "Sciences humaines"
+            },
+            {
+              "left": "Axiome",
+              "right": "Proposition admise comme évidente"
+            }
+          ],
+          "explanation": "Les sciences formelles (logique, mathématiques) tiennent un discours vrai s'il est cohérent et démontré, à partir d'axiomes et de postulats. Les sciences expérimentales étudient la nature, les sciences humaines l'homme. Pour Galilée, la nature est écrite en langage mathématique."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C'est la vérification qui donne sa valeur à l'hypothèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier théorie et expérience",
+          "stepTheme": "Retenir : relier théorie et expérience",
+          "stepBadge": "Retenir : relier théorie et expérience",
+          "paragraphText": "La démarche expérimentale unit l'observation et la raison.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_relier",
+            "type": "match",
+            "prompt": "Théorie et expérience : la démarche expérimentale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Empirisme",
+                "right": "Toute connaissance vient de l'expérience"
+              },
+              {
+                "left": "Démarche expérimentale",
+                "right": "Observation, hypothèse, vérification"
+              },
+              {
+                "left": "« Des pensées sans contenu sont vides »",
+                "right": "Kant"
+              },
+              {
+                "left": "Le morceau de cire",
+                "right": "Descartes"
+              }
+            ],
+            "explanation": "Pour l'empirisme (Locke), tout vient de l'expérience. Descartes, avec le morceau de cire, montre que c'est l'esprit qui juge. Kant unit les deux sources. Claude Bernard décrit la démarche : observation, hypothèse, vérification, qui confirme ou infirme l'hypothèse."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est la vérification qui donne sa valeur à l'hypothèse."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_relier",
+          "type": "match",
+          "prompt": "Théorie et expérience : la démarche expérimentale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Empirisme",
+              "right": "Toute connaissance vient de l'expérience"
+            },
+            {
+              "left": "Démarche expérimentale",
+              "right": "Observation, hypothèse, vérification"
+            },
+            {
+              "left": "« Des pensées sans contenu sont vides »",
+              "right": "Kant"
+            },
+            {
+              "left": "Le morceau de cire",
+              "right": "Descartes"
+            }
+          ],
+          "explanation": "Pour l'empirisme (Locke), tout vient de l'expérience. Descartes, avec le morceau de cire, montre que c'est l'esprit qui juge. Kant unit les deux sources. Claude Bernard décrit la démarche : observation, hypothèse, vérification, qui confirme ou infirme l'hypothèse."
         }
       ]
     },
@@ -1067,6 +1291,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Citer la bonne œuvre évite de perdre des points."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites des démarches",
+          "stepTheme": "Retenir : relier les limites des démarches",
+          "stepBadge": "Retenir : relier les limites des démarches",
+          "paragraphText": "Chaque démarche scientifique a ses limites.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_relier",
+            "type": "match",
+            "prompt": "Les sciences humaines et les limites des démarches : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Limite des sciences formelles",
+                "right": "Ne disent rien directement du réel"
+              },
+              {
+                "left": "Limite des sciences humaines",
+                "right": "Événement irréversible, chercheur impliqué"
+              },
+              {
+                "left": "Lumière : corpuscules, puis ondes",
+                "right": "Une théorie peut être remplacée"
+              },
+              {
+                "left": "Sciences humaines",
+                "right": "Étudient l'homme et ses comportements"
+              }
+            ],
+            "explanation": "Les sciences formelles raisonnent bien mais ne parlent pas directement du réel (Russell). Les sciences expérimentales sont provisoires : la lumière, expliquée par des corpuscules, l'a été ensuite par des ondes. Les sciences humaines étudient l'homme, mais l'événement est irréversible et le chercheur impliqué."
+          }
         }
       ],
       "exercises": [
@@ -1147,6 +1403,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Citer la bonne œuvre évite de perdre des points."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_relier",
+          "type": "match",
+          "prompt": "Les sciences humaines et les limites des démarches : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Limite des sciences formelles",
+              "right": "Ne disent rien directement du réel"
+            },
+            {
+              "left": "Limite des sciences humaines",
+              "right": "Événement irréversible, chercheur impliqué"
+            },
+            {
+              "left": "Lumière : corpuscules, puis ondes",
+              "right": "Une théorie peut être remplacée"
+            },
+            {
+              "left": "Sciences humaines",
+              "right": "Étudient l'homme et ses comportements"
+            }
+          ],
+          "explanation": "Les sciences formelles raisonnent bien mais ne parlent pas directement du réel (Russell). Les sciences expérimentales sont provisoires : la lumière, expliquée par des corpuscules, l'a été ensuite par des ondes. Les sciences humaines étudient l'homme, mais l'événement est irréversible et le chercheur impliqué."
         }
       ]
     },
@@ -1293,6 +1573,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Qui est la mère : celle qui donne l'ovule ou celle qui porte l'enfant ?"
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le vivant et la bioéthique",
+          "stepTheme": "Retenir : relier le vivant et la bioéthique",
+          "stepBadge": "Retenir : relier le vivant et la bioéthique",
+          "paragraphText": "Le vivant pose des questions que la machine ne pose pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_relier",
+            "type": "match",
+            "prompt": "La connaissance du vivant et la bioéthique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Finalisme",
+                "right": "Tout dans la nature a un but"
+              },
+              {
+                "left": "Mécanisme",
+                "right": "Le vivant expliqué comme une machine"
+              },
+              {
+                "left": "« Un être organisé n'est pas une simple machine »",
+                "right": "Kant"
+              },
+              {
+                "left": "Bioéthique",
+                "right": "Règles morales des pratiques médicales"
+              }
+            ],
+            "explanation": "Le finalisme (Aristote) voit un but en toute chose ; le mécanisme (Descartes) explique le vivant par les lois du mouvement. L'organicisme de Kant et Canguilhem refuse de réduire le vivant à une machine. La bioéthique fixe les limites morales de la science, par exemple pour la procréation assistée."
+          }
         }
       ],
       "exercises": [
@@ -1373,6 +1685,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Qui est la mère : celle qui donne l'ovule ou celle qui porte l'enfant ?"
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_relier",
+          "type": "match",
+          "prompt": "La connaissance du vivant et la bioéthique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Finalisme",
+              "right": "Tout dans la nature a un but"
+            },
+            {
+              "left": "Mécanisme",
+              "right": "Le vivant expliqué comme une machine"
+            },
+            {
+              "left": "« Un être organisé n'est pas une simple machine »",
+              "right": "Kant"
+            },
+            {
+              "left": "Bioéthique",
+              "right": "Règles morales des pratiques médicales"
+            }
+          ],
+          "explanation": "Le finalisme (Aristote) voit un but en toute chose ; le mécanisme (Descartes) explique le vivant par les lois du mouvement. L'organicisme de Kant et Canguilhem refuse de réduire le vivant à une machine. La bioéthique fixe les limites morales de la science, par exemple pour la procréation assistée."
         }
       ]
     },
@@ -1519,6 +1855,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le mythe se fige ; la science se corrige."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites de la vérité scientifique",
+          "stepTheme": "Retenir : relier les limites de la vérité scientifique",
+          "stepBadge": "Retenir : relier les limites de la vérité scientifique",
+          "paragraphText": "Une vérité scientifique reste provisoire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_relier",
+            "type": "match",
+            "prompt": "Les limites de la vérité scientifique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Les théories pour Claude Bernard",
+                "right": "Vérités partielles et provisoires"
+              },
+              {
+                "left": "Falsifiabilité (Popper)",
+                "right": "Une théorie doit pouvoir être réfutée"
+              },
+              {
+                "left": "Théorie qui résiste aux tests",
+                "right": "Corroborée, pas prouvée"
+              },
+              {
+                "left": "Obstacle épistémologique",
+                "right": "Un savoir qui se croit absolu"
+              }
+            ],
+            "explanation": "Les théories sont des vérités partielles et provisoires. Pour Popper, une théorie scientifique doit pouvoir être réfutée ; si elle résiste, elle est corroborée, jamais prouvée pour toujours. Pour Bachelard, un savoir qui se croit absolu devient un obstacle épistémologique."
+          }
         }
       ],
       "exercises": [
@@ -1599,6 +1967,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le mythe se fige ; la science se corrige."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_relier",
+          "type": "match",
+          "prompt": "Les limites de la vérité scientifique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Les théories pour Claude Bernard",
+              "right": "Vérités partielles et provisoires"
+            },
+            {
+              "left": "Falsifiabilité (Popper)",
+              "right": "Une théorie doit pouvoir être réfutée"
+            },
+            {
+              "left": "Théorie qui résiste aux tests",
+              "right": "Corroborée, pas prouvée"
+            },
+            {
+              "left": "Obstacle épistémologique",
+              "right": "Un savoir qui se croit absolu"
+            }
+          ],
+          "explanation": "Les théories sont des vérités partielles et provisoires. Pour Popper, une théorie scientifique doit pouvoir être réfutée ; si elle résiste, elle est corroborée, jamais prouvée pour toujours. Pour Bachelard, un savoir qui se croit absolu devient un obstacle épistémologique."
         }
       ]
     },
@@ -1745,6 +2137,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Elle montre l'importance des mathématiques dans la formation du philosophe selon Platon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet du BAC",
+          "stepTheme": "Retenir : relier le sujet du BAC",
+          "stepBadge": "Retenir : relier le sujet du BAC",
+          "paragraphText": "Une bonne copie s'appuie sur des références exactes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_relier",
+            "type": "match",
+            "prompt": "Sujet « Nos connaissances résultent-elles de l'expérience ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Je réponds en un mot : de l'expérience »",
+                "right": "Locke, et non Hume"
+              },
+              {
+                "left": "Axe de synthèse",
+                "right": "Les sens et la raison collaborent"
+              },
+              {
+                "left": "« Nul n'entre ici s'il n'est géomètre »",
+                "right": "Entrée de l'Académie de Platon"
+              },
+              {
+                "left": "Hegel, « tout ce qui est réel est rationnel »",
+                "right": "Hors sujet ici"
+              }
+            ],
+            "explanation": "La phrase « de l'expérience » est de Locke, pas de Hume. La synthèse : la connaissance naît de la collaboration des sens et de la raison (Kant). « Nul n'entre ici s'il n'est géomètre » était inscrit à l'entrée de l'Académie, pas dans « La République ». Citer Hegel ici serait hors sujet."
+          }
         }
       ],
       "exercises": [
@@ -1825,6 +2249,30 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Elle montre l'importance des mathématiques dans la formation du philosophe selon Platon."
+        },
+        {
+          "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_relier",
+          "type": "match",
+          "prompt": "Sujet « Nos connaissances résultent-elles de l'expérience ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Je réponds en un mot : de l'expérience »",
+              "right": "Locke, et non Hume"
+            },
+            {
+              "left": "Axe de synthèse",
+              "right": "Les sens et la raison collaborent"
+            },
+            {
+              "left": "« Nul n'entre ici s'il n'est géomètre »",
+              "right": "Entrée de l'Académie de Platon"
+            },
+            {
+              "left": "Hegel, « tout ce qui est réel est rationnel »",
+              "right": "Hors sujet ici"
+            }
+          ],
+          "explanation": "La phrase « de l'expérience » est de Locke, pas de Hume. La synthèse : la connaissance naît de la collaboration des sens et de la raison (Kant). « Nul n'entre ici s'il n'est géomètre » était inscrit à l'entrée de l'Académie, pas dans « La République ». Citer Hegel ici serait hors sujet."
         }
       ]
     }

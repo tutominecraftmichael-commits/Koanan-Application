@@ -162,6 +162,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le juste milieu est la marque d'Aristote ; c'est la référence à donner au BAC."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier désir et passions",
+          "stepTheme": "Retenir : relier désir et passions",
+          "stepBadge": "Retenir : relier désir et passions",
+          "paragraphText": "Le désir naît d'un manque ; le sage sait le limiter.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_relier",
+            "type": "match",
+            "prompt": "Le désir et les passions : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Désir",
+                "right": "Expression d'un manque"
+              },
+              {
+                "left": "Besoin",
+                "right": "Biologique : manger, boire, dormir"
+              },
+              {
+                "left": "Passion",
+                "right": "Un sentiment qui domine tous les autres"
+              },
+              {
+                "left": "La vertu comme juste milieu",
+                "right": "Aristote"
+              }
+            ],
+            "explanation": "Le désir exprime un manque, lié à la conscience et à l'imagination ; le besoin est biologique. La passion développe un sentiment au détriment des autres. Épicure distingue les désirs naturels et nécessaires des autres. La vertu comme juste milieu vient d'Aristote, pas de Platon."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le juste milieu est la marque d'Aristote ; c'est la référence à donner au BAC."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_relier",
+          "type": "match",
+          "prompt": "Le désir et les passions : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Désir",
+              "right": "Expression d'un manque"
+            },
+            {
+              "left": "Besoin",
+              "right": "Biologique : manger, boire, dormir"
+            },
+            {
+              "left": "Passion",
+              "right": "Un sentiment qui domine tous les autres"
+            },
+            {
+              "left": "La vertu comme juste milieu",
+              "right": "Aristote"
+            }
+          ],
+          "explanation": "Le désir exprime un manque, lié à la conscience et à l'imagination ; le besoin est biologique. La passion développe un sentiment au détriment des autres. Épicure distingue les désirs naturels et nécessaires des autres. La vertu comme juste milieu vient d'Aristote, pas de Platon."
         }
       ]
     },
@@ -389,6 +445,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le travail libère ou aliène selon ses conditions."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier travail et technique",
+          "stepTheme": "Retenir : relier travail et technique",
+          "stepBadge": "Retenir : relier travail et technique",
+          "paragraphText": "Le travail transforme la nature ; il peut libérer ou aliéner.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_relier",
+            "type": "match",
+            "prompt": "Le travail et la technique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Travail",
+                "right": "Transformer la nature pour produire l'utile"
+              },
+              {
+                "left": "Tripalium",
+                "right": "Instrument de torture à trois pieux"
+              },
+              {
+                "left": "« Le travail éloigne de nous trois grands maux »",
+                "right": "Voltaire"
+              },
+              {
+                "left": "L'aliénation de l'ouvrier",
+                "right": "Marx"
+              }
+            ],
+            "explanation": "Le travail est une activité consciente qui transforme la nature pour produire l'utile ; son étymologie supposée, tripalium, évoque la torture. Pour Voltaire, il éloigne l'ennui, le vice et le besoin. Pour Marx, l'ouvrier soumis à la machine est aliéné. La technique est le savoir-faire de l'homme."
+          }
         }
       ],
       "exercises": [
@@ -469,6 +557,30 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le travail libère ou aliène selon ses conditions."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_relier",
+          "type": "match",
+          "prompt": "Le travail et la technique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Travail",
+              "right": "Transformer la nature pour produire l'utile"
+            },
+            {
+              "left": "Tripalium",
+              "right": "Instrument de torture à trois pieux"
+            },
+            {
+              "left": "« Le travail éloigne de nous trois grands maux »",
+              "right": "Voltaire"
+            },
+            {
+              "left": "L'aliénation de l'ouvrier",
+              "right": "Marx"
+            }
+          ],
+          "explanation": "Le travail est une activité consciente qui transforme la nature pour produire l'utile ; son étymologie supposée, tripalium, évoque la torture. Pour Voltaire, il éloigne l'ennui, le vice et le besoin. Pour Marx, l'ouvrier soumis à la machine est aliéné. La technique est le savoir-faire de l'homme."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Platon condamne l'imitation au livre X de la République."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'art et l'imagination",
+          "stepTheme": "Retenir : relier l'art et l'imagination",
+          "stepBadge": "Retenir : relier l'art et l'imagination",
+          "paragraphText": "L'art n'imite pas seulement : il crée.\nAvant de continuer, vérifie que tu sais relier chaque auteur à sa position, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_relier",
+            "type": "match",
+            "prompt": "L'art et l'imagination : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Art",
+                "right": "Production du beau"
+              },
+              {
+                "left": "Platon",
+                "right": "L'imitation est loin du vrai"
+              },
+              {
+                "left": "Kant",
+                "right": "Une belle représentation d'une chose"
+              },
+              {
+                "left": "Hegel",
+                "right": "L'art doit dépasser l'imitation"
+              }
+            ],
+            "explanation": "L'art produit le beau par les œuvres d'un être conscient. Platon condamne l'imitation, éloignée du vrai : il n'admire pas l'art. Pour Kant, la beauté artistique est une belle représentation d'une chose. Pour Hegel, l'art doit viser autre chose que l'imitation de la nature."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Platon condamne l'imitation au livre X de la République."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_relier",
+          "type": "match",
+          "prompt": "L'art et l'imagination : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Art",
+              "right": "Production du beau"
+            },
+            {
+              "left": "Platon",
+              "right": "L'imitation est loin du vrai"
+            },
+            {
+              "left": "Kant",
+              "right": "Une belle représentation d'une chose"
+            },
+            {
+              "left": "Hegel",
+              "right": "L'art doit dépasser l'imitation"
+            }
+          ],
+          "explanation": "L'art produit le beau par les œuvres d'un être conscient. Platon condamne l'imitation, éloignée du vrai : il n'admire pas l'art. Pour Kant, la beauté artistique est une belle représentation d'une chose. Pour Hegel, l'art doit viser autre chose que l'imitation de la nature."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C'est une thèse sur la connaissance, pas un conseil moral."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types de progrès",
+          "stepTheme": "Retenir : relier les types de progrès",
+          "stepBadge": "Retenir : relier les types de progrès",
+          "paragraphText": "Il y a un progrès des choses et un progrès des consciences.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_relier",
+            "type": "match",
+            "prompt": "Les différents types de progrès : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Progrès",
+                "right": "Évolution vers un état supérieur"
+              },
+              {
+                "left": "Progrès matériel",
+                "right": "Science et technique"
+              },
+              {
+                "left": "Progrès spirituel et moral",
+                "right": "Élévation de la conscience"
+              },
+              {
+                "left": "Le progrès, œuvre de l'homme par son travail",
+                "right": "Marx"
+              }
+            ],
+            "explanation": "Le progrès est une évolution bénéfique, d'un état inférieur à un état supérieur. Le progrès matériel vient de la science et de la technique ; le progrès spirituel et moral élève la conscience. Pour Hegel, l'Esprit conduit le progrès ; c'est Marx qui en fait l'œuvre de l'homme lui-même."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est une thèse sur la connaissance, pas un conseil moral."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_relier",
+          "type": "match",
+          "prompt": "Les différents types de progrès : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Progrès",
+              "right": "Évolution vers un état supérieur"
+            },
+            {
+              "left": "Progrès matériel",
+              "right": "Science et technique"
+            },
+            {
+              "left": "Progrès spirituel et moral",
+              "right": "Élévation de la conscience"
+            },
+            {
+              "left": "Le progrès, œuvre de l'homme par son travail",
+              "right": "Marx"
+            }
+          ],
+          "explanation": "Le progrès est une évolution bénéfique, d'un état inférieur à un état supérieur. Le progrès matériel vient de la science et de la technique ; le progrès spirituel et moral élève la conscience. Pour Hegel, l'Esprit conduit le progrès ; c'est Marx qui en fait l'œuvre de l'homme lui-même."
         }
       ]
     },
@@ -1067,6 +1291,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les trois autres réponses sont des arguments en faveur du progrès technique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites du progrès",
+          "stepTheme": "Retenir : relier les limites du progrès",
+          "stepBadge": "Retenir : relier les limites du progrès",
+          "paragraphText": "Le progrès matériel seul ne rend pas heureux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_relier",
+            "type": "match",
+            "prompt": "Les limites du progrès matériel : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Nos âmes se sont corrompues »",
+                "right": "Rousseau"
+              },
+              {
+                "left": "La raison devenue instrument",
+                "right": "Adorno et Horkheimer"
+              },
+              {
+                "left": "Constat de Freud",
+                "right": "Dominer la nature ne rend pas plus heureux"
+              },
+              {
+                "left": "Abus des produits techniques",
+                "right": "Destruction de l'écosystème"
+              }
+            ],
+            "explanation": "Freud constate que dominer la nature n'a pas rendu les hommes plus heureux. Rousseau voit les âmes se corrompre avec le progrès des sciences et des arts. Adorno et Horkheimer montrent que la raison technique peut servir la domination. L'abus de la technique détruit l'environnement."
+          }
         }
       ],
       "exercises": [
@@ -1147,6 +1403,30 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les trois autres réponses sont des arguments en faveur du progrès technique."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_relier",
+          "type": "match",
+          "prompt": "Les limites du progrès matériel : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Nos âmes se sont corrompues »",
+              "right": "Rousseau"
+            },
+            {
+              "left": "La raison devenue instrument",
+              "right": "Adorno et Horkheimer"
+            },
+            {
+              "left": "Constat de Freud",
+              "right": "Dominer la nature ne rend pas plus heureux"
+            },
+            {
+              "left": "Abus des produits techniques",
+              "right": "Destruction de l'écosystème"
+            }
+          ],
+          "explanation": "Freud constate que dominer la nature n'a pas rendu les hommes plus heureux. Rousseau voit les âmes se corrompre avec le progrès des sciences et des arts. Adorno et Horkheimer montrent que la raison technique peut servir la domination. L'abus de la technique détruit l'environnement."
         }
       ]
     },
@@ -1293,6 +1573,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Au BAC, utilisez Ellul dans l'axe critique, pas pour défendre la technique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions du bonheur",
+          "stepTheme": "Retenir : relier les conditions du bonheur",
+          "stepBadge": "Retenir : relier les conditions du bonheur",
+          "paragraphText": "Le bonheur demande un progrès guidé par la conscience.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_relier",
+            "type": "match",
+            "prompt": "Les conditions du bonheur : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Science sans conscience n'est que ruine de l'âme »",
+                "right": "Rabelais"
+              },
+              {
+                "left": "Un « supplément d'âme »",
+                "right": "Bergson"
+              },
+              {
+                "left": "Le plaisir selon Épicure",
+                "right": "Absence de douleur et de trouble"
+              },
+              {
+                "left": "L'âme comme un tonneau percé",
+                "right": "Platon"
+              }
+            ],
+            "explanation": "Le bonheur est une satisfaction pleine et durable. Rabelais rappelle que la science doit être guidée par la conscience ; Bergson réclame un supplément d'âme pour une humanité au corps agrandi. Pour Épicure, le plaisir est l'absence de douleur et de trouble ; Platon compare le désir sans limite à un tonneau percé."
+          }
         }
       ],
       "exercises": [
@@ -1373,6 +1685,30 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Au BAC, utilisez Ellul dans l'axe critique, pas pour défendre la technique."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_relier",
+          "type": "match",
+          "prompt": "Les conditions du bonheur : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Science sans conscience n'est que ruine de l'âme »",
+              "right": "Rabelais"
+            },
+            {
+              "left": "Un « supplément d'âme »",
+              "right": "Bergson"
+            },
+            {
+              "left": "Le plaisir selon Épicure",
+              "right": "Absence de douleur et de trouble"
+            },
+            {
+              "left": "L'âme comme un tonneau percé",
+              "right": "Platon"
+            }
+          ],
+          "explanation": "Le bonheur est une satisfaction pleine et durable. Rabelais rappelle que la science doit être guidée par la conscience ; Bergson réclame un supplément d'âme pour une humanité au corps agrandi. Pour Épicure, le plaisir est l'absence de douleur et de trouble ; Platon compare le désir sans limite à un tonneau percé."
         }
       ]
     }

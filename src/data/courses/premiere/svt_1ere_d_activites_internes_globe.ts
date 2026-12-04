@@ -136,6 +136,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Conclusion de la leçon pour la première hypothèse."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier séismes, volcans et leurs effets",
+          "stepTheme": "Retenir : relier séismes, volcans et leurs effets",
+          "stepBadge": "Retenir : relier séismes, volcans et leurs effets",
+          "paragraphText": "Les mouvements internes déforment la surface de la Terre.\nAvant de continuer, vérifie que tu sais relier chaque cause à son effet, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_relier",
+            "type": "match",
+            "prompt": "Les déformations de la surface terrestre : relie chaque phénomène à son effet.",
+            "pairs": [
+              {
+                "left": "Séisme sous-marin",
+                "right": "Tsunami sur les côtes"
+              },
+              {
+                "left": "Séisme sur la terre ferme",
+                "right": "Fissuration du sol et bâtiments détruits"
+              },
+              {
+                "left": "Rejet de cendres volcaniques",
+                "right": "Habitations englouties"
+              },
+              {
+                "left": "Séismes et volcanisme",
+                "right": "Déforment la surface externe"
+              }
+            ],
+            "explanation": "Un séisme fissure le sol et détruit habitations, ponts et routes ; s'il se produit sous la mer, il peut déclencher un tsunami. Le volcanisme rejette des cendres qui engloutissent les habitations, brûlent la végétation et intoxiquent. Tous deux déforment la surface de la Terre."
+          }
         }
       ],
       "exercises": [
@@ -203,6 +235,30 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conclusion de la leçon pour la première hypothèse."
+        },
+        {
+          "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_relier",
+          "type": "match",
+          "prompt": "Les déformations de la surface terrestre : relie chaque phénomène à son effet.",
+          "pairs": [
+            {
+              "left": "Séisme sous-marin",
+              "right": "Tsunami sur les côtes"
+            },
+            {
+              "left": "Séisme sur la terre ferme",
+              "right": "Fissuration du sol et bâtiments détruits"
+            },
+            {
+              "left": "Rejet de cendres volcaniques",
+              "right": "Habitations englouties"
+            },
+            {
+              "left": "Séismes et volcanisme",
+              "right": "Déforment la surface externe"
+            }
+          ],
+          "explanation": "Un séisme fissure le sol et détruit habitations, ponts et routes ; s'il se produit sous la mer, il peut déclencher un tsunami. Le volcanisme rejette des cendres qui engloutissent les habitations, brûlent la végétation et intoxiquent. Tous deux déforment la surface de la Terre."
         }
       ]
     },
@@ -329,6 +385,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Conclusion de la leçon : ondes P, ondes S et ondes L."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sismographe et sismogramme",
+          "stepTheme": "Retenir : relier sismographe et sismogramme",
+          "stepBadge": "Retenir : relier sismographe et sismogramme",
+          "paragraphText": "L'amplitude des oscillations change d'une partie à l'autre du sismogramme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_relier",
+            "type": "match",
+            "prompt": "L'enregistrement des ondes sismiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sismographe pendulaire",
+                "right": "Masse rigide suspendue"
+              },
+              {
+                "left": "Petites amplitudes au début",
+                "right": "Ondes P"
+              },
+              {
+                "left": "Amplitudes moyennes au milieu",
+                "right": "Ondes S"
+              },
+              {
+                "left": "Grandes amplitudes à la fin",
+                "right": "Ondes L"
+              }
+            ],
+            "explanation": "Un sismographe est une masse suspendue à un fil ou un ressort ; il en faut trois (nord-sud, est-ouest, vertical). Le sismogramme montre d'abord de petites amplitudes (ondes P), puis des amplitudes moyennes (ondes S), enfin de grandes amplitudes (ondes L)."
+          }
         }
       ],
       "exercises": [
@@ -396,6 +484,30 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Conclusion de la leçon : ondes P, ondes S et ondes L."
+        },
+        {
+          "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_relier",
+          "type": "match",
+          "prompt": "L'enregistrement des ondes sismiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sismographe pendulaire",
+              "right": "Masse rigide suspendue"
+            },
+            {
+              "left": "Petites amplitudes au début",
+              "right": "Ondes P"
+            },
+            {
+              "left": "Amplitudes moyennes au milieu",
+              "right": "Ondes S"
+            },
+            {
+              "left": "Grandes amplitudes à la fin",
+              "right": "Ondes L"
+            }
+          ],
+          "explanation": "Un sismographe est une masse suspendue à un fil ou un ressort ; il en faut trois (nord-sud, est-ouest, vertical). Le sismogramme montre d'abord de petites amplitudes (ondes P), puis des amplitudes moyennes (ondes S), enfin de grandes amplitudes (ondes L)."
         }
       ]
     },
@@ -522,6 +634,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon désigne les ondes S et les ondes L comme les plus destructrices."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques des ondes",
+          "stepTheme": "Retenir : relier les caractéristiques des ondes",
+          "stepBadge": "Retenir : relier les caractéristiques des ondes",
+          "paragraphText": "Une onde de cisaillement ne passe pas dans un liquide.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa caractéristique, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_relier",
+            "type": "match",
+            "prompt": "Les ondes P, S et L et l'hodographe : relie chaque élément à sa caractéristique.",
+            "pairs": [
+              {
+                "left": "Ondes P",
+                "right": "Compression, traversent solides et fluides"
+              },
+              {
+                "left": "Ondes S",
+                "right": "Cisaillement, solides seulement"
+              },
+              {
+                "left": "Ondes L",
+                "right": "Ondes de surface, très destructrices"
+              },
+              {
+                "left": "Hodographe",
+                "right": "Temps de propagation selon la distance"
+              }
+            ],
+            "explanation": "Les ondes P, longitudinales, arrivent les premières et causent le grondement sourd du début. Les ondes S, transversales, ne traversent que les solides. Les ondes L se propagent en surface : avec les S, elles sont les plus destructrices. L'hodographe représente le temps de propagation en fonction de la distance à l'épicentre."
+          }
         }
       ],
       "exercises": [
@@ -589,6 +733,30 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon désigne les ondes S et les ondes L comme les plus destructrices."
+        },
+        {
+          "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_relier",
+          "type": "match",
+          "prompt": "Les ondes P, S et L et l'hodographe : relie chaque élément à sa caractéristique.",
+          "pairs": [
+            {
+              "left": "Ondes P",
+              "right": "Compression, traversent solides et fluides"
+            },
+            {
+              "left": "Ondes S",
+              "right": "Cisaillement, solides seulement"
+            },
+            {
+              "left": "Ondes L",
+              "right": "Ondes de surface, très destructrices"
+            },
+            {
+              "left": "Hodographe",
+              "right": "Temps de propagation selon la distance"
+            }
+          ],
+          "explanation": "Les ondes P, longitudinales, arrivent les premières et causent le grondement sourd du début. Les ondes S, transversales, ne traversent que les solides. Les ondes L se propagent en surface : avec les S, elles sont les plus destructrices. L'hodographe représente le temps de propagation en fonction de la distance à l'épicentre."
         }
       ]
     },
@@ -715,6 +883,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon oppose nettement le foyer profond et l’épicentre de surface."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier foyer, épicentre et magnitude",
+          "stepTheme": "Retenir : relier foyer, épicentre et magnitude",
+          "stepBadge": "Retenir : relier foyer, épicentre et magnitude",
+          "paragraphText": "Foyer en profondeur, épicentre en surface.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_relier",
+            "type": "match",
+            "prompt": "Définir un séisme : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Séisme",
+                "right": "Rupture brutale des roches en profondeur"
+              },
+              {
+                "left": "Foyer ou hypocentre",
+                "right": "Lieu de naissance du séisme"
+              },
+              {
+                "left": "Épicentre",
+                "right": "Surface, à la verticale du foyer"
+              },
+              {
+                "left": "Magnitude",
+                "right": "Énergie dégagée au foyer"
+              }
+            ],
+            "explanation": "Un séisme est une rupture brutale de roches soumises à des tensions. Il naît au foyer (hypocentre), en profondeur ; l'épicentre est à la surface, juste au-dessus, là où les effets sont les plus forts. La magnitude mesure l'énergie libérée, sur l'échelle de Richter."
+          }
         }
       ],
       "exercises": [
@@ -782,6 +982,30 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon oppose nettement le foyer profond et l’épicentre de surface."
+        },
+        {
+          "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_relier",
+          "type": "match",
+          "prompt": "Définir un séisme : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Séisme",
+              "right": "Rupture brutale des roches en profondeur"
+            },
+            {
+              "left": "Foyer ou hypocentre",
+              "right": "Lieu de naissance du séisme"
+            },
+            {
+              "left": "Épicentre",
+              "right": "Surface, à la verticale du foyer"
+            },
+            {
+              "left": "Magnitude",
+              "right": "Énergie dégagée au foyer"
+            }
+          ],
+          "explanation": "Un séisme est une rupture brutale de roches soumises à des tensions. Il naît au foyer (hypocentre), en profondeur ; l'épicentre est à la surface, juste au-dessus, là où les effets sont les plus forts. La magnitude mesure l'énergie libérée, sur l'échelle de Richter."
         }
       ]
     },
@@ -908,6 +1132,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Explication de la leçon : le noyau externe est liquide, donc sans propagation des ondes S."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les discontinuités et les couches",
+          "stepTheme": "Retenir : relier les discontinuités et les couches",
+          "stepBadge": "Retenir : relier les discontinuités et les couches",
+          "paragraphText": "Chaque cassure de la courbe des vitesses marque une limite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_relier",
+            "type": "match",
+            "prompt": "Structure interne du globe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Discontinuité",
+                "right": "Limite entre deux couches différentes"
+              },
+              {
+                "left": "Moho",
+                "right": "Première discontinuité, entre 10 et 70 km"
+              },
+              {
+                "left": "Noyau externe",
+                "right": "Liquide : les ondes S s'y arrêtent"
+              },
+              {
+                "left": "Graine",
+                "right": "Noyau interne, au centre"
+              }
+            ],
+            "explanation": "Les courbes de vitesse montrent trois cassures : le Moho, la discontinuité de Gutenberg et celle de Lehmann. Elles délimitent quatre couches : croûte, manteau, noyau externe et graine. Dans le noyau externe, liquide, la vitesse des ondes S tombe à zéro."
+          }
         }
       ],
       "exercises": [
@@ -975,6 +1231,30 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Explication de la leçon : le noyau externe est liquide, donc sans propagation des ondes S."
+        },
+        {
+          "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_relier",
+          "type": "match",
+          "prompt": "Structure interne du globe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Discontinuité",
+              "right": "Limite entre deux couches différentes"
+            },
+            {
+              "left": "Moho",
+              "right": "Première discontinuité, entre 10 et 70 km"
+            },
+            {
+              "left": "Noyau externe",
+              "right": "Liquide : les ondes S s'y arrêtent"
+            },
+            {
+              "left": "Graine",
+              "right": "Noyau interne, au centre"
+            }
+          ],
+          "explanation": "Les courbes de vitesse montrent trois cassures : le Moho, la discontinuité de Gutenberg et celle de Lehmann. Elles délimitent quatre couches : croûte, manteau, noyau externe et graine. Dans le noyau externe, liquide, la vitesse des ondes S tombe à zéro."
         }
       ]
     }

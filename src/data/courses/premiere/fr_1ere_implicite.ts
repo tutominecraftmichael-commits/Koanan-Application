@@ -140,6 +140,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est l’analyse donnée par la leçon elle-même."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'explicite et l'implicite",
+          "stepTheme": "Retenir : relier l'explicite et l'implicite",
+          "stepBadge": "Retenir : relier l'explicite et l'implicite",
+          "paragraphText": "Un message en dit souvent plus que ses mots.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l08_implicite_p01_relier",
+            "type": "match",
+            "prompt": "L'implicite, le non-dit du message : relie chaque notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Implicite",
+                "right": "Information contenue mais non exprimée"
+              },
+              {
+                "left": "Explicite",
+                "right": "Information dite noir sur blanc"
+              },
+              {
+                "left": "Message implicite",
+                "right": "Voilé, il crée une zone d'ombre"
+              },
+              {
+                "left": "Deux formes de l'implicite",
+                "right": "Sous-entendu et présupposé"
+              }
+            ],
+            "explanation": "L'implicite est le non-dit : une information contenue dans l'énoncé sans y être exprimée. Il est voilé et ne se saisit pas automatiquement, contrairement à l'explicite. Ses deux grandes formes sont le sous-entendu et le présupposé. Dans « Merci mon enfant ! », « mon enfant » dit aussi l'affection."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est l’analyse donnée par la leçon elle-même."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l08_implicite_p01_relier",
+          "type": "match",
+          "prompt": "L'implicite, le non-dit du message : relie chaque notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Implicite",
+              "right": "Information contenue mais non exprimée"
+            },
+            {
+              "left": "Explicite",
+              "right": "Information dite noir sur blanc"
+            },
+            {
+              "left": "Message implicite",
+              "right": "Voilé, il crée une zone d'ombre"
+            },
+            {
+              "left": "Deux formes de l'implicite",
+              "right": "Sous-entendu et présupposé"
+            }
+          ],
+          "explanation": "L'implicite est le non-dit : une information contenue dans l'énoncé sans y être exprimée. Il est voilé et ne se saisit pas automatiquement, contrairement à l'explicite. Ses deux grandes formes sont le sous-entendu et le présupposé. Dans « Merci mon enfant ! », « mon enfant » dit aussi l'affection."
         }
       ]
     },
@@ -333,6 +389,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la signification implicite donnée par la leçon pour le mot « fils »."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'implicite lexical",
+          "stepTheme": "Retenir : relier l'implicite lexical",
+          "stepBadge": "Retenir : relier l'implicite lexical",
+          "paragraphText": "Le sens du dictionnaire ne suffit pas toujours.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l08_implicite_p02_relier",
+            "type": "match",
+            "prompt": "« Cet enfant de mon ami est un véritable fils pour moi. » Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Implicite lexical",
+                "right": "Un mot cache un autre sens"
+              },
+              {
+                "left": "Sens habituel de « fils »",
+                "right": "Enfant né de ses propres parents"
+              },
+              {
+                "left": "« fils » pour l'émetteur",
+                "right": "Enfant aimé comme le sien"
+              },
+              {
+                "left": "« véritable »",
+                "right": "Renforce le déplacement de sens"
+              }
+            ],
+            "explanation": "Dans l'implicite lexical, un mot dépasse son sens habituel. Ici, l'enfant est celui d'un ami : il n'est pas le fils de l'émetteur au sens du dictionnaire, mais il est aimé comme tel. « Véritable » renforce ce déplacement de sens."
+          }
         }
       ],
       "exercises": [
@@ -400,6 +488,30 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la signification implicite donnée par la leçon pour le mot « fils »."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l08_implicite_p02_relier",
+          "type": "match",
+          "prompt": "« Cet enfant de mon ami est un véritable fils pour moi. » Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Implicite lexical",
+              "right": "Un mot cache un autre sens"
+            },
+            {
+              "left": "Sens habituel de « fils »",
+              "right": "Enfant né de ses propres parents"
+            },
+            {
+              "left": "« fils » pour l'émetteur",
+              "right": "Enfant aimé comme le sien"
+            },
+            {
+              "left": "« véritable »",
+              "right": "Renforce le déplacement de sens"
+            }
+          ],
+          "explanation": "Dans l'implicite lexical, un mot dépasse son sens habituel. Ici, l'enfant est celui d'un ami : il n'est pas le fils de l'émetteur au sens du dictionnaire, mais il est aimé comme tel. « Véritable » renforce ce déplacement de sens."
         }
       ]
     },
@@ -526,6 +638,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Sens explicite : le sommeil ; signification implicite : la mort, que confirment les « deux trous rouges » du dernier vers."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'implicite rhétorique",
+          "stepTheme": "Retenir : relier l'implicite rhétorique",
+          "stepBadge": "Retenir : relier l'implicite rhétorique",
+          "paragraphText": "Une figure de style fait passer du sens propre au sens symbolique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l08_implicite_p03_relier",
+            "type": "match",
+            "prompt": "L'implicite rhétorique ou stylistique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Implicite rhétorique",
+                "right": "Sens porté par une figure de style"
+              },
+              {
+                "left": "« Aile » au sens symbolique",
+                "right": "La liberté"
+              },
+              {
+                "left": "« Bagne terrestre »",
+                "right": "Lieu clos et pénible"
+              },
+              {
+                "left": "« Il dort » dans Le dormeur du val",
+                "right": "Le soldat est mort"
+              }
+            ],
+            "explanation": "Dans l'implicite rhétorique, une figure de style donne au mot une valeur symbolique qu'on lit grâce au contexte : l'aile évoque la liberté, le « bagne terrestre », lieu clos et pénible, rend sensible l'absence de liberté. Dans « Le dormeur du val » de Rimbaud, le sommeil du soldat cache sa mort."
+          }
         }
       ],
       "exercises": [
@@ -593,6 +737,30 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Sens explicite : le sommeil ; signification implicite : la mort, que confirment les « deux trous rouges » du dernier vers."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l08_implicite_p03_relier",
+          "type": "match",
+          "prompt": "L'implicite rhétorique ou stylistique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Implicite rhétorique",
+              "right": "Sens porté par une figure de style"
+            },
+            {
+              "left": "« Aile » au sens symbolique",
+              "right": "La liberté"
+            },
+            {
+              "left": "« Bagne terrestre »",
+              "right": "Lieu clos et pénible"
+            },
+            {
+              "left": "« Il dort » dans Le dormeur du val",
+              "right": "Le soldat est mort"
+            }
+          ],
+          "explanation": "Dans l'implicite rhétorique, une figure de style donne au mot une valeur symbolique qu'on lit grâce au contexte : l'aile évoque la liberté, le « bagne terrestre », lieu clos et pénible, rend sensible l'absence de liberté. Dans « Le dormeur du val » de Rimbaud, le sommeil du soldat cache sa mort."
         }
       ]
     },
@@ -719,6 +887,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La forme du participe est explicite ; la règle qu’elle implique relève de l’implicite grammatical."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'implicite grammatical",
+          "stepTheme": "Retenir : relier l'implicite grammatical",
+          "stepBadge": "Retenir : relier l'implicite grammatical",
+          "paragraphText": "Une forme grammaticale peut révéler une règle non dite.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l08_implicite_p04_relier",
+            "type": "match",
+            "prompt": "« J'ai rencontré une amie » et « L'amie que j'ai rencontrée » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Implicite grammatical",
+                "right": "Conséquence non dite d'une règle"
+              },
+              {
+                "left": "Le « e » de « rencontrée »",
+                "right": "Le complément est placé avant le verbe"
+              },
+              {
+                "left": "Accord avec l'auxiliaire avoir",
+                "right": "Avec le COD placé avant"
+              },
+              {
+                "left": "« rencontré » et « rencontrée »",
+                "right": "Participes passés de rencontrer"
+              }
+            ],
+            "explanation": "L'accord du participe passé révèle une information non dite. Avec avoir, il s'accorde avec le complément d'objet direct placé avant le verbe, jamais avec le sujet « je ». Le « e » de « rencontrée » signale donc que « l'amie » précède le verbe."
+          }
         }
       ],
       "exercises": [
@@ -786,6 +986,30 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La forme du participe est explicite ; la règle qu’elle implique relève de l’implicite grammatical."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l08_implicite_p04_relier",
+          "type": "match",
+          "prompt": "« J'ai rencontré une amie » et « L'amie que j'ai rencontrée » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Implicite grammatical",
+              "right": "Conséquence non dite d'une règle"
+            },
+            {
+              "left": "Le « e » de « rencontrée »",
+              "right": "Le complément est placé avant le verbe"
+            },
+            {
+              "left": "Accord avec l'auxiliaire avoir",
+              "right": "Avec le COD placé avant"
+            },
+            {
+              "left": "« rencontré » et « rencontrée »",
+              "right": "Participes passés de rencontrer"
+            }
+          ],
+          "explanation": "L'accord du participe passé révèle une information non dite. Avec avoir, il s'accorde avec le complément d'objet direct placé avant le verbe, jamais avec le sujet « je ». Le « e » de « rencontrée » signale donc que « l'amie » précède le verbe."
         }
       ]
     },
@@ -912,6 +1136,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Même énoncé, autre contexte, autre sous-entendu : ici, le signal du départ."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sous-entendu",
+          "stepTheme": "Retenir : relier le sous-entendu",
+          "stepBadge": "Retenir : relier le sous-entendu",
+          "paragraphText": "Sans le contexte, un sous-entendu reste indécidable.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l08_implicite_p05_relier",
+            "type": "match",
+            "prompt": "« Il est huit heures » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sous-entendu",
+                "right": "Sens à déduire du contexte"
+              },
+              {
+                "left": "Dit à un élève qui arrive tard",
+                "right": "Tu es en retard"
+              },
+              {
+                "left": "Dit par l'hôte à ses invités",
+                "right": "C'est le moment de partir"
+              },
+              {
+                "left": "Sous-entendu face au présupposé",
+                "right": "Il peut être contesté"
+              }
+            ],
+            "explanation": "Un même énoncé peut porter plusieurs sous-entendus : seule la situation (qui parle, à qui, où, quand) permet de choisir. « Il est huit heures » peut signifier « tu es en retard » ou « il est temps de partir ». Le sous-entendu peut être contesté, contrairement au présupposé."
+          }
         }
       ],
       "exercises": [
@@ -979,6 +1235,30 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Même énoncé, autre contexte, autre sous-entendu : ici, le signal du départ."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l08_implicite_p05_relier",
+          "type": "match",
+          "prompt": "« Il est huit heures » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sous-entendu",
+              "right": "Sens à déduire du contexte"
+            },
+            {
+              "left": "Dit à un élève qui arrive tard",
+              "right": "Tu es en retard"
+            },
+            {
+              "left": "Dit par l'hôte à ses invités",
+              "right": "C'est le moment de partir"
+            },
+            {
+              "left": "Sous-entendu face au présupposé",
+              "right": "Il peut être contesté"
+            }
+          ],
+          "explanation": "Un même énoncé peut porter plusieurs sous-entendus : seule la situation (qui parle, à qui, où, quand) permet de choisir. « Il est huit heures » peut signifier « tu es en retard » ou « il est temps de partir ». Le sous-entendu peut être contesté, contrairement au présupposé."
         }
       ]
     },
@@ -1105,6 +1385,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Cesser suppose une activité antérieure en cours : il travaillait avant."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le présupposé",
+          "stepTheme": "Retenir : relier le présupposé",
+          "stepBadge": "Retenir : relier le présupposé",
+          "paragraphText": "Le présupposé suppose un fait antérieur.\nAvant de continuer, vérifie que tu sais relier chaque énoncé à ce qu'il présuppose, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l08_implicite_p06_relier",
+            "type": "match",
+            "prompt": "Le présupposé : relie chaque énoncé à ce qu'il présuppose.",
+            "pairs": [
+              {
+                "left": "« Cette classe est calme à présent »",
+                "right": "Elle était agitée avant"
+              },
+              {
+                "left": "« Mon frère est revenu de voyage »",
+                "right": "Il était parti en voyage"
+              },
+              {
+                "left": "« Il a cessé de travailler »",
+                "right": "Avant, il travaillait"
+              },
+              {
+                "left": "Présupposé",
+                "right": "Arrière-plan incontestable de l'énoncé"
+              }
+            ],
+            "explanation": "Le présupposé est un fait antérieur que l'énoncé suppose nécessairement. Des mots comme « à présent », « revenu » ou « cesser » l'installent : on ne peut pas revenir sans être parti. Il est incontestable, alors que le sous-entendu peut être discuté."
+          }
         }
       ],
       "exercises": [
@@ -1172,6 +1484,30 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Cesser suppose une activité antérieure en cours : il travaillait avant."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l08_implicite_p06_relier",
+          "type": "match",
+          "prompt": "Le présupposé : relie chaque énoncé à ce qu'il présuppose.",
+          "pairs": [
+            {
+              "left": "« Cette classe est calme à présent »",
+              "right": "Elle était agitée avant"
+            },
+            {
+              "left": "« Mon frère est revenu de voyage »",
+              "right": "Il était parti en voyage"
+            },
+            {
+              "left": "« Il a cessé de travailler »",
+              "right": "Avant, il travaillait"
+            },
+            {
+              "left": "Présupposé",
+              "right": "Arrière-plan incontestable de l'énoncé"
+            }
+          ],
+          "explanation": "Le présupposé est un fait antérieur que l'énoncé suppose nécessairement. Des mots comme « à présent », « revenu » ou « cesser » l'installent : on ne peut pas revenir sans être parti. Il est incontestable, alors que le sous-entendu peut être discuté."
         }
       ]
     }

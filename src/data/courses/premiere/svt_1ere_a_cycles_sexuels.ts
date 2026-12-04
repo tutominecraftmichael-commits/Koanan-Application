@@ -159,6 +159,38 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Analyse du cycle ovarien."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le cycle ovarien",
+          "stepTheme": "Retenir : relier le cycle ovarien",
+          "stepBadge": "Retenir : relier le cycle ovarien",
+          "paragraphText": "Pour un cycle de 28 jours, l'ovulation tombe au milieu.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_relier",
+            "type": "match",
+            "prompt": "Le cycle ovarien d'un cycle régulier de 28 jours : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Phase folliculaire",
+                "right": "Un seul follicule arrive à maturité"
+              },
+              {
+                "left": "Ovulation",
+                "right": "Expulsion de l'ovocyte II au 14e jour"
+              },
+              {
+                "left": "Corps jaune",
+                "right": "Follicule rompu refermé"
+              },
+              {
+                "left": "Corps blanc",
+                "right": "Corps jaune dégénéré, sans fécondation"
+              }
+            ],
+            "explanation": "Pendant la phase folliculaire (14 jours), plusieurs follicules grossissent mais un seul mûrit. Au 14e jour, il se rompt et expulse l'ovocyte II : c'est l'ovulation. Le follicule rompu devient le corps jaune pendant la phase lutéinique ; sans fécondation, il dégénère en corps blanc en fin de cycle."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Analyse du cycle ovarien."
+        },
+        {
+          "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_relier",
+          "type": "match",
+          "prompt": "Le cycle ovarien d'un cycle régulier de 28 jours : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Phase folliculaire",
+              "right": "Un seul follicule arrive à maturité"
+            },
+            {
+              "left": "Ovulation",
+              "right": "Expulsion de l'ovocyte II au 14e jour"
+            },
+            {
+              "left": "Corps jaune",
+              "right": "Follicule rompu refermé"
+            },
+            {
+              "left": "Corps blanc",
+              "right": "Corps jaune dégénéré, sans fécondation"
+            }
+          ],
+          "explanation": "Pendant la phase folliculaire (14 jours), plusieurs follicules grossissent mais un seul mûrit. Au 14e jour, il se rompt et expulse l'ovocyte II : c'est l'ovulation. Le follicule rompu devient le corps jaune pendant la phase lutéinique ; sans fécondation, il dégénère en corps blanc en fin de cycle."
         }
       ]
     },
@@ -385,6 +441,38 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le cycle utérin",
+          "stepTheme": "Retenir : relier le cycle utérin",
+          "stepBadge": "Retenir : relier le cycle utérin",
+          "paragraphText": "L'endomètre se prépare à recevoir un œuf, puis se détruit s'il n'en reçoit pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_relier",
+            "type": "match",
+            "prompt": "Le cycle utérin : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Menstrues",
+                "right": "Desquamation de l'endomètre"
+              },
+              {
+                "left": "Durée moyenne des menstrues",
+                "right": "3 à 5 jours"
+              },
+              {
+                "left": "Glandes en doigts de gant",
+                "right": "Endomètre qui s'épaissit après les règles"
+              },
+              {
+                "left": "Dentelle utérine",
+                "right": "Vaisseaux spiralés et glandes tortueuses"
+              }
+            ],
+            "explanation": "Au début du cycle, l'endomètre se desquame : ce sont les menstrues, qui durent 3 à 5 jours. Il s'épaissit ensuite et se creuse de glandes en doigts de gant. En phase lutéinique, il atteint son épaisseur maximale : vaisseaux spiralés et glandes tortueuses forment la dentelle utérine. Sans fécondation, il se desquame au 28e jour."
+          }
         }
       ],
       "exercises": [
@@ -465,6 +553,30 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique."
+        },
+        {
+          "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_relier",
+          "type": "match",
+          "prompt": "Le cycle utérin : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Menstrues",
+              "right": "Desquamation de l'endomètre"
+            },
+            {
+              "left": "Durée moyenne des menstrues",
+              "right": "3 à 5 jours"
+            },
+            {
+              "left": "Glandes en doigts de gant",
+              "right": "Endomètre qui s'épaissit après les règles"
+            },
+            {
+              "left": "Dentelle utérine",
+              "right": "Vaisseaux spiralés et glandes tortueuses"
+            }
+          ],
+          "explanation": "Au début du cycle, l'endomètre se desquame : ce sont les menstrues, qui durent 3 à 5 jours. Il s'épaissit ensuite et se creuse de glandes en doigts de gant. En phase lutéinique, il atteint son épaisseur maximale : vaisseaux spiralés et glandes tortueuses forment la dentelle utérine. Sans fécondation, il se desquame au 28e jour."
         }
       ]
     },
@@ -612,6 +724,38 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La progestérone est sécrétée par le corps jaune : avant l'ovulation, son taux reste très faible et constant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les hormones du cycle",
+          "stepTheme": "Retenir : relier les hormones du cycle",
+          "stepBadge": "Retenir : relier les hormones du cycle",
+          "paragraphText": "Chaque hormone a son pic à un jour précis du cycle.\nAvant de continuer, vérifie que tu sais relier chaque hormone à ce qui la caractérise, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_relier",
+            "type": "match",
+            "prompt": "Le cycle hormonal (cycle de 28 jours) : relie chaque hormone à ce qui la caractérise.",
+            "pairs": [
+              {
+                "left": "Œstradiol",
+                "right": "Premier pic au 12e jour"
+              },
+              {
+                "left": "Progestérone",
+                "right": "Pic au 21e jour"
+              },
+              {
+                "left": "FSH",
+                "right": "Maturation des follicules"
+              },
+              {
+                "left": "LH",
+                "right": "Pic au 13e jour qui déclenche l'ovulation"
+              }
+            ],
+            "explanation": "Les ovaires sécrètent l'œstradiol (pic au 12e jour, second pic au 21e) et la progestérone (pic au 21e jour, faible en phase folliculaire). L'hypophyse sécrète la FSH, qui fait mûrir les follicules, et la LH, dont le pic au 13e jour déclenche l'ovulation."
+          }
         }
       ],
       "exercises": [
@@ -692,6 +836,30 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La progestérone est sécrétée par le corps jaune : avant l'ovulation, son taux reste très faible et constant."
+        },
+        {
+          "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_relier",
+          "type": "match",
+          "prompt": "Le cycle hormonal (cycle de 28 jours) : relie chaque hormone à ce qui la caractérise.",
+          "pairs": [
+            {
+              "left": "Œstradiol",
+              "right": "Premier pic au 12e jour"
+            },
+            {
+              "left": "Progestérone",
+              "right": "Pic au 21e jour"
+            },
+            {
+              "left": "FSH",
+              "right": "Maturation des follicules"
+            },
+            {
+              "left": "LH",
+              "right": "Pic au 13e jour qui déclenche l'ovulation"
+            }
+          ],
+          "explanation": "Les ovaires sécrètent l'œstradiol (pic au 12e jour, second pic au 21e) et la progestérone (pic au 21e jour, faible en phase folliculaire). L'hypophyse sécrète la FSH, qui fait mûrir les follicules, et la LH, dont le pic au 13e jour déclenche l'ovulation."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Interprétation des dosages de Madame E dans la partie sur les anomalies."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation hormonale",
+          "stepTheme": "Retenir : relier la régulation hormonale",
+          "stepBadge": "Retenir : relier la régulation hormonale",
+          "paragraphText": "La commande part de l'hypothalamus et descend jusqu'aux ovaires.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_relier",
+            "type": "match",
+            "prompt": "La régulation hormonale du cycle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "GnRH",
+                "right": "Hormone de l'hypothalamus"
+              },
+              {
+                "left": "Ablation de l'antéhypophyse",
+                "right": "Ovaires atrophiés, cycle arrêté"
+              },
+              {
+                "left": "Fortes doses d'œstradiol et de progestérone",
+                "right": "Peu de FSH et de LH : rétrocontrôle négatif"
+              },
+              {
+                "left": "Aucun pic de FSH ni de LH",
+                "right": "Pas d'ovulation"
+              }
+            ],
+            "explanation": "L'hypothalamus sécrète la GnRH, qui commande à l'antéhypophyse la sécrétion de FSH et de LH ; celles-ci agissent sur les ovaires. Les hormones ovariennes en retour freinent (rétrocontrôle négatif) ou stimulent (rétrocontrôle positif) l'hypophyse. Sans pics de FSH et de LH, comme chez Madame E, il n'y a ni ovulation ni nidation."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Interprétation des dosages de Madame E dans la partie sur les anomalies."
+        },
+        {
+          "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_relier",
+          "type": "match",
+          "prompt": "La régulation hormonale du cycle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "GnRH",
+              "right": "Hormone de l'hypothalamus"
+            },
+            {
+              "left": "Ablation de l'antéhypophyse",
+              "right": "Ovaires atrophiés, cycle arrêté"
+            },
+            {
+              "left": "Fortes doses d'œstradiol et de progestérone",
+              "right": "Peu de FSH et de LH : rétrocontrôle négatif"
+            },
+            {
+              "left": "Aucun pic de FSH ni de LH",
+              "right": "Pas d'ovulation"
+            }
+          ],
+          "explanation": "L'hypothalamus sécrète la GnRH, qui commande à l'antéhypophyse la sécrétion de FSH et de LH ; celles-ci agissent sur les ovaires. Les hormones ovariennes en retour freinent (rétrocontrôle négatif) ou stimulent (rétrocontrôle positif) l'hypophyse. Sans pics de FSH et de LH, comme chez Madame E, il n'y a ni ovulation ni nidation."
         }
       ]
     }

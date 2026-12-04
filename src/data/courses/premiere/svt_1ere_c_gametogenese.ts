@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le liquide folliculaire remplit la cavité du follicule mûr, où l’ovocyte est entouré par la granulosa."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le rôle des gonades",
+          "stepTheme": "Retenir : relier le rôle des gonades",
+          "stepBadge": "Retenir : relier le rôle des gonades",
+          "paragraphText": "Une stérilité provoquée prouve le rôle de l'organe touché.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_relier",
+            "type": "match",
+            "prompt": "Les gonades produisent les cellules sexuelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fonction exocrine des gonades",
+                "right": "Production des cellules sexuelles"
+              },
+              {
+                "left": "Ligature des spermiductes",
+                "right": "Empêche la sortie des spermatozoïdes"
+              },
+              {
+                "left": "Tubes séminifères",
+                "right": "Lieu de fabrication des spermatozoïdes"
+              },
+              {
+                "left": "Ovariectomie",
+                "right": "Arrête la production des ovocytes II"
+              }
+            ],
+            "explanation": "La castration ou la ligature des spermiductes rendent le rat stérile : les testicules fabriquent les spermatozoïdes, dans leurs tubes séminifères. Chez la rate, l'ovariectomie arrête la production des ovocytes II, tandis que la ligature des oviductes empêche seulement leur passage."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le liquide folliculaire remplit la cavité du follicule mûr, où l’ovocyte est entouré par la granulosa."
+        },
+        {
+          "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_relier",
+          "type": "match",
+          "prompt": "Les gonades produisent les cellules sexuelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fonction exocrine des gonades",
+              "right": "Production des cellules sexuelles"
+            },
+            {
+              "left": "Ligature des spermiductes",
+              "right": "Empêche la sortie des spermatozoïdes"
+            },
+            {
+              "left": "Tubes séminifères",
+              "right": "Lieu de fabrication des spermatozoïdes"
+            },
+            {
+              "left": "Ovariectomie",
+              "right": "Arrête la production des ovocytes II"
+            }
+          ],
+          "explanation": "La castration ou la ligature des spermiductes rendent le rat stérile : les testicules fabriquent les spermatozoïdes, dans leurs tubes séminifères. Chez la rate, l'ovariectomie arrête la production des ovocytes II, tandis que la ligature des oviductes empêche seulement leur passage."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le tableau de comparaison indique une augmentation moyenne pour la spermatogenèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les cellules de la spermatogenèse",
+          "stepTheme": "Retenir : relier les cellules de la spermatogenèse",
+          "stepBadge": "Retenir : relier les cellules de la spermatogenèse",
+          "paragraphText": "Une cellule de départ, quatre gamètes à l'arrivée.\nAvant de continuer, vérifie que tu sais relier chaque cellule ou phase à sa description, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_relier",
+            "type": "match",
+            "prompt": "La spermatogenèse : relie chaque cellule ou phase à sa description.",
+            "pairs": [
+              {
+                "left": "Spermatogonie",
+                "right": "Cellule souche diploïde du tube séminifère"
+              },
+              {
+                "left": "Spermatocyte I",
+                "right": "Issu de l'accroissement, encore diploïde"
+              },
+              {
+                "left": "Spermatocyte II",
+                "right": "Haploïde, issu de la 1re division de méiose"
+              },
+              {
+                "left": "Spermiogenèse",
+                "right": "Transformation de la spermatide"
+              }
+            ],
+            "explanation": "Les spermatogonies se multiplient, puis grossissent un peu pour donner des spermatocytes I diploïdes. La méiose donne deux spermatocytes II haploïdes puis quatre spermatides. La spermiogenèse transforme chaque spermatide en spermatozoïde : un spermatocyte I donne quatre spermatozoïdes."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le tableau de comparaison indique une augmentation moyenne pour la spermatogenèse."
+        },
+        {
+          "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_relier",
+          "type": "match",
+          "prompt": "La spermatogenèse : relie chaque cellule ou phase à sa description.",
+          "pairs": [
+            {
+              "left": "Spermatogonie",
+              "right": "Cellule souche diploïde du tube séminifère"
+            },
+            {
+              "left": "Spermatocyte I",
+              "right": "Issu de l'accroissement, encore diploïde"
+            },
+            {
+              "left": "Spermatocyte II",
+              "right": "Haploïde, issu de la 1re division de méiose"
+            },
+            {
+              "left": "Spermiogenèse",
+              "right": "Transformation de la spermatide"
+            }
+          ],
+          "explanation": "Les spermatogonies se multiplient, puis grossissent un peu pour donner des spermatocytes I diploïdes. La méiose donne deux spermatocytes II haploïdes puis quatre spermatides. La spermiogenèse transforme chaque spermatide en spermatozoïde : un spermatocyte I donne quatre spermatozoïdes."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le tableau de comparaison retient une seule cellule sexuelle à partir d’un ovocyte I."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les cellules de l'ovogenèse",
+          "stepTheme": "Retenir : relier les cellules de l'ovogenèse",
+          "stepBadge": "Retenir : relier les cellules de l'ovogenèse",
+          "paragraphText": "La production femelle commence avant la naissance puis s'interrompt.\nAvant de continuer, vérifie que tu sais relier chaque cellule à sa description, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_relier",
+            "type": "match",
+            "prompt": "L'ovogenèse : relie chaque cellule à sa description.",
+            "pairs": [
+              {
+                "left": "Ovogonie",
+                "right": "Se multiplie avant la naissance"
+              },
+              {
+                "left": "Ovocyte I",
+                "right": "Grossit puis entre en long repos"
+              },
+              {
+                "left": "Ovocyte II",
+                "right": "Bloqué en métaphase II"
+              },
+              {
+                "left": "Premier globule polaire",
+                "right": "Très petite cellule de la 1re division"
+              }
+            ],
+            "explanation": "Les ovogonies se multiplient chez le fœtus, puis grossissent fortement pour devenir des ovocytes I, qui restent au repos jusqu'à la puberté. La première division, inégale, donne un gros ovocyte II et un petit premier globule polaire. La deuxième division reste bloquée en métaphase II jusqu'à la fécondation."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le tableau de comparaison retient une seule cellule sexuelle à partir d’un ovocyte I."
+        },
+        {
+          "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_relier",
+          "type": "match",
+          "prompt": "L'ovogenèse : relie chaque cellule à sa description.",
+          "pairs": [
+            {
+              "left": "Ovogonie",
+              "right": "Se multiplie avant la naissance"
+            },
+            {
+              "left": "Ovocyte I",
+              "right": "Grossit puis entre en long repos"
+            },
+            {
+              "left": "Ovocyte II",
+              "right": "Bloqué en métaphase II"
+            },
+            {
+              "left": "Premier globule polaire",
+              "right": "Très petite cellule de la 1re division"
+            }
+          ],
+          "explanation": "Les ovogonies se multiplient chez le fœtus, puis grossissent fortement pour devenir des ovocytes I, qui restent au repos jusqu'à la puberté. La première division, inégale, donne un gros ovocyte II et un petit premier globule polaire. La deuxième division reste bloquée en métaphase II jusqu'à la fécondation."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une mauvaise séparation des chromosomes peut donner des anomalies comme la trisomie 21."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de la méiose",
+          "stepTheme": "Retenir : relier les étapes de la méiose",
+          "stepBadge": "Retenir : relier les étapes de la méiose",
+          "paragraphText": "La méiose divise par deux le nombre de chromosomes et mélange les allèles.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_relier",
+            "type": "match",
+            "prompt": "La méiose et les brassages : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Première division de méiose",
+                "right": "Réductionnelle : sépare les homologues"
+              },
+              {
+                "left": "Deuxième division de méiose",
+                "right": "Équationnelle : sépare les chromatides"
+              },
+              {
+                "left": "Brassage interchromosomique",
+                "right": "Disposition aléatoire en métaphase I"
+              },
+              {
+                "left": "Crossing-over",
+                "right": "Échange entre homologues en prophase I"
+              }
+            ],
+            "explanation": "La première division sépare les chromosomes homologues : chaque cellule n'en garde que la moitié. La deuxième sépare les chromatides. La disposition aléatoire des chromosomes en métaphase I (brassage interchromosomique) et les crossing-over en prophase I (brassage intrachromosomique) donnent des gamètes tous différents."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une mauvaise séparation des chromosomes peut donner des anomalies comme la trisomie 21."
+        },
+        {
+          "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_relier",
+          "type": "match",
+          "prompt": "La méiose et les brassages : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Première division de méiose",
+              "right": "Réductionnelle : sépare les homologues"
+            },
+            {
+              "left": "Deuxième division de méiose",
+              "right": "Équationnelle : sépare les chromatides"
+            },
+            {
+              "left": "Brassage interchromosomique",
+              "right": "Disposition aléatoire en métaphase I"
+            },
+            {
+              "left": "Crossing-over",
+              "right": "Échange entre homologues en prophase I"
+            }
+          ],
+          "explanation": "La première division sépare les chromosomes homologues : chaque cellule n'en garde que la moitié. La deuxième sépare les chromatides. La disposition aléatoire des chromosomes en métaphase I (brassage interchromosomique) et les crossing-over en prophase I (brassage intrachromosomique) donnent des gamètes tous différents."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Seule la spermatogenèse a une phase de différenciation : la spermiogenèse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier spermatogenèse et ovogenèse",
+          "stepTheme": "Retenir : relier spermatogenèse et ovogenèse",
+          "stepBadge": "Retenir : relier spermatogenèse et ovogenèse",
+          "paragraphText": "Les deux gamétogenèses ont des phases communes, mais pas toutes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_relier",
+            "type": "match",
+            "prompt": "Comparaison de la spermatogenèse et de l'ovogenèse : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Phase de différenciation",
+                "right": "Seulement dans la spermatogenèse"
+              },
+              {
+                "left": "Début de l'ovogenèse",
+                "right": "Pendant la vie embryonnaire"
+              },
+              {
+                "left": "Un spermatocyte I",
+                "right": "Quatre spermatozoïdes"
+              },
+              {
+                "left": "Un ovocyte I",
+                "right": "Une seule cellule sexuelle"
+              }
+            ],
+            "explanation": "Les deux gamétogenèses ont multiplication, accroissement et maturation ; seule la spermatogenèse a une différenciation. La spermatogenèse commence à la puberté et est continue ; l'ovogenèse commence pendant la vie embryonnaire et est discontinue. Un spermatocyte I donne quatre spermatozoïdes, un ovocyte I une seule cellule sexuelle."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Seule la spermatogenèse a une phase de différenciation : la spermiogenèse."
+        },
+        {
+          "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_relier",
+          "type": "match",
+          "prompt": "Comparaison de la spermatogenèse et de l'ovogenèse : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Phase de différenciation",
+              "right": "Seulement dans la spermatogenèse"
+            },
+            {
+              "left": "Début de l'ovogenèse",
+              "right": "Pendant la vie embryonnaire"
+            },
+            {
+              "left": "Un spermatocyte I",
+              "right": "Quatre spermatozoïdes"
+            },
+            {
+              "left": "Un ovocyte I",
+              "right": "Une seule cellule sexuelle"
+            }
+          ],
+          "explanation": "Les deux gamétogenèses ont multiplication, accroissement et maturation ; seule la spermatogenèse a une différenciation. La spermatogenèse commence à la puberté et est continue ; l'ovogenèse commence pendant la vie embryonnaire et est discontinue. Un spermatocyte I donne quatre spermatozoïdes, un ovocyte I une seule cellule sexuelle."
         }
       ]
     }

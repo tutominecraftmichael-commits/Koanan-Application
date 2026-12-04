@@ -179,6 +179,38 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le texte précise que les spermatozoïdes sont déposés dans l’utérus chez la rate et la souris, et dans le vagin dans le cas de la plupart des mammifères."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la migration des gamètes",
+          "stepTheme": "Retenir : relier la migration des gamètes",
+          "stepBadge": "Retenir : relier la migration des gamètes",
+          "paragraphText": "Avant de se rencontrer, les gamètes doivent migrer dans les voies génitales.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_relier",
+            "type": "match",
+            "prompt": "Migration des gamètes chez les mammifères : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Attente de l'ovocyte II dans l'ampoule",
+                "right": "Environ 72 heures"
+              },
+              {
+                "left": "Transport de l'ovocyte II",
+                "right": "Contractions de la trompe et cils"
+              },
+              {
+                "left": "Capacitation",
+                "right": "Retrait de l'enduit protéique"
+              },
+              {
+                "left": "Spermatozoïdes éliminés en route",
+                "right": "Environ 99 %"
+              }
+            ],
+            "explanation": "L'ovocyte II est capté par le pavillon puis transporté jusqu'à l'ampoule par les contractions de la trompe et les cils ; il y attend environ 72 heures. Pendant leur migration, environ 99 % des spermatozoïdes sont éliminés. Les survivants subissent la capacitation, qui retire l'enduit protéique déposé dans l'épididyme."
+          }
         }
       ],
       "exercises": [
@@ -272,6 +304,30 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le texte précise que les spermatozoïdes sont déposés dans l’utérus chez la rate et la souris, et dans le vagin dans le cas de la plupart des mammifères."
+        },
+        {
+          "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_relier",
+          "type": "match",
+          "prompt": "Migration des gamètes chez les mammifères : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Attente de l'ovocyte II dans l'ampoule",
+              "right": "Environ 72 heures"
+            },
+            {
+              "left": "Transport de l'ovocyte II",
+              "right": "Contractions de la trompe et cils"
+            },
+            {
+              "left": "Capacitation",
+              "right": "Retrait de l'enduit protéique"
+            },
+            {
+              "left": "Spermatozoïdes éliminés en route",
+              "right": "Environ 99 %"
+            }
+          ],
+          "explanation": "L'ovocyte II est capté par le pavillon puis transporté jusqu'à l'ampoule par les contractions de la trompe et les cils ; il y attend environ 72 heures. Pendant leur migration, environ 99 % des spermatozoïdes sont éliminés. Les survivants subissent la capacitation, qui retire l'enduit protéique déposé dans l'épididyme."
         }
       ]
     },
@@ -441,6 +497,38 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les étapes listées sont : migration, rencontre, pénétration et activation, puis caryogamie, qui est donc la dernière."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rencontre des gamètes",
+          "stepTheme": "Retenir : relier la rencontre des gamètes",
+          "stepBadge": "Retenir : relier la rencontre des gamètes",
+          "paragraphText": "La pénétration du spermatozoïde déclenche plusieurs réactions de l'ovocyte.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_relier",
+            "type": "match",
+            "prompt": "Rencontre des gamètes et pénétration du spermatozoïde : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lieu de la rencontre",
+                "right": "Tiers supérieur de la trompe"
+              },
+              {
+                "left": "Réaction acrosomique",
+                "right": "Libération des enzymes de l'acrosome"
+              },
+              {
+                "left": "Membrane de fécondation",
+                "right": "Empêche la polyspermie"
+              },
+              {
+                "left": "Ovocyte II après la pénétration",
+                "right": "Achève sa méiose et devient ovule"
+              }
+            ],
+            "explanation": "Les gamètes se rencontrent dans le tiers supérieur de la trompe. La réaction acrosomique libère les enzymes de l'acrosome, qui aident le spermatozoïde à traverser la zone pellucide. Dès la pénétration, la membrane de fécondation bloque les autres spermatozoïdes, et l'ovocyte II achève sa méiose : il devient ovule."
+          }
         }
       ],
       "exercises": [
@@ -534,6 +622,30 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les étapes listées sont : migration, rencontre, pénétration et activation, puis caryogamie, qui est donc la dernière."
+        },
+        {
+          "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_relier",
+          "type": "match",
+          "prompt": "Rencontre des gamètes et pénétration du spermatozoïde : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lieu de la rencontre",
+              "right": "Tiers supérieur de la trompe"
+            },
+            {
+              "left": "Réaction acrosomique",
+              "right": "Libération des enzymes de l'acrosome"
+            },
+            {
+              "left": "Membrane de fécondation",
+              "right": "Empêche la polyspermie"
+            },
+            {
+              "left": "Ovocyte II après la pénétration",
+              "right": "Achève sa méiose et devient ovule"
+            }
+          ],
+          "explanation": "Les gamètes se rencontrent dans le tiers supérieur de la trompe. La réaction acrosomique libère les enzymes de l'acrosome, qui aident le spermatozoïde à traverser la zone pellucide. Dès la pénétration, la membrane de fécondation bloque les autres spermatozoïdes, et l'ovocyte II achève sa méiose : il devient ovule."
         }
       ]
     },
@@ -682,6 +794,38 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La caryogamie aboutit à la formation d’une cellule-œuf ou zygote ; la morula et le blastocyste sont des stades ultérieurs de son développement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la caryogamie",
+          "stepTheme": "Retenir : relier la caryogamie",
+          "stepBadge": "Retenir : relier la caryogamie",
+          "paragraphText": "Après la pénétration, les deux noyaux finissent par s'unir.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_relier",
+            "type": "match",
+            "prompt": "Caryogamie et cellule-œuf : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Pronucléus femelle",
+                "right": "Noyau reconstitué de l'ovule"
+              },
+              {
+                "left": "Pronucléus mâle",
+                "right": "Noyau gonflé du spermatozoïde"
+              },
+              {
+                "left": "Caryogamie",
+                "right": "Union des chromatines mâle et femelle"
+              },
+              {
+                "left": "Zygote",
+                "right": "Première cellule du nouvel individu"
+              }
+            ],
+            "explanation": "Le noyau de l'ovule se reconstitue en pronucléus femelle ; le noyau du spermatozoïde, qui a perdu flagelle et pièce intermédiaire, gonfle en pronucléus mâle. Leur union est la caryogamie : elle forme un noyau diploïde, celui du zygote, première cellule du nouvel individu."
+          }
         }
       ],
       "exercises": [
@@ -762,6 +906,30 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La caryogamie aboutit à la formation d’une cellule-œuf ou zygote ; la morula et le blastocyste sont des stades ultérieurs de son développement."
+        },
+        {
+          "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_relier",
+          "type": "match",
+          "prompt": "Caryogamie et cellule-œuf : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Pronucléus femelle",
+              "right": "Noyau reconstitué de l'ovule"
+            },
+            {
+              "left": "Pronucléus mâle",
+              "right": "Noyau gonflé du spermatozoïde"
+            },
+            {
+              "left": "Caryogamie",
+              "right": "Union des chromatines mâle et femelle"
+            },
+            {
+              "left": "Zygote",
+              "right": "Première cellule du nouvel individu"
+            }
+          ],
+          "explanation": "Le noyau de l'ovule se reconstitue en pronucléus femelle ; le noyau du spermatozoïde, qui a perdu flagelle et pièce intermédiaire, gonfle en pronucléus mâle. Leur union est la caryogamie : elle forme un noyau diploïde, celui du zygote, première cellule du nouvel individu."
         }
       ]
     },
@@ -931,6 +1099,38 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Dans la succession décrite, la morula se forme avant le blastocyste, l’implantation venant ensuite."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les stades de la segmentation",
+          "stepTheme": "Retenir : relier les stades de la segmentation",
+          "stepBadge": "Retenir : relier les stades de la segmentation",
+          "paragraphText": "L'œuf se divise pendant son trajet vers l'utérus.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_relier",
+            "type": "match",
+            "prompt": "Segmentation de l'œuf : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Segmentation",
+                "right": "Divisions de l'œuf pendant son trajet"
+              },
+              {
+                "left": "Morula",
+                "right": "Cellules encore dans la zone pellucide"
+              },
+              {
+                "left": "Blastocyste",
+                "right": "Embryon creusé d'une cavité"
+              },
+              {
+                "left": "Vie libre de la morula",
+                "right": "Deux ou trois jours dans l'utérus"
+              }
+            ],
+            "explanation": "La segmentation est l'ensemble des divisions de l'œuf pendant son déplacement. Les premières divisions donnent la morula, encore enveloppée par la zone pellucide, qui vit deux ou trois jours libre dans la cavité utérine. Elle se creuse ensuite d'une cavité : c'est le blastocyste, libéré de la zone pellucide."
+          }
         }
       ],
       "exercises": [
@@ -1024,6 +1224,30 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Dans la succession décrite, la morula se forme avant le blastocyste, l’implantation venant ensuite."
+        },
+        {
+          "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_relier",
+          "type": "match",
+          "prompt": "Segmentation de l'œuf : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Segmentation",
+              "right": "Divisions de l'œuf pendant son trajet"
+            },
+            {
+              "left": "Morula",
+              "right": "Cellules encore dans la zone pellucide"
+            },
+            {
+              "left": "Blastocyste",
+              "right": "Embryon creusé d'une cavité"
+            },
+            {
+              "left": "Vie libre de la morula",
+              "right": "Deux ou trois jours dans l'utérus"
+            }
+          ],
+          "explanation": "La segmentation est l'ensemble des divisions de l'œuf pendant son déplacement. Les premières divisions donnent la morula, encore enveloppée par la zone pellucide, qui vit deux ou trois jours libre dans la cavité utérine. Elle se creuse ensuite d'une cavité : c'est le blastocyste, libéré de la zone pellucide."
         }
       ]
     },
@@ -1193,6 +1417,38 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon précise que les cellules du trophoblaste attaquent la muqueuse utérine par l’intermédiaire d’une enzyme."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'implantation",
+          "stepTheme": "Retenir : relier l'implantation",
+          "stepBadge": "Retenir : relier l'implantation",
+          "paragraphText": "L'embryon s'installe dans la muqueuse utérine en plusieurs étapes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_relier",
+            "type": "match",
+            "prompt": "Implantation et nidation de l'embryon : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Accolement à la muqueuse",
+                "right": "6e ou 7e jour après la fécondation"
+              },
+              {
+                "left": "Fin de la nidation",
+                "right": "11 jours après la fécondation"
+              },
+              {
+                "left": "Progestérone",
+                "right": "Prépare la muqueuse utérine"
+              },
+              {
+                "left": "HCG",
+                "right": "Maintient le corps jaune"
+              }
+            ],
+            "explanation": "La progestérone prépare la muqueuse utérine. L'embryon s'y accole le 6e ou 7e jour, puis y pénètre : la nidation s'achève 11 jours après la fécondation. Le trophoblaste forme avec l'utérus le placenta, qui sécrète l'HCG : cette hormone maintient le corps jaune."
+          }
         }
       ],
       "exercises": [
@@ -1286,6 +1542,30 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon précise que les cellules du trophoblaste attaquent la muqueuse utérine par l’intermédiaire d’une enzyme."
+        },
+        {
+          "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_relier",
+          "type": "match",
+          "prompt": "Implantation et nidation de l'embryon : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Accolement à la muqueuse",
+              "right": "6e ou 7e jour après la fécondation"
+            },
+            {
+              "left": "Fin de la nidation",
+              "right": "11 jours après la fécondation"
+            },
+            {
+              "left": "Progestérone",
+              "right": "Prépare la muqueuse utérine"
+            },
+            {
+              "left": "HCG",
+              "right": "Maintient le corps jaune"
+            }
+          ],
+          "explanation": "La progestérone prépare la muqueuse utérine. L'embryon s'y accole le 6e ou 7e jour, puis y pénètre : la nidation s'achève 11 jours après la fécondation. Le trophoblaste forme avec l'utérus le placenta, qui sécrète l'HCG : cette hormone maintient le corps jaune."
         }
       ]
     }

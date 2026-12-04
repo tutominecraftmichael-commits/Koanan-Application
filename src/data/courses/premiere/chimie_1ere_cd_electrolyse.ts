@@ -159,6 +159,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Elle ne se produit pas toute seule : elle exige un apport d'énergie électrique par le générateur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'électrolyse",
+          "stepTheme": "Retenir : relier l'électrolyse",
+          "stepBadge": "Retenir : relier l'électrolyse",
+          "paragraphText": "Le courant impose une réaction qui ne se ferait pas seule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l11_electrolyse_p01_relier",
+            "type": "match",
+            "prompt": "Qu'est-ce qu'une électrolyse ? : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cathode",
+                "right": "Siège d'une réduction"
+              },
+              {
+                "left": "Anode",
+                "right": "Siège d'une oxydation"
+              },
+              {
+                "left": "Les cations migrent vers",
+                "right": "La cathode, électrode négative"
+              },
+              {
+                "left": "Réaction d'électrolyse",
+                "right": "Non naturelle, forcée"
+              }
+            ],
+            "explanation": "L'électrolyse est l'ensemble des réactions provoquées par le passage du courant. À la cathode, électrode négative, les cations captent des électrons : réduction. À l'anode, des espèces cèdent des électrons : oxydation. Les espèces les plus fortes réagissent en priorité. La réaction est forcée, non naturelle."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Elle ne se produit pas toute seule : elle exige un apport d'énergie électrique par le générateur."
+        },
+        {
+          "id": "premiere_c_chimie_l11_electrolyse_p01_relier",
+          "type": "match",
+          "prompt": "Qu'est-ce qu'une électrolyse ? : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cathode",
+              "right": "Siège d'une réduction"
+            },
+            {
+              "left": "Anode",
+              "right": "Siège d'une oxydation"
+            },
+            {
+              "left": "Les cations migrent vers",
+              "right": "La cathode, électrode négative"
+            },
+            {
+              "left": "Réaction d'électrolyse",
+              "right": "Non naturelle, forcée"
+            }
+          ],
+          "explanation": "L'électrolyse est l'ensemble des réactions provoquées par le passage du courant. À la cathode, électrode négative, les cations captent des électrons : réduction. À l'anode, des espèces cèdent des électrons : oxydation. Les espèces les plus fortes réagissent en priorité. La réaction est forcée, non naturelle."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les coefficients du bilan sont 2 pour $H_2$ et 1 pour $O_2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'électrolyse de l'acide sulfurique",
+          "stepTheme": "Retenir : relier l'électrolyse de l'acide sulfurique",
+          "stepBadge": "Retenir : relier l'électrolyse de l'acide sulfurique",
+          "paragraphText": "Deux gaz, deux tests.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l11_electrolyse_p02_relier",
+            "type": "match",
+            "prompt": "Électrolyse de la solution d'acide sulfurique (électrodes de platine) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Gaz de l'anode",
+                "right": "Dioxygène : rallume la bûchette"
+              },
+              {
+                "left": "Gaz de la cathode",
+                "right": "Dihydrogène : petite détonation"
+              },
+              {
+                "left": "Bilan",
+                "right": "$2H_2O \\to 2H_2 + O_2$"
+              },
+              {
+                "left": "Volume de dihydrogène",
+                "right": "Double de celui du dioxygène"
+              }
+            ],
+            "explanation": "À l'anode, l'eau est oxydée : $2H_2O \\to O_2 + 4H^+ + 4e^-$ ; le dioxygène rallume une bûchette incandescente. À la cathode : $4H^+ + 4e^- \\to 2H_2$ ; le dihydrogène détone. Bilan : $2H_2O \\to 2H_2 + O_2$, d'où deux fois plus de dihydrogène. Les électrodes de platine ne réagissent pas."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les coefficients du bilan sont 2 pour $H_2$ et 1 pour $O_2$."
+        },
+        {
+          "id": "premiere_c_chimie_l11_electrolyse_p02_relier",
+          "type": "match",
+          "prompt": "Électrolyse de la solution d'acide sulfurique (électrodes de platine) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Gaz de l'anode",
+              "right": "Dioxygène : rallume la bûchette"
+            },
+            {
+              "left": "Gaz de la cathode",
+              "right": "Dihydrogène : petite détonation"
+            },
+            {
+              "left": "Bilan",
+              "right": "$2H_2O \\to 2H_2 + O_2$"
+            },
+            {
+              "left": "Volume de dihydrogène",
+              "right": "Double de celui du dioxygène"
+            }
+          ],
+          "explanation": "À l'anode, l'eau est oxydée : $2H_2O \\to O_2 + 4H^+ + 4e^-$ ; le dioxygène rallume une bûchette incandescente. À la cathode : $4H^+ + 4e^- \\to 2H_2$ ; le dihydrogène détone. Bilan : $2H_2O \\to 2H_2 + O_2$, d'où deux fois plus de dihydrogène. Les électrodes de platine ne réagissent pas."
         }
       ]
     },
@@ -638,6 +750,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On utilise des électrodes de graphite, conductrices et inertes : l'étain déposé à la cathode vient donc uniquement des ions $Sn^{2+}$ de la solution."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'électrolyse du chlorure d'étain",
+          "stepTheme": "Retenir : relier l'électrolyse du chlorure d'étain",
+          "stepBadge": "Retenir : relier l'électrolyse du chlorure d'étain",
+          "paragraphText": "Le métal se dépose toujours à la cathode.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l11_electrolyse_p03_relier",
+            "type": "match",
+            "prompt": "Électrolyse de la solution de chlorure d'étain (électrodes en graphite) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dépôt arborescent à la cathode",
+                "right": "L'étain"
+              },
+              {
+                "left": "Gaz qui décolore l'indigo",
+                "right": "Le dichlore"
+              },
+              {
+                "left": "Bilan",
+                "right": "$Sn^{2+} + 2Cl^- \\to Sn + Cl_2$"
+              },
+              {
+                "left": "Application",
+                "right": "L'étamage des couverts"
+              }
+            ],
+            "explanation": "À la cathode, $Sn^{2+} + 2e^- \\to Sn$ : un dépôt métallique arborescent apparaît. À l'anode, $2Cl^- \\to Cl_2 + 2e^-$ : le dichlore décolore l'indigo. Bilan : $Sn^{2+} + 2Cl^- \\to Sn + Cl_2$. Les électrodes sont en graphite. Application : l'étamage."
+          }
         }
       ],
       "exercises": [
@@ -718,6 +862,30 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On utilise des électrodes de graphite, conductrices et inertes : l'étain déposé à la cathode vient donc uniquement des ions $Sn^{2+}$ de la solution."
+        },
+        {
+          "id": "premiere_c_chimie_l11_electrolyse_p03_relier",
+          "type": "match",
+          "prompt": "Électrolyse de la solution de chlorure d'étain (électrodes en graphite) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dépôt arborescent à la cathode",
+              "right": "L'étain"
+            },
+            {
+              "left": "Gaz qui décolore l'indigo",
+              "right": "Le dichlore"
+            },
+            {
+              "left": "Bilan",
+              "right": "$Sn^{2+} + 2Cl^- \\to Sn + Cl_2$"
+            },
+            {
+              "left": "Application",
+              "right": "L'étamage des couverts"
+            }
+          ],
+          "explanation": "À la cathode, $Sn^{2+} + 2e^- \\to Sn$ : un dépôt métallique arborescent apparaît. À l'anode, $2Cl^- \\to Cl_2 + 2e^-$ : le dichlore décolore l'indigo. Bilan : $Sn^{2+} + 2Cl^- \\to Sn + Cl_2$. Les électrodes sont en graphite. Application : l'étamage."
         }
       ]
     },
@@ -878,6 +1046,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Dans les deux cas, $2Cl^- \\rightarrow Cl_2 + 2e^-$ à l'anode."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'électrolyse du chlorure de sodium",
+          "stepTheme": "Retenir : relier l'électrolyse du chlorure de sodium",
+          "stepBadge": "Retenir : relier l'électrolyse du chlorure de sodium",
+          "paragraphText": "Ce n'est pas le sodium qui est réduit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l11_electrolyse_p04_relier",
+            "type": "match",
+            "prompt": "Électrolyse de la solution de chlorure de sodium (tube en U) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Espèce réduite à la cathode",
+                "right": "L'eau"
+              },
+              {
+                "left": "Phénolphtaléine rose à la cathode",
+                "right": "Milieu devenu basique"
+              },
+              {
+                "left": "Gaz de l'anode",
+                "right": "Le dichlore"
+              },
+              {
+                "left": "Dépôt de sodium",
+                "right": "Aucun"
+              }
+            ],
+            "explanation": "À la cathode, c'est l'eau, oxydant plus fort que l'ion sodium, qui est réduite : $2H_2O + 2e^- \\to H_2 + 2OH^-$ ; la phénolphtaléine rosit. À l'anode, les chlorures donnent du dichlore, comme avec le chlorure d'étain. Bilan : $2H_2O + 2Cl^- \\to H_2 + Cl_2 + 2OH^-$, sans dépôt de sodium."
+          }
         }
       ],
       "exercises": [
@@ -958,6 +1158,30 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Dans les deux cas, $2Cl^- \\rightarrow Cl_2 + 2e^-$ à l'anode."
+        },
+        {
+          "id": "premiere_c_chimie_l11_electrolyse_p04_relier",
+          "type": "match",
+          "prompt": "Électrolyse de la solution de chlorure de sodium (tube en U) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Espèce réduite à la cathode",
+              "right": "L'eau"
+            },
+            {
+              "left": "Phénolphtaléine rose à la cathode",
+              "right": "Milieu devenu basique"
+            },
+            {
+              "left": "Gaz de l'anode",
+              "right": "Le dichlore"
+            },
+            {
+              "left": "Dépôt de sodium",
+              "right": "Aucun"
+            }
+          ],
+          "explanation": "À la cathode, c'est l'eau, oxydant plus fort que l'ion sodium, qui est réduite : $2H_2O + 2e^- \\to H_2 + 2OH^-$ ; la phénolphtaléine rosit. À l'anode, les chlorures donnent du dichlore, comme avec le chlorure d'étain. Bilan : $2H_2O + 2Cl^- \\to H_2 + Cl_2 + 2OH^-$, sans dépôt de sodium."
         }
       ]
     },
@@ -1105,6 +1329,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On recense les espèces présentes, puis on cherche le réducteur le plus fort (oxydé à l'anode) et l'oxydant le plus fort (réduit à la cathode)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier électrolyse et pile",
+          "stepTheme": "Retenir : relier électrolyse et pile",
+          "stepBadge": "Retenir : relier électrolyse et pile",
+          "paragraphText": "La pile fournit de l'énergie, l'électrolyse en consomme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l11_electrolyse_p05_relier",
+            "type": "match",
+            "prompt": "Électrolyse et réaction d'oxydoréduction spontanée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Oxydoréduction spontanée",
+                "right": "Peut fournir de l'énergie électrique"
+              },
+              {
+                "left": "Électrolyse",
+                "right": "Consomme de l'énergie électrique"
+              },
+              {
+                "left": "Sens de l'électrolyse",
+                "right": "Inverse de la réaction naturelle"
+              },
+              {
+                "left": "Réducteur le plus fort de l'électrolyte",
+                "right": "Oxydé à l'anode"
+              }
+            ],
+            "explanation": "Une oxydoréduction spontanée peut fournir de l'énergie électrique, comme dans une pile. L'électrolyse, forcée, en consomme : elle inverse le sens de la réaction naturelle (l'étain et le dichlore réagiraient spontanément). Pour prévoir : le réducteur le plus fort est oxydé à l'anode, l'oxydant le plus fort réduit à la cathode."
+          }
         }
       ],
       "exercises": [
@@ -1185,6 +1441,30 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On recense les espèces présentes, puis on cherche le réducteur le plus fort (oxydé à l'anode) et l'oxydant le plus fort (réduit à la cathode)."
+        },
+        {
+          "id": "premiere_c_chimie_l11_electrolyse_p05_relier",
+          "type": "match",
+          "prompt": "Électrolyse et réaction d'oxydoréduction spontanée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Oxydoréduction spontanée",
+              "right": "Peut fournir de l'énergie électrique"
+            },
+            {
+              "left": "Électrolyse",
+              "right": "Consomme de l'énergie électrique"
+            },
+            {
+              "left": "Sens de l'électrolyse",
+              "right": "Inverse de la réaction naturelle"
+            },
+            {
+              "left": "Réducteur le plus fort de l'électrolyte",
+              "right": "Oxydé à l'anode"
+            }
+          ],
+          "explanation": "Une oxydoréduction spontanée peut fournir de l'énergie électrique, comme dans une pile. L'électrolyse, forcée, en consomme : elle inverse le sens de la réaction naturelle (l'étain et le dichlore réagiraient spontanément). Pour prévoir : le réducteur le plus fort est oxydé à l'anode, l'oxydant le plus fort réduit à la cathode."
         }
       ]
     },
@@ -1342,6 +1622,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Une tension comprise entre les deux seuils ne dépose que le cuivre ; le nickel exige une tension plus élevée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les applications",
+          "stepTheme": "Retenir : relier les applications",
+          "stepBadge": "Retenir : relier les applications",
+          "paragraphText": "La pièce à recouvrir est toujours la cathode.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l11_electrolyse_p06_relier",
+            "type": "match",
+            "prompt": "Applications de l'électrolyse : dépôts métalliques et quantité d'électricité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Galvanoplastie",
+                "right": "Protéger un métal par un dépôt métallique"
+              },
+              {
+                "left": "Bague à argenter",
+                "right": "Placée à la cathode"
+              },
+              {
+                "left": "Quantité d'électricité",
+                "right": "$Q = I \\times t$"
+              },
+              {
+                "left": "Purifier un métal précieux",
+                "right": "Électrolyse à anode soluble"
+              }
+            ],
+            "explanation": "La galvanoplastie recouvre un métal d'une couche protectrice par électrolyse. La pièce à recouvrir est la cathode, où les ions métalliques sont réduits : la bague va à la cathode, dans une solution d'ions $Ag^+$. $Q = I \\times t = n(e^-) \\times F$. On purifie les métaux précieux par électrolyse à anode soluble."
+          }
         }
       ],
       "exercises": [
@@ -1422,6 +1734,30 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Une tension comprise entre les deux seuils ne dépose que le cuivre ; le nickel exige une tension plus élevée."
+        },
+        {
+          "id": "premiere_c_chimie_l11_electrolyse_p06_relier",
+          "type": "match",
+          "prompt": "Applications de l'électrolyse : dépôts métalliques et quantité d'électricité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Galvanoplastie",
+              "right": "Protéger un métal par un dépôt métallique"
+            },
+            {
+              "left": "Bague à argenter",
+              "right": "Placée à la cathode"
+            },
+            {
+              "left": "Quantité d'électricité",
+              "right": "$Q = I \\times t$"
+            },
+            {
+              "left": "Purifier un métal précieux",
+              "right": "Électrolyse à anode soluble"
+            }
+          ],
+          "explanation": "La galvanoplastie recouvre un métal d'une couche protectrice par électrolyse. La pièce à recouvrir est la cathode, où les ions métalliques sont réduits : la bague va à la cathode, dans une solution d'ions $Ag^+$. $Q = I \\times t = n(e^-) \\times F$. On purifie les métaux précieux par électrolyse à anode soluble."
         }
       ]
     }

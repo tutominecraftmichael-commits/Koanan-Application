@@ -163,6 +163,38 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "« Je laisse » est répété et suivi d'une liste (une mère, une femme, un enfant) : c'est une répétition avec énumération."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité tragique",
+          "stepTheme": "Retenir : relier la tonalité tragique",
+          "stepBadge": "Retenir : relier la tonalité tragique",
+          "paragraphText": "Le tragique montre une fatalité qui écrase l'homme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_relier",
+            "type": "match",
+            "prompt": "La tonalité tragique dans « Le Dernier Jour d'un condamné » de Hugo : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Effet visé par le tragique",
+                "right": "Terreur et pitié"
+              },
+              {
+                "left": "La fatalité tragique",
+                "right": "Mène à l'échec, au malheur ou à la mort"
+              },
+              {
+                "left": "Champs lexicaux du tragique",
+                "right": "La mort et la souffrance"
+              },
+              {
+                "left": "« Je laisse… » repris plusieurs fois",
+                "right": "Répétition avec énumération"
+              }
+            ],
+            "explanation": "Le tragique veut inspirer la terreur et la pitié : une fatalité, faite de forces implacables, pousse le personnage vers l'échec ou la mort. On relève les champs lexicaux de la mort et de la souffrance, un langage soutenu et des procédés comme la répétition de « Je laisse »."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "« Je laisse » est répété et suivi d'une liste (une mère, une femme, un enfant) : c'est une répétition avec énumération."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_relier",
+          "type": "match",
+          "prompt": "La tonalité tragique dans « Le Dernier Jour d'un condamné » de Hugo : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Effet visé par le tragique",
+              "right": "Terreur et pitié"
+            },
+            {
+              "left": "La fatalité tragique",
+              "right": "Mène à l'échec, au malheur ou à la mort"
+            },
+            {
+              "left": "Champs lexicaux du tragique",
+              "right": "La mort et la souffrance"
+            },
+            {
+              "left": "« Je laisse… » repris plusieurs fois",
+              "right": "Répétition avec énumération"
+            }
+          ],
+          "explanation": "Le tragique veut inspirer la terreur et la pitié : une fatalité, faite de forces implacables, pousse le personnage vers l'échec ou la mort. On relève les champs lexicaux de la mort et de la souffrance, un langage soutenu et des procédés comme la répétition de « Je laisse »."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'outil « comme » rapproche le sommeil de la mort : c'est une comparaison, au service de l'émotion lyrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité lyrique",
+          "stepTheme": "Retenir : relier la tonalité lyrique",
+          "stepBadge": "Retenir : relier la tonalité lyrique",
+          "paragraphText": "Le lyrisme traduit les émotions de celui qui parle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_relier",
+            "type": "match",
+            "prompt": "La tonalité lyrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tonalité lyrique",
+                "right": "Sentiments et émotions du locuteur"
+              },
+              {
+                "left": "Ponctuation du lyrisme",
+                "right": "Forte : « ! », « ? », virgules"
+              },
+              {
+                "left": "Thèmes du lyrisme",
+                "right": "Amour, nature, solitude, fuite du temps"
+              },
+              {
+                "left": "« Elle dort, elle est comme morte »",
+                "right": "Une comparaison"
+              }
+            ],
+            "explanation": "Le lyrisme fait entendre le « je » du locuteur, ses sentiments et ses émotions, avec une ponctuation forte et des figures de style comme la comparaison. Ses thèmes : l'amour, la vie, la nature, la solitude, la fuite du temps, la mort. Un texte tragique peut contenir des passages lyriques."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'outil « comme » rapproche le sommeil de la mort : c'est une comparaison, au service de l'émotion lyrique."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_relier",
+          "type": "match",
+          "prompt": "La tonalité lyrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tonalité lyrique",
+              "right": "Sentiments et émotions du locuteur"
+            },
+            {
+              "left": "Ponctuation du lyrisme",
+              "right": "Forte : « ! », « ? », virgules"
+            },
+            {
+              "left": "Thèmes du lyrisme",
+              "right": "Amour, nature, solitude, fuite du temps"
+            },
+            {
+              "left": "« Elle dort, elle est comme morte »",
+              "right": "Une comparaison"
+            }
+          ],
+          "explanation": "Le lyrisme fait entendre le « je » du locuteur, ses sentiments et ses émotions, avec une ponctuation forte et des figures de style comme la comparaison. Ses thèmes : l'amour, la vie, la nature, la solitude, la fuite du temps, la mort. Un texte tragique peut contenir des passages lyriques."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les exagérations figurent parmi les caractéristiques du comique : Harpagon traite un vol comme un meurtre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la tonalité comique",
+          "stepTheme": "Retenir : relier la tonalité comique",
+          "stepBadge": "Retenir : relier la tonalité comique",
+          "paragraphText": "Le comique fait rire de mille façons.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_relier",
+            "type": "match",
+            "prompt": "La tonalité comique dans « L'Avare » de Molière : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tonalité comique",
+                "right": "Amusement et rire"
+              },
+              {
+                "left": "Harpagon se saisit de son propre bras",
+                "right": "Comique de situation"
+              },
+              {
+                "left": "Caricature",
+                "right": "Peinture grossière des personnes"
+              },
+              {
+                "left": "Thèmes du comique",
+                "right": "Tous les thèmes possibles"
+              }
+            ],
+            "explanation": "Le comique provoque l'amusement et le rire, surtout dans les comédies. Il joue sur la fantaisie verbale, la caricature, la surprise, l'absurde. Harpagon, volé, se prend lui-même pour le voleur : comique de situation. Le comique peut traiter tous les thèmes."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les exagérations figurent parmi les caractéristiques du comique : Harpagon traite un vol comme un meurtre."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_relier",
+          "type": "match",
+          "prompt": "La tonalité comique dans « L'Avare » de Molière : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tonalité comique",
+              "right": "Amusement et rire"
+            },
+            {
+              "left": "Harpagon se saisit de son propre bras",
+              "right": "Comique de situation"
+            },
+            {
+              "left": "Caricature",
+              "right": "Peinture grossière des personnes"
+            },
+            {
+              "left": "Thèmes du comique",
+              "right": "Tous les thèmes possibles"
+            }
+          ],
+          "explanation": "Le comique provoque l'amusement et le rire, surtout dans les comédies. Il joue sur la fantaisie verbale, la caricature, la surprise, l'absurde. Harpagon, volé, se prend lui-même pour le voleur : comique de situation. Le comique peut traiter tous les thèmes."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La condamnation et ses effets sur des innocentes relèvent des forces implacables, signes de la tonalité tragique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les trois tonalités",
+          "stepTheme": "Retenir : relier les trois tonalités",
+          "stepBadge": "Retenir : relier les trois tonalités",
+          "paragraphText": "Pour identifier une tonalité, on part de l'effet visé.\nAvant de continuer, vérifie que tu sais relier chaque effet à sa tonalité, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_relier",
+            "type": "match",
+            "prompt": "Comparer et identifier les tonalités tragique, lyrique et comique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Terreur, effroi et pitié",
+                "right": "Tonalité tragique"
+              },
+              {
+                "left": "Expression des émotions du « je »",
+                "right": "Tonalité lyrique"
+              },
+              {
+                "left": "Amusement et rire",
+                "right": "Tonalité comique"
+              },
+              {
+                "left": "La mort",
+                "right": "Thème à la fois tragique et lyrique"
+              }
+            ],
+            "explanation": "On part de l'effet visé : terreur et pitié pour le tragique, émotion du « je » pour le lyrique, rire pour le comique. On croise ensuite avec les indices et les thèmes : la mort appartient au tragique comme au lyrique. Un indice isolé ne décide pas ; c'est la dominante qui compte."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La condamnation et ses effets sur des innocentes relèvent des forces implacables, signes de la tonalité tragique."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_relier",
+          "type": "match",
+          "prompt": "Comparer et identifier les tonalités tragique, lyrique et comique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Terreur, effroi et pitié",
+              "right": "Tonalité tragique"
+            },
+            {
+              "left": "Expression des émotions du « je »",
+              "right": "Tonalité lyrique"
+            },
+            {
+              "left": "Amusement et rire",
+              "right": "Tonalité comique"
+            },
+            {
+              "left": "La mort",
+              "right": "Thème à la fois tragique et lyrique"
+            }
+          ],
+          "explanation": "On part de l'effet visé : terreur et pitié pour le tragique, émotion du « je » pour le lyrique, rire pour le comique. On croise ensuite avec les indices et les thèmes : la mort appartient au tragique comme au lyrique. Un indice isolé ne décide pas ; c'est la dominante qui compte."
         }
       ]
     }

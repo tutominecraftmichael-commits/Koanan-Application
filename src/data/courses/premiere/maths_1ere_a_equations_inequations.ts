@@ -166,6 +166,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le terme constant, coefficient du terme de degré $0$, est $10$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les coefficients d'un polynôme",
+          "stepTheme": "Retenir : relier les coefficients d'un polynôme",
+          "stepBadge": "Retenir : relier les coefficients d'un polynôme",
+          "paragraphText": "Avant tout calcul, on lit les coefficients $a$, $b$ et $c$ d'un polynôme $ax^2 + bx + c$.\nAvant de continuer, vérifie que tu sais relier chaque polynôme à ses coefficients, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_relier",
+            "type": "match",
+            "prompt": "Polynômes du second degré écrits $ax^2 + bx + c$ : relie chaque polynôme à ses coefficients.",
+            "pairs": [
+              {
+                "left": "$x^2 + 4x + 3$",
+                "right": "$a = 1$, $b = 4$, $c = 3$"
+              },
+              {
+                "left": "$3x^2 - 1$",
+                "right": "$a = 3$, $b = 0$, $c = -1$"
+              },
+              {
+                "left": "$4x^2$",
+                "right": "$a = 4$, $b = 0$, $c = 0$"
+              },
+              {
+                "left": "$-4x^2 + x + 10$",
+                "right": "$a = -4$, $b = 1$, $c = 10$"
+              }
+            ],
+            "explanation": "On complète mentalement la forme $ax^2 + bx + c$ : un terme absent a un coefficient nul ($3x^2 - 1$ n'a pas de terme en $x$, donc $b = 0$), et $x$ seul a pour coefficient $1$. Seul $a$ ne peut pas être nul, sinon le polynôme serait du premier degré."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +278,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le terme constant, coefficient du terme de degré $0$, est $10$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_relier",
+          "type": "match",
+          "prompt": "Polynômes du second degré écrits $ax^2 + bx + c$ : relie chaque polynôme à ses coefficients.",
+          "pairs": [
+            {
+              "left": "$x^2 + 4x + 3$",
+              "right": "$a = 1$, $b = 4$, $c = 3$"
+            },
+            {
+              "left": "$3x^2 - 1$",
+              "right": "$a = 3$, $b = 0$, $c = -1$"
+            },
+            {
+              "left": "$4x^2$",
+              "right": "$a = 4$, $b = 0$, $c = 0$"
+            },
+            {
+              "left": "$-4x^2 + x + 10$",
+              "right": "$a = -4$, $b = 1$, $c = 10$"
+            }
+          ],
+          "explanation": "On complète mentalement la forme $ax^2 + bx + c$ : un terme absent a un coefficient nul ($3x^2 - 1$ n'a pas de terme en $x$, donc $b = 0$), et $x$ seul a pour coefficient $1$. Seul $a$ ne peut pas être nul, sinon le polynôme serait du premier degré."
         }
       ]
     },
@@ -399,6 +455,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour $x^2 - 4x + 4$, $\\Delta = 16 - 16 = 0$ ; les autres valent $4$, $-3$ et $1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les discriminants",
+          "stepTheme": "Retenir : relier les discriminants",
+          "stepBadge": "Retenir : relier les discriminants",
+          "paragraphText": "Le discriminant se calcule avec $\\Delta = b^2 - 4ac$.\nAvant de continuer, vérifie que tu sais relier chaque polynôme à son discriminant, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_relier",
+            "type": "match",
+            "prompt": "Le discriminant $\\Delta = b^2 - 4ac$ : relie chaque polynôme à son discriminant.",
+            "pairs": [
+              {
+                "left": "$x^2 + 4x + 3$",
+                "right": "$\\Delta = 4$"
+              },
+              {
+                "left": "$2x^2 - 3x + 1$",
+                "right": "$\\Delta = 1$"
+              },
+              {
+                "left": "$x^2 - 4x + 4$",
+                "right": "$\\Delta = 0$"
+              },
+              {
+                "left": "$x^2 + x + 1$",
+                "right": "$\\Delta = -3$"
+              }
+            ],
+            "explanation": "$4^2 - 4 \\times 1 \\times 3 = 16 - 12 = 4$ ; $(-3)^2 - 4 \\times 2 \\times 1 = 9 - 8 = 1$ ; $(-4)^2 - 4 \\times 1 \\times 4 = 16 - 16 = 0$ ; $1^2 - 4 \\times 1 \\times 1 = -3$. Le carré de $b$ est toujours positif ou nul, même si $b$ est négatif."
+          }
         }
       ],
       "exercises": [
@@ -479,6 +567,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour $x^2 - 4x + 4$, $\\Delta = 16 - 16 = 0$ ; les autres valent $4$, $-3$ et $1$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_relier",
+          "type": "match",
+          "prompt": "Le discriminant $\\Delta = b^2 - 4ac$ : relie chaque polynôme à son discriminant.",
+          "pairs": [
+            {
+              "left": "$x^2 + 4x + 3$",
+              "right": "$\\Delta = 4$"
+            },
+            {
+              "left": "$2x^2 - 3x + 1$",
+              "right": "$\\Delta = 1$"
+            },
+            {
+              "left": "$x^2 - 4x + 4$",
+              "right": "$\\Delta = 0$"
+            },
+            {
+              "left": "$x^2 + x + 1$",
+              "right": "$\\Delta = -3$"
+            }
+          ],
+          "explanation": "$4^2 - 4 \\times 1 \\times 3 = 16 - 12 = 4$ ; $(-3)^2 - 4 \\times 2 \\times 1 = 9 - 8 = 1$ ; $(-4)^2 - 4 \\times 1 \\times 4 = 16 - 16 = 0$ ; $1^2 - 4 \\times 1 \\times 1 = -3$. Le carré de $b$ est toujours positif ou nul, même si $b$ est négatif."
         }
       ]
     },
@@ -637,6 +749,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le discriminant vaut $169 + 192 = 361$ et $\\sqrt{361} = 19$ : les solutions sont $\\frac{-13 - 19}{2} = -16$ et $\\frac{-13 + 19}{2} = 3$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier discriminant et solutions",
+          "stepTheme": "Retenir : relier discriminant et solutions",
+          "stepBadge": "Retenir : relier discriminant et solutions",
+          "paragraphText": "Le signe du discriminant décide du nombre de solutions.\nAvant de continuer, vérifie que tu sais relier chaque cas à ses solutions, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_relier",
+            "type": "match",
+            "prompt": "Résolution de $ax^2 + bx + c = 0$ selon le discriminant $\\Delta$ : relie chaque cas à ses solutions.",
+            "pairs": [
+              {
+                "left": "$\\Delta < 0$",
+                "right": "Aucune solution dans $\\mathbb{R}$"
+              },
+              {
+                "left": "$\\Delta = 0$",
+                "right": "Solution unique $x_0 = \\frac{-b}{2a}$"
+              },
+              {
+                "left": "$\\Delta > 0$",
+                "right": "Deux solutions distinctes"
+              },
+              {
+                "left": "$x^2 + 13x - 48 = 0$",
+                "right": "Solutions $-16$ et $3$"
+              }
+            ],
+            "explanation": "Si $\\Delta < 0$, pas de solution ; si $\\Delta = 0$, une seule, $\\frac{-b}{2a}$ ; si $\\Delta > 0$, deux : $\\frac{-b - \\sqrt{\\Delta}}{2a}$ et $\\frac{-b + \\sqrt{\\Delta}}{2a}$. Pour $x^2 + 13x - 48 = 0$ : $\\Delta = 169 + 192 = 361 = 19^2$, d'où $x = \\frac{-13 - 19}{2} = -16$ et $x = \\frac{-13 + 19}{2} = 3$."
+          }
         }
       ],
       "exercises": [
@@ -717,6 +861,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le discriminant vaut $169 + 192 = 361$ et $\\sqrt{361} = 19$ : les solutions sont $\\frac{-13 - 19}{2} = -16$ et $\\frac{-13 + 19}{2} = 3$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_relier",
+          "type": "match",
+          "prompt": "Résolution de $ax^2 + bx + c = 0$ selon le discriminant $\\Delta$ : relie chaque cas à ses solutions.",
+          "pairs": [
+            {
+              "left": "$\\Delta < 0$",
+              "right": "Aucune solution dans $\\mathbb{R}$"
+            },
+            {
+              "left": "$\\Delta = 0$",
+              "right": "Solution unique $x_0 = \\frac{-b}{2a}$"
+            },
+            {
+              "left": "$\\Delta > 0$",
+              "right": "Deux solutions distinctes"
+            },
+            {
+              "left": "$x^2 + 13x - 48 = 0$",
+              "right": "Solutions $-16$ et $3$"
+            }
+          ],
+          "explanation": "Si $\\Delta < 0$, pas de solution ; si $\\Delta = 0$, une seule, $\\frac{-b}{2a}$ ; si $\\Delta > 0$, deux : $\\frac{-b - \\sqrt{\\Delta}}{2a}$ et $\\frac{-b + \\sqrt{\\Delta}}{2a}$. Pour $x^2 + 13x - 48 = 0$ : $\\Delta = 169 + 192 = 361 = 19^2$, d'où $x = \\frac{-13 - 19}{2} = -16$ et $x = \\frac{-13 + 19}{2} = 3$."
         }
       ]
     },
@@ -875,6 +1043,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le produit s'annule quand $x - \\frac{5}{2} = 0$ et quand $x + 2 = 0$ : les zéros sont $\\frac{5}{2}$ et $-2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formes factorisées",
+          "stepTheme": "Retenir : relier les formes factorisées",
+          "stepBadge": "Retenir : relier les formes factorisées",
+          "paragraphText": "Le discriminant décide aussi de la forme factorisée.\nAvant de continuer, vérifie que tu sais relier chaque cas à sa forme factorisée, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_relier",
+            "type": "match",
+            "prompt": "Factorisation de $P(x) = ax^2 + bx + c$ selon $\\Delta$ : relie chaque cas à sa forme factorisée.",
+            "pairs": [
+              {
+                "left": "$\\Delta < 0$",
+                "right": "Pas de forme factorisée"
+              },
+              {
+                "left": "$\\Delta = 0$",
+                "right": "$P(x) = a(x - x_0)^2$"
+              },
+              {
+                "left": "$\\Delta > 0$",
+                "right": "$P(x) = a(x - x_1)(x - x_2)$"
+              },
+              {
+                "left": "$V(x) = x^2 - 25$",
+                "right": "$V(x) = (x + 5)(x - 5)$"
+              }
+            ],
+            "explanation": "Sans racine ($\\Delta < 0$), le polynôme ne se factorise pas. Avec une racine double, $P(x) = a(x - x_0)^2$ ; avec deux racines, $P(x) = a(x - x_1)(x - x_2)$, sans oublier le coefficient $a$ devant. Pour $x^2 - 25$ : $\\Delta = 100$, zéros $-5$ et $5$, donc $(x + 5)(x - 5)$."
+          }
         }
       ],
       "exercises": [
@@ -955,6 +1155,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le produit s'annule quand $x - \\frac{5}{2} = 0$ et quand $x + 2 = 0$ : les zéros sont $\\frac{5}{2}$ et $-2$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_relier",
+          "type": "match",
+          "prompt": "Factorisation de $P(x) = ax^2 + bx + c$ selon $\\Delta$ : relie chaque cas à sa forme factorisée.",
+          "pairs": [
+            {
+              "left": "$\\Delta < 0$",
+              "right": "Pas de forme factorisée"
+            },
+            {
+              "left": "$\\Delta = 0$",
+              "right": "$P(x) = a(x - x_0)^2$"
+            },
+            {
+              "left": "$\\Delta > 0$",
+              "right": "$P(x) = a(x - x_1)(x - x_2)$"
+            },
+            {
+              "left": "$V(x) = x^2 - 25$",
+              "right": "$V(x) = (x + 5)(x - 5)$"
+            }
+          ],
+          "explanation": "Sans racine ($\\Delta < 0$), le polynôme ne se factorise pas. Avec une racine double, $P(x) = a(x - x_0)^2$ ; avec deux racines, $P(x) = a(x - x_1)(x - x_2)$, sans oublier le coefficient $a$ devant. Pour $x^2 - 25$ : $\\Delta = 100$, zéros $-5$ et $5$, donc $(x + 5)(x - 5)$."
         }
       ]
     },
@@ -1102,6 +1326,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La méthode de la leçon commence par le calcul du discriminant $\\Delta = b^2 - 4ac$, qui indique le cas de signe."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le signe d'un polynôme",
+          "stepTheme": "Retenir : relier le signe d'un polynôme",
+          "stepBadge": "Retenir : relier le signe d'un polynôme",
+          "paragraphText": "Le signe d'un polynôme du second degré dépend de $a$ et de ses zéros.\nAvant de continuer, vérifie que tu sais relier chaque cas à son signe, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_relier",
+            "type": "match",
+            "prompt": "Signe de $P(x) = ax^2 + bx + c$ selon $\\Delta$ : relie chaque cas à son signe.",
+            "pairs": [
+              {
+                "left": "$\\Delta < 0$",
+                "right": "Signe de $a$ sur tout $\\mathbb{R}$"
+              },
+              {
+                "left": "$\\Delta = 0$",
+                "right": "Signe de $a$, et nul en $x_0$"
+              },
+              {
+                "left": "$\\Delta > 0$, entre les zéros",
+                "right": "Signe contraire de $a$"
+              },
+              {
+                "left": "$Q(x) = -x^2 + x + 2$ sur $]2 ; +\\infty[$",
+                "right": "$Q(x) < 0$"
+              }
+            ],
+            "explanation": "Du signe de $a$ à l'extérieur des zéros, du signe contraire à l'intérieur. Sans zéro, le polynôme garde le signe de $a$ partout ; avec un zéro double, il garde ce signe et s'annule en $x_0$. $Q$ a pour zéros $-1$ et $2$ et $a = -1$ : à l'extérieur, sur $]2 ; +\\infty[$, $Q(x)$ est négatif."
+          }
         }
       ],
       "exercises": [
@@ -1182,6 +1438,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La méthode de la leçon commence par le calcul du discriminant $\\Delta = b^2 - 4ac$, qui indique le cas de signe."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_relier",
+          "type": "match",
+          "prompt": "Signe de $P(x) = ax^2 + bx + c$ selon $\\Delta$ : relie chaque cas à son signe.",
+          "pairs": [
+            {
+              "left": "$\\Delta < 0$",
+              "right": "Signe de $a$ sur tout $\\mathbb{R}$"
+            },
+            {
+              "left": "$\\Delta = 0$",
+              "right": "Signe de $a$, et nul en $x_0$"
+            },
+            {
+              "left": "$\\Delta > 0$, entre les zéros",
+              "right": "Signe contraire de $a$"
+            },
+            {
+              "left": "$Q(x) = -x^2 + x + 2$ sur $]2 ; +\\infty[$",
+              "right": "$Q(x) < 0$"
+            }
+          ],
+          "explanation": "Du signe de $a$ à l'extérieur des zéros, du signe contraire à l'intérieur. Sans zéro, le polynôme garde le signe de $a$ partout ; avec un zéro double, il garde ce signe et s'annule en $x_0$. $Q$ a pour zéros $-1$ et $2$ et $a = -1$ : à l'extérieur, sur $]2 ; +\\infty[$, $Q(x)$ est négatif."
         }
       ]
     },
@@ -1329,6 +1609,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le polynôme est positif à l'intérieur de ses zéros $-1$ et $4$, car son signe y est contraire à celui de $a = -1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les inéquations du second degré",
+          "stepTheme": "Retenir : relier les inéquations du second degré",
+          "stepBadge": "Retenir : relier les inéquations du second degré",
+          "paragraphText": "Une inéquation du second degré se résout par le signe du polynôme.\nAvant de continuer, vérifie que tu sais relier chaque inéquation à ses solutions, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_relier",
+            "type": "match",
+            "prompt": "Inéquations du second degré : relie chaque inéquation à son ensemble de solutions.",
+            "pairs": [
+              {
+                "left": "$-x^2 + 10x - 25 \\geq 0$",
+                "right": "$S = \\{5\\}$"
+              },
+              {
+                "left": "$-x^2 + x + 2 < 0$",
+                "right": "$S = ]-\\infty ; -1[ \\cup ]2 ; +\\infty[$"
+              },
+              {
+                "left": "$-x^2 + 3x + 4 \\geq 0$",
+                "right": "$S = [-1 ; 4]$"
+              },
+              {
+                "left": "Inégalité stricte",
+                "right": "Les zéros ne sont pas solutions"
+              }
+            ],
+            "explanation": "$-x^2 + 10x - 25 = -(x - 5)^2$ est négatif sauf en $5$ où il s'annule : $S = \\{5\\}$. $-x^2 + x + 2$ a pour zéros $-1$ et $2$ et est négatif à l'extérieur. $-x^2 + 3x + 4$ ($\\Delta = 25$, zéros $-1$ et $4$) est positif entre ses zéros, bornes comprises car l'inégalité est large."
+          }
         }
       ],
       "exercises": [
@@ -1409,6 +1721,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le polynôme est positif à l'intérieur de ses zéros $-1$ et $4$, car son signe y est contraire à celui de $a = -1$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_relier",
+          "type": "match",
+          "prompt": "Inéquations du second degré : relie chaque inéquation à son ensemble de solutions.",
+          "pairs": [
+            {
+              "left": "$-x^2 + 10x - 25 \\geq 0$",
+              "right": "$S = \\{5\\}$"
+            },
+            {
+              "left": "$-x^2 + x + 2 < 0$",
+              "right": "$S = ]-\\infty ; -1[ \\cup ]2 ; +\\infty[$"
+            },
+            {
+              "left": "$-x^2 + 3x + 4 \\geq 0$",
+              "right": "$S = [-1 ; 4]$"
+            },
+            {
+              "left": "Inégalité stricte",
+              "right": "Les zéros ne sont pas solutions"
+            }
+          ],
+          "explanation": "$-x^2 + 10x - 25 = -(x - 5)^2$ est négatif sauf en $5$ où il s'annule : $S = \\{5\\}$. $-x^2 + x + 2$ a pour zéros $-1$ et $2$ et est négatif à l'extérieur. $-x^2 + 3x + 4$ ($\\Delta = 25$, zéros $-1$ et $4$) est positif entre ses zéros, bornes comprises car l'inégalité est large."
         }
       ]
     },
@@ -1562,6 +1898,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On se ramène à $\\frac{-5x + 9}{2x - 3} = 0$ : le numérateur donne $x = \\frac{9}{5}$, différent de la valeur interdite $\\frac{3}{2}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations quotient",
+          "stepTheme": "Retenir : relier les équations quotient",
+          "stepBadge": "Retenir : relier les équations quotient",
+          "paragraphText": "Contrainte d'abord, numérateur ensuite, vérification toujours.\nAvant de continuer, vérifie que tu sais relier chaque équation à ses solutions, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_relier",
+            "type": "match",
+            "prompt": "Équations du type quotient égal à zéro : relie chaque équation ou étape à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\frac{x - 1}{2x - 1} = 0$",
+                "right": "$S = \\{1\\}$"
+              },
+              {
+                "left": "$\\frac{3x - 9}{3 - x} = 0$",
+                "right": "$S = \\emptyset$"
+              },
+              {
+                "left": "$\\frac{-x + 3}{2x - 3} = 2$",
+                "right": "$S = \\{\\frac{9}{5}\\}$"
+              },
+              {
+                "left": "Valeur interdite",
+                "right": "Jamais solution"
+              }
+            ],
+            "explanation": "$\\frac{x - 1}{2x - 1} = 0$ : contrainte $x \\neq \\frac{1}{2}$, numérateur nul en $1$, qui convient. $\\frac{3x - 9}{3 - x} = 0$ : le numérateur s'annule en $3$, valeur interdite, donc pas de solution. $\\frac{-x + 3}{2x - 3} = 2$ se ramène à $\\frac{-5x + 9}{2x - 3} = 0$ : $x = \\frac{9}{5} \\neq \\frac{3}{2}$."
+          }
         }
       ],
       "exercises": [
@@ -1642,6 +2010,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On se ramène à $\\frac{-5x + 9}{2x - 3} = 0$ : le numérateur donne $x = \\frac{9}{5}$, différent de la valeur interdite $\\frac{3}{2}$."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_relier",
+          "type": "match",
+          "prompt": "Équations du type quotient égal à zéro : relie chaque équation ou étape à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\frac{x - 1}{2x - 1} = 0$",
+              "right": "$S = \\{1\\}$"
+            },
+            {
+              "left": "$\\frac{3x - 9}{3 - x} = 0$",
+              "right": "$S = \\emptyset$"
+            },
+            {
+              "left": "$\\frac{-x + 3}{2x - 3} = 2$",
+              "right": "$S = \\{\\frac{9}{5}\\}$"
+            },
+            {
+              "left": "Valeur interdite",
+              "right": "Jamais solution"
+            }
+          ],
+          "explanation": "$\\frac{x - 1}{2x - 1} = 0$ : contrainte $x \\neq \\frac{1}{2}$, numérateur nul en $1$, qui convient. $\\frac{3x - 9}{3 - x} = 0$ : le numérateur s'annule en $3$, valeur interdite, donc pas de solution. $\\frac{-x + 3}{2x - 3} = 2$ se ramène à $\\frac{-5x + 9}{2x - 3} = 0$ : $x = \\frac{9}{5} \\neq \\frac{3}{2}$."
         }
       ]
     },
@@ -1789,6 +2181,38 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Après réduction à $\\frac{-5x + 9}{2x - 3} \\geq 0$, le tableau de signe donne $]\\frac{3}{2} ; \\frac{9}{5}]$ : la valeur interdite est exclue, le zéro du numérateur est inclus."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les inéquations quotient",
+          "stepTheme": "Retenir : relier les inéquations quotient",
+          "stepBadge": "Retenir : relier les inéquations quotient",
+          "paragraphText": "Dans un tableau de signe de fraction, la valeur interdite est à part.\nAvant de continuer, vérifie que tu sais relier chaque inéquation ou valeur à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_relier",
+            "type": "match",
+            "prompt": "Inéquations du type quotient : relie chaque inéquation ou valeur à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\frac{x - 1}{2x - 1} \\leq 0$",
+                "right": "$S = ]\\frac{1}{2} ; 1]$"
+              },
+              {
+                "left": "$\\frac{-x + 3}{2x - 3} \\geq 2$",
+                "right": "$S = ]\\frac{3}{2} ; \\frac{9}{5}]$"
+              },
+              {
+                "left": "Zéro du dénominateur",
+                "right": "Double barre, jamais inclus"
+              },
+              {
+                "left": "Zéro du numérateur",
+                "right": "Inclus si l'inégalité est large"
+              }
+            ],
+            "explanation": "$\\frac{x - 1}{2x - 1}$ est négatif entre $\\frac{1}{2}$ (exclu, valeur interdite) et $1$ (inclus, la fraction y est nulle). $\\frac{-x + 3}{2x - 3} \\geq 2$ revient à $\\frac{-5x + 9}{2x - 3} \\geq 0$ : positif entre $\\frac{3}{2}$, exclu, et $\\frac{9}{5}$, inclus."
+          }
         }
       ],
       "exercises": [
@@ -1869,6 +2293,30 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Après réduction à $\\frac{-5x + 9}{2x - 3} \\geq 0$, le tableau de signe donne $]\\frac{3}{2} ; \\frac{9}{5}]$ : la valeur interdite est exclue, le zéro du numérateur est inclus."
+        },
+        {
+          "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_relier",
+          "type": "match",
+          "prompt": "Inéquations du type quotient : relie chaque inéquation ou valeur à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\frac{x - 1}{2x - 1} \\leq 0$",
+              "right": "$S = ]\\frac{1}{2} ; 1]$"
+            },
+            {
+              "left": "$\\frac{-x + 3}{2x - 3} \\geq 2$",
+              "right": "$S = ]\\frac{3}{2} ; \\frac{9}{5}]$"
+            },
+            {
+              "left": "Zéro du dénominateur",
+              "right": "Double barre, jamais inclus"
+            },
+            {
+              "left": "Zéro du numérateur",
+              "right": "Inclus si l'inégalité est large"
+            }
+          ],
+          "explanation": "$\\frac{x - 1}{2x - 1}$ est négatif entre $\\frac{1}{2}$ (exclu, valeur interdite) et $1$ (inclus, la fraction y est nulle). $\\frac{-x + 3}{2x - 3} \\geq 2$ revient à $\\frac{-5x + 9}{2x - 3} \\geq 0$ : positif entre $\\frac{3}{2}$, exclu, et $\\frac{9}{5}$, inclus."
         }
       ]
     }

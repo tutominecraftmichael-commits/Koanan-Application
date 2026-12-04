@@ -170,6 +170,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "En remplaçant : $-2 \\times 4 + 10 \\times 4^3 = -8 + 640 = 632$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites en un point",
+          "stepTheme": "Retenir : relier les limites en un point",
+          "stepBadge": "Retenir : relier les limites en un point",
+          "paragraphText": "La limite d'un polynôme en un point se calcule très simplement.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_relier",
+            "type": "match",
+            "prompt": "Limite d'une fonction polynôme en un point : relie chaque limite à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to a} P(x)$",
+                "right": "$P(a)$"
+              },
+              {
+                "left": "$\\lim_{x \\to a} k$",
+                "right": "$k$"
+              },
+              {
+                "left": "$\\lim_{x \\to 3} (x^2 + 1)$",
+                "right": "$10$"
+              },
+              {
+                "left": "Nombre de limites possibles",
+                "right": "Une seule : elle est unique"
+              }
+            ],
+            "explanation": "La limite d'un polynôme en $a$ est son image $P(a)$ : en $3$, $x^2 + 1$ tend vers $10$. La limite d'une constante $k$ est $k$. Quand une limite existe, elle est unique."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "En remplaçant : $-2 \\times 4 + 10 \\times 4^3 = -8 + 640 = 632$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_relier",
+          "type": "match",
+          "prompt": "Limite d'une fonction polynôme en un point : relie chaque limite à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to a} P(x)$",
+              "right": "$P(a)$"
+            },
+            {
+              "left": "$\\lim_{x \\to a} k$",
+              "right": "$k$"
+            },
+            {
+              "left": "$\\lim_{x \\to 3} (x^2 + 1)$",
+              "right": "$10$"
+            },
+            {
+              "left": "Nombre de limites possibles",
+              "right": "Une seule : elle est unique"
+            }
+          ],
+          "explanation": "La limite d'un polynôme en $a$ est son image $P(a)$ : en $3$, $x^2 + 1$ tend vers $10$. La limite d'une constante $k$ est $k$. Quand une limite existe, elle est unique."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On ne garde que $-3x^2$, qui tend vers $-\\infty$ en $+\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites à l'infini",
+          "stepTheme": "Retenir : relier les limites à l'infini",
+          "stepBadge": "Retenir : relier les limites à l'infini",
+          "paragraphText": "À l'infini, un seul terme d'un polynôme compte.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_relier",
+            "type": "match",
+            "prompt": "Limite d'une fonction polynôme à l'infini : relie chaque limite à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to +\\infty} (-4x^2)$",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to -\\infty} (-x^3)$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "Plus haut degré de $-3x^3 + 2x + x^5$",
+                "right": "$x^5$"
+              },
+              {
+                "left": "Terme qui décide à l'infini",
+                "right": "Le monôme de plus haut degré"
+              }
+            ],
+            "explanation": "À l'infini, la limite d'un polynôme est celle de son monôme de plus haut degré (pour $-3x^3 + 2x + x^5$, c'est $x^5$). $-4x^2$ tend vers $-\\infty$ en $+\\infty$. En $-\\infty$, $x^3$ tend vers $-\\infty$ donc $-x^3$ tend vers $+\\infty$."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On ne garde que $-3x^2$, qui tend vers $-\\infty$ en $+\\infty$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_relier",
+          "type": "match",
+          "prompt": "Limite d'une fonction polynôme à l'infini : relie chaque limite à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to +\\infty} (-4x^2)$",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to -\\infty} (-x^3)$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "Plus haut degré de $-3x^3 + 2x + x^5$",
+              "right": "$x^5$"
+            },
+            {
+              "left": "Terme qui décide à l'infini",
+              "right": "Le monôme de plus haut degré"
+            }
+          ],
+          "explanation": "À l'infini, la limite d'un polynôme est celle de son monôme de plus haut degré (pour $-3x^3 + 2x + x^5$, c'est $x^5$). $-4x^2$ tend vers $-\\infty$ en $+\\infty$. En $-\\infty$, $x^3$ tend vers $-\\infty$ donc $-x^3$ tend vers $+\\infty$."
         }
       ]
     },
@@ -651,6 +763,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On remplace $x$ par $-1$ : $\\frac{(-1)^2}{-1 - 2} = \\frac{1}{-3} = -\\frac{1}{3}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites des rationnelles",
+          "stepTheme": "Retenir : relier les limites des rationnelles",
+          "stepBadge": "Retenir : relier les limites des rationnelles",
+          "paragraphText": "Pour une fonction rationnelle, la méthode dépend du point étudié.\nAvant de continuer, vérifie que tu sais relier chaque cas à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_relier",
+            "type": "match",
+            "prompt": "Limite d'une fonction rationnelle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$a$ dans l'ensemble de définition",
+                "right": "On remplace : $\\lim f = f(a)$"
+              },
+              {
+                "left": "$\\lim_{x \\to a, x < a} \\frac{1}{x - a}$",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\lim_{x \\to a, x > a} \\frac{1}{x - a}$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "Rationnelle à l'infini",
+                "right": "Quotient des plus hauts degrés"
+              }
+            ],
+            "explanation": "Si la fonction est définie en $a$, on remplace. Au point interdit, on sépare gauche et droite : $\\frac{1}{x - a}$ tend vers $-\\infty$ à gauche et vers $+\\infty$ à droite. À l'infini, on garde le quotient des termes de plus haut degré."
+          }
         }
       ],
       "exercises": [
@@ -731,6 +875,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On remplace $x$ par $-1$ : $\\frac{(-1)^2}{-1 - 2} = \\frac{1}{-3} = -\\frac{1}{3}$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_relier",
+          "type": "match",
+          "prompt": "Limite d'une fonction rationnelle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$a$ dans l'ensemble de définition",
+              "right": "On remplace : $\\lim f = f(a)$"
+            },
+            {
+              "left": "$\\lim_{x \\to a, x < a} \\frac{1}{x - a}$",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\lim_{x \\to a, x > a} \\frac{1}{x - a}$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "Rationnelle à l'infini",
+              "right": "Quotient des plus hauts degrés"
+            }
+          ],
+          "explanation": "Si la fonction est définie en $a$, on remplace. Au point interdit, on sépare gauche et droite : $\\frac{1}{x - a}$ tend vers $-\\infty$ à gauche et vers $+\\infty$ à droite. À l'infini, on garde le quotient des termes de plus haut degré."
         }
       ]
     },
@@ -895,6 +1063,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le quotient tend vers $1$ et $6 - x$ tend vers $-\\infty$ : le produit tend vers $-\\infty$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les opérations sur les limites",
+          "stepTheme": "Retenir : relier les opérations sur les limites",
+          "stepBadge": "Retenir : relier les opérations sur les limites",
+          "paragraphText": "Certaines opérations sur les limites ne permettent pas de conclure directement.\nAvant de continuer, vérifie que tu sais relier chaque cas à sa conclusion, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_relier",
+            "type": "match",
+            "prompt": "Opérations sur les limites : relie chaque cas à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$+\\infty$ plus $-\\infty$",
+                "right": "Forme indéterminée"
+              },
+              {
+                "left": "$+\\infty$ plus $+\\infty$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "Réel $l$ plus $-\\infty$",
+                "right": "$-\\infty$"
+              },
+              {
+                "left": "$\\lim f = l$ et $\\lim g = l'$",
+                "right": "$\\lim (f + g) = l + l'$"
+              }
+            ],
+            "explanation": "Quand les deux limites sont finies, on additionne : $l + l'$. Un réel ajouté à $-\\infty$ donne $-\\infty$, et $+\\infty$ plus $+\\infty$ donne $+\\infty$. Mais $+\\infty$ plus $-\\infty$ est une forme indéterminée : il faut transformer l'expression."
+          }
         }
       ],
       "exercises": [
@@ -975,6 +1175,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le quotient tend vers $1$ et $6 - x$ tend vers $-\\infty$ : le produit tend vers $-\\infty$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_relier",
+          "type": "match",
+          "prompt": "Opérations sur les limites : relie chaque cas à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$+\\infty$ plus $-\\infty$",
+              "right": "Forme indéterminée"
+            },
+            {
+              "left": "$+\\infty$ plus $+\\infty$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "Réel $l$ plus $-\\infty$",
+              "right": "$-\\infty$"
+            },
+            {
+              "left": "$\\lim f = l$ et $\\lim g = l'$",
+              "right": "$\\lim (f + g) = l + l'$"
+            }
+          ],
+          "explanation": "Quand les deux limites sont finies, on additionne : $l + l'$. Un réel ajouté à $-\\infty$ donne $-\\infty$, et $+\\infty$ plus $+\\infty$ donne $+\\infty$. Mais $+\\infty$ plus $-\\infty$ est une forme indéterminée : il faut transformer l'expression."
         }
       ]
     },
@@ -1138,6 +1362,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Des limites infinies en $5$ donnent l'asymptote verticale d'équation $x = 5$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites et asymptotes",
+          "stepTheme": "Retenir : relier limites et asymptotes",
+          "stepBadge": "Retenir : relier limites et asymptotes",
+          "paragraphText": "Chaque type de limite donne un type d'asymptote.\nAvant de continuer, vérifie que tu sais relier chaque limite à son asymptote, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_relier",
+            "type": "match",
+            "prompt": "Asymptotes d'une courbe : relie chaque limite à l'asymptote qu'elle donne.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to +\\infty} f(x) = b$",
+                "right": "Asymptote horizontale $y = b$"
+              },
+              {
+                "left": "$\\lim_{x \\to a} f(x) = \\pm\\infty$",
+                "right": "Asymptote verticale $x = a$"
+              },
+              {
+                "left": "$\\lim [f(x) - (ax + b)] = 0$",
+                "right": "Asymptote oblique $y = ax + b$"
+              },
+              {
+                "left": "Limite $3$ en $+\\infty$",
+                "right": "Asymptote $y = 3$"
+              }
+            ],
+            "explanation": "Une limite finie $b$ à l'infini donne une asymptote horizontale $y = b$. Une limite infinie en $a$ donne une asymptote verticale $x = a$. Si $f(x) - (ax + b)$ tend vers $0$ à l'infini, $y = ax + b$ est asymptote oblique."
+          }
         }
       ],
       "exercises": [
@@ -1218,6 +1474,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Des limites infinies en $5$ donnent l'asymptote verticale d'équation $x = 5$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_relier",
+          "type": "match",
+          "prompt": "Asymptotes d'une courbe : relie chaque limite à l'asymptote qu'elle donne.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to +\\infty} f(x) = b$",
+              "right": "Asymptote horizontale $y = b$"
+            },
+            {
+              "left": "$\\lim_{x \\to a} f(x) = \\pm\\infty$",
+              "right": "Asymptote verticale $x = a$"
+            },
+            {
+              "left": "$\\lim [f(x) - (ax + b)] = 0$",
+              "right": "Asymptote oblique $y = ax + b$"
+            },
+            {
+              "left": "Limite $3$ en $+\\infty$",
+              "right": "Asymptote $y = 3$"
+            }
+          ],
+          "explanation": "Une limite finie $b$ à l'infini donne une asymptote horizontale $y = b$. Une limite infinie en $a$ donne une asymptote verticale $x = a$. Si $f(x) - (ax + b)$ tend vers $0$ à l'infini, $y = ax + b$ est asymptote oblique."
         }
       ]
     },
@@ -1386,6 +1666,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La dérivée de $ax$ est $a$, ici $8$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dérivées",
+          "stepTheme": "Retenir : relier les dérivées",
+          "stepBadge": "Retenir : relier les dérivées",
+          "paragraphText": "Les dérivées usuelles et les formules d'opérations sont à connaître par cœur.\nAvant de continuer, vérifie que tu sais relier chaque fonction à sa dérivée, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_relier",
+            "type": "match",
+            "prompt": "Dérivées des fonctions élémentaires et opérations : relie chaque fonction à sa dérivée.",
+            "pairs": [
+              {
+                "left": "$x^n$",
+                "right": "$n x^{n - 1}$"
+              },
+              {
+                "left": "$\\frac{1}{x}$",
+                "right": "$-\\frac{1}{x^2}$"
+              },
+              {
+                "left": "$u \\times v$",
+                "right": "$u' v + v' u$"
+              },
+              {
+                "left": "$\\frac{u}{v}$",
+                "right": "$\\frac{u' v - v' u}{v^2}$"
+              }
+            ],
+            "explanation": "La dérivée de $x^n$ est $n x^{n - 1}$ et celle de $\\frac{1}{x}$ est $-\\frac{1}{x^2}$. Pour un produit, $(uv)' = u'v + v'u$ ; pour un quotient, $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - v'u}{v^2}$."
+          }
         }
       ],
       "exercises": [
@@ -1466,6 +1778,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La dérivée de $ax$ est $a$, ici $8$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_relier",
+          "type": "match",
+          "prompt": "Dérivées des fonctions élémentaires et opérations : relie chaque fonction à sa dérivée.",
+          "pairs": [
+            {
+              "left": "$x^n$",
+              "right": "$n x^{n - 1}$"
+            },
+            {
+              "left": "$\\frac{1}{x}$",
+              "right": "$-\\frac{1}{x^2}$"
+            },
+            {
+              "left": "$u \\times v$",
+              "right": "$u' v + v' u$"
+            },
+            {
+              "left": "$\\frac{u}{v}$",
+              "right": "$\\frac{u' v - v' u}{v^2}$"
+            }
+          ],
+          "explanation": "La dérivée de $x^n$ est $n x^{n - 1}$ et celle de $\\frac{1}{x}$ est $-\\frac{1}{x^2}$. Pour un produit, $(uv)' = u'v + v'u$ ; pour un quotient, $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - v'u}{v^2}$."
         }
       ]
     },
@@ -1624,6 +1960,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. La dérivée passe du positif au négatif : c'est un maximum relatif."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivée et variations",
+          "stepTheme": "Retenir : relier dérivée et variations",
+          "stepBadge": "Retenir : relier dérivée et variations",
+          "paragraphText": "Le signe de la dérivée donne le sens de variation.\nAvant de continuer, vérifie que tu sais relier chaque signe à sa conséquence, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_relier",
+            "type": "match",
+            "prompt": "Dérivée et sens de variation : relie chaque signe de $f'$ à sa conséquence.",
+            "pairs": [
+              {
+                "left": "$f' > 0$ sur $K$",
+                "right": "$f$ croissante sur $K$"
+              },
+              {
+                "left": "$f' < 0$ sur $K$",
+                "right": "$f$ décroissante sur $K$"
+              },
+              {
+                "left": "$f' = 0$ sur $K$",
+                "right": "$f$ constante sur $K$"
+              },
+              {
+                "left": "$f'$ s'annule en changeant de signe",
+                "right": "Extremum relatif"
+              }
+            ],
+            "explanation": "Si $f'$ est positive, $f$ est croissante ; négative, décroissante ; nulle, constante. Si $f'$ s'annule en $x_0$ en changeant de signe, $f(x_0)$ est un extremum relatif ; s'annuler sans changer de signe ne suffit pas."
+          }
         }
       ],
       "exercises": [
@@ -1704,6 +2072,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. La dérivée passe du positif au négatif : c'est un maximum relatif."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_relier",
+          "type": "match",
+          "prompt": "Dérivée et sens de variation : relie chaque signe de $f'$ à sa conséquence.",
+          "pairs": [
+            {
+              "left": "$f' > 0$ sur $K$",
+              "right": "$f$ croissante sur $K$"
+            },
+            {
+              "left": "$f' < 0$ sur $K$",
+              "right": "$f$ décroissante sur $K$"
+            },
+            {
+              "left": "$f' = 0$ sur $K$",
+              "right": "$f$ constante sur $K$"
+            },
+            {
+              "left": "$f'$ s'annule en changeant de signe",
+              "right": "Extremum relatif"
+            }
+          ],
+          "explanation": "Si $f'$ est positive, $f$ est croissante ; négative, décroissante ; nulle, constante. Si $f'$ s'annule en $x_0$ en changeant de signe, $f(x_0)$ est un extremum relatif ; s'annuler sans changer de signe ne suffit pas."
         }
       ]
     },
@@ -1862,6 +2254,38 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les images en $0{,}8$ et $0{,}9$ sont de signes contraires, donc $0{,}8 < \\alpha < 0{,}9$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier tangente et valeurs intermédiaires",
+          "stepTheme": "Retenir : relier tangente et valeurs intermédiaires",
+          "stepBadge": "Retenir : relier tangente et valeurs intermédiaires",
+          "paragraphText": "La dérivée sert aussi à tracer des tangentes et à résoudre des équations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_relier",
+            "type": "match",
+            "prompt": "Tangente et théorème des valeurs intermédiaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Équation de la tangente en $a$",
+                "right": "$y = f'(a)(x - a) + f(a)$"
+              },
+              {
+                "left": "Coefficient directeur de la tangente",
+                "right": "$f'(a)$"
+              },
+              {
+                "left": "Dichotomie",
+                "right": "Couper l'intervalle en deux moitiés"
+              },
+              {
+                "left": "Balayage",
+                "right": "Images de dixième en dixième"
+              }
+            ],
+            "explanation": "La tangente en $a$ a pour équation $y = f'(a)(x - a) + f(a)$ : son coefficient directeur est $f'(a)$. Si $f$ est continue et change de signe, l'équation $f(x) = 0$ a une solution, qu'on encadre par dichotomie (moitiés successives) ou par balayage (pas de $0{,}1$)."
+          }
         }
       ],
       "exercises": [
@@ -1942,6 +2366,30 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les images en $0{,}8$ et $0{,}9$ sont de signes contraires, donc $0{,}8 < \\alpha < 0{,}9$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_relier",
+          "type": "match",
+          "prompt": "Tangente et théorème des valeurs intermédiaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Équation de la tangente en $a$",
+              "right": "$y = f'(a)(x - a) + f(a)$"
+            },
+            {
+              "left": "Coefficient directeur de la tangente",
+              "right": "$f'(a)$"
+            },
+            {
+              "left": "Dichotomie",
+              "right": "Couper l'intervalle en deux moitiés"
+            },
+            {
+              "left": "Balayage",
+              "right": "Images de dixième en dixième"
+            }
+          ],
+          "explanation": "La tangente en $a$ a pour équation $y = f'(a)(x - a) + f(a)$ : son coefficient directeur est $f'(a)$. Si $f$ est continue et change de signe, l'équation $f(x) = 0$ a une solution, qu'on encadre par dichotomie (moitiés successives) ou par balayage (pas de $0{,}1$)."
         }
       ]
     }

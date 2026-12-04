@@ -140,6 +140,38 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Éléments constitutifs, agencement et construction : les trois objets de leur recherche."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'introduction du commentaire",
+          "stepTheme": "Retenir : relier l'introduction du commentaire",
+          "stepBadge": "Retenir : relier l'introduction du commentaire",
+          "paragraphText": "L'introduction présente le texte, elle ne le juge pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_relier",
+            "type": "match",
+            "prompt": "Définir l'introduction du commentaire de texte philosophique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Introduction du commentaire",
+                "right": "Partie qui présente le texte"
+              },
+              {
+                "left": "Base de l'introduction",
+                "right": "Éléments de la problématique"
+              },
+              {
+                "left": "Place de l'introduction",
+                "right": "Première partie du devoir"
+              },
+              {
+                "left": "Prise de position personnelle",
+                "right": "Relève de la conclusion"
+              }
+            ],
+            "explanation": "L'introduction est la première partie du commentaire : elle présente le texte à partir d'éléments de sa problématique, déjà dégagée. Elle annonce le thème, pose le problème et expose la thèse, sans prendre position : cela relève de la conclusion."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Éléments constitutifs, agencement et construction : les trois objets de leur recherche."
+        },
+        {
+          "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_relier",
+          "type": "match",
+          "prompt": "Définir l'introduction du commentaire de texte philosophique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Introduction du commentaire",
+              "right": "Partie qui présente le texte"
+            },
+            {
+              "left": "Base de l'introduction",
+              "right": "Éléments de la problématique"
+            },
+            {
+              "left": "Place de l'introduction",
+              "right": "Première partie du devoir"
+            },
+            {
+              "left": "Prise de position personnelle",
+              "right": "Relève de la conclusion"
+            }
+          ],
+          "explanation": "L'introduction est la première partie du commentaire : elle présente le texte à partir d'éléments de sa problématique, déjà dégagée. Elle annonce le thème, pose le problème et expose la thèse, sans prendre position : cela relève de la conclusion."
         }
       ]
     },
@@ -335,6 +391,38 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le texte d’Epictète parle de la tenue du philosophe et de son disciple : c’est son thème."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les éléments de l'introduction",
+          "stepTheme": "Retenir : relier les éléments de l'introduction",
+          "stepBadge": "Retenir : relier les éléments de l'introduction",
+          "paragraphText": "Tous les items de la problématique n'entrent pas dans l'introduction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_relier",
+            "type": "match",
+            "prompt": "Les éléments de l'introduction d'un commentaire sur Epictète (Maximes et Pensées) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Éléments obligatoires",
+                "right": "Thème, problème, thèse"
+              },
+              {
+                "left": "Structure logique",
+                "right": "Élément éventuel"
+              },
+              {
+                "left": "Intention, enjeu, antithèse",
+                "right": "Hors de l'introduction"
+              },
+              {
+                "left": "Thème du texte d'Epictète",
+                "right": "La tenue du philosophe et de son disciple"
+              }
+            ],
+            "explanation": "L'introduction du commentaire contient le thème, le problème, la thèse et, éventuellement, la structure logique. L'intention, l'enjeu et l'antithèse appartiennent à la problématique mais n'entrent pas dans l'introduction. Chez Epictète, le thème est la tenue du philosophe et de son disciple."
+          }
         }
       ],
       "exercises": [
@@ -402,6 +490,30 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte d’Epictète parle de la tenue du philosophe et de son disciple : c’est son thème."
+        },
+        {
+          "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_relier",
+          "type": "match",
+          "prompt": "Les éléments de l'introduction d'un commentaire sur Epictète (Maximes et Pensées) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Éléments obligatoires",
+              "right": "Thème, problème, thèse"
+            },
+            {
+              "left": "Structure logique",
+              "right": "Élément éventuel"
+            },
+            {
+              "left": "Intention, enjeu, antithèse",
+              "right": "Hors de l'introduction"
+            },
+            {
+              "left": "Thème du texte d'Epictète",
+              "right": "La tenue du philosophe et de son disciple"
+            }
+          ],
+          "explanation": "L'introduction du commentaire contient le thème, le problème, la thèse et, éventuellement, la structure logique. L'intention, l'enjeu et l'antithèse appartiennent à la problématique mais n'entrent pas dans l'introduction. Chez Epictète, le thème est la tenue du philosophe et de son disciple."
         }
       ]
     },
@@ -528,6 +640,38 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La première phrase présente le texte et annonce son thème."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la construction de l'introduction",
+          "stepTheme": "Retenir : relier la construction de l'introduction",
+          "stepBadge": "Retenir : relier la construction de l'introduction",
+          "paragraphText": "L'ordre peut varier, la cohérence jamais.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_relier",
+            "type": "match",
+            "prompt": "Construire l'introduction du commentaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Agencement des éléments",
+                "right": "Toujours cohérent"
+              },
+              {
+                "left": "Ordre thème, problème, thèse",
+                "right": "Pas rigide"
+              },
+              {
+                "left": "Généralité",
+                "right": "Peut ouvrir l'introduction"
+              },
+              {
+                "left": "Éléments juxtaposés sans lien",
+                "right": "Introduction incohérente"
+              }
+            ],
+            "explanation": "On agence de façon cohérente thème, problème, thèse et éventuellement structure logique ; leur ordre n'est pas rigide. Une généralité peut précéder ces éléments, ou l'on peut commencer directement par la présentation du texte : « Ce texte d'Epictète extrait de son œuvre Maximes et Pensées… »."
+          }
         }
       ],
       "exercises": [
@@ -595,6 +739,30 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La première phrase présente le texte et annonce son thème."
+        },
+        {
+          "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_relier",
+          "type": "match",
+          "prompt": "Construire l'introduction du commentaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Agencement des éléments",
+              "right": "Toujours cohérent"
+            },
+            {
+              "left": "Ordre thème, problème, thèse",
+              "right": "Pas rigide"
+            },
+            {
+              "left": "Généralité",
+              "right": "Peut ouvrir l'introduction"
+            },
+            {
+              "left": "Éléments juxtaposés sans lien",
+              "right": "Introduction incohérente"
+            }
+          ],
+          "explanation": "On agence de façon cohérente thème, problème, thèse et éventuellement structure logique ; leur ordre n'est pas rigide. Une généralité peut précéder ces éléments, ou l'on peut commencer directement par la présentation du texte : « Ce texte d'Epictète extrait de son œuvre Maximes et Pensées… »."
         }
       ]
     },
@@ -743,6 +911,38 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ce sont les éléments constitutifs de l’introduction."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'introduction sur Epictète",
+          "stepTheme": "Retenir : relier l'introduction sur Epictète",
+          "stepBadge": "Retenir : relier l'introduction sur Epictète",
+          "paragraphText": "Chaque élément constitutif trouve sa phrase.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa forme dans l'introduction, de tête.",
+          "exercise": {
+            "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_relier",
+            "type": "match",
+            "prompt": "Introduction d'un commentaire sur un texte d'Epictète consacré à la tenue du philosophe : relie chaque élément à sa forme.",
+            "pairs": [
+              {
+                "left": "Présentation du texte",
+                "right": "Auteur et œuvre : Maximes et Pensées"
+              },
+              {
+                "left": "Problème",
+                "right": "Posé sous forme de question"
+              },
+              {
+                "left": "Thèse",
+                "right": "Réponse de l'auteur au problème"
+              },
+              {
+                "left": "Structure logique",
+                "right": "Deux mouvements"
+              }
+            ],
+            "explanation": "L'introduction présente le texte (Epictète, Maximes et Pensées), pose le problème sous forme de question sur la tenue du philosophe et de son disciple, expose la thèse (ils doivent prendre soin de leur corps et de leur âme) et annonce deux mouvements. Aucune opinion personnelle n'y figure."
+          }
         }
       ],
       "exercises": [
@@ -823,6 +1023,30 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ce sont les éléments constitutifs de l’introduction."
+        },
+        {
+          "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_relier",
+          "type": "match",
+          "prompt": "Introduction d'un commentaire sur un texte d'Epictète consacré à la tenue du philosophe : relie chaque élément à sa forme.",
+          "pairs": [
+            {
+              "left": "Présentation du texte",
+              "right": "Auteur et œuvre : Maximes et Pensées"
+            },
+            {
+              "left": "Problème",
+              "right": "Posé sous forme de question"
+            },
+            {
+              "left": "Thèse",
+              "right": "Réponse de l'auteur au problème"
+            },
+            {
+              "left": "Structure logique",
+              "right": "Deux mouvements"
+            }
+          ],
+          "explanation": "L'introduction présente le texte (Epictète, Maximes et Pensées), pose le problème sous forme de question sur la tenue du philosophe et de son disciple, expose la thèse (ils doivent prendre soin de leur corps et de leur âme) et annonce deux mouvements. Aucune opinion personnelle n'y figure."
         }
       ]
     }

@@ -176,6 +176,38 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "[G(t)]_b^a = G(a) − G(b) = −∫_a^b f(x)dx : c'est l'opposé de l'intégrale, et non l'intégrale elle-même."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les premières intégrales",
+          "stepTheme": "Retenir : relier les premières intégrales",
+          "stepBadge": "Retenir : relier les premières intégrales",
+          "paragraphText": "Une intégrale se calcule avec une primitive : F(b) − F(a).\nAvant de continuer, vérifie que tu sais relier chaque intégrale à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l10_integrale_p01_relier",
+            "type": "match",
+            "prompt": "Notion d'intégrale : relie chaque intégrale à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\int_0^1 x^2 dx$",
+                "right": "$\\frac{1}{3}$"
+              },
+              {
+                "left": "$\\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt$",
+                "right": "$\\ln 3 - 2$"
+              },
+              {
+                "left": "$\\int_{-12}^{-12} x\\sqrt{3 - x}\\,dx$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\int_b^a f(x)dx$",
+                "right": "$-\\int_a^b f(x)dx$"
+              }
+            ],
+            "explanation": "$\\int_0^1 x^2 dx = \\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3}$. $\\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt = (1 - \\ln 1) - (3 - \\ln 3) = \\ln 3 - 2$. Des bornes égales donnent $0$. Échanger les bornes change le signe."
+          }
         }
       ],
       "exercises": [
@@ -256,6 +288,30 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "[G(t)]_b^a = G(a) − G(b) = −∫_a^b f(x)dx : c'est l'opposé de l'intégrale, et non l'intégrale elle-même."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l10_integrale_p01_relier",
+          "type": "match",
+          "prompt": "Notion d'intégrale : relie chaque intégrale à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\int_0^1 x^2 dx$",
+              "right": "$\\frac{1}{3}$"
+            },
+            {
+              "left": "$\\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt$",
+              "right": "$\\ln 3 - 2$"
+            },
+            {
+              "left": "$\\int_{-12}^{-12} x\\sqrt{3 - x}\\,dx$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\int_b^a f(x)dx$",
+              "right": "$-\\int_a^b f(x)dx$"
+            }
+          ],
+          "explanation": "$\\int_0^1 x^2 dx = \\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3}$. $\\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt = (1 - \\ln 1) - (3 - \\ln 3) = \\ln 3 - 2$. Des bornes égales donnent $0$. Échanger les bornes change le signe."
         }
       ]
     },
@@ -419,6 +475,38 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "∫_a^a f(x)dx = F(a) − F(a) = 0 : l'intégrale sur un intervalle réduit à un point est nulle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Chasles et linéarité",
+          "stepTheme": "Retenir : relier Chasles et linéarité",
+          "stepBadge": "Retenir : relier Chasles et linéarité",
+          "paragraphText": "On découpe l'intervalle ou on sépare les termes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l10_integrale_p02_relier",
+            "type": "match",
+            "prompt": "Chasles et linéarité de l'intégrale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Égalité de Chasles",
+                "right": "$\\int_a^c f + \\int_c^b f = \\int_a^b f$"
+              },
+              {
+                "left": "$\\int_a^b (f - 2g)$",
+                "right": "$\\int_a^b f - 2\\int_a^b g$"
+              },
+              {
+                "left": "$\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\int_0^1 (2x - 1)dx + \\int_1^e \\frac{dx}{x}$",
+                "right": "$1$"
+              }
+            ],
+            "explanation": "Chasles découpe l'intervalle en $c$. La linéarité sépare les termes et sort les constantes. Sur une période, $\\int_0^{2\\pi} \\cos x\\,dx = \\int_0^{2\\pi} \\sin x\\,dx = 0$. $\\int_0^1 (2x - 1)dx = [x^2 - x]_0^1 = 0$ et $\\int_1^e \\frac{dx}{x} = 1$ : total $1$."
+          }
         }
       ],
       "exercises": [
@@ -499,6 +587,30 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "∫_a^a f(x)dx = F(a) − F(a) = 0 : l'intégrale sur un intervalle réduit à un point est nulle."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l10_integrale_p02_relier",
+          "type": "match",
+          "prompt": "Chasles et linéarité de l'intégrale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Égalité de Chasles",
+              "right": "$\\int_a^c f + \\int_c^b f = \\int_a^b f$"
+            },
+            {
+              "left": "$\\int_a^b (f - 2g)$",
+              "right": "$\\int_a^b f - 2\\int_a^b g$"
+            },
+            {
+              "left": "$\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\int_0^1 (2x - 1)dx + \\int_1^e \\frac{dx}{x}$",
+              "right": "$1$"
+            }
+          ],
+          "explanation": "Chasles découpe l'intervalle en $c$. La linéarité sépare les termes et sort les constantes. Sur une période, $\\int_0^{2\\pi} \\cos x\\,dx = \\int_0^{2\\pi} \\sin x\\,dx = 0$. $\\int_0^1 (2x - 1)dx = [x^2 - x]_0^1 = 0$ et $\\int_1^e \\frac{dx}{x} = 1$ : total $1$."
         }
       ]
     },
@@ -667,6 +779,38 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "μ = (1/π)∫₀^π (x − sin x)dx = (1/π)[(1/2)x² + cos x]₀^π = (1/π)(π²/2 − 2) = (π² − 4)/(2π)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier comparaison et valeur moyenne",
+          "stepTheme": "Retenir : relier comparaison et valeur moyenne",
+          "stepBadge": "Retenir : relier comparaison et valeur moyenne",
+          "paragraphText": "Encadrer une fonction permet d'encadrer son intégrale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l10_integrale_p03_relier",
+            "type": "match",
+            "prompt": "Comparaison d'intégrales et valeur moyenne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f \\geq 0$ sur $[a ; b]$",
+                "right": "$\\int_a^b f(x)dx \\geq 0$"
+              },
+              {
+                "left": "Valeur moyenne sur $[a ; b]$",
+                "right": "$\\frac{1}{b - a}\\int_a^b f(x)dx$"
+              },
+              {
+                "left": "Moyenne de $x - \\sin x$ sur $[0 ; \\pi]$",
+                "right": "$\\frac{\\pi}{2} - \\frac{2}{\\pi}$"
+              },
+              {
+                "left": "$\\int_{\\pi/4}^{\\pi/2} \\frac{dx}{\\sin x}$",
+                "right": "Entre $\\frac{\\pi}{4}$ et $\\frac{\\sqrt{2}\\pi}{4}$"
+              }
+            ],
+            "explanation": "Une fonction positive a une intégrale positive (si $a \\leq b$). La valeur moyenne est $\\frac{1}{b - a}\\int_a^b f$ : pour $x - \\sin x$, $\\frac{1}{\\pi}\\left(\\frac{\\pi^2}{2} - 2\\right)$. Sur $\\left[\\frac{\\pi}{4} ; \\frac{\\pi}{2}\\right]$, $1 \\leq \\frac{1}{\\sin x} \\leq \\sqrt{2}$, et l'intervalle a pour longueur $\\frac{\\pi}{4}$."
+          }
         }
       ],
       "exercises": [
@@ -747,6 +891,30 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "μ = (1/π)∫₀^π (x − sin x)dx = (1/π)[(1/2)x² + cos x]₀^π = (1/π)(π²/2 − 2) = (π² − 4)/(2π)."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l10_integrale_p03_relier",
+          "type": "match",
+          "prompt": "Comparaison d'intégrales et valeur moyenne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f \\geq 0$ sur $[a ; b]$",
+              "right": "$\\int_a^b f(x)dx \\geq 0$"
+            },
+            {
+              "left": "Valeur moyenne sur $[a ; b]$",
+              "right": "$\\frac{1}{b - a}\\int_a^b f(x)dx$"
+            },
+            {
+              "left": "Moyenne de $x - \\sin x$ sur $[0 ; \\pi]$",
+              "right": "$\\frac{\\pi}{2} - \\frac{2}{\\pi}$"
+            },
+            {
+              "left": "$\\int_{\\pi/4}^{\\pi/2} \\frac{dx}{\\sin x}$",
+              "right": "Entre $\\frac{\\pi}{4}$ et $\\frac{\\sqrt{2}\\pi}{4}$"
+            }
+          ],
+          "explanation": "Une fonction positive a une intégrale positive (si $a \\leq b$). La valeur moyenne est $\\frac{1}{b - a}\\int_a^b f$ : pour $x - \\sin x$, $\\frac{1}{\\pi}\\left(\\frac{\\pi^2}{2} - 2\\right)$. Sur $\\left[\\frac{\\pi}{4} ; \\frac{\\pi}{2}\\right]$, $1 \\leq \\frac{1}{\\sin x} \\leq \\sqrt{2}$, et l'intervalle a pour longueur $\\frac{\\pi}{4}$."
         }
       ]
     },
@@ -910,6 +1078,38 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Avec t = 2x + 3, dx = dt/2, les bornes deviennent 1 et 3 : P = ∫₁³ dt/(2√t) = [√t]₁³ = √3 − 1."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les techniques de calcul",
+          "stepTheme": "Retenir : relier les techniques de calcul",
+          "stepBadge": "Retenir : relier les techniques de calcul",
+          "paragraphText": "Primitive reconnue, intégration par parties ou changement de variable.\nAvant de continuer, vérifie que tu sais relier chaque intégrale à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l10_integrale_p04_relier",
+            "type": "match",
+            "prompt": "Techniques de calcul intégral : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\int_0^1 \\frac{e^x}{1 + e^x}dx$",
+                "right": "$\\ln(1 + e) - \\ln 2$"
+              },
+              {
+                "left": "$\\int_0^1 xe^{x^2}dx$",
+                "right": "$\\frac{e - 1}{2}$"
+              },
+              {
+                "left": "$\\int_1^e x^2 \\ln x\\,dx$",
+                "right": "$\\frac{2e^3 + 1}{9}$"
+              },
+              {
+                "left": "Intégration par parties",
+                "right": "$[uv]_a^b - \\int_a^b u'v$"
+              }
+            ],
+            "explanation": "$\\frac{e^x}{1 + e^x}$ est de la forme $\\frac{u'}{u}$ : primitive $\\ln(1 + e^x)$. $xe^{x^2}$ a pour primitive $\\frac{1}{2}e^{x^2}$. Par parties avec $u = \\ln x$ et $v' = x^2$ : $\\frac{e^3}{3} - \\frac{e^3 - 1}{9} = \\frac{2e^3 + 1}{9}$."
+          }
         }
       ],
       "exercises": [
@@ -990,6 +1190,30 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Avec t = 2x + 3, dx = dt/2, les bornes deviennent 1 et 3 : P = ∫₁³ dt/(2√t) = [√t]₁³ = √3 − 1."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l10_integrale_p04_relier",
+          "type": "match",
+          "prompt": "Techniques de calcul intégral : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\int_0^1 \\frac{e^x}{1 + e^x}dx$",
+              "right": "$\\ln(1 + e) - \\ln 2$"
+            },
+            {
+              "left": "$\\int_0^1 xe^{x^2}dx$",
+              "right": "$\\frac{e - 1}{2}$"
+            },
+            {
+              "left": "$\\int_1^e x^2 \\ln x\\,dx$",
+              "right": "$\\frac{2e^3 + 1}{9}$"
+            },
+            {
+              "left": "Intégration par parties",
+              "right": "$[uv]_a^b - \\int_a^b u'v$"
+            }
+          ],
+          "explanation": "$\\frac{e^x}{1 + e^x}$ est de la forme $\\frac{u'}{u}$ : primitive $\\ln(1 + e^x)$. $xe^{x^2}$ a pour primitive $\\frac{1}{2}e^{x^2}$. Par parties avec $u = \\ln x$ et $v' = x^2$ : $\\frac{e^3}{3} - \\frac{e^3 - 1}{9} = \\frac{2e^3 + 1}{9}$."
         }
       ]
     },
@@ -1159,6 +1383,38 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'aire sous la parabole entre x = −2 et x = 2 est A₁ = ∫_{−2}² (−x²+4)dx."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier parité et aires",
+          "stepTheme": "Retenir : relier parité et aires",
+          "stepBadge": "Retenir : relier parité et aires",
+          "paragraphText": "La parité simplifie le calcul, et une aire est toujours positive.\nAvant de continuer, vérifie que tu sais relier chaque calcul à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l10_integrale_p05_relier",
+            "type": "match",
+            "prompt": "Fonctions paires, impaires et calcul d'aires : relie chaque calcul à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\int_{-\\pi/4}^{\\pi/4} \\cos 2x\\,dx$",
+                "right": "$1$"
+              },
+              {
+                "left": "$\\int_{-\\pi/4}^{\\pi/4} \\sin 2x\\,dx$",
+                "right": "$0$"
+              },
+              {
+                "left": "Aire sous $-x^2$ entre $1$ et $3$",
+                "right": "$\\frac{26}{3}$"
+              },
+              {
+                "left": "Aire sous $x^3$ entre $-1$ et $1$",
+                "right": "$\\frac{1}{2}$"
+              }
+            ],
+            "explanation": "$\\cos 2x$ est paire : $2\\int_0^{\\pi/4} \\cos 2x\\,dx = 2 \\times \\frac{1}{2} = 1$. $\\sin 2x$ est impaire : intégrale nulle. $-x^2$ est négative : l'aire vaut $\\int_1^3 x^2 dx = \\frac{26}{3}$. Pour $x^3$, on découpe en $0$ : $\\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$, et non $0$."
+          }
         }
       ],
       "exercises": [
@@ -1239,6 +1495,30 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'aire sous la parabole entre x = −2 et x = 2 est A₁ = ∫_{−2}² (−x²+4)dx."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l10_integrale_p05_relier",
+          "type": "match",
+          "prompt": "Fonctions paires, impaires et calcul d'aires : relie chaque calcul à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\int_{-\\pi/4}^{\\pi/4} \\cos 2x\\,dx$",
+              "right": "$1$"
+            },
+            {
+              "left": "$\\int_{-\\pi/4}^{\\pi/4} \\sin 2x\\,dx$",
+              "right": "$0$"
+            },
+            {
+              "left": "Aire sous $-x^2$ entre $1$ et $3$",
+              "right": "$\\frac{26}{3}$"
+            },
+            {
+              "left": "Aire sous $x^3$ entre $-1$ et $1$",
+              "right": "$\\frac{1}{2}$"
+            }
+          ],
+          "explanation": "$\\cos 2x$ est paire : $2\\int_0^{\\pi/4} \\cos 2x\\,dx = 2 \\times \\frac{1}{2} = 1$. $\\sin 2x$ est impaire : intégrale nulle. $-x^2$ est négative : l'aire vaut $\\int_1^3 x^2 dx = \\frac{26}{3}$. Pour $x^3$, on découpe en $0$ : $\\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$, et non $0$."
         }
       ]
     },
@@ -1402,6 +1682,38 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "D(x) = ∫₀^x 9,8t dt = 4,9x² ; D(T) = 2000 donne T² = 2000/4,9 ≈ 408,16, soit T ≈ 20,2 s."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier F(x) = ∫ f(t)dt",
+          "stepTheme": "Retenir : relier F(x) = ∫ f(t)dt",
+          "stepBadge": "Retenir : relier F(x) = ∫ f(t)dt",
+          "paragraphText": "Une intégrale à borne variable définit une primitive.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l10_integrale_p06_relier",
+            "type": "match",
+            "prompt": "La fonction $F(x) = \\int_a^x f(t)dt$ et ses applications : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$F(x) = \\int_a^x f(t)dt$",
+                "right": "Primitive de $f$ nulle en $a$"
+              },
+              {
+                "left": "$\\int_1^x \\frac{1}{t}dt$",
+                "right": "$\\ln x$"
+              },
+              {
+                "left": "$\\int_0^5 (2x + 1)dx$",
+                "right": "$30$"
+              },
+              {
+                "left": "Aire entre $C_f$ et $C_g$, $f \\leq g$",
+                "right": "$\\int_a^b [g(x) - f(x)]dx$"
+              }
+            ],
+            "explanation": "$F(x) = \\int_a^x f(t)dt$ est la primitive de $f$ qui s'annule en $a$ : $F' = f$. $\\ln$ est la primitive de $\\frac{1}{t}$ nulle en $1$. $\\int_0^5 (2x + 1)dx = [x^2 + x]_0^5 = 30$ : c'est une aire, car $2x + 1 \\geq 0$. Entre deux courbes, on intègre $g - f$."
+          }
         }
       ],
       "exercises": [
@@ -1482,6 +1794,30 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "D(x) = ∫₀^x 9,8t dt = 4,9x² ; D(T) = 2000 donne T² = 2000/4,9 ≈ 408,16, soit T ≈ 20,2 s."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l10_integrale_p06_relier",
+          "type": "match",
+          "prompt": "La fonction $F(x) = \\int_a^x f(t)dt$ et ses applications : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$F(x) = \\int_a^x f(t)dt$",
+              "right": "Primitive de $f$ nulle en $a$"
+            },
+            {
+              "left": "$\\int_1^x \\frac{1}{t}dt$",
+              "right": "$\\ln x$"
+            },
+            {
+              "left": "$\\int_0^5 (2x + 1)dx$",
+              "right": "$30$"
+            },
+            {
+              "left": "Aire entre $C_f$ et $C_g$, $f \\leq g$",
+              "right": "$\\int_a^b [g(x) - f(x)]dx$"
+            }
+          ],
+          "explanation": "$F(x) = \\int_a^x f(t)dt$ est la primitive de $f$ qui s'annule en $a$ : $F' = f$. $\\ln$ est la primitive de $\\frac{1}{t}$ nulle en $1$. $\\int_0^5 (2x + 1)dx = [x^2 + x]_0^5 = 30$ : c'est une aire, car $2x + 1 \\geq 0$. Entre deux courbes, on intègre $g - f$."
         }
       ]
     }

@@ -140,6 +140,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le présent du discours vaut au moment de l’énonciation du locuteur."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les temps et l'énonciation",
+          "stepTheme": "Retenir : relier les temps et l'énonciation",
+          "stepBadge": "Retenir : relier les temps et l'énonciation",
+          "paragraphText": "Le repère des temps est le moment où l'on parle ou écrit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_relier",
+            "type": "match",
+            "prompt": "Les temps verbaux et le moment de l'énonciation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Temps verbaux",
+                "right": "Situent l'événement par rapport au locuteur"
+              },
+              {
+                "left": "Repère des temps du texte",
+                "right": "Le moment de l'énonciation"
+              },
+              {
+                "left": "Moment de la lecture",
+                "right": "Ne change rien aux temps du texte"
+              },
+              {
+                "left": "Marques de la première personne",
+                "right": "Aident à trouver qui parle"
+              }
+            ],
+            "explanation": "Les temps verbaux situent l'événement par rapport au moment où le locuteur parle ou écrit, pas au moment où l'on lit : deux lecteurs à des années d'écart partagent le même repère. Pour le trouver, on cherche qui parle, avec les marques de la première personne et les déictiques."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le présent du discours vaut au moment de l’énonciation du locuteur."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_relier",
+          "type": "match",
+          "prompt": "Les temps verbaux et le moment de l'énonciation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Temps verbaux",
+              "right": "Situent l'événement par rapport au locuteur"
+            },
+            {
+              "left": "Repère des temps du texte",
+              "right": "Le moment de l'énonciation"
+            },
+            {
+              "left": "Moment de la lecture",
+              "right": "Ne change rien aux temps du texte"
+            },
+            {
+              "left": "Marques de la première personne",
+              "right": "Aident à trouver qui parle"
+            }
+          ],
+          "explanation": "Les temps verbaux situent l'événement par rapport au moment où le locuteur parle ou écrit, pas au moment où l'on lit : deux lecteurs à des années d'écart partagent le même repère. Pour le trouver, on cherche qui parle, avec les marques de la première personne et les déictiques."
         }
       ]
     },
@@ -333,6 +389,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Elle », « sut », « eut » : troisième personne et passé simple, marques du récit."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier discours et récit",
+          "stepTheme": "Retenir : relier discours et récit",
+          "stepBadge": "Retenir : relier discours et récit",
+          "paragraphText": "Les pronoms disent si le locuteur est présent ou effacé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_relier",
+            "type": "match",
+            "prompt": "Discours et récit : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Discours",
+                "right": "Le locuteur se montre : je, nous"
+              },
+              {
+                "left": "Récit",
+                "right": "Le locuteur s'efface : il, elle"
+              },
+              {
+                "left": "Deuxième personne",
+                "right": "Marque la présence du destinataire"
+              },
+              {
+                "left": "« La jeune fille ne sut que répondre »",
+                "right": "Phrase de récit"
+              }
+            ],
+            "explanation": "Dans le discours, le locuteur est présent (je, nous) et parfois le destinataire aussi (tu, vous). Dans le récit, il s'efface derrière la troisième personne, comme dans Maïmouna d'Abdoulaye Sadji : « La jeune fille ne sut que répondre ». Ce sont les marques du texte qui décident, pas le genre du livre."
+          }
         }
       ],
       "exercises": [
@@ -400,6 +488,30 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Elle », « sut », « eut » : troisième personne et passé simple, marques du récit."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_relier",
+          "type": "match",
+          "prompt": "Discours et récit : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Discours",
+              "right": "Le locuteur se montre : je, nous"
+            },
+            {
+              "left": "Récit",
+              "right": "Le locuteur s'efface : il, elle"
+            },
+            {
+              "left": "Deuxième personne",
+              "right": "Marque la présence du destinataire"
+            },
+            {
+              "left": "« La jeune fille ne sut que répondre »",
+              "right": "Phrase de récit"
+            }
+          ],
+          "explanation": "Dans le discours, le locuteur est présent (je, nous) et parfois le destinataire aussi (tu, vous). Dans le récit, il s'efface derrière la troisième personne, comme dans Maïmouna d'Abdoulaye Sadji : « La jeune fille ne sut que répondre ». Ce sont les marques du texte qui décident, pas le genre du livre."
         }
       ]
     },
@@ -526,6 +638,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le présent du discours actualise les faits et donne l’illusion du réel."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les temps du discours",
+          "stepTheme": "Retenir : relier les temps du discours",
+          "stepBadge": "Retenir : relier les temps du discours",
+          "paragraphText": "Le présent est le temps de référence du discours.\nAvant de continuer, vérifie que tu sais relier chaque temps à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_relier",
+            "type": "match",
+            "prompt": "Les temps du discours et leurs valeurs : relie chaque temps à sa valeur.",
+            "pairs": [
+              {
+                "left": "Présent du discours",
+                "right": "Action au moment où l'on parle"
+              },
+              {
+                "left": "Futur simple",
+                "right": "Action à venir certaine, ou ordre"
+              },
+              {
+                "left": "Passé composé",
+                "right": "Fait passé lié au présent"
+              },
+              {
+                "left": "« Écoutez », « vous savez »",
+                "right": "Présents qui actualisent la parole"
+              }
+            ],
+            "explanation": "Dans le discours, le présent est le temps de référence : il rend l'action vivante et proche. Le futur simple exprime une action certaine ou une injonction. Le passé composé évoque des faits passés qui gardent un lien avec le présent, contrairement au passé simple du récit."
+          }
         }
       ],
       "exercises": [
@@ -593,6 +737,30 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le présent du discours actualise les faits et donne l’illusion du réel."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_relier",
+          "type": "match",
+          "prompt": "Les temps du discours et leurs valeurs : relie chaque temps à sa valeur.",
+          "pairs": [
+            {
+              "left": "Présent du discours",
+              "right": "Action au moment où l'on parle"
+            },
+            {
+              "left": "Futur simple",
+              "right": "Action à venir certaine, ou ordre"
+            },
+            {
+              "left": "Passé composé",
+              "right": "Fait passé lié au présent"
+            },
+            {
+              "left": "« Écoutez », « vous savez »",
+              "right": "Présents qui actualisent la parole"
+            }
+          ],
+          "explanation": "Dans le discours, le présent est le temps de référence : il rend l'action vivante et proche. Le futur simple exprime une action certaine ou une injonction. Le passé composé évoque des faits passés qui gardent un lien avec le présent, contrairement au passé simple du récit."
         }
       ]
     },
@@ -719,6 +887,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C’est l’exemple même choisi par la leçon pour le passé simple."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les temps du récit",
+          "stepTheme": "Retenir : relier les temps du récit",
+          "stepBadge": "Retenir : relier les temps du récit",
+          "paragraphText": "Le passé simple raconte, l'imparfait décrit.\nAvant de continuer, vérifie que tu sais relier chaque temps à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_relier",
+            "type": "match",
+            "prompt": "Les temps du récit et leurs valeurs : relie chaque temps à sa valeur.",
+            "pairs": [
+              {
+                "left": "Passé simple",
+                "right": "Action brève et achevée"
+              },
+              {
+                "left": "Imparfait",
+                "right": "Action passée qui dure : le décor"
+              },
+              {
+                "left": "Plus-que-parfait",
+                "right": "Action antérieure dans le passé"
+              },
+              {
+                "left": "« Elle comprit »",
+                "right": "Exemple de passé simple"
+              }
+            ],
+            "explanation": "Le passé simple, temps de base du récit, exprime une action soudaine, brève et achevée (« Elle comprit »). L'imparfait traduit une action qui dure et plante le décor. Le plus-que-parfait exprime une action antérieure dans le passé (« s'était détachée »)."
+          }
         }
       ],
       "exercises": [
@@ -786,6 +986,30 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est l’exemple même choisi par la leçon pour le passé simple."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_relier",
+          "type": "match",
+          "prompt": "Les temps du récit et leurs valeurs : relie chaque temps à sa valeur.",
+          "pairs": [
+            {
+              "left": "Passé simple",
+              "right": "Action brève et achevée"
+            },
+            {
+              "left": "Imparfait",
+              "right": "Action passée qui dure : le décor"
+            },
+            {
+              "left": "Plus-que-parfait",
+              "right": "Action antérieure dans le passé"
+            },
+            {
+              "left": "« Elle comprit »",
+              "right": "Exemple de passé simple"
+            }
+          ],
+          "explanation": "Le passé simple, temps de base du récit, exprime une action soudaine, brève et achevée (« Elle comprit »). L'imparfait traduit une action qui dure et plante le décor. Le plus-que-parfait exprime une action antérieure dans le passé (« s'était détachée »)."
         }
       ]
     },
@@ -912,6 +1136,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Commentaire ou confidence du narrateur : c’est une valeur particulière du plus-que-parfait."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rupture dans un même système",
+          "stepTheme": "Retenir : relier la rupture dans un même système",
+          "stepBadge": "Retenir : relier la rupture dans un même système",
+          "paragraphText": "Passer du passé au présent rapproche les faits du lecteur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_relier",
+            "type": "match",
+            "prompt": "La rupture à l'intérieur d'un même système : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rupture interne",
+                "right": "Passage du passé au présent dans le récit"
+              },
+              {
+                "left": "Passé simple et imparfait",
+                "right": "Effet d'éloignement"
+              },
+              {
+                "left": "Présent et passé composé",
+                "right": "Effet de proximité"
+              },
+              {
+                "left": "Plus-que-parfait du narrateur",
+                "right": "Commentaire ou confidence"
+              }
+            ],
+            "explanation": "Sans changer de type de texte, le récit peut passer des temps du passé à ceux du présent. Le passé simple et l'imparfait éloignent les faits ; le présent et le passé composé les rapprochent. Le plus-que-parfait peut servir au narrateur à glisser un commentaire ou une confidence."
+          }
         }
       ],
       "exercises": [
@@ -979,6 +1235,30 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Commentaire ou confidence du narrateur : c’est une valeur particulière du plus-que-parfait."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_relier",
+          "type": "match",
+          "prompt": "La rupture à l'intérieur d'un même système : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rupture interne",
+              "right": "Passage du passé au présent dans le récit"
+            },
+            {
+              "left": "Passé simple et imparfait",
+              "right": "Effet d'éloignement"
+            },
+            {
+              "left": "Présent et passé composé",
+              "right": "Effet de proximité"
+            },
+            {
+              "left": "Plus-que-parfait du narrateur",
+              "right": "Commentaire ou confidence"
+            }
+          ],
+          "explanation": "Sans changer de type de texte, le récit peut passer des temps du passé à ceux du présent. Le passé simple et l'imparfait éloignent les faits ; le présent et le passé composé les rapprochent. Le plus-que-parfait peut servir au narrateur à glisser un commentaire ou une confidence."
         }
       ]
     },
@@ -1105,6 +1385,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Présent et futur du dialogue ravivent et actualisent l’intrigue, avec certitude et vivacité."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier rupture entre systèmes et brouillage",
+          "stepTheme": "Retenir : relier rupture entre systèmes et brouillage",
+          "stepBadge": "Retenir : relier rupture entre systèmes et brouillage",
+          "paragraphText": "Un récit peut contenir un discours, et l'inverse.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_relier",
+            "type": "match",
+            "prompt": "La rupture d'un système à l'autre et le brouillage : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rupture entre systèmes",
+                "right": "On change de type de texte"
+              },
+              {
+                "left": "Dialogue dans un récit",
+                "right": "Retour des temps du discours"
+              },
+              {
+                "left": "Lettre qui raconte une histoire",
+                "right": "Récit inséré dans un discours"
+              },
+              {
+                "left": "Brouillage",
+                "right": "Récit et discours inséparables"
+              }
+            ],
+            "explanation": "Dans un récit dialogué, on passe d'un type de texte à l'autre, donc d'un système verbal à l'autre : le dialogue ramène les présents du discours. À l'inverse, une lettre peut contenir un récit. Quand récit et discours se mêlent au point d'être inséparables, on parle de brouillage."
+          }
         }
       ],
       "exercises": [
@@ -1172,6 +1484,30 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Présent et futur du dialogue ravivent et actualisent l’intrigue, avec certitude et vivacité."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_relier",
+          "type": "match",
+          "prompt": "La rupture d'un système à l'autre et le brouillage : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rupture entre systèmes",
+              "right": "On change de type de texte"
+            },
+            {
+              "left": "Dialogue dans un récit",
+              "right": "Retour des temps du discours"
+            },
+            {
+              "left": "Lettre qui raconte une histoire",
+              "right": "Récit inséré dans un discours"
+            },
+            {
+              "left": "Brouillage",
+              "right": "Récit et discours inséparables"
+            }
+          ],
+          "explanation": "Dans un récit dialogué, on passe d'un type de texte à l'autre, donc d'un système verbal à l'autre : le dialogue ramène les présents du discours. À l'inverse, une lettre peut contenir un récit. Quand récit et discours se mêlent au point d'être inséparables, on parle de brouillage."
         }
       ]
     }

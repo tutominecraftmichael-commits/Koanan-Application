@@ -184,6 +184,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La transformation locale ajoute de la valeur, crée des emplois et rend le pays moins dépendant des cours."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'économie extravertie",
+          "stepTheme": "Retenir : relier l'économie extravertie",
+          "stepBadge": "Retenir : relier l'économie extravertie",
+          "paragraphText": "Exporter des produits bruts rend l'économie fragile.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_relier",
+            "type": "match",
+            "prompt": "Une économie extravertie et dépendante : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Économie extravertie",
+                "right": "Tournée vers l'extérieur"
+              },
+              {
+                "left": "Cours",
+                "right": "Prix fixé sur le marché mondial"
+              },
+              {
+                "left": "Termes de l'échange",
+                "right": "Prix des exportations sur prix des importations"
+              },
+              {
+                "left": "Solution à la dépendance",
+                "right": "Transformer les produits sur place"
+              }
+            ],
+            "explanation": "L'économie est extravertie : elle produit surtout pour exporter des produits bruts. Leurs cours, fixés sur le marché mondial, varient. Quand les termes de l'échange se détériorent, le pays perd des devises. Pour réduire la dépendance, il faut transformer sur place : le chocolat se vend plus cher que la fève."
+          }
         }
       ],
       "exercises": [
@@ -277,6 +309,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La transformation locale ajoute de la valeur, crée des emplois et rend le pays moins dépendant des cours."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_relier",
+          "type": "match",
+          "prompt": "Une économie extravertie et dépendante : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Économie extravertie",
+              "right": "Tournée vers l'extérieur"
+            },
+            {
+              "left": "Cours",
+              "right": "Prix fixé sur le marché mondial"
+            },
+            {
+              "left": "Termes de l'échange",
+              "right": "Prix des exportations sur prix des importations"
+            },
+            {
+              "left": "Solution à la dépendance",
+              "right": "Transformer les produits sur place"
+            }
+          ],
+          "explanation": "L'économie est extravertie : elle produit surtout pour exporter des produits bruts. Leurs cours, fixés sur le marché mondial, varient. Quand les termes de l'échange se détériorent, le pays perd des devises. Pour réduire la dépendance, il faut transformer sur place : le chocolat se vend plus cher que la fève."
         }
       ]
     },
@@ -444,6 +500,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Faute d'épargne et de recettes fiscales suffisantes, le pays fait appel aux capitaux étrangers."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les ressources financières",
+          "stepTheme": "Retenir : relier les ressources financières",
+          "stepBadge": "Retenir : relier les ressources financières",
+          "paragraphText": "Peu d'argent disponible, donc peu d'investissements.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_relier",
+            "type": "match",
+            "prompt": "L'insuffisance des ressources financières : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dette publique",
+                "right": "Ce que l'État doit à ses prêteurs"
+              },
+              {
+                "left": "Service de la dette",
+                "right": "Ce que l'État paie chaque année"
+              },
+              {
+                "left": "Incivisme fiscal",
+                "right": "Refus de payer ses impôts"
+              },
+              {
+                "left": "Cause de la faible épargne",
+                "right": "La pauvreté"
+              }
+            ],
+            "explanation": "La dette publique est ce que l'État doit ; le service de la dette, ce qu'il rembourse chaque année, argent qui n'est pas investi. La pauvreté empêche d'épargner ; l'incivisme fiscal réduit les recettes. Le pays dépend donc des capitaux étrangers. En septembre 2020, la dette atteint 16 133 milliards de F CFA."
+          }
         }
       ],
       "exercises": [
@@ -537,6 +625,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Faute d'épargne et de recettes fiscales suffisantes, le pays fait appel aux capitaux étrangers."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_relier",
+          "type": "match",
+          "prompt": "L'insuffisance des ressources financières : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dette publique",
+              "right": "Ce que l'État doit à ses prêteurs"
+            },
+            {
+              "left": "Service de la dette",
+              "right": "Ce que l'État paie chaque année"
+            },
+            {
+              "left": "Incivisme fiscal",
+              "right": "Refus de payer ses impôts"
+            },
+            {
+              "left": "Cause de la faible épargne",
+              "right": "La pauvreté"
+            }
+          ],
+          "explanation": "La dette publique est ce que l'État doit ; le service de la dette, ce qu'il rembourse chaque année, argent qui n'est pas investi. La pauvreté empêche d'épargner ; l'incivisme fiscal réduit les recettes. Le pays dépend donc des capitaux étrangers. En septembre 2020, la dette atteint 16 133 milliards de F CFA."
         }
       ]
     },
@@ -706,6 +818,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les bidonvilles relèvent de la dégradation de l'environnement urbain, avec l'insalubrité et les pollutions."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier démographie et environnement",
+          "stepTheme": "Retenir : relier démographie et environnement",
+          "stepBadge": "Retenir : relier démographie et environnement",
+          "paragraphText": "Une population qui croît trop vite pèse sur le développement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_relier",
+            "type": "match",
+            "prompt": "Démographie et environnement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Causes de la croissance démographique",
+                "right": "Forte natalité et immigration"
+              },
+              {
+                "left": "Population en 2019",
+                "right": "25,7 millions"
+              },
+              {
+                "left": "Cause de la déforestation",
+                "right": "La création de plantations"
+              },
+              {
+                "left": "Problème urbain",
+                "right": "Bidonvilles et insalubrité"
+              }
+            ],
+            "explanation": "La population (25,7 millions en 2019) croît vite à cause d'une forte natalité et d'une immigration massive. Elle croît plus vite que la richesse : c'est un fardeau. La création de plantations détruit la forêt. En ville, l'insalubrité et les bidonvilles se multiplient."
+          }
         }
       ],
       "exercises": [
@@ -799,6 +943,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les bidonvilles relèvent de la dégradation de l'environnement urbain, avec l'insalubrité et les pollutions."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_relier",
+          "type": "match",
+          "prompt": "Démographie et environnement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Causes de la croissance démographique",
+              "right": "Forte natalité et immigration"
+            },
+            {
+              "left": "Population en 2019",
+              "right": "25,7 millions"
+            },
+            {
+              "left": "Cause de la déforestation",
+              "right": "La création de plantations"
+            },
+            {
+              "left": "Problème urbain",
+              "right": "Bidonvilles et insalubrité"
+            }
+          ],
+          "explanation": "La population (25,7 millions en 2019) croît vite à cause d'une forte natalité et d'une immigration massive. Elle croît plus vite que la richesse : c'est un fardeau. La création de plantations détruit la forêt. En ville, l'insalubrité et les bidonvilles se multiplient."
         }
       ]
     },
@@ -967,6 +1135,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La forêt disparue dérègle les pluies, ce qui fait baisser les productions agricoles."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les problèmes agricoles",
+          "stepTheme": "Retenir : relier les problèmes agricoles",
+          "stepBadge": "Retenir : relier les problèmes agricoles",
+          "paragraphText": "L'agriculture produit de façon irrégulière.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_relier",
+            "type": "match",
+            "prompt": "Les problèmes de l'agriculture : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Agriculture extensive",
+                "right": "Toujours plus de surfaces, peu de moyens"
+              },
+              {
+                "left": "Couvert forestier en 1960",
+                "right": "Plus de 16 millions d'hectares"
+              },
+              {
+                "left": "Dépendance à la pluie",
+                "right": "Productions irrégulières"
+              },
+              {
+                "left": "Un paradoxe agricole",
+                "right": "Importer du riz"
+              }
+            ],
+            "explanation": "L'agriculture extensive cultive toujours plus de surfaces avec peu de moyens : la forêt passe de plus de 16 millions d'hectares en 1960 à moins de 3 millions. Les exploitations dépendent de la pluie, d'où des productions irrégulières. Paradoxe : un grand pays agricole qui importe du riz."
+          }
         }
       ],
       "exercises": [
@@ -1060,6 +1260,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La forêt disparue dérègle les pluies, ce qui fait baisser les productions agricoles."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_relier",
+          "type": "match",
+          "prompt": "Les problèmes de l'agriculture : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Agriculture extensive",
+              "right": "Toujours plus de surfaces, peu de moyens"
+            },
+            {
+              "left": "Couvert forestier en 1960",
+              "right": "Plus de 16 millions d'hectares"
+            },
+            {
+              "left": "Dépendance à la pluie",
+              "right": "Productions irrégulières"
+            },
+            {
+              "left": "Un paradoxe agricole",
+              "right": "Importer du riz"
+            }
+          ],
+          "explanation": "L'agriculture extensive cultive toujours plus de surfaces avec peu de moyens : la forêt passe de plus de 16 millions d'hectares en 1960 à moins de 3 millions. Les exploitations dépendent de la pluie, d'où des productions irrégulières. Paradoxe : un grand pays agricole qui importe du riz."
         }
       ]
     },
@@ -1227,6 +1451,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'agroalimentaire domine ; le manque d'industries lourdes est une faiblesse."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier industrie et services",
+          "stepTheme": "Retenir : relier industrie et services",
+          "stepBadge": "Retenir : relier industrie et services",
+          "paragraphText": "L'industrie dépend de l'extérieur, les services manquent d'organisation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_relier",
+            "type": "match",
+            "prompt": "Les problèmes de l'industrie et des services : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Capitaux industriels importés",
+                "right": "Plus de 60 %"
+              },
+              {
+                "left": "Contrebande",
+                "right": "Marchandises entrées sans payer les taxes"
+              },
+              {
+                "left": "Contrefaçon",
+                "right": "Copie illégale d'un produit de marque"
+              },
+              {
+                "left": "Branche qui domine l'industrie",
+                "right": "L'agroalimentaire"
+              }
+            ],
+            "explanation": "L'industrie est peu développée, dominée par l'agroalimentaire, sans vraie industrie lourde. Elle dépend de l'extérieur : plus de 60 % des capitaux et près de 50 % des matières premières sont importés. La contrebande et la contrefaçon la concurrencent. Transports et tourisme souffrent de l'insécurité et du manque d'organisation."
+          }
         }
       ],
       "exercises": [
@@ -1320,6 +1576,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'agroalimentaire domine ; le manque d'industries lourdes est une faiblesse."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_relier",
+          "type": "match",
+          "prompt": "Les problèmes de l'industrie et des services : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Capitaux industriels importés",
+              "right": "Plus de 60 %"
+            },
+            {
+              "left": "Contrebande",
+              "right": "Marchandises entrées sans payer les taxes"
+            },
+            {
+              "left": "Contrefaçon",
+              "right": "Copie illégale d'un produit de marque"
+            },
+            {
+              "left": "Branche qui domine l'industrie",
+              "right": "L'agroalimentaire"
+            }
+          ],
+          "explanation": "L'industrie est peu développée, dominée par l'agroalimentaire, sans vraie industrie lourde. Elle dépend de l'extérieur : plus de 60 % des capitaux et près de 50 % des matières premières sont importés. La contrebande et la contrefaçon la concurrencent. Transports et tourisme souffrent de l'insécurité et du manque d'organisation."
         }
       ]
     },
@@ -1487,6 +1767,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La promotion du civisme fiscal fait partie de la restructuration des années 2000."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les politiques de l'État",
+          "stepTheme": "Retenir : relier les politiques de l'État",
+          "stepBadge": "Retenir : relier les politiques de l'État",
+          "paragraphText": "Chaque période a sa politique économique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_relier",
+            "type": "match",
+            "prompt": "Les politiques de l'État depuis 1960 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "De l'indépendance aux années 1980",
+                "right": "Capitalisme d'État"
+              },
+              {
+                "left": "PAS",
+                "right": "Assainir l'économie après la crise"
+              },
+              {
+                "left": "Années 2000",
+                "right": "Libéralisation des filières"
+              },
+              {
+                "left": "PNIA",
+                "right": "Moderniser le secteur agricole"
+              }
+            ],
+            "explanation": "De l'indépendance aux années 1980 : capitalisme d'État. Après la crise : les PAS pour assainir l'économie. Années 2000 : libéralisation des filières et diversification (anacarde, hévéa, mines). Depuis 2012 : politique volontariste, réforme du code minier et PNIA pour moderniser l'agriculture."
+          }
         }
       ],
       "exercises": [
@@ -1580,6 +1892,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La promotion du civisme fiscal fait partie de la restructuration des années 2000."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_relier",
+          "type": "match",
+          "prompt": "Les politiques de l'État depuis 1960 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "De l'indépendance aux années 1980",
+              "right": "Capitalisme d'État"
+            },
+            {
+              "left": "PAS",
+              "right": "Assainir l'économie après la crise"
+            },
+            {
+              "left": "Années 2000",
+              "right": "Libéralisation des filières"
+            },
+            {
+              "left": "PNIA",
+              "right": "Moderniser le secteur agricole"
+            }
+          ],
+          "explanation": "De l'indépendance aux années 1980 : capitalisme d'État. Après la crise : les PAS pour assainir l'économie. Années 2000 : libéralisation des filières et diversification (anacarde, hévéa, mines). Depuis 2012 : politique volontariste, réforme du code minier et PNIA pour moderniser l'agriculture."
         }
       ]
     },
@@ -1748,6 +2084,38 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Protéger les forêts et sensibiliser les populations limite la destruction de l'environnement."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier problèmes et solutions",
+          "stepTheme": "Retenir : relier problèmes et solutions",
+          "stepBadge": "Retenir : relier problèmes et solutions",
+          "paragraphText": "À chaque problème sa solution.\nAvant de continuer, vérifie que tu sais relier chaque problème à sa solution, de tête.",
+          "exercise": {
+            "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_relier",
+            "type": "match",
+            "prompt": "Les solutions aux problèmes de développement : relie chaque problème à sa solution.",
+            "pairs": [
+              {
+                "left": "Impôts mal payés",
+                "right": "Promouvoir le civisme fiscal"
+              },
+              {
+                "left": "Agriculture extensive",
+                "right": "Irrigation et mécanisation"
+              },
+              {
+                "left": "Croissance démographique trop rapide",
+                "right": "Planning familial"
+              },
+              {
+                "left": "Problème structurel",
+                "right": "Durable, lié au fonctionnement de l'économie"
+              }
+            ],
+            "explanation": "Contre les impôts mal payés : civisme fiscal et lutte contre la fraude. Contre l'agriculture extensive : irrigation, mécanisation, cultures intensives. Contre une démographie trop rapide : planning familial. Un problème structurel est durable, lié au fonctionnement de l'économie ; un problème conjoncturel est passager."
+          }
         }
       ],
       "exercises": [
@@ -1841,6 +2209,30 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Protéger les forêts et sensibiliser les populations limite la destruction de l'environnement."
+        },
+        {
+          "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_relier",
+          "type": "match",
+          "prompt": "Les solutions aux problèmes de développement : relie chaque problème à sa solution.",
+          "pairs": [
+            {
+              "left": "Impôts mal payés",
+              "right": "Promouvoir le civisme fiscal"
+            },
+            {
+              "left": "Agriculture extensive",
+              "right": "Irrigation et mécanisation"
+            },
+            {
+              "left": "Croissance démographique trop rapide",
+              "right": "Planning familial"
+            },
+            {
+              "left": "Problème structurel",
+              "right": "Durable, lié au fonctionnement de l'économie"
+            }
+          ],
+          "explanation": "Contre les impôts mal payés : civisme fiscal et lutte contre la fraude. Contre l'agriculture extensive : irrigation, mécanisation, cultures intensives. Contre une démographie trop rapide : planning familial. Un problème structurel est durable, lié au fonctionnement de l'économie ; un problème conjoncturel est passager."
         }
       ]
     }

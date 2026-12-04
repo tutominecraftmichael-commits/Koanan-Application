@@ -162,6 +162,38 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Connaître le motif intérieur du geste relève du savoir total du narrateur omniscient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la focalisation zéro",
+          "stepTheme": "Retenir : relier la focalisation zéro",
+          "stepBadge": "Retenir : relier la focalisation zéro",
+          "paragraphText": "Le narrateur omniscient sait tout de ses personnages.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l06_focalisation_p01_relier",
+            "type": "match",
+            "prompt": "La focalisation zéro, ou point de vue omniscient : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Les trois focalisations",
+                "right": "Zéro, externe, interne"
+              },
+              {
+                "left": "Savoir du narrateur omniscient",
+                "right": "Pensées, passé et avenir de tous"
+              },
+              {
+                "left": "Ses interventions dans le récit",
+                "right": "Très fréquentes"
+              },
+              {
+                "left": "Le narrateur de « Modeste Mignon »",
+                "right": "Ne participe pas à l'histoire"
+              }
+            ],
+            "explanation": "On distingue la focalisation zéro, externe et interne, qui peuvent se succéder dans un même roman. En focalisation zéro, le narrateur connaît les pensées, le passé et l'avenir de tous, et intervient souvent. Il n'est pas forcément un personnage : dans « Modeste Mignon », il reste hors de l'histoire."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Connaître le motif intérieur du geste relève du savoir total du narrateur omniscient."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l06_focalisation_p01_relier",
+          "type": "match",
+          "prompt": "La focalisation zéro, ou point de vue omniscient : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Les trois focalisations",
+              "right": "Zéro, externe, interne"
+            },
+            {
+              "left": "Savoir du narrateur omniscient",
+              "right": "Pensées, passé et avenir de tous"
+            },
+            {
+              "left": "Ses interventions dans le récit",
+              "right": "Très fréquentes"
+            },
+            {
+              "left": "Le narrateur de « Modeste Mignon »",
+              "right": "Ne participe pas à l'histoire"
+            }
+          ],
+          "explanation": "On distingue la focalisation zéro, externe et interne, qui peuvent se succéder dans un même roman. En focalisation zéro, le narrateur connaît les pensées, le passé et l'avenir de tous, et intervient souvent. Il n'est pas forcément un personnage : dans « Modeste Mignon », il reste hors de l'histoire."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "En focalisation externe, le savoir du narrateur se limite au visible : caractère et passé ne sont que supposés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le point de vue externe",
+          "stepTheme": "Retenir : relier le point de vue externe",
+          "stepBadge": "Retenir : relier le point de vue externe",
+          "paragraphText": "Le narrateur externe ne raconte que ce qu'un témoin verrait.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l06_focalisation_p02_relier",
+            "type": "match",
+            "prompt": "Le point de vue externe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Narrateur externe",
+                "right": "Simple témoin de l'action"
+              },
+              {
+                "left": "Caractère des personnages",
+                "right": "Seulement des suppositions"
+              },
+              {
+                "left": "Ses descriptions",
+                "right": "Sommaires et superficielles"
+              },
+              {
+                "left": "Test du témoin",
+                "right": "Un témoin sur place dirait la même chose"
+              }
+            ],
+            "explanation": "En focalisation externe, le narrateur ne voit que l'extérieur : il ne connaît ni les pensées ni le passé des personnages, et ne fait que des suppositions. Ses descriptions restent superficielles. Si un témoin sur place pouvait raconter la même chose, sans pensée rapportée, la focalisation est externe."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "En focalisation externe, le savoir du narrateur se limite au visible : caractère et passé ne sont que supposés."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l06_focalisation_p02_relier",
+          "type": "match",
+          "prompt": "Le point de vue externe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Narrateur externe",
+              "right": "Simple témoin de l'action"
+            },
+            {
+              "left": "Caractère des personnages",
+              "right": "Seulement des suppositions"
+            },
+            {
+              "left": "Ses descriptions",
+              "right": "Sommaires et superficielles"
+            },
+            {
+              "left": "Test du témoin",
+              "right": "Un témoin sur place dirait la même chose"
+            }
+          ],
+          "explanation": "En focalisation externe, le narrateur ne voit que l'extérieur : il ne connaît ni les pensées ni le passé des personnages, et ne fait que des suppositions. Ses descriptions restent superficielles. Si un témoin sur place pouvait raconter la même chose, sans pensée rapportée, la focalisation est externe."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le point de vue interne se reconnaît au personnage unique qui voit, ressent et pense dans le passage."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le point de vue interne",
+          "stepTheme": "Retenir : relier le point de vue interne",
+          "stepBadge": "Retenir : relier le point de vue interne",
+          "paragraphText": "En focalisation interne, tout passe par un seul personnage.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l06_focalisation_p03_relier",
+            "type": "match",
+            "prompt": "Le point de vue interne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point de vue interne",
+                "right": "Le regard d'un seul personnage"
+              },
+              {
+                "left": "Personnes possibles du récit",
+                "right": "« je », « tu » ou « il »"
+              },
+              {
+                "left": "Frédéric dans « L'Éducation sentimentale »",
+                "right": "Interne, malgré la troisième personne"
+              },
+              {
+                "left": "Lexique du narrateur interne",
+                "right": "Connoté, riche en sensations"
+              }
+            ],
+            "explanation": "En focalisation interne, on voit et ressent avec un personnage : ses sensations, ses réactions, ses pensées, dans un lexique connoté. Le récit peut être en « je », en « tu » ou en « il » : l'extrait de « L'Éducation sentimentale » est à la troisième personne mais filtré par Frédéric."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le point de vue interne se reconnaît au personnage unique qui voit, ressent et pense dans le passage."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l06_focalisation_p03_relier",
+          "type": "match",
+          "prompt": "Le point de vue interne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point de vue interne",
+              "right": "Le regard d'un seul personnage"
+            },
+            {
+              "left": "Personnes possibles du récit",
+              "right": "« je », « tu » ou « il »"
+            },
+            {
+              "left": "Frédéric dans « L'Éducation sentimentale »",
+              "right": "Interne, malgré la troisième personne"
+            },
+            {
+              "left": "Lexique du narrateur interne",
+              "right": "Connoté, riche en sensations"
+            }
+          ],
+          "explanation": "En focalisation interne, on voit et ressent avec un personnage : ses sensations, ses réactions, ses pensées, dans un lexique connoté. Le récit peut être en « je », en « tu » ou en « il » : l'extrait de « L'Éducation sentimentale » est à la troisième personne mais filtré par Frédéric."
         }
       ]
     },
@@ -847,6 +1015,38 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le narrateur voit par les yeux de Fabrice : c'est une focalisation interne."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les focalisations en contexte",
+          "stepTheme": "Retenir : relier les focalisations en contexte",
+          "stepBadge": "Retenir : relier les focalisations en contexte",
+          "paragraphText": "Pour trancher, on mesure ce que sait le narrateur.\nAvant de continuer, vérifie que tu sais relier chaque extrait à sa focalisation, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l06_focalisation_p04_relier",
+            "type": "match",
+            "prompt": "Comparer les focalisations : relie chaque extrait ou question à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Extrait de « Louis Lambert »",
+                "right": "Focalisation zéro"
+              },
+              {
+                "left": "Extrait du « Chef-d'œuvre inconnu »",
+                "right": "Focalisation externe"
+              },
+              {
+                "left": "Le regard plongeant de Fabrice",
+                "right": "Focalisation interne"
+              },
+              {
+                "left": "Question clé pour trancher",
+                "right": "Que sait le narrateur ?"
+              }
+            ],
+            "explanation": "Que sait le narrateur ? Tout : focalisation zéro, comme dans « Louis Lambert ». Seulement le visible : externe, comme dans « Le Chef-d'œuvre inconnu ». Ce que perçoit un personnage : interne, comme le regard de Fabrice dans « La Chartreuse de Parme ». Un même auteur peut employer les trois."
+          }
         }
       ],
       "exercises": [
@@ -927,6 +1127,30 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le narrateur voit par les yeux de Fabrice : c'est une focalisation interne."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l06_focalisation_p04_relier",
+          "type": "match",
+          "prompt": "Comparer les focalisations : relie chaque extrait ou question à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Extrait de « Louis Lambert »",
+              "right": "Focalisation zéro"
+            },
+            {
+              "left": "Extrait du « Chef-d'œuvre inconnu »",
+              "right": "Focalisation externe"
+            },
+            {
+              "left": "Le regard plongeant de Fabrice",
+              "right": "Focalisation interne"
+            },
+            {
+              "left": "Question clé pour trancher",
+              "right": "Que sait le narrateur ?"
+            }
+          ],
+          "explanation": "Que sait le narrateur ? Tout : focalisation zéro, comme dans « Louis Lambert ». Seulement le visible : externe, comme dans « Le Chef-d'œuvre inconnu ». Ce que perçoit un personnage : interne, comme le regard de Fabrice dans « La Chartreuse de Parme ». Un même auteur peut employer les trois."
         }
       ]
     }

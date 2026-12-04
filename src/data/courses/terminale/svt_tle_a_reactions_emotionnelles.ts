@@ -159,6 +159,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pendant l'attente, la candidate est pâle, silencieuse et transpire à grosses gouttes : ce sont des manifestations de l'émotion."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les manifestations de l'émotion",
+          "stepTheme": "Retenir : relier les manifestations de l'émotion",
+          "stepBadge": "Retenir : relier les manifestations de l'émotion",
+          "paragraphText": "Une émotion se manifeste de façon visible et invisible.\nAvant de continuer, vérifie que tu sais classer chaque manifestation, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_relier",
+            "type": "match",
+            "prompt": "Manifestations des réactions émotionnelles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pâleur du visage",
+                "right": "Manifestation visible"
+              },
+              {
+                "left": "Hausse d'hormones dans le sang",
+                "right": "Manifestation invisible"
+              },
+              {
+                "left": "Cause de la pâleur",
+                "right": "Vaisseaux sous-cutanés rétrécis"
+              },
+              {
+                "left": "Nature de ces réponses",
+                "right": "Involontaires"
+              }
+            ],
+            "explanation": "La pâleur, la transpiration, le rire ou les pleurs sont des manifestations visibles ; la hausse du taux de certaines hormones dans le sang est invisible. Ce sont des réponses involontaires. La pâleur vient du rétrécissement des vaisseaux sanguins sous-cutanés."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pendant l'attente, la candidate est pâle, silencieuse et transpire à grosses gouttes : ce sont des manifestations de l'émotion."
+        },
+        {
+          "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_relier",
+          "type": "match",
+          "prompt": "Manifestations des réactions émotionnelles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pâleur du visage",
+              "right": "Manifestation visible"
+            },
+            {
+              "left": "Hausse d'hormones dans le sang",
+              "right": "Manifestation invisible"
+            },
+            {
+              "left": "Cause de la pâleur",
+              "right": "Vaisseaux sous-cutanés rétrécis"
+            },
+            {
+              "left": "Nature de ces réponses",
+              "right": "Involontaires"
+            }
+          ],
+          "explanation": "La pâleur, la transpiration, le rire ou les pleurs sont des manifestations visibles ; la hausse du taux de certaines hormones dans le sang est invisible. Ce sont des réponses involontaires. La pâleur vient du rétrécissement des vaisseaux sanguins sous-cutanés."
         }
       ]
     },
@@ -386,6 +442,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le texte range la violence présentée dans certains films parmi les contraintes d'ordre émotionnel."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les causes de l'émotion",
+          "stepTheme": "Retenir : relier les causes de l'émotion",
+          "stepBadge": "Retenir : relier les causes de l'émotion",
+          "paragraphText": "Les situations qui déclenchent une émotion se classent en trois familles.\nAvant de continuer, vérifie que tu sais classer chaque situation, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_relier",
+            "type": "match",
+            "prompt": "Causes des réactions émotionnelles : relie chaque situation à sa famille de causes.",
+            "pairs": [
+              {
+                "left": "Peur violente, joie intense",
+                "right": "Contrainte d'ordre émotionnel"
+              },
+              {
+                "left": "Accident, brûlure",
+                "right": "Agression physique"
+              },
+              {
+                "left": "Changement soudain du milieu",
+                "right": "Modification de l'environnement"
+              },
+              {
+                "left": "Transpiration abondante",
+                "right": "Manifestation, pas une cause"
+              }
+            ],
+            "explanation": "Les causes sont les contraintes d'ordre émotionnel (peur, joie, attente d'un résultat), les agressions physiques (accidents, brûlures) et les modifications brutales de l'environnement. La transpiration ou la pâleur sont des manifestations, pas des causes."
+          }
         }
       ],
       "exercises": [
@@ -466,6 +554,30 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le texte range la violence présentée dans certains films parmi les contraintes d'ordre émotionnel."
+        },
+        {
+          "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_relier",
+          "type": "match",
+          "prompt": "Causes des réactions émotionnelles : relie chaque situation à sa famille de causes.",
+          "pairs": [
+            {
+              "left": "Peur violente, joie intense",
+              "right": "Contrainte d'ordre émotionnel"
+            },
+            {
+              "left": "Accident, brûlure",
+              "right": "Agression physique"
+            },
+            {
+              "left": "Changement soudain du milieu",
+              "right": "Modification de l'environnement"
+            },
+            {
+              "left": "Transpiration abondante",
+              "right": "Manifestation, pas une cause"
+            }
+          ],
+          "explanation": "Les causes sont les contraintes d'ordre émotionnel (peur, joie, attente d'un résultat), les agressions physiques (accidents, brûlures) et les modifications brutales de l'environnement. La transpiration ou la pâleur sont des manifestations, pas des causes."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Défense, attaque, fuite et réaction physique sont les choix de comportement cités pour le système limbique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la régulation nerveuse",
+          "stepTheme": "Retenir : relier la régulation nerveuse",
+          "stepBadge": "Retenir : relier la régulation nerveuse",
+          "paragraphText": "Le message nerveux de l'émotion suit un trajet précis.\nAvant de continuer, vérifie que tu sais relier chaque structure à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_relier",
+            "type": "match",
+            "prompt": "Régulation nerveuse des réactions émotionnelles : relie chaque structure à son rôle.",
+            "pairs": [
+              {
+                "left": "Système limbique",
+                "right": "Déclenche les émotions"
+              },
+              {
+                "left": "Hippocampe",
+                "right": "Atténue l'anxiété"
+              },
+              {
+                "left": "Cortex",
+                "right": "Atténue les réactions émotionnelles"
+              },
+              {
+                "left": "Après le système limbique",
+                "right": "L'hypothalamus"
+              }
+            ],
+            "explanation": "Le message part des aires sensorielles du cortex vers le système limbique, qui déclenche les émotions et donne leur valeur affective aux stimulations, puis vers l'hypothalamus et les centres orthosympathiques. L'hippocampe atténue l'anxiété ; le cortex atténue les réactions émotionnelles."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Défense, attaque, fuite et réaction physique sont les choix de comportement cités pour le système limbique."
+        },
+        {
+          "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_relier",
+          "type": "match",
+          "prompt": "Régulation nerveuse des réactions émotionnelles : relie chaque structure à son rôle.",
+          "pairs": [
+            {
+              "left": "Système limbique",
+              "right": "Déclenche les émotions"
+            },
+            {
+              "left": "Hippocampe",
+              "right": "Atténue l'anxiété"
+            },
+            {
+              "left": "Cortex",
+              "right": "Atténue les réactions émotionnelles"
+            },
+            {
+              "left": "Après le système limbique",
+              "right": "L'hypothalamus"
+            }
+          ],
+          "explanation": "Le message part des aires sensorielles du cortex vers le système limbique, qui déclenche les émotions et donne leur valeur affective aux stimulations, puis vers l'hypothalamus et les centres orthosympathiques. L'hippocampe atténue l'anxiété ; le cortex atténue les réactions émotionnelles."
         }
       ]
     },
@@ -842,6 +1010,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon cite la redistribution du sang vers les muscles parmi les effets de la libération d'adrénaline."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase d'alarme",
+          "stepTheme": "Retenir : relier la phase d'alarme",
+          "stepBadge": "Retenir : relier la phase d'alarme",
+          "paragraphText": "Face au danger, des hormones préparent le corps à réagir.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_relier",
+            "type": "match",
+            "prompt": "Catécholamines et phase d'alarme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Catécholamines",
+                "right": "Adrénaline et noradrénaline"
+              },
+              {
+                "left": "Glande qui les libère",
+                "right": "Médullosurrénale"
+              },
+              {
+                "left": "Glycogénolyse hépatique",
+                "right": "Glycogène du foie changé en glucose"
+              },
+              {
+                "left": "But de la phase d'alarme",
+                "right": "Lutter ou fuir"
+              }
+            ],
+            "explanation": "En phase d'alarme, la médullosurrénale libère les catécholamines, adrénaline et noradrénaline. Elles accélèrent le cœur, dilatent les bronches, augmentent le glucose sanguin par glycogénolyse hépatique et envoient le sang vers les muscles : le corps est prêt à lutter ou fuir."
+          }
         }
       ],
       "exercises": [
@@ -922,6 +1122,30 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon cite la redistribution du sang vers les muscles parmi les effets de la libération d'adrénaline."
+        },
+        {
+          "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_relier",
+          "type": "match",
+          "prompt": "Catécholamines et phase d'alarme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Catécholamines",
+              "right": "Adrénaline et noradrénaline"
+            },
+            {
+              "left": "Glande qui les libère",
+              "right": "Médullosurrénale"
+            },
+            {
+              "left": "Glycogénolyse hépatique",
+              "right": "Glycogène du foie changé en glucose"
+            },
+            {
+              "left": "But de la phase d'alarme",
+              "right": "Lutter ou fuir"
+            }
+          ],
+          "explanation": "En phase d'alarme, la médullosurrénale libère les catécholamines, adrénaline et noradrénaline. Elles accélèrent le cœur, dilatent les bronches, augmentent le glucose sanguin par glycogénolyse hépatique et envoient le sang vers les muscles : le corps est prêt à lutter ou fuir."
         }
       ]
     },
@@ -1071,6 +1295,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est l'un des cinq effets listés dans la leçon pour une concentration élevée de glucocorticoïdes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'axe du stress",
+          "stepTheme": "Retenir : relier l'axe du stress",
+          "stepBadge": "Retenir : relier l'axe du stress",
+          "paragraphText": "Une chaîne d'hormones prend le relais de l'adrénaline.\nAvant de continuer, vérifie que tu sais relier chaque organe à l'hormone qu'il produit, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_relier",
+            "type": "match",
+            "prompt": "Glucocorticoïdes et axe hypothalamo-hypophysaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hypothalamus",
+                "right": "CRH"
+              },
+              {
+                "left": "Hypophyse antérieure",
+                "right": "ACTH"
+              },
+              {
+                "left": "Corticosurrénale",
+                "right": "Glucocorticoïdes, dont le cortisol"
+              },
+              {
+                "left": "Néoglucogenèse",
+                "right": "Glucose fabriqué à partir d'acides aminés"
+              }
+            ],
+            "explanation": "Pendant la phase d'adaptation, l'hypothalamus libère la CRH, qui fait sécréter l'ACTH par l'hypophyse antérieure ; l'ACTH stimule la corticosurrénale, qui libère les glucocorticoïdes comme le cortisol. Ils favorisent la néoglucogenèse et exercent un rétrocontrôle sur le complexe hypothalamo-hypophysaire."
+          }
         }
       ],
       "exercises": [
@@ -1151,6 +1407,30 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'un des cinq effets listés dans la leçon pour une concentration élevée de glucocorticoïdes."
+        },
+        {
+          "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_relier",
+          "type": "match",
+          "prompt": "Glucocorticoïdes et axe hypothalamo-hypophysaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hypothalamus",
+              "right": "CRH"
+            },
+            {
+              "left": "Hypophyse antérieure",
+              "right": "ACTH"
+            },
+            {
+              "left": "Corticosurrénale",
+              "right": "Glucocorticoïdes, dont le cortisol"
+            },
+            {
+              "left": "Néoglucogenèse",
+              "right": "Glucose fabriqué à partir d'acides aminés"
+            }
+          ],
+          "explanation": "Pendant la phase d'adaptation, l'hypothalamus libère la CRH, qui fait sécréter l'ACTH par l'hypophyse antérieure ; l'ACTH stimule la corticosurrénale, qui libère les glucocorticoïdes comme le cortisol. Ils favorisent la néoglucogenèse et exercent un rétrocontrôle sur le complexe hypothalamo-hypophysaire."
         }
       ]
     },
@@ -1299,6 +1579,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La liste de la leçon commence par identifier le problème posé, avant l'analyse des options et la prise de conseils."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier stress et intégration",
+          "stepTheme": "Retenir : relier stress et intégration",
+          "stepBadge": "Retenir : relier stress et intégration",
+          "paragraphText": "Les régulations nerveuse et hormonale travaillent ensemble.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_relier",
+            "type": "match",
+            "prompt": "Intégration neuro-hormonale, stress et émotion : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Stress",
+                "right": "Alarme puis défense et adaptation"
+              },
+              {
+                "left": "Émotion",
+                "right": "Réaction affective brève et intense"
+              },
+              {
+                "left": "Intégrateurs neuro-hormonaux",
+                "right": "Système limbique et hypothalamus"
+              },
+              {
+                "left": "Chats face à des chiens",
+                "right": "Plus de cortisol sécrété"
+              }
+            ],
+            "explanation": "Le stress est un état d'alarme puis de défense et d'adaptation ; l'émotion, une réaction affective transitoire et intense. Le système limbique et l'hypothalamus intègrent les régulations nerveuse et hormonale. Des chats stressés par des chiens sécrètent plus de cortisol."
+          }
         }
       ],
       "exercises": [
@@ -1379,6 +1691,30 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La liste de la leçon commence par identifier le problème posé, avant l'analyse des options et la prise de conseils."
+        },
+        {
+          "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_relier",
+          "type": "match",
+          "prompt": "Intégration neuro-hormonale, stress et émotion : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Stress",
+              "right": "Alarme puis défense et adaptation"
+            },
+            {
+              "left": "Émotion",
+              "right": "Réaction affective brève et intense"
+            },
+            {
+              "left": "Intégrateurs neuro-hormonaux",
+              "right": "Système limbique et hypothalamus"
+            },
+            {
+              "left": "Chats face à des chiens",
+              "right": "Plus de cortisol sécrété"
+            }
+          ],
+          "explanation": "Le stress est un état d'alarme puis de défense et d'adaptation ; l'émotion, une réaction affective transitoire et intense. Le système limbique et l'hypothalamus intègrent les régulations nerveuse et hormonale. Des chats stressés par des chiens sécrètent plus de cortisol."
         }
       ]
     }

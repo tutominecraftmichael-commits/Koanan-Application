@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La structure grumeleuse laisse circuler l’eau et l’air, ce qui favorise le développement de la plante."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le complexe argilo-humique",
+          "stepTheme": "Retenir : relier le complexe argilo-humique",
+          "stepBadge": "Retenir : relier le complexe argilo-humique",
+          "paragraphText": "Sans cation, l'argile et l'humus restent dispersés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l03_echanges_ions_sol_p01_relier",
+            "type": "match",
+            "prompt": "La formation du complexe argilo-humique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Complexe argilo-humique",
+                "right": "Argile + humus + cations"
+              },
+              {
+                "left": "Colloïdes",
+                "right": "Particules qui restent dispersées dans l'eau"
+              },
+              {
+                "left": "Ions calcium",
+                "right": "Associent argile et humus en flocons"
+              },
+              {
+                "left": "Structure grumeleuse",
+                "right": "Sol fragmentaire favorable aux plantes"
+              }
+            ],
+            "explanation": "L'argile et l'humus sont des colloïdes : seuls dans l'eau, ils restent dispersés. En présence de calcium, ils s'associent en flocons qui forment le complexe argilo-humique. Ce complexe donne au sol une structure grumeleuse, favorable à la plante et au rendement."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La structure grumeleuse laisse circuler l’eau et l’air, ce qui favorise le développement de la plante."
+        },
+        {
+          "id": "premiere_c_svt_l03_echanges_ions_sol_p01_relier",
+          "type": "match",
+          "prompt": "La formation du complexe argilo-humique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Complexe argilo-humique",
+              "right": "Argile + humus + cations"
+            },
+            {
+              "left": "Colloïdes",
+              "right": "Particules qui restent dispersées dans l'eau"
+            },
+            {
+              "left": "Ions calcium",
+              "right": "Associent argile et humus en flocons"
+            },
+            {
+              "left": "Structure grumeleuse",
+              "right": "Sol fragmentaire favorable aux plantes"
+            }
+          ],
+          "explanation": "L'argile et l'humus sont des colloïdes : seuls dans l'eau, ils restent dispersés. En présence de calcium, ils s'associent en flocons qui forment le complexe argilo-humique. Ce complexe donne au sol une structure grumeleuse, favorable à la plante et au rendement."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Les ions chlorure, négatifs, ne sont pas échangés par le complexe électronégatif."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le pont calcique",
+          "stepTheme": "Retenir : relier le pont calcique",
+          "stepBadge": "Retenir : relier le pont calcique",
+          "paragraphText": "Deux particules électronégatives ne peuvent pas s'unir seules.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l03_echanges_ions_sol_p02_relier",
+            "type": "match",
+            "prompt": "La floculation et le pont calcique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Argile et humus",
+                "right": "Colloïdes électronégatifs"
+              },
+              {
+                "left": "Pont calcique",
+                "right": "Cations qui lient l'argile à l'humus"
+              },
+              {
+                "left": "Micelles d'humus",
+                "right": "Enveloppe protectrice autour de l'argile"
+              },
+              {
+                "left": "Ions chlorure dans l'expérience de Way",
+                "right": "Non échangés, leur nombre ne change pas"
+              }
+            ],
+            "explanation": "Argile et humus sont chargés négativement : ils ne peuvent s'associer que grâce aux cations, en particulier le calcium, qui forment le pont calcique. Les micelles d'humus entourent alors celles de l'argile. Les charges négatives du complexe fixent d'abord les cations : dans l'expérience de Way, les anions chlorure ne sont pas échangés."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Les ions chlorure, négatifs, ne sont pas échangés par le complexe électronégatif."
+        },
+        {
+          "id": "premiere_c_svt_l03_echanges_ions_sol_p02_relier",
+          "type": "match",
+          "prompt": "La floculation et le pont calcique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Argile et humus",
+              "right": "Colloïdes électronégatifs"
+            },
+            {
+              "left": "Pont calcique",
+              "right": "Cations qui lient l'argile à l'humus"
+            },
+            {
+              "left": "Micelles d'humus",
+              "right": "Enveloppe protectrice autour de l'argile"
+            },
+            {
+              "left": "Ions chlorure dans l'expérience de Way",
+              "right": "Non échangés, leur nombre ne change pas"
+            }
+          ],
+          "explanation": "Argile et humus sont chargés négativement : ils ne peuvent s'associer que grâce aux cations, en particulier le calcium, qui forment le pont calcique. Les micelles d'humus entourent alors celles de l'argile. Les charges négatives du complexe fixent d'abord les cations : dans l'expérience de Way, les anions chlorure ne sont pas échangés."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’absorption par les plantes et un important lessivage appauvrissent la solution du sol en ions."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les échanges complexe–solution",
+          "stepTheme": "Retenir : relier les échanges complexe–solution",
+          "stepBadge": "Retenir : relier les échanges complexe–solution",
+          "paragraphText": "Le complexe agit comme un réservoir qui rétablit l'équilibre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l03_echanges_ions_sol_p03_relier",
+            "type": "match",
+            "prompt": "Les échanges entre le complexe et la solution du sol : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Complexe adsorbant",
+                "right": "Colloïdes chargés qui retiennent les ions"
+              },
+              {
+                "left": "Équilibre ionique",
+                "right": "Permanent entre complexe et solution"
+              },
+              {
+                "left": "Déficit d'ions dans la solution du sol",
+                "right": "Le complexe libère des ions"
+              },
+              {
+                "left": "Adsorption",
+                "right": "Fixation des ions à la surface du complexe"
+              }
+            ],
+            "explanation": "Un équilibre permanent existe entre les ions du complexe et ceux de la solution du sol. Si la solution s'appauvrit (absorption par les plantes, lessivage), le complexe libère des ions : c'est la désorption. Si elle s'enrichit (engrais, amendements), il en fixe : c'est l'adsorption."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’absorption par les plantes et un important lessivage appauvrissent la solution du sol en ions."
+        },
+        {
+          "id": "premiere_c_svt_l03_echanges_ions_sol_p03_relier",
+          "type": "match",
+          "prompt": "Les échanges entre le complexe et la solution du sol : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Complexe adsorbant",
+              "right": "Colloïdes chargés qui retiennent les ions"
+            },
+            {
+              "left": "Équilibre ionique",
+              "right": "Permanent entre complexe et solution"
+            },
+            {
+              "left": "Déficit d'ions dans la solution du sol",
+              "right": "Le complexe libère des ions"
+            },
+            {
+              "left": "Adsorption",
+              "right": "Fixation des ions à la surface du complexe"
+            }
+          ],
+          "explanation": "Un équilibre permanent existe entre les ions du complexe et ceux de la solution du sol. Si la solution s'appauvrit (absorption par les plantes, lessivage), le complexe libère des ions : c'est la désorption. Si elle s'enrichit (engrais, amendements), il en fixe : c'est l'adsorption."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Grâce aux échanges, le complexe met les ions à la disposition des plantes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le rôle du complexe pour les plantes",
+          "stepTheme": "Retenir : relier le rôle du complexe pour les plantes",
+          "stepBadge": "Retenir : relier le rôle du complexe pour les plantes",
+          "paragraphText": "Le complexe met des ions à la disposition des racines.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l03_echanges_ions_sol_p04_relier",
+            "type": "match",
+            "prompt": "Le complexe argilo-humique, les plantes et le rendement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Complexe riche en ions",
+                "right": "Il en libère dans la solution du sol"
+              },
+              {
+                "left": "Complexe pauvre en ions",
+                "right": "Il fixe des ions de la solution"
+              },
+              {
+                "left": "Altération de la roche mère",
+                "right": "Source d'ions minéraux du sol"
+              },
+              {
+                "left": "Bon complexe argilo-humique",
+                "right": "Meilleur rendement des cultures"
+              }
+            ],
+            "explanation": "Le complexe est un réservoir d'ions échangeables : riche, il en libère pour alimenter les plantes ; pauvre, il en fixe pour reconstituer sa réserve. Les ions du sol viennent de l'altération de la roche mère et de la minéralisation de la matière organique. Un bon complexe favorise donc un bon rendement."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Grâce aux échanges, le complexe met les ions à la disposition des plantes."
+        },
+        {
+          "id": "premiere_c_svt_l03_echanges_ions_sol_p04_relier",
+          "type": "match",
+          "prompt": "Le complexe argilo-humique, les plantes et le rendement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Complexe riche en ions",
+              "right": "Il en libère dans la solution du sol"
+            },
+            {
+              "left": "Complexe pauvre en ions",
+              "right": "Il fixe des ions de la solution"
+            },
+            {
+              "left": "Altération de la roche mère",
+              "right": "Source d'ions minéraux du sol"
+            },
+            {
+              "left": "Bon complexe argilo-humique",
+              "right": "Meilleur rendement des cultures"
+            }
+          ],
+          "explanation": "Le complexe est un réservoir d'ions échangeables : riche, il en libère pour alimenter les plantes ; pauvre, il en fixe pour reconstituer sa réserve. Les ions du sol viennent de l'altération de la roche mère et de la minéralisation de la matière organique. Un bon complexe favorise donc un bon rendement."
         }
       ]
     }

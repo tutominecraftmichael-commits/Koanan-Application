@@ -161,6 +161,38 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "correctAnswerIndex": 2,
             "explanation": "Le port de San-Pedro est une réalisation du projet ARSO, l'aménagement de la région du sud-ouest."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'aménagement et ses objectifs",
+          "stepTheme": "Retenir : relier l'aménagement et ses objectifs",
+          "stepBadge": "Retenir : relier l'aménagement et ses objectifs",
+          "paragraphText": "Aménager le territoire, c'est le transformer au bénéfice de la population.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_relier",
+            "type": "match",
+            "prompt": "L'aménagement du territoire et ses objectifs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aménagement du territoire",
+                "right": "Transformer le territoire pour la population"
+              },
+              {
+                "left": "Objectif économique",
+                "right": "Mettre en valeur les ressources, créer des richesses"
+              },
+              {
+                "left": "Objectif politique",
+                "right": "Asseoir la souveraineté de l'État"
+              },
+              {
+                "left": "Port de San-Pedro",
+                "right": "Réalisation du projet ARSO"
+              }
+            ],
+            "explanation": "Aménager le territoire, c'est le transformer en réalisant des infrastructures économiques et sociales pour la population ; ce n'est pas le découpage administratif. Les objectifs économiques visent à mettre en valeur les ressources et à créer des richesses ; les objectifs politiques, à asseoir la souveraineté de l'État. Le port de San-Pedro est né du projet ARSO."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le port de San-Pedro est une réalisation du projet ARSO, l'aménagement de la région du sud-ouest."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_relier",
+          "type": "match",
+          "prompt": "L'aménagement du territoire et ses objectifs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aménagement du territoire",
+              "right": "Transformer le territoire pour la population"
+            },
+            {
+              "left": "Objectif économique",
+              "right": "Mettre en valeur les ressources, créer des richesses"
+            },
+            {
+              "left": "Objectif politique",
+              "right": "Asseoir la souveraineté de l'État"
+            },
+            {
+              "left": "Port de San-Pedro",
+              "right": "Réalisation du projet ARSO"
+            }
+          ],
+          "explanation": "Aménager le territoire, c'est le transformer en réalisant des infrastructures économiques et sociales pour la population ; ce n'est pas le découpage administratif. Les objectifs économiques visent à mettre en valeur les ressources et à créer des richesses ; les objectifs politiques, à asseoir la souveraineté de l'État. Le port de San-Pedro est né du projet ARSO."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "C'est l'un des impacts de l'aménagement énumérés dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types d'objectifs",
+          "stepTheme": "Retenir : relier les types d'objectifs",
+          "stepBadge": "Retenir : relier les types d'objectifs",
+          "paragraphText": "L'aménagement poursuit trois familles d'objectifs.\nAvant de continuer, vérifie que tu sais relier chaque action à son type d'objectif, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_relier",
+            "type": "match",
+            "prompt": "Les objectifs de l'aménagement du territoire : relie chaque action à son type d'objectif ou à son effet.",
+            "pairs": [
+              {
+                "left": "Créer des richesses",
+                "right": "Objectif économique"
+              },
+              {
+                "left": "Lutter contre l'instabilité politique",
+                "right": "Objectif politique"
+              },
+              {
+                "left": "Corriger les déséquilibres régionaux",
+                "right": "Objectif social"
+              },
+              {
+                "left": "Complexes sucriers du Nord",
+                "right": "Rattrapage d'une région défavorisée"
+              }
+            ],
+            "explanation": "Produire et équiper relève de l'objectif économique ; stabiliser et asseoir la souveraineté, de l'objectif politique. L'objectif social vise à lutter contre la pauvreté, à corriger les déséquilibres régionaux et à améliorer la vie du monde rural. Dans le Nord, les complexes sucriers et les centres de la CIDT ont apporté des infrastructures."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est l'un des impacts de l'aménagement énumérés dans la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_relier",
+          "type": "match",
+          "prompt": "Les objectifs de l'aménagement du territoire : relie chaque action à son type d'objectif ou à son effet.",
+          "pairs": [
+            {
+              "left": "Créer des richesses",
+              "right": "Objectif économique"
+            },
+            {
+              "left": "Lutter contre l'instabilité politique",
+              "right": "Objectif politique"
+            },
+            {
+              "left": "Corriger les déséquilibres régionaux",
+              "right": "Objectif social"
+            },
+            {
+              "left": "Complexes sucriers du Nord",
+              "right": "Rattrapage d'une région défavorisée"
+            }
+          ],
+          "explanation": "Produire et équiper relève de l'objectif économique ; stabiliser et asseoir la souveraineté, de l'objectif politique. L'objectif social vise à lutter contre la pauvreté, à corriger les déséquilibres régionaux et à améliorer la vie du monde rural. Dans le Nord, les complexes sucriers et les centres de la CIDT ont apporté des infrastructures."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "La leçon désigne Odienné comme centre pilote de la riziculture irriguée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les opérations agro-industrielles",
+          "stepTheme": "Retenir : relier les opérations agro-industrielles",
+          "stepBadge": "Retenir : relier les opérations agro-industrielles",
+          "paragraphText": "De 1960 à la fin des années 80, l'aménagement passe du Sud forestier aux savanes du Nord.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_relier",
+            "type": "match",
+            "prompt": "Les opérations agro-industrielles de 1960 à la fin des années 80 : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Avant 1970",
+                "right": "Plantations du Sud forestier"
+              },
+              {
+                "left": "Après 1970",
+                "right": "Rattrapage des savanes du Nord"
+              },
+              {
+                "left": "CIDT",
+                "right": "Encadrement de la culture du coton"
+              },
+              {
+                "left": "Odienné",
+                "right": "Centre pilote de la riziculture irriguée"
+              }
+            ],
+            "explanation": "Avant 1970, les sociétés d'État créent de grandes plantations dans le Sud forestier (hévéa, coco, ananas, banane douce, palmier), à côté du café et du cacao paysans. Après 1970, on rattrape les savanes du Nord : plan sucrier dès 1971, coton encadré par la CIDT, riziculture irriguée avec Odienné comme centre pilote."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon désigne Odienné comme centre pilote de la riziculture irriguée."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_relier",
+          "type": "match",
+          "prompt": "Les opérations agro-industrielles de 1960 à la fin des années 80 : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Avant 1970",
+              "right": "Plantations du Sud forestier"
+            },
+            {
+              "left": "Après 1970",
+              "right": "Rattrapage des savanes du Nord"
+            },
+            {
+              "left": "CIDT",
+              "right": "Encadrement de la culture du coton"
+            },
+            {
+              "left": "Odienné",
+              "right": "Centre pilote de la riziculture irriguée"
+            }
+          ],
+          "explanation": "Avant 1970, les sociétés d'État créent de grandes plantations dans le Sud forestier (hévéa, coco, ananas, banane douce, palmier), à côté du café et du cacao paysans. Après 1970, on rattrape les savanes du Nord : plan sucrier dès 1971, coton encadré par la CIDT, riziculture irriguée avec Odienné comme centre pilote."
         }
       ]
     },
@@ -843,6 +1011,38 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "correctAnswerIndex": 1,
             "explanation": "Taï figure parmi les localités limitrophes couvertes, avec Guiglo, Grand-Béréby, Tabou et Fresco."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fêtes tournantes et ARSO",
+          "stepTheme": "Retenir : relier fêtes tournantes et ARSO",
+          "stepBadge": "Retenir : relier fêtes tournantes et ARSO",
+          "paragraphText": "Deux politiques ont équipé l'intérieur et le Sud-ouest du pays.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_relier",
+            "type": "match",
+            "prompt": "Les fêtes tournantes et l'aménagement du Sud-ouest : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Fêtes tournantes",
+                "right": "Équiper les villes de l'intérieur"
+              },
+              {
+                "left": "1981",
+                "right": "Interruption des fêtes tournantes"
+              },
+              {
+                "left": "22 décembre 1969",
+                "right": "Création de l'ARSO"
+              },
+              {
+                "left": "San-Pedro et Sassandra",
+                "right": "Zone couverte par l'ARSO"
+              }
+            ],
+            "explanation": "À partir de 1960, les fêtes nationales tournantes sont célébrées dans les villes de l'intérieur pour les équiper ; la crise économique les interrompt en 1981. L'ARSO, société d'État créée le 22 décembre 1969, conçoit et exécute l'aménagement du Sud-ouest : San-Pedro, Sassandra et les localités voisines."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1123,30 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           ],
           "correctAnswerIndex": 1,
           "explanation": "Taï figure parmi les localités limitrophes couvertes, avec Guiglo, Grand-Béréby, Tabou et Fresco."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_relier",
+          "type": "match",
+          "prompt": "Les fêtes tournantes et l'aménagement du Sud-ouest : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Fêtes tournantes",
+              "right": "Équiper les villes de l'intérieur"
+            },
+            {
+              "left": "1981",
+              "right": "Interruption des fêtes tournantes"
+            },
+            {
+              "left": "22 décembre 1969",
+              "right": "Création de l'ARSO"
+            },
+            {
+              "left": "San-Pedro et Sassandra",
+              "right": "Zone couverte par l'ARSO"
+            }
+          ],
+          "explanation": "À partir de 1960, les fêtes nationales tournantes sont célébrées dans les villes de l'intérieur pour les équiper ; la crise économique les interrompt en 1981. L'ARSO, société d'État créée le 22 décembre 1969, conçoit et exécute l'aménagement du Sud-ouest : San-Pedro, Sassandra et les localités voisines."
         }
       ]
     },
@@ -1070,6 +1294,38 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "correctAnswerIndex": 3,
             "explanation": "Le barrage de pêche réalisé par l'État se trouve à Sakassou, dans le Centre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'aménagement du Centre",
+          "stepTheme": "Retenir : relier l'aménagement du Centre",
+          "stepBadge": "Retenir : relier l'aménagement du Centre",
+          "paragraphText": "Le Centre du pays a été aménagé autour du fleuve Bandama.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_relier",
+            "type": "match",
+            "prompt": "L'aménagement du Centre par l'AVB : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "AVB",
+                "right": "Aménagement de la Vallée du Bandama"
+              },
+              {
+                "left": "8 juillet 1969",
+                "right": "Création de l'AVB"
+              },
+              {
+                "left": "Début des années 80",
+                "right": "Dissolution de l'AVB"
+              },
+              {
+                "left": "Sakassou",
+                "right": "Barrage de pêche réalisé par l'État"
+              }
+            ],
+            "explanation": "L'AVB, Aménagement de la Vallée du Bandama, est créée le 8 juillet 1969 et dissoute au début des années 80. Elle aménage les eaux du Bandama (habitats, ouvrages hydroélectriques) et élabore une stratégie agricole, d'élevage, de pêche et d'urbanisation. Le barrage de pêche de Sakassou illustre ce volet."
+          }
         }
       ],
       "exercises": [
@@ -1150,6 +1406,30 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le barrage de pêche réalisé par l'État se trouve à Sakassou, dans le Centre."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_relier",
+          "type": "match",
+          "prompt": "L'aménagement du Centre par l'AVB : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "AVB",
+              "right": "Aménagement de la Vallée du Bandama"
+            },
+            {
+              "left": "8 juillet 1969",
+              "right": "Création de l'AVB"
+            },
+            {
+              "left": "Début des années 80",
+              "right": "Dissolution de l'AVB"
+            },
+            {
+              "left": "Sakassou",
+              "right": "Barrage de pêche réalisé par l'État"
+            }
+          ],
+          "explanation": "L'AVB, Aménagement de la Vallée du Bandama, est créée le 8 juillet 1969 et dissoute au début des années 80. Elle aménage les eaux du Bandama (habitats, ouvrages hydroélectriques) et élabore une stratégie agricole, d'élevage, de pêche et d'urbanisation. Le barrage de pêche de Sakassou illustre ce volet."
         }
       ]
     },
@@ -1298,6 +1578,38 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
             "correctAnswerIndex": 0,
             "explanation": "Écoles, dispensaires, marchés, terrains de sport et routes sont les équipements collectifs énumérés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le financement de l'aménagement",
+          "stepTheme": "Retenir : relier le financement de l'aménagement",
+          "stepBadge": "Retenir : relier le financement de l'aménagement",
+          "paragraphText": "L'impôt finance l'essentiel des projets d'aménagement.\nAvant de continuer, vérifie que tu sais relier chaque source à sa part ou à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_relier",
+            "type": "match",
+            "prompt": "Le financement de l'aménagement du territoire : relie chaque source à sa part ou à son rôle.",
+            "pairs": [
+              {
+                "left": "TVA",
+                "right": "12 % des impôts"
+              },
+              {
+                "left": "Impôts sur revenus et salaires",
+                "right": "15,2 % des impôts"
+              },
+              {
+                "left": "Impôts sur les entreprises",
+                "right": "10,2 % des impôts"
+              },
+              {
+                "left": "Capitaux privés étrangers",
+                "right": "Accompagnent l'État dans le financement"
+              }
+            ],
+            "explanation": "La fiscalité est la source principale du financement : TVA (12 %), impôts sur revenus et salaires (15,2 %), impôts sur les entreprises (10,2 %), taxes et droits divers. Les capitaux privés étrangers accompagnent l'État. Les populations en retirent des habitats, des équipements collectifs (écoles, dispensaires, marchés) et des revenus diversifiés."
+          }
         }
       ],
       "exercises": [
@@ -1378,6 +1690,30 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           ],
           "correctAnswerIndex": 0,
           "explanation": "Écoles, dispensaires, marchés, terrains de sport et routes sont les équipements collectifs énumérés."
+        },
+        {
+          "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_relier",
+          "type": "match",
+          "prompt": "Le financement de l'aménagement du territoire : relie chaque source à sa part ou à son rôle.",
+          "pairs": [
+            {
+              "left": "TVA",
+              "right": "12 % des impôts"
+            },
+            {
+              "left": "Impôts sur revenus et salaires",
+              "right": "15,2 % des impôts"
+            },
+            {
+              "left": "Impôts sur les entreprises",
+              "right": "10,2 % des impôts"
+            },
+            {
+              "left": "Capitaux privés étrangers",
+              "right": "Accompagnent l'État dans le financement"
+            }
+          ],
+          "explanation": "La fiscalité est la source principale du financement : TVA (12 %), impôts sur revenus et salaires (15,2 %), impôts sur les entreprises (10,2 %), taxes et droits divers. Les capitaux privés étrangers accompagnent l'État. Les populations en retirent des habitats, des équipements collectifs (écoles, dispensaires, marchés) et des revenus diversifiés."
         }
       ]
     }

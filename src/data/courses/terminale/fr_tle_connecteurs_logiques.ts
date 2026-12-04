@@ -161,6 +161,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Donc » appartient à la liste des conjonctions de coordination : mais, ou, et, donc, or, ni, car."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les classes de connecteurs",
+          "stepTheme": "Retenir : relier les classes de connecteurs",
+          "stepBadge": "Retenir : relier les classes de connecteurs",
+          "paragraphText": "Les connecteurs se classent selon leur nature grammaticale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_relier",
+            "type": "match",
+            "prompt": "Définir les connecteurs logiques et les reconnaître par leur classe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Connecteur logique",
+                "right": "Mot invariable qui relie des idées"
+              },
+              {
+                "left": "« car » dans « absent car malade »",
+                "right": "Conjonction de coordination"
+              },
+              {
+                "left": "« pourvu que »",
+                "right": "Conjonction de subordination"
+              },
+              {
+                "left": "Place d'une conjonction de subordination",
+                "right": "En tête de proposition"
+              }
+            ],
+            "explanation": "Un connecteur logique est invariable et assure la progression logique. Les conjonctions de coordination sont mais, ou, et, donc, or, ni, car. Les conjonctions de subordination, comme « pourvu que », se placent en tête de proposition. « Donc » reste une conjonction de coordination."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Donc » appartient à la liste des conjonctions de coordination : mais, ou, et, donc, or, ni, car."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_relier",
+          "type": "match",
+          "prompt": "Définir les connecteurs logiques et les reconnaître par leur classe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Connecteur logique",
+              "right": "Mot invariable qui relie des idées"
+            },
+            {
+              "left": "« car » dans « absent car malade »",
+              "right": "Conjonction de coordination"
+            },
+            {
+              "left": "« pourvu que »",
+              "right": "Conjonction de subordination"
+            },
+            {
+              "left": "Place d'une conjonction de subordination",
+              "right": "En tête de proposition"
+            }
+          ],
+          "explanation": "Un connecteur logique est invariable et assure la progression logique. Les conjonctions de coordination sont mais, ou, et, donc, or, ni, car. Les conjonctions de subordination, comme « pourvu que », se placent en tête de proposition. « Donc » reste une conjonction de coordination."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "« Donc » appartient à la liste des conjonctions de coordination, comme dans l'exemple du ciel nuageux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier adverbes et prépositions",
+          "stepTheme": "Retenir : relier adverbes et prépositions",
+          "stepBadge": "Retenir : relier adverbes et prépositions",
+          "paragraphText": "Les adverbes de liaison et les prépositions sont aussi des connecteurs.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_relier",
+            "type": "match",
+            "prompt": "Adverbes de liaison et prépositions : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« pourtant », « cependant », « d'abord »",
+                "right": "Adverbes de liaison"
+              },
+              {
+                "left": "« malgré », « grâce à », « à cause de »",
+                "right": "Prépositions"
+              },
+              {
+                "left": "Ce que suit « malgré »",
+                "right": "Un groupe nominal"
+              },
+              {
+                "left": "Ce que suit « bien que »",
+                "right": "Une proposition subordonnée"
+              }
+            ],
+            "explanation": "« Pourtant », « cependant », « d'abord » sont des adverbes de liaison. « Malgré », « grâce à », « à cause de » sont des prépositions : elles introduisent un groupe nominal. « Bien que », conjonction de subordination, introduit une proposition. Méthode : regarder ce que le connecteur introduit."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "« Donc » appartient à la liste des conjonctions de coordination, comme dans l'exemple du ciel nuageux."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_relier",
+          "type": "match",
+          "prompt": "Adverbes de liaison et prépositions : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« pourtant », « cependant », « d'abord »",
+              "right": "Adverbes de liaison"
+            },
+            {
+              "left": "« malgré », « grâce à », « à cause de »",
+              "right": "Prépositions"
+            },
+            {
+              "left": "Ce que suit « malgré »",
+              "right": "Un groupe nominal"
+            },
+            {
+              "left": "Ce que suit « bien que »",
+              "right": "Une proposition subordonnée"
+            }
+          ],
+          "explanation": "« Pourtant », « cependant », « d'abord » sont des adverbes de liaison. « Malgré », « grâce à », « à cause de » sont des prépositions : elles introduisent un groupe nominal. « Bien que », conjonction de subordination, introduit une proposition. Méthode : regarder ce que le connecteur introduit."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Si bien que », placé après le fait « il fait froid », est un connecteur de conséquence : le pull est le résultat du froid. « Parce que » marquerait la cause, « bien que » et « pourtant » l'opposition."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier cause et conséquence",
+          "stepTheme": "Retenir : relier cause et conséquence",
+          "stepBadge": "Retenir : relier cause et conséquence",
+          "paragraphText": "La cause justifie, la conséquence donne le résultat.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_relier",
+            "type": "match",
+            "prompt": "Cause et conséquence ; phrase : « Il pleut, par conséquent je ne vais pas venir » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Rapport de cause",
+                "right": "Apporte une justification"
+              },
+              {
+                "left": "Rapport de conséquence",
+                "right": "Donne le résultat d'un fait"
+              },
+              {
+                "left": "La cause dans la phrase",
+                "right": "« Il pleut »"
+              },
+              {
+                "left": "La conséquence dans la phrase",
+                "right": "« je ne vais pas venir »"
+              }
+            ],
+            "explanation": "Les connecteurs de cause (car, parce que, puisque, comme) apportent une justification ; ceux de conséquence (donc, par conséquent, si bien que) donnent un résultat. Dans la phrase, la pluie est le fait premier, la cause ; la décision de ne pas venir est la conséquence."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Si bien que », placé après le fait « il fait froid », est un connecteur de conséquence : le pull est le résultat du froid. « Parce que » marquerait la cause, « bien que » et « pourtant » l'opposition."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_relier",
+          "type": "match",
+          "prompt": "Cause et conséquence ; phrase : « Il pleut, par conséquent je ne vais pas venir » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Rapport de cause",
+              "right": "Apporte une justification"
+            },
+            {
+              "left": "Rapport de conséquence",
+              "right": "Donne le résultat d'un fait"
+            },
+            {
+              "left": "La cause dans la phrase",
+              "right": "« Il pleut »"
+            },
+            {
+              "left": "La conséquence dans la phrase",
+              "right": "« je ne vais pas venir »"
+            }
+          ],
+          "explanation": "Les connecteurs de cause (car, parce que, puisque, comme) apportent une justification ; ceux de conséquence (donc, par conséquent, si bien que) donnent un résultat. Dans la phrase, la pluie est le fait premier, la cause ; la décision de ne pas venir est la conséquence."
         }
       ]
     },
@@ -843,6 +1011,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "« Malgré » est suivi du groupe nominal « la pluie » et marque l'opposition entre la pluie et la tenue de la fête."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier opposition et addition",
+          "stepTheme": "Retenir : relier opposition et addition",
+          "stepBadge": "Retenir : relier opposition et addition",
+          "paragraphText": "Chaque connecteur marque un rapport logique précis.\nAvant de continuer, vérifie que tu sais relier chaque connecteur à son rapport, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_relier",
+            "type": "match",
+            "prompt": "Valeurs des connecteurs logiques : relie chaque connecteur au rapport qu'il exprime.",
+            "pairs": [
+              {
+                "left": "« cependant »",
+                "right": "Opposition"
+              },
+              {
+                "left": "« de surcroît »",
+                "right": "Addition"
+              },
+              {
+                "left": "« puisque »",
+                "right": "Cause"
+              },
+              {
+                "left": "« si bien que »",
+                "right": "Conséquence"
+              }
+            ],
+            "explanation": "« Cependant », comme « pourtant », « bien que » ou « certes », marque l'opposition ou la concession. « De surcroît », comme « de plus » ou « d'ailleurs », ajoute une idée. « Puisque » justifie : c'est une cause. « Si bien que » introduit un résultat : c'est une conséquence."
+          }
         }
       ],
       "exercises": [
@@ -923,6 +1123,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "« Malgré » est suivi du groupe nominal « la pluie » et marque l'opposition entre la pluie et la tenue de la fête."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_relier",
+          "type": "match",
+          "prompt": "Valeurs des connecteurs logiques : relie chaque connecteur au rapport qu'il exprime.",
+          "pairs": [
+            {
+              "left": "« cependant »",
+              "right": "Opposition"
+            },
+            {
+              "left": "« de surcroît »",
+              "right": "Addition"
+            },
+            {
+              "left": "« puisque »",
+              "right": "Cause"
+            },
+            {
+              "left": "« si bien que »",
+              "right": "Conséquence"
+            }
+          ],
+          "explanation": "« Cependant », comme « pourtant », « bien que » ou « certes », marque l'opposition ou la concession. « De surcroît », comme « de plus » ou « d'ailleurs », ajoute une idée. « Puisque » justifie : c'est une cause. « Si bien que » introduit un résultat : c'est une conséquence."
         }
       ]
     },
@@ -1070,6 +1294,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Au cas où » est un connecteur de condition qui introduit une proposition subordonnée ; les autres phrases relèvent de l'addition, de la conséquence et de l'ordre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier condition et but",
+          "stepTheme": "Retenir : relier condition et but",
+          "stepBadge": "Retenir : relier condition et but",
+          "paragraphText": "« Pourvu que » et « pour que » se ressemblent, mais ne disent pas la même chose.\nAvant de continuer, vérifie que tu sais relier chaque connecteur à son rapport, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_relier",
+            "type": "match",
+            "prompt": "Connecteurs de condition, de but et autres rapports : relie chaque connecteur au rapport qu'il exprime.",
+            "pairs": [
+              {
+                "left": "« pourvu que »",
+                "right": "Condition"
+              },
+              {
+                "left": "« pour que »",
+                "right": "But"
+              },
+              {
+                "left": "« bien que »",
+                "right": "Concession"
+              },
+              {
+                "left": "« parce que »",
+                "right": "Justification (cause)"
+              }
+            ],
+            "explanation": "« Pourvu que », comme « si » ou « à condition de », pose une condition. « Pour que », comme « afin que » ou « de peur que », annonce une finalité : le but. « Bien que » concède ; « parce que » justifie. Ne confonds pas « pourvu que » (condition) et « pour que » (but)."
+          }
         }
       ],
       "exercises": [
@@ -1150,6 +1406,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Au cas où » est un connecteur de condition qui introduit une proposition subordonnée ; les autres phrases relèvent de l'addition, de la conséquence et de l'ordre."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_relier",
+          "type": "match",
+          "prompt": "Connecteurs de condition, de but et autres rapports : relie chaque connecteur au rapport qu'il exprime.",
+          "pairs": [
+            {
+              "left": "« pourvu que »",
+              "right": "Condition"
+            },
+            {
+              "left": "« pour que »",
+              "right": "But"
+            },
+            {
+              "left": "« bien que »",
+              "right": "Concession"
+            },
+            {
+              "left": "« parce que »",
+              "right": "Justification (cause)"
+            }
+          ],
+          "explanation": "« Pourvu que », comme « si » ou « à condition de », pose une condition. « Pour que », comme « afin que » ou « de peur que », annonce une finalité : le but. « Bien que » concède ; « parce que » justifie. Ne confonds pas « pourvu que » (condition) et « pour que » (but)."
         }
       ]
     },
@@ -1297,6 +1577,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Donc » est dans la liste des conjonctions de coordination, puis dans celles de la conséquence et de la conclusion : sa valeur dépend du contexte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier ordre, conclusion et comparaison",
+          "stepTheme": "Retenir : relier ordre, conclusion et comparaison",
+          "stepBadge": "Retenir : relier ordre, conclusion et comparaison",
+          "paragraphText": "Certains connecteurs structurent le discours ou le ferment.\nAvant de continuer, vérifie que tu sais relier chaque connecteur à son rapport, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_relier",
+            "type": "match",
+            "prompt": "Rapports d'ordre, de conclusion et de comparaison : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« d'abord », « ensuite », « enfin »",
+                "right": "Ordre des arguments"
+              },
+              {
+                "left": "« en somme », « pour conclure »",
+                "right": "Conclusion"
+              },
+              {
+                "left": "« ronde comme une belle montre »",
+                "right": "Comparaison"
+              },
+              {
+                "left": "« donc »",
+                "right": "Coordination, et aussi conclusion"
+              }
+            ],
+            "explanation": "« D'abord », « ensuite », « enfin » ordonnent les arguments. « En somme » et « pour conclure » ferment le discours. « Comme » met en rapport la mer et une montre : c'est une comparaison. « Donc » est une conjonction de coordination, que la leçon range aussi parmi les connecteurs de conclusion."
+          }
         }
       ],
       "exercises": [
@@ -1377,6 +1689,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Donc » est dans la liste des conjonctions de coordination, puis dans celles de la conséquence et de la conclusion : sa valeur dépend du contexte."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_relier",
+          "type": "match",
+          "prompt": "Rapports d'ordre, de conclusion et de comparaison : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« d'abord », « ensuite », « enfin »",
+              "right": "Ordre des arguments"
+            },
+            {
+              "left": "« en somme », « pour conclure »",
+              "right": "Conclusion"
+            },
+            {
+              "left": "« ronde comme une belle montre »",
+              "right": "Comparaison"
+            },
+            {
+              "left": "« donc »",
+              "right": "Coordination, et aussi conclusion"
+            }
+          ],
+          "explanation": "« D'abord », « ensuite », « enfin » ordonnent les arguments. « En somme » et « pour conclure » ferment le discours. « Comme » met en rapport la mer et une montre : c'est une comparaison. « Donc » est une conjonction de coordination, que la leçon range aussi parmi les connecteurs de conclusion."
         }
       ]
     },
@@ -1524,6 +1860,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon distingue les connecteurs explicites des rapports implicites, déduits du contexte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier explicite et implicite",
+          "stepTheme": "Retenir : relier explicite et implicite",
+          "stepBadge": "Retenir : relier explicite et implicite",
+          "paragraphText": "Un lien logique peut être dit ou sous-entendu.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_relier",
+            "type": "match",
+            "prompt": "Connecteurs explicites et connecteurs implicites : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Connecteur explicite",
+                "right": "Le lien est dit clairement"
+              },
+              {
+                "left": "Lien implicite",
+                "right": "Il se déduit du contexte"
+              },
+              {
+                "left": "Découpage en paragraphes",
+                "right": "Révèle l'argumentation de l'auteur"
+              },
+              {
+                "left": "Aucun connecteur entre deux idées",
+                "right": "Le lien peut rester implicite"
+              }
+            ],
+            "explanation": "Un connecteur explicite dit le lien sans non-dit. Un lien implicite se déduit de la ponctuation, de la disposition du texte (les paragraphes) ou de l'énonciation (pronoms, temps verbaux). L'absence de connecteur ne veut pas dire l'absence de lien."
+          }
         }
       ],
       "exercises": [
@@ -1604,6 +1972,30 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon distingue les connecteurs explicites des rapports implicites, déduits du contexte."
+        },
+        {
+          "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_relier",
+          "type": "match",
+          "prompt": "Connecteurs explicites et connecteurs implicites : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Connecteur explicite",
+              "right": "Le lien est dit clairement"
+            },
+            {
+              "left": "Lien implicite",
+              "right": "Il se déduit du contexte"
+            },
+            {
+              "left": "Découpage en paragraphes",
+              "right": "Révèle l'argumentation de l'auteur"
+            },
+            {
+              "left": "Aucun connecteur entre deux idées",
+              "right": "Le lien peut rester implicite"
+            }
+          ],
+          "explanation": "Un connecteur explicite dit le lien sans non-dit. Un lien implicite se déduit de la ponctuation, de la disposition du texte (les paragraphes) ou de l'énonciation (pronoms, temps verbaux). L'absence de connecteur ne veut pas dire l'absence de lien."
         }
       ]
     }

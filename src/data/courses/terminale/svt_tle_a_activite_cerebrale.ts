@@ -160,6 +160,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La mémoire est citée dans la liste des manifestations de l'activité cérébrale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les aires motrices",
+          "stepTheme": "Retenir : relier les aires motrices",
+          "stepBadge": "Retenir : relier les aires motrices",
+          "paragraphText": "Le cerveau est divisé en lobes, chacun avec ses aires.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l02_activite_cerebrale_p01_relier",
+            "type": "match",
+            "prompt": "Les lobes et les aires motrices du cerveau : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nombre de lobes cérébraux",
+                "right": "Quatre"
+              },
+              {
+                "left": "Aire motrice",
+                "right": "Mouvements intentionnels"
+              },
+              {
+                "left": "Aire psychomotrice",
+                "right": "Coordination, écriture, langage parlé"
+              },
+              {
+                "left": "Aires motrices",
+                "right": "En avant du sillon de Rolando"
+              }
+            ],
+            "explanation": "Le cerveau compte quatre lobes : frontal, pariétal, occipital et temporal. Les aires motrices sont dans le lobe frontal, en avant du sillon de Rolando : l'aire motrice commande les mouvements intentionnels, l'aire psychomotrice coordonne les mouvements, l'écriture et le langage parlé."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +272,30 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La mémoire est citée dans la liste des manifestations de l'activité cérébrale."
+        },
+        {
+          "id": "terminale_a1_svt_l02_activite_cerebrale_p01_relier",
+          "type": "match",
+          "prompt": "Les lobes et les aires motrices du cerveau : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nombre de lobes cérébraux",
+              "right": "Quatre"
+            },
+            {
+              "left": "Aire motrice",
+              "right": "Mouvements intentionnels"
+            },
+            {
+              "left": "Aire psychomotrice",
+              "right": "Coordination, écriture, langage parlé"
+            },
+            {
+              "left": "Aires motrices",
+              "right": "En avant du sillon de Rolando"
+            }
+          ],
+          "explanation": "Le cerveau compte quatre lobes : frontal, pariétal, occipital et temporal. Les aires motrices sont dans le lobe frontal, en avant du sillon de Rolando : l'aire motrice commande les mouvements intentionnels, l'aire psychomotrice coordonne les mouvements, l'écriture et le langage parlé."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon attribue voir, reconnaître les objets et lire aux aires visuelle et psycho-visuelle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les aires de la sensibilité",
+          "stepTheme": "Retenir : relier les aires de la sensibilité",
+          "stepBadge": "Retenir : relier les aires de la sensibilité",
+          "paragraphText": "Les aires de la sensibilité sont en arrière du sillon de Rolando.\nAvant de continuer, vérifie que tu sais relier chaque aire à son lobe ou à son rôle, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l02_activite_cerebrale_p02_relier",
+            "type": "match",
+            "prompt": "Les aires de la sensibilité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aires visuelle et psycho-visuelle",
+                "right": "Lobe occipital"
+              },
+              {
+                "left": "Aires auditive et psycho-auditive",
+                "right": "Lobe temporal"
+              },
+              {
+                "left": "Aire visuelle",
+                "right": "Permet de voir"
+              },
+              {
+                "left": "Aire psycho-visuelle",
+                "right": "Permet de reconnaître ce qui est vu"
+              }
+            ],
+            "explanation": "Les aires visuelle et psycho-visuelle sont dans le lobe occipital : la première permet de voir, la seconde de reconnaître ce qui est vu. Les aires auditive et psycho-auditive, dans le lobe temporal, permettent d'entendre et de comprendre."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon attribue voir, reconnaître les objets et lire aux aires visuelle et psycho-visuelle."
+        },
+        {
+          "id": "terminale_a1_svt_l02_activite_cerebrale_p02_relier",
+          "type": "match",
+          "prompt": "Les aires de la sensibilité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aires visuelle et psycho-visuelle",
+              "right": "Lobe occipital"
+            },
+            {
+              "left": "Aires auditive et psycho-auditive",
+              "right": "Lobe temporal"
+            },
+            {
+              "left": "Aire visuelle",
+              "right": "Permet de voir"
+            },
+            {
+              "left": "Aire psycho-visuelle",
+              "right": "Permet de reconnaître ce qui est vu"
+            }
+          ],
+          "explanation": "Les aires visuelle et psycho-visuelle sont dans le lobe occipital : la première permet de voir, la seconde de reconnaître ce qui est vu. Les aires auditive et psycho-auditive, dans le lobe temporal, permettent d'entendre et de comprendre."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon cite ces trois types de comportements pour l'hypothalamus."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la phase préparatoire",
+          "stepTheme": "Retenir : relier la phase préparatoire",
+          "stepBadge": "Retenir : relier la phase préparatoire",
+          "paragraphText": "Avant de bouger, le cerveau prépare le mouvement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l02_activite_cerebrale_p03_relier",
+            "type": "match",
+            "prompt": "Motricité volontaire, phase préparatoire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mouvement volontaire",
+                "right": "Succède à une intention"
+              },
+              {
+                "left": "Potentiel de préparation",
+                "right": "0,8 s avant le mouvement"
+              },
+              {
+                "left": "Motoneurones",
+                "right": "Commandent la contraction des muscles"
+              },
+              {
+                "left": "Hypothalamus",
+                "right": "Informé de l'état interne du corps"
+              }
+            ],
+            "explanation": "Un mouvement volontaire succède à une intention. Pendant la préparation, on localise l'objet grâce aux sens, et un potentiel de préparation apparaît sur le cortex 0,8 s avant le mouvement. L'hypothalamus renseigne sur l'état interne du corps. Les muscles sont ensuite commandés par les motoneurones."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon cite ces trois types de comportements pour l'hypothalamus."
+        },
+        {
+          "id": "terminale_a1_svt_l02_activite_cerebrale_p03_relier",
+          "type": "match",
+          "prompt": "Motricité volontaire, phase préparatoire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mouvement volontaire",
+              "right": "Succède à une intention"
+            },
+            {
+              "left": "Potentiel de préparation",
+              "right": "0,8 s avant le mouvement"
+            },
+            {
+              "left": "Motoneurones",
+              "right": "Commandent la contraction des muscles"
+            },
+            {
+              "left": "Hypothalamus",
+              "right": "Informé de l'état interne du corps"
+            }
+          ],
+          "explanation": "Un mouvement volontaire succède à une intention. Pendant la préparation, on localise l'objet grâce aux sens, et un potentiel de préparation apparaît sur le cortex 0,8 s avant le mouvement. L'hypothalamus renseigne sur l'état interne du corps. Les muscles sont ensuite commandés par les motoneurones."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C'est le rôle attribué au cortex pariétal postérieur dans la phase de programmation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier programmation et exécution",
+          "stepTheme": "Retenir : relier programmation et exécution",
+          "stepBadge": "Retenir : relier programmation et exécution",
+          "paragraphText": "Le mouvement est programmé avant d'être exécuté.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l02_activite_cerebrale_p04_relier",
+            "type": "match",
+            "prompt": "Programmation et exécution du mouvement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Latéralisation",
+                "right": "Choix du bras à utiliser"
+              },
+              {
+                "left": "Aire motrice supplémentaire",
+                "right": "Programme les actes moteurs"
+              },
+              {
+                "left": "Cortex pariétal postérieur",
+                "right": "Représentation de l'espace"
+              },
+              {
+                "left": "Ordre des phases",
+                "right": "Préparation, programmation, exécution"
+              }
+            ],
+            "explanation": "Avant l'exécution, on programme la latéralisation (choix du bras), la distance, la direction et la force. L'aire motrice supplémentaire établit les programmes moteurs ; le cortex pariétal postérieur traite la représentation de l'espace. L'ordre est : préparation, programmation, exécution."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est le rôle attribué au cortex pariétal postérieur dans la phase de programmation."
+        },
+        {
+          "id": "terminale_a1_svt_l02_activite_cerebrale_p04_relier",
+          "type": "match",
+          "prompt": "Programmation et exécution du mouvement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Latéralisation",
+              "right": "Choix du bras à utiliser"
+            },
+            {
+              "left": "Aire motrice supplémentaire",
+              "right": "Programme les actes moteurs"
+            },
+            {
+              "left": "Cortex pariétal postérieur",
+              "right": "Représentation de l'espace"
+            },
+            {
+              "left": "Ordre des phases",
+              "right": "Préparation, programmation, exécution"
+            }
+          ],
+          "explanation": "Avant l'exécution, on programme la latéralisation (choix du bras), la distance, la direction et la force. L'aire motrice supplémentaire établit les programmes moteurs ; le cortex pariétal postérieur traite la représentation de l'espace. L'ordre est : préparation, programmation, exécution."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'apprentissage de la tâche progresse sans souvenir conscient : c'est la mémoire implicite, relativement préservée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les types de mémoire",
+          "stepTheme": "Retenir : relier les types de mémoire",
+          "stepBadge": "Retenir : relier les types de mémoire",
+          "paragraphText": "Le cas du patient H. M. a révélé plusieurs types de mémoire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l02_activite_cerebrale_p05_relier",
+            "type": "match",
+            "prompt": "Types de mémoire et cas du patient H. M. : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mémoire explicite",
+                "right": "Souvenirs autobiographiques"
+              },
+              {
+                "left": "Mémoire implicite",
+                "right": "Savoir réaliser des tâches"
+              },
+              {
+                "left": "Mémoire à court terme",
+                "right": "Suivre une conversation"
+              },
+              {
+                "left": "Hippocampe",
+                "right": "Former de nouveaux souvenirs explicites"
+              }
+            ],
+            "explanation": "La mémoire explicite garde nos souvenirs autobiographiques, la mémoire implicite nos savoir-faire. La mémoire à court terme permet de suivre une conversation. Après la lésion de l'hippocampe, H. M. ne forme plus de nouveaux souvenirs explicites, mais garde sa mémoire implicite et à court terme."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'apprentissage de la tâche progresse sans souvenir conscient : c'est la mémoire implicite, relativement préservée."
+        },
+        {
+          "id": "terminale_a1_svt_l02_activite_cerebrale_p05_relier",
+          "type": "match",
+          "prompt": "Types de mémoire et cas du patient H. M. : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mémoire explicite",
+              "right": "Souvenirs autobiographiques"
+            },
+            {
+              "left": "Mémoire implicite",
+              "right": "Savoir réaliser des tâches"
+            },
+            {
+              "left": "Mémoire à court terme",
+              "right": "Suivre une conversation"
+            },
+            {
+              "left": "Hippocampe",
+              "right": "Former de nouveaux souvenirs explicites"
+            }
+          ],
+          "explanation": "La mémoire explicite garde nos souvenirs autobiographiques, la mémoire implicite nos savoir-faire. La mémoire à court terme permet de suivre une conversation. Après la lésion de l'hippocampe, H. M. ne forme plus de nouveaux souvenirs explicites, mais garde sa mémoire implicite et à court terme."
         }
       ]
     },
@@ -1296,6 +1576,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon nomme la restitution « phase de remémoration »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de la mémorisation",
+          "stepTheme": "Retenir : relier les phases de la mémorisation",
+          "stepBadge": "Retenir : relier les phases de la mémorisation",
+          "paragraphText": "Mémoriser se fait en trois phases.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l02_activite_cerebrale_p06_relier",
+            "type": "match",
+            "prompt": "Le mécanisme mnésique : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Acquisition",
+                "right": "Circuits neuroniques réverbérants"
+              },
+              {
+                "left": "Consolidation",
+                "right": "Nouveaux circuits et protéines"
+              },
+              {
+                "left": "Restitution",
+                "right": "Retour du souvenir"
+              },
+              {
+                "left": "Amnésie",
+                "right": "Perte de mémoire"
+              }
+            ],
+            "explanation": "Lors de l'acquisition, l'information circule dans des circuits fermés réverbérants. La consolidation dans la mémoire à long terme exige de nouveaux circuits et des protéines spécifiques. La restitution, dernière phase, fait revenir le souvenir. L'amnésie est la diminution ou la perte de mémoire."
+          }
         }
       ],
       "exercises": [
@@ -1376,6 +1688,30 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon nomme la restitution « phase de remémoration »."
+        },
+        {
+          "id": "terminale_a1_svt_l02_activite_cerebrale_p06_relier",
+          "type": "match",
+          "prompt": "Le mécanisme mnésique : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Acquisition",
+              "right": "Circuits neuroniques réverbérants"
+            },
+            {
+              "left": "Consolidation",
+              "right": "Nouveaux circuits et protéines"
+            },
+            {
+              "left": "Restitution",
+              "right": "Retour du souvenir"
+            },
+            {
+              "left": "Amnésie",
+              "right": "Perte de mémoire"
+            }
+          ],
+          "explanation": "Lors de l'acquisition, l'information circule dans des circuits fermés réverbérants. La consolidation dans la mémoire à long terme exige de nouveaux circuits et des protéines spécifiques. La restitution, dernière phase, fait revenir le souvenir. L'amnésie est la diminution ou la perte de mémoire."
         }
       ]
     }

@@ -161,6 +161,38 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La recherche du profit est un fondement du système : le capitaliste engage son argent dans une affaire pour en tirer un bénéfice."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les fondements du capitalisme",
+          "stepTheme": "Retenir : relier les fondements du capitalisme",
+          "stepBadge": "Retenir : relier les fondements du capitalisme",
+          "paragraphText": "Le capitalisme repose sur quatre bases.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_relier",
+            "type": "match",
+            "prompt": "Les fondements du capitalisme : relie chaque notion à sa définition.",
+            "pairs": [
+              {
+                "left": "Capital",
+                "right": "Moyens pour créer une entreprise"
+              },
+              {
+                "left": "Liberté d'entreprise",
+                "right": "Créer et gérer l'entreprise de son choix"
+              },
+              {
+                "left": "Libre concurrence",
+                "right": "Entreprises rivales du même domaine"
+              },
+              {
+                "left": "Profit",
+                "right": "Valeur vendue moins coût de production"
+              }
+            ],
+            "explanation": "Le capital rassemble les moyens financiers, matériels et humains d'une entreprise. Le capitalisme repose sur la liberté d'entreprise, la libre concurrence, la recherche du profit (le bénéfice) et la propriété privée des moyens de production, qui n'appartiennent pas à l'État."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La recherche du profit est un fondement du système : le capitaliste engage son argent dans une affaire pour en tirer un bénéfice."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_relier",
+          "type": "match",
+          "prompt": "Les fondements du capitalisme : relie chaque notion à sa définition.",
+          "pairs": [
+            {
+              "left": "Capital",
+              "right": "Moyens pour créer une entreprise"
+            },
+            {
+              "left": "Liberté d'entreprise",
+              "right": "Créer et gérer l'entreprise de son choix"
+            },
+            {
+              "left": "Libre concurrence",
+              "right": "Entreprises rivales du même domaine"
+            },
+            {
+              "left": "Profit",
+              "right": "Valeur vendue moins coût de production"
+            }
+          ],
+          "explanation": "Le capital rassemble les moyens financiers, matériels et humains d'une entreprise. Le capitalisme repose sur la liberté d'entreprise, la libre concurrence, la recherche du profit (le bénéfice) et la propriété privée des moyens de production, qui n'appartiennent pas à l'État."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Venise figure dans la liste des grandes places données par la leçon, avec Gênes, Liverpool, Nantes et Bordeaux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes du capitalisme",
+          "stepTheme": "Retenir : relier les étapes du capitalisme",
+          "stepBadge": "Retenir : relier les étapes du capitalisme",
+          "paragraphText": "Mercantile, puis industriel, puis financier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_relier",
+            "type": "match",
+            "prompt": "Du capitalisme mercantile au capitalisme financier : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Capitalisme mercantile",
+                "right": "Commerce des Temps modernes, dès 1492"
+              },
+              {
+                "left": "Capitalisme industriel",
+                "right": "Né avec le machinisme au XVIIIe siècle"
+              },
+              {
+                "left": "Capitalisme financier",
+                "right": "Appui des banques et des bourses"
+              },
+              {
+                "left": "Gênes, Venise, Nantes, Bordeaux",
+                "right": "Places du capitalisme mercantile"
+              }
+            ],
+            "explanation": "Le capitalisme mercantile se développe dès 1492 avec le commerce des produits tropicaux, de l'or et des esclaves, dans des ports comme Gênes, Venise, Liverpool, Nantes ou Bordeaux. Le capitalisme industriel naît du machinisme au XVIIIe siècle ; ses besoins en capitaux font naître le capitalisme financier, avec banques et bourses."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Venise figure dans la liste des grandes places données par la leçon, avec Gênes, Liverpool, Nantes et Bordeaux."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_relier",
+          "type": "match",
+          "prompt": "Du capitalisme mercantile au capitalisme financier : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Capitalisme mercantile",
+              "right": "Commerce des Temps modernes, dès 1492"
+            },
+            {
+              "left": "Capitalisme industriel",
+              "right": "Né avec le machinisme au XVIIIe siècle"
+            },
+            {
+              "left": "Capitalisme financier",
+              "right": "Appui des banques et des bourses"
+            },
+            {
+              "left": "Gênes, Venise, Nantes, Bordeaux",
+              "right": "Places du capitalisme mercantile"
+            }
+          ],
+          "explanation": "Le capitalisme mercantile se développe dès 1492 avec le commerce des produits tropicaux, de l'or et des esclaves, dans des ports comme Gênes, Venise, Liverpool, Nantes ou Bordeaux. Le capitalisme industriel naît du machinisme au XVIIIe siècle ; ses besoins en capitaux font naître le capitalisme financier, avec banques et bourses."
         }
       ]
     },
@@ -615,6 +727,38 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le Crédit lyonnais et la Société Générale sont les exemples de banques de dépôt donnés par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier monnaies et banques",
+          "stepTheme": "Retenir : relier monnaies et banques",
+          "stepBadge": "Retenir : relier monnaies et banques",
+          "paragraphText": "Chaque monnaie et chaque banque a sa fonction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_relier",
+            "type": "match",
+            "prompt": "La monnaie, les banques et le crédit : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Monnaie fiduciaire",
+                "right": "Les billets de banque"
+              },
+              {
+                "left": "Monnaie scripturale",
+                "right": "Les chèques"
+              },
+              {
+                "left": "Banque d'émission",
+                "right": "Émet la monnaie"
+              },
+              {
+                "left": "Banque de dépôt",
+                "right": "Prête à court terme l'épargne des petits"
+              }
+            ],
+            "explanation": "La monnaie existe sous trois formes : métallique (pièces), fiduciaire (billets) et scripturale (chèques). Les banques d'émission émettent la monnaie (Banque d'Angleterre), les banques d'affaires investissent à long terme, les banques de dépôt (Crédit lyonnais, Société Générale) prêtent à court terme l'épargne des petits déposants."
+          }
         }
       ],
       "exercises": [
@@ -695,6 +839,30 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le Crédit lyonnais et la Société Générale sont les exemples de banques de dépôt donnés par la leçon."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_relier",
+          "type": "match",
+          "prompt": "La monnaie, les banques et le crédit : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Monnaie fiduciaire",
+              "right": "Les billets de banque"
+            },
+            {
+              "left": "Monnaie scripturale",
+              "right": "Les chèques"
+            },
+            {
+              "left": "Banque d'émission",
+              "right": "Émet la monnaie"
+            },
+            {
+              "left": "Banque de dépôt",
+              "right": "Prête à court terme l'épargne des petits"
+            }
+          ],
+          "explanation": "La monnaie existe sous trois formes : métallique (pièces), fiduciaire (billets) et scripturale (chèques). Les banques d'émission émettent la monnaie (Banque d'Angleterre), les banques d'affaires investissent à long terme, les banques de dépôt (Crédit lyonnais, Société Générale) prêtent à court terme l'épargne des petits déposants."
         }
       ]
     },
@@ -842,6 +1010,38 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La leçon précise que les prix des actions et des obligations sont fixés selon la loi de l'offre et de la demande."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sociétés anonymes et bourse",
+          "stepTheme": "Retenir : relier sociétés anonymes et bourse",
+          "stepBadge": "Retenir : relier sociétés anonymes et bourse",
+          "paragraphText": "Action et obligation ne rapportent pas de la même façon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_relier",
+            "type": "match",
+            "prompt": "Les sociétés anonymes et la bourse des valeurs : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Action",
+                "right": "Part du capital d'une société"
+              },
+              {
+                "left": "Dividende",
+                "right": "Part du bénéfice versée à l'actionnaire"
+              },
+              {
+                "left": "Obligation",
+                "right": "Emprunt à intérêt fixe"
+              },
+              {
+                "left": "Bourse des valeurs",
+                "right": "Marché où l'on achète et vend les titres"
+              }
+            ],
+            "explanation": "Le capital d'une société anonyme est divisé en actions ; l'actionnaire reçoit un dividende, variable selon les bénéfices. Pour emprunter, la société émet des obligations, qui rapportent un intérêt fixe à l'obligataire. À la bourse (Londres, Tokyo, Wall Street), le prix des titres dépend de l'offre et de la demande."
+          }
         }
       ],
       "exercises": [
@@ -922,6 +1122,30 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La leçon précise que les prix des actions et des obligations sont fixés selon la loi de l'offre et de la demande."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_relier",
+          "type": "match",
+          "prompt": "Les sociétés anonymes et la bourse des valeurs : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Action",
+              "right": "Part du capital d'une société"
+            },
+            {
+              "left": "Dividende",
+              "right": "Part du bénéfice versée à l'actionnaire"
+            },
+            {
+              "left": "Obligation",
+              "right": "Emprunt à intérêt fixe"
+            },
+            {
+              "left": "Bourse des valeurs",
+              "right": "Marché où l'on achète et vend les titres"
+            }
+          ],
+          "explanation": "Le capital d'une société anonyme est divisé en actions ; l'actionnaire reçoit un dividende, variable selon les bénéfices. Pour emprunter, la société émet des obligations, qui rapportent un intérêt fixe à l'obligataire. À la bourse (Londres, Tokyo, Wall Street), le prix des titres dépend de l'offre et de la demande."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon présente la Standard Oil comme le plus célèbre des trusts, contrôlant tout le marché du pétrole."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les concentrations",
+          "stepTheme": "Retenir : relier les concentrations",
+          "stepBadge": "Retenir : relier les concentrations",
+          "paragraphText": "Face à la concurrence, les entreprises se regroupent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_relier",
+            "type": "match",
+            "prompt": "Concentrations et organisation du travail dans le capitalisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Cartel",
+                "right": "Entente d'entreprises du même secteur"
+              },
+              {
+                "left": "Trust",
+                "right": "Fusion d'activités complémentaires"
+              },
+              {
+                "left": "Concentration géographique",
+                "right": "Usines près des ressources"
+              },
+              {
+                "left": "Standard Oil de Rockefeller",
+                "right": "Trust qui contrôlait le pétrole"
+              }
+            ],
+            "explanation": "La concentration horizontale réunit des entreprises d'un même secteur (cartels) ; la concentration verticale fusionne des activités complémentaires (trusts, comme la Standard Oil de Rockefeller) ; la concentration géographique rapproche les usines des sources d'énergie. Taylor, en 1903, divise le travail en tâches."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon présente la Standard Oil comme le plus célèbre des trusts, contrôlant tout le marché du pétrole."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_relier",
+          "type": "match",
+          "prompt": "Concentrations et organisation du travail dans le capitalisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Cartel",
+              "right": "Entente d'entreprises du même secteur"
+            },
+            {
+              "left": "Trust",
+              "right": "Fusion d'activités complémentaires"
+            },
+            {
+              "left": "Concentration géographique",
+              "right": "Usines près des ressources"
+            },
+            {
+              "left": "Standard Oil de Rockefeller",
+              "right": "Trust qui contrôlait le pétrole"
+            }
+          ],
+          "explanation": "La concentration horizontale réunit des entreprises d'un même secteur (cartels) ; la concentration verticale fusionne des activités complémentaires (trusts, comme la Standard Oil de Rockefeller) ; la concentration géographique rapproche les usines des sources d'énergie. Taylor, en 1903, divise le travail en tâches."
         }
       ]
     },
@@ -1296,6 +1576,38 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C'est l'appel final du Manifeste du Parti communiste de Karl Marx (1848)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conséquences du capitalisme",
+          "stepTheme": "Retenir : relier les conséquences du capitalisme",
+          "stepBadge": "Retenir : relier les conséquences du capitalisme",
+          "paragraphText": "Le capitalisme a des conséquences sociales, politiques et économiques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_relier",
+            "type": "match",
+            "prompt": "Les conséquences du capitalisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bourgeoisie",
+                "right": "Riches détenteurs de capitaux, minoritaires"
+              },
+              {
+                "left": "Prolétariat",
+                "right": "Ouvriers qui vendent leur force de travail"
+              },
+              {
+                "left": "Socialisme",
+                "right": "Veut supprimer les inégalités sociales"
+              },
+              {
+                "left": "Crises de surproduction",
+                "right": "Conséquence économique"
+              }
+            ],
+            "explanation": "Le capitalisme oppose la bourgeoisie, minoritaire et riche, au prolétariat ouvrier, aux conditions de vie très dures. En réaction naissent le socialisme et les luttes syndicales, à l'appel de Karl Marx (« Prolétaires de tous les pays, unissez-vous », 1848). Sur le plan économique, prospérité et crises de surproduction alternent."
+          }
         }
       ],
       "exercises": [
@@ -1376,6 +1688,30 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C'est l'appel final du Manifeste du Parti communiste de Karl Marx (1848)."
+        },
+        {
+          "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_relier",
+          "type": "match",
+          "prompt": "Les conséquences du capitalisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bourgeoisie",
+              "right": "Riches détenteurs de capitaux, minoritaires"
+            },
+            {
+              "left": "Prolétariat",
+              "right": "Ouvriers qui vendent leur force de travail"
+            },
+            {
+              "left": "Socialisme",
+              "right": "Veut supprimer les inégalités sociales"
+            },
+            {
+              "left": "Crises de surproduction",
+              "right": "Conséquence économique"
+            }
+          ],
+          "explanation": "Le capitalisme oppose la bourgeoisie, minoritaire et riche, au prolétariat ouvrier, aux conditions de vie très dures. En réaction naissent le socialisme et les luttes syndicales, à l'appel de Karl Marx (« Prolétaires de tous les pays, unissez-vous », 1848). Sur le plan économique, prospérité et crises de surproduction alternent."
         }
       ]
     }

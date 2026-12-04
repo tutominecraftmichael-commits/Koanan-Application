@@ -140,6 +140,38 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Le procès » est un extrait du Mariage de Figaro de Beaumarchais ; « La révolte » est tiré de L’Île des esclaves de Marivaux."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'épreuve orale",
+          "stepTheme": "Retenir : relier l'épreuve orale",
+          "stepBadge": "Retenir : relier l'épreuve orale",
+          "paragraphText": "L'oral n'est pas une récitation du cours.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_relier",
+            "type": "match",
+            "prompt": "Présentation de l'épreuve orale de français : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Support de l'épreuve orale",
+                "right": "Œuvre intégrale et groupement de textes"
+              },
+              {
+                "left": "Objectifs de l'exposé",
+                "right": "Communiquer et lire méthodiquement"
+              },
+              {
+                "left": "« Le procès »",
+                "right": "Extrait du Mariage de Figaro"
+              },
+              {
+                "left": "Récitation du cours",
+                "right": "Ce que l'examinateur n'attend pas"
+              }
+            ],
+            "explanation": "L'épreuve orale porte sur l'œuvre intégrale et le groupement de textes étudiés. Elle évalue l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique : situer, lire, formuler une hypothèse, la vérifier. On s'entraîne par exemple sur « Le procès » de Beaumarchais."
+          }
         }
       ],
       "exercises": [
@@ -207,6 +239,30 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Le procès » est un extrait du Mariage de Figaro de Beaumarchais ; « La révolte » est tiré de L’Île des esclaves de Marivaux."
+        },
+        {
+          "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_relier",
+          "type": "match",
+          "prompt": "Présentation de l'épreuve orale de français : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Support de l'épreuve orale",
+              "right": "Œuvre intégrale et groupement de textes"
+            },
+            {
+              "left": "Objectifs de l'exposé",
+              "right": "Communiquer et lire méthodiquement"
+            },
+            {
+              "left": "« Le procès »",
+              "right": "Extrait du Mariage de Figaro"
+            },
+            {
+              "left": "Récitation du cours",
+              "right": "Ce que l'examinateur n'attend pas"
+            }
+          ],
+          "explanation": "L'épreuve orale porte sur l'œuvre intégrale et le groupement de textes étudiés. Elle évalue l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique : situer, lire, formuler une hypothèse, la vérifier. On s'entraîne par exemple sur « Le procès » de Beaumarchais."
         }
       ]
     },
@@ -333,6 +389,38 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Quinze minutes de préparation, puis quinze minutes d’exposé : les deux durées de la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'organisation de l'oral",
+          "stepTheme": "Retenir : relier l'organisation de l'oral",
+          "stepBadge": "Retenir : relier l'organisation de l'oral",
+          "paragraphText": "L'organisation se prépare avant le jour de l'épreuve.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_relier",
+            "type": "match",
+            "prompt": "Les dispositions pratiques de l'oral de français : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Liste des textes",
+                "right": "Signée par le professeur et le chef d'établissement"
+              },
+              {
+                "left": "À présenter dans la salle",
+                "right": "Convocation, pièce d'identité, liste"
+              },
+              {
+                "left": "Temps de préparation",
+                "right": "Quinze minutes"
+              },
+              {
+                "left": "Candidats officiels",
+                "right": "Tenue de l'école exigée"
+              }
+            ],
+            "explanation": "La liste des textes étudiés est signée par le professeur et le chef d'établissement. Dans la salle, on présente sa convocation, sa pièce d'identité et la liste, puis on émarge. Après le choix du texte, on a quinze minutes de préparation puis quinze minutes d'exposé. On repère son centre à l'avance."
+          }
         }
       ],
       "exercises": [
@@ -400,6 +488,30 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Quinze minutes de préparation, puis quinze minutes d’exposé : les deux durées de la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_relier",
+          "type": "match",
+          "prompt": "Les dispositions pratiques de l'oral de français : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Liste des textes",
+              "right": "Signée par le professeur et le chef d'établissement"
+            },
+            {
+              "left": "À présenter dans la salle",
+              "right": "Convocation, pièce d'identité, liste"
+            },
+            {
+              "left": "Temps de préparation",
+              "right": "Quinze minutes"
+            },
+            {
+              "left": "Candidats officiels",
+              "right": "Tenue de l'école exigée"
+            }
+          ],
+          "explanation": "La liste des textes étudiés est signée par le professeur et le chef d'établissement. Dans la salle, on présente sa convocation, sa pièce d'identité et la liste, puis on émarge. Après le choix du texte, on a quinze minutes de préparation puis quinze minutes d'exposé. On repère son centre à l'avance."
         }
       ]
     },
@@ -526,6 +638,38 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Expressive et bien articulée : les deux qualités exigées pour la lecture."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'exposé articulé",
+          "stepTheme": "Retenir : relier l'exposé articulé",
+          "stepBadge": "Retenir : relier l'exposé articulé",
+          "paragraphText": "Des transitions relient les étapes de l'exposé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_relier",
+            "type": "match",
+            "prompt": "Situer et lire le texte à l'oral : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Situation du texte",
+                "right": "Paratexte, faits antérieurs, axe d'étude"
+              },
+              {
+                "left": "Lecture du texte",
+                "right": "Expressive et articulée"
+              },
+              {
+                "left": "Transitions",
+                "right": "Relient les étapes de l'exposé"
+              },
+              {
+                "left": "Étapes récitées comme une liste",
+                "right": "Présentation décousue"
+              }
+            ],
+            "explanation": "La situation présente le texte à partir du paratexte, rappelle les faits antérieurs et l'axe d'étude du groupement. Vient ensuite une lecture expressive et articulée. Des transitions relient logiquement les étapes, pour éviter une présentation mécanique."
+          }
         }
       ],
       "exercises": [
@@ -593,6 +737,30 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Expressive et bien articulée : les deux qualités exigées pour la lecture."
+        },
+        {
+          "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_relier",
+          "type": "match",
+          "prompt": "Situer et lire le texte à l'oral : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Situation du texte",
+              "right": "Paratexte, faits antérieurs, axe d'étude"
+            },
+            {
+              "left": "Lecture du texte",
+              "right": "Expressive et articulée"
+            },
+            {
+              "left": "Transitions",
+              "right": "Relient les étapes de l'exposé"
+            },
+            {
+              "left": "Étapes récitées comme une liste",
+              "right": "Présentation décousue"
+            }
+          ],
+          "explanation": "La situation présente le texte à partir du paratexte, rappelle les faits antérieurs et l'axe d'étude du groupement. Vient ensuite une lecture expressive et articulée. Des transitions relient logiquement les étapes, pour éviter une présentation mécanique."
         }
       ]
     },
@@ -719,6 +887,38 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "« Lyrique » qualifie l’impression générale du sonnet : c’est la tonalité."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'hypothèse générale",
+          "stepTheme": "Retenir : relier l'hypothèse générale",
+          "stepBadge": "Retenir : relier l'hypothèse générale",
+          "paragraphText": "L'hypothèse générale tient en une seule phrase.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_relier",
+            "type": "match",
+            "prompt": "« Sonnet lyrique évoquant la dédramatisation de la mort » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« Sonnet »",
+                "right": "La typologie"
+              },
+              {
+                "left": "« lyrique »",
+                "right": "La tonalité"
+              },
+              {
+                "left": "« la dédramatisation de la mort »",
+                "right": "La thématique"
+              },
+              {
+                "left": "« Ce texte parle d'un procès »",
+                "right": "Hypothèse incomplète"
+              }
+            ],
+            "explanation": "L'hypothèse générale réunit en une phrase la typologie (sonnet, dialogue…), la tonalité (lyrique, comique, épique…) et la thématique. Une phrase qui ne donne que le thème, comme « ce texte parle d'un procès », est incomplète."
+          }
         }
       ],
       "exercises": [
@@ -786,6 +986,30 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "« Lyrique » qualifie l’impression générale du sonnet : c’est la tonalité."
+        },
+        {
+          "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_relier",
+          "type": "match",
+          "prompt": "« Sonnet lyrique évoquant la dédramatisation de la mort » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« Sonnet »",
+              "right": "La typologie"
+            },
+            {
+              "left": "« lyrique »",
+              "right": "La tonalité"
+            },
+            {
+              "left": "« la dédramatisation de la mort »",
+              "right": "La thématique"
+            },
+            {
+              "left": "« Ce texte parle d'un procès »",
+              "right": "Hypothèse incomplète"
+            }
+          ],
+          "explanation": "L'hypothèse générale réunit en une phrase la typologie (sonnet, dialogue…), la tonalité (lyrique, comique, épique…) et la thématique. Une phrase qui ne donne que le thème, comme « ce texte parle d'un procès », est incomplète."
         }
       ]
     },
@@ -913,6 +1137,38 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est le résultat de l’étude formulé dans le bilan modèle de la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la vérification de l'hypothèse",
+          "stepTheme": "Retenir : relier la vérification de l'hypothèse",
+          "stepBadge": "Retenir : relier la vérification de l'hypothèse",
+          "paragraphText": "Un relevé ne suffit pas : il faut analyser puis interpréter.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_relier",
+            "type": "match",
+            "prompt": "Vérifier l'hypothèse à l'oral : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Axes de lecture",
+                "right": "Découpage de l'hypothèse générale"
+              },
+              {
+                "left": "Colonne « Analyse »",
+                "right": "Nomme le procédé"
+              },
+              {
+                "left": "Colonne « Interprétation »",
+                "right": "Dégage l'effet de sens"
+              },
+              {
+                "left": "Bilan de « Le procès »",
+                "right": "Satire de la justice"
+              }
+            ],
+            "explanation": "L'hypothèse se découpe en axes de lecture, vérifiés dans un tableau à quatre colonnes : entrées, relevés, analyse (le procédé), interprétation (l'effet de sens). Un bilan conclut et se confronte à l'axe d'étude : pour « Le procès », une satire du système judiciaire."
+          }
         }
       ],
       "exercises": [
@@ -980,6 +1236,30 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est le résultat de l’étude formulé dans le bilan modèle de la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_relier",
+          "type": "match",
+          "prompt": "Vérifier l'hypothèse à l'oral : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Axes de lecture",
+              "right": "Découpage de l'hypothèse générale"
+            },
+            {
+              "left": "Colonne « Analyse »",
+              "right": "Nomme le procédé"
+            },
+            {
+              "left": "Colonne « Interprétation »",
+              "right": "Dégage l'effet de sens"
+            },
+            {
+              "left": "Bilan de « Le procès »",
+              "right": "Satire de la justice"
+            }
+          ],
+          "explanation": "L'hypothèse se découpe en axes de lecture, vérifiés dans un tableau à quatre colonnes : entrées, relevés, analyse (le procédé), interprétation (l'effet de sens). Un bilan conclut et se confronte à l'axe d'étude : pour « Le procès », une satire du système judiciaire."
         }
       ]
     },
@@ -1107,6 +1387,38 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Aisance et correction de la langue : l’habileté telle que la liste la leçon."
           }
+        },
+        {
+          "stepNumber": 6,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'entretien avec l'examinateur",
+          "stepTheme": "Retenir : relier l'entretien avec l'examinateur",
+          "stepBadge": "Retenir : relier l'entretien avec l'examinateur",
+          "paragraphText": "L'épreuve continue après l'exposé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_relier",
+            "type": "match",
+            "prompt": "L'entretien de l'oral de français : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Entretien",
+                "right": "Questions de l'examinateur après l'exposé"
+              },
+              {
+                "left": "Réponse attendue",
+                "right": "Argumentée"
+              },
+              {
+                "left": "Attitude",
+                "right": "Courtoisie et respect"
+              },
+              {
+                "left": "Langage",
+                "right": "Correct et aisé, articulé"
+              }
+            ],
+            "explanation": "Après l'exposé, l'examinateur pose des questions sur l'œuvre et les textes : l'épreuve n'est pas finie. On répond de façon argumentée, dans un langage correct, avec courtoisie et une articulation distincte."
+          }
         }
       ],
       "exercises": [
@@ -1174,6 +1486,30 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Aisance et correction de la langue : l’habileté telle que la liste la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_relier",
+          "type": "match",
+          "prompt": "L'entretien de l'oral de français : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Entretien",
+              "right": "Questions de l'examinateur après l'exposé"
+            },
+            {
+              "left": "Réponse attendue",
+              "right": "Argumentée"
+            },
+            {
+              "left": "Attitude",
+              "right": "Courtoisie et respect"
+            },
+            {
+              "left": "Langage",
+              "right": "Correct et aisé, articulé"
+            }
+          ],
+          "explanation": "Après l'exposé, l'examinateur pose des questions sur l'œuvre et les textes : l'épreuve n'est pas finie. On répond de façon argumentée, dans un langage correct, avec courtoisie et une articulation distincte."
         }
       ]
     }

@@ -159,6 +159,38 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'intensité règle le nombre de photons, pas leur énergie individuelle E = hν : si chaque photon est trop peu énergétique, aucun électron n'est arraché."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées de l'effet photoélectrique",
+          "stepTheme": "Retenir : relier les idées de l'effet photoélectrique",
+          "stepBadge": "Retenir : relier les idées de l'effet photoélectrique",
+          "paragraphText": "L'effet photoélectrique a obligé les physiciens à voir la lumière autrement.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l17_modele_corpusculaire_p01_relier",
+            "type": "match",
+            "prompt": "Effet photoélectrique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Effet photoélectrique",
+                "right": "Électrons arrachés à la matière par la lumière"
+              },
+              {
+                "left": "Particules émises",
+                "right": "Des photoélectrons"
+              },
+              {
+                "left": "Fréquence trop faible",
+                "right": "Aucun électron émis, même très intense"
+              },
+              {
+                "left": "Phénomène expliqué par",
+                "right": "Le modèle corpusculaire (photons)"
+              }
+            ],
+            "explanation": "La lumière arrache des électrons (photoélectrons) à un métal, à condition que sa fréquence soit suffisante : augmenter l'intensité ne remplace pas la fréquence. Ce phénomène ne s'explique qu'avec des photons échangeant leur énergie d'un bloc."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'intensité règle le nombre de photons, pas leur énergie individuelle E = hν : si chaque photon est trop peu énergétique, aucun électron n'est arraché."
+        },
+        {
+          "id": "terminale_c_physique_l17_modele_corpusculaire_p01_relier",
+          "type": "match",
+          "prompt": "Effet photoélectrique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Effet photoélectrique",
+              "right": "Électrons arrachés à la matière par la lumière"
+            },
+            {
+              "left": "Particules émises",
+              "right": "Des photoélectrons"
+            },
+            {
+              "left": "Fréquence trop faible",
+              "right": "Aucun électron émis, même très intense"
+            },
+            {
+              "left": "Phénomène expliqué par",
+              "right": "Le modèle corpusculaire (photons)"
+            }
+          ],
+          "explanation": "La lumière arrache des électrons (photoélectrons) à un métal, à condition que sa fréquence soit suffisante : augmenter l'intensité ne remplace pas la fréquence. Ce phénomène ne s'explique qu'avec des photons échangeant leur énergie d'un bloc."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le visible s'étend d'environ 400 nm (violet) à 700 nm (rouge)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés du photon",
+          "stepTheme": "Retenir : relier les propriétés du photon",
+          "stepBadge": "Retenir : relier les propriétés du photon",
+          "paragraphText": "Le photon a des caractéristiques bien précises.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l17_modele_corpusculaire_p02_relier",
+            "type": "match",
+            "prompt": "Le photon : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Masse et charge du photon",
+                "right": "Toutes deux nulles"
+              },
+              {
+                "left": "Énergie d'un photon",
+                "right": "E = h·ν = h·c/λ"
+              },
+              {
+                "left": "Intensité de la lumière",
+                "right": "Fixe le nombre de photons"
+              },
+              {
+                "left": "Lumière visible",
+                "right": "Entre 400 nm et 700 nm"
+              }
+            ],
+            "explanation": "Le photon a une masse nulle, pas de charge, et se déplace à c. Son énergie vaut E = h·ν = h·c/λ : la fréquence fixe l'énergie de chaque photon, l'intensité fixe leur nombre. Le visible va de 400 nm (violet) à 700 nm (rouge)."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le visible s'étend d'environ 400 nm (violet) à 700 nm (rouge)."
+        },
+        {
+          "id": "terminale_c_physique_l17_modele_corpusculaire_p02_relier",
+          "type": "match",
+          "prompt": "Le photon : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Masse et charge du photon",
+              "right": "Toutes deux nulles"
+            },
+            {
+              "left": "Énergie d'un photon",
+              "right": "E = h·ν = h·c/λ"
+            },
+            {
+              "left": "Intensité de la lumière",
+              "right": "Fixe le nombre de photons"
+            },
+            {
+              "left": "Lumière visible",
+              "right": "Entre 400 nm et 700 nm"
+            }
+          ],
+          "explanation": "Le photon a une masse nulle, pas de charge, et se déplace à c. Son énergie vaut E = h·ν = h·c/λ : la fréquence fixe l'énergie de chaque photon, l'intensité fixe leur nombre. Le visible va de 400 nm (violet) à 700 nm (rouge)."
         }
       ]
     },
@@ -625,6 +737,38 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "ΔE = E_final − E_initial < 0 veut dire que l'atome finit plus bas qu'il n'a commencé : l'énergie perdue part sous forme d'un photon émis."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les transitions atomiques",
+          "stepTheme": "Retenir : relier les transitions atomiques",
+          "stepBadge": "Retenir : relier les transitions atomiques",
+          "paragraphText": "L'énergie d'un atome ne prend que certaines valeurs, et chaque changement de niveau échange un photon.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l17_modele_corpusculaire_p03_relier",
+            "type": "match",
+            "prompt": "Niveaux d'énergie d'un atome : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie quantifiée",
+                "right": "Seuls certains niveaux sont permis"
+              },
+              {
+                "left": "Passage vers un niveau inférieur",
+                "right": "Émission d'un photon"
+              },
+              {
+                "left": "Passage vers un niveau supérieur",
+                "right": "Absorption d'un photon"
+              },
+              {
+                "left": "Énergie du photon échangé",
+                "right": "Écart entre les deux niveaux : h·ν"
+              }
+            ],
+            "explanation": "L'atome n'existe que sur des niveaux d'énergie bien déterminés. Il émet un photon en descendant et en absorbe un en montant, à condition que l'énergie du photon, h·ν, soit exactement l'écart entre les deux niveaux."
+          }
         }
       ],
       "exercises": [
@@ -705,6 +849,30 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "ΔE = E_final − E_initial < 0 veut dire que l'atome finit plus bas qu'il n'a commencé : l'énergie perdue part sous forme d'un photon émis."
+        },
+        {
+          "id": "terminale_c_physique_l17_modele_corpusculaire_p03_relier",
+          "type": "match",
+          "prompt": "Niveaux d'énergie d'un atome : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie quantifiée",
+              "right": "Seuls certains niveaux sont permis"
+            },
+            {
+              "left": "Passage vers un niveau inférieur",
+              "right": "Émission d'un photon"
+            },
+            {
+              "left": "Passage vers un niveau supérieur",
+              "right": "Absorption d'un photon"
+            },
+            {
+              "left": "Énergie du photon échangé",
+              "right": "Écart entre les deux niveaux : h·ν"
+            }
+          ],
+          "explanation": "L'atome n'existe que sur des niveaux d'énergie bien déterminés. Il émet un photon en descendant et en absorbe un en montant, à condition que l'énergie du photon, h·ν, soit exactement l'écart entre les deux niveaux."
         }
       ]
     },
@@ -852,6 +1020,38 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est le sens du mot « complémentaire » du § « Spectres d'absorption »."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les spectres atomiques",
+          "stepTheme": "Retenir : relier les spectres atomiques",
+          "stepBadge": "Retenir : relier les spectres atomiques",
+          "paragraphText": "Les spectres permettent de reconnaître un élément à distance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l17_modele_corpusculaire_p04_relier",
+            "type": "match",
+            "prompt": "Spectres atomiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Spectre d'émission",
+                "right": "Raies colorées sur fond noir"
+              },
+              {
+                "left": "Spectre d'absorption",
+                "right": "Raies noires sur fond coloré"
+              },
+              {
+                "left": "Spectre fait de raies",
+                "right": "Énergie de l'atome quantifiée"
+              },
+              {
+                "left": "Raies d'un élément",
+                "right": "Sa signature, comme une empreinte"
+              }
+            ],
+            "explanation": "Un gaz excité émet des raies colorées sur fond noir ; éclairé en lumière blanche, il absorbe ces mêmes radiations : raies noires sur fond coloré, aux mêmes longueurs d'onde. Les raies viennent de la quantification et sont propres à chaque élément."
+          }
         }
       ],
       "exercises": [
@@ -932,6 +1132,30 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est le sens du mot « complémentaire » du § « Spectres d'absorption »."
+        },
+        {
+          "id": "terminale_c_physique_l17_modele_corpusculaire_p04_relier",
+          "type": "match",
+          "prompt": "Spectres atomiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Spectre d'émission",
+              "right": "Raies colorées sur fond noir"
+            },
+            {
+              "left": "Spectre d'absorption",
+              "right": "Raies noires sur fond coloré"
+            },
+            {
+              "left": "Spectre fait de raies",
+              "right": "Énergie de l'atome quantifiée"
+            },
+            {
+              "left": "Raies d'un élément",
+              "right": "Sa signature, comme une empreinte"
+            }
+          ],
+          "explanation": "Un gaz excité émet des raies colorées sur fond noir ; éclairé en lumière blanche, il absorbe ces mêmes radiations : raies noires sur fond coloré, aux mêmes longueurs d'onde. Les raies viennent de la quantification et sont propres à chaque élément."
         }
       ]
     },
@@ -1090,6 +1314,38 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le photon emporte Ei = 13,6 eV = 2,18 × 10⁻¹⁸ J : λ = hc/Ei ≈ 9,1 × 10⁻⁸ m (91 nm), dans l'ultraviolet ; 657 nm est la transition 3 → 2 et 589 nm la raie jaune du sodium."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les niveaux de l'hydrogène",
+          "stepTheme": "Retenir : relier les niveaux de l'hydrogène",
+          "stepBadge": "Retenir : relier les niveaux de l'hydrogène",
+          "paragraphText": "Le diagramme de l'hydrogène tient en une formule et quelques valeurs à connaître.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l17_modele_corpusculaire_p05_relier",
+            "type": "match",
+            "prompt": "Atome d'hydrogène : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Niveaux d'énergie En",
+                "right": "−13,6/n² eV"
+              },
+              {
+                "left": "État fondamental (n = 1)",
+                "right": "E₁ = −13,6 eV"
+              },
+              {
+                "left": "Niveau E = 0",
+                "right": "Atome ionisé"
+              },
+              {
+                "left": "Énergie d'ionisation",
+                "right": "13,6 eV"
+              }
+            ],
+            "explanation": "Pour l'hydrogène, En = −13,6/n² eV : le fondamental vaut −13,6 eV et les niveaux se resserrent vers 0. E = 0 correspond à l'électron arraché (état ionisé) : l'énergie d'ionisation depuis le fondamental vaut donc 13,6 eV."
+          }
         }
       ],
       "exercises": [
@@ -1170,6 +1426,30 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le photon emporte Ei = 13,6 eV = 2,18 × 10⁻¹⁸ J : λ = hc/Ei ≈ 9,1 × 10⁻⁸ m (91 nm), dans l'ultraviolet ; 657 nm est la transition 3 → 2 et 589 nm la raie jaune du sodium."
+        },
+        {
+          "id": "terminale_c_physique_l17_modele_corpusculaire_p05_relier",
+          "type": "match",
+          "prompt": "Atome d'hydrogène : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Niveaux d'énergie En",
+              "right": "−13,6/n² eV"
+            },
+            {
+              "left": "État fondamental (n = 1)",
+              "right": "E₁ = −13,6 eV"
+            },
+            {
+              "left": "Niveau E = 0",
+              "right": "Atome ionisé"
+            },
+            {
+              "left": "Énergie d'ionisation",
+              "right": "13,6 eV"
+            }
+          ],
+          "explanation": "Pour l'hydrogène, En = −13,6/n² eV : le fondamental vaut −13,6 eV et les niveaux se resserrent vers 0. E = 0 correspond à l'électron arraché (état ionisé) : l'énergie d'ionisation depuis le fondamental vaut donc 13,6 eV."
         }
       ]
     },
@@ -1323,6 +1603,38 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par définition, la série de Balmer rassemble les transitions qui aboutissent au niveau n = 2 depuis un niveau p > 2 ; elles donnent des raies visibles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque photon à son effet",
+          "stepTheme": "Retenir : relier chaque photon à son effet",
+          "stepBadge": "Retenir : relier chaque photon à son effet",
+          "paragraphText": "Face à un photon, un atome peut s'exciter, s'ioniser ou ne rien faire.\nAvant de continuer, vérifie que tu sais ce qui se passe dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l17_modele_corpusculaire_p06_relier",
+            "type": "match",
+            "prompt": "Un photon arrive sur un atome au fondamental : relie chaque cas à ce qui se passe.",
+            "pairs": [
+              {
+                "left": "Énergie égale à un écart de niveaux",
+                "right": "L'atome est excité"
+              },
+              {
+                "left": "Énergie supérieure à l'énergie d'ionisation",
+                "right": "L'atome est ionisé"
+              },
+              {
+                "left": "Énergie ne correspondant à aucun écart",
+                "right": "Le photon n'est pas absorbé"
+              },
+              {
+                "left": "Excédent après ionisation",
+                "right": "Énergie cinétique de l'électron"
+              }
+            ],
+            "explanation": "Le photon n'est absorbé que s'il apporte exactement un écart de niveaux (excitation) ou plus que l'énergie d'ionisation (ionisation) ; dans ce dernier cas, l'excédent Ec = E(photon) − Ei devient l'énergie cinétique de l'électron. Sinon, rien ne se passe."
+          }
         }
       ],
       "exercises": [
@@ -1403,6 +1715,30 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par définition, la série de Balmer rassemble les transitions qui aboutissent au niveau n = 2 depuis un niveau p > 2 ; elles donnent des raies visibles."
+        },
+        {
+          "id": "terminale_c_physique_l17_modele_corpusculaire_p06_relier",
+          "type": "match",
+          "prompt": "Un photon arrive sur un atome au fondamental : relie chaque cas à ce qui se passe.",
+          "pairs": [
+            {
+              "left": "Énergie égale à un écart de niveaux",
+              "right": "L'atome est excité"
+            },
+            {
+              "left": "Énergie supérieure à l'énergie d'ionisation",
+              "right": "L'atome est ionisé"
+            },
+            {
+              "left": "Énergie ne correspondant à aucun écart",
+              "right": "Le photon n'est pas absorbé"
+            },
+            {
+              "left": "Excédent après ionisation",
+              "right": "Énergie cinétique de l'électron"
+            }
+          ],
+          "explanation": "Le photon n'est absorbé que s'il apporte exactement un écart de niveaux (excitation) ou plus que l'énergie d'ionisation (ionisation) ; dans ce dernier cas, l'excédent Ec = E(photon) − Ei devient l'énergie cinétique de l'électron. Sinon, rien ne se passe."
         }
       ]
     }

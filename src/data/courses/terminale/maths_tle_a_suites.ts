@@ -174,6 +174,38 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La relation ne correspond ni à l'ajout d'une constante, ni à la multiplication par une constante : la suite n'est ni arithmétique ni géométrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la suite arithmétique",
+          "stepTheme": "Retenir : relier la suite arithmétique",
+          "stepBadge": "Retenir : relier la suite arithmétique",
+          "paragraphText": "Une suite arithmétique avance toujours du même pas.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_relier",
+            "type": "match",
+            "prompt": "Suite arithmétique de raison $r$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Relation de récurrence",
+                "right": "$u_{n+1} = u_n + r$"
+              },
+              {
+                "left": "Terme général",
+                "right": "$u_n = u_0 + nr$"
+              },
+              {
+                "left": "À partir du rang $p$",
+                "right": "$u_n = u_p + (n - p)r$"
+              },
+              {
+                "left": "$u_{n+1} = 2u_n + 3$",
+                "right": "Ni arithmétique ni géométrique"
+              }
+            ],
+            "explanation": "Une suite arithmétique ajoute toujours la raison $r$ : $u_{n+1} = u_n + r$, donc $u_n = u_0 + nr$ et, plus généralement, $u_n = u_p + (n - p)r$. La relation $u_{n+1} = 2u_n + 3$ mélange multiplication et addition : la suite n'est ni arithmétique ni géométrique."
+          }
         }
       ],
       "exercises": [
@@ -254,6 +286,30 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La relation ne correspond ni à l'ajout d'une constante, ni à la multiplication par une constante : la suite n'est ni arithmétique ni géométrique."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_relier",
+          "type": "match",
+          "prompt": "Suite arithmétique de raison $r$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Relation de récurrence",
+              "right": "$u_{n+1} = u_n + r$"
+            },
+            {
+              "left": "Terme général",
+              "right": "$u_n = u_0 + nr$"
+            },
+            {
+              "left": "À partir du rang $p$",
+              "right": "$u_n = u_p + (n - p)r$"
+            },
+            {
+              "left": "$u_{n+1} = 2u_n + 3$",
+              "right": "Ni arithmétique ni géométrique"
+            }
+          ],
+          "explanation": "Une suite arithmétique ajoute toujours la raison $r$ : $u_{n+1} = u_n + r$, donc $u_n = u_0 + nr$ et, plus généralement, $u_n = u_p + (n - p)r$. La relation $u_{n+1} = 2u_n + 3$ mélange multiplication et addition : la suite n'est ni arithmétique ni géométrique."
         }
       ]
     },
@@ -432,6 +488,38 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le nombre de termes de $u_p$ à $u_n$ est $n - p + 1$ : ici $26 - 1 + 1 = 26$ termes."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variation et somme arithmétique",
+          "stepTheme": "Retenir : relier variation et somme arithmétique",
+          "stepBadge": "Retenir : relier variation et somme arithmétique",
+          "paragraphText": "La raison d'une suite arithmétique donne son sens de variation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_relier",
+            "type": "match",
+            "prompt": "Suite arithmétique, sens de variation et somme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Raison $r > 0$",
+                "right": "Suite croissante"
+              },
+              {
+                "left": "Raison $r < 0$",
+                "right": "Suite décroissante"
+              },
+              {
+                "left": "$u_p + \\dots + u_n$",
+                "right": "$(n - p + 1) \\times \\frac{u_p + u_n}{2}$"
+              },
+              {
+                "left": "Nombre de termes de $u_1$ à $u_{26}$",
+                "right": "$26$"
+              }
+            ],
+            "explanation": "Une raison positive donne une suite croissante, négative une suite décroissante, nulle une suite constante. La somme de $u_p$ à $u_n$ vaut le nombre de termes, $n - p + 1$, multiplié par la moyenne du premier et du dernier terme. De $u_1$ à $u_{26}$, il y a $26$ termes."
+          }
         }
       ],
       "exercises": [
@@ -525,6 +613,30 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le nombre de termes de $u_p$ à $u_n$ est $n - p + 1$ : ici $26 - 1 + 1 = 26$ termes."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_relier",
+          "type": "match",
+          "prompt": "Suite arithmétique, sens de variation et somme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Raison $r > 0$",
+              "right": "Suite croissante"
+            },
+            {
+              "left": "Raison $r < 0$",
+              "right": "Suite décroissante"
+            },
+            {
+              "left": "$u_p + \\dots + u_n$",
+              "right": "$(n - p + 1) \\times \\frac{u_p + u_n}{2}$"
+            },
+            {
+              "left": "Nombre de termes de $u_1$ à $u_{26}$",
+              "right": "$26$"
+            }
+          ],
+          "explanation": "Une raison positive donne une suite croissante, négative une suite décroissante, nulle une suite constante. La somme de $u_p$ à $u_n$ vaut le nombre de termes, $n - p + 1$, multiplié par la moyenne du premier et du dernier terme. De $u_1$ à $u_{26}$, il y a $26$ termes."
         }
       ]
     },
@@ -687,6 +799,38 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On multiplie le premier terme par la raison : $u_1 = \\frac{1}{3} \\times 2 = \\frac{2}{3}$. La valeur $\\frac{7}{3}$ correspondrait à une addition, réflexe des suites arithmétiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la suite géométrique",
+          "stepTheme": "Retenir : relier la suite géométrique",
+          "stepBadge": "Retenir : relier la suite géométrique",
+          "paragraphText": "Une suite géométrique multiplie toujours par le même nombre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_relier",
+            "type": "match",
+            "prompt": "Suite géométrique de raison $q$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Relation de récurrence",
+                "right": "$v_{n+1} = q v_n$"
+              },
+              {
+                "left": "Terme général",
+                "right": "$v_n = v_0 q^n$"
+              },
+              {
+                "left": "À partir du rang $p$",
+                "right": "$v_n = v_p \\times q^{n - p}$"
+              },
+              {
+                "left": "$v_3 = 12$ et $q = \\frac{1}{2}$",
+                "right": "$v_7 = \\frac{3}{4}$"
+              }
+            ],
+            "explanation": "Une suite géométrique multiplie par la raison : $v_{n+1} = q v_n$, donc $v_n = v_0 q^n$ et $v_n = v_p \\times q^{n - p}$. Avec $v_3 = 12$ et $q = \\frac{1}{2}$ : $v_7 = 12 \\times \\left(\\frac{1}{2}\\right)^4 = \\frac{12}{16} = \\frac{3}{4}$."
+          }
         }
       ],
       "exercises": [
@@ -767,6 +911,30 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On multiplie le premier terme par la raison : $u_1 = \\frac{1}{3} \\times 2 = \\frac{2}{3}$. La valeur $\\frac{7}{3}$ correspondrait à une addition, réflexe des suites arithmétiques."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_relier",
+          "type": "match",
+          "prompt": "Suite géométrique de raison $q$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Relation de récurrence",
+              "right": "$v_{n+1} = q v_n$"
+            },
+            {
+              "left": "Terme général",
+              "right": "$v_n = v_0 q^n$"
+            },
+            {
+              "left": "À partir du rang $p$",
+              "right": "$v_n = v_p \\times q^{n - p}$"
+            },
+            {
+              "left": "$v_3 = 12$ et $q = \\frac{1}{2}$",
+              "right": "$v_7 = \\frac{3}{4}$"
+            }
+          ],
+          "explanation": "Une suite géométrique multiplie par la raison : $v_{n+1} = q v_n$, donc $v_n = v_0 q^n$ et $v_n = v_p \\times q^{n - p}$. Avec $v_3 = 12$ et $q = \\frac{1}{2}$ : $v_7 = 12 \\times \\left(\\frac{1}{2}\\right)^4 = \\frac{12}{16} = \\frac{3}{4}$."
         }
       ]
     },
@@ -947,6 +1115,38 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "$S_n = 48 \\times \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{\\frac{1}{2}} = 96 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$ : diviser par $\\frac{1}{2}$ double le coefficient."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variation et somme géométrique",
+          "stepTheme": "Retenir : relier variation et somme géométrique",
+          "stepBadge": "Retenir : relier variation et somme géométrique",
+          "paragraphText": "Pour une suite géométrique à termes positifs, la raison décide du sens de variation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_relier",
+            "type": "match",
+            "prompt": "Suite géométrique à termes positifs, sens de variation et somme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$q > 1$",
+                "right": "Suite croissante"
+              },
+              {
+                "left": "$0 < q < 1$",
+                "right": "Suite décroissante"
+              },
+              {
+                "left": "$q = 1$",
+                "right": "Suite constante"
+              },
+              {
+                "left": "$v_0 + \\dots + v_n$, $q \\neq 1$",
+                "right": "$v_0 \\times \\frac{1 - q^{n + 1}}{1 - q}$"
+              }
+            ],
+            "explanation": "À termes positifs, une suite géométrique est croissante si $q > 1$, décroissante si $0 < q < 1$, constante si $q = 1$. Pour $q \\neq 1$, la somme $v_0 + \\dots + v_n$ vaut $v_0 \\times \\frac{1 - q^{n + 1}}{1 - q}$ : l'exposant est le nombre de termes."
+          }
         }
       ],
       "exercises": [
@@ -1040,6 +1240,30 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "$S_n = 48 \\times \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{\\frac{1}{2}} = 96 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$ : diviser par $\\frac{1}{2}$ double le coefficient."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_relier",
+          "type": "match",
+          "prompt": "Suite géométrique à termes positifs, sens de variation et somme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$q > 1$",
+              "right": "Suite croissante"
+            },
+            {
+              "left": "$0 < q < 1$",
+              "right": "Suite décroissante"
+            },
+            {
+              "left": "$q = 1$",
+              "right": "Suite constante"
+            },
+            {
+              "left": "$v_0 + \\dots + v_n$, $q \\neq 1$",
+              "right": "$v_0 \\times \\frac{1 - q^{n + 1}}{1 - q}$"
+            }
+          ],
+          "explanation": "À termes positifs, une suite géométrique est croissante si $q > 1$, décroissante si $0 < q < 1$, constante si $q = 1$. Pour $q \\neq 1$, la somme $v_0 + \\dots + v_n$ vaut $v_0 \\times \\frac{1 - q^{n + 1}}{1 - q}$ : l'exposant est le nombre de termes."
         }
       ]
     },
@@ -1218,6 +1442,38 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le capital suit une suite géométrique de raison $1{,}05$ : $300000 \\times (1{,}05)^6 = 402028{,}69 > 400000$. L'option 1, arithmétique, demanderait $40$ mois."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les modèles concrets",
+          "stepTheme": "Retenir : relier les modèles concrets",
+          "stepBadge": "Retenir : relier les modèles concrets",
+          "paragraphText": "Les situations de la vie courante se modélisent par l'un ou l'autre type de suite.\nAvant de continuer, vérifie que tu sais relier chaque situation à son modèle, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_relier",
+            "type": "match",
+            "prompt": "Placements et salaires : relie chaque situation à son modèle.",
+            "pairs": [
+              {
+                "left": "Augmentation d'un montant fixe",
+                "right": "Suite arithmétique"
+              },
+              {
+                "left": "Augmentation d'un pourcentage fixe",
+                "right": "Suite géométrique"
+              },
+              {
+                "left": "$\\frac{u_{n-1} + u_{n+1}}{2}$, suite arithmétique",
+                "right": "$u_n$"
+              },
+              {
+                "left": "$V_n = 3^n$",
+                "right": "Géométrique de raison $3$"
+              }
+            ],
+            "explanation": "Ajouter un montant fixe chaque année donne une suite arithmétique ; appliquer un pourcentage fixe donne une suite géométrique. Dans une suite arithmétique, chaque terme est la moyenne de ses voisins. $V_n = 3^n$ est géométrique de premier terme $1$ et de raison $3$."
+          }
         }
       ],
       "exercises": [
@@ -1311,6 +1567,30 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le capital suit une suite géométrique de raison $1{,}05$ : $300000 \\times (1{,}05)^6 = 402028{,}69 > 400000$. L'option 1, arithmétique, demanderait $40$ mois."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_relier",
+          "type": "match",
+          "prompt": "Placements et salaires : relie chaque situation à son modèle.",
+          "pairs": [
+            {
+              "left": "Augmentation d'un montant fixe",
+              "right": "Suite arithmétique"
+            },
+            {
+              "left": "Augmentation d'un pourcentage fixe",
+              "right": "Suite géométrique"
+            },
+            {
+              "left": "$\\frac{u_{n-1} + u_{n+1}}{2}$, suite arithmétique",
+              "right": "$u_n$"
+            },
+            {
+              "left": "$V_n = 3^n$",
+              "right": "Géométrique de raison $3$"
+            }
+          ],
+          "explanation": "Ajouter un montant fixe chaque année donne une suite arithmétique ; appliquer un pourcentage fixe donne une suite géométrique. Dans une suite arithmétique, chaque terme est la moyenne de ses voisins. $V_n = 3^n$ est géométrique de premier terme $1$ et de raison $3$."
         }
       ]
     }

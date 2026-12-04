@@ -180,6 +180,38 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le prix suit une suite géométrique de raison $0{,}8$ : $u_5 = 30\\ 000\\ 000 \\times 0{,}8^5 = 30\\ 000\\ 000 \\times 0{,}32768 = 9\\ 830\\ 400$ F CFA."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier suites arithmétiques et géométriques",
+          "stepTheme": "Retenir : relier suites arithmétiques et géométriques",
+          "stepBadge": "Retenir : relier suites arithmétiques et géométriques",
+          "paragraphText": "Ajouter r ou multiplier par q : deux familles de suites.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l09_suites_p01_relier",
+            "type": "match",
+            "prompt": "Suites arithmétiques (raison $r$) et géométriques (raison $q$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$u_n$ arithmétique",
+                "right": "$nr + u_0$"
+              },
+              {
+                "left": "$v_n$ géométrique",
+                "right": "$v_p q^{n-p}$"
+              },
+              {
+                "left": "$u_0 + \\cdots + u_n$, arithmétique",
+                "right": "$(n + 1)\\frac{u_0 + u_n}{2}$"
+              },
+              {
+                "left": "Véhicule qui perd $20\\%$ par an",
+                "right": "Prix multiplié par $0{,}8$ chaque année"
+              }
+            ],
+            "explanation": "Arithmétique : $u_n = nr + u_0$ ; la somme vaut le nombre de termes fois la moyenne des extrêmes. Géométrique : $v_n = v_p q^{n-p}$. Perdre $20\\%$ revient à multiplier par $0{,}8$ : le prix est une suite géométrique de raison $0{,}8$."
+          }
         }
       ],
       "exercises": [
@@ -260,6 +292,30 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le prix suit une suite géométrique de raison $0{,}8$ : $u_5 = 30\\ 000\\ 000 \\times 0{,}8^5 = 30\\ 000\\ 000 \\times 0{,}32768 = 9\\ 830\\ 400$ F CFA."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l09_suites_p01_relier",
+          "type": "match",
+          "prompt": "Suites arithmétiques (raison $r$) et géométriques (raison $q$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$u_n$ arithmétique",
+              "right": "$nr + u_0$"
+            },
+            {
+              "left": "$v_n$ géométrique",
+              "right": "$v_p q^{n-p}$"
+            },
+            {
+              "left": "$u_0 + \\cdots + u_n$, arithmétique",
+              "right": "$(n + 1)\\frac{u_0 + u_n}{2}$"
+            },
+            {
+              "left": "Véhicule qui perd $20\\%$ par an",
+              "right": "Prix multiplié par $0{,}8$ chaque année"
+            }
+          ],
+          "explanation": "Arithmétique : $u_n = nr + u_0$ ; la somme vaut le nombre de termes fois la moyenne des extrêmes. Géométrique : $v_n = v_p q^{n-p}$. Perdre $20\\%$ revient à multiplier par $0{,}8$ : le prix est une suite géométrique de raison $0{,}8$."
         }
       ]
     },
@@ -423,6 +479,38 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Si $u_n > 0$ et $\\frac{u_{n+1}}{u_n} \\geq 1$, alors $u_{n+1} \\geq u_n$ pour tout $n$ : la suite est croissante."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier récurrence et variations",
+          "stepTheme": "Retenir : relier récurrence et variations",
+          "stepBadge": "Retenir : relier récurrence et variations",
+          "paragraphText": "La récurrence démontre ; trois méthodes donnent le sens de variation.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l09_suites_p02_relier",
+            "type": "match",
+            "prompt": "Raisonnement par récurrence et sens de variation d'une suite : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Première étape d'une récurrence",
+                "right": "L'initialisation"
+              },
+              {
+                "left": "Deuxième étape d'une récurrence",
+                "right": "L'hérédité"
+              },
+              {
+                "left": "$\\frac{u_{n+1}}{u_n} \\geq 1$ avec $u_n > 0$",
+                "right": "Suite croissante"
+              },
+              {
+                "left": "$u_n = f(n)$",
+                "right": "Même sens de variation que $f$"
+              }
+            ],
+            "explanation": "Une récurrence vérifie la propriété au premier rang (initialisation), montre qu'elle se transmet de $n$ à $n + 1$ (hérédité), puis conclut. Pour le sens de variation : signe de $u_{n+1} - u_n$, quotient comparé à $1$ si $u_n > 0$, ou sens de variation de $f$ si $u_n = f(n)$."
+          }
         }
       ],
       "exercises": [
@@ -503,6 +591,30 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Si $u_n > 0$ et $\\frac{u_{n+1}}{u_n} \\geq 1$, alors $u_{n+1} \\geq u_n$ pour tout $n$ : la suite est croissante."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l09_suites_p02_relier",
+          "type": "match",
+          "prompt": "Raisonnement par récurrence et sens de variation d'une suite : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Première étape d'une récurrence",
+              "right": "L'initialisation"
+            },
+            {
+              "left": "Deuxième étape d'une récurrence",
+              "right": "L'hérédité"
+            },
+            {
+              "left": "$\\frac{u_{n+1}}{u_n} \\geq 1$ avec $u_n > 0$",
+              "right": "Suite croissante"
+            },
+            {
+              "left": "$u_n = f(n)$",
+              "right": "Même sens de variation que $f$"
+            }
+          ],
+          "explanation": "Une récurrence vérifie la propriété au premier rang (initialisation), montre qu'elle se transmet de $n$ à $n + 1$ (hérédité), puis conclut. Pour le sens de variation : signe de $u_{n+1} - u_n$, quotient comparé à $1$ si $u_n > 0$, ou sens de variation de $f$ si $u_n = f(n)$."
         }
       ]
     },
@@ -666,6 +778,38 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$2 \\leq 4 - \\frac{2}{1+n^2} < 4$ pour tout $n$, donc $\\sqrt{2} \\leq v_n < 2$ : la suite est minorée par $\\sqrt{2}$ et majorée par $2$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier majorée, minorée, bornée",
+          "stepTheme": "Retenir : relier majorée, minorée, bornée",
+          "stepBadge": "Retenir : relier majorée, minorée, bornée",
+          "paragraphText": "Une inégalité vraie pour tout n donne un majorant ou un minorant.\nAvant de continuer, vérifie que tu sais relier chaque hypothèse à sa conclusion, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l09_suites_p03_relier",
+            "type": "match",
+            "prompt": "Suites majorées, minorées, bornées : relie chaque hypothèse à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$u_n < -3$ pour tout $n$",
+                "right": "Majorée par $-3$"
+              },
+              {
+                "left": "$u_n \\geq 2$ pour tout $n$",
+                "right": "Minorée par $2$"
+              },
+              {
+                "left": "$|u_n| < 1$ pour tout $n$",
+                "right": "Bornée"
+              },
+              {
+                "left": "Un seul terme $u_n \\geq 0$",
+                "right": "Ne suffit pas pour minorer"
+              }
+            ],
+            "explanation": "Si tous les termes sont sous $-3$, $-3$ est un majorant ; s'ils sont tous au-dessus de $2$, $2$ est un minorant. $|u_n| < 1$ donne $-1 < u_n < 1$ : la suite est bornée. Une inégalité doit être vraie pour tout $n$, pas pour un seul terme."
+          }
         }
       ],
       "exercises": [
@@ -746,6 +890,30 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$2 \\leq 4 - \\frac{2}{1+n^2} < 4$ pour tout $n$, donc $\\sqrt{2} \\leq v_n < 2$ : la suite est minorée par $\\sqrt{2}$ et majorée par $2$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l09_suites_p03_relier",
+          "type": "match",
+          "prompt": "Suites majorées, minorées, bornées : relie chaque hypothèse à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$u_n < -3$ pour tout $n$",
+              "right": "Majorée par $-3$"
+            },
+            {
+              "left": "$u_n \\geq 2$ pour tout $n$",
+              "right": "Minorée par $2$"
+            },
+            {
+              "left": "$|u_n| < 1$ pour tout $n$",
+              "right": "Bornée"
+            },
+            {
+              "left": "Un seul terme $u_n \\geq 0$",
+              "right": "Ne suffit pas pour minorer"
+            }
+          ],
+          "explanation": "Si tous les termes sont sous $-3$, $-3$ est un majorant ; s'ils sont tous au-dessus de $2$, $2$ est un minorant. $|u_n| < 1$ donne $-1 < u_n < 1$ : la suite est bornée. Une inégalité doit être vraie pour tout $n$, pas pour un seul terme."
         }
       ]
     },
@@ -910,6 +1078,38 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "u_{n+1} - u_n = 1/(n+1)² > 0 : la suite est croissante ; et u_n ≤ 2 - 1/n < 2 : elle est majorée par 2. Croissante et majorée, elle converge (sa limite vaut π²/6)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la convergence",
+          "stepTheme": "Retenir : relier la convergence",
+          "stepBadge": "Retenir : relier la convergence",
+          "paragraphText": "Une suite converge si elle a une limite finie.\nAvant de continuer, vérifie que tu sais relier chaque suite à son comportement, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l09_suites_p04_relier",
+            "type": "match",
+            "prompt": "Convergence d'une suite numérique : relie chaque suite à son comportement.",
+            "pairs": [
+              {
+                "left": "Suite constante $u_n = c$",
+                "right": "Converge vers $c$"
+              },
+              {
+                "left": "Arithmétique de raison $r > 0$",
+                "right": "Tend vers $+\\infty$"
+              },
+              {
+                "left": "Géométrique de raison $q \\in ]-1 ; 1[$",
+                "right": "Converge vers $0$"
+              },
+              {
+                "left": "Croissante et majorée",
+                "right": "Convergente"
+              }
+            ],
+            "explanation": "Une suite constante converge vers sa valeur. Une suite arithmétique de raison positive tend vers $+\\infty$ : elle diverge. Si $-1 < q < 1$, $q^n \\to 0$. Une suite croissante et majorée converge (de même, décroissante et minorée)."
+          }
         }
       ],
       "exercises": [
@@ -990,6 +1190,30 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "u_{n+1} - u_n = 1/(n+1)² > 0 : la suite est croissante ; et u_n ≤ 2 - 1/n < 2 : elle est majorée par 2. Croissante et majorée, elle converge (sa limite vaut π²/6)."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l09_suites_p04_relier",
+          "type": "match",
+          "prompt": "Convergence d'une suite numérique : relie chaque suite à son comportement.",
+          "pairs": [
+            {
+              "left": "Suite constante $u_n = c$",
+              "right": "Converge vers $c$"
+            },
+            {
+              "left": "Arithmétique de raison $r > 0$",
+              "right": "Tend vers $+\\infty$"
+            },
+            {
+              "left": "Géométrique de raison $q \\in ]-1 ; 1[$",
+              "right": "Converge vers $0$"
+            },
+            {
+              "left": "Croissante et majorée",
+              "right": "Convergente"
+            }
+          ],
+          "explanation": "Une suite constante converge vers sa valeur. Une suite arithmétique de raison positive tend vers $+\\infty$ : elle diverge. Si $-1 < q < 1$, $q^n \\to 0$. Une suite croissante et majorée converge (de même, décroissante et minorée)."
         }
       ]
     },
@@ -1153,6 +1377,38 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La raison a = 7/5 est supérieure à 1 : la suite géométrique diverge vers +∞."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites de référence",
+          "stepTheme": "Retenir : relier les limites de référence",
+          "stepBadge": "Retenir : relier les limites de référence",
+          "paragraphText": "La raison d'une suite géométrique décide de sa limite.\nAvant de continuer, vérifie que tu sais relier chaque suite à sa limite, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l09_suites_p05_relier",
+            "type": "match",
+            "prompt": "Limites de référence et croissances comparées : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$(-3)^n$",
+                "right": "Pas de limite"
+              },
+              {
+                "left": "$\\left(-\\frac{2}{e}\\right)^n$",
+                "right": "Tend vers $0$"
+              },
+              {
+                "left": "$\\left(\\frac{7}{5}\\right)^n$",
+                "right": "Tend vers $+\\infty$"
+              },
+              {
+                "left": "Classement des croissances",
+                "right": "$\\ln n \\ll n^\\alpha \\ll a^n$ ($a > 1$)"
+              }
+            ],
+            "explanation": "Pour $a^n$ : si $a \\leq -1$, pas de limite ($(-3)^n$ alterne) ; si $-1 < a < 1$, limite $0$ (car $\\frac{2}{e} < 1$) ; si $a > 1$, limite $+\\infty$. Le logarithme est négligeable devant les puissances, elles-mêmes négligeables devant $a^n$ pour $a > 1$."
+          }
         }
       ],
       "exercises": [
@@ -1233,6 +1489,30 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La raison a = 7/5 est supérieure à 1 : la suite géométrique diverge vers +∞."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l09_suites_p05_relier",
+          "type": "match",
+          "prompt": "Limites de référence et croissances comparées : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$(-3)^n$",
+              "right": "Pas de limite"
+            },
+            {
+              "left": "$\\left(-\\frac{2}{e}\\right)^n$",
+              "right": "Tend vers $0$"
+            },
+            {
+              "left": "$\\left(\\frac{7}{5}\\right)^n$",
+              "right": "Tend vers $+\\infty$"
+            },
+            {
+              "left": "Classement des croissances",
+              "right": "$\\ln n \\ll n^\\alpha \\ll a^n$ ($a > 1$)"
+            }
+          ],
+          "explanation": "Pour $a^n$ : si $a \\leq -1$, pas de limite ($(-3)^n$ alterne) ; si $-1 < a < 1$, limite $0$ (car $\\frac{2}{e} < 1$) ; si $a > 1$, limite $+\\infty$. Le logarithme est négligeable devant les puissances, elles-mêmes négligeables devant $a^n$ pour $a > 1$."
         }
       ]
     },
@@ -1396,6 +1676,38 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Décroissante et minorée par 0, la suite converge ; sa limite vérifie f(x) = x, soit x = 0 ou x = 2 ; 2 n'appartient pas à [0 ; 1], donc la limite est 0."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier comparaison et limites",
+          "stepTheme": "Retenir : relier comparaison et limites",
+          "stepBadge": "Retenir : relier comparaison et limites",
+          "paragraphText": "Comparer, composer ou utiliser la quantité conjuguée.\nAvant de continuer, vérifie que tu sais relier chaque suite à sa limite, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l09_suites_p06_relier",
+            "type": "match",
+            "prompt": "Théorèmes de comparaison et limites composées : relie chaque suite à sa limite.",
+            "pairs": [
+              {
+                "left": "$-n + \\cos n$",
+                "right": "$-\\infty$, car $\\leq -n + 1$"
+              },
+              {
+                "left": "$n^2 + (-1)^n$",
+                "right": "$+\\infty$, car $\\geq n^2 - 1$"
+              },
+              {
+                "left": "$n\\sin\\left(\\frac{1}{n}\\right)$",
+                "right": "$1$"
+              },
+              {
+                "left": "$\\sqrt{n^2 + 1} - n$",
+                "right": "$0$, par la quantité conjuguée"
+              }
+            ],
+            "explanation": "Majorer par une suite qui tend vers $-\\infty$ donne $-\\infty$ ; minorer par une suite qui tend vers $+\\infty$ donne $+\\infty$. $n\\sin\\left(\\frac{1}{n}\\right) = \\frac{\\sin X}{X}$ avec $X = \\frac{1}{n} \\to 0$ : limite $1$. $\\sqrt{n^2 + 1} - n = \\frac{1}{\\sqrt{n^2 + 1} + n} \\to 0$."
+          }
         }
       ],
       "exercises": [
@@ -1476,6 +1788,30 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Décroissante et minorée par 0, la suite converge ; sa limite vérifie f(x) = x, soit x = 0 ou x = 2 ; 2 n'appartient pas à [0 ; 1], donc la limite est 0."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l09_suites_p06_relier",
+          "type": "match",
+          "prompt": "Théorèmes de comparaison et limites composées : relie chaque suite à sa limite.",
+          "pairs": [
+            {
+              "left": "$-n + \\cos n$",
+              "right": "$-\\infty$, car $\\leq -n + 1$"
+            },
+            {
+              "left": "$n^2 + (-1)^n$",
+              "right": "$+\\infty$, car $\\geq n^2 - 1$"
+            },
+            {
+              "left": "$n\\sin\\left(\\frac{1}{n}\\right)$",
+              "right": "$1$"
+            },
+            {
+              "left": "$\\sqrt{n^2 + 1} - n$",
+              "right": "$0$, par la quantité conjuguée"
+            }
+          ],
+          "explanation": "Majorer par une suite qui tend vers $-\\infty$ donne $-\\infty$ ; minorer par une suite qui tend vers $+\\infty$ donne $+\\infty$. $n\\sin\\left(\\frac{1}{n}\\right) = \\frac{\\sin X}{X}$ avec $X = \\frac{1}{n} \\to 0$ : limite $1$. $\\sqrt{n^2 + 1} - n = \\frac{1}{\\sqrt{n^2 + 1} + n} \\to 0$."
         }
       ]
     }

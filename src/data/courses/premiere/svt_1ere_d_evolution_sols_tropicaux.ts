@@ -157,6 +157,38 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C’est la définition du climax donnée à la fin de l’interprétation de l’évolution progressive."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'évolution progressive des sols",
+          "stepTheme": "Retenir : relier l'évolution progressive des sols",
+          "stepBadge": "Retenir : relier l'évolution progressive des sols",
+          "paragraphText": "Un sol jeune gagne des horizons en mûrissant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_relier",
+            "type": "match",
+            "prompt": "La formation des horizons d'un sol tropical : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Évolution progressive",
+                "right": "Gain d'horizons"
+              },
+              {
+                "left": "Humification",
+                "right": "Débris végétaux transformés en humus"
+              },
+              {
+                "left": "Horizon A1",
+                "right": "Couche humifère, organique et minérale"
+              },
+              {
+                "left": "Climax",
+                "right": "Sol mûr en équilibre avec la végétation"
+              }
+            ],
+            "explanation": "Après l'affleurement, la roche mère se dégrade sous l'action de la température, de l'eau et des êtres vivants. L'humification forme l'humus. Le profil passe de A, C à A, B, C puis A1, A2, B, C : le sol gagne des horizons. Il atteint enfin le climax, équilibre stable entre sol et végétation."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la définition du climax donnée à la fin de l’interprétation de l’évolution progressive."
+        },
+        {
+          "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_relier",
+          "type": "match",
+          "prompt": "La formation des horizons d'un sol tropical : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Évolution progressive",
+              "right": "Gain d'horizons"
+            },
+            {
+              "left": "Humification",
+              "right": "Débris végétaux transformés en humus"
+            },
+            {
+              "left": "Horizon A1",
+              "right": "Couche humifère, organique et minérale"
+            },
+            {
+              "left": "Climax",
+              "right": "Sol mûr en équilibre avec la végétation"
+            }
+          ],
+          "explanation": "Après l'affleurement, la roche mère se dégrade sous l'action de la température, de l'eau et des êtres vivants. L'humification forme l'humus. Le profil passe de A, C à A, B, C puis A1, A2, B, C : le sol gagne des horizons. Il atteint enfin le climax, équilibre stable entre sol et végétation."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "De nouvelles couches qui apparaissent, c’est un gain d’horizons : l’évolution est progressive."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'évolution régressive des sols",
+          "stepTheme": "Retenir : relier l'évolution régressive des sols",
+          "stepBadge": "Retenir : relier l'évolution régressive des sols",
+          "paragraphText": "Sans couvert végétal, le sol perd ses couches.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_relier",
+            "type": "match",
+            "prompt": "La perte des horizons d'un sol tropical : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Évolution régressive",
+                "right": "Perte d'horizons"
+              },
+              {
+                "left": "Feux de brousse et déboisement",
+                "right": "Détruisent le couvert végétal"
+              },
+              {
+                "left": "Érosion",
+                "right": "Emporte les horizons superficiels"
+              },
+              {
+                "left": "Rupture du climax",
+                "right": "Fin de l'équilibre sol–végétation"
+              }
+            ],
+            "explanation": "Quand l'homme détruit le couvert végétal (feux de brousse, déboisement), le sol mis à nu subit l'érosion, qui emporte ses horizons de surface, parfois jusqu'à la roche mère. L'équilibre entre sol et végétation est rompu : c'est la rupture du climax et l'évolution régressive."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "De nouvelles couches qui apparaissent, c’est un gain d’horizons : l’évolution est progressive."
+        },
+        {
+          "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_relier",
+          "type": "match",
+          "prompt": "La perte des horizons d'un sol tropical : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Évolution régressive",
+              "right": "Perte d'horizons"
+            },
+            {
+              "left": "Feux de brousse et déboisement",
+              "right": "Détruisent le couvert végétal"
+            },
+            {
+              "left": "Érosion",
+              "right": "Emporte les horizons superficiels"
+            },
+            {
+              "left": "Rupture du climax",
+              "right": "Fin de l'équilibre sol–végétation"
+            }
+          ],
+          "explanation": "Quand l'homme détruit le couvert végétal (feux de brousse, déboisement), le sol mis à nu subit l'érosion, qui emporte ses horizons de surface, parfois jusqu'à la roche mère. L'équilibre entre sol et végétation est rompu : c'est la rupture du climax et l'évolution régressive."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’horizon A appauvri est l’horizon éluvial et l’horizon B enrichi est l’horizon illuvial."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les migrations descendantes",
+          "stepTheme": "Retenir : relier les migrations descendantes",
+          "stepBadge": "Retenir : relier les migrations descendantes",
+          "paragraphText": "L'eau de pluie qui s'infiltre emporte des substances vers le bas.\nAvant de continuer, vérifie que tu sais relier chaque migration à ce qu'elle déplace, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_relier",
+            "type": "match",
+            "prompt": "Les migrations descendantes dans un sol : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Lixiviation",
+                "right": "Migration des sels ionisés"
+              },
+              {
+                "left": "Chéluviation",
+                "right": "Fer et aluminium liés à la matière organique"
+              },
+              {
+                "left": "Lessivage",
+                "right": "Migration de l'argile dispersée"
+              },
+              {
+                "left": "Horizon illuvial",
+                "right": "Horizon B enrichi"
+              }
+            ],
+            "explanation": "En descendant, l'eau de pluie entraîne des substances de l'horizon A vers l'horizon B : sels ionisés (lixiviation), complexes fer–aluminium–matière organique (chéluviation), argile (lessivage). L'horizon A, appauvri, est éluvial ; l'horizon B, enrichi, est illuvial."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’horizon A appauvri est l’horizon éluvial et l’horizon B enrichi est l’horizon illuvial."
+        },
+        {
+          "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_relier",
+          "type": "match",
+          "prompt": "Les migrations descendantes dans un sol : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Lixiviation",
+              "right": "Migration des sels ionisés"
+            },
+            {
+              "left": "Chéluviation",
+              "right": "Fer et aluminium liés à la matière organique"
+            },
+            {
+              "left": "Lessivage",
+              "right": "Migration de l'argile dispersée"
+            },
+            {
+              "left": "Horizon illuvial",
+              "right": "Horizon B enrichi"
+            }
+          ],
+          "explanation": "En descendant, l'eau de pluie entraîne des substances de l'horizon A vers l'horizon B : sels ionisés (lixiviation), complexes fer–aluminium–matière organique (chéluviation), argile (lessivage). L'horizon A, appauvri, est éluvial ; l'horizon B, enrichi, est illuvial."
         }
       ]
     },
@@ -837,6 +1005,38 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les ions libres accumulés cristallisent et s’indurent : ils forment la cuirasse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les migrations ascendantes",
+          "stepTheme": "Retenir : relier les migrations ascendantes",
+          "stepBadge": "Retenir : relier les migrations ascendantes",
+          "paragraphText": "Quand il fait chaud, l'eau du sol remonte en s'évaporant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_relier",
+            "type": "match",
+            "prompt": "Les migrations ascendantes dans un sol : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Évaporation",
+                "right": "Moteur des migrations ascendantes"
+              },
+              {
+                "left": "Croûte saline",
+                "right": "Sels solubles accumulés en surface"
+              },
+              {
+                "left": "Cuirasse",
+                "right": "Oxydes de fer et d'aluminium durcis"
+              },
+              {
+                "left": "Sels absorbés par les plantes",
+                "right": "Montent des racines vers les feuilles"
+              }
+            ],
+            "explanation": "À température élevée, l'eau du sol s'évapore et remonte en entraînant des substances. Les sels solubles forment en surface une croûte saline ; les oxydes de fer et d'aluminium cristallisent et s'indurent en cuirasse, qui n'est pas dans l'horizon humifère. Les plantes font aussi monter les sels qu'elles absorbent."
+          }
         }
       ],
       "exercises": [
@@ -917,6 +1117,30 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les ions libres accumulés cristallisent et s’indurent : ils forment la cuirasse."
+        },
+        {
+          "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_relier",
+          "type": "match",
+          "prompt": "Les migrations ascendantes dans un sol : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Évaporation",
+              "right": "Moteur des migrations ascendantes"
+            },
+            {
+              "left": "Croûte saline",
+              "right": "Sels solubles accumulés en surface"
+            },
+            {
+              "left": "Cuirasse",
+              "right": "Oxydes de fer et d'aluminium durcis"
+            },
+            {
+              "left": "Sels absorbés par les plantes",
+              "right": "Montent des racines vers les feuilles"
+            }
+          ],
+          "explanation": "À température élevée, l'eau du sol s'évapore et remonte en entraînant des substances. Les sels solubles forment en surface une croûte saline ; les oxydes de fer et d'aluminium cristallisent et s'indurent en cuirasse, qui n'est pas dans l'horizon humifère. Les plantes font aussi monter les sels qu'elles absorbent."
         }
       ]
     },
@@ -1064,6 +1288,38 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C’est la conclusion de la partie III sur la modification des caractéristiques des sols."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier sol fertile et sol infertile",
+          "stepTheme": "Retenir : relier sol fertile et sol infertile",
+          "stepBadge": "Retenir : relier sol fertile et sol infertile",
+          "paragraphText": "La fertilité dépend de propriétés physiques, chimiques et biologiques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_relier",
+            "type": "match",
+            "prompt": "Comparaison d'un sol fertile A et d'un sol infertile B : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Structure du sol A",
+                "right": "Grumeleuse et bien aérée"
+              },
+              {
+                "left": "Structure du sol B",
+                "right": "Particulaire ou compacte, peu aérée"
+              },
+              {
+                "left": "Décomposition de la matière organique",
+                "right": "Enrichit le sol en colloïdes et en sels"
+              },
+              {
+                "left": "Perte des bonnes propriétés",
+                "right": "Appauvrit le sol"
+              }
+            ],
+            "explanation": "Le sol A a une texture équilibrée, une structure grumeleuse, une bonne aération, un pH proche de la neutralité et une activité biologique intense : il est fertile. Le sol B, déséquilibré, compact et peu aéré, est infertile. La matière organique décomposée fournit colloïdes et sels pour le complexe argilo-humique."
+          }
         }
       ],
       "exercises": [
@@ -1144,6 +1400,30 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la conclusion de la partie III sur la modification des caractéristiques des sols."
+        },
+        {
+          "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_relier",
+          "type": "match",
+          "prompt": "Comparaison d'un sol fertile A et d'un sol infertile B : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Structure du sol A",
+              "right": "Grumeleuse et bien aérée"
+            },
+            {
+              "left": "Structure du sol B",
+              "right": "Particulaire ou compacte, peu aérée"
+            },
+            {
+              "left": "Décomposition de la matière organique",
+              "right": "Enrichit le sol en colloïdes et en sels"
+            },
+            {
+              "left": "Perte des bonnes propriétés",
+              "right": "Appauvrit le sol"
+            }
+          ],
+          "explanation": "Le sol A a une texture équilibrée, une structure grumeleuse, une bonne aération, un pH proche de la neutralité et une activité biologique intense : il est fertile. Le sol B, déséquilibré, compact et peu aéré, est infertile. La matière organique décomposée fournit colloïdes et sels pour le complexe argilo-humique."
         }
       ]
     }

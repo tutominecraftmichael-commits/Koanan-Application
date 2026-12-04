@@ -170,6 +170,38 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est $P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}42}{0{,}58} = \\frac{21}{29}$ : on divise par la probabilité de la condition, le bénéfice."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la probabilité conditionnelle",
+          "stepTheme": "Retenir : relier la probabilité conditionnelle",
+          "stepBadge": "Retenir : relier la probabilité conditionnelle",
+          "paragraphText": "Sachant B, on divise par la probabilité de B.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_probabilites_l02_probabilite_p01_relier",
+            "type": "match",
+            "prompt": "Probabilité conditionnelle ; sondage : $65\\%$ contre le barrage, dont $70\\%$ d'écologistes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$P_B(A)$",
+                "right": "$\\frac{P(A \\cap B)}{P(B)}$"
+              },
+              {
+                "left": "$P(A \\cap B)$",
+                "right": "$P(A) \\times P_A(B)$"
+              },
+              {
+                "left": "Contre le barrage et écologiste",
+                "right": "$0{,}65 \\times 0{,}7 = 0{,}455$"
+              },
+              {
+                "left": "$P_A(B)$ et $P_B(A)$",
+                "right": "En général différentes"
+              }
+            ],
+            "explanation": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)}$, d'où $P(A \\cap B) = P(A) \\times P_A(B)$. Pour le sondage : $P(C \\cap E) = 0{,}65 \\times 0{,}7 = 0{,}455$. Attention à ne pas inverser la condition : $P_A(B)$ et $P_B(A)$ sont en général différentes."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est $P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}42}{0{,}58} = \\frac{21}{29}$ : on divise par la probabilité de la condition, le bénéfice."
+        },
+        {
+          "id": "terminale_c_maths_probabilites_l02_probabilite_p01_relier",
+          "type": "match",
+          "prompt": "Probabilité conditionnelle ; sondage : $65\\%$ contre le barrage, dont $70\\%$ d'écologistes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$P_B(A)$",
+              "right": "$\\frac{P(A \\cap B)}{P(B)}$"
+            },
+            {
+              "left": "$P(A \\cap B)$",
+              "right": "$P(A) \\times P_A(B)$"
+            },
+            {
+              "left": "Contre le barrage et écologiste",
+              "right": "$0{,}65 \\times 0{,}7 = 0{,}455$"
+            },
+            {
+              "left": "$P_A(B)$ et $P_B(A)$",
+              "right": "En général différentes"
+            }
+          ],
+          "explanation": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)}$, d'où $P(A \\cap B) = P(A) \\times P_A(B)$. Pour le sondage : $P(C \\cap E) = 0{,}65 \\times 0{,}7 = 0{,}455$. Attention à ne pas inverser la condition : $P_A(B)$ et $P_B(A)$ sont en général différentes."
         }
       ]
     },
@@ -404,6 +460,38 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'indépendance demanderait $P(A \\cap B) = P(A) \\times P(B) = 0{,}3$, or $P(A \\cap B) = 0{,}2$ : les événements ne sont pas indépendants."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'indépendance",
+          "stepTheme": "Retenir : relier l'indépendance",
+          "stepBadge": "Retenir : relier l'indépendance",
+          "paragraphText": "Indépendants et incompatibles ne veulent pas dire la même chose.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa définition, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_probabilites_l02_probabilite_p02_relier",
+            "type": "match",
+            "prompt": "Événements indépendants : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$A$ et $B$ indépendants",
+                "right": "$P(A \\cap B) = P(A) \\times P(B)$"
+              },
+              {
+                "left": "$A$ et $B$ incompatibles",
+                "right": "$P(A \\cap B) = 0$"
+              },
+              {
+                "left": "$A$, $B$ indépendants, $P(B) \\neq 0$",
+                "right": "$P_B(A) = P(A)$"
+              },
+              {
+                "left": "Face aux deux lancers d'une pièce",
+                "right": "$\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$"
+              }
+            ],
+            "explanation": "Indépendants : $P(A \\cap B) = P(A) \\times P(B)$, ce qui équivaut à $P_B(A) = P(A)$ quand $P(B) \\neq 0$. Incompatibles : $P(A \\cap B) = 0$, ce qui est autre chose. Deux lancers d'une pièce sont indépendants : $\\frac{1}{4}$ pour deux fois Face."
+          }
         }
       ],
       "exercises": [
@@ -484,6 +572,30 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'indépendance demanderait $P(A \\cap B) = P(A) \\times P(B) = 0{,}3$, or $P(A \\cap B) = 0{,}2$ : les événements ne sont pas indépendants."
+        },
+        {
+          "id": "terminale_c_maths_probabilites_l02_probabilite_p02_relier",
+          "type": "match",
+          "prompt": "Événements indépendants : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$A$ et $B$ indépendants",
+              "right": "$P(A \\cap B) = P(A) \\times P(B)$"
+            },
+            {
+              "left": "$A$ et $B$ incompatibles",
+              "right": "$P(A \\cap B) = 0$"
+            },
+            {
+              "left": "$A$, $B$ indépendants, $P(B) \\neq 0$",
+              "right": "$P_B(A) = P(A)$"
+            },
+            {
+              "left": "Face aux deux lancers d'une pièce",
+              "right": "$\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$"
+            }
+          ],
+          "explanation": "Indépendants : $P(A \\cap B) = P(A) \\times P(B)$, ce qui équivaut à $P_B(A) = P(A)$ quand $P(B) \\neq 0$. Incompatibles : $P(A \\cap B) = 0$, ce qui est autre chose. Deux lancers d'une pièce sont indépendants : $\\frac{1}{4}$ pour deux fois Face."
         }
       ]
     },
@@ -638,6 +750,38 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La formule des probabilités totales donne $\\frac{3}{10} = \\frac{x}{12} + \\frac{1}{4}$, d'où $x = \\frac{3}{5}$, soit $60$ %."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les probabilités totales",
+          "stepTheme": "Retenir : relier les probabilités totales",
+          "stepBadge": "Retenir : relier les probabilités totales",
+          "paragraphText": "Pour calculer P(A), on additionne sur tous les cas d'une partition.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_probabilites_l02_probabilite_p03_relier",
+            "type": "match",
+            "prompt": "Partition et probabilités totales ; sondage et restaurant (affluence $0{,}6$, bénéfice $0{,}7$ ou $0{,}4$) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Partition de $\\Omega$",
+                "right": "Parties disjointes de réunion $\\Omega$"
+              },
+              {
+                "left": "$P(A)$ par les probabilités totales",
+                "right": "$\\sum P_{B_i}(A) \\times P(B_i)$"
+              },
+              {
+                "left": "Écologistes : $0{,}455 + 0{,}07$",
+                "right": "$P(E) = 0{,}525$"
+              },
+              {
+                "left": "Bénéfice : $0{,}6 \\times 0{,}7 + 0{,}4 \\times 0{,}4$",
+                "right": "$P(B) = 0{,}58$"
+              }
+            ],
+            "explanation": "Une partition découpe $\\Omega$ en parties disjointes qui le recouvrent. On somme alors les branches de l'arbre : $P(E) = 0{,}455 + 0{,}07 = 0{,}525$, et $P(B) = 0{,}42 + 0{,}16 = 0{,}58$."
+          }
         }
       ],
       "exercises": [
@@ -718,6 +862,30 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La formule des probabilités totales donne $\\frac{3}{10} = \\frac{x}{12} + \\frac{1}{4}$, d'où $x = \\frac{3}{5}$, soit $60$ %."
+        },
+        {
+          "id": "terminale_c_maths_probabilites_l02_probabilite_p03_relier",
+          "type": "match",
+          "prompt": "Partition et probabilités totales ; sondage et restaurant (affluence $0{,}6$, bénéfice $0{,}7$ ou $0{,}4$) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Partition de $\\Omega$",
+              "right": "Parties disjointes de réunion $\\Omega$"
+            },
+            {
+              "left": "$P(A)$ par les probabilités totales",
+              "right": "$\\sum P_{B_i}(A) \\times P(B_i)$"
+            },
+            {
+              "left": "Écologistes : $0{,}455 + 0{,}07$",
+              "right": "$P(E) = 0{,}525$"
+            },
+            {
+              "left": "Bénéfice : $0{,}6 \\times 0{,}7 + 0{,}4 \\times 0{,}4$",
+              "right": "$P(B) = 0{,}58$"
+            }
+          ],
+          "explanation": "Une partition découpe $\\Omega$ en parties disjointes qui le recouvrent. On somme alors les branches de l'arbre : $P(E) = 0{,}455 + 0{,}07 = 0{,}525$, et $P(B) = 0{,}42 + 0{,}16 = 0{,}58$."
         }
       ]
     },
@@ -874,6 +1042,38 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$E(X) = \\frac{200 \\times 2 + 240 \\times 3 + 260 \\times 1 + 280 \\times 4}{10} = \\frac{2500}{10} = 250$ secondes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variable aléatoire et loi",
+          "stepTheme": "Retenir : relier variable aléatoire et loi",
+          "stepBadge": "Retenir : relier variable aléatoire et loi",
+          "paragraphText": "Une loi de probabilité se présente en tableau et sa somme vaut 1.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_probabilites_l02_probabilite_p04_relier",
+            "type": "match",
+            "prompt": "Variable aléatoire ; urne de 6 boules dont on tire 3, disque de 10 morceaux dont 4 de $280$ s : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Variable aléatoire",
+                "right": "Application de $\\Omega$ dans $\\mathbb{R}$"
+              },
+              {
+                "left": "Somme des $P(X = x_i)$",
+                "right": "$1$"
+              },
+              {
+                "left": "Tirages simultanés de 3 boules parmi 6",
+                "right": "$C_6^3 = 20$"
+              },
+              {
+                "left": "$P(X = 280)$ pour le disque",
+                "right": "$\\frac{4}{10} = \\frac{2}{5}$"
+              }
+            ],
+            "explanation": "Une variable aléatoire associe un nombre à chaque issue. Dans une loi, les probabilités se somment à $1$. Pour un tirage simultané, on compte avec les combinaisons : $C_6^3 = 20$. Les morceaux sont équiprobables : $4$ sur $10$ durent $280$ s."
+          }
         }
       ],
       "exercises": [
@@ -954,6 +1154,30 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$E(X) = \\frac{200 \\times 2 + 240 \\times 3 + 260 \\times 1 + 280 \\times 4}{10} = \\frac{2500}{10} = 250$ secondes."
+        },
+        {
+          "id": "terminale_c_maths_probabilites_l02_probabilite_p04_relier",
+          "type": "match",
+          "prompt": "Variable aléatoire ; urne de 6 boules dont on tire 3, disque de 10 morceaux dont 4 de $280$ s : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Variable aléatoire",
+              "right": "Application de $\\Omega$ dans $\\mathbb{R}$"
+            },
+            {
+              "left": "Somme des $P(X = x_i)$",
+              "right": "$1$"
+            },
+            {
+              "left": "Tirages simultanés de 3 boules parmi 6",
+              "right": "$C_6^3 = 20$"
+            },
+            {
+              "left": "$P(X = 280)$ pour le disque",
+              "right": "$\\frac{4}{10} = \\frac{2}{5}$"
+            }
+          ],
+          "explanation": "Une variable aléatoire associe un nombre à chaque issue. Dans une loi, les probabilités se somment à $1$. Pour un tirage simultané, on compte avec les combinaisons : $C_6^3 = 20$. Les morceaux sont équiprobables : $4$ sur $10$ durent $280$ s."
         }
       ]
     },
@@ -1117,6 +1341,38 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$E(X) = 0 \\times \\frac{1}{5} + 1 \\times \\frac{3}{5} + 2 \\times \\frac{1}{5} = \\frac{3}{5} + \\frac{2}{5} = 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier espérance et variance",
+          "stepTheme": "Retenir : relier espérance et variance",
+          "stepBadge": "Retenir : relier espérance et variance",
+          "paragraphText": "L'espérance est une moyenne pondérée ; elle juge un jeu.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_probabilites_l02_probabilite_p05_relier",
+            "type": "match",
+            "prompt": "Espérance, variance et écart type d'une variable $X$ (gain d'un joueur) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E(X) > 0$",
+                "right": "Jeu favorable au joueur"
+              },
+              {
+                "left": "$E(X) = 0$",
+                "right": "Jeu équitable"
+              },
+              {
+                "left": "$V(X)$",
+                "right": "$E(X^2) - [E(X)]^2$"
+              },
+              {
+                "left": "$\\sigma(X)$",
+                "right": "$\\sqrt{V(X)}$"
+              }
+            ],
+            "explanation": "$E(X) = \\sum x_i p_i$ est le gain moyen : positif, le jeu est favorable ; nul, il est équitable ; négatif, défavorable. La variance se calcule vite avec $E(X^2) - [E(X)]^2$, et l'écart type est sa racine carrée."
+          }
         }
       ],
       "exercises": [
@@ -1197,6 +1453,30 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$E(X) = 0 \\times \\frac{1}{5} + 1 \\times \\frac{3}{5} + 2 \\times \\frac{1}{5} = \\frac{3}{5} + \\frac{2}{5} = 1$."
+        },
+        {
+          "id": "terminale_c_maths_probabilites_l02_probabilite_p05_relier",
+          "type": "match",
+          "prompt": "Espérance, variance et écart type d'une variable $X$ (gain d'un joueur) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E(X) > 0$",
+              "right": "Jeu favorable au joueur"
+            },
+            {
+              "left": "$E(X) = 0$",
+              "right": "Jeu équitable"
+            },
+            {
+              "left": "$V(X)$",
+              "right": "$E(X^2) - [E(X)]^2$"
+            },
+            {
+              "left": "$\\sigma(X)$",
+              "right": "$\\sqrt{V(X)}$"
+            }
+          ],
+          "explanation": "$E(X) = \\sum x_i p_i$ est le gain moyen : positif, le jeu est favorable ; nul, il est équitable ; négatif, défavorable. La variance se calcule vite avec $E(X^2) - [E(X)]^2$, et l'écart type est sa racine carrée."
         }
       ]
     },
@@ -1361,6 +1641,38 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le nombre de jours avec bénéfice suit $\\mathcal{B}(3 ; 0{,}58)$ : $E(X) = np = 3 \\times 0{,}58 = 1{,}74$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la loi binomiale",
+          "stepTheme": "Retenir : relier la loi binomiale",
+          "stepBadge": "Retenir : relier la loi binomiale",
+          "paragraphText": "Le nombre de succès d'un schéma de Bernoulli suit une loi binomiale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_probabilites_l02_probabilite_p06_relier",
+            "type": "match",
+            "prompt": "Loi binomiale $\\mathcal{B}(n ; p)$ et fonction de répartition : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$P(X = k)$",
+                "right": "$C_n^k p^k (1 - p)^{n-k}$"
+              },
+              {
+                "left": "Espérance $E(X)$",
+                "right": "$np$"
+              },
+              {
+                "left": "Variance $V(X)$",
+                "right": "$np(1 - p)$"
+              },
+              {
+                "left": "Fonction de répartition $F(x)$",
+                "right": "$P(X \\leq x)$"
+              }
+            ],
+            "explanation": "Pour $n$ épreuves indépendantes de probabilité de succès $p$ : $P(X = k) = C_n^k p^k (1 - p)^{n-k}$, $E(X) = np$ et $V(X) = np(1 - p)$. La fonction de répartition est $F(x) = P(X \\leq x)$."
+          }
         }
       ],
       "exercises": [
@@ -1441,6 +1753,30 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le nombre de jours avec bénéfice suit $\\mathcal{B}(3 ; 0{,}58)$ : $E(X) = np = 3 \\times 0{,}58 = 1{,}74$."
+        },
+        {
+          "id": "terminale_c_maths_probabilites_l02_probabilite_p06_relier",
+          "type": "match",
+          "prompt": "Loi binomiale $\\mathcal{B}(n ; p)$ et fonction de répartition : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$P(X = k)$",
+              "right": "$C_n^k p^k (1 - p)^{n-k}$"
+            },
+            {
+              "left": "Espérance $E(X)$",
+              "right": "$np$"
+            },
+            {
+              "left": "Variance $V(X)$",
+              "right": "$np(1 - p)$"
+            },
+            {
+              "left": "Fonction de répartition $F(x)$",
+              "right": "$P(X \\leq x)$"
+            }
+          ],
+          "explanation": "Pour $n$ épreuves indépendantes de probabilité de succès $p$ : $P(X = k) = C_n^k p^k (1 - p)^{n-k}$, $E(X) = np$ et $V(X) = np(1 - p)$. La fonction de répartition est $F(x) = P(X \\leq x)$."
         }
       ]
     }

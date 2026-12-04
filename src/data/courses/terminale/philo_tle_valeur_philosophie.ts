@@ -161,6 +161,38 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le philosophe cherche la sagesse ; il ne la possède pas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier philosophie et raison",
+          "stepTheme": "Retenir : relier philosophie et raison",
+          "stepBadge": "Retenir : relier philosophie et raison",
+          "paragraphText": "La philosophie est un usage critique de la raison.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_relier",
+            "type": "match",
+            "prompt": "La philosophie et la raison : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Philosophie",
+                "right": "Amour de la sagesse"
+              },
+              {
+                "left": "Logos",
+                "right": "Discours cohérent, sensé"
+              },
+              {
+                "left": "La raison selon Descartes",
+                "right": "Puissance de bien juger"
+              },
+              {
+                "left": "Le philosophe",
+                "right": "Cherche la sagesse sans la posséder"
+              }
+            ],
+            "explanation": "Philosophie vient de philo (aimer) et sophia (sagesse). Elle naît en Grèce comme usage critique de la raison, du grec logos (discours sensé) et du latin ratio. Pour Descartes, la raison est la puissance de bien juger. Le philosophe aime et cherche la sagesse : il ne la possède pas."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le philosophe cherche la sagesse ; il ne la possède pas."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_relier",
+          "type": "match",
+          "prompt": "La philosophie et la raison : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Philosophie",
+              "right": "Amour de la sagesse"
+            },
+            {
+              "left": "Logos",
+              "right": "Discours cohérent, sensé"
+            },
+            {
+              "left": "La raison selon Descartes",
+              "right": "Puissance de bien juger"
+            },
+            {
+              "left": "Le philosophe",
+              "right": "Cherche la sagesse sans la posséder"
+            }
+          ],
+          "explanation": "Philosophie vient de philo (aimer) et sophia (sagesse). Elle naît en Grèce comme usage critique de la raison, du grec logos (discours sensé) et du latin ratio. Pour Descartes, la raison est la puissance de bien juger. Le philosophe aime et cherche la sagesse : il ne la possède pas."
         }
       ]
     },
@@ -387,6 +443,38 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le mythe a une fonction d'explication et de transmission."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le mythe",
+          "stepTheme": "Retenir : relier le mythe",
+          "stepBadge": "Retenir : relier le mythe",
+          "paragraphText": "Le mythe est un récit imaginaire porté par la culture d'un peuple.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_relier",
+            "type": "match",
+            "prompt": "Le mythe, un récit imaginaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Muthos",
+                "right": "Récit, parole"
+              },
+              {
+                "left": "Mythe",
+                "right": "Récit symbolique des origines"
+              },
+              {
+                "left": "Faculté qui produit le mythe",
+                "right": "L'imagination"
+              },
+              {
+                "left": "Ce sur quoi repose le mythe",
+                "right": "La croyance, pas la preuve"
+              }
+            ],
+            "explanation": "Mythe vient du grec muthos, « récit ». C'est un récit imaginaire et symbolique des origines du monde ou de l'humanité, produit par l'imagination. On y adhère par croyance, sans démonstration. Ce n'est pas un conte pour enfants : c'est une manière sérieuse d'expliquer le monde."
+          }
         }
       ],
       "exercises": [
@@ -467,6 +555,30 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le mythe a une fonction d'explication et de transmission."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_relier",
+          "type": "match",
+          "prompt": "Le mythe, un récit imaginaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Muthos",
+              "right": "Récit, parole"
+            },
+            {
+              "left": "Mythe",
+              "right": "Récit symbolique des origines"
+            },
+            {
+              "left": "Faculté qui produit le mythe",
+              "right": "L'imagination"
+            },
+            {
+              "left": "Ce sur quoi repose le mythe",
+              "right": "La croyance, pas la preuve"
+            }
+          ],
+          "explanation": "Mythe vient du grec muthos, « récit ». C'est un récit imaginaire et symbolique des origines du monde ou de l'humanité, produit par l'imagination. On y adhère par croyance, sans démonstration. Ce n'est pas un conte pour enfants : c'est une manière sérieuse d'expliquer le monde."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Une entité abstraite, ce n'est ni un dieu ni une loi : c'est l'état métaphysique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier raison et mythe opposés",
+          "stepTheme": "Retenir : relier raison et mythe opposés",
+          "stepBadge": "Retenir : relier raison et mythe opposés",
+          "paragraphText": "Raison et mythe s'opposent : preuve contre croyance.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_relier",
+            "type": "match",
+            "prompt": "La loi des trois états d'Auguste Comte : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "État théologique",
+                "right": "Expliquer par des dieux"
+              },
+              {
+                "left": "État métaphysique",
+                "right": "Expliquer par des forces abstraites"
+              },
+              {
+                "left": "État positif",
+                "right": "Expliquer par des lois vérifiées"
+              },
+              {
+                "left": "Le mythe selon Comte",
+                "right": "L'enfance de l'esprit"
+              }
+            ],
+            "explanation": "Pour Comte, l'esprit passe par trois états : théologique (des dieux), métaphysique (des forces cachées abstraites), positif (des lois vérifiées). Le mythe appartient à l'état théologique : c'est l'enfance de l'esprit. Une « force cachée » n'est pas encore scientifique."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Une entité abstraite, ce n'est ni un dieu ni une loi : c'est l'état métaphysique."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_relier",
+          "type": "match",
+          "prompt": "La loi des trois états d'Auguste Comte : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "État théologique",
+              "right": "Expliquer par des dieux"
+            },
+            {
+              "left": "État métaphysique",
+              "right": "Expliquer par des forces abstraites"
+            },
+            {
+              "left": "État positif",
+              "right": "Expliquer par des lois vérifiées"
+            },
+            {
+              "left": "Le mythe selon Comte",
+              "right": "L'enfance de l'esprit"
+            }
+          ],
+          "explanation": "Pour Comte, l'esprit passe par trois états : théologique (des dieux), métaphysique (des forces cachées abstraites), positif (des lois vérifiées). Le mythe appartient à l'état théologique : c'est l'enfance de l'esprit. Une « force cachée » n'est pas encore scientifique."
         }
       ]
     },
@@ -840,6 +1008,38 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Coupés en deux, les êtres humains cherchent leur moitié : c'est le désir."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier raison et mythe complémentaires",
+          "stepTheme": "Retenir : relier raison et mythe complémentaires",
+          "stepBadge": "Retenir : relier raison et mythe complémentaires",
+          "paragraphText": "Le mythe peut être une première forme de la raison.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_relier",
+            "type": "match",
+            "prompt": "La complémentarité de la raison et du mythe : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« La philosophie naît par épuration du mythe »",
+                "right": "Gusdorf"
+              },
+              {
+                "left": "Le mythe, « ébauche de discours rationnel »",
+                "right": "Jean-Pierre Vernant"
+              },
+              {
+                "left": "Mythe de la caverne",
+                "right": "Théorie de la connaissance"
+              },
+              {
+                "left": "Mythe de l'androgyne",
+                "right": "Raconté par Aristophane"
+              }
+            ],
+            "explanation": "Pour Vernant, le mythe ébauche le discours rationnel ; pour Gusdorf, la philosophie naît en l'épurant. Platon utilise des mythes pour enseigner : la caverne illustre la théorie de la connaissance, Er le jugement des âmes. Dans « Le Banquet », l'androgyne est raconté par Aristophane."
+          }
         }
       ],
       "exercises": [
@@ -920,6 +1120,30 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Coupés en deux, les êtres humains cherchent leur moitié : c'est le désir."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_relier",
+          "type": "match",
+          "prompt": "La complémentarité de la raison et du mythe : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« La philosophie naît par épuration du mythe »",
+              "right": "Gusdorf"
+            },
+            {
+              "left": "Le mythe, « ébauche de discours rationnel »",
+              "right": "Jean-Pierre Vernant"
+            },
+            {
+              "left": "Mythe de la caverne",
+              "right": "Théorie de la connaissance"
+            },
+            {
+              "left": "Mythe de l'androgyne",
+              "right": "Raconté par Aristophane"
+            }
+          ],
+          "explanation": "Pour Vernant, le mythe ébauche le discours rationnel ; pour Gusdorf, la philosophie naît en l'épurant. Platon utilise des mythes pour enseigner : la caverne illustre la théorie de la connaissance, Er le jugement des âmes. Dans « Le Banquet », l'androgyne est raconté par Aristophane."
         }
       ]
     },
@@ -1066,6 +1290,38 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Sans esprit critique, la science n'avance pas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le rôle de la philosophie",
+          "stepTheme": "Retenir : relier le rôle de la philosophie",
+          "stepBadge": "Retenir : relier le rôle de la philosophie",
+          "paragraphText": "La philosophie libère de l'ignorance et des préjugés.\nAvant de continuer, vérifie que tu sais relier chaque idée à son auteur, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_relier",
+            "type": "match",
+            "prompt": "Le rôle de la philosophie : relie chaque idée à son auteur.",
+            "pairs": [
+              {
+                "left": "Philosopher pour échapper à l'ignorance",
+                "right": "Aristote"
+              },
+              {
+                "left": "Sans philosophie, prisonnier des préjugés",
+                "right": "Russell"
+              },
+              {
+                "left": "Les philosophes-rois",
+                "right": "Platon"
+              },
+              {
+                "left": "« Qu'est-ce que l'homme ? »",
+                "right": "Kant"
+              }
+            ],
+            "explanation": "Aristote : les premiers philosophes cherchaient à échapper à l'ignorance. Russell : sans philosophie, on reste prisonnier des préjugés. Platon veut des philosophes-rois. Kant résume la philosophie en quatre questions, dont « Qu'est-ce que l'homme ? »."
+          }
         }
       ],
       "exercises": [
@@ -1146,6 +1402,30 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Sans esprit critique, la science n'avance pas."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_relier",
+          "type": "match",
+          "prompt": "Le rôle de la philosophie : relie chaque idée à son auteur.",
+          "pairs": [
+            {
+              "left": "Philosopher pour échapper à l'ignorance",
+              "right": "Aristote"
+            },
+            {
+              "left": "Sans philosophie, prisonnier des préjugés",
+              "right": "Russell"
+            },
+            {
+              "left": "Les philosophes-rois",
+              "right": "Platon"
+            },
+            {
+              "left": "« Qu'est-ce que l'homme ? »",
+              "right": "Kant"
+            }
+          ],
+          "explanation": "Aristote : les premiers philosophes cherchaient à échapper à l'ignorance. Russell : sans philosophie, on reste prisonnier des préjugés. Platon veut des philosophes-rois. Kant résume la philosophie en quatre questions, dont « Qu'est-ce que l'homme ? »."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La technique dit comment faire ; la philosophie demande pourquoi."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le sujet sur le luxe",
+          "stepTheme": "Retenir : relier le sujet sur le luxe",
+          "stepBadge": "Retenir : relier le sujet sur le luxe",
+          "paragraphText": "Dire que la philosophie est un luxe, c'est la dire superflue.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_relier",
+            "type": "match",
+            "prompt": "Sujet du BAC : « La philosophie est-elle un luxe ? » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Un luxe",
+                "right": "Le superflu"
+              },
+              {
+                "left": "Problème du sujet",
+                "right": "La philosophie est-elle inutile ?"
+              },
+              {
+                "left": "Interpréter le monde ne suffit pas, il faut le transformer",
+                "right": "Marx"
+              },
+              {
+                "left": "Ne pas philosopher, c'est « avoir les yeux fermés »",
+                "right": "Descartes"
+              }
+            ],
+            "explanation": "Un luxe est superflu : le problème est de savoir si la philosophie est inutile. Axe 1 : savoir désintéressé (Aristote), qui interprète sans transformer (Marx). Axe 2 : vivre sans philosopher, c'est avoir les yeux fermés (Descartes). Abstraite ne veut pas dire inutile : elle éclaire les fins."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La technique dit comment faire ; la philosophie demande pourquoi."
+        },
+        {
+          "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_relier",
+          "type": "match",
+          "prompt": "Sujet du BAC : « La philosophie est-elle un luxe ? » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Un luxe",
+              "right": "Le superflu"
+            },
+            {
+              "left": "Problème du sujet",
+              "right": "La philosophie est-elle inutile ?"
+            },
+            {
+              "left": "Interpréter le monde ne suffit pas, il faut le transformer",
+              "right": "Marx"
+            },
+            {
+              "left": "Ne pas philosopher, c'est « avoir les yeux fermés »",
+              "right": "Descartes"
+            }
+          ],
+          "explanation": "Un luxe est superflu : le problème est de savoir si la philosophie est inutile. Axe 1 : savoir désintéressé (Aristote), qui interprète sans transformer (Marx). Axe 2 : vivre sans philosopher, c'est avoir les yeux fermés (Descartes). Abstraite ne veut pas dire inutile : elle éclaire les fins."
         }
       ]
     }

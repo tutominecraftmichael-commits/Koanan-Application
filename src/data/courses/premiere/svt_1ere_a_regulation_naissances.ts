@@ -160,6 +160,38 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Analyse de la méthode de la température rectale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les méthodes naturelles",
+          "stepTheme": "Retenir : relier les méthodes naturelles",
+          "stepBadge": "Retenir : relier les méthodes naturelles",
+          "paragraphText": "Toutes ces méthodes cherchent à repérer la période féconde.\nAvant de continuer, vérifie que tu sais relier chaque méthode à son principe, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l05_regulation_naissances_p01_relier",
+            "type": "match",
+            "prompt": "Les méthodes naturelles de contraception : relie chaque méthode ou donnée à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Méthode d'Ogino-Knaus",
+                "right": "Ovulation 14 jours avant la fin du cycle"
+              },
+              {
+                "left": "Méthode de Billings",
+                "right": "Observation de la glaire cervicale"
+              },
+              {
+                "left": "Méthode de la température",
+                "right": "Courbe de température chaque matin"
+              },
+              {
+                "left": "Période féconde, cycle de 28 jours",
+                "right": "Du 11e au 17e jour"
+              }
+            ],
+            "explanation": "Ogino-Knaus calcule : l'ovulation a lieu 14 jours avant la fin du cycle, donc au 14e jour d'un cycle de 28 jours, avec une période féconde du 11e au 17e jour. Billings observe la glaire cervicale, qui change d'aspect juste avant l'ovulation. La méthode de la température repère la montée de température après l'ovulation."
+          }
         }
       ],
       "exercises": [
@@ -240,6 +272,30 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Analyse de la méthode de la température rectale."
+        },
+        {
+          "id": "premiere_a1_svt_l05_regulation_naissances_p01_relier",
+          "type": "match",
+          "prompt": "Les méthodes naturelles de contraception : relie chaque méthode ou donnée à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Méthode d'Ogino-Knaus",
+              "right": "Ovulation 14 jours avant la fin du cycle"
+            },
+            {
+              "left": "Méthode de Billings",
+              "right": "Observation de la glaire cervicale"
+            },
+            {
+              "left": "Méthode de la température",
+              "right": "Courbe de température chaque matin"
+            },
+            {
+              "left": "Période féconde, cycle de 28 jours",
+              "right": "Du 11e au 17e jour"
+            }
+          ],
+          "explanation": "Ogino-Knaus calcule : l'ovulation a lieu 14 jours avant la fin du cycle, donc au 14e jour d'un cycle de 28 jours, avec une période féconde du 11e au 17e jour. Billings observe la glaire cervicale, qui change d'aspect juste avant l'ovulation. La méthode de la température repère la montée de température après l'ovulation."
         }
       ]
     },
@@ -386,6 +442,38 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La contraception regroupe les méthodes qui empêchent la conception tout en permettant d'avoir des rapports sexuels."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les méthodes mécaniques",
+          "stepTheme": "Retenir : relier les méthodes mécaniques",
+          "stepBadge": "Retenir : relier les méthodes mécaniques",
+          "paragraphText": "Ces méthodes n'apportent aucune hormone.\nAvant de continuer, vérifie que tu sais relier chaque méthode à son action, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l05_regulation_naissances_p02_relier",
+            "type": "match",
+            "prompt": "Les méthodes mécaniques de contraception : relie chaque méthode à son action.",
+            "pairs": [
+              {
+                "left": "Stérilet",
+                "right": "Placé dans l'utérus, empêche la nidation"
+              },
+              {
+                "left": "Préservatif masculin",
+                "right": "Recueille le sperme"
+              },
+              {
+                "left": "Diaphragme",
+                "right": "Coupe avec spermicide sur le col"
+              },
+              {
+                "left": "Pilule",
+                "right": "Méthode chimique, hormonale"
+              }
+            ],
+            "explanation": "Le stérilet, placé dans l'utérus pour 1 à 10 ans, empêche la nidation. Le préservatif masculin recueille le sperme ; le préservatif féminin et le diaphragme, enduit de spermicide, recouvrent le col de l'utérus. Aucune de ces méthodes n'est hormonale, contrairement à la pilule."
+          }
         }
       ],
       "exercises": [
@@ -466,6 +554,30 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La contraception regroupe les méthodes qui empêchent la conception tout en permettant d'avoir des rapports sexuels."
+        },
+        {
+          "id": "premiere_a1_svt_l05_regulation_naissances_p02_relier",
+          "type": "match",
+          "prompt": "Les méthodes mécaniques de contraception : relie chaque méthode à son action.",
+          "pairs": [
+            {
+              "left": "Stérilet",
+              "right": "Placé dans l'utérus, empêche la nidation"
+            },
+            {
+              "left": "Préservatif masculin",
+              "right": "Recueille le sperme"
+            },
+            {
+              "left": "Diaphragme",
+              "right": "Coupe avec spermicide sur le col"
+            },
+            {
+              "left": "Pilule",
+              "right": "Méthode chimique, hormonale"
+            }
+          ],
+          "explanation": "Le stérilet, placé dans l'utérus pour 1 à 10 ans, empêche la nidation. Le préservatif masculin recueille le sperme ; le préservatif féminin et le diaphragme, enduit de spermicide, recouvrent le col de l'utérus. Aucune de ces méthodes n'est hormonale, contrairement à la pilule."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Interprétation de la partie I-C."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'action de la pilule",
+          "stepTheme": "Retenir : relier l'action de la pilule",
+          "stepBadge": "Retenir : relier l'action de la pilule",
+          "paragraphText": "La pilule agit à trois niveaux à la fois.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l05_regulation_naissances_p03_relier",
+            "type": "match",
+            "prompt": "La pilule combinée et son mode d'action : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pilule combinée",
+                "right": "Œstrogènes et progestérone de synthèse"
+              },
+              {
+                "left": "Hypothalamus et hypophyse",
+                "right": "Rétrocontrôle négatif : plus de pics FSH, LH"
+              },
+              {
+                "left": "Ovaire",
+                "right": "Pas d'ovulation, pas de corps jaune"
+              },
+              {
+                "left": "Utérus",
+                "right": "Dentelle atrophiée, glaire épaisse"
+              }
+            ],
+            "explanation": "Les hormones de la pilule exercent un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire : les pics de FSH et de LH disparaissent. Sans pic de LH, pas d'ovulation ni de corps jaune. Dans l'utérus, la dentelle s'atrophie et la glaire s'épaissit, ce qui gêne nidation et passage des spermatozoïdes."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Interprétation de la partie I-C."
+        },
+        {
+          "id": "premiere_a1_svt_l05_regulation_naissances_p03_relier",
+          "type": "match",
+          "prompt": "La pilule combinée et son mode d'action : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pilule combinée",
+              "right": "Œstrogènes et progestérone de synthèse"
+            },
+            {
+              "left": "Hypothalamus et hypophyse",
+              "right": "Rétrocontrôle négatif : plus de pics FSH, LH"
+            },
+            {
+              "left": "Ovaire",
+              "right": "Pas d'ovulation, pas de corps jaune"
+            },
+            {
+              "left": "Utérus",
+              "right": "Dentelle atrophiée, glaire épaisse"
+            }
+          ],
+          "explanation": "Les hormones de la pilule exercent un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire : les pics de FSH et de LH disparaissent. Sans pic de LH, pas d'ovulation ni de corps jaune. Dans l'utérus, la dentelle s'atrophie et la glaire s'épaissit, ce qui gêne nidation et passage des spermatozoïdes."
         }
       ]
     },
@@ -839,6 +1007,38 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Conclusion générale de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la planification familiale",
+          "stepTheme": "Retenir : relier la planification familiale",
+          "stepBadge": "Retenir : relier la planification familiale",
+          "paragraphText": "Espacer les naissances protège la mère et l'enfant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l05_regulation_naissances_p04_relier",
+            "type": "match",
+            "prompt": "Les avantages de la planification familiale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Écart entre deux grossesses",
+                "right": "La mère retrouve sa santé"
+              },
+              {
+                "left": "Écart entre deux enfants selon l'OMS",
+                "right": "Moins de risque de décès du nouveau-né"
+              },
+              {
+                "left": "Ressources familiales",
+                "right": "Gérées plus rationnellement"
+              },
+              {
+                "left": "Bonne méthode contraceptive",
+                "right": "Temporaire, réversible, inoffensive"
+              }
+            ],
+            "explanation": "Espacer les grossesses permet à la mère de reconstituer ses réserves et, selon l'OMS, réduit le risque de décès du nouveau-né. La planification favorise l'équilibre familial, une gestion rationnelle des ressources et une meilleure éducation des enfants. Une bonne méthode doit être temporaire, réversible et inoffensive."
+          }
         }
       ],
       "exercises": [
@@ -919,6 +1119,30 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Conclusion générale de la leçon."
+        },
+        {
+          "id": "premiere_a1_svt_l05_regulation_naissances_p04_relier",
+          "type": "match",
+          "prompt": "Les avantages de la planification familiale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Écart entre deux grossesses",
+              "right": "La mère retrouve sa santé"
+            },
+            {
+              "left": "Écart entre deux enfants selon l'OMS",
+              "right": "Moins de risque de décès du nouveau-né"
+            },
+            {
+              "left": "Ressources familiales",
+              "right": "Gérées plus rationnellement"
+            },
+            {
+              "left": "Bonne méthode contraceptive",
+              "right": "Temporaire, réversible, inoffensive"
+            }
+          ],
+          "explanation": "Espacer les grossesses permet à la mère de reconstituer ses réserves et, selon l'OMS, réduit le risque de décès du nouveau-né. La planification favorise l'équilibre familial, une gestion rationnelle des ressources et une meilleure éducation des enfants. Une bonne méthode doit être temporaire, réversible et inoffensive."
         }
       ]
     }

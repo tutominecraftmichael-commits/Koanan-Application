@@ -170,6 +170,38 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le numérateur donne le second vecteur et le dénominateur le premier : $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ mesure $(\\overrightarrow{BA} ; \\overrightarrow{BC})$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier angles et distances",
+          "stepTheme": "Retenir : relier angles et distances",
+          "stepBadge": "Retenir : relier angles et distances",
+          "paragraphText": "Un seul quotient d'affixes donne un angle et un rapport de distances.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_relier",
+            "type": "match",
+            "prompt": "Angles et distances avec les complexes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\arg\\left(\\frac{z_A - z_B}{z_C - z_D}\\right)$",
+                "right": "Mesure de $(\\overrightarrow{DC} ; \\overrightarrow{BA})$"
+              },
+              {
+                "left": "$\\left|\\frac{z_A - z_B}{z_C - z_D}\\right|$",
+                "right": "$\\frac{AB}{CD}$"
+              },
+              {
+                "left": "$\\frac{z_A - z_B}{z_C - z_B} = e^{-i\\frac{\\pi}{3}}$",
+                "right": "$ABC$ équilatéral"
+              },
+              {
+                "left": "Numérateur $z_A - z_B$",
+                "right": "Le vecteur $\\overrightarrow{BA}$"
+              }
+            ],
+            "explanation": "L'argument du quotient mesure l'angle $(\\overrightarrow{DC} ; \\overrightarrow{BA})$ : le numérateur $z_A - z_B$ code $\\overrightarrow{BA}$. Son module vaut $\\frac{AB}{CD}$. Un quotient égal à $e^{-i\\frac{\\pi}{3}}$ donne $BA = BC$ et un angle de $\\frac{\\pi}{3}$ en $B$ : le triangle est équilatéral."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le numérateur donne le second vecteur et le dénominateur le premier : $\\arg\\left(\\frac{z_C - z_B}{z_A - z_B}\\right)$ mesure $(\\overrightarrow{BA} ; \\overrightarrow{BC})$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_relier",
+          "type": "match",
+          "prompt": "Angles et distances avec les complexes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\arg\\left(\\frac{z_A - z_B}{z_C - z_D}\\right)$",
+              "right": "Mesure de $(\\overrightarrow{DC} ; \\overrightarrow{BA})$"
+            },
+            {
+              "left": "$\\left|\\frac{z_A - z_B}{z_C - z_D}\\right|$",
+              "right": "$\\frac{AB}{CD}$"
+            },
+            {
+              "left": "$\\frac{z_A - z_B}{z_C - z_B} = e^{-i\\frac{\\pi}{3}}$",
+              "right": "$ABC$ équilatéral"
+            },
+            {
+              "left": "Numérateur $z_A - z_B$",
+              "right": "Le vecteur $\\overrightarrow{BA}$"
+            }
+          ],
+          "explanation": "L'argument du quotient mesure l'angle $(\\overrightarrow{DC} ; \\overrightarrow{BA})$ : le numérateur $z_A - z_B$ code $\\overrightarrow{BA}$. Son module vaut $\\frac{AB}{CD}$. Un quotient égal à $e^{-i\\frac{\\pi}{3}}$ donne $BA = BC$ et un angle de $\\frac{\\pi}{3}$ en $B$ : le triangle est équilatéral."
         }
       ]
     },
@@ -409,6 +465,38 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "En $z = z_A$, le dénominateur s'annule ; en $z = z_B$, le vecteur $\\overrightarrow{MB}$ est nul : l'angle n'est pas défini."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les ensembles de points",
+          "stepTheme": "Retenir : relier les ensembles de points",
+          "stepBadge": "Retenir : relier les ensembles de points",
+          "paragraphText": "Chaque condition sur z décrit un ensemble de points.\nAvant de continuer, vérifie que tu sais relier chaque condition à l'ensemble, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_relier",
+            "type": "match",
+            "prompt": "Ensembles des points $M$ d'affixe $z$ : relie chaque condition à l'ensemble correspondant.",
+            "pairs": [
+              {
+                "left": "$|z - z_A| = r$",
+                "right": "Cercle de centre $A$, rayon $r$"
+              },
+              {
+                "left": "$|z - z_A| = |z - z_B|$",
+                "right": "Médiatrice de $[AB]$"
+              },
+              {
+                "left": "$\\arg\\frac{z_B - z}{z_A - z} = \\frac{\\pi}{2} + k\\pi$",
+                "right": "Cercle de diamètre $[AB]$ privé de $A$ et $B$"
+              },
+              {
+                "left": "$\\arg(z - z_A) = \\alpha + k\\pi$",
+                "right": "Droite passant par $A$, privée de $A$"
+              }
+            ],
+            "explanation": "$|z - z_A| = r$ signifie $AM = r$ : cercle. $|z - z_A| = |z - z_B|$ signifie $AM = BM$ : médiatrice. Un argument de $\\frac{\\pi}{2} + k\\pi$ donne un angle droit en $M$ : cercle de diamètre $[AB]$, sans $A$ ni $B$. $\\arg(z - z_A) = \\alpha + k\\pi$ donne une droite privée de $A$."
+          }
         }
       ],
       "exercises": [
@@ -489,6 +577,30 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "En $z = z_A$, le dénominateur s'annule ; en $z = z_B$, le vecteur $\\overrightarrow{MB}$ est nul : l'angle n'est pas défini."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p02_relier",
+          "type": "match",
+          "prompt": "Ensembles des points $M$ d'affixe $z$ : relie chaque condition à l'ensemble correspondant.",
+          "pairs": [
+            {
+              "left": "$|z - z_A| = r$",
+              "right": "Cercle de centre $A$, rayon $r$"
+            },
+            {
+              "left": "$|z - z_A| = |z - z_B|$",
+              "right": "Médiatrice de $[AB]$"
+            },
+            {
+              "left": "$\\arg\\frac{z_B - z}{z_A - z} = \\frac{\\pi}{2} + k\\pi$",
+              "right": "Cercle de diamètre $[AB]$ privé de $A$ et $B$"
+            },
+            {
+              "left": "$\\arg(z - z_A) = \\alpha + k\\pi$",
+              "right": "Droite passant par $A$, privée de $A$"
+            }
+          ],
+          "explanation": "$|z - z_A| = r$ signifie $AM = r$ : cercle. $|z - z_A| = |z - z_B|$ signifie $AM = BM$ : médiatrice. Un argument de $\\frac{\\pi}{2} + k\\pi$ donne un angle droit en $M$ : cercle de diamètre $[AB]$, sans $A$ ni $B$. $\\arg(z - z_A) = \\alpha + k\\pi$ donne une droite privée de $A$."
         }
       ]
     },
@@ -647,6 +759,38 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$\\frac{4i}{3 + i} : \\frac{-3 + i}{-2i} = \\frac{8}{-10} = -\\frac{4}{5} \\in \\mathbb{R}^*$ : les points sont cocycliques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les configurations",
+          "stepTheme": "Retenir : relier les configurations",
+          "stepBadge": "Retenir : relier les configurations",
+          "paragraphText": "Un quotient réel ou imaginaire pur révèle une configuration.\nAvant de continuer, vérifie que tu sais relier chaque condition à la configuration, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_relier",
+            "type": "match",
+            "prompt": "Parallélisme, alignement, perpendicularité, cocyclicité : relie chaque condition à la configuration.",
+            "pairs": [
+              {
+                "left": "$\\frac{z_D - z_C}{z_B - z_A} \\in \\mathbb{R}^*$",
+                "right": "$(AB)$ et $(CD)$ parallèles"
+              },
+              {
+                "left": "$\\frac{z_D - z_C}{z_B - z_A} \\in i\\mathbb{R}^*$",
+                "right": "$(AB)$ et $(CD)$ perpendiculaires"
+              },
+              {
+                "left": "$\\frac{z_A - z_B}{z_C - z_B} \\in \\mathbb{R}^*$",
+                "right": "$A$, $B$, $C$ alignés"
+              },
+              {
+                "left": "Birapport réel",
+                "right": "Quatre points cocycliques"
+              }
+            ],
+            "explanation": "Un quotient réel non nul donne des vecteurs colinéaires : droites parallèles, ou points alignés si les vecteurs partent du même point $B$. Un quotient imaginaire pur donne des droites perpendiculaires. Quatre points non alignés sont cocycliques si leur birapport est réel."
+          }
         }
       ],
       "exercises": [
@@ -727,6 +871,30 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$\\frac{4i}{3 + i} : \\frac{-3 + i}{-2i} = \\frac{8}{-10} = -\\frac{4}{5} \\in \\mathbb{R}^*$ : les points sont cocycliques."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_relier",
+          "type": "match",
+          "prompt": "Parallélisme, alignement, perpendicularité, cocyclicité : relie chaque condition à la configuration.",
+          "pairs": [
+            {
+              "left": "$\\frac{z_D - z_C}{z_B - z_A} \\in \\mathbb{R}^*$",
+              "right": "$(AB)$ et $(CD)$ parallèles"
+            },
+            {
+              "left": "$\\frac{z_D - z_C}{z_B - z_A} \\in i\\mathbb{R}^*$",
+              "right": "$(AB)$ et $(CD)$ perpendiculaires"
+            },
+            {
+              "left": "$\\frac{z_A - z_B}{z_C - z_B} \\in \\mathbb{R}^*$",
+              "right": "$A$, $B$, $C$ alignés"
+            },
+            {
+              "left": "Birapport réel",
+              "right": "Quatre points cocycliques"
+            }
+          ],
+          "explanation": "Un quotient réel non nul donne des vecteurs colinéaires : droites parallèles, ou points alignés si les vecteurs partent du même point $B$. Un quotient imaginaire pur donne des droites perpendiculaires. Quatre points non alignés sont cocycliques si leur birapport est réel."
         }
       ]
     },
@@ -885,6 +1053,38 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Pour tester l'angle en $A$, on calcule $\\frac{z_B - z_A}{z_C - z_A}$ : l'affixe de $A$ est dans les deux différences."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les triangles particuliers",
+          "stepTheme": "Retenir : relier les triangles particuliers",
+          "stepBadge": "Retenir : relier les triangles particuliers",
+          "paragraphText": "La valeur du quotient indique la nature du triangle.\nAvant de continuer, vérifie que tu sais relier chaque valeur au triangle, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_relier",
+            "type": "match",
+            "prompt": "Triangle $ABC$ et quotient $\\frac{z_B - z_A}{z_C - z_A}$ : relie chaque cas à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Quotient dans $i\\mathbb{R}^*$",
+                "right": "Rectangle en $A$"
+              },
+              {
+                "left": "Quotient égal à $i$ ou $-i$",
+                "right": "Rectangle isocèle en $A$"
+              },
+              {
+                "left": "Quotient égal à $e^{\\pm i\\frac{\\pi}{3}}$",
+                "right": "Équilatéral"
+              },
+              {
+                "left": "Sommet de l'angle droit",
+                "right": "Soustrait en haut et en bas"
+              }
+            ],
+            "explanation": "Pour tester l'angle en $A$, on soustrait $z_A$ au numérateur et au dénominateur. Un quotient imaginaire pur donne un angle droit en $A$ ; s'il vaut $\\pm i$, on a en plus $AB = AC$. S'il vaut $e^{\\pm i\\frac{\\pi}{3}}$, le triangle est équilatéral."
+          }
         }
       ],
       "exercises": [
@@ -965,6 +1165,30 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour tester l'angle en $A$, on calcule $\\frac{z_B - z_A}{z_C - z_A}$ : l'affixe de $A$ est dans les deux différences."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_relier",
+          "type": "match",
+          "prompt": "Triangle $ABC$ et quotient $\\frac{z_B - z_A}{z_C - z_A}$ : relie chaque cas à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Quotient dans $i\\mathbb{R}^*$",
+              "right": "Rectangle en $A$"
+            },
+            {
+              "left": "Quotient égal à $i$ ou $-i$",
+              "right": "Rectangle isocèle en $A$"
+            },
+            {
+              "left": "Quotient égal à $e^{\\pm i\\frac{\\pi}{3}}$",
+              "right": "Équilatéral"
+            },
+            {
+              "left": "Sommet de l'angle droit",
+              "right": "Soustrait en haut et en bas"
+            }
+          ],
+          "explanation": "Pour tester l'angle en $A$, on soustrait $z_A$ au numérateur et au dénominateur. Un quotient imaginaire pur donne un angle droit en $A$ ; s'il vaut $\\pm i$, on a en plus $AB = AC$. S'il vaut $e^{\\pm i\\frac{\\pi}{3}}$, le triangle est équilatéral."
         }
       ]
     },
@@ -1128,6 +1352,38 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$z_C = 2z_J - z_A = 2i - (-1 + 3i) = 1 - i$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les écritures complexes",
+          "stepTheme": "Retenir : relier les écritures complexes",
+          "stepBadge": "Retenir : relier les écritures complexes",
+          "paragraphText": "Chaque transformation usuelle a son écriture complexe.\nAvant de continuer, vérifie que tu sais relier chaque écriture à la transformation, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_relier",
+            "type": "match",
+            "prompt": "Écritures complexes des transformations du plan : relie chaque écriture à la transformation.",
+            "pairs": [
+              {
+                "left": "$z' = \\bar{z}$",
+                "right": "Symétrie d'axe $(OI)$"
+              },
+              {
+                "left": "$z' = -z$",
+                "right": "Symétrie de centre $O$"
+              },
+              {
+                "left": "$z' = -\\bar{z}$",
+                "right": "Symétrie d'axe $(OJ)$"
+              },
+              {
+                "left": "$z' = e^{i\\theta}(z - \\omega) + \\omega$",
+                "right": "Rotation de centre $\\Omega$, angle $\\theta$"
+              }
+            ],
+            "explanation": "$\\bar{z}$ garde la partie réelle : symétrie d'axe $(OI)$. $-z$ change tout de signe : symétrie de centre $O$. $-\\bar{z}$ garde la partie imaginaire : symétrie d'axe $(OJ)$. La rotation de centre $\\Omega$ et d'angle $\\theta$ s'écrit $z' = e^{i\\theta}(z - \\omega) + \\omega$."
+          }
         }
       ],
       "exercises": [
@@ -1208,6 +1464,30 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$z_C = 2z_J - z_A = 2i - (-1 + 3i) = 1 - i$."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_relier",
+          "type": "match",
+          "prompt": "Écritures complexes des transformations du plan : relie chaque écriture à la transformation.",
+          "pairs": [
+            {
+              "left": "$z' = \\bar{z}$",
+              "right": "Symétrie d'axe $(OI)$"
+            },
+            {
+              "left": "$z' = -z$",
+              "right": "Symétrie de centre $O$"
+            },
+            {
+              "left": "$z' = -\\bar{z}$",
+              "right": "Symétrie d'axe $(OJ)$"
+            },
+            {
+              "left": "$z' = e^{i\\theta}(z - \\omega) + \\omega$",
+              "right": "Rotation de centre $\\Omega$, angle $\\theta$"
+            }
+          ],
+          "explanation": "$\\bar{z}$ garde la partie réelle : symétrie d'axe $(OI)$. $-z$ change tout de signe : symétrie de centre $O$. $-\\bar{z}$ garde la partie imaginaire : symétrie d'axe $(OJ)$. La rotation de centre $\\Omega$ et d'angle $\\theta$ s'écrit $z' = e^{i\\theta}(z - \\omega) + \\omega$."
         }
       ]
     },
@@ -1367,6 +1647,38 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$\\frac{a^3 - a}{a^2 - a} = a + 1 = \\frac{1}{2} + \\frac{1}{2}i$, différent de $e^{\\pm i\\frac{\\pi}{3}}$ : le triangle n'est pas équilatéral."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les similitudes planes",
+          "stepTheme": "Retenir : relier les similitudes planes",
+          "stepBadge": "Retenir : relier les similitudes planes",
+          "paragraphText": "Une similitude directe s'écrit z' = az + b.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_relier",
+            "type": "match",
+            "prompt": "Similitudes directes $z' = (1 - i)z + i$ et $z' = 5z + 2i$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Centre de $z' = (1 - i)z + i$",
+                "right": "Le point d'affixe $1$"
+              },
+              {
+                "left": "Rapport et angle de $z' = (1 - i)z + i$",
+                "right": "$\\sqrt{2}$ et $-\\frac{\\pi}{4}$"
+              },
+              {
+                "left": "$z' = 5z + 2i$",
+                "right": "Homothétie de rapport $5$"
+              },
+              {
+                "left": "Segment de longueur $\\ell$, rapport $k$",
+                "right": "Segment de longueur $k\\ell$"
+              }
+            ],
+            "explanation": "Pour $z' = (1 - i)z + i$ : centre $\\frac{i}{1 - (1 - i)} = 1$, rapport $|1 - i| = \\sqrt{2}$, angle $\\arg(1 - i) = -\\frac{\\pi}{4}$. Pour $z' = 5z + 2i$, $a = 5$ est réel : c'est une homothétie de rapport $5$. Une similitude de rapport $k$ multiplie les longueurs par $k$."
+          }
         }
       ],
       "exercises": [
@@ -1447,6 +1759,30 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$\\frac{a^3 - a}{a^2 - a} = a + 1 = \\frac{1}{2} + \\frac{1}{2}i$, différent de $e^{\\pm i\\frac{\\pi}{3}}$ : le triangle n'est pas équilatéral."
+        },
+        {
+          "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_relier",
+          "type": "match",
+          "prompt": "Similitudes directes $z' = (1 - i)z + i$ et $z' = 5z + 2i$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Centre de $z' = (1 - i)z + i$",
+              "right": "Le point d'affixe $1$"
+            },
+            {
+              "left": "Rapport et angle de $z' = (1 - i)z + i$",
+              "right": "$\\sqrt{2}$ et $-\\frac{\\pi}{4}$"
+            },
+            {
+              "left": "$z' = 5z + 2i$",
+              "right": "Homothétie de rapport $5$"
+            },
+            {
+              "left": "Segment de longueur $\\ell$, rapport $k$",
+              "right": "Segment de longueur $k\\ell$"
+            }
+          ],
+          "explanation": "Pour $z' = (1 - i)z + i$ : centre $\\frac{i}{1 - (1 - i)} = 1$, rapport $|1 - i| = \\sqrt{2}$, angle $\\arg(1 - i) = -\\frac{\\pi}{4}$. Pour $z' = 5z + 2i$, $a = 5$ est réel : c'est une homothétie de rapport $5$. Une similitude de rapport $k$ multiplie les longueurs par $k$."
         }
       ]
     }

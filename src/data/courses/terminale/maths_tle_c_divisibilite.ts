@@ -171,6 +171,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$6n + 15 = 3(2n + 5)$. 6 et 2 ne conviennent pas, car $6n + 15$ est impair ; 15 ne divise pas 21 (cas $n = 1$)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier diviseurs et multiples",
+          "stepTheme": "Retenir : relier diviseurs et multiples",
+          "stepBadge": "Retenir : relier diviseurs et multiples",
+          "paragraphText": "La divisibilité dans ℤ se définit par un produit.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_relier",
+            "type": "match",
+            "prompt": "Diviseurs et multiples dans $\\mathbb{Z}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$b$ divise $a$, $b \\neq 0$",
+                "right": "$a = kb$ avec $k \\in \\mathbb{Z}$"
+              },
+              {
+                "left": "Diviseurs de tout entier",
+                "right": "$1$ et $-1$"
+              },
+              {
+                "left": "$0$",
+                "right": "Multiple de tout entier"
+              },
+              {
+                "left": "$6n + 15$",
+                "right": "Divisible par $3$"
+              }
+            ],
+            "explanation": "$b$ divise $a$ ($b \\neq 0$) s'il existe un entier $k$ tel que $a = kb$. $1$ et $-1$ divisent tout entier ; $0$ est multiple de tout entier, mais ne divise aucun entier. Pour prouver une divisibilité, on factorise : $6n + 15 = 3(2n + 5)$."
+          }
         }
       ],
       "exercises": [
@@ -251,6 +283,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$6n + 15 = 3(2n + 5)$. 6 et 2 ne conviennent pas, car $6n + 15$ est impair ; 15 ne divise pas 21 (cas $n = 1$)."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_relier",
+          "type": "match",
+          "prompt": "Diviseurs et multiples dans $\\mathbb{Z}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$b$ divise $a$, $b \\neq 0$",
+              "right": "$a = kb$ avec $k \\in \\mathbb{Z}$"
+            },
+            {
+              "left": "Diviseurs de tout entier",
+              "right": "$1$ et $-1$"
+            },
+            {
+              "left": "$0$",
+              "right": "Multiple de tout entier"
+            },
+            {
+              "left": "$6n + 15$",
+              "right": "Divisible par $3$"
+            }
+          ],
+          "explanation": "$b$ divise $a$ ($b \\neq 0$) s'il existe un entier $k$ tel que $a = kb$. $1$ et $-1$ divisent tout entier ; $0$ est multiple de tout entier, mais ne divise aucun entier. Pour prouver une divisibilité, on factorise : $6n + 15 = 3(2n + 5)$."
         }
       ]
     },
@@ -452,6 +508,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Un des deux facteurs est pair. Pour $n = 1$, $n(n + 1) = 2$ n'est multiple ni de 3, ni de 4, ni de 6."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés de la divisibilité",
+          "stepTheme": "Retenir : relier les propriétés de la divisibilité",
+          "stepBadge": "Retenir : relier les propriétés de la divisibilité",
+          "paragraphText": "Quelques propriétés suffisent pour démontrer une divisibilité.\nAvant de continuer, vérifie que tu sais relier chaque hypothèse à sa conséquence, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_relier",
+            "type": "match",
+            "prompt": "Propriétés de la divisibilité dans $\\mathbb{Z}$ : relie chaque hypothèse à sa conséquence.",
+            "pairs": [
+              {
+                "left": "$a \\mid b$ et $b \\mid c$",
+                "right": "$a \\mid c$"
+              },
+              {
+                "left": "$a \\mid b$ et $a \\mid c$",
+                "right": "$a \\mid pb + qc$"
+              },
+              {
+                "left": "$a \\mid b$ et $b \\mid a$",
+                "right": "$a = b$ ou $a = -b$"
+              },
+              {
+                "left": "$b \\mid a$ et $a \\neq 0$",
+                "right": "$|b| \\leq |a|$"
+              }
+            ],
+            "explanation": "La divisibilité est transitive. Un diviseur commun à $b$ et $c$ divise toute combinaison $pb + qc$. Si $a$ et $b$ se divisent mutuellement, ils sont égaux ou opposés. Un diviseur d'un entier non nul a une valeur absolue au plus égale à celle de cet entier."
+          }
         }
       ],
       "exercises": [
@@ -558,6 +646,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Un des deux facteurs est pair. Pour $n = 1$, $n(n + 1) = 2$ n'est multiple ni de 3, ni de 4, ni de 6."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_relier",
+          "type": "match",
+          "prompt": "Propriétés de la divisibilité dans $\\mathbb{Z}$ : relie chaque hypothèse à sa conséquence.",
+          "pairs": [
+            {
+              "left": "$a \\mid b$ et $b \\mid c$",
+              "right": "$a \\mid c$"
+            },
+            {
+              "left": "$a \\mid b$ et $a \\mid c$",
+              "right": "$a \\mid pb + qc$"
+            },
+            {
+              "left": "$a \\mid b$ et $b \\mid a$",
+              "right": "$a = b$ ou $a = -b$"
+            },
+            {
+              "left": "$b \\mid a$ et $a \\neq 0$",
+              "right": "$|b| \\leq |a|$"
+            }
+          ],
+          "explanation": "La divisibilité est transitive. Un diviseur commun à $b$ et $c$ divise toute combinaison $pb + qc$. Si $a$ et $b$ se divisent mutuellement, ils sont égaux ou opposés. Un diviseur d'un entier non nul a une valeur absolue au plus égale à celle de cet entier."
         }
       ]
     },
@@ -754,6 +866,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$23 = (-3) \\times (-7) + 2$ et $0 \\leq 2 < 3$."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la division euclidienne",
+          "stepTheme": "Retenir : relier la division euclidienne",
+          "stepBadge": "Retenir : relier la division euclidienne",
+          "paragraphText": "Une égalité n'est une division euclidienne que si le reste convient.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_relier",
+            "type": "match",
+            "prompt": "Division euclidienne dans $\\mathbb{Z}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition sur le reste",
+                "right": "$0 \\leq r < |b|$"
+              },
+              {
+                "left": "$-361$ divisé par $23$",
+                "right": "$q = -16$, $r = 7$"
+              },
+              {
+                "left": "$23$ divisé par $-3$",
+                "right": "$q = -7$, $r = 2$"
+              },
+              {
+                "left": "$27 = 4 \\times 5 + 7$",
+                "right": "Pas une division euclidienne"
+              }
+            ],
+            "explanation": "Dans $a = bq + r$, il faut $0 \\leq r < |b|$. $-361 = -16 \\times 23 + 7$ et $23 = (-3) \\times (-7) + 2$ sont des divisions euclidiennes. $27 = 4 \\times 5 + 7$ n'en est pas une, car $7 \\geq 4$."
+          }
         }
       ],
       "exercises": [
@@ -860,6 +1004,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$23 = (-3) \\times (-7) + 2$ et $0 \\leq 2 < 3$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_relier",
+          "type": "match",
+          "prompt": "Division euclidienne dans $\\mathbb{Z}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition sur le reste",
+              "right": "$0 \\leq r < |b|$"
+            },
+            {
+              "left": "$-361$ divisé par $23$",
+              "right": "$q = -16$, $r = 7$"
+            },
+            {
+              "left": "$23$ divisé par $-3$",
+              "right": "$q = -7$, $r = 2$"
+            },
+            {
+              "left": "$27 = 4 \\times 5 + 7$",
+              "right": "Pas une division euclidienne"
+            }
+          ],
+          "explanation": "Dans $a = bq + r$, il faut $0 \\leq r < |b|$. $-361 = -16 \\times 23 + 7$ et $23 = (-3) \\times (-7) + 2$ sont des divisions euclidiennes. $27 = 4 \\times 5 + 7$ n'en est pas une, car $7 \\geq 4$."
         }
       ]
     },
@@ -1055,6 +1223,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$735 = 7 \\times 105$ et $735 - 6 = 729 = 9 \\times 81$. Les dates suivantes reviennent tous les $\\text{PPCM}(105 ; 81) = 2835$ jours."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la congruence",
+          "stepTheme": "Retenir : relier la congruence",
+          "stepBadge": "Retenir : relier la congruence",
+          "paragraphText": "La congruence compare des restes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_relier",
+            "type": "match",
+            "prompt": "Congruence modulo $n$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$a \\equiv b \\; [n]$",
+                "right": "$n$ divise $a - b$"
+              },
+              {
+                "left": "$a \\equiv a' \\; [n]$",
+                "right": "Même reste dans la division par $n$"
+              },
+              {
+                "left": "Reste de $-17$ modulo $3$",
+                "right": "$1$"
+              },
+              {
+                "left": "$2020$ modulo $13$",
+                "right": "$5$"
+              }
+            ],
+            "explanation": "$a \\equiv b \\; [n]$ signifie que $n$ divise $a - b$, ou encore que $a$ et $b$ ont le même reste. $-17 \\equiv -2 \\equiv 1 \\; [3]$ : le reste est $1$, pas $-2$. $2020 = 13 \\times 155 + 5$, donc $2020 \\equiv 5 \\; [13]$."
+          }
         }
       ],
       "exercises": [
@@ -1161,6 +1361,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$735 = 7 \\times 105$ et $735 - 6 = 729 = 9 \\times 81$. Les dates suivantes reviennent tous les $\\text{PPCM}(105 ; 81) = 2835$ jours."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_relier",
+          "type": "match",
+          "prompt": "Congruence modulo $n$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$a \\equiv b \\; [n]$",
+              "right": "$n$ divise $a - b$"
+            },
+            {
+              "left": "$a \\equiv a' \\; [n]$",
+              "right": "Même reste dans la division par $n$"
+            },
+            {
+              "left": "Reste de $-17$ modulo $3$",
+              "right": "$1$"
+            },
+            {
+              "left": "$2020$ modulo $13$",
+              "right": "$5$"
+            }
+          ],
+          "explanation": "$a \\equiv b \\; [n]$ signifie que $n$ divise $a - b$, ou encore que $a$ et $b$ ont le même reste. $-17 \\equiv -2 \\equiv 1 \\; [3]$ : le reste est $1$, pas $-2$. $2020 = 13 \\times 155 + 5$, donc $2020 \\equiv 5 \\; [13]$."
         }
       ]
     },
@@ -1363,6 +1587,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$3 \\times 7 = 21 = 2 \\times 8 + 5$. C'est la seule colonne du tableau où le reste vaut 5."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le calcul avec les congruences",
+          "stepTheme": "Retenir : relier le calcul avec les congruences",
+          "stepBadge": "Retenir : relier le calcul avec les congruences",
+          "paragraphText": "Les congruences se manipulent comme des égalités.\nAvant de continuer, vérifie que tu sais relier chaque calcul à son résultat, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_relier",
+            "type": "match",
+            "prompt": "Calculs avec les congruences modulo $8$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$51$ modulo $8$",
+                "right": "$3$"
+              },
+              {
+                "left": "$51^4$ modulo $8$",
+                "right": "$1$"
+              },
+              {
+                "left": "$x + 5 \\equiv 3 \\; [8]$",
+                "right": "$x \\equiv 6 \\; [8]$"
+              },
+              {
+                "left": "$a \\equiv b \\; [n]$",
+                "right": "$a^k \\equiv b^k \\; [n]$"
+              }
+            ],
+            "explanation": "On remplace chaque nombre par son reste : $51 \\equiv 3 \\; [8]$, donc $51^4 \\equiv 3^4 = 81 \\equiv 1 \\; [8]$. Les congruences sont compatibles avec l'addition, la multiplication et les puissances. $x + 5 \\equiv 3$ donne $x \\equiv -2 \\equiv 6 \\; [8]$."
+          }
         }
       ],
       "exercises": [
@@ -1469,6 +1725,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$3 \\times 7 = 21 = 2 \\times 8 + 5$. C'est la seule colonne du tableau où le reste vaut 5."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_relier",
+          "type": "match",
+          "prompt": "Calculs avec les congruences modulo $8$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$51$ modulo $8$",
+              "right": "$3$"
+            },
+            {
+              "left": "$51^4$ modulo $8$",
+              "right": "$1$"
+            },
+            {
+              "left": "$x + 5 \\equiv 3 \\; [8]$",
+              "right": "$x \\equiv 6 \\; [8]$"
+            },
+            {
+              "left": "$a \\equiv b \\; [n]$",
+              "right": "$a^k \\equiv b^k \\; [n]$"
+            }
+          ],
+          "explanation": "On remplace chaque nombre par son reste : $51 \\equiv 3 \\; [8]$, donc $51^4 \\equiv 3^4 = 81 \\equiv 1 \\; [8]$. Les congruences sont compatibles avec l'addition, la multiplication et les puissances. $x + 5 \\equiv 3$ donne $x \\equiv -2 \\equiv 6 \\; [8]$."
         }
       ]
     },
@@ -1675,6 +1955,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$111_{6} = 36 + 6 + 1 = 43$, et aussi $\\frac{6^{3} - 1}{6 - 1} = \\frac{215}{5} = 43$."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les bases de numération",
+          "stepTheme": "Retenir : relier les bases de numération",
+          "stepBadge": "Retenir : relier les bases de numération",
+          "paragraphText": "Un même nombre s'écrit différemment selon la base.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_relier",
+            "type": "match",
+            "prompt": "Numération en base $b$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chiffres de la base $b$",
+                "right": "De $0$ à $b - 1$"
+              },
+              {
+                "left": "Convertir vers la base $b$",
+                "right": "Diviser par $b$, restes à l'envers"
+              },
+              {
+                "left": "$2F_{16}$",
+                "right": "$47$"
+              },
+              {
+                "left": "$11111_2$",
+                "right": "$2^5 - 1$"
+              }
+            ],
+            "explanation": "En base $b$, les chiffres vont de $0$ à $b - 1$. Pour convertir vers la base $b$, on divise successivement par $b$ et on lit les restes à l'envers. $2F_{16} = 2 \\times 16 + 15 = 47$, et $11111_2 = 2^5 - 1 = 31$."
+          }
         }
       ],
       "exercises": [
@@ -1781,6 +2093,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$111_{6} = 36 + 6 + 1 = 43$, et aussi $\\frac{6^{3} - 1}{6 - 1} = \\frac{215}{5} = 43$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_relier",
+          "type": "match",
+          "prompt": "Numération en base $b$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chiffres de la base $b$",
+              "right": "De $0$ à $b - 1$"
+            },
+            {
+              "left": "Convertir vers la base $b$",
+              "right": "Diviser par $b$, restes à l'envers"
+            },
+            {
+              "left": "$2F_{16}$",
+              "right": "$47$"
+            },
+            {
+              "left": "$11111_2$",
+              "right": "$2^5 - 1$"
+            }
+          ],
+          "explanation": "En base $b$, les chiffres vont de $0$ à $b - 1$. Pour convertir vers la base $b$, on divise successivement par $b$ et on lit les restes à l'envers. $2F_{16} = 2 \\times 16 + 15 = 47$, et $11111_2 = 2^5 - 1 = 31$."
         }
       ]
     },
@@ -1965,6 +2301,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La somme alternée vaut 4, et $0 \\leq 4 < 11$. Vérification : $11 \\times 15843 = 174273$ et $174277 - 174273 = 4$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les critères de divisibilité",
+          "stepTheme": "Retenir : relier les critères de divisibilité",
+          "stepBadge": "Retenir : relier les critères de divisibilité",
+          "paragraphText": "Chaque critère de divisibilité vient des restes des puissances de 10.\nAvant de continuer, vérifie que tu sais relier chaque critère à ce qu'il regarde, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_relier",
+            "type": "match",
+            "prompt": "Critères de divisibilité : relie chaque diviseur à ce qu'il faut regarder.",
+            "pairs": [
+              {
+                "left": "Par $3$ ou par $9$",
+                "right": "Somme de tous les chiffres"
+              },
+              {
+                "left": "Par $4$ ou par $25$",
+                "right": "Les deux derniers chiffres"
+              },
+              {
+                "left": "Par $11$",
+                "right": "Somme alternée des chiffres"
+              },
+              {
+                "left": "Par $2$, $5$ ou $10$",
+                "right": "Le chiffre des unités"
+              }
+            ],
+            "explanation": "Comme $10^k \\equiv 1$ modulo $3$ et $9$, on regarde la somme de tous les chiffres. Modulo $4$ et $25$, seuls les deux derniers chiffres comptent ; modulo $2$, $5$ et $10$, seul le chiffre des unités. Comme $10 \\equiv -1 \\; [11]$, on utilise la somme alternée des chiffres."
+          }
         }
       ],
       "exercises": [
@@ -2058,6 +2426,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La somme alternée vaut 4, et $0 \\leq 4 < 11$. Vérification : $11 \\times 15843 = 174273$ et $174277 - 174273 = 4$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_relier",
+          "type": "match",
+          "prompt": "Critères de divisibilité : relie chaque diviseur à ce qu'il faut regarder.",
+          "pairs": [
+            {
+              "left": "Par $3$ ou par $9$",
+              "right": "Somme de tous les chiffres"
+            },
+            {
+              "left": "Par $4$ ou par $25$",
+              "right": "Les deux derniers chiffres"
+            },
+            {
+              "left": "Par $11$",
+              "right": "Somme alternée des chiffres"
+            },
+            {
+              "left": "Par $2$, $5$ ou $10$",
+              "right": "Le chiffre des unités"
+            }
+          ],
+          "explanation": "Comme $10^k \\equiv 1$ modulo $3$ et $9$, on regarde la somme de tous les chiffres. Modulo $4$ et $25$, seuls les deux derniers chiffres comptent ; modulo $2$, $5$ et $10$, seul le chiffre des unités. Comme $10 \\equiv -1 \\; [11]$, on utilise la somme alternée des chiffres."
         }
       ]
     },
@@ -2253,6 +2645,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Pour $a = \\pm 1$, on obtient 3, premier. Pour $a = 0$, on obtient 1, qui n'est pas premier ; pour $a = 3$, on obtient $91 = 7 \\times 13$."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les nombres premiers",
+          "stepTheme": "Retenir : relier les nombres premiers",
+          "stepBadge": "Retenir : relier les nombres premiers",
+          "paragraphText": "Un nombre premier a exactement deux diviseurs positifs.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_relier",
+            "type": "match",
+            "prompt": "Les nombres premiers : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tester si $n$ est premier",
+                "right": "Premiers $p \\leq \\sqrt{n}$"
+              },
+              {
+                "left": "$1$",
+                "right": "Pas premier : un seul diviseur"
+              },
+              {
+                "left": "$983$",
+                "right": "Premier"
+              },
+              {
+                "left": "$2419$",
+                "right": "$41 \\times 59$"
+              }
+            ],
+            "explanation": "Pour savoir si $n$ est premier, on teste les nombres premiers inférieurs ou égaux à $\\sqrt{n}$. $1$ n'est pas premier. Aucun premier jusqu'à $31$ ne divise $983$ : il est premier. $2419 = 41 \\times 59$ ne l'est pas."
+          }
         }
       ],
       "exercises": [
@@ -2359,6 +2783,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Pour $a = \\pm 1$, on obtient 3, premier. Pour $a = 0$, on obtient 1, qui n'est pas premier ; pour $a = 3$, on obtient $91 = 7 \\times 13$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_relier",
+          "type": "match",
+          "prompt": "Les nombres premiers : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tester si $n$ est premier",
+              "right": "Premiers $p \\leq \\sqrt{n}$"
+            },
+            {
+              "left": "$1$",
+              "right": "Pas premier : un seul diviseur"
+            },
+            {
+              "left": "$983$",
+              "right": "Premier"
+            },
+            {
+              "left": "$2419$",
+              "right": "$41 \\times 59$"
+            }
+          ],
+          "explanation": "Pour savoir si $n$ est premier, on teste les nombres premiers inférieurs ou égaux à $\\sqrt{n}$. $1$ n'est pas premier. Aucun premier jusqu'à $31$ ne divise $983$ : il est premier. $2419 = 41 \\times 59$ ne l'est pas."
         }
       ]
     },
@@ -2543,6 +2991,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "1092 a 24 diviseurs positifs, donc $2 \\times 24 = 48$ diviseurs dans $\\mathbb{Z}$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la décomposition en facteurs premiers",
+          "stepTheme": "Retenir : relier la décomposition en facteurs premiers",
+          "stepBadge": "Retenir : relier la décomposition en facteurs premiers",
+          "paragraphText": "Tout entier se décompose de façon unique en facteurs premiers.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_relier",
+            "type": "match",
+            "prompt": "Décomposition de $1092 = 2^2 \\times 3 \\times 7 \\times 13$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nombre de diviseurs positifs",
+                "right": "$3 \\times 2 \\times 2 \\times 2 = 24$"
+              },
+              {
+                "left": "Nombre de diviseurs dans $\\mathbb{Z}$",
+                "right": "$48$"
+              },
+              {
+                "left": "$1092 = 4 \\times 273$",
+                "right": "Pas une décomposition en premiers"
+              },
+              {
+                "left": "Règle de comptage",
+                "right": "Ajouter 1 à chaque exposant, multiplier"
+              }
+            ],
+            "explanation": "Pour compter les diviseurs positifs, on ajoute 1 à chaque exposant puis on multiplie : $(2 + 1)(1 + 1)(1 + 1)(1 + 1) = 24$. Dans $\\mathbb{Z}$, il y en a deux fois plus : $48$. $4 \\times 273$ n'est pas une décomposition, car $4$ et $273$ ne sont pas premiers."
+          }
         }
       ],
       "exercises": [
@@ -2636,6 +3116,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "1092 a 24 diviseurs positifs, donc $2 \\times 24 = 48$ diviseurs dans $\\mathbb{Z}$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_relier",
+          "type": "match",
+          "prompt": "Décomposition de $1092 = 2^2 \\times 3 \\times 7 \\times 13$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nombre de diviseurs positifs",
+              "right": "$3 \\times 2 \\times 2 \\times 2 = 24$"
+            },
+            {
+              "left": "Nombre de diviseurs dans $\\mathbb{Z}$",
+              "right": "$48$"
+            },
+            {
+              "left": "$1092 = 4 \\times 273$",
+              "right": "Pas une décomposition en premiers"
+            },
+            {
+              "left": "Règle de comptage",
+              "right": "Ajouter 1 à chaque exposant, multiplier"
+            }
+          ],
+          "explanation": "Pour compter les diviseurs positifs, on ajoute 1 à chaque exposant puis on multiplie : $(2 + 1)(1 + 1)(1 + 1)(1 + 1) = 24$. Dans $\\mathbb{Z}$, il y en a deux fois plus : $48$. $4 \\times 273$ n'est pas une décomposition, car $4$ et $273$ ne sont pas premiers."
         }
       ]
     },
@@ -2832,6 +3336,38 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "$12^{3} = 1728 = 29 \\times 59 + 17$, et 17 correspond à R."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les cycles de restes",
+          "stepTheme": "Retenir : relier les cycles de restes",
+          "stepBadge": "Retenir : relier les cycles de restes",
+          "paragraphText": "Face à une grande puissance, on cherche le cycle des restes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_relier",
+            "type": "match",
+            "prompt": "Entraînement type BAC sur les congruences : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$5^4$ modulo $13$",
+                "right": "$1$"
+              },
+              {
+                "left": "$5^{4p + r}$ modulo $13$",
+                "right": "$5^r$"
+              },
+              {
+                "left": "Carré d'un nombre impair",
+                "right": "Congru à $1$ modulo $8$"
+              },
+              {
+                "left": "Jeu des 20 bâtonnets",
+                "right": "Laisser un multiple de $4$ plus $1$"
+              }
+            ],
+            "explanation": "$5^4 \\equiv 1 \\; [13]$, donc $5^{4p + r} \\equiv 5^r \\; [13]$ : il suffit de connaître le reste de l'exposant modulo $4$. Le carré d'un nombre impair est congru à $1$ modulo $8$. Au jeu des bâtonnets, on gagne en laissant à l'adversaire un nombre congru à $1$ modulo $4$."
+          }
         }
       ],
       "exercises": [
@@ -2938,6 +3474,30 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "$12^{3} = 1728 = 29 \\times 59 + 17$, et 17 correspond à R."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_relier",
+          "type": "match",
+          "prompt": "Entraînement type BAC sur les congruences : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$5^4$ modulo $13$",
+              "right": "$1$"
+            },
+            {
+              "left": "$5^{4p + r}$ modulo $13$",
+              "right": "$5^r$"
+            },
+            {
+              "left": "Carré d'un nombre impair",
+              "right": "Congru à $1$ modulo $8$"
+            },
+            {
+              "left": "Jeu des 20 bâtonnets",
+              "right": "Laisser un multiple de $4$ plus $1$"
+            }
+          ],
+          "explanation": "$5^4 \\equiv 1 \\; [13]$, donc $5^{4p + r} \\equiv 5^r \\; [13]$ : il suffit de connaître le reste de l'exposant modulo $4$. Le carré d'un nombre impair est congru à $1$ modulo $8$. Au jeu des bâtonnets, on gagne en laissant à l'adversaire un nombre congru à $1$ modulo $4$."
         }
       ]
     }

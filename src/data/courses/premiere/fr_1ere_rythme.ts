@@ -162,6 +162,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ce vers, que prononce Don Diègue, est tiré du Cid de Pierre Corneille."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'accent tonique",
+          "stepTheme": "Retenir : relier l'accent tonique",
+          "stepBadge": "Retenir : relier l'accent tonique",
+          "paragraphText": "Le retour des accents toniques crée le rythme.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l04_rythme_p01_relier",
+            "type": "match",
+            "prompt": "L'accent tonique et le rythme poétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Syllabe tonique",
+                "right": "Plus marquée que les autres"
+              },
+              {
+                "left": "Syllabe atone",
+                "right": "Non accentuée"
+              },
+              {
+                "left": "Terminaison féminine",
+                "right": "Le mot finit par un « e » muet"
+              },
+              {
+                "left": "Retour des accents toniques",
+                "right": "Crée le rythme"
+              }
+            ],
+            "explanation": "Une syllabe tonique est plus marquée qu'une syllabe atone. Si le mot finit par un « e » muet (terminaison féminine), l'accent tombe sur l'avant-dernière syllabe ; sinon (terminaison masculine), sur la dernière. Le retour régulier des accents crée le rythme, comme dans « Ô rage ! Ô désespoir ! Ô vieillesse ennemie ! »."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ce vers, que prononce Don Diègue, est tiré du Cid de Pierre Corneille."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l04_rythme_p01_relier",
+          "type": "match",
+          "prompt": "L'accent tonique et le rythme poétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Syllabe tonique",
+              "right": "Plus marquée que les autres"
+            },
+            {
+              "left": "Syllabe atone",
+              "right": "Non accentuée"
+            },
+            {
+              "left": "Terminaison féminine",
+              "right": "Le mot finit par un « e » muet"
+            },
+            {
+              "left": "Retour des accents toniques",
+              "right": "Crée le rythme"
+            }
+          ],
+          "explanation": "Une syllabe tonique est plus marquée qu'une syllabe atone. Si le mot finit par un « e » muet (terminaison féminine), l'accent tombe sur l'avant-dernière syllabe ; sinon (terminaison masculine), sur la dernière. Le retour régulier des accents crée le rythme, comme dans « Ô rage ! Ô désespoir ! Ô vieillesse ennemie ! »."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est l’interprétation écrite sous l’exemple : le rythme évoque le désespoir régulier du poète."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier coupe, césure et hémistiche",
+          "stepTheme": "Retenir : relier coupe, césure et hémistiche",
+          "stepBadge": "Retenir : relier coupe, césure et hémistiche",
+          "paragraphText": "Toutes les coupes ne sont pas des césures.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l04_rythme_p02_relier",
+            "type": "match",
+            "prompt": "Coupes, césure et hémistiches : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Coupe",
+                "right": "Pause après une syllabe accentuée"
+              },
+              {
+                "left": "Césure",
+                "right": "Coupe au milieu de l'alexandrin"
+              },
+              {
+                "left": "Hémistiche",
+                "right": "Moitié d'alexandrin"
+              },
+              {
+                "left": "Alexandrin",
+                "right": "Vers de douze syllabes"
+              }
+            ],
+            "explanation": "Une coupe se place après chaque syllabe accentuée. La césure est la coupe principale qui partage l'alexandrin, vers de douze syllabes, en deux hémistiches de six syllabes : « N'ai-je donc tant vécu // que pour cette infamie ? »."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est l’interprétation écrite sous l’exemple : le rythme évoque le désespoir régulier du poète."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l04_rythme_p02_relier",
+          "type": "match",
+          "prompt": "Coupes, césure et hémistiches : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Coupe",
+              "right": "Pause après une syllabe accentuée"
+            },
+            {
+              "left": "Césure",
+              "right": "Coupe au milieu de l'alexandrin"
+            },
+            {
+              "left": "Hémistiche",
+              "right": "Moitié d'alexandrin"
+            },
+            {
+              "left": "Alexandrin",
+              "right": "Vers de douze syllabes"
+            }
+          ],
+          "explanation": "Une coupe se place après chaque syllabe accentuée. La césure est la coupe principale qui partage l'alexandrin, vers de douze syllabes, en deux hémistiches de six syllabes : « N'ai-je donc tant vécu // que pour cette infamie ? »."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Rejet : élément repoussé au vers suivant. Contre-rejet : élément en fin de vers qui annonce le début du suivant."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier enjambement, rejet et contre-rejet",
+          "stepTheme": "Retenir : relier enjambement, rejet et contre-rejet",
+          "stepBadge": "Retenir : relier enjambement, rejet et contre-rejet",
+          "paragraphText": "Le vers peut déborder sur le suivant.\nAvant de continuer, vérifie que tu sais relier chaque procédé à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l04_rythme_p03_relier",
+            "type": "match",
+            "prompt": "L'enjambement, le rejet et le contre-rejet : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Enjambement",
+                "right": "La phrase déborde sur le vers suivant"
+              },
+              {
+                "left": "Rejet",
+                "right": "Élément court repoussé au vers suivant"
+              },
+              {
+                "left": "Contre-rejet",
+                "right": "Élément court qui annonce le vers suivant"
+              },
+              {
+                "left": "« / Le berger. » chez La Fontaine",
+                "right": "Mot clé mis en relief par un rejet"
+              }
+            ],
+            "explanation": "Dans l'enjambement, le vers ne s'arrête pas à la rime et déborde sur le suivant, souvent pour traduire un mouvement qui s'amplifie. Le rejet repousse un élément court au début du vers suivant pour le mettre en relief (« Le berger. ») ; le contre-rejet place en fin de vers un élément court qui annonce la suite."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Rejet : élément repoussé au vers suivant. Contre-rejet : élément en fin de vers qui annonce le début du suivant."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l04_rythme_p03_relier",
+          "type": "match",
+          "prompt": "L'enjambement, le rejet et le contre-rejet : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Enjambement",
+              "right": "La phrase déborde sur le vers suivant"
+            },
+            {
+              "left": "Rejet",
+              "right": "Élément court repoussé au vers suivant"
+            },
+            {
+              "left": "Contre-rejet",
+              "right": "Élément court qui annonce le vers suivant"
+            },
+            {
+              "left": "« / Le berger. » chez La Fontaine",
+              "right": "Mot clé mis en relief par un rejet"
+            }
+          ],
+          "explanation": "Dans l'enjambement, le vers ne s'arrête pas à la rime et déborde sur le suivant, souvent pour traduire un mouvement qui s'amplifie. Le rejet repousse un élément court au début du vers suivant pour le mettre en relief (« Le berger. ») ; le contre-rejet place en fin de vers un élément court qui annonce la suite."
         }
       ]
     },
@@ -847,6 +1015,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le son répété est vocalique : c’est une assonance, comme dans l’exemple en « i » de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier assonance et allitération",
+          "stepTheme": "Retenir : relier assonance et allitération",
+          "stepBadge": "Retenir : relier assonance et allitération",
+          "paragraphText": "Voyelle répétée ou consonne répétée : le nom change.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l04_rythme_p04_relier",
+            "type": "match",
+            "prompt": "Les sonorités du vers : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Assonance",
+                "right": "Répétition d'un son-voyelle"
+              },
+              {
+                "left": "Allitération",
+                "right": "Répétition d'un son-consonne"
+              },
+              {
+                "left": "« i » répété dans « Tout m'afflige et me nuit »",
+                "right": "La douleur"
+              },
+              {
+                "left": "« f » et « l » dans « Les souffles de la nuit »",
+                "right": "Le bruit du souffle"
+              }
+            ],
+            "explanation": "L'assonance répète un son-voyelle, l'allitération un son-consonne. Chaque sonorité produit un effet : le « i » de « Tout m'afflige et me nuit, et conspire à me nuire » exprime la douleur ; les « f » et « l » de « Les souffles de la nuit flottaient » imitent le souffle."
+          }
         }
       ],
       "exercises": [
@@ -927,6 +1127,30 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le son répété est vocalique : c’est une assonance, comme dans l’exemple en « i » de la leçon."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l04_rythme_p04_relier",
+          "type": "match",
+          "prompt": "Les sonorités du vers : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Assonance",
+              "right": "Répétition d'un son-voyelle"
+            },
+            {
+              "left": "Allitération",
+              "right": "Répétition d'un son-consonne"
+            },
+            {
+              "left": "« i » répété dans « Tout m'afflige et me nuit »",
+              "right": "La douleur"
+            },
+            {
+              "left": "« f » et « l » dans « Les souffles de la nuit »",
+              "right": "Le bruit du souffle"
+            }
+          ],
+          "explanation": "L'assonance répète un son-voyelle, l'allitération un son-consonne. Chaque sonorité produit un effet : le « i » de « Tout m'afflige et me nuit, et conspire à me nuire » exprime la douleur ; les « f » et « l » de « Les souffles de la nuit flottaient » imitent le souffle."
         }
       ]
     },
@@ -1075,6 +1299,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "ABBA est le schéma des rimes embrassées ; les rimes croisées suivent le schéma ABAB."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dispositions des rimes",
+          "stepTheme": "Retenir : relier les dispositions des rimes",
+          "stepBadge": "Retenir : relier les dispositions des rimes",
+          "paragraphText": "Écris le schéma lettre par lettre avant de nommer la disposition.\nAvant de continuer, vérifie que tu sais relier chaque schéma à son nom, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l04_rythme_p05_relier",
+            "type": "match",
+            "prompt": "Les rimes et leurs dispositions : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "AABB",
+                "right": "Rimes plates ou suivies"
+              },
+              {
+                "left": "ABAB",
+                "right": "Rimes croisées ou alternées"
+              },
+              {
+                "left": "ABBA",
+                "right": "Rimes embrassées"
+              },
+              {
+                "left": "Rime",
+                "right": "Même sonorité en fin de vers"
+              }
+            ],
+            "explanation": "La rime est la répétition de sonorités identiques en fin de vers. Selon le schéma : AABB, rimes plates (Le Cid : « ennemie » / « infamie ») ; ABAB, rimes croisées (Musset) ; ABBA, rimes embrassées (Baudelaire, « L'Horloge »)."
+          }
         }
       ],
       "exercises": [
@@ -1155,6 +1411,30 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "ABBA est le schéma des rimes embrassées ; les rimes croisées suivent le schéma ABAB."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l04_rythme_p05_relier",
+          "type": "match",
+          "prompt": "Les rimes et leurs dispositions : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "AABB",
+              "right": "Rimes plates ou suivies"
+            },
+            {
+              "left": "ABAB",
+              "right": "Rimes croisées ou alternées"
+            },
+            {
+              "left": "ABBA",
+              "right": "Rimes embrassées"
+            },
+            {
+              "left": "Rime",
+              "right": "Même sonorité en fin de vers"
+            }
+          ],
+          "explanation": "La rime est la répétition de sonorités identiques en fin de vers. Selon le schéma : AABB, rimes plates (Le Cid : « ennemie » / « infamie ») ; ABAB, rimes croisées (Musset) ; ABBA, rimes embrassées (Baudelaire, « L'Horloge »)."
         }
       ]
     },
@@ -1303,6 +1583,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Deux temps de même construction, avec opposition vivre / mourir : rythme binaire."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rythmes de la prose",
+          "stepTheme": "Retenir : relier les rythmes de la prose",
+          "stepBadge": "Retenir : relier les rythmes de la prose",
+          "paragraphText": "Compte les temps de la phrase avant de nommer le rythme.\nAvant de continuer, vérifie que tu sais relier chaque rythme à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_a1_francais_pl_l04_rythme_p06_relier",
+            "type": "match",
+            "prompt": "Le rythme dans le texte en prose : relie chaque rythme à sa définition.",
+            "pairs": [
+              {
+                "left": "Rythme binaire",
+                "right": "Deux propositions de même construction"
+              },
+              {
+                "left": "Rythme ternaire",
+                "right": "Trois propositions de même construction"
+              },
+              {
+                "left": "Rythme croissant",
+                "right": "Groupes de plus en plus longs"
+              },
+              {
+                "left": "Rythme décroissant",
+                "right": "Groupes de plus en plus courts"
+              }
+            ],
+            "explanation": "En prose, l'accent d'intensité et la pause découpent la phrase. On compte les temps : deux, rythme binaire (symétrie) ; trois, rythme ternaire (parallélisme) ; des groupes qui s'allongent donnent un rythme croissant (amplitude), des groupes qui raccourcissent un rythme décroissant."
+          }
         }
       ],
       "exercises": [
@@ -1383,6 +1695,30 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Deux temps de même construction, avec opposition vivre / mourir : rythme binaire."
+        },
+        {
+          "id": "premiere_a1_francais_pl_l04_rythme_p06_relier",
+          "type": "match",
+          "prompt": "Le rythme dans le texte en prose : relie chaque rythme à sa définition.",
+          "pairs": [
+            {
+              "left": "Rythme binaire",
+              "right": "Deux propositions de même construction"
+            },
+            {
+              "left": "Rythme ternaire",
+              "right": "Trois propositions de même construction"
+            },
+            {
+              "left": "Rythme croissant",
+              "right": "Groupes de plus en plus longs"
+            },
+            {
+              "left": "Rythme décroissant",
+              "right": "Groupes de plus en plus courts"
+            }
+          ],
+          "explanation": "En prose, l'accent d'intensité et la pause découpent la phrase. On compte les temps : deux, rythme binaire (symétrie) ; trois, rythme ternaire (parallélisme) ; des groupes qui s'allongent donnent un rythme croissant (amplitude), des groupes qui raccourcissent un rythme décroissant."
         }
       ]
     }

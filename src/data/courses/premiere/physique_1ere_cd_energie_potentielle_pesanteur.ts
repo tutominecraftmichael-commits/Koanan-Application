@@ -170,6 +170,38 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "correctAnswerIndex": 0,
             "explanation": "Dans $E_p = m g z + C$, m, g et C sont fixes : $E_p$ croît quand z augmente."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie potentielle de pesanteur",
+          "stepTheme": "Retenir : relier l'énergie potentielle de pesanteur",
+          "stepBadge": "Retenir : relier l'énergie potentielle de pesanteur",
+          "paragraphText": "Plus le solide est haut, plus son énergie potentielle est grande.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_relier",
+            "type": "match",
+            "prompt": "Énergie potentielle de pesanteur (exemple : objet de 500 g à 20 m d'altitude, g = 10 N/kg, référence au sol) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Énergie potentielle de pesanteur",
+                "right": "Énergie due à la position"
+              },
+              {
+                "left": "$E_p(z)$",
+                "right": "$m g z + C$"
+              },
+              {
+                "left": "$W_{12}(\\vec{P})$",
+                "right": "$m g (z_1 - z_2)$"
+              },
+              {
+                "left": "$E_p$ de l'objet",
+                "right": "100 J"
+              }
+            ],
+            "explanation": "L'énergie potentielle de pesanteur est due à la position par rapport à la Terre : $E_p(z) = m g z + C$. Le travail du poids est une différence de ses valeurs : $m g (z_1 - z_2)$. Exemple : $0{,}5 \\times 10 \\times 20 = 100$ J par rapport au sol."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           ],
           "correctAnswerIndex": 0,
           "explanation": "Dans $E_p = m g z + C$, m, g et C sont fixes : $E_p$ croît quand z augmente."
+        },
+        {
+          "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_relier",
+          "type": "match",
+          "prompt": "Énergie potentielle de pesanteur (exemple : objet de 500 g à 20 m d'altitude, g = 10 N/kg, référence au sol) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Énergie potentielle de pesanteur",
+              "right": "Énergie due à la position"
+            },
+            {
+              "left": "$E_p(z)$",
+              "right": "$m g z + C$"
+            },
+            {
+              "left": "$W_{12}(\\vec{P})$",
+              "right": "$m g (z_1 - z_2)$"
+            },
+            {
+              "left": "$E_p$ de l'objet",
+              "right": "100 J"
+            }
+          ],
+          "explanation": "L'énergie potentielle de pesanteur est due à la position par rapport à la Terre : $E_p(z) = m g z + C$. Le travail du poids est une différence de ses valeurs : $m g (z_1 - z_2)$. Exemple : $0{,}5 \\times 10 \\times 20 = 100$ J par rapport au sol."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "correctAnswerIndex": 2,
             "explanation": "Quand $z$ égale $z_0$, la différence est nulle : $E_p = 0$ J."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'état de référence",
+          "stepTheme": "Retenir : relier l'état de référence",
+          "stepBadge": "Retenir : relier l'état de référence",
+          "paragraphText": "L'énergie potentielle dépend de la référence choisie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_relier",
+            "type": "match",
+            "prompt": "L'état de référence (exemple : objet de 500 g à 20 m du sol, référence au fond d'un puits de 10 m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Constante $C$",
+                "right": "$-m g z_0$"
+              },
+              {
+                "left": "Solide sous la référence",
+                "right": "$E_p$ négative"
+              },
+              {
+                "left": "$E_p$ par rapport au fond du puits",
+                "right": "150 J"
+              },
+              {
+                "left": "Référence au point M lui-même",
+                "right": "$E_p = 0$ en M"
+              }
+            ],
+            "explanation": "La référence $z_0$ est la position où $E_p = 0$ : $C = -m g z_0$ et $E_p = m g (z - z_0)$, négative sous la référence. Fond du puits à $-10$ m : $E_p = 0{,}5 \\times 10 \\times (20 - (-10)) = 150$ J. L'énergie potentielle n'est pas absolue."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           ],
           "correctAnswerIndex": 2,
           "explanation": "Quand $z$ égale $z_0$, la différence est nulle : $E_p = 0$ J."
+        },
+        {
+          "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_relier",
+          "type": "match",
+          "prompt": "L'état de référence (exemple : objet de 500 g à 20 m du sol, référence au fond d'un puits de 10 m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Constante $C$",
+              "right": "$-m g z_0$"
+            },
+            {
+              "left": "Solide sous la référence",
+              "right": "$E_p$ négative"
+            },
+            {
+              "left": "$E_p$ par rapport au fond du puits",
+              "right": "150 J"
+            },
+            {
+              "left": "Référence au point M lui-même",
+              "right": "$E_p = 0$ en M"
+            }
+          ],
+          "explanation": "La référence $z_0$ est la position où $E_p = 0$ : $C = -m g z_0$ et $E_p = m g (z - z_0)$, négative sous la référence. Fond du puits à $-10$ m : $E_p = 0{,}5 \\times 10 \\times (20 - (-10)) = 150$ J. L'énergie potentielle n'est pas absolue."
         }
       ]
     },
@@ -647,6 +759,38 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "$\\Delta E_p = m g L \\sin 15° \\approx 1{,}9$ J, positive car le palet monte ; la somme des travaux vaut son opposé."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier variation et travail du poids",
+          "stepTheme": "Retenir : relier variation et travail du poids",
+          "stepBadge": "Retenir : relier variation et travail du poids",
+          "paragraphText": "La variation d'énergie potentielle est l'opposé du travail du poids.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_relier",
+            "type": "match",
+            "prompt": "Variation de l'énergie potentielle (exemple : objet de 500 g qui s'élève de 20 m, g = 10 N/kg) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\Delta E_p$",
+                "right": "$m g \\Delta z$"
+              },
+              {
+                "left": "Lien avec le poids",
+                "right": "$\\Delta E_p = -W(\\vec{P})$"
+              },
+              {
+                "left": "$\\Delta E_p$ de l'objet",
+                "right": "100 J"
+              },
+              {
+                "left": "Travail du poids pendant la montée",
+                "right": "−100 J"
+              }
+            ],
+            "explanation": "$\\Delta E_p = m g \\Delta z = -W(\\vec{P})$. L'objet monte de 20 m : $\\Delta E_p = 0{,}5 \\times 10 \\times 20 = 100$ J et le travail du poids vaut −100 J. La variation ne dépend que des altitudes de départ et d'arrivée, jamais du choix de la référence."
+          }
         }
       ],
       "exercises": [
@@ -727,6 +871,30 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "$\\Delta E_p = m g L \\sin 15° \\approx 1{,}9$ J, positive car le palet monte ; la somme des travaux vaut son opposé."
+        },
+        {
+          "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_relier",
+          "type": "match",
+          "prompt": "Variation de l'énergie potentielle (exemple : objet de 500 g qui s'élève de 20 m, g = 10 N/kg) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\Delta E_p$",
+              "right": "$m g \\Delta z$"
+            },
+            {
+              "left": "Lien avec le poids",
+              "right": "$\\Delta E_p = -W(\\vec{P})$"
+            },
+            {
+              "left": "$\\Delta E_p$ de l'objet",
+              "right": "100 J"
+            },
+            {
+              "left": "Travail du poids pendant la montée",
+              "right": "−100 J"
+            }
+          ],
+          "explanation": "$\\Delta E_p = m g \\Delta z = -W(\\vec{P})$. L'objet monte de 20 m : $\\Delta E_p = 0{,}5 \\times 10 \\times 20 = 100$ J et le travail du poids vaut −100 J. La variation ne dépend que des altitudes de départ et d'arrivée, jamais du choix de la référence."
         }
       ]
     },
@@ -886,6 +1054,38 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "La déformation est l’écart entre la longueur actuelle et la longueur à vide : 20 cm moins 10 cm, soit $0{,}1$ m."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'énergie élastique",
+          "stepTheme": "Retenir : relier l'énergie élastique",
+          "stepBadge": "Retenir : relier l'énergie élastique",
+          "paragraphText": "Un ressort déformé stocke de l'énergie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_relier",
+            "type": "match",
+            "prompt": "Énergie potentielle élastique (exemple : ressort de longueur à vide 20 cm, k = 20 N/m, comprimé jusqu'à 10 cm) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$E_{pe}$",
+                "right": "$\\frac{1}{2} k x^2$"
+              },
+              {
+                "left": "$E_{pe}$ à l'équilibre",
+                "right": "Nulle"
+              },
+              {
+                "left": "Déformation $x$ du ressort",
+                "right": "0,1 m"
+              },
+              {
+                "left": "$E_{pe}$ du ressort comprimé",
+                "right": "0,1 J"
+              }
+            ],
+            "explanation": "$E_{pe} = \\frac{1}{2} k x^2$, nulle à l'équilibre ; sa variation est l'opposé du travail de la tension. La déformation est l'écart avec la longueur à vide : $20 - 10 = 10$ cm = 0,1 m, pas la longueur du ressort. $E_{pe} = \\frac{1}{2} \\times 20 \\times 0{,}1^2 = 0{,}1$ J."
+          }
         }
       ],
       "exercises": [
@@ -966,6 +1166,30 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "La déformation est l’écart entre la longueur actuelle et la longueur à vide : 20 cm moins 10 cm, soit $0{,}1$ m."
+        },
+        {
+          "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_relier",
+          "type": "match",
+          "prompt": "Énergie potentielle élastique (exemple : ressort de longueur à vide 20 cm, k = 20 N/m, comprimé jusqu'à 10 cm) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$E_{pe}$",
+              "right": "$\\frac{1}{2} k x^2$"
+            },
+            {
+              "left": "$E_{pe}$ à l'équilibre",
+              "right": "Nulle"
+            },
+            {
+              "left": "Déformation $x$ du ressort",
+              "right": "0,1 m"
+            },
+            {
+              "left": "$E_{pe}$ du ressort comprimé",
+              "right": "0,1 J"
+            }
+          ],
+          "explanation": "$E_{pe} = \\frac{1}{2} k x^2$, nulle à l'équilibre ; sa variation est l'opposé du travail de la tension. La déformation est l'écart avec la longueur à vide : $20 - 10 = 10$ cm = 0,1 m, pas la longueur du ressort. $E_{pe} = \\frac{1}{2} \\times 20 \\times 0{,}1^2 = 0{,}1$ J."
         }
       ]
     },
@@ -1120,6 +1344,38 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
             "correctAnswerIndex": 1,
             "explanation": "Le travail des frottements dépend du chemin suivi (il est d’autant plus résistant que le trajet est long) : on ne peut pas lui associer une énergie potentielle, ce sont des forces non conservatrices."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le changement de référence",
+          "stepTheme": "Retenir : relier le changement de référence",
+          "stepBadge": "Retenir : relier le changement de référence",
+          "paragraphText": "Changer de référence décale toutes les valeurs, pas les variations.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_relier",
+            "type": "match",
+            "prompt": "Références différentes, même variation : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Changer de référence",
+                "right": "Décale toutes les $E_p$ de la même quantité"
+              },
+              {
+                "left": "Point situé sous la nouvelle référence",
+                "right": "$E_p$ négative"
+              },
+              {
+                "left": "Variation entre deux points",
+                "right": "Indépendante de la référence"
+              },
+              {
+                "left": "Forces de frottement",
+                "right": "Non conservatrices"
+              }
+            ],
+            "explanation": "Changer de référence décale toutes les énergies potentielles de la même quantité : un point sous la nouvelle référence a une énergie négative, mais la variation entre deux points ne change pas. Les frottements sont des forces non conservatrices : leur travail dépend du chemin suivi."
+          }
         }
       ],
       "exercises": [
@@ -1200,6 +1456,30 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le travail des frottements dépend du chemin suivi (il est d’autant plus résistant que le trajet est long) : on ne peut pas lui associer une énergie potentielle, ce sont des forces non conservatrices."
+        },
+        {
+          "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_relier",
+          "type": "match",
+          "prompt": "Références différentes, même variation : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Changer de référence",
+              "right": "Décale toutes les $E_p$ de la même quantité"
+            },
+            {
+              "left": "Point situé sous la nouvelle référence",
+              "right": "$E_p$ négative"
+            },
+            {
+              "left": "Variation entre deux points",
+              "right": "Indépendante de la référence"
+            },
+            {
+              "left": "Forces de frottement",
+              "right": "Non conservatrices"
+            }
+          ],
+          "explanation": "Changer de référence décale toutes les énergies potentielles de la même quantité : un point sous la nouvelle référence a une énergie négative, mais la variation entre deux points ne change pas. Les frottements sont des forces non conservatrices : leur travail dépend du chemin suivi."
         }
       ]
     }

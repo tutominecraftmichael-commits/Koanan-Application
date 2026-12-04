@@ -159,6 +159,38 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'analyse des résultats attribue l'enrichissement en dioxygène à l'apparition des algues."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les témoins de l'atmosphère primitive",
+          "stepTheme": "Retenir : relier les témoins de l'atmosphère primitive",
+          "stepBadge": "Retenir : relier les témoins de l'atmosphère primitive",
+          "paragraphText": "Des roches très anciennes renseignent sur l'atmosphère primitive.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l03_origine_vie_p01_relier",
+            "type": "match",
+            "prompt": "L'atmosphère primitive pauvre en dioxygène : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pechblende",
+                "right": "Minerai d'uranium très oxydable"
+              },
+              {
+                "left": "Fer rubané",
+                "right": "Alternance de strates blanches et rouges"
+              },
+              {
+                "left": "Atmosphère primitive",
+                "right": "Réductrice, pauvre en dioxygène"
+              },
+              {
+                "left": "Enrichissement en dioxygène",
+                "right": "Apparition des algues"
+              }
+            ],
+            "explanation": "La pechblende, minerai d'uranium très oxydable, abondante dans des sables très anciens, et le fer rubané, alternance de strates blanches et rouges, prouvent une atmosphère primitive réductrice, très pauvre en dioxygène. Elle s'est enrichie peu à peu avec l'apparition des algues."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'analyse des résultats attribue l'enrichissement en dioxygène à l'apparition des algues."
+        },
+        {
+          "id": "terminale_a1_svt_l03_origine_vie_p01_relier",
+          "type": "match",
+          "prompt": "L'atmosphère primitive pauvre en dioxygène : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pechblende",
+              "right": "Minerai d'uranium très oxydable"
+            },
+            {
+              "left": "Fer rubané",
+              "right": "Alternance de strates blanches et rouges"
+            },
+            {
+              "left": "Atmosphère primitive",
+              "right": "Réductrice, pauvre en dioxygène"
+            },
+            {
+              "left": "Enrichissement en dioxygène",
+              "right": "Apparition des algues"
+            }
+          ],
+          "explanation": "La pechblende, minerai d'uranium très oxydable, abondante dans des sables très anciens, et le fer rubané, alternance de strates blanches et rouges, prouvent une atmosphère primitive réductrice, très pauvre en dioxygène. Elle s'est enrichie peu à peu avec l'apparition des algues."
         }
       ]
     },
@@ -386,6 +442,38 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "L'enrichissement en dioxygène accompagne le passage des unicellulaires aux pluricellulaires."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier oxygène et diversification",
+          "stepTheme": "Retenir : relier oxygène et diversification",
+          "stepBadge": "Retenir : relier oxygène et diversification",
+          "paragraphText": "La montée du dioxygène a accompagné la diversification du vivant.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l03_origine_vie_p02_relier",
+            "type": "match",
+            "prompt": "Couches rouges, ozone et diversification du vivant : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Couches rouges",
+                "right": "Sables continentaux riches en oxyde de fer"
+              },
+              {
+                "left": "Couche d'ozone",
+                "right": "Protège la vie"
+              },
+              {
+                "left": "Premières formes de vie",
+                "right": "Des procaryotes"
+              },
+              {
+                "left": "Diversification",
+                "right": "Procaryotes, eucaryotes, pluricellulaires"
+              }
+            ],
+            "explanation": "Les couches rouges, sables continentaux riches en oxyde de fer, attestent un début d'oxygénation. Le dioxygène libéré par photosynthèse a formé la couche d'ozone protectrice. Les premières formes de vie étaient des procaryotes ; puis sont apparus les eucaryotes et les pluricellulaires."
+          }
         }
       ],
       "exercises": [
@@ -466,6 +554,30 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "L'enrichissement en dioxygène accompagne le passage des unicellulaires aux pluricellulaires."
+        },
+        {
+          "id": "terminale_a1_svt_l03_origine_vie_p02_relier",
+          "type": "match",
+          "prompt": "Couches rouges, ozone et diversification du vivant : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Couches rouges",
+              "right": "Sables continentaux riches en oxyde de fer"
+            },
+            {
+              "left": "Couche d'ozone",
+              "right": "Protège la vie"
+            },
+            {
+              "left": "Premières formes de vie",
+              "right": "Des procaryotes"
+            },
+            {
+              "left": "Diversification",
+              "right": "Procaryotes, eucaryotes, pluricellulaires"
+            }
+          ],
+          "explanation": "Les couches rouges, sables continentaux riches en oxyde de fer, attestent un début d'oxygénation. Le dioxygène libéré par photosynthèse a formé la couche d'ozone protectrice. Les premières formes de vie étaient des procaryotes ; puis sont apparus les eucaryotes et les pluricellulaires."
         }
       ]
     },
@@ -613,6 +725,38 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le texte les présente comme très proches des premières bactéries."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les milieux hostiles",
+          "stepTheme": "Retenir : relier les milieux hostiles",
+          "stepBadge": "Retenir : relier les milieux hostiles",
+          "paragraphText": "Des bactéries actuelles vivent dans des milieux extrêmes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l03_origine_vie_p03_relier",
+            "type": "match",
+            "prompt": "Vie en milieu hostile : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bactéries de Yellowstone",
+                "right": "Eaux à 90 degrés et pH 1"
+              },
+              {
+                "left": "Fumeurs des dorsales",
+                "right": "Eaux à 350 degrés riches en sulfures"
+              },
+              {
+                "left": "Océan primitif",
+                "right": "Chaud, acide ou riche en sulfures"
+              },
+              {
+                "left": "Conclusion",
+                "right": "La vie a pu naître en milieu hostile"
+              }
+            ],
+            "explanation": "Des bactéries vivent aujourd'hui dans les geysers de Yellowstone (90 degrés, pH 1) et près des fumeurs des dorsales (350 degrés, riches en sulfures). L'océan primitif était lui aussi chaud, acide ou riche en sulfures : la vie a donc pu y naître."
+          }
         }
       ],
       "exercises": [
@@ -693,6 +837,30 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le texte les présente comme très proches des premières bactéries."
+        },
+        {
+          "id": "terminale_a1_svt_l03_origine_vie_p03_relier",
+          "type": "match",
+          "prompt": "Vie en milieu hostile : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bactéries de Yellowstone",
+              "right": "Eaux à 90 degrés et pH 1"
+            },
+            {
+              "left": "Fumeurs des dorsales",
+              "right": "Eaux à 350 degrés riches en sulfures"
+            },
+            {
+              "left": "Océan primitif",
+              "right": "Chaud, acide ou riche en sulfures"
+            },
+            {
+              "left": "Conclusion",
+              "right": "La vie a pu naître en milieu hostile"
+            }
+          ],
+          "explanation": "Des bactéries vivent aujourd'hui dans les geysers de Yellowstone (90 degrés, pH 1) et près des fumeurs des dorsales (350 degrés, riches en sulfures). L'océan primitif était lui aussi chaud, acide ou riche en sulfures : la vie a donc pu y naître."
         }
       ]
     },
@@ -841,6 +1009,38 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le texte rapporte cette découverte faite depuis 1960 par l'analyse des météorites."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la soupe primitive",
+          "stepTheme": "Retenir : relier la soupe primitive",
+          "stepBadge": "Retenir : relier la soupe primitive",
+          "paragraphText": "Des savants ont imaginé puis testé l'origine des premières molécules organiques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l03_origine_vie_p04_relier",
+            "type": "match",
+            "prompt": "Soupe primitive et expérience de Miller et Urey : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Oparin et Haldane",
+                "right": "Hypothèse de la soupe primitive"
+              },
+              {
+                "left": "Miller et Urey",
+                "right": "Étincelles dans une atmosphère reconstituée"
+              },
+              {
+                "left": "Molécules obtenues en 1953",
+                "right": "Glycine et alanine"
+              },
+              {
+                "left": "Météorites",
+                "right": "Contiennent aussi des acides aminés"
+              }
+            ],
+            "explanation": "En 1920, Oparin et Haldane imaginent une soupe primitive de molécules organiques. En 1953, Miller et Urey font jaillir des étincelles dans une atmosphère primitive reconstituée et obtiennent des acides aminés, la glycine et l'alanine. Depuis 1960, on en trouve aussi dans les météorites."
+          }
         }
       ],
       "exercises": [
@@ -921,6 +1121,30 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le texte rapporte cette découverte faite depuis 1960 par l'analyse des météorites."
+        },
+        {
+          "id": "terminale_a1_svt_l03_origine_vie_p04_relier",
+          "type": "match",
+          "prompt": "Soupe primitive et expérience de Miller et Urey : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Oparin et Haldane",
+              "right": "Hypothèse de la soupe primitive"
+            },
+            {
+              "left": "Miller et Urey",
+              "right": "Étincelles dans une atmosphère reconstituée"
+            },
+            {
+              "left": "Molécules obtenues en 1953",
+              "right": "Glycine et alanine"
+            },
+            {
+              "left": "Météorites",
+              "right": "Contiennent aussi des acides aminés"
+            }
+          ],
+          "explanation": "En 1920, Oparin et Haldane imaginent une soupe primitive de molécules organiques. En 1953, Miller et Urey font jaillir des étincelles dans une atmosphère primitive reconstituée et obtiennent des acides aminés, la glycine et l'alanine. Depuis 1960, on en trouve aussi dans les météorites."
         }
       ]
     },
@@ -1069,6 +1293,38 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La vie serait apparue dans les profondeurs de la mer primitive il y a trois ou quatre milliards d'années."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les limites des expériences",
+          "stepTheme": "Retenir : relier les limites des expériences",
+          "stepBadge": "Retenir : relier les limites des expériences",
+          "paragraphText": "Les expériences produisent des molécules, mais pas la vie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_svt_l03_origine_vie_p05_relier",
+            "type": "match",
+            "prompt": "Coacervats, expérience de Tokyo et limites des expériences : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Coacervats",
+                "right": "Enchaînements d'acides aminés d'Oparin"
+              },
+              {
+                "left": "Expérience de Tokyo",
+                "right": "Sans O₂, à 250 degrés et 130 atm"
+              },
+              {
+                "left": "Apparition possible de la vie",
+                "right": "Il y a 3 ou 4 milliards d'années"
+              },
+              {
+                "left": "Limite des expériences",
+                "right": "Aucun être vivant obtenu"
+              }
+            ],
+            "explanation": "Oparin a obtenu des coacervats, enchaînements d'acides aminés. À Tokyo, sans dioxygène, à 250 degrés et 130 atmosphères, on a obtenu un élément de 2 micromètres. La vie serait apparue il y a 3 ou 4 milliards d'années, mais aucune expérience n'a produit d'être vivant."
+          }
         }
       ],
       "exercises": [
@@ -1149,6 +1405,30 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La vie serait apparue dans les profondeurs de la mer primitive il y a trois ou quatre milliards d'années."
+        },
+        {
+          "id": "terminale_a1_svt_l03_origine_vie_p05_relier",
+          "type": "match",
+          "prompt": "Coacervats, expérience de Tokyo et limites des expériences : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Coacervats",
+              "right": "Enchaînements d'acides aminés d'Oparin"
+            },
+            {
+              "left": "Expérience de Tokyo",
+              "right": "Sans O₂, à 250 degrés et 130 atm"
+            },
+            {
+              "left": "Apparition possible de la vie",
+              "right": "Il y a 3 ou 4 milliards d'années"
+            },
+            {
+              "left": "Limite des expériences",
+              "right": "Aucun être vivant obtenu"
+            }
+          ],
+          "explanation": "Oparin a obtenu des coacervats, enchaînements d'acides aminés. À Tokyo, sans dioxygène, à 250 degrés et 130 atmosphères, on a obtenu un élément de 2 micromètres. La vie serait apparue il y a 3 ou 4 milliards d'années, mais aucune expérience n'a produit d'être vivant."
         }
       ]
     }

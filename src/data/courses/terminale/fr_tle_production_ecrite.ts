@@ -161,6 +161,38 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le sujet attribue l'affirmation à IMANI Ghana. Clément WINSAVI, lui, a écrit sur la dépigmentation."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier information et consigne",
+          "stepTheme": "Retenir : relier information et consigne",
+          "stepBadge": "Retenir : relier information et consigne",
+          "paragraphText": "Tout sujet de production écrite se découpe en deux parties.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_relier",
+            "type": "match",
+            "prompt": "Analyser un sujet de production écrite : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Information du sujet",
+                "right": "L'affirmation sur laquelle on travaille"
+              },
+              {
+                "left": "Consigne du sujet",
+                "right": "L'action à accomplir"
+              },
+              {
+                "left": "« Vous étayerez cette affirmation »",
+                "right": "Soutenir la thèse, sans la discuter"
+              },
+              {
+                "left": "Méthode d'analyse",
+                "right": "Isoler les deux parties du sujet"
+              }
+            ],
+            "explanation": "L'information est l'affirmation, souvent entre guillemets ; la consigne dit ce qu'il faut en faire. On lit le sujet en entier puis on isole ces deux parties. « Étayer » demande de soutenir l'affirmation : ni la discuter, ni la réfuter."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le sujet attribue l'affirmation à IMANI Ghana. Clément WINSAVI, lui, a écrit sur la dépigmentation."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_relier",
+          "type": "match",
+          "prompt": "Analyser un sujet de production écrite : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Information du sujet",
+              "right": "L'affirmation sur laquelle on travaille"
+            },
+            {
+              "left": "Consigne du sujet",
+              "right": "L'action à accomplir"
+            },
+            {
+              "left": "« Vous étayerez cette affirmation »",
+              "right": "Soutenir la thèse, sans la discuter"
+            },
+            {
+              "left": "Méthode d'analyse",
+              "right": "Isoler les deux parties du sujet"
+            }
+          ],
+          "explanation": "L'information est l'affirmation, souvent entre guillemets ; la consigne dit ce qu'il faut en faire. On lit le sujet en entier puis on isole ces deux parties. « Étayer » demande de soutenir l'affirmation : ni la discuter, ni la réfuter."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La thèse est portée par l'affirmation citée : elle fait partie de l'information du sujet, que la consigne demande d'étayer."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier thème, thèse et mots-clés",
+          "stepTheme": "Retenir : relier thème, thèse et mots-clés",
+          "stepBadge": "Retenir : relier thème, thèse et mots-clés",
+          "paragraphText": "Comprendre le sujet, c'est nommer son thème, sa thèse et ses mots-clés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_relier",
+            "type": "match",
+            "prompt": "Comprendre le sujet « Réduire la pauvreté… immigration » : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thème",
+                "right": "Sujet général, en quelques mots"
+              },
+              {
+                "left": "Thèse",
+                "right": "L'affirmation à étayer"
+              },
+              {
+                "left": "Pauvreté",
+                "right": "État d'indigence, dénuement"
+              },
+              {
+                "left": "Immigration",
+                "right": "Exil, exode"
+              }
+            ],
+            "explanation": "Le thème tient en quelques mots ; la thèse est l'affirmation que le développement doit soutenir, et elle se trouve dans l'information du sujet. On définit ensuite chaque mot-clé : la pauvreté est l'indigence, le dénuement ; l'immigration, l'exil ou l'exode."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La thèse est portée par l'affirmation citée : elle fait partie de l'information du sujet, que la consigne demande d'étayer."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_relier",
+          "type": "match",
+          "prompt": "Comprendre le sujet « Réduire la pauvreté… immigration » : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thème",
+              "right": "Sujet général, en quelques mots"
+            },
+            {
+              "left": "Thèse",
+              "right": "L'affirmation à étayer"
+            },
+            {
+              "left": "Pauvreté",
+              "right": "État d'indigence, dénuement"
+            },
+            {
+              "left": "Immigration",
+              "right": "Exil, exode"
+            }
+          ],
+          "explanation": "Le thème tient en quelques mots ; la thèse est l'affirmation que le développement doit soutenir, et elle se trouve dans l'information du sujet. On définit ensuite chaque mot-clé : la pauvreté est l'indigence, le dénuement ; l'immigration, l'exil ou l'exode."
         }
       ]
     },
@@ -617,6 +729,38 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La leçon range « créer des emplois » dans le plan économique. Le plan social regroupe la formation des jeunes, l'entrepreneuriat et les conditions d'embauche."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la recherche des idées",
+          "stepTheme": "Retenir : relier la recherche des idées",
+          "stepBadge": "Retenir : relier la recherche des idées",
+          "paragraphText": "Les idées qui étayent se cherchent plan par plan.\nAvant de continuer, vérifie que tu sais relier chaque idée à son plan, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_relier",
+            "type": "match",
+            "prompt": "Rechercher des idées pour étayer : « réduire la pauvreté freine l'immigration » : relie chaque idée à son plan.",
+            "pairs": [
+              {
+                "left": "Former les jeunes",
+                "right": "Plan social"
+              },
+              {
+                "left": "Acheter les matières premières au juste prix",
+                "right": "Plan économique"
+              },
+              {
+                "left": "Pratiquer la vraie démocratie",
+                "right": "Plan politique"
+              },
+              {
+                "left": "Raconter la traversée des clandestins",
+                "right": "N'étaye rien : hors sujet"
+              }
+            ],
+            "explanation": "Former les jeunes, favoriser l'entrepreneuriat relèvent du plan social. Acheter les matières premières au juste prix, créer des emplois, du plan économique. Pratiquer la vraie démocratie, du plan politique. Décrire au lieu d'argumenter n'étaye pas l'affirmation."
+          }
         }
       ],
       "exercises": [
@@ -697,6 +841,30 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La leçon range « créer des emplois » dans le plan économique. Le plan social regroupe la formation des jeunes, l'entrepreneuriat et les conditions d'embauche."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_relier",
+          "type": "match",
+          "prompt": "Rechercher des idées pour étayer : « réduire la pauvreté freine l'immigration » : relie chaque idée à son plan.",
+          "pairs": [
+            {
+              "left": "Former les jeunes",
+              "right": "Plan social"
+            },
+            {
+              "left": "Acheter les matières premières au juste prix",
+              "right": "Plan économique"
+            },
+            {
+              "left": "Pratiquer la vraie démocratie",
+              "right": "Plan politique"
+            },
+            {
+              "left": "Raconter la traversée des clandestins",
+              "right": "N'étaye rien : hors sujet"
+            }
+          ],
+          "explanation": "Former les jeunes, favoriser l'entrepreneuriat relèvent du plan social. Acheter les matières premières au juste prix, créer des emplois, du plan économique. Pratiquer la vraie démocratie, du plan politique. Décrire au lieu d'argumenter n'étaye pas l'affirmation."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "On analyse d'abord le sujet ; la recherche et l'organisation des idées viennent ensuite."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le plan ordonné",
+          "stepTheme": "Retenir : relier le plan ordonné",
+          "stepBadge": "Retenir : relier le plan ordonné",
+          "paragraphText": "Le développement range les idées en parties numérotées.\nAvant de continuer, vérifie que tu sais relier chaque partie à son contenu, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_relier",
+            "type": "match",
+            "prompt": "Organiser l'argumentation de la production écrite : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Partie une",
+                "right": "Le plan social"
+              },
+              {
+                "left": "Partie deux",
+                "right": "Le plan économique"
+              },
+              {
+                "left": "Partie trois",
+                "right": "Le plan politique"
+              },
+              {
+                "left": "Huit idées à la suite, sans parties",
+                "right": "Ce n'est pas un plan"
+              }
+            ],
+            "explanation": "Chaque partie regroupe les idées d'un même domaine, dans un ordre fixe : social, économique, politique. Des idées alignées sans parties ni numérotation ne forment pas un développement organisé. La démarche : analyser, comprendre, chercher, organiser."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "On analyse d'abord le sujet ; la recherche et l'organisation des idées viennent ensuite."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_relier",
+          "type": "match",
+          "prompt": "Organiser l'argumentation de la production écrite : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Partie une",
+              "right": "Le plan social"
+            },
+            {
+              "left": "Partie deux",
+              "right": "Le plan économique"
+            },
+            {
+              "left": "Partie trois",
+              "right": "Le plan politique"
+            },
+            {
+              "left": "Huit idées à la suite, sans parties",
+              "right": "Ce n'est pas un plan"
+            }
+          ],
+          "explanation": "Chaque partie regroupe les idées d'un même domaine, dans un ordre fixe : social, économique, politique. Des idées alignées sans parties ni numérotation ne forment pas un développement organisé. La démarche : analyser, comprendre, chercher, organiser."
         }
       ]
     }

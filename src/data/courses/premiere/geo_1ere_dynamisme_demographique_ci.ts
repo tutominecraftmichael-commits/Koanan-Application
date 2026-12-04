@@ -162,6 +162,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le tableau donne 13 000 000 d'habitants en 1990, entre 8 060 000 en 1980 et 15 366 000 en 2000."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'évolution de la population",
+          "stepTheme": "Retenir : relier l'évolution de la population",
+          "stepBadge": "Retenir : relier l'évolution de la population",
+          "paragraphText": "La courbe de la population du pays montre deux phases.\nAvant de continuer, vérifie que tu sais relier chaque date ou période à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_relier",
+            "type": "match",
+            "prompt": "L'évolution de la population du pays : relie chaque date ou période à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "1920",
+                "right": "2 millions d'habitants"
+              },
+              {
+                "left": "1960",
+                "right": "3 780 000 habitants"
+              },
+              {
+                "left": "De 1920 à 1960",
+                "right": "Croissance lente"
+              },
+              {
+                "left": "De 1960 à 2014",
+                "right": "Croissance rapide"
+              }
+            ],
+            "explanation": "La courbe est ascendante. De 1920 à 1960, la croissance est lente : la population passe de 2 millions à 3 780 000 habitants. De 1960 à 2014, elle devient rapide : 5 240 000 en 1970, 8 060 000 en 1980, 13 000 000 en 1990, puis 23 millions en 2014."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le tableau donne 13 000 000 d'habitants en 1990, entre 8 060 000 en 1980 et 15 366 000 en 2000."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_relier",
+          "type": "match",
+          "prompt": "L'évolution de la population du pays : relie chaque date ou période à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "1920",
+              "right": "2 millions d'habitants"
+            },
+            {
+              "left": "1960",
+              "right": "3 780 000 habitants"
+            },
+            {
+              "left": "De 1920 à 1960",
+              "right": "Croissance lente"
+            },
+            {
+              "left": "De 1960 à 2014",
+              "right": "Croissance rapide"
+            }
+          ],
+          "explanation": "La courbe est ascendante. De 1920 à 1960, la croissance est lente : la population passe de 2 millions à 3 780 000 habitants. De 1960 à 2014, elle devient rapide : 5 240 000 en 1970, 8 060 000 en 1980, 13 000 000 en 1990, puis 23 millions en 2014."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "5 491 972 habitants, soit 24,2 % de la population totale : l'immigration participe considérablement à la croissance."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les facteurs de la croissance",
+          "stepTheme": "Retenir : relier les facteurs de la croissance",
+          "stepBadge": "Retenir : relier les facteurs de la croissance",
+          "paragraphText": "Deux moteurs expliquent la croissance de la population du pays.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_relier",
+            "type": "match",
+            "prompt": "Les facteurs de la croissance démographique du pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Accroissement naturel",
+                "right": "Natalité moins mortalité"
+              },
+              {
+                "left": "2,6 %",
+                "right": "Taux d'accroissement naturel du pays"
+              },
+              {
+                "left": "Progrès de la médecine",
+                "right": "Baisse de la mortalité"
+              },
+              {
+                "left": "24,2 %",
+                "right": "Part des étrangers dans la population en 2014"
+              }
+            ],
+            "explanation": "Le taux d'accroissement naturel est la différence entre natalité et mortalité ; il est estimé à 2,6 % (et non 5,6 %). La natalité reste élevée (pratiques natalistes, grossesses précoces) et la mortalité baisse grâce aux progrès de la médecine. En 2014, les étrangers sont 5 491 972, soit 24,2 % de la population."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "5 491 972 habitants, soit 24,2 % de la population totale : l'immigration participe considérablement à la croissance."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_relier",
+          "type": "match",
+          "prompt": "Les facteurs de la croissance démographique du pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Accroissement naturel",
+              "right": "Natalité moins mortalité"
+            },
+            {
+              "left": "2,6 %",
+              "right": "Taux d'accroissement naturel du pays"
+            },
+            {
+              "left": "Progrès de la médecine",
+              "right": "Baisse de la mortalité"
+            },
+            {
+              "left": "24,2 %",
+              "right": "Part des étrangers dans la population en 2014"
+            }
+          ],
+          "explanation": "Le taux d'accroissement naturel est la différence entre natalité et mortalité ; il est estimé à 2,6 % (et non 5,6 %). La natalité reste élevée (pratiques natalistes, grossesses précoces) et la mortalité baisse grâce aux progrès de la médecine. En 2014, les étrangers sont 5 491 972, soit 24,2 % de la population."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "51 ans pour les femmes et 48 ans pour les hommes : des espérances de vie faibles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la pyramide des âges",
+          "stepTheme": "Retenir : relier la pyramide des âges",
+          "stepBadge": "Retenir : relier la pyramide des âges",
+          "paragraphText": "La pyramide des âges du pays a une forme triangulaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qu'il signifie, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_relier",
+            "type": "match",
+            "prompt": "La pyramide des âges du pays : relie chaque élément à ce qu'il signifie.",
+            "pairs": [
+              {
+                "left": "Base large",
+                "right": "Jeunesse nombreuse"
+              },
+              {
+                "left": "Flancs concaves",
+                "right": "Adultes de 30 à 64 ans moins nombreux"
+              },
+              {
+                "left": "Sommet effilé",
+                "right": "Personnes âgées peu nombreuses"
+              },
+              {
+                "left": "61,3 %",
+                "right": "Part des jeunes de 0 à 25 ans"
+              }
+            ],
+            "explanation": "La pyramide triangulaire a une base large (jeunesse nombreuse : 61,3 % de 0 à 25 ans), des flancs concaves (adultes de 30 à 64 ans moins nombreux) et un sommet effilé (personnes âgées rares). L'espérance de vie est de 51 ans pour les femmes et 48 ans pour les hommes (PNUD 2013)."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "51 ans pour les femmes et 48 ans pour les hommes : des espérances de vie faibles."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_relier",
+          "type": "match",
+          "prompt": "La pyramide des âges du pays : relie chaque élément à ce qu'il signifie.",
+          "pairs": [
+            {
+              "left": "Base large",
+              "right": "Jeunesse nombreuse"
+            },
+            {
+              "left": "Flancs concaves",
+              "right": "Adultes de 30 à 64 ans moins nombreux"
+            },
+            {
+              "left": "Sommet effilé",
+              "right": "Personnes âgées peu nombreuses"
+            },
+            {
+              "left": "61,3 %",
+              "right": "Part des jeunes de 0 à 25 ans"
+            }
+          ],
+          "explanation": "La pyramide triangulaire a une base large (jeunesse nombreuse : 61,3 % de 0 à 25 ans), des flancs concaves (adultes de 30 à 64 ans moins nombreux) et un sommet effilé (personnes âgées rares). L'espérance de vie est de 51 ans pour les femmes et 48 ans pour les hommes (PNUD 2013)."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Migrations internes vers le sud, exode rural massif et immigration sous-régionale : la population est très mobile."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la répartition de la population",
+          "stepTheme": "Retenir : relier la répartition de la population",
+          "stepBadge": "Retenir : relier la répartition de la population",
+          "paragraphText": "La population du pays est inégalement répartie et très mobile.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_relier",
+            "type": "match",
+            "prompt": "La répartition de la population du pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "71,32 habitants au km²",
+                "right": "Densité moyenne du pays"
+              },
+              {
+                "left": "80 habitants au km² ou plus",
+                "right": "Fortes densités, sud forestier"
+              },
+              {
+                "left": "Moins de 50 habitants au km²",
+                "right": "Faibles densités, Centre et Nord"
+              },
+              {
+                "left": "Conquêtes de Samory Touré",
+                "right": "Facteur historique de la répartition"
+              }
+            ],
+            "explanation": "La densité moyenne est de 71,32 habitants au km², mais elle cache trois zones : fortes densités (80 ou plus) au sud forestier et dans les grandes villes, moyennes densités (50 à 70) à l'Ouest, à l'Est et au Centre, faibles densités (moins de 50) au Centre et au Nord. La forêt attire les populations ; les conquêtes de Samory Touré ont poussé celles du nord à fuir."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Migrations internes vers le sud, exode rural massif et immigration sous-régionale : la population est très mobile."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_relier",
+          "type": "match",
+          "prompt": "La répartition de la population du pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "71,32 habitants au km²",
+              "right": "Densité moyenne du pays"
+            },
+            {
+              "left": "80 habitants au km² ou plus",
+              "right": "Fortes densités, sud forestier"
+            },
+            {
+              "left": "Moins de 50 habitants au km²",
+              "right": "Faibles densités, Centre et Nord"
+            },
+            {
+              "left": "Conquêtes de Samory Touré",
+              "right": "Facteur historique de la répartition"
+            }
+          ],
+          "explanation": "La densité moyenne est de 71,32 habitants au km², mais elle cache trois zones : fortes densités (80 ou plus) au sud forestier et dans les grandes villes, moyennes densités (50 à 70) à l'Ouest, à l'Est et au Centre, faibles densités (moins de 50) au Centre et au Nord. La forêt attire les populations ; les conquêtes de Samory Touré ont poussé celles du nord à fuir."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ces équipements sont précisément les conditions élémentaires d'une vie convenable."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la qualité de la vie",
+          "stepTheme": "Retenir : relier la qualité de la vie",
+          "stepBadge": "Retenir : relier la qualité de la vie",
+          "paragraphText": "La qualité de la vie ne se limite pas aux équipements.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_relier",
+            "type": "match",
+            "prompt": "La notion de qualité de la vie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Qualité de la vie",
+                "right": "Conditions d'une vie convenable"
+              },
+              {
+                "left": "Marchés, banques, écoles",
+                "right": "Infrastructures socio-économiques"
+              },
+              {
+                "left": "Espaces verts, canalisations",
+                "right": "Volet environnemental"
+              },
+              {
+                "left": "Évaluer un quartier",
+                "right": "Vérifier équipements puis environnement"
+              }
+            ],
+            "explanation": "La qualité de la vie est l'ensemble des conditions élémentaires pour mener une vie convenable. Elle suppose des infrastructures socio-économiques (marchés, banques, écoles, centres de santé) et un environnement sain (espaces verts, canalisations). Pour juger un quartier, on vérifie les deux."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ces équipements sont précisément les conditions élémentaires d'une vie convenable."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_relier",
+          "type": "match",
+          "prompt": "La notion de qualité de la vie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Qualité de la vie",
+              "right": "Conditions d'une vie convenable"
+            },
+            {
+              "left": "Marchés, banques, écoles",
+              "right": "Infrastructures socio-économiques"
+            },
+            {
+              "left": "Espaces verts, canalisations",
+              "right": "Volet environnemental"
+            },
+            {
+              "left": "Évaluer un quartier",
+              "right": "Vérifier équipements puis environnement"
+            }
+          ],
+          "explanation": "La qualité de la vie est l'ensemble des conditions élémentaires pour mener une vie convenable. Elle suppose des infrastructures socio-économiques (marchés, banques, écoles, centres de santé) et un environnement sain (espaces verts, canalisations). Pour juger un quartier, on vérifie les deux."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Logements insuffisants et coûteux : c'est l'une des difficultés listées par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les problèmes socio-économiques",
+          "stepTheme": "Retenir : relier les problèmes socio-économiques",
+          "stepBadge": "Retenir : relier les problèmes socio-économiques",
+          "paragraphText": "La population croît plus vite que les investissements de l'État.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_relier",
+            "type": "match",
+            "prompt": "L'impact de l'explosion démographique dans le pays : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Population à moitié jeune",
+                "right": "Charge pour l'État"
+              },
+              {
+                "left": "Investissements",
+                "right": "Plus lents que la croissance démographique"
+              },
+              {
+                "left": "Jeunes déscolarisés",
+                "right": "Chômage, drogue, délinquance"
+              },
+              {
+                "left": "4 CHU",
+                "right": "Couverture sanitaire insuffisante"
+              }
+            ],
+            "explanation": "Une population à moitié jeune est une charge : l'État doit l'éduquer, la soigner, la loger. Or les investissements avancent moins vite que la population. Conséquences : jeunes déscolarisés exposés au chômage, à la drogue et à la délinquance, seulement 4 CHU, logements chers et quartiers précaires."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Logements insuffisants et coûteux : c'est l'une des difficultés listées par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_relier",
+          "type": "match",
+          "prompt": "L'impact de l'explosion démographique dans le pays : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Population à moitié jeune",
+              "right": "Charge pour l'État"
+            },
+            {
+              "left": "Investissements",
+              "right": "Plus lents que la croissance démographique"
+            },
+            {
+              "left": "Jeunes déscolarisés",
+              "right": "Chômage, drogue, délinquance"
+            },
+            {
+              "left": "4 CHU",
+              "right": "Couverture sanitaire insuffisante"
+            }
+          ],
+          "explanation": "Une population à moitié jeune est une charge : l'État doit l'éduquer, la soigner, la loger. Or les investissements avancent moins vite que la population. Conséquences : jeunes déscolarisés exposés au chômage, à la drogue et à la délinquance, seulement 4 CHU, logements chers et quartiers précaires."
         }
       ]
     },
@@ -1530,6 +1866,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Milieu naturel détruit égale faune et flore détruites, selon la parenthèse de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les menaces sur l'environnement",
+          "stepTheme": "Retenir : relier les menaces sur l'environnement",
+          "stepBadge": "Retenir : relier les menaces sur l'environnement",
+          "paragraphText": "Plus la population croît vite, plus l'environnement est menacé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_relier",
+            "type": "match",
+            "prompt": "Un environnement de plus en plus menacé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Savanisation",
+                "right": "Forêt transformée en savane"
+              },
+              {
+                "left": "Typhoïde, choléra, paludisme",
+                "right": "Maladies d'un milieu dégradé"
+              },
+              {
+                "left": "Eaux usées non traitées",
+                "right": "Pollution de l'environnement"
+              },
+              {
+                "left": "Braconnage",
+                "right": "Destruction de la faune"
+              }
+            ],
+            "explanation": "Sous l'effet des activités humaines, la forêt recule et devient savane : c'est la savanisation, liée à la déforestation. Les eaux usées non traitées polluent et favorisent la typhoïde, le choléra et le paludisme. Le braconnage et la destruction du milieu naturel menacent la faune et la flore."
+          }
         }
       ],
       "exercises": [
@@ -1610,6 +1978,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Milieu naturel détruit égale faune et flore détruites, selon la parenthèse de la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_relier",
+          "type": "match",
+          "prompt": "Un environnement de plus en plus menacé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Savanisation",
+              "right": "Forêt transformée en savane"
+            },
+            {
+              "left": "Typhoïde, choléra, paludisme",
+              "right": "Maladies d'un milieu dégradé"
+            },
+            {
+              "left": "Eaux usées non traitées",
+              "right": "Pollution de l'environnement"
+            },
+            {
+              "left": "Braconnage",
+              "right": "Destruction de la faune"
+            }
+          ],
+          "explanation": "Sous l'effet des activités humaines, la forêt recule et devient savane : c'est la savanisation, liée à la déforestation. Les eaux usées non traitées polluent et favorisent la typhoïde, le choléra et le paludisme. Le braconnage et la destruction du milieu naturel menacent la faune et la flore."
         }
       ]
     },
@@ -1758,6 +2150,38 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Ce sont les quatre services énumérés par la leçon entre parenthèses."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les actions pour la qualité de vie",
+          "stepTheme": "Retenir : relier les actions pour la qualité de vie",
+          "stepBadge": "Retenir : relier les actions pour la qualité de vie",
+          "paragraphText": "Deux volets de solutions : freiner les naissances et adapter la croissance aux ressources.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_relier",
+            "type": "match",
+            "prompt": "Les actions en faveur de la qualité de la vie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Planning familial",
+                "right": "Espacer les naissances"
+              },
+              {
+                "left": "Logements sociaux",
+                "right": "Pour les économiquement faibles"
+              },
+              {
+                "left": "Freiner l'explosion démographique",
+                "right": "Sensibiliser à la contraception"
+              },
+              {
+                "left": "Préserver la qualité de la vie",
+                "right": "Croissance proportionnelle aux ressources"
+              }
+            ],
+            "explanation": "Pour freiner l'explosion démographique, l'État sensibilise aux méthodes contraceptives et encourage le planning familial, c'est-à-dire l'espacement des naissances. Pour préserver la qualité de la vie, la croissance doit rester proportionnelle aux ressources : logements sociaux, services sociaux de base, capital humain rentabilisé."
+          }
         }
       ],
       "exercises": [
@@ -1838,6 +2262,30 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Ce sont les quatre services énumérés par la leçon entre parenthèses."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_relier",
+          "type": "match",
+          "prompt": "Les actions en faveur de la qualité de la vie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Planning familial",
+              "right": "Espacer les naissances"
+            },
+            {
+              "left": "Logements sociaux",
+              "right": "Pour les économiquement faibles"
+            },
+            {
+              "left": "Freiner l'explosion démographique",
+              "right": "Sensibiliser à la contraception"
+            },
+            {
+              "left": "Préserver la qualité de la vie",
+              "right": "Croissance proportionnelle aux ressources"
+            }
+          ],
+          "explanation": "Pour freiner l'explosion démographique, l'État sensibilise aux méthodes contraceptives et encourage le planning familial, c'est-à-dire l'espacement des naissances. Pour préserver la qualité de la vie, la croissance doit rester proportionnelle aux ressources : logements sociaux, services sociaux de base, capital humain rentabilisé."
         }
       ]
     }

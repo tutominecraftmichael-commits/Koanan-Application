@@ -163,6 +163,38 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon demande une attitude courtoise et respectueuse, dès la présentation des pièces."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dispositions avant l'oral",
+          "stepTheme": "Retenir : relier les dispositions avant l'oral",
+          "stepBadge": "Retenir : relier les dispositions avant l'oral",
+          "paragraphText": "L'oral se prépare dès les jours qui le précèdent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_relier",
+            "type": "match",
+            "prompt": "Épreuve orale de français : dispositions avant l'épreuve : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ce que l'épreuve évalue",
+                "right": "Œuvre intégrale et groupement de textes"
+              },
+              {
+                "left": "Liste des textes étudiés",
+                "right": "Signée par le professeur, contresignée"
+              },
+              {
+                "left": "Convocation",
+                "right": "Vérifier toutes ses informations"
+              },
+              {
+                "left": "Attitude dès l'entrée en salle",
+                "right": "Courtoise et respectueuse"
+              }
+            ],
+            "explanation": "L'oral porte sur l'œuvre intégrale et le groupement de textes. On retire la liste des textes signée par le professeur et contresignée, on vérifie sa convocation, et l'on présente ses documents dans la salle avec une attitude courtoise et une tenue correcte."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon demande une attitude courtoise et respectueuse, dès la présentation des pièces."
+        },
+        {
+          "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_relier",
+          "type": "match",
+          "prompt": "Épreuve orale de français : dispositions avant l'épreuve : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ce que l'épreuve évalue",
+              "right": "Œuvre intégrale et groupement de textes"
+            },
+            {
+              "left": "Liste des textes étudiés",
+              "right": "Signée par le professeur, contresignée"
+            },
+            {
+              "left": "Convocation",
+              "right": "Vérifier toutes ses informations"
+            },
+            {
+              "left": "Attitude dès l'entrée en salle",
+              "right": "Courtoise et respectueuse"
+            }
+          ],
+          "explanation": "L'oral porte sur l'œuvre intégrale et le groupement de textes. On retire la liste des textes signée par le professeur et contresignée, on vérifie sa convocation, et l'on présente ses documents dans la salle avec une attitude courtoise et une tenue correcte."
         }
       ]
     },
@@ -391,6 +447,38 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Cette phrase relie logiquement la situation du texte à la lecture expressive."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier préparation et exposé",
+          "stepTheme": "Retenir : relier préparation et exposé",
+          "stepBadge": "Retenir : relier préparation et exposé",
+          "paragraphText": "Quinze minutes pour préparer, quinze minutes pour exposer.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_relier",
+            "type": "match",
+            "prompt": "Les quinze minutes de préparation et l'exposé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pendant la préparation",
+                "right": "Des notes synthétiques et lisibles"
+              },
+              {
+                "left": "L'exposé",
+                "right": "Une lecture méthodique en quinze minutes"
+              },
+              {
+                "left": "Réciter mot à mot l'étude faite en classe",
+                "right": "Déconseillé"
+              },
+              {
+                "left": "Entre deux étapes de l'exposé",
+                "right": "Une transition"
+              }
+            ],
+            "explanation": "Pendant les quinze minutes de préparation, on prend des notes synthétiques et bien lisibles. L'exposé dure quinze minutes, sous forme de lecture méthodique. On ne récite pas mot à mot le cours, et l'on relie les étapes par des transitions au lieu de les annoncer sèchement."
+          }
         }
       ],
       "exercises": [
@@ -471,6 +559,30 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Cette phrase relie logiquement la situation du texte à la lecture expressive."
+        },
+        {
+          "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_relier",
+          "type": "match",
+          "prompt": "Les quinze minutes de préparation et l'exposé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pendant la préparation",
+              "right": "Des notes synthétiques et lisibles"
+            },
+            {
+              "left": "L'exposé",
+              "right": "Une lecture méthodique en quinze minutes"
+            },
+            {
+              "left": "Réciter mot à mot l'étude faite en classe",
+              "right": "Déconseillé"
+            },
+            {
+              "left": "Entre deux étapes de l'exposé",
+              "right": "Une transition"
+            }
+          ],
+          "explanation": "Pendant les quinze minutes de préparation, on prend des notes synthétiques et bien lisibles. L'exposé dure quinze minutes, sous forme de lecture méthodique. On ne récite pas mot à mot le cours, et l'on relie les étapes par des transitions au lieu de les annoncer sèchement."
         }
       ]
     },
@@ -619,6 +731,38 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les Fleurs du Mal illustrent l'expression de la révolte dans la poésie française du XIXe siècle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier situation et lecture",
+          "stepTheme": "Retenir : relier situation et lecture",
+          "stepBadge": "Retenir : relier situation et lecture",
+          "paragraphText": "On situe le texte, puis on le lit de façon expressive.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_relier",
+            "type": "match",
+            "prompt": "Situer le texte et lire de façon expressive : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Situation du texte",
+                "right": "Paratexte, faits qui précèdent, axe d'étude"
+              },
+              {
+                "left": "Paratexte",
+                "right": "Auteur, titre du recueil, date"
+              },
+              {
+                "left": "Lecture expressive",
+                "right": "Respecte le rythme, le sens, la tonalité"
+              },
+              {
+                "left": "Situer sans rappeler l'axe d'étude",
+                "right": "Situation incomplète"
+              }
+            ],
+            "explanation": "Situer, c'est donner le paratexte (auteur, titre, date), évoquer ce qui précède le passage et rappeler l'axe d'étude ; sans l'axe, la situation est incomplète. La lecture expressive, avec une bonne diction, épouse le rythme, le sens et la tonalité du texte."
+          }
         }
       ],
       "exercises": [
@@ -699,6 +843,30 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les Fleurs du Mal illustrent l'expression de la révolte dans la poésie française du XIXe siècle."
+        },
+        {
+          "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_relier",
+          "type": "match",
+          "prompt": "Situer le texte et lire de façon expressive : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Situation du texte",
+              "right": "Paratexte, faits qui précèdent, axe d'étude"
+            },
+            {
+              "left": "Paratexte",
+              "right": "Auteur, titre du recueil, date"
+            },
+            {
+              "left": "Lecture expressive",
+              "right": "Respecte le rythme, le sens, la tonalité"
+            },
+            {
+              "left": "Situer sans rappeler l'axe d'étude",
+              "right": "Situation incomplète"
+            }
+          ],
+          "explanation": "Situer, c'est donner le paratexte (auteur, titre, date), évoquer ce qui précède le passage et rappeler l'axe d'étude ; sans l'axe, la situation est incomplète. La lecture expressive, avec une bonne diction, épouse le rythme, le sens et la tonalité du texte."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'exemple associe le sonnet à la tonalité lyrique : axe n°1, un sonnet lyrique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'hypothèse générale",
+          "stepTheme": "Retenir : relier l'hypothèse générale",
+          "stepBadge": "Retenir : relier l'hypothèse générale",
+          "paragraphText": "L'hypothèse générale réunit trois éléments, puis se scinde en axes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_relier",
+            "type": "match",
+            "prompt": "Formuler l'hypothèse générale et les axes de lecture : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hypothèse générale",
+                "right": "Typologie, tonalité, thématique"
+              },
+              {
+                "left": "Typologie",
+                "right": "Ce qu'est le texte : récit, poème…"
+              },
+              {
+                "left": "Thématique",
+                "right": "Le sujet abordé par le texte"
+              },
+              {
+                "left": "Tonalité",
+                "right": "L'impression générale qui s'en dégage"
+              }
+            ],
+            "explanation": "L'hypothèse générale combine la typologie (ce qu'est le texte), la tonalité (l'impression qui s'en dégage) et la thématique (son sujet). On la scinde ensuite en deux axes de lecture. Ne confonds pas le type du texte et son sujet."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'exemple associe le sonnet à la tonalité lyrique : axe n°1, un sonnet lyrique."
+        },
+        {
+          "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_relier",
+          "type": "match",
+          "prompt": "Formuler l'hypothèse générale et les axes de lecture : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hypothèse générale",
+              "right": "Typologie, tonalité, thématique"
+            },
+            {
+              "left": "Typologie",
+              "right": "Ce qu'est le texte : récit, poème…"
+            },
+            {
+              "left": "Thématique",
+              "right": "Le sujet abordé par le texte"
+            },
+            {
+              "left": "Tonalité",
+              "right": "L'impression générale qui s'en dégage"
+            }
+          ],
+          "explanation": "L'hypothèse générale combine la typologie (ce qu'est le texte), la tonalité (l'impression qui s'en dégage) et la thématique (son sujet). On la scinde ensuite en deux axes de lecture. Ne confonds pas le type du texte et son sujet."
         }
       ]
     },
@@ -1076,6 +1300,38 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C'est la fonction du bilan selon la leçon : confronter le résultat de l'étude à l'axe d'étude pour dégager la particularité du texte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier vérification et bilan",
+          "stepTheme": "Retenir : relier vérification et bilan",
+          "stepBadge": "Retenir : relier vérification et bilan",
+          "paragraphText": "On vérifie l'hypothèse avec un tableau, puis on fait le bilan.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_relier",
+            "type": "match",
+            "prompt": "Vérifier l'hypothèse, puis faire le bilan : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Colonnes du tableau",
+                "right": "Entrées, indices, analyse, interprétation"
+              },
+              {
+                "left": "Entrée « énonciation »",
+                "right": "Pronoms et possessifs de 1re personne"
+              },
+              {
+                "left": "Entrée « structure du texte »",
+                "right": "La répartition des vers"
+              },
+              {
+                "left": "Bilan",
+                "right": "Résultat confronté à l'axe d'étude"
+              }
+            ],
+            "explanation": "Pour chaque axe, le tableau passe de l'entrée aux indices, puis à l'analyse et à l'interprétation : s'arrêter aux indices ne suffit pas. L'énonciation se lit dans les pronoms et possessifs, la structure dans la répartition des vers. Le bilan confronte le résultat à l'axe d'étude."
+          }
         }
       ],
       "exercises": [
@@ -1156,6 +1412,30 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C'est la fonction du bilan selon la leçon : confronter le résultat de l'étude à l'axe d'étude pour dégager la particularité du texte."
+        },
+        {
+          "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_relier",
+          "type": "match",
+          "prompt": "Vérifier l'hypothèse, puis faire le bilan : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Colonnes du tableau",
+              "right": "Entrées, indices, analyse, interprétation"
+            },
+            {
+              "left": "Entrée « énonciation »",
+              "right": "Pronoms et possessifs de 1re personne"
+            },
+            {
+              "left": "Entrée « structure du texte »",
+              "right": "La répartition des vers"
+            },
+            {
+              "left": "Bilan",
+              "right": "Résultat confronté à l'axe d'étude"
+            }
+          ],
+          "explanation": "Pour chaque axe, le tableau passe de l'entrée aux indices, puis à l'analyse et à l'interprétation : s'arrêter aux indices ne suffit pas. L'énonciation se lit dans les pronoms et possessifs, la structure dans la répartition des vers. Le bilan confronte le résultat à l'axe d'étude."
         }
       ]
     },
@@ -1303,6 +1583,38 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L'entretien porte sur l'œuvre ou le groupement de textes, la démarche de la lecture méthodique et les procédés d'écriture."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la grille d'évaluation",
+          "stepTheme": "Retenir : relier la grille d'évaluation",
+          "stepBadge": "Retenir : relier la grille d'évaluation",
+          "paragraphText": "Chaque partie de l'oral a son barème.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa note, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_relier",
+            "type": "match",
+            "prompt": "L'entretien et la grille d'évaluation de l'oral : relie chaque élément à sa note.",
+            "pairs": [
+              {
+                "left": "Lecture méthodique",
+                "right": "Sur 12"
+              },
+              {
+                "left": "Entretien",
+                "right": "Sur 8"
+              },
+              {
+                "left": "Vérification de l'hypothèse générale",
+                "right": "Sur 4"
+              },
+              {
+                "left": "Bilan : jugement critique et ouverture",
+                "right": "Sur 2"
+              }
+            ],
+            "explanation": "La lecture méthodique est notée sur 12 et l'entretien sur 8. Dans la lecture méthodique, la vérification de l'hypothèse pèse le plus : 4 points. Le bilan, avec jugement critique et ouverture, vaut 2 points. La tenue compte aussi dans l'entretien."
+          }
         }
       ],
       "exercises": [
@@ -1383,6 +1695,30 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'entretien porte sur l'œuvre ou le groupement de textes, la démarche de la lecture méthodique et les procédés d'écriture."
+        },
+        {
+          "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_relier",
+          "type": "match",
+          "prompt": "L'entretien et la grille d'évaluation de l'oral : relie chaque élément à sa note.",
+          "pairs": [
+            {
+              "left": "Lecture méthodique",
+              "right": "Sur 12"
+            },
+            {
+              "left": "Entretien",
+              "right": "Sur 8"
+            },
+            {
+              "left": "Vérification de l'hypothèse générale",
+              "right": "Sur 4"
+            },
+            {
+              "left": "Bilan : jugement critique et ouverture",
+              "right": "Sur 2"
+            }
+          ],
+          "explanation": "La lecture méthodique est notée sur 12 et l'entretien sur 8. Dans la lecture méthodique, la vérification de l'hypothèse pèse le plus : 4 points. Le bilan, avec jugement critique et ouverture, vaut 2 points. La tenue compte aussi dans l'entretien."
         }
       ]
     }

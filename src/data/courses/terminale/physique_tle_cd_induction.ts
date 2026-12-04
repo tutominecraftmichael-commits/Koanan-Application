@@ -165,6 +165,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Un circuit mobile parcouru par un courant s'oriente pour rendre le flux maximal : à l'équilibre, θ = 0 entre B⃗ et S⃗."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les notions du flux",
+          "stepTheme": "Retenir : relier les notions du flux",
+          "stepBadge": "Retenir : relier les notions du flux",
+          "paragraphText": "Le flux magnétique est la grandeur de base de toute la leçon sur l'induction.\nAvant de continuer, vérifie que tu sais relier chaque notion à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l09_induction_p01_relier",
+            "type": "match",
+            "prompt": "Flux magnétique : relie chaque notion à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Flux à travers une spire",
+                "right": "Φ = B·S·cos θ"
+              },
+              {
+                "left": "Flux à travers N spires",
+                "right": "Φ = N·B·S·cos θ"
+              },
+              {
+                "left": "Unité du flux",
+                "right": "Le weber (Wb)"
+              },
+              {
+                "left": "Flux maximal",
+                "right": "B parallèle à la normale (θ = 0)"
+              }
+            ],
+            "explanation": "Le flux est le produit scalaire de B par le vecteur surface : Φ = B·S·cos θ pour une spire, N fois plus pour une bobine de N spires. Il s'exprime en webers (Wb) et il est maximal quand B est parallèle à la normale au circuit."
+          }
         }
       ],
       "exercises": [
@@ -245,6 +277,30 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Un circuit mobile parcouru par un courant s'oriente pour rendre le flux maximal : à l'équilibre, θ = 0 entre B⃗ et S⃗."
+        },
+        {
+          "id": "terminale_c_physique_l09_induction_p01_relier",
+          "type": "match",
+          "prompt": "Flux magnétique : relie chaque notion à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Flux à travers une spire",
+              "right": "Φ = B·S·cos θ"
+            },
+            {
+              "left": "Flux à travers N spires",
+              "right": "Φ = N·B·S·cos θ"
+            },
+            {
+              "left": "Unité du flux",
+              "right": "Le weber (Wb)"
+            },
+            {
+              "left": "Flux maximal",
+              "right": "B parallèle à la normale (θ = 0)"
+            }
+          ],
+          "explanation": "Le flux est le produit scalaire de B par le vecteur surface : Φ = B·S·cos θ pour une spire, N fois plus pour une bobine de N spires. Il s'exprime en webers (Wb) et il est maximal quand B est parallèle à la normale au circuit."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C'est la variation du champ, donc du flux, qui cause l'induction : un champ constant, faible ou fort, n'induit rien."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les observations",
+          "stepTheme": "Retenir : relier les observations",
+          "stepBadge": "Retenir : relier les observations",
+          "paragraphText": "Les expériences de cette mini-leçon montrent quand un courant induit apparaît.\nAvant de continuer, vérifie que tu sais relier chaque situation à ce qu'on observe, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l09_induction_p02_relier",
+            "type": "match",
+            "prompt": "Induction électromagnétique : relie chaque situation à ce qu'on observe.",
+            "pairs": [
+              {
+                "left": "Source du champ magnétique",
+                "right": "L'inducteur"
+              },
+              {
+                "left": "Circuit où naît le courant",
+                "right": "L'induit"
+              },
+              {
+                "left": "Aimant déplacé plus vite",
+                "right": "Courant induit plus intense"
+              },
+              {
+                "left": "Champ intense mais constant, bobine fixe",
+                "right": "Aucun courant induit"
+              }
+            ],
+            "explanation": "L'inducteur crée le champ, l'induit est le siège du courant induit. Le courant induit n'existe que si le flux varie : plus la variation est rapide, plus il est intense ; un champ constant, même intense, n'induit rien."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est la variation du champ, donc du flux, qui cause l'induction : un champ constant, faible ou fort, n'induit rien."
+        },
+        {
+          "id": "terminale_c_physique_l09_induction_p02_relier",
+          "type": "match",
+          "prompt": "Induction électromagnétique : relie chaque situation à ce qu'on observe.",
+          "pairs": [
+            {
+              "left": "Source du champ magnétique",
+              "right": "L'inducteur"
+            },
+            {
+              "left": "Circuit où naît le courant",
+              "right": "L'induit"
+            },
+            {
+              "left": "Aimant déplacé plus vite",
+              "right": "Courant induit plus intense"
+            },
+            {
+              "left": "Champ intense mais constant, bobine fixe",
+              "right": "Aucun courant induit"
+            }
+          ],
+          "explanation": "L'inducteur crée le champ, l'induit est le siège du courant induit. Le courant induit n'existe que si le flux varie : plus la variation est rapide, plus il est intense ; un champ constant, même intense, n'induit rien."
         }
       ]
     },
@@ -636,6 +748,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On commence toujours par orienter le circuit : c'est ce choix qui fixe S⃗, puis le signe de Φ et celui de e."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lois de l'induction",
+          "stepTheme": "Retenir : relier les lois de l'induction",
+          "stepBadge": "Retenir : relier les lois de l'induction",
+          "paragraphText": "Deux lois gouvernent l'induction : l'une donne le sens, l'autre la valeur.\nAvant de continuer, vérifie que tu sais ce que dit chacune, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l09_induction_p03_relier",
+            "type": "match",
+            "prompt": "Lois de Lenz et de Faraday : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Loi de Lenz",
+                "right": "Le courant induit s'oppose à sa cause"
+              },
+              {
+                "left": "Loi de Faraday",
+                "right": "e = −dΦ/dt"
+              },
+              {
+                "left": "f.é.m. moyenne",
+                "right": "e = −ΔΦ/Δt"
+              },
+              {
+                "left": "On approche un pôle nord d'une bobine",
+                "right": "La face en regard devient une face nord"
+              }
+            ],
+            "explanation": "La loi de Lenz donne le sens : le courant induit s'oppose à la cause qui le crée (approcher un pôle nord crée une face nord qui le repousse). La loi de Faraday donne la valeur : e = −dΦ/dt, ou en moyenne e = −ΔΦ/Δt."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +860,30 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On commence toujours par orienter le circuit : c'est ce choix qui fixe S⃗, puis le signe de Φ et celui de e."
+        },
+        {
+          "id": "terminale_c_physique_l09_induction_p03_relier",
+          "type": "match",
+          "prompt": "Lois de Lenz et de Faraday : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Loi de Lenz",
+              "right": "Le courant induit s'oppose à sa cause"
+            },
+            {
+              "left": "Loi de Faraday",
+              "right": "e = −dΦ/dt"
+            },
+            {
+              "left": "f.é.m. moyenne",
+              "right": "e = −ΔΦ/Δt"
+            },
+            {
+              "left": "On approche un pôle nord d'une bobine",
+              "right": "La face en regard devient une face nord"
+            }
+          ],
+          "explanation": "La loi de Lenz donne le sens : le courant induit s'oppose à la cause qui le crée (approcher un pôle nord crée une face nord qui le repousse). La loi de Faraday donne la valeur : e = −dΦ/dt, ou en moyenne e = −ΔΦ/Δt."
         }
       ]
     },
@@ -874,6 +1042,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Par la loi de Lenz, les effets du courant induit s'opposent à sa cause, le mouvement de la tige : la force de Laplace freine la tige."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier chaque situation à sa formule",
+          "stepTheme": "Retenir : relier chaque situation à sa formule",
+          "stepBadge": "Retenir : relier chaque situation à sa formule",
+          "paragraphText": "Courant induit, circuit ouvert, quantité d'électricité : chaque cas a sa formule.\nAvant de continuer, vérifie que tu sais les associer, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l09_induction_p04_relier",
+            "type": "match",
+            "prompt": "Circuit induit de f.é.m. e et de résistance interne r, fermé sur R : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Intensité du courant induit",
+                "right": "i = e/(R + r)"
+              },
+              {
+                "left": "Circuit ouvert",
+                "right": "Pas de courant, mais e existe"
+              },
+              {
+                "left": "Quantité d'électricité induite",
+                "right": "Q = −(Φf − Φi)/(R + r)"
+              },
+              {
+                "left": "Tige qui se déplace sur des rails",
+                "right": "Freinée par la force de Laplace"
+              }
+            ],
+            "explanation": "Fermé, le circuit induit se comporte comme un générateur : i = e/(R + r). Ouvert, il n'y a pas de courant mais la f.é.m. existe et se mesure comme une tension. Q = −(Φf − Φi)/(R + r) ne dépend que des flux. Sur des rails, le courant induit freine la tige (Lenz)."
+          }
         }
       ],
       "exercises": [
@@ -954,6 +1154,30 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Par la loi de Lenz, les effets du courant induit s'opposent à sa cause, le mouvement de la tige : la force de Laplace freine la tige."
+        },
+        {
+          "id": "terminale_c_physique_l09_induction_p04_relier",
+          "type": "match",
+          "prompt": "Circuit induit de f.é.m. e et de résistance interne r, fermé sur R : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Intensité du courant induit",
+              "right": "i = e/(R + r)"
+            },
+            {
+              "left": "Circuit ouvert",
+              "right": "Pas de courant, mais e existe"
+            },
+            {
+              "left": "Quantité d'électricité induite",
+              "right": "Q = −(Φf − Φi)/(R + r)"
+            },
+            {
+              "left": "Tige qui se déplace sur des rails",
+              "right": "Freinée par la force de Laplace"
+            }
+          ],
+          "explanation": "Fermé, le circuit induit se comporte comme un générateur : i = e/(R + r). Ouvert, il n'y a pas de courant mais la f.é.m. existe et se mesure comme une tension. Q = −(Φf − Φi)/(R + r) ne dépend que des flux. Sur des rails, le courant induit freine la tige (Lenz)."
         }
       ]
     },
@@ -1107,6 +1331,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "I₂ = I₁/k = 0,5/0,109 ≈ 4,58 A : abaisser la tension d'un facteur 9 environ augmente le courant du même facteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les idées du transformateur",
+          "stepTheme": "Retenir : relier les idées du transformateur",
+          "stepBadge": "Retenir : relier les idées du transformateur",
+          "paragraphText": "Le transformateur repose entièrement sur l'induction.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l09_induction_p05_relier",
+            "type": "match",
+            "prompt": "Transformateur (N₁ spires au primaire, N₂ au secondaire) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Primaire",
+                "right": "Bobine reliée à la source : l'inducteur"
+              },
+              {
+                "left": "Rapport de transformation k",
+                "right": "U₂/U₁ = N₂/N₁"
+              },
+              {
+                "left": "k < 1",
+                "right": "Transformateur abaisseur de tension"
+              },
+              {
+                "left": "Alimentation en courant continu",
+                "right": "Aucune tension au secondaire"
+              }
+            ],
+            "explanation": "Le primaire, relié à la source alternative, joue le rôle d'inducteur ; le secondaire est l'induit. U₂/U₁ = N₂/N₁ = k : si k < 1, il abaisse la tension. En courant continu, le flux est constant : rien n'est induit au secondaire."
+          }
         }
       ],
       "exercises": [
@@ -1187,6 +1443,30 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "I₂ = I₁/k = 0,5/0,109 ≈ 4,58 A : abaisser la tension d'un facteur 9 environ augmente le courant du même facteur."
+        },
+        {
+          "id": "terminale_c_physique_l09_induction_p05_relier",
+          "type": "match",
+          "prompt": "Transformateur (N₁ spires au primaire, N₂ au secondaire) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Primaire",
+              "right": "Bobine reliée à la source : l'inducteur"
+            },
+            {
+              "left": "Rapport de transformation k",
+              "right": "U₂/U₁ = N₂/N₁"
+            },
+            {
+              "left": "k < 1",
+              "right": "Transformateur abaisseur de tension"
+            },
+            {
+              "left": "Alimentation en courant continu",
+              "right": "Aucune tension au secondaire"
+            }
+          ],
+          "explanation": "Le primaire, relié à la source alternative, joue le rôle d'inducteur ; le secondaire est l'induit. U₂/U₁ = N₂/N₁ = k : si k < 1, il abaisse la tension. En courant continu, le flux est constant : rien n'est induit au secondaire."
         }
       ]
     },
@@ -1345,6 +1625,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Quand une zone magnétique du disque passe devant le bobinage, le flux varie et un courant induit apparaît : c'est ce courant qui constitue le signal lu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les applications de l'induction",
+          "stepTheme": "Retenir : relier les applications de l'induction",
+          "stepBadge": "Retenir : relier les applications de l'induction",
+          "paragraphText": "L'induction sert à produire du courant, à capter des sons et à lire des données.\nAvant de continuer, vérifie que tu sais relier chaque appareil à son principe, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l09_induction_p06_relier",
+            "type": "match",
+            "prompt": "Applications de l'induction : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Alternateur",
+                "right": "Énergie mécanique → énergie électrique"
+              },
+              {
+                "left": "Rotation uniforme d'une bobine dans B",
+                "right": "f.é.m. sinusoïdale"
+              },
+              {
+                "left": "Microphone électrodynamique",
+                "right": "Le son crée un courant induit"
+              },
+              {
+                "left": "Courant i₁ triangulaire dans la bobine 1",
+                "right": "e₂ en créneaux"
+              }
+            ],
+            "explanation": "L'alternateur convertit l'énergie mécanique en énergie électrique : la rotation donne Φ = N·B·S·cos(ωt), donc une f.é.m. sinusoïdale. Le microphone électrodynamique fait l'inverse du haut-parleur. Avec e₂ = −k·di₁/dt, un courant triangulaire (pente constante par morceaux) donne des créneaux."
+          }
         }
       ],
       "exercises": [
@@ -1425,6 +1737,30 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Quand une zone magnétique du disque passe devant le bobinage, le flux varie et un courant induit apparaît : c'est ce courant qui constitue le signal lu."
+        },
+        {
+          "id": "terminale_c_physique_l09_induction_p06_relier",
+          "type": "match",
+          "prompt": "Applications de l'induction : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Alternateur",
+              "right": "Énergie mécanique → énergie électrique"
+            },
+            {
+              "left": "Rotation uniforme d'une bobine dans B",
+              "right": "f.é.m. sinusoïdale"
+            },
+            {
+              "left": "Microphone électrodynamique",
+              "right": "Le son crée un courant induit"
+            },
+            {
+              "left": "Courant i₁ triangulaire dans la bobine 1",
+              "right": "e₂ en créneaux"
+            }
+          ],
+          "explanation": "L'alternateur convertit l'énergie mécanique en énergie électrique : la rotation donne Φ = N·B·S·cos(ωt), donc une f.é.m. sinusoïdale. Le microphone électrodynamique fait l'inverse du haut-parleur. Avec e₂ = −k·di₁/dt, un courant triangulaire (pente constante par morceaux) donne des créneaux."
         }
       ]
     }

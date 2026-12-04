@@ -157,6 +157,38 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "correctAnswerIndex": 0,
             "explanation": "C’est la ligne constituants du tableau de structure."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les zones du sarcomère",
+          "stepTheme": "Retenir : relier les zones du sarcomère",
+          "stepBadge": "Retenir : relier les zones du sarcomère",
+          "paragraphText": "Le sarcomère est l'unité de contraction du muscle strié.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p01_relier",
+            "type": "match",
+            "prompt": "Structure du muscle strié squelettique : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sarcomère",
+                "right": "Entre deux stries Z consécutives"
+              },
+              {
+                "left": "Bande claire I",
+                "right": "Filaments d'actine seulement"
+              },
+              {
+                "left": "Bande sombre A",
+                "right": "Filaments d'actine et de myosine"
+              },
+              {
+                "left": "Fibre musculaire",
+                "right": "Cellule géante polynucléée"
+              }
+            ],
+            "explanation": "Le sarcomère est la portion de myofibrille comprise entre deux stries Z. La bande claire I ne contient que de l'actine, la bande sombre A contient actine et myosine. La fibre musculaire est une cellule géante, allongée et polynucléée."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la ligne constituants du tableau de structure."
+        },
+        {
+          "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p01_relier",
+          "type": "match",
+          "prompt": "Structure du muscle strié squelettique : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sarcomère",
+              "right": "Entre deux stries Z consécutives"
+            },
+            {
+              "left": "Bande claire I",
+              "right": "Filaments d'actine seulement"
+            },
+            {
+              "left": "Bande sombre A",
+              "right": "Filaments d'actine et de myosine"
+            },
+            {
+              "left": "Fibre musculaire",
+              "right": "Cellule géante polynucléée"
+            }
+          ],
+          "explanation": "Le sarcomère est la portion de myofibrille comprise entre deux stries Z. La bande claire I ne contient que de l'actine, la bande sombre A contient actine et myosine. La fibre musculaire est une cellule géante, allongée et polynucléée."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "correctAnswerIndex": 1,
             "explanation": "Le Ca2+ libère les sites de l’actine : il permet l’interaction entre actine et myosine, donc la contraction."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de la contraction",
+          "stepTheme": "Retenir : relier les phases de la contraction",
+          "stepBadge": "Retenir : relier les phases de la contraction",
+          "paragraphText": "La contraction suit un cycle de phases commandé par l'ATP et le calcium.\nAvant de continuer, vérifie que tu sais relier chaque phase à ce qui la provoque, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02_relier",
+            "type": "match",
+            "prompt": "Mécanisme de la contraction musculaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Pivotement des têtes de myosine",
+                "right": "Énergie de l'hydrolyse de l'ATP"
+              },
+              {
+                "left": "Détachement du pont actomyosine",
+                "right": "Fixation d'une nouvelle molécule d'ATP"
+              },
+              {
+                "left": "Ca²⁺",
+                "right": "Libère l'actine via la troponine"
+              },
+              {
+                "left": "Longueur de la bande sombre",
+                "right": "Ne change pas"
+              }
+            ],
+            "explanation": "L'hydrolyse de l'ATP fait pivoter les têtes de myosine, ce qui fait glisser l'actine ; la fixation d'un nouvel ATP rompt le pont actomyosine. Le calcium modifie la troponine et libère l'actine. Les filaments ne raccourcissent pas : la bande sombre garde sa longueur."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le Ca2+ libère les sites de l’actine : il permet l’interaction entre actine et myosine, donc la contraction."
+        },
+        {
+          "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p02_relier",
+          "type": "match",
+          "prompt": "Mécanisme de la contraction musculaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Pivotement des têtes de myosine",
+              "right": "Énergie de l'hydrolyse de l'ATP"
+            },
+            {
+              "left": "Détachement du pont actomyosine",
+              "right": "Fixation d'une nouvelle molécule d'ATP"
+            },
+            {
+              "left": "Ca²⁺",
+              "right": "Libère l'actine via la troponine"
+            },
+            {
+              "left": "Longueur de la bande sombre",
+              "right": "Ne change pas"
+            }
+          ],
+          "explanation": "L'hydrolyse de l'ATP fait pivoter les têtes de myosine, ce qui fait glisser l'actine ; la fixation d'un nouvel ATP rompt le pont actomyosine. Le calcium modifie la troponine et libère l'actine. Les filaments ne raccourcissent pas : la bande sombre garde sa longueur."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "correctAnswerIndex": 1,
             "explanation": "L’acide lactique produit passe de 0,5 gramme au repos à 1,5 gramme en activité."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tableau repos / activité",
+          "stepTheme": "Retenir : relier le tableau repos / activité",
+          "stepBadge": "Retenir : relier le tableau repos / activité",
+          "paragraphText": "Le tableau des constituants du muscle se lit du repos à l'activité.\nAvant de continuer, vérifie que tu sais relier chaque constituant à son évolution, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_relier",
+            "type": "match",
+            "prompt": "Muscle au repos puis en activité : relie chaque constituant à son évolution.",
+            "pairs": [
+              {
+                "left": "ATP",
+                "right": "Reste constant car régénéré"
+              },
+              {
+                "left": "Glycogène",
+                "right": "Diminue"
+              },
+              {
+                "left": "Acide lactique produit",
+                "right": "Augmente"
+              },
+              {
+                "left": "Glycogénolyse",
+                "right": "Glycogène dégradé en glucose"
+              }
+            ],
+            "explanation": "Pendant l'activité, l'ATP reste constant car il est régénéré au fur et à mesure. Le glycogène diminue : il est dégradé en glucose (glycogénolyse). L'oxygène utilisé, le CO₂ rejeté, le glucose utilisé et l'acide lactique produit augmentent."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’acide lactique produit passe de 0,5 gramme au repos à 1,5 gramme en activité."
+        },
+        {
+          "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_relier",
+          "type": "match",
+          "prompt": "Muscle au repos puis en activité : relie chaque constituant à son évolution.",
+          "pairs": [
+            {
+              "left": "ATP",
+              "right": "Reste constant car régénéré"
+            },
+            {
+              "left": "Glycogène",
+              "right": "Diminue"
+            },
+            {
+              "left": "Acide lactique produit",
+              "right": "Augmente"
+            },
+            {
+              "left": "Glycogénolyse",
+              "right": "Glycogène dégradé en glucose"
+            }
+          ],
+          "explanation": "Pendant l'activité, l'ATP reste constant car il est régénéré au fur et à mesure. Le glycogène diminue : il est dégradé en glucose (glycogénolyse). L'oxygène utilisé, le CO₂ rejeté, le glucose utilisé et l'acide lactique produit augmentent."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "correctAnswerIndex": 1,
             "explanation": "L’énergie des dégradations respiratoires recharge la réserve de phosphocréatine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les voies rapides",
+          "stepTheme": "Retenir : relier les voies rapides",
+          "stepBadge": "Retenir : relier les voies rapides",
+          "paragraphText": "Le muscle dispose de voies rapides pour refaire son ATP.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_relier",
+            "type": "match",
+            "prompt": "Voies de régénération de l'ATP : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Voie de la myokinase",
+                "right": "2 ADP → ATP + AMP"
+              },
+              {
+                "left": "Voie de la phosphocréatine",
+                "right": "ADP + phosphocréatine → ATP + créatine"
+              },
+              {
+                "left": "Voies rapides",
+                "right": "N'utilisent pas de glucose"
+              },
+              {
+                "left": "Voies lentes",
+                "right": "Fermentation lactique et respiration"
+              }
+            ],
+            "explanation": "Les voies rapides régénèrent l'ATP à partir de molécules déjà présentes : 2 ADP → ATP + AMP (myokinase) et ADP + phosphocréatine → ATP + créatine. Elles ne dégradent pas de glucose. Les voies lentes sont la fermentation lactique et la respiration."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           ],
           "correctAnswerIndex": 1,
           "explanation": "L’énergie des dégradations respiratoires recharge la réserve de phosphocréatine."
+        },
+        {
+          "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p04_relier",
+          "type": "match",
+          "prompt": "Voies de régénération de l'ATP : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Voie de la myokinase",
+              "right": "2 ADP → ATP + AMP"
+            },
+            {
+              "left": "Voie de la phosphocréatine",
+              "right": "ADP + phosphocréatine → ATP + créatine"
+            },
+            {
+              "left": "Voies rapides",
+              "right": "N'utilisent pas de glucose"
+            },
+            {
+              "left": "Voies lentes",
+              "right": "Fermentation lactique et respiration"
+            }
+          ],
+          "explanation": "Les voies rapides régénèrent l'ATP à partir de molécules déjà présentes : 2 ADP → ATP + AMP (myokinase) et ADP + phosphocréatine → ATP + créatine. Elles ne dégradent pas de glucose. Les voies lentes sont la fermentation lactique et la respiration."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "correctAnswerIndex": 1,
             "explanation": "Ce sont les conséquences listées : courbatures, crampes et claquage."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les voies lentes",
+          "stepTheme": "Retenir : relier les voies lentes",
+          "stepBadge": "Retenir : relier les voies lentes",
+          "paragraphText": "Les voies lentes dégradent le glucose, avec ou sans oxygène.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_relier",
+            "type": "match",
+            "prompt": "Voies lentes de régénération de l'ATP dans le muscle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Oxygène insuffisant",
+                "right": "Fermentation lactique"
+              },
+              {
+                "left": "Accumulation d'acide lactique",
+                "right": "Baisse du pH et fatigue"
+              },
+              {
+                "left": "Oxygène suffisant",
+                "right": "Oxydation en CO₂ et eau"
+              },
+              {
+                "left": "Sujet entraîné",
+                "right": "Produit moins de lactate"
+              }
+            ],
+            "explanation": "Sans oxygène suffisant, l'acide pyruvique donne de l'acide lactique, avec peu d'ATP ; son accumulation baisse le pH et cause la fatigue. Avec assez d'oxygène, il est oxydé en CO₂ et eau dans les mitochondries. Le sujet entraîné produit moins de lactate."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           ],
           "correctAnswerIndex": 1,
           "explanation": "Ce sont les conséquences listées : courbatures, crampes et claquage."
+        },
+        {
+          "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_relier",
+          "type": "match",
+          "prompt": "Voies lentes de régénération de l'ATP dans le muscle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Oxygène insuffisant",
+              "right": "Fermentation lactique"
+            },
+            {
+              "left": "Accumulation d'acide lactique",
+              "right": "Baisse du pH et fatigue"
+            },
+            {
+              "left": "Oxygène suffisant",
+              "right": "Oxydation en CO₂ et eau"
+            },
+            {
+              "left": "Sujet entraîné",
+              "right": "Produit moins de lactate"
+            }
+          ],
+          "explanation": "Sans oxygène suffisant, l'acide pyruvique donne de l'acide lactique, avec peu d'ATP ; son accumulation baisse le pH et cause la fatigue. Avec assez d'oxygène, il est oxydé en CO₂ et eau dans les mitochondries. Le sujet entraîné produit moins de lactate."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
             "correctAnswerIndex": 1,
             "explanation": "C’est la phrase finale de la conclusion générale."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les chaleurs du muscle",
+          "stepTheme": "Retenir : relier les chaleurs du muscle",
+          "stepBadge": "Retenir : relier les chaleurs du muscle",
+          "paragraphText": "Le muscle dégage de la chaleur pendant et après son travail.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_relier",
+            "type": "match",
+            "prompt": "Phénomènes thermiques de l'activité musculaire : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chaleur initiale",
+                "right": "Produite pendant contraction et relâchement"
+              },
+              {
+                "left": "Chaleur retardée",
+                "right": "Produite après le relâchement"
+              },
+              {
+                "left": "Origine de la chaleur initiale",
+                "right": "Hydrolyse de l'ATP"
+              },
+              {
+                "left": "Origine de la chaleur retardée",
+                "right": "Régénération de l'ATP"
+              }
+            ],
+            "explanation": "La chaleur initiale, produite pendant la contraction et le relâchement, vient de l'hydrolyse de l'ATP. La chaleur retardée, produite après le relâchement, longue mais faible, vient de la régénération des molécules d'ATP utilisées."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la phrase finale de la conclusion générale."
+        },
+        {
+          "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p06_relier",
+          "type": "match",
+          "prompt": "Phénomènes thermiques de l'activité musculaire : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chaleur initiale",
+              "right": "Produite pendant contraction et relâchement"
+            },
+            {
+              "left": "Chaleur retardée",
+              "right": "Produite après le relâchement"
+            },
+            {
+              "left": "Origine de la chaleur initiale",
+              "right": "Hydrolyse de l'ATP"
+            },
+            {
+              "left": "Origine de la chaleur retardée",
+              "right": "Régénération de l'ATP"
+            }
+          ],
+          "explanation": "La chaleur initiale, produite pendant la contraction et le relâchement, vient de l'hydrolyse de l'ATP. La chaleur retardée, produite après le relâchement, longue mais faible, vient de la régénération des molécules d'ATP utilisées."
         }
       ]
     }

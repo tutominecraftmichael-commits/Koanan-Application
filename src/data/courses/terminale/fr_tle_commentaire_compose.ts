@@ -163,6 +163,38 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le libellé donne l'ordre : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le libellé",
+          "stepTheme": "Retenir : relier le libellé",
+          "stepBadge": "Retenir : relier le libellé",
+          "paragraphText": "Tout commentaire commence par la lecture attentive du libellé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_relier",
+            "type": "match",
+            "prompt": "Analyse du libellé d'un commentaire composé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "L'information du libellé",
+                "right": "Donne l'orientation de l'étude"
+              },
+              {
+                "left": "La consigne du libellé",
+                "right": "Indique l'exercice à accomplir"
+              },
+              {
+                "left": "Où chercher les centres d'intérêt",
+                "right": "Dans l'information du libellé"
+              },
+              {
+                "left": "Centres de « Ma Bohème »",
+                "right": "Misère du poète, pouvoirs de la poésie"
+              }
+            ],
+            "explanation": "L'information oriente l'étude ; la consigne dit quel exercice faire. Les centres d'intérêt se cherchent dans l'information, jamais dans le titre seul ou un souvenir de cours. Pour « Ma Bohème » de Rimbaud : la misère du poète, puis les étonnants pouvoirs de la poésie."
+          }
         }
       ],
       "exercises": [
@@ -243,6 +275,30 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le libellé donne l'ordre : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_relier",
+          "type": "match",
+          "prompt": "Analyse du libellé d'un commentaire composé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "L'information du libellé",
+              "right": "Donne l'orientation de l'étude"
+            },
+            {
+              "left": "La consigne du libellé",
+              "right": "Indique l'exercice à accomplir"
+            },
+            {
+              "left": "Où chercher les centres d'intérêt",
+              "right": "Dans l'information du libellé"
+            },
+            {
+              "left": "Centres de « Ma Bohème »",
+              "right": "Misère du poète, pouvoirs de la poésie"
+            }
+          ],
+          "explanation": "L'information oriente l'étude ; la consigne dit quel exercice faire. Les centres d'intérêt se cherchent dans l'information, jamais dans le titre seul ou un souvenir de cours. Pour « Ma Bohème » de Rimbaud : la misère du poète, puis les étonnants pouvoirs de la poésie."
         }
       ]
     },
@@ -392,6 +448,38 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le « mais » marque la rupture : le passé glorieux contraste radicalement avec le présent terne du palais."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le tableau d'analyse",
+          "stepTheme": "Retenir : relier le tableau d'analyse",
+          "stepBadge": "Retenir : relier le tableau d'analyse",
+          "paragraphText": "Chaque centre d'intérêt s'organise dans un tableau en trois colonnes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_relier",
+            "type": "match",
+            "prompt": "Construire le sens du texte et organiser les centres d'intérêt : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Indices textuels",
+                "right": "Mots et passages relevés dans le texte"
+              },
+              {
+                "left": "Interprétations",
+                "right": "Le sens dégagé à partir des indices"
+              },
+              {
+                "left": "Thèmes directeurs",
+                "right": "Regroupent les indices convergents"
+              },
+              {
+                "left": "« gloire », « rayonnant », « dorées »",
+                "right": "Champ lexical du flamboiement"
+              }
+            ],
+            "explanation": "Le tableau compte trois colonnes : indices, procédés, interprétations. Un indice ne vaut que par le procédé qui le porte et le sens qu'on en tire. Les indices convergents forment des thèmes directeurs, comme le champ lexical du flamboiement dans « Le palais hanté »."
+          }
         }
       ],
       "exercises": [
@@ -472,6 +560,30 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le « mais » marque la rupture : le passé glorieux contraste radicalement avec le présent terne du palais."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_relier",
+          "type": "match",
+          "prompt": "Construire le sens du texte et organiser les centres d'intérêt : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Indices textuels",
+              "right": "Mots et passages relevés dans le texte"
+            },
+            {
+              "left": "Interprétations",
+              "right": "Le sens dégagé à partir des indices"
+            },
+            {
+              "left": "Thèmes directeurs",
+              "right": "Regroupent les indices convergents"
+            },
+            {
+              "left": "« gloire », « rayonnant », « dorées »",
+              "right": "Champ lexical du flamboiement"
+            }
+          ],
+          "explanation": "Le tableau compte trois colonnes : indices, procédés, interprétations. Un indice ne vaut que par le procédé qui le porte et le sens qu'on en tire. Les indices convergents forment des thèmes directeurs, comme le champ lexical du flamboiement dans « Le palais hanté »."
         }
       ]
     },
@@ -620,6 +732,38 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Sans phrases construites ni liaisons, il n'y a pas de rédaction : le tableau est un outil de préparation, pas le devoir."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la rédaction d'un centre",
+          "stepTheme": "Retenir : relier la rédaction d'un centre",
+          "stepBadge": "Retenir : relier la rédaction d'un centre",
+          "paragraphText": "Un centre rédigé est un texte suivi, pas un tableau recopié.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_relier",
+            "type": "match",
+            "prompt": "Rédiger un centre d'intérêt de commentaire composé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Début de la rédaction d'un centre",
+                "right": "Annonce de ses aspects"
+              },
+              {
+                "left": "L'indice dans la rédaction",
+                "right": "Cité entre guillemets"
+              },
+              {
+                "left": "Fin de la rédaction d'un centre",
+                "right": "Bilan puis transition"
+              },
+              {
+                "left": "Livrer le tableau tel quel",
+                "right": "Pas une rédaction : à éviter"
+              }
+            ],
+            "explanation": "On annonce d'abord les aspects du centre (ses thèmes directeurs). Chaque développement cite l'indice entre guillemets, nomme le procédé et donne l'interprétation. On termine par un bilan et une transition. Recopier le tableau ou aligner des citations n'est pas rédiger."
+          }
         }
       ],
       "exercises": [
@@ -700,6 +844,30 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Sans phrases construites ni liaisons, il n'y a pas de rédaction : le tableau est un outil de préparation, pas le devoir."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_relier",
+          "type": "match",
+          "prompt": "Rédiger un centre d'intérêt de commentaire composé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Début de la rédaction d'un centre",
+              "right": "Annonce de ses aspects"
+            },
+            {
+              "left": "L'indice dans la rédaction",
+              "right": "Cité entre guillemets"
+            },
+            {
+              "left": "Fin de la rédaction d'un centre",
+              "right": "Bilan puis transition"
+            },
+            {
+              "left": "Livrer le tableau tel quel",
+              "right": "Pas une rédaction : à éviter"
+            }
+          ],
+          "explanation": "On annonce d'abord les aspects du centre (ses thèmes directeurs). Chaque développement cite l'indice entre guillemets, nomme le procédé et donne l'interprétation. On termine par un bilan et une transition. Recopier le tableau ou aligner des citations n'est pas rédiger."
         }
       ]
     },
@@ -849,6 +1017,38 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'annonce des centres clôt obligatoirement l'introduction : l'omettre laisse le commentaire sans plan annoncé."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier introduction et conclusion",
+          "stepTheme": "Retenir : relier introduction et conclusion",
+          "stepBadge": "Retenir : relier introduction et conclusion",
+          "paragraphText": "L'introduction et la conclusion encadrent le commentaire.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_relier",
+            "type": "match",
+            "prompt": "Introduction et conclusion du commentaire composé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Début de l'introduction",
+                "right": "Une généralité liée au texte"
+              },
+              {
+                "left": "Fin de l'introduction",
+                "right": "Annonce des centres d'intérêt"
+              },
+              {
+                "left": "Les trois temps de la conclusion",
+                "right": "Bilan, portée, ouverture"
+              },
+              {
+                "left": "L'ouverture",
+                "right": "Un rapprochement avec un autre auteur"
+              }
+            ],
+            "explanation": "L'introduction part d'une généralité, présente le texte (titre, œuvre, auteur, idée principale), puis annonce les centres dans l'ordre du libellé. La conclusion fait le bilan, dit la portée du texte et s'ouvre par un rapprochement, comme avec Baudelaire pour « Le palais hanté »."
+          }
         }
       ],
       "exercises": [
@@ -929,6 +1129,30 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'annonce des centres clôt obligatoirement l'introduction : l'omettre laisse le commentaire sans plan annoncé."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_relier",
+          "type": "match",
+          "prompt": "Introduction et conclusion du commentaire composé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Début de l'introduction",
+              "right": "Une généralité liée au texte"
+            },
+            {
+              "left": "Fin de l'introduction",
+              "right": "Annonce des centres d'intérêt"
+            },
+            {
+              "left": "Les trois temps de la conclusion",
+              "right": "Bilan, portée, ouverture"
+            },
+            {
+              "left": "L'ouverture",
+              "right": "Un rapprochement avec un autre auteur"
+            }
+          ],
+          "explanation": "L'introduction part d'une généralité, présente le texte (titre, œuvre, auteur, idée principale), puis annonce les centres dans l'ordre du libellé. La conclusion fait le bilan, dit la portée du texte et s'ouvre par un rapprochement, comme avec Baudelaire pour « Le palais hanté »."
         }
       ]
     },
@@ -1079,6 +1303,38 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée : le commentaire composé lie toujours le sens et les procédés."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le commentaire complet",
+          "stepTheme": "Retenir : relier le commentaire complet",
+          "stepBadge": "Retenir : relier le commentaire complet",
+          "paragraphText": "Un commentaire complet enchaîne introduction, centres et conclusion.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_relier",
+            "type": "match",
+            "prompt": "Commentaire composé complet sur le poème de Lamartine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "« je », « mon », « ma »",
+                "right": "Le lyrisme personnel"
+              },
+              {
+                "left": "Cœur « élargi aux douleurs de ses frères »",
+                "right": "Le poète tourné vers les autres"
+              },
+              {
+                "left": "Entre deux centres",
+                "right": "Une transition"
+              },
+              {
+                "left": "Étude linéaire, fond séparé de la forme",
+                "right": "Copie sanctionnée"
+              }
+            ],
+            "explanation": "Les pronoms et possessifs de la première personne mettent le poète au centre : c'est le lyrisme personnel. Son cœur s'élargit ensuite aux douleurs de ses frères. Une transition relie les centres. Le correcteur sanctionne l'étude linéaire et le fond séparé de la forme."
+          }
         }
       ],
       "exercises": [
@@ -1159,6 +1415,30 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée : le commentaire composé lie toujours le sens et les procédés."
+        },
+        {
+          "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_relier",
+          "type": "match",
+          "prompt": "Commentaire composé complet sur le poème de Lamartine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "« je », « mon », « ma »",
+              "right": "Le lyrisme personnel"
+            },
+            {
+              "left": "Cœur « élargi aux douleurs de ses frères »",
+              "right": "Le poète tourné vers les autres"
+            },
+            {
+              "left": "Entre deux centres",
+              "right": "Une transition"
+            },
+            {
+              "left": "Étude linéaire, fond séparé de la forme",
+              "right": "Copie sanctionnée"
+            }
+          ],
+          "explanation": "Les pronoms et possessifs de la première personne mettent le poète au centre : c'est le lyrisme personnel. Son cœur s'élargit ensuite aux douleurs de ses frères. Une transition relie les centres. Le correcteur sanctionne l'étude linéaire et le fond séparé de la forme."
         }
       ]
     }

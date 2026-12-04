@@ -157,6 +157,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est le tableau de l’état du doigt après piqûre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les barrières naturelles",
+          "stepTheme": "Retenir : relier les barrières naturelles",
+          "stepBadge": "Retenir : relier les barrières naturelles",
+          "paragraphText": "La première ligne de défense est faite de barrières naturelles.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_relier",
+            "type": "match",
+            "prompt": "Barrières naturelles de l'organisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Barrière mécanique",
+                "right": "Peau et muqueuses"
+              },
+              {
+                "left": "Barrière chimique",
+                "right": "Larmes et salive à lysozymes"
+              },
+              {
+                "left": "Barrière biologique",
+                "right": "Bactéries non pathogènes du tube digestif"
+              },
+              {
+                "left": "Réaction inflammatoire",
+                "right": "Chaleur, rougeur, douleur, enflure"
+              }
+            ],
+            "explanation": "La peau et les muqueuses sont des barrières mécaniques ; sueur, larmes, salive à lysozymes et acide gastrique sont des barrières chimiques ; les bactéries non pathogènes du tube digestif forment la barrière biologique. Si elles sont franchies, la réaction inflammatoire locale apparaît : chaleur, rougeur, douleur, enflure."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est le tableau de l’état du doigt après piqûre."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p01_relier",
+          "type": "match",
+          "prompt": "Barrières naturelles de l'organisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Barrière mécanique",
+              "right": "Peau et muqueuses"
+            },
+            {
+              "left": "Barrière chimique",
+              "right": "Larmes et salive à lysozymes"
+            },
+            {
+              "left": "Barrière biologique",
+              "right": "Bactéries non pathogènes du tube digestif"
+            },
+            {
+              "left": "Réaction inflammatoire",
+              "right": "Chaleur, rougeur, douleur, enflure"
+            }
+          ],
+          "explanation": "La peau et les muqueuses sont des barrières mécaniques ; sueur, larmes, salive à lysozymes et acide gastrique sont des barrières chimiques ; les bactéries non pathogènes du tube digestif forment la barrière biologique. Si elles sont franchies, la réaction inflammatoire locale apparaît : chaleur, rougeur, douleur, enflure."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est l’étape décrite juste avant la septicémie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de l'infection",
+          "stepTheme": "Retenir : relier les étapes de l'infection",
+          "stepBadge": "Retenir : relier les étapes de l'infection",
+          "paragraphText": "Quand les microbes progressent, l'infection porte des noms différents.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p02_relier",
+            "type": "match",
+            "prompt": "Phagocytose et étapes de l'infection : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Phagocytose",
+                "right": "Reconnaître, englober, digérer"
+              },
+              {
+                "left": "Adénite",
+                "right": "Gonflement des ganglions lymphatiques"
+              },
+              {
+                "left": "Lymphangite",
+                "right": "Gonflement des vaisseaux lymphatiques"
+              },
+              {
+                "left": "Septicémie",
+                "right": "Microbes dans tout l'organisme"
+              }
+            ],
+            "explanation": "La phagocytose consiste à reconnaître, englober puis digérer les microbes (polynucléaires, puis macrophages). Si l'infection progresse : lymphangite (vaisseaux lymphatiques gonflés), adénite (ganglions gonflés), puis septicémie quand les microbes envahissent tout l'organisme par le sang."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est l’étape décrite juste avant la septicémie."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p02_relier",
+          "type": "match",
+          "prompt": "Phagocytose et étapes de l'infection : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Phagocytose",
+              "right": "Reconnaître, englober, digérer"
+            },
+            {
+              "left": "Adénite",
+              "right": "Gonflement des ganglions lymphatiques"
+            },
+            {
+              "left": "Lymphangite",
+              "right": "Gonflement des vaisseaux lymphatiques"
+            },
+            {
+              "left": "Septicémie",
+              "right": "Microbes dans tout l'organisme"
+            }
+          ],
+          "explanation": "La phagocytose consiste à reconnaître, englober puis digérer les microbes (polynucléaires, puis macrophages). Si l'infection progresse : lymphangite (vaisseaux lymphatiques gonflés), adénite (ganglions gonflés), puis septicémie quand les microbes envahissent tout l'organisme par le sang."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le vaccin contient l’anatoxine tétanique : comme la souris qui a reçu l’anatoxine, l’organisme vacciné est protégé contre la toxine tétanique seulement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'expérience sur les souris",
+          "stepTheme": "Retenir : relier l'expérience sur les souris",
+          "stepBadge": "Retenir : relier l'expérience sur les souris",
+          "paragraphText": "Les expériences sur les souris montrent que certaines défenses sont spécifiques.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p03_relier",
+            "type": "match",
+            "prompt": "Souris traitée à l'anatoxine tétanique puis injectée de toxine : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Anatoxine",
+                "right": "Toxine qui a perdu son pouvoir pathogène"
+              },
+              {
+                "left": "Puis toxine tétanique",
+                "right": "La souris survit"
+              },
+              {
+                "left": "Puis toxine diphtérique",
+                "right": "La souris meurt"
+              },
+              {
+                "left": "Conclusion",
+                "right": "La défense est spécifique"
+              }
+            ],
+            "explanation": "L'anatoxine tétanique a perdu son pouvoir pathogène mais garde son pouvoir antigénique. La souris traitée survit à la toxine tétanique mais meurt de la toxine diphtérique : la protection ne vaut que contre l'antigène qui a immunisé. La défense est spécifique."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le vaccin contient l’anatoxine tétanique : comme la souris qui a reçu l’anatoxine, l’organisme vacciné est protégé contre la toxine tétanique seulement."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p03_relier",
+          "type": "match",
+          "prompt": "Souris traitée à l'anatoxine tétanique puis injectée de toxine : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Anatoxine",
+              "right": "Toxine qui a perdu son pouvoir pathogène"
+            },
+            {
+              "left": "Puis toxine tétanique",
+              "right": "La souris survit"
+            },
+            {
+              "left": "Puis toxine diphtérique",
+              "right": "La souris meurt"
+            },
+            {
+              "left": "Conclusion",
+              "right": "La défense est spécifique"
+            }
+          ],
+          "explanation": "L'anatoxine tétanique a perdu son pouvoir pathogène mais garde son pouvoir antigénique. La souris traitée survit à la toxine tétanique mais meurt de la toxine diphtérique : la protection ne vaut que contre l'antigène qui a immunisé. La défense est spécifique."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le taux d'anticorps antitétaniques n'augmente que là où des lymphocytes B se sont transformés en plasmocytes : ce sont donc les plasmocytes qui sécrètent ces anticorps."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réponse humorale",
+          "stepTheme": "Retenir : relier la réponse humorale",
+          "stepBadge": "Retenir : relier la réponse humorale",
+          "paragraphText": "La réponse humorale repose sur des molécules circulant dans le sang.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_relier",
+            "type": "match",
+            "prompt": "Réponse immunitaire à médiation humorale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Anticorps",
+                "right": "Immunoglobulines du sérum"
+              },
+              {
+                "left": "Plasmocytes",
+                "right": "Lymphocytes B qui produisent les anticorps"
+              },
+              {
+                "left": "IgG",
+                "right": "Activent le complément"
+              },
+              {
+                "left": "Protection par sérum",
+                "right": "Immédiate mais momentanée"
+              }
+            ],
+            "explanation": "Les anticorps sont des immunoglobulines (5 classes) produites par les plasmocytes, issus des lymphocytes B. Les IgG activent le complément, qui lyse les bactéries. Un sérum transféré protège tout de suite, mais seulement pour un temps, car le receveur n'a pas fabriqué ses anticorps."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le taux d'anticorps antitétaniques n'augmente que là où des lymphocytes B se sont transformés en plasmocytes : ce sont donc les plasmocytes qui sécrètent ces anticorps."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p04_relier",
+          "type": "match",
+          "prompt": "Réponse immunitaire à médiation humorale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Anticorps",
+              "right": "Immunoglobulines du sérum"
+            },
+            {
+              "left": "Plasmocytes",
+              "right": "Lymphocytes B qui produisent les anticorps"
+            },
+            {
+              "left": "IgG",
+              "right": "Activent le complément"
+            },
+            {
+              "left": "Protection par sérum",
+              "right": "Immédiate mais momentanée"
+            }
+          ],
+          "explanation": "Les anticorps sont des immunoglobulines (5 classes) produites par les plasmocytes, issus des lymphocytes B. Les IgG activent le complément, qui lyse les bactéries. Un sérum transféré protège tout de suite, mais seulement pour un temps, car le receveur n'a pas fabriqué ses anticorps."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la précision de la troisième étape du mécanisme."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la réponse cellulaire",
+          "stepTheme": "Retenir : relier la réponse cellulaire",
+          "stepBadge": "Retenir : relier la réponse cellulaire",
+          "paragraphText": "La réponse cellulaire repose sur des cellules vivantes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_relier",
+            "type": "match",
+            "prompt": "Réponse à médiation cellulaire et lymphocytes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Maturation des lymphocytes B",
+                "right": "Moelle osseuse"
+              },
+              {
+                "left": "Maturation des lymphocytes T",
+                "right": "Thymus"
+              },
+              {
+                "left": "Ganglions lymphatiques et rate",
+                "right": "Stockage et multiplication"
+              },
+              {
+                "left": "Protection transférée par lymphocytes seuls",
+                "right": "Réponse cellulaire"
+              }
+            ],
+            "explanation": "Les lymphocytes naissent dans la moelle osseuse ; les B y mûrissent, les T mûrissent dans le thymus. Les ganglions et la rate les stockent et les multiplient. Si seuls les lymphocytes vivants transfèrent la protection (pas le sérum), la réponse est cellulaire."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la précision de la troisième étape du mécanisme."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p05_relier",
+          "type": "match",
+          "prompt": "Réponse à médiation cellulaire et lymphocytes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Maturation des lymphocytes B",
+              "right": "Moelle osseuse"
+            },
+            {
+              "left": "Maturation des lymphocytes T",
+              "right": "Thymus"
+            },
+            {
+              "left": "Ganglions lymphatiques et rate",
+              "right": "Stockage et multiplication"
+            },
+            {
+              "left": "Protection transférée par lymphocytes seuls",
+              "right": "Réponse cellulaire"
+            }
+          ],
+          "explanation": "Les lymphocytes naissent dans la moelle osseuse ; les B y mûrissent, les T mûrissent dans le thymus. Les ganglions et la rate les stockent et les multiplient. Si seuls les lymphocytes vivants transfèrent la protection (pas le sérum), la réponse est cellulaire."
         }
       ]
     },
@@ -1292,6 +1572,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la fin de l’interprétation des greffes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les greffes",
+          "stepTheme": "Retenir : relier les greffes",
+          "stepBadge": "Retenir : relier les greffes",
+          "paragraphText": "Le succès d'une greffe dépend du lien entre donneur et receveur.\nAvant de continuer, vérifie que tu sais relier chaque greffe à ce qui la définit, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p06_relier",
+            "type": "match",
+            "prompt": "Les greffes et le CMH : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Autogreffe",
+                "right": "Dans un même organisme"
+              },
+              {
+                "left": "Isogreffe",
+                "right": "Entre vrais jumeaux"
+              },
+              {
+                "left": "Hétérogreffe",
+                "right": "Entre espèces différentes"
+              },
+              {
+                "left": "CMH différent",
+                "right": "Rejet du greffon"
+              }
+            ],
+            "explanation": "L'autogreffe (même organisme) et l'isogreffe (vrais jumeaux) sont intégrées. L'hétérogreffe (espèces différentes) et l'homogreffe (individus différents de même espèce) sont rejetées : un CMH différent est reconnu comme non-soi."
+          }
         }
       ],
       "exercises": [
@@ -1372,6 +1684,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la fin de l’interprétation des greffes."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p06_relier",
+          "type": "match",
+          "prompt": "Les greffes et le CMH : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Autogreffe",
+              "right": "Dans un même organisme"
+            },
+            {
+              "left": "Isogreffe",
+              "right": "Entre vrais jumeaux"
+            },
+            {
+              "left": "Hétérogreffe",
+              "right": "Entre espèces différentes"
+            },
+            {
+              "left": "CMH différent",
+              "right": "Rejet du greffon"
+            }
+          ],
+          "explanation": "L'autogreffe (même organisme) et l'isogreffe (vrais jumeaux) sont intégrées. L'hétérogreffe (espèces différentes) et l'homogreffe (individus différents de même espèce) sont rejetées : un CMH différent est reconnu comme non-soi."
         }
       ]
     },
@@ -1540,6 +1876,38 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est le rôle décrit en phase de différenciation."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les phases de la réponse immunitaire",
+          "stepTheme": "Retenir : relier les phases de la réponse immunitaire",
+          "stepBadge": "Retenir : relier les phases de la réponse immunitaire",
+          "paragraphText": "Les réponses immunitaires se déroulent en trois phases.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_svt_l05_systeme_defense_organisme_p07_relier",
+            "type": "match",
+            "prompt": "Mécanisme des réponses immunitaires : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Phase de reconnaissance",
+                "right": "Le macrophage présente l'antigène"
+              },
+              {
+                "left": "Lymphocytes T cytotoxiques",
+                "right": "Détruisent par la perforine"
+              },
+              {
+                "left": "Phase effectrice humorale",
+                "right": "Complexe antigène-anticorps"
+              },
+              {
+                "left": "Lymphocytes mémoires",
+                "right": "Souvenir de la première rencontre"
+              }
+            ],
+            "explanation": "D'abord, le macrophage reconnaît l'antigène et le présente aux lymphocytes ; puis les lymphocytes s'activent et se différencient. En phase effectrice, les T cytotoxiques détruisent par contact avec la perforine, et les anticorps forment des complexes immuns. Les lymphocytes mémoires gardent le souvenir de l'antigène."
+          }
         }
       ],
       "exercises": [
@@ -1633,6 +2001,30 @@ export const SVT_TLE_C_L05_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est le rôle décrit en phase de différenciation."
+        },
+        {
+          "id": "terminale_c_svt_l05_systeme_defense_organisme_p07_relier",
+          "type": "match",
+          "prompt": "Mécanisme des réponses immunitaires : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Phase de reconnaissance",
+              "right": "Le macrophage présente l'antigène"
+            },
+            {
+              "left": "Lymphocytes T cytotoxiques",
+              "right": "Détruisent par la perforine"
+            },
+            {
+              "left": "Phase effectrice humorale",
+              "right": "Complexe antigène-anticorps"
+            },
+            {
+              "left": "Lymphocytes mémoires",
+              "right": "Souvenir de la première rencontre"
+            }
+          ],
+          "explanation": "D'abord, le macrophage reconnaît l'antigène et le présente aux lymphocytes ; puis les lymphocytes s'activent et se différencient. En phase effectrice, les T cytotoxiques détruisent par contact avec la perforine, et les anticorps forment des complexes immuns. Les lymphocytes mémoires gardent le souvenir de l'antigène."
         }
       ]
     }

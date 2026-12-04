@@ -157,6 +157,38 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La fin de l’analyse de la partie I mentionne enzymes et ATP."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les acteurs de la synthèse des protéines",
+          "stepTheme": "Retenir : relier les acteurs de la synthèse des protéines",
+          "stepBadge": "Retenir : relier les acteurs de la synthèse des protéines",
+          "paragraphText": "Chaque molécule a son rôle, de la matrice à l'atelier.\nAvant de continuer, vérifie que tu sais relier chaque acteur à son rôle, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l06_synthese_proteines_p01_relier",
+            "type": "match",
+            "prompt": "Les acteurs de la synthèse des protéines : relie chaque acteur à son rôle.",
+            "pairs": [
+              {
+                "left": "ADN",
+                "right": "Matrice de l'information génétique"
+              },
+              {
+                "left": "ARN messager",
+                "right": "Copie qui va du noyau au cytoplasme"
+              },
+              {
+                "left": "ARN de transfert",
+                "right": "Apporte les acides aminés"
+              },
+              {
+                "left": "Ribosome",
+                "right": "Atelier de fabrication des protéines"
+              }
+            ],
+            "explanation": "L'ADN porte l'information et sert de matrice. L'ARN messager en est une copie mobile qui passe dans le cytoplasme. L'ARN de transfert apporte chaque acide aminé à la bonne place. Le ribosome se déplace le long de l'ARNm et assemble la protéine, avec des enzymes et de l'énergie."
+          }
         }
       ],
       "exercises": [
@@ -237,6 +269,30 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La fin de l’analyse de la partie I mentionne enzymes et ATP."
+        },
+        {
+          "id": "premiere_c_svt_l06_synthese_proteines_p01_relier",
+          "type": "match",
+          "prompt": "Les acteurs de la synthèse des protéines : relie chaque acteur à son rôle.",
+          "pairs": [
+            {
+              "left": "ADN",
+              "right": "Matrice de l'information génétique"
+            },
+            {
+              "left": "ARN messager",
+              "right": "Copie qui va du noyau au cytoplasme"
+            },
+            {
+              "left": "ARN de transfert",
+              "right": "Apporte les acides aminés"
+            },
+            {
+              "left": "Ribosome",
+              "right": "Atelier de fabrication des protéines"
+            }
+          ],
+          "explanation": "L'ADN porte l'information et sert de matrice. L'ARN messager en est une copie mobile qui passe dans le cytoplasme. L'ARN de transfert apporte chaque acide aminé à la bonne place. Le ribosome se déplace le long de l'ARNm et assemble la protéine, avec des enzymes et de l'énergie."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L’anticodon est le triplet de bases, porté par l’ARNt, complémentaire d’un codon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le code génétique",
+          "stepTheme": "Retenir : relier le code génétique",
+          "stepBadge": "Retenir : relier le code génétique",
+          "paragraphText": "Trois bases suffisent pour désigner un acide aminé.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l06_synthese_proteines_p02_relier",
+            "type": "match",
+            "prompt": "Le code génétique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Codon",
+                "right": "Triplet de bases de l'ARNm"
+              },
+              {
+                "left": "AUG",
+                "right": "Codon initiateur : méthionine"
+              },
+              {
+                "left": "UAA, UAG et UGA",
+                "right": "Codons stop, sans acide aminé"
+              },
+              {
+                "left": "Anticodon",
+                "right": "Triplet complémentaire porté par l'ARNt"
+              }
+            ],
+            "explanation": "Un codon est un triplet de bases de l'ARNm. Les 64 codons désignent une vingtaine d'acides aminés : le code est redondant. AUG commence toute synthèse et code la méthionine ; UAA, UAG et UGA marquent la fin du message. L'anticodon, sur l'ARNt, est complémentaire du codon."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L’anticodon est le triplet de bases, porté par l’ARNt, complémentaire d’un codon."
+        },
+        {
+          "id": "premiere_c_svt_l06_synthese_proteines_p02_relier",
+          "type": "match",
+          "prompt": "Le code génétique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Codon",
+              "right": "Triplet de bases de l'ARNm"
+            },
+            {
+              "left": "AUG",
+              "right": "Codon initiateur : méthionine"
+            },
+            {
+              "left": "UAA, UAG et UGA",
+              "right": "Codons stop, sans acide aminé"
+            },
+            {
+              "left": "Anticodon",
+              "right": "Triplet complémentaire porté par l'ARNt"
+            }
+          ],
+          "explanation": "Un codon est un triplet de bases de l'ARNm. Les 64 codons désignent une vingtaine d'acides aminés : le code est redondant. AUG commence toute synthèse et code la méthionine ; UAA, UAG et UGA marquent la fin du message. L'anticodon, sur l'ARNt, est complémentaire du codon."
         }
       ]
     },
@@ -611,6 +723,38 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Les résultats listent la sortie de l’ARNm du noyau comme deuxième événement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la transcription",
+          "stepTheme": "Retenir : relier la transcription",
+          "stepBadge": "Retenir : relier la transcription",
+          "paragraphText": "Dans l'ARN, une base de l'ADN est remplacée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l06_synthese_proteines_p03_relier",
+            "type": "match",
+            "prompt": "La transcription de l'ADN en ARN messager : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Transcription",
+                "right": "Synthèse de l'ARNm dans le noyau"
+              },
+              {
+                "left": "ARN polymérase",
+                "right": "Enzyme qui assemble les nucléotides"
+              },
+              {
+                "left": "Brin transcrit",
+                "right": "Brin d'ADN qui sert de matrice"
+              },
+              {
+                "left": "Uracile",
+                "right": "Remplace la thymine dans l'ARN"
+              }
+            ],
+            "explanation": "Dans le noyau, l'ADN s'ouvre localement. L'ARN polymérase avance le long d'un seul brin, le brin transcrit, et assemble les nucléotides par complémentarité, avec l'uracile à la place de la thymine. L'ARNm formé sort ensuite du noyau vers le cytoplasme."
+          }
         }
       ],
       "exercises": [
@@ -691,6 +835,30 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les résultats listent la sortie de l’ARNm du noyau comme deuxième événement."
+        },
+        {
+          "id": "premiere_c_svt_l06_synthese_proteines_p03_relier",
+          "type": "match",
+          "prompt": "La transcription de l'ADN en ARN messager : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Transcription",
+              "right": "Synthèse de l'ARNm dans le noyau"
+            },
+            {
+              "left": "ARN polymérase",
+              "right": "Enzyme qui assemble les nucléotides"
+            },
+            {
+              "left": "Brin transcrit",
+              "right": "Brin d'ADN qui sert de matrice"
+            },
+            {
+              "left": "Uracile",
+              "right": "Remplace la thymine dans l'ARN"
+            }
+          ],
+          "explanation": "Dans le noyau, l'ADN s'ouvre localement. L'ARN polymérase avance le long d'un seul brin, le brin transcrit, et assemble les nucléotides par complémentarité, avec l'uracile à la place de la thymine. L'ARNm formé sort ensuite du noyau vers le cytoplasme."
         }
       ]
     },
@@ -838,6 +1006,38 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Plusieurs ribosomes lisent en même temps le même ARNm : le polysome appartient à la traduction."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de la traduction",
+          "stepTheme": "Retenir : relier les étapes de la traduction",
+          "stepBadge": "Retenir : relier les étapes de la traduction",
+          "paragraphText": "La traduction a un début, un allongement et une fin bien repérés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l06_synthese_proteines_p04_relier",
+            "type": "match",
+            "prompt": "La traduction dans le cytoplasme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Initiation",
+                "right": "Ribosome et ARNt fixés au codon initiateur"
+              },
+              {
+                "left": "Site A du ribosome",
+                "right": "Accueille le nouvel ARNt"
+              },
+              {
+                "left": "Liaison peptidique",
+                "right": "Unit deux acides aminés voisins"
+              },
+              {
+                "left": "Codon non-sens",
+                "right": "Arrête la traduction"
+              }
+            ],
+            "explanation": "À l'initiation, la petite sous-unité du ribosome et un premier ARNt se fixent sur l'ARNm au codon initiateur. À l'élongation, un nouvel ARNt arrive au site A, une liaison peptidique unit les acides aminés, puis le ribosome avance d'un codon. La traduction s'arrête au codon stop (non-sens)."
+          }
         }
       ],
       "exercises": [
@@ -918,6 +1118,30 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Plusieurs ribosomes lisent en même temps le même ARNm : le polysome appartient à la traduction."
+        },
+        {
+          "id": "premiere_c_svt_l06_synthese_proteines_p04_relier",
+          "type": "match",
+          "prompt": "La traduction dans le cytoplasme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Initiation",
+              "right": "Ribosome et ARNt fixés au codon initiateur"
+            },
+            {
+              "left": "Site A du ribosome",
+              "right": "Accueille le nouvel ARNt"
+            },
+            {
+              "left": "Liaison peptidique",
+              "right": "Unit deux acides aminés voisins"
+            },
+            {
+              "left": "Codon non-sens",
+              "right": "Arrête la traduction"
+            }
+          ],
+          "explanation": "À l'initiation, la petite sous-unité du ribosome et un premier ARNt se fixent sur l'ARNm au codon initiateur. À l'élongation, un nouvel ARNt arrive au site A, une liaison peptidique unit les acides aminés, puis le ribosome avance d'un codon. La traduction s'arrête au codon stop (non-sens)."
         }
       ]
     },
@@ -1065,6 +1289,38 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Une seule base changée dans l’ADN fait remplacer l’acide glutamique par la valine en sixième position."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier ocytocine et vasopressine",
+          "stepTheme": "Retenir : relier ocytocine et vasopressine",
+          "stepBadge": "Retenir : relier ocytocine et vasopressine",
+          "paragraphText": "Deux hormones presque identiques : seules deux positions changent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_svt_l06_synthese_proteines_p05_relier",
+            "type": "match",
+            "prompt": "L'ARNm de l'ocytocine commence par UGC, UAC, AUC ; la vasopressine en diffère à deux positions. Relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Codon UGC",
+                "right": "Cystéine (Cys)"
+              },
+              {
+                "left": "Codon UAC",
+                "right": "Tyrosine (Tyr)"
+              },
+              {
+                "left": "3e acide aminé de la vasopressine",
+                "right": "Phénylalanine"
+              },
+              {
+                "left": "8e acide aminé de la vasopressine",
+                "right": "Arginine, au lieu de la leucine"
+              }
+            ],
+            "explanation": "Avec le tableau du code génétique, UGC donne la cystéine, UAC la tyrosine et AUC l'isoleucine. La vasopressine ne diffère de l'ocytocine qu'en deux positions : la 3e (phénylalanine) et la 8e (arginine à la place de la leucine). De même, dans l'hémoglobine S, un seul acide aminé change : la valine remplace l'acide glutamique."
+          }
         }
       ],
       "exercises": [
@@ -1145,6 +1401,30 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une seule base changée dans l’ADN fait remplacer l’acide glutamique par la valine en sixième position."
+        },
+        {
+          "id": "premiere_c_svt_l06_synthese_proteines_p05_relier",
+          "type": "match",
+          "prompt": "L'ARNm de l'ocytocine commence par UGC, UAC, AUC ; la vasopressine en diffère à deux positions. Relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Codon UGC",
+              "right": "Cystéine (Cys)"
+            },
+            {
+              "left": "Codon UAC",
+              "right": "Tyrosine (Tyr)"
+            },
+            {
+              "left": "3e acide aminé de la vasopressine",
+              "right": "Phénylalanine"
+            },
+            {
+              "left": "8e acide aminé de la vasopressine",
+              "right": "Arginine, au lieu de la leucine"
+            }
+          ],
+          "explanation": "Avec le tableau du code génétique, UGC donne la cystéine, UAC la tyrosine et AUC l'isoleucine. La vasopressine ne diffère de l'ocytocine qu'en deux positions : la 3e (phénylalanine) et la 8e (arginine à la place de la leucine). De même, dans l'hémoglobine S, un seul acide aminé change : la valine remplace l'acide glutamique."
         }
       ]
     }

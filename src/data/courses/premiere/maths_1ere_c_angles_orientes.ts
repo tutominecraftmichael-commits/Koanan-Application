@@ -166,6 +166,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la remarque de la leçon : le point image ne dépend pas de la mesure choisie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier mesures et mesure principale",
+          "stepTheme": "Retenir : relier mesures et mesure principale",
+          "stepBadge": "Retenir : relier mesures et mesure principale",
+          "paragraphText": "Un angle orienté a une infinité de mesures, mais une seule mesure principale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p01_relier",
+            "type": "match",
+            "prompt": "Mesures d'un angle orienté et mesure principale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Mesures d'un angle de mesure principale $\\alpha$",
+                "right": "$\\alpha + 2k\\pi$, $k \\in \\mathbb{Z}$"
+              },
+              {
+                "left": "Mesure principale",
+                "right": "Unique mesure dans $]-\\pi ; \\pi]$"
+              },
+              {
+                "left": "$\\frac{\\pi}{3} + 2\\pi$",
+                "right": "$\\frac{7\\pi}{3}$"
+              },
+              {
+                "left": "$-\\frac{119\\pi}{4}$",
+                "right": "Mesure principale $\\frac{\\pi}{4}$"
+              }
+            ],
+            "explanation": "On obtient toutes les mesures en ajoutant $2k\\pi$ à la mesure principale, qui est l'unique mesure de $]-\\pi ; \\pi]$. Ainsi $\\frac{\\pi}{3} + 2\\pi = \\frac{7\\pi}{3}$. Pour $-\\frac{119\\pi}{4}$, on ajoute $15 \\times 2\\pi = \\frac{120\\pi}{4}$ : $-\\frac{119\\pi}{4} + \\frac{120\\pi}{4} = \\frac{\\pi}{4}$."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +278,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la remarque de la leçon : le point image ne dépend pas de la mesure choisie."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p01_relier",
+          "type": "match",
+          "prompt": "Mesures d'un angle orienté et mesure principale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Mesures d'un angle de mesure principale $\\alpha$",
+              "right": "$\\alpha + 2k\\pi$, $k \\in \\mathbb{Z}$"
+            },
+            {
+              "left": "Mesure principale",
+              "right": "Unique mesure dans $]-\\pi ; \\pi]$"
+            },
+            {
+              "left": "$\\frac{\\pi}{3} + 2\\pi$",
+              "right": "$\\frac{7\\pi}{3}$"
+            },
+            {
+              "left": "$-\\frac{119\\pi}{4}$",
+              "right": "Mesure principale $\\frac{\\pi}{4}$"
+            }
+          ],
+          "explanation": "On obtient toutes les mesures en ajoutant $2k\\pi$ à la mesure principale, qui est l'unique mesure de $]-\\pi ; \\pi]$. Ainsi $\\frac{\\pi}{3} + 2\\pi = \\frac{7\\pi}{3}$. Pour $-\\frac{119\\pi}{4}$, on ajoute $15 \\times 2\\pi = \\frac{120\\pi}{4}$ : $-\\frac{119\\pi}{4} + \\frac{120\\pi}{4} = \\frac{\\pi}{4}$."
         }
       ]
     },
@@ -401,6 +457,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On résout le double égal à l’angle plat : les mesures principales sont $\\frac{\\pi}{2}$ et $-\\frac{\\pi}{2}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier somme et double d'angles",
+          "stepTheme": "Retenir : relier somme et double d'angles",
+          "stepBadge": "Retenir : relier somme et double d'angles",
+          "paragraphText": "Somme, différence et double d'angles orientés se calculent sur les mesures.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p02_relier",
+            "type": "match",
+            "prompt": "Somme et double d'angles orientés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Somme d'angles de mesures $\\alpha$ et $\\beta$",
+                "right": "Mesure $\\alpha + \\beta$"
+              },
+              {
+                "left": "Double d'un angle de mesure $\\alpha$",
+                "right": "Mesure $2\\alpha$"
+              },
+              {
+                "left": "Double égal à l'angle nul",
+                "right": "Angle nul ou angle plat"
+              },
+              {
+                "left": "Double égal à l'angle plat",
+                "right": "Mesure principale $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$"
+              }
+            ],
+            "explanation": "La somme de deux angles de mesures $\\alpha$ et $\\beta$ a pour mesure $\\alpha + \\beta$ ; elle est commutative. Le double a pour mesure $2\\alpha$. Il est nul si l'angle est nul ($2 \\times 0 = 0$) ou plat ($2\\pi$), et plat si l'angle mesure $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$."
+          }
         }
       ],
       "exercises": [
@@ -481,6 +569,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On résout le double égal à l’angle plat : les mesures principales sont $\\frac{\\pi}{2}$ et $-\\frac{\\pi}{2}$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p02_relier",
+          "type": "match",
+          "prompt": "Somme et double d'angles orientés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Somme d'angles de mesures $\\alpha$ et $\\beta$",
+              "right": "Mesure $\\alpha + \\beta$"
+            },
+            {
+              "left": "Double d'un angle de mesure $\\alpha$",
+              "right": "Mesure $2\\alpha$"
+            },
+            {
+              "left": "Double égal à l'angle nul",
+              "right": "Angle nul ou angle plat"
+            },
+            {
+              "left": "Double égal à l'angle plat",
+              "right": "Mesure principale $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$"
+            }
+          ],
+          "explanation": "La somme de deux angles de mesures $\\alpha$ et $\\beta$ a pour mesure $\\alpha + \\beta$ ; elle est commutative. Le double a pour mesure $2\\alpha$. Il est nul si l'angle est nul ($2 \\times 0 = 0$) ou plat ($2\\pi$), et plat si l'angle mesure $\\frac{\\pi}{2}$ ou $-\\frac{\\pi}{2}$."
         }
       ]
     },
@@ -632,6 +744,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le facteur $4$ est positif : l’angle est inchangé, sans ajout de l’angle plat. L’égalité $(\\vec{u}, 4\\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$ est donc fausse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Chasles et ses conséquences",
+          "stepTheme": "Retenir : relier Chasles et ses conséquences",
+          "stepBadge": "Retenir : relier Chasles et ses conséquences",
+          "paragraphText": "La relation de Chasles et ses conséquences simplifient les angles orientés.\nAvant de continuer, vérifie que tu sais relier chaque angle à son égal, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_relier",
+            "type": "match",
+            "prompt": "Relation de Chasles et conséquences, pour des vecteurs non nuls $\\vec{u}$, $\\vec{v}$, $\\vec{w}$ et un réel $k$ : relie chaque angle à son égal.",
+            "pairs": [
+              {
+                "left": "$(\\vec{u}, \\vec{v}) + (\\vec{v}, \\vec{w})$",
+                "right": "$(\\vec{u}, \\vec{w})$"
+              },
+              {
+                "left": "$(\\vec{v}, \\vec{u})$",
+                "right": "$-(\\vec{u}, \\vec{v})$"
+              },
+              {
+                "left": "$(k\\vec{u}, \\vec{v})$ avec $k > 0$",
+                "right": "$(\\vec{u}, \\vec{v})$"
+              },
+              {
+                "left": "$(k\\vec{u}, \\vec{v})$ avec $k < 0$",
+                "right": "$(\\vec{u}, \\vec{v}) + \\pi$"
+              }
+            ],
+            "explanation": "Chasles fait disparaître le vecteur du milieu. Inverser l'ordre des vecteurs donne l'angle opposé. Multiplier un vecteur par un réel strictement positif ne change pas l'angle ; par un réel strictement négatif, on ajoute l'angle plat."
+          }
         }
       ],
       "exercises": [
@@ -712,6 +856,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le facteur $4$ est positif : l’angle est inchangé, sans ajout de l’angle plat. L’égalité $(\\vec{u}, 4\\vec{v}) = (\\vec{u}, \\vec{v}) + \\hat{\\pi}$ est donc fausse."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p03_relier",
+          "type": "match",
+          "prompt": "Relation de Chasles et conséquences, pour des vecteurs non nuls $\\vec{u}$, $\\vec{v}$, $\\vec{w}$ et un réel $k$ : relie chaque angle à son égal.",
+          "pairs": [
+            {
+              "left": "$(\\vec{u}, \\vec{v}) + (\\vec{v}, \\vec{w})$",
+              "right": "$(\\vec{u}, \\vec{w})$"
+            },
+            {
+              "left": "$(\\vec{v}, \\vec{u})$",
+              "right": "$-(\\vec{u}, \\vec{v})$"
+            },
+            {
+              "left": "$(k\\vec{u}, \\vec{v})$ avec $k > 0$",
+              "right": "$(\\vec{u}, \\vec{v})$"
+            },
+            {
+              "left": "$(k\\vec{u}, \\vec{v})$ avec $k < 0$",
+              "right": "$(\\vec{u}, \\vec{v}) + \\pi$"
+            }
+          ],
+          "explanation": "Chasles fait disparaître le vecteur du milieu. Inverser l'ordre des vecteurs donne l'angle opposé. Multiplier un vecteur par un réel strictement positif ne change pas l'angle ; par un réel strictement négatif, on ajoute l'angle plat."
         }
       ]
     },
@@ -867,6 +1035,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "C’est la propriété des points cocycliques énoncée dans la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier angles et cercle",
+          "stepTheme": "Retenir : relier angles et cercle",
+          "stepBadge": "Retenir : relier angles et cercle",
+          "paragraphText": "L'angle inscrit et l'angle au centre sont liés.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_relier",
+            "type": "match",
+            "prompt": "Angles orientés et cercle de centre $O$, avec $A$ et $B$ sur le cercle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Angle inscrit $(\\overrightarrow{MA}, \\overrightarrow{MB})$",
+                "right": "Moitié de l'angle au centre, plus $\\pi$"
+              },
+              {
+                "left": "Angle au centre $\\frac{2\\pi}{3}$",
+                "right": "Angle inscrit de mesure principale $-\\frac{2\\pi}{3}$"
+              },
+              {
+                "left": "$M$ appartient au cercle",
+                "right": "Double de l'angle inscrit égal à l'angle au centre"
+              },
+              {
+                "left": "Quatre points cocycliques",
+                "right": "Doubles d'angles inscrits égaux"
+              }
+            ],
+            "explanation": "$(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB}) + \\pi$. Avec un angle au centre de $\\frac{2\\pi}{3}$ : $\\frac{\\pi}{3} + \\pi = \\frac{4\\pi}{3}$, qui dépasse $\\pi$, donc la mesure principale est $\\frac{4\\pi}{3} - 2\\pi = -\\frac{2\\pi}{3}$. $M$ est sur le cercle si $2(\\overrightarrow{MA}, \\overrightarrow{MB}) = (\\overrightarrow{OA}, \\overrightarrow{OB})$."
+          }
         }
       ],
       "exercises": [
@@ -947,6 +1147,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "C’est la propriété des points cocycliques énoncée dans la leçon."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p04_relier",
+          "type": "match",
+          "prompt": "Angles orientés et cercle de centre $O$, avec $A$ et $B$ sur le cercle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Angle inscrit $(\\overrightarrow{MA}, \\overrightarrow{MB})$",
+              "right": "Moitié de l'angle au centre, plus $\\pi$"
+            },
+            {
+              "left": "Angle au centre $\\frac{2\\pi}{3}$",
+              "right": "Angle inscrit de mesure principale $-\\frac{2\\pi}{3}$"
+            },
+            {
+              "left": "$M$ appartient au cercle",
+              "right": "Double de l'angle inscrit égal à l'angle au centre"
+            },
+            {
+              "left": "Quatre points cocycliques",
+              "right": "Doubles d'angles inscrits égaux"
+            }
+          ],
+          "explanation": "$(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB}) + \\pi$. Avec un angle au centre de $\\frac{2\\pi}{3}$ : $\\frac{\\pi}{3} + \\pi = \\frac{4\\pi}{3}$, qui dépasse $\\pi$, donc la mesure principale est $\\frac{4\\pi}{3} - 2\\pi = -\\frac{2\\pi}{3}$. $M$ est sur le cercle si $2(\\overrightarrow{MA}, \\overrightarrow{MB}) = (\\overrightarrow{OA}, \\overrightarrow{OB})$."
         }
       ]
     },
@@ -1123,6 +1347,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la définition donnée dans la leçon pour la fonction tangente."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lignes trigonométriques",
+          "stepTheme": "Retenir : relier les lignes trigonométriques",
+          "stepBadge": "Retenir : relier les lignes trigonométriques",
+          "paragraphText": "Les valeurs remarquables se retiennent avec $\\frac{1}{2}$, $\\frac{\\sqrt{2}}{2}$ et $\\frac{\\sqrt{3}}{2}$.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p05_relier",
+            "type": "match",
+            "prompt": "Lignes trigonométriques : relie chaque expression à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\cos\\frac{\\pi}{6}$",
+                "right": "$\\frac{\\sqrt{3}}{2}$"
+              },
+              {
+                "left": "$\\sin\\frac{\\pi}{6}$",
+                "right": "$\\frac{1}{2}$"
+              },
+              {
+                "left": "$\\cos\\frac{\\pi}{4}$",
+                "right": "$\\frac{\\sqrt{2}}{2}$"
+              },
+              {
+                "left": "$\\tan\\alpha$",
+                "right": "$\\frac{\\sin\\alpha}{\\cos\\alpha}$"
+              }
+            ],
+            "explanation": "Le cosinus est l'abscisse et le sinus l'ordonnée du point image sur le cercle trigonométrique. En $\\frac{\\pi}{6}$ : $\\cos = \\frac{\\sqrt{3}}{2}$ et $\\sin = \\frac{1}{2}$ ; en $\\frac{\\pi}{4}$, les deux valent $\\frac{\\sqrt{2}}{2}$. La tangente est $\\frac{\\sin\\alpha}{\\cos\\alpha}$, non définie en $\\frac{\\pi}{2} + k\\pi$."
+          }
         }
       ],
       "exercises": [
@@ -1216,6 +1472,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la définition donnée dans la leçon pour la fonction tangente."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p05_relier",
+          "type": "match",
+          "prompt": "Lignes trigonométriques : relie chaque expression à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\cos\\frac{\\pi}{6}$",
+              "right": "$\\frac{\\sqrt{3}}{2}$"
+            },
+            {
+              "left": "$\\sin\\frac{\\pi}{6}$",
+              "right": "$\\frac{1}{2}$"
+            },
+            {
+              "left": "$\\cos\\frac{\\pi}{4}$",
+              "right": "$\\frac{\\sqrt{2}}{2}$"
+            },
+            {
+              "left": "$\\tan\\alpha$",
+              "right": "$\\frac{\\sin\\alpha}{\\cos\\alpha}$"
+            }
+          ],
+          "explanation": "Le cosinus est l'abscisse et le sinus l'ordonnée du point image sur le cercle trigonométrique. En $\\frac{\\pi}{6}$ : $\\cos = \\frac{\\sqrt{3}}{2}$ et $\\sin = \\frac{1}{2}$ ; en $\\frac{\\pi}{4}$, les deux valent $\\frac{\\sqrt{2}}{2}$. La tangente est $\\frac{\\sin\\alpha}{\\cos\\alpha}$, non définie en $\\frac{\\pi}{2} + k\\pi$."
         }
       ]
     },
@@ -1376,6 +1656,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le numérateur et le dénominateur changent tous les deux de signe : le quotient est inchangé."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les angles associés",
+          "stepTheme": "Retenir : relier les angles associés",
+          "stepBadge": "Retenir : relier les angles associés",
+          "paragraphText": "Les angles associés ont des lignes trigonométriques égales ou opposées.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa simplification, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_relier",
+            "type": "match",
+            "prompt": "Lignes trigonométriques d'angles associés, pour tout réel $\\alpha$ : relie chaque expression à sa simplification.",
+            "pairs": [
+              {
+                "left": "$\\cos(-\\alpha)$",
+                "right": "$\\cos\\alpha$"
+              },
+              {
+                "left": "$\\cos(\\pi - \\alpha)$",
+                "right": "$-\\cos\\alpha$"
+              },
+              {
+                "left": "$\\sin(\\pi - \\alpha)$",
+                "right": "$\\sin\\alpha$"
+              },
+              {
+                "left": "$\\sin(\\pi + \\alpha)$",
+                "right": "$-\\sin\\alpha$"
+              }
+            ],
+            "explanation": "L'angle opposé garde le cosinus et change le signe du sinus. Le supplémentaire $\\pi - \\alpha$ change le signe du cosinus et garde le sinus. $\\pi + \\alpha$ change le signe des deux. Pour $\\frac{\\pi}{2} + \\alpha$ : $\\cos = -\\sin\\alpha$ et $\\sin = \\cos\\alpha$."
+          }
         }
       ],
       "exercises": [
@@ -1456,6 +1768,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le numérateur et le dénominateur changent tous les deux de signe : le quotient est inchangé."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p06_relier",
+          "type": "match",
+          "prompt": "Lignes trigonométriques d'angles associés, pour tout réel $\\alpha$ : relie chaque expression à sa simplification.",
+          "pairs": [
+            {
+              "left": "$\\cos(-\\alpha)$",
+              "right": "$\\cos\\alpha$"
+            },
+            {
+              "left": "$\\cos(\\pi - \\alpha)$",
+              "right": "$-\\cos\\alpha$"
+            },
+            {
+              "left": "$\\sin(\\pi - \\alpha)$",
+              "right": "$\\sin\\alpha$"
+            },
+            {
+              "left": "$\\sin(\\pi + \\alpha)$",
+              "right": "$-\\sin\\alpha$"
+            }
+          ],
+          "explanation": "L'angle opposé garde le cosinus et change le signe du sinus. Le supplémentaire $\\pi - \\alpha$ change le signe du cosinus et garde le sinus. $\\pi + \\alpha$ change le signe des deux. Pour $\\frac{\\pi}{2} + \\alpha$ : $\\cos = -\\sin\\alpha$ et $\\sin = \\cos\\alpha$."
         }
       ]
     },
@@ -1615,6 +1951,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Par la formule de linéarisation du sinus : $2\\sin^2 a = 1 - \\cos 2a$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formules trigonométriques",
+          "stepTheme": "Retenir : relier les formules trigonométriques",
+          "stepBadge": "Retenir : relier les formules trigonométriques",
+          "paragraphText": "Addition, duplication et linéarisation relient les angles $a$, $b$ et $2a$.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa formule ou à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_relier",
+            "type": "match",
+            "prompt": "Formules d'addition, de duplication et de linéarisation : relie chaque expression à sa formule ou à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\cos(a + b)$",
+                "right": "$\\cos a \\cos b - \\sin a \\sin b$"
+              },
+              {
+                "left": "$\\sin 2a$",
+                "right": "$2 \\sin a \\cos a$"
+              },
+              {
+                "left": "$\\cos^2 a$",
+                "right": "$\\frac{1 + \\cos 2a}{2}$"
+              },
+              {
+                "left": "$\\cos\\frac{7\\pi}{12}$",
+                "right": "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$"
+              }
+            ],
+            "explanation": "Le cosinus d'une somme mélange avec un moins, le sinus avec un plus. $\\sin 2a = 2\\sin a \\cos a$ et $\\cos^2 a = \\frac{1 + \\cos 2a}{2}$. Avec $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$ : $\\cos\\frac{7\\pi}{12} = \\frac{\\sqrt{2}}{2} \\times \\frac{1}{2} - \\frac{\\sqrt{2}}{2} \\times \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$."
+          }
         }
       ],
       "exercises": [
@@ -1695,6 +2063,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Par la formule de linéarisation du sinus : $2\\sin^2 a = 1 - \\cos 2a$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p07_relier",
+          "type": "match",
+          "prompt": "Formules d'addition, de duplication et de linéarisation : relie chaque expression à sa formule ou à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\cos(a + b)$",
+              "right": "$\\cos a \\cos b - \\sin a \\sin b$"
+            },
+            {
+              "left": "$\\sin 2a$",
+              "right": "$2 \\sin a \\cos a$"
+            },
+            {
+              "left": "$\\cos^2 a$",
+              "right": "$\\frac{1 + \\cos 2a}{2}$"
+            },
+            {
+              "left": "$\\cos\\frac{7\\pi}{12}$",
+              "right": "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$"
+            }
+          ],
+          "explanation": "Le cosinus d'une somme mélange avec un moins, le sinus avec un plus. $\\sin 2a = 2\\sin a \\cos a$ et $\\cos^2 a = \\frac{1 + \\cos 2a}{2}$. Avec $\\frac{7\\pi}{12} = \\frac{\\pi}{4} + \\frac{\\pi}{3}$ : $\\cos\\frac{7\\pi}{12} = \\frac{\\sqrt{2}}{2} \\times \\frac{1}{2} - \\frac{\\sqrt{2}}{2} \\times \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$."
         }
       ]
     },
@@ -1895,6 +2287,38 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On garde le petit arc du cercle à gauche de l’abscisse $-\\frac{\\sqrt{3}}{2}$, bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ incluses."
           }
+        },
+        {
+          "stepNumber": 9,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les équations trigonométriques",
+          "stepTheme": "Retenir : relier les équations trigonométriques",
+          "stepBadge": "Retenir : relier les équations trigonométriques",
+          "paragraphText": "Chaque type d'équation trigonométrique a ses familles de solutions.\nAvant de continuer, vérifie que tu sais relier chaque équation à ses solutions, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_relier",
+            "type": "match",
+            "prompt": "Équations trigonométriques, avec $k \\in \\mathbb{Z}$ : relie chaque équation à ses solutions.",
+            "pairs": [
+              {
+                "left": "$\\cos x = \\frac{1}{2}$",
+                "right": "$x = \\pm\\frac{\\pi}{3} + 2k\\pi$"
+              },
+              {
+                "left": "$\\sin x = \\sin a$",
+                "right": "$x = a + 2k\\pi$ ou $x = \\pi - a + 2k\\pi$"
+              },
+              {
+                "left": "$\\tan x = \\tan a$",
+                "right": "$x = a + k\\pi$"
+              },
+              {
+                "left": "$\\cos x = -1$",
+                "right": "$x = (2k + 1)\\pi$"
+              }
+            ],
+            "explanation": "$\\cos x = \\cos a$ donne deux familles, $a$ et $-a$, à $2k\\pi$ près : pour $\\cos x = \\frac{1}{2} = \\cos\\frac{\\pi}{3}$, $x = \\pm\\frac{\\pi}{3} + 2k\\pi$. Le sinus donne $a$ et le supplémentaire $\\pi - a$. La tangente donne une seule famille en $k\\pi$. Le cosinus vaut $-1$ en $(2k + 1)\\pi$."
+          }
         }
       ],
       "exercises": [
@@ -2001,6 +2425,30 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On garde le petit arc du cercle à gauche de l’abscisse $-\\frac{\\sqrt{3}}{2}$, bornes $\\frac{5\\pi}{6}$ et $\\frac{7\\pi}{6}$ incluses."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l06_angles_orientes_p08_relier",
+          "type": "match",
+          "prompt": "Équations trigonométriques, avec $k \\in \\mathbb{Z}$ : relie chaque équation à ses solutions.",
+          "pairs": [
+            {
+              "left": "$\\cos x = \\frac{1}{2}$",
+              "right": "$x = \\pm\\frac{\\pi}{3} + 2k\\pi$"
+            },
+            {
+              "left": "$\\sin x = \\sin a$",
+              "right": "$x = a + 2k\\pi$ ou $x = \\pi - a + 2k\\pi$"
+            },
+            {
+              "left": "$\\tan x = \\tan a$",
+              "right": "$x = a + k\\pi$"
+            },
+            {
+              "left": "$\\cos x = -1$",
+              "right": "$x = (2k + 1)\\pi$"
+            }
+          ],
+          "explanation": "$\\cos x = \\cos a$ donne deux familles, $a$ et $-a$, à $2k\\pi$ près : pour $\\cos x = \\frac{1}{2} = \\cos\\frac{\\pi}{3}$, $x = \\pm\\frac{\\pi}{3} + 2k\\pi$. Le sinus donne $a$ et le supplémentaire $\\pi - a$. La tangente donne une seule famille en $k\\pi$. Le cosinus vaut $-1$ en $(2k + 1)\\pi$."
         }
       ]
     }

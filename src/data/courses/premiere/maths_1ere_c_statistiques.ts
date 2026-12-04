@@ -173,6 +173,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "La densité rapporte l’effectif à l’amplitude : elle seule rend les classes comparables."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier amplitude, centre et densité",
+          "stepTheme": "Retenir : relier amplitude, centre et densité",
+          "stepBadge": "Retenir : relier amplitude, centre et densité",
+          "paragraphText": "Dans un tableau en classes, chaque classe se résume par trois nombres : sa largeur, son milieu et sa concentration.\nAvant de continuer, vérifie que tu sais relier chaque notion à sa formule ou à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p01_relier",
+            "type": "match",
+            "prompt": "Série regroupée en classes $[x_i ; x_{i+1}[$ (exemple des coopératives de cacao) : relie chaque notion à sa formule ou à sa valeur.",
+            "pairs": [
+              {
+                "left": "Amplitude de $[x_i ; x_{i+1}[$",
+                "right": "$x_{i+1} - x_i$"
+              },
+              {
+                "left": "Centre de $[x_i ; x_{i+1}[$",
+                "right": "$\\frac{x_i + x_{i+1}}{2}$"
+              },
+              {
+                "left": "Densité d'une classe",
+                "right": "Effectif divisé par amplitude"
+              },
+              {
+                "left": "Classe d'effectif $13$ et d'amplitude $30$",
+                "right": "Densité environ $0{,}43$"
+              }
+            ],
+            "explanation": "L'amplitude est la différence des bornes, le centre leur moyenne, et la densité le quotient de l'effectif par l'amplitude : $\\frac{13}{30} \\approx 0{,}43$. Quand les amplitudes diffèrent, c'est la densité, et non l'effectif, qui mesure la concentration."
+          }
         }
       ],
       "exercises": [
@@ -253,6 +285,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "La densité rapporte l’effectif à l’amplitude : elle seule rend les classes comparables."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p01_relier",
+          "type": "match",
+          "prompt": "Série regroupée en classes $[x_i ; x_{i+1}[$ (exemple des coopératives de cacao) : relie chaque notion à sa formule ou à sa valeur.",
+          "pairs": [
+            {
+              "left": "Amplitude de $[x_i ; x_{i+1}[$",
+              "right": "$x_{i+1} - x_i$"
+            },
+            {
+              "left": "Centre de $[x_i ; x_{i+1}[$",
+              "right": "$\\frac{x_i + x_{i+1}}{2}$"
+            },
+            {
+              "left": "Densité d'une classe",
+              "right": "Effectif divisé par amplitude"
+            },
+            {
+              "left": "Classe d'effectif $13$ et d'amplitude $30$",
+              "right": "Densité environ $0{,}43$"
+            }
+          ],
+          "explanation": "L'amplitude est la différence des bornes, le centre leur moyenne, et la densité le quotient de l'effectif par l'amplitude : $\\frac{13}{30} \\approx 0{,}43$. Quand les amplitudes diffèrent, c'est la densité, et non l'effectif, qui mesure la concentration."
         }
       ]
     },
@@ -413,6 +469,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le centre est la valeur représentative de la classe dans toutes les formules de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier classe modale et moyenne",
+          "stepTheme": "Retenir : relier classe modale et moyenne",
+          "stepBadge": "Retenir : relier classe modale et moyenne",
+          "paragraphText": "La classe modale se lit sur les densités ; la moyenne se calcule avec les centres.\nAvant de continuer, vérifie que tu sais relier chaque notion à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p02_relier",
+            "type": "match",
+            "prompt": "Série en classes de $90$ coopératives de cacao, densités $0{,}43$ ; $1{,}33$ ; $1$ ; $1{,}5$ ; $0{,}85$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Classe modale",
+                "right": "Classe de densité maximale"
+              },
+              {
+                "left": "Classes toutes de même amplitude",
+                "right": "On compare directement les effectifs"
+              },
+              {
+                "left": "Moyenne d'une série en classes",
+                "right": "$\\frac{1}{N} \\sum n_i c_i$"
+              },
+              {
+                "left": "$\\sum n_i c_i = 5037{,}5$ pour $N = 90$",
+                "right": "Moyenne environ $55{,}97$ tonnes"
+              }
+            ],
+            "explanation": "La classe modale est celle de densité maximale (ici $1{,}5$, la classe de $70$ à $80$ tonnes) ; si les amplitudes sont égales, on compare simplement les effectifs. La moyenne utilise les centres : $\\frac{5037{,}5}{90} \\approx 55{,}97$."
+          }
         }
       ],
       "exercises": [
@@ -493,6 +581,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le centre est la valeur représentative de la classe dans toutes les formules de la leçon."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p02_relier",
+          "type": "match",
+          "prompt": "Série en classes de $90$ coopératives de cacao, densités $0{,}43$ ; $1{,}33$ ; $1$ ; $1{,}5$ ; $0{,}85$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Classe modale",
+              "right": "Classe de densité maximale"
+            },
+            {
+              "left": "Classes toutes de même amplitude",
+              "right": "On compare directement les effectifs"
+            },
+            {
+              "left": "Moyenne d'une série en classes",
+              "right": "$\\frac{1}{N} \\sum n_i c_i$"
+            },
+            {
+              "left": "$\\sum n_i c_i = 5037{,}5$ pour $N = 90$",
+              "right": "Moyenne environ $55{,}97$ tonnes"
+            }
+          ],
+          "explanation": "La classe modale est celle de densité maximale (ici $1{,}5$, la classe de $70$ à $80$ tonnes) ; si les amplitudes sont égales, on compare simplement les effectifs. La moyenne utilise les centres : $\\frac{5037{,}5}{90} \\approx 55{,}97$."
         }
       ]
     },
@@ -653,6 +765,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Le rang des trois quarts est $78$, situé dans la classe de $13$ à $14$ : l’interpolation donne $13{,}25$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier médiane, quartiles et rangs",
+          "stepTheme": "Retenir : relier médiane, quartiles et rangs",
+          "stepBadge": "Retenir : relier médiane, quartiles et rangs",
+          "paragraphText": "Médiane à la moitié des rangs, quartiles au quart et aux trois quarts, puis interpolation dans la bonne classe.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p03_relier",
+            "type": "match",
+            "prompt": "Heures d'absence de $104$ élèves, effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$ : relie chaque élément à sa valeur.",
+            "pairs": [
+              {
+                "left": "Rang du premier quartile",
+                "right": "$26$"
+              },
+              {
+                "left": "Rang du troisième quartile",
+                "right": "$78$"
+              },
+              {
+                "left": "Classe contenant le rang $52$",
+                "right": "La classe de $8$ à $13$ heures"
+              },
+              {
+                "left": "$Q_1$ et $Q_3$ par interpolation",
+                "right": "$6{,}5$ et $13{,}25$"
+              }
+            ],
+            "explanation": "Avec $N = 104$ : $\\frac{N}{4} = 26$, $\\frac{N}{2} = 52$ et $\\frac{3N}{4} = 78$. Le rang $52$ est entre les cumulés $40$ et $72$, donc la médiane est dans la classe de $8$ à $13$ (environ $9{,}87$). L'interpolation donne $Q_1 = 6{,}5$ et $Q_3 = 13{,}25$."
+          }
         }
       ],
       "exercises": [
@@ -733,6 +877,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Le rang des trois quarts est $78$, situé dans la classe de $13$ à $14$ : l’interpolation donne $13{,}25$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p03_relier",
+          "type": "match",
+          "prompt": "Heures d'absence de $104$ élèves, effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$ : relie chaque élément à sa valeur.",
+          "pairs": [
+            {
+              "left": "Rang du premier quartile",
+              "right": "$26$"
+            },
+            {
+              "left": "Rang du troisième quartile",
+              "right": "$78$"
+            },
+            {
+              "left": "Classe contenant le rang $52$",
+              "right": "La classe de $8$ à $13$ heures"
+            },
+            {
+              "left": "$Q_1$ et $Q_3$ par interpolation",
+              "right": "$6{,}5$ et $13{,}25$"
+            }
+          ],
+          "explanation": "Avec $N = 104$ : $\\frac{N}{4} = 26$, $\\frac{N}{2} = 52$ et $\\frac{3N}{4} = 78$. Le rang $52$ est entre les cumulés $40$ et $72$, donc la médiane est dans la classe de $8$ à $13$ (environ $9{,}87$). L'interpolation donne $Q_1 = 6{,}5$ et $Q_3 = 13{,}25$."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Entre deux bornes successives, la courbe joint les effectifs cumulés par un segment : c’est une fonction affine par morceaux."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les dimensions d'un histogramme",
+          "stepTheme": "Retenir : relier les dimensions d'un histogramme",
+          "stepBadge": "Retenir : relier les dimensions d'un histogramme",
+          "paragraphText": "Dans un histogramme, c'est l'aire qui représente l'effectif, pas la hauteur seule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p04_relier",
+            "type": "match",
+            "prompt": "Histogramme d'une série en classes : relie chaque élément du dessin à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Aire d'un rectangle",
+                "right": "Proportionnelle à l'effectif"
+              },
+              {
+                "left": "Largeur d'un rectangle",
+                "right": "Proportionnelle à l'amplitude"
+              },
+              {
+                "left": "Hauteur d'un rectangle",
+                "right": "Proportionnelle à la densité"
+              },
+              {
+                "left": "Classe $[6 ; 8[$ de fréquence $0{,}15$",
+                "right": "Hauteur $0{,}075$"
+              }
+            ],
+            "explanation": "Largeur selon l'amplitude, hauteur selon la densité, donc aire selon l'effectif ou la fréquence. Pour $[6 ; 8[$, l'amplitude vaut $2$ : la densité est $\\frac{0{,}15}{2} = 0{,}075$, c'est la hauteur du rectangle."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Entre deux bornes successives, la courbe joint les effectifs cumulés par un segment : c’est une fonction affine par morceaux."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p04_relier",
+          "type": "match",
+          "prompt": "Histogramme d'une série en classes : relie chaque élément du dessin à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Aire d'un rectangle",
+              "right": "Proportionnelle à l'effectif"
+            },
+            {
+              "left": "Largeur d'un rectangle",
+              "right": "Proportionnelle à l'amplitude"
+            },
+            {
+              "left": "Hauteur d'un rectangle",
+              "right": "Proportionnelle à la densité"
+            },
+            {
+              "left": "Classe $[6 ; 8[$ de fréquence $0{,}15$",
+              "right": "Hauteur $0{,}075$"
+            }
+          ],
+          "explanation": "Largeur selon l'amplitude, hauteur selon la densité, donc aire selon l'effectif ou la fréquence. Pour $[6 ; 8[$, l'amplitude vaut $2$ : la densité est $\\frac{0{,}15}{2} = 0{,}075$, c'est la hauteur du rectangle."
         }
       ]
     },
@@ -1132,6 +1356,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "On prend la racine carrée de la variance $988{,}77$ : on obtient environ $31{,}44$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier moyenne, variance et écart type",
+          "stepTheme": "Retenir : relier moyenne, variance et écart type",
+          "stepBadge": "Retenir : relier moyenne, variance et écart type",
+          "paragraphText": "Variance : moyenne des carrés moins carré de la moyenne. Écart type : sa racine.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa formule ou à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p05_relier",
+            "type": "match",
+            "prompt": "Temps de sport hebdomadaire de $125$ élèves, $\\sum n_i c_i = 4980$ et $\\sum n_i c_i^2 = 322\\ 000$ : relie chaque élément à sa formule ou à sa valeur.",
+            "pairs": [
+              {
+                "left": "Variance $V$",
+                "right": "$\\frac{1}{N} \\sum n_i c_i^2 - \\bar{x}^2$"
+              },
+              {
+                "left": "Écart type $\\sigma$",
+                "right": "$\\sqrt{V}$"
+              },
+              {
+                "left": "Moyenne du temps de sport",
+                "right": "$39{,}84$ minutes"
+              },
+              {
+                "left": "Écart type du temps de sport",
+                "right": "Environ $31{,}44$ minutes"
+              }
+            ],
+            "explanation": "$\\bar{x} = \\frac{4980}{125} = 39{,}84$. $V = \\frac{322\\ 000}{125} - 39{,}84^2 \\approx 988{,}77$, d'où $\\sigma = \\sqrt{V} \\approx 31{,}44$ minutes : une dispersion élevée autour de la moyenne."
+          }
         }
       ],
       "exercises": [
@@ -1212,6 +1468,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "On prend la racine carrée de la variance $988{,}77$ : on obtient environ $31{,}44$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p05_relier",
+          "type": "match",
+          "prompt": "Temps de sport hebdomadaire de $125$ élèves, $\\sum n_i c_i = 4980$ et $\\sum n_i c_i^2 = 322\\ 000$ : relie chaque élément à sa formule ou à sa valeur.",
+          "pairs": [
+            {
+              "left": "Variance $V$",
+              "right": "$\\frac{1}{N} \\sum n_i c_i^2 - \\bar{x}^2$"
+            },
+            {
+              "left": "Écart type $\\sigma$",
+              "right": "$\\sqrt{V}$"
+            },
+            {
+              "left": "Moyenne du temps de sport",
+              "right": "$39{,}84$ minutes"
+            },
+            {
+              "left": "Écart type du temps de sport",
+              "right": "Environ $31{,}44$ minutes"
+            }
+          ],
+          "explanation": "$\\bar{x} = \\frac{4980}{125} = 39{,}84$. $V = \\frac{322\\ 000}{125} - 39{,}84^2 \\approx 988{,}77$, d'où $\\sigma = \\sqrt{V} \\approx 31{,}44$ minutes : une dispersion élevée autour de la moyenne."
         }
       ]
     },
@@ -1376,6 +1656,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On calcule la différence entre $51{,}83$ et $17{,}86$ : on obtient environ $33{,}97$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier écart absolu moyen et écart interquartile",
+          "stepTheme": "Retenir : relier écart absolu moyen et écart interquartile",
+          "stepBadge": "Retenir : relier écart absolu moyen et écart interquartile",
+          "paragraphText": "Deux mesures de dispersion : la distance moyenne à la moyenne, et la largeur de la moitié centrale.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p06_relier",
+            "type": "match",
+            "prompt": "Temps de sport de $125$ élèves, $Q_1 \\approx 17{,}86$ et $Q_3 \\approx 51{,}83$ minutes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Écart absolu moyen $e_m$",
+                "right": "$\\frac{1}{N} \\sum n_i |c_i - \\bar{x}|$"
+              },
+              {
+                "left": "Écart interquartile",
+                "right": "$Q_3 - Q_1$"
+              },
+              {
+                "left": "Valeurs entre $Q_1$ et $Q_3$",
+                "right": "La moitié de la série"
+              },
+              {
+                "left": "Écart interquartile du temps de sport",
+                "right": "Environ $33{,}97$ minutes"
+              }
+            ],
+            "explanation": "L'écart absolu moyen est la moyenne pondérée des $|c_i - \\bar{x}|$ (ici environ $23{,}17$ minutes). L'écart interquartile vaut $Q_3 - Q_1 = 51{,}83 - 17{,}86 = 33{,}97$ : la moitié des élèves sont entre ces deux quartiles."
+          }
         }
       ],
       "exercises": [
@@ -1456,6 +1768,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On calcule la différence entre $51{,}83$ et $17{,}86$ : on obtient environ $33{,}97$."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p06_relier",
+          "type": "match",
+          "prompt": "Temps de sport de $125$ élèves, $Q_1 \\approx 17{,}86$ et $Q_3 \\approx 51{,}83$ minutes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Écart absolu moyen $e_m$",
+              "right": "$\\frac{1}{N} \\sum n_i |c_i - \\bar{x}|$"
+            },
+            {
+              "left": "Écart interquartile",
+              "right": "$Q_3 - Q_1$"
+            },
+            {
+              "left": "Valeurs entre $Q_1$ et $Q_3$",
+              "right": "La moitié de la série"
+            },
+            {
+              "left": "Écart interquartile du temps de sport",
+              "right": "Environ $33{,}97$ minutes"
+            }
+          ],
+          "explanation": "L'écart absolu moyen est la moyenne pondérée des $|c_i - \\bar{x}|$ (ici environ $23{,}17$ minutes). L'écart interquartile vaut $Q_3 - Q_1 = 51{,}83 - 17{,}86 = 33{,}97$ : la moitié des élèves sont entre ces deux quartiles."
         }
       ]
     },
@@ -1612,6 +1948,38 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La machine B remplit les trois conditions : moyenne dans l’intervalle, écart type sous le seuil et environ $89{,}4$ pour cent des sacs dans l’intervalle."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les conditions du choix d'une machine",
+          "stepTheme": "Retenir : relier les conditions du choix d'une machine",
+          "stepBadge": "Retenir : relier les conditions du choix d'une machine",
+          "paragraphText": "Une machine n'est retenue que si les trois conditions sont remplies en même temps.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_numerique_l17_statistiques_p07_relier",
+            "type": "match",
+            "prompt": "Deux machines remplissent des sacs de $50$ kg, testées sur $80$ sacs ; il faut $85$ % des sacs dans l'intervalle imposé : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Condition sur la moyenne",
+                "right": "Entre $49{,}7$ et $50{,}3$ kg"
+              },
+              {
+                "left": "Condition sur l'écart type",
+                "right": "Inférieur à $0{,}5$ kg"
+              },
+              {
+                "left": "Machine A : $84{,}35$ % dans l'intervalle",
+                "right": "Non retenue"
+              },
+              {
+                "left": "Machine B : $89{,}4$ % dans l'intervalle",
+                "right": "Retenue"
+              }
+            ],
+            "explanation": "Les deux machines ont une moyenne correcte ($49{,}80$ et $49{,}89$) et un écart type inférieur à $0{,}5$ ($0{,}39$ et $0{,}37$). Mais la machine A n'a que $84{,}35$ % des sacs dans l'intervalle, sous le seuil de $85$ % : seule la machine B remplit les trois conditions."
+          }
         }
       ],
       "exercises": [
@@ -1692,6 +2060,30 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La machine B remplit les trois conditions : moyenne dans l’intervalle, écart type sous le seuil et environ $89{,}4$ pour cent des sacs dans l’intervalle."
+        },
+        {
+          "id": "premiere_c_maths_numerique_l17_statistiques_p07_relier",
+          "type": "match",
+          "prompt": "Deux machines remplissent des sacs de $50$ kg, testées sur $80$ sacs ; il faut $85$ % des sacs dans l'intervalle imposé : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Condition sur la moyenne",
+              "right": "Entre $49{,}7$ et $50{,}3$ kg"
+            },
+            {
+              "left": "Condition sur l'écart type",
+              "right": "Inférieur à $0{,}5$ kg"
+            },
+            {
+              "left": "Machine A : $84{,}35$ % dans l'intervalle",
+              "right": "Non retenue"
+            },
+            {
+              "left": "Machine B : $89{,}4$ % dans l'intervalle",
+              "right": "Retenue"
+            }
+          ],
+          "explanation": "Les deux machines ont une moyenne correcte ($49{,}80$ et $49{,}89$) et un écart type inférieur à $0{,}5$ ($0{,}39$ et $0{,}37$). Mais la machine A n'a que $84{,}35$ % des sacs dans l'intervalle, sous le seuil de $85$ % : seule la machine B remplit les trois conditions."
         }
       ]
     }

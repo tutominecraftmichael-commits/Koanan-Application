@@ -167,6 +167,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les coefficients sont égaux : le barycentre est le milieu de $[AB]$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le barycentre de deux points",
+          "stepTheme": "Retenir : relier le barycentre de deux points",
+          "stepBadge": "Retenir : relier le barycentre de deux points",
+          "paragraphText": "Le barycentre de deux points pondérés n'existe pas toujours.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p01_relier",
+            "type": "match",
+            "prompt": "Barycentre $G$ de deux points pondérés $(A, a)$ et $(B, b)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Point pondéré $(A, a)$",
+                "right": "Un point $A$ et un réel $a$ non nul"
+              },
+              {
+                "left": "Existence du barycentre",
+                "right": "Si et seulement si $a + b \\neq 0$"
+              },
+              {
+                "left": "$\\overrightarrow{AG}$",
+                "right": "$\\frac{b}{a + b}\\overrightarrow{AB}$"
+              },
+              {
+                "left": "Coefficients de même signe",
+                "right": "$G$ sur le segment $[AB]$"
+              }
+            ],
+            "explanation": "Si $a + b \\neq 0$, il existe un unique point $G$ tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$ ; si $a + b = 0$, il n'y en a pas. On place $G$ avec $\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB}$ : il est sur $(AB)$, dans le segment $[AB]$ si les coefficients ont le même signe, à l'extérieur sinon."
+          }
         }
       ],
       "exercises": [
@@ -247,6 +279,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les coefficients sont égaux : le barycentre est le milieu de $[AB]$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p01_relier",
+          "type": "match",
+          "prompt": "Barycentre $G$ de deux points pondérés $(A, a)$ et $(B, b)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Point pondéré $(A, a)$",
+              "right": "Un point $A$ et un réel $a$ non nul"
+            },
+            {
+              "left": "Existence du barycentre",
+              "right": "Si et seulement si $a + b \\neq 0$"
+            },
+            {
+              "left": "$\\overrightarrow{AG}$",
+              "right": "$\\frac{b}{a + b}\\overrightarrow{AB}$"
+            },
+            {
+              "left": "Coefficients de même signe",
+              "right": "$G$ sur le segment $[AB]$"
+            }
+          ],
+          "explanation": "Si $a + b \\neq 0$, il existe un unique point $G$ tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$ ; si $a + b = 0$, il n'y en a pas. On place $G$ avec $\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB}$ : il est sur $(AB)$, dans le segment $[AB]$ si les coefficients ont le même signe, à l'extérieur sinon."
         }
       ]
     },
@@ -399,6 +455,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les coefficients sont égaux à $3$ : $G$ est l'isobarycentre, donc le milieu de $[AB]$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les propriétés du barycentre",
+          "stepTheme": "Retenir : relier les propriétés du barycentre",
+          "stepBadge": "Retenir : relier les propriétés du barycentre",
+          "paragraphText": "Le barycentre ne change pas si on multiplie tous les coefficients par un même réel non nul.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p02_relier",
+            "type": "match",
+            "prompt": "Propriétés du barycentre de deux points : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Homogénéité",
+                "right": "Coefficients multipliés par un même $k \\neq 0$"
+              },
+              {
+                "left": "Isobarycentre de $A$ et $B$",
+                "right": "Milieu de $[AB]$"
+              },
+              {
+                "left": "$\\mathrm{bar}\\{(A, 2) ; (B, 6)\\}$",
+                "right": "$\\mathrm{bar}\\{(A, 1) ; (B, 3)\\}$"
+              },
+              {
+                "left": "Projeté du barycentre",
+                "right": "Barycentre des projetés, mêmes coefficients"
+              }
+            ],
+            "explanation": "Multiplier les deux coefficients par un même réel $k$ non nul ne change pas le barycentre : diviser $2$ et $6$ par $2$ donne $1$ et $3$. Avec des coefficients égaux, on obtient l'isobarycentre, c'est-à-dire le milieu. Le barycentre se conserve par projection."
+          }
         }
       ],
       "exercises": [
@@ -479,6 +567,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les coefficients sont égaux à $3$ : $G$ est l'isobarycentre, donc le milieu de $[AB]$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p02_relier",
+          "type": "match",
+          "prompt": "Propriétés du barycentre de deux points : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Homogénéité",
+              "right": "Coefficients multipliés par un même $k \\neq 0$"
+            },
+            {
+              "left": "Isobarycentre de $A$ et $B$",
+              "right": "Milieu de $[AB]$"
+            },
+            {
+              "left": "$\\mathrm{bar}\\{(A, 2) ; (B, 6)\\}$",
+              "right": "$\\mathrm{bar}\\{(A, 1) ; (B, 3)\\}$"
+            },
+            {
+              "left": "Projeté du barycentre",
+              "right": "Barycentre des projetés, mêmes coefficients"
+            }
+          ],
+          "explanation": "Multiplier les deux coefficients par un même réel $k$ non nul ne change pas le barycentre : diviser $2$ et $6$ par $2$ donne $1$ et $3$. Avec des coefficients égaux, on obtient l'isobarycentre, c'est-à-dire le milieu. Le barycentre se conserve par projection."
         }
       ]
     },
@@ -635,6 +747,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La formule divise par la somme des coefficients $a + b$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier réduction et coordonnées",
+          "stepTheme": "Retenir : relier réduction et coordonnées",
+          "stepBadge": "Retenir : relier réduction et coordonnées",
+          "paragraphText": "Une somme pondérée de vecteurs se réduit grâce au barycentre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p03_relier",
+            "type": "match",
+            "prompt": "Réduction et coordonnées du barycentre $G$ de $(A, a)$ et $(B, b)$, avec ici $A(1 ; 2)$, $B(4 ; -1)$ et $K = \\mathrm{bar}\\{(C, 3) ; (D, 1)\\}$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$a\\overrightarrow{MA} + b\\overrightarrow{MB}$",
+                "right": "$(a + b)\\overrightarrow{MG}$"
+              },
+              {
+                "left": "$x_G$",
+                "right": "$\\frac{a x_A + b x_B}{a + b}$"
+              },
+              {
+                "left": "$3\\overrightarrow{MC} + \\overrightarrow{MD}$",
+                "right": "$4\\overrightarrow{MK}$"
+              },
+              {
+                "left": "$\\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$",
+                "right": "$G(3 ; 0)$"
+              }
+            ],
+            "explanation": "Pour tout point $M$, $a\\overrightarrow{MA} + b\\overrightarrow{MB} = (a + b)\\overrightarrow{MG}$ : avec $3$ et $1$, on obtient $4\\overrightarrow{MK}$. Les coordonnées de $G$ sont des moyennes pondérées : $x_G = \\frac{1 \\times 1 + 2 \\times 4}{3} = 3$ et $y_G = \\frac{1 \\times 2 + 2 \\times (-1)}{3} = 0$."
+          }
         }
       ],
       "exercises": [
@@ -715,6 +859,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La formule divise par la somme des coefficients $a + b$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p03_relier",
+          "type": "match",
+          "prompt": "Réduction et coordonnées du barycentre $G$ de $(A, a)$ et $(B, b)$, avec ici $A(1 ; 2)$, $B(4 ; -1)$ et $K = \\mathrm{bar}\\{(C, 3) ; (D, 1)\\}$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$a\\overrightarrow{MA} + b\\overrightarrow{MB}$",
+              "right": "$(a + b)\\overrightarrow{MG}$"
+            },
+            {
+              "left": "$x_G$",
+              "right": "$\\frac{a x_A + b x_B}{a + b}$"
+            },
+            {
+              "left": "$3\\overrightarrow{MC} + \\overrightarrow{MD}$",
+              "right": "$4\\overrightarrow{MK}$"
+            },
+            {
+              "left": "$\\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$",
+              "right": "$G(3 ; 0)$"
+            }
+          ],
+          "explanation": "Pour tout point $M$, $a\\overrightarrow{MA} + b\\overrightarrow{MB} = (a + b)\\overrightarrow{MG}$ : avec $3$ et $1$, on obtient $4\\overrightarrow{MK}$. Les coordonnées de $G$ sont des moyennes pondérées : $x_G = \\frac{1 \\times 1 + 2 \\times 4}{3} = 3$ et $y_G = \\frac{1 \\times 2 + 2 \\times (-1)}{3} = 0$."
         }
       ]
     },
@@ -867,6 +1035,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Deux vecteurs de même support, de même longueur et de sens contraires sont opposés : $\\overrightarrow{AG} = -\\overrightarrow{GA}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le barycentre de trois points",
+          "stepTheme": "Retenir : relier le barycentre de trois points",
+          "stepBadge": "Retenir : relier le barycentre de trois points",
+          "paragraphText": "Les propriétés du barycentre de deux points se prolongent à trois points.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p04_relier",
+            "type": "match",
+            "prompt": "Barycentre de trois points pondérés $(A, a)$, $(B, b)$ et $(C, c)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Existence du barycentre",
+                "right": "Si $a + b + c \\neq 0$"
+              },
+              {
+                "left": "Isobarycentre de trois points",
+                "right": "Trois coefficients égaux non nuls"
+              },
+              {
+                "left": "$\\mathrm{bar}\\{(A, 1) ; (B, -7) ; (C, -4)\\}$",
+                "right": "$\\mathrm{bar}\\{(A, -1) ; (B, 7) ; (C, 4)\\}$"
+              },
+              {
+                "left": "$\\overrightarrow{GA}$ et $\\overrightarrow{AG}$",
+                "right": "Vecteurs opposés"
+              }
+            ],
+            "explanation": "Si $a + b + c \\neq 0$, il existe un unique $G$ tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} + c\\overrightarrow{GC} = \\vec{0}$. Multiplier les trois coefficients par $-1$ ne change pas le barycentre. Pour lire les coefficients, on réécrit tous les vecteurs avec l'origine $G$, en changeant le signe de $\\overrightarrow{AG}$ qui vaut $-\\overrightarrow{GA}$."
+          }
         }
       ],
       "exercises": [
@@ -947,6 +1147,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Deux vecteurs de même support, de même longueur et de sens contraires sont opposés : $\\overrightarrow{AG} = -\\overrightarrow{GA}$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p04_relier",
+          "type": "match",
+          "prompt": "Barycentre de trois points pondérés $(A, a)$, $(B, b)$ et $(C, c)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Existence du barycentre",
+              "right": "Si $a + b + c \\neq 0$"
+            },
+            {
+              "left": "Isobarycentre de trois points",
+              "right": "Trois coefficients égaux non nuls"
+            },
+            {
+              "left": "$\\mathrm{bar}\\{(A, 1) ; (B, -7) ; (C, -4)\\}$",
+              "right": "$\\mathrm{bar}\\{(A, -1) ; (B, 7) ; (C, 4)\\}$"
+            },
+            {
+              "left": "$\\overrightarrow{GA}$ et $\\overrightarrow{AG}$",
+              "right": "Vecteurs opposés"
+            }
+          ],
+          "explanation": "Si $a + b + c \\neq 0$, il existe un unique $G$ tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} + c\\overrightarrow{GC} = \\vec{0}$. Multiplier les trois coefficients par $-1$ ne change pas le barycentre. Pour lire les coefficients, on réécrit tous les vecteurs avec l'origine $G$, en changeant le signe de $\\overrightarrow{AG}$ qui vaut $-\\overrightarrow{GA}$."
         }
       ]
     },
@@ -1103,6 +1327,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le barycentre partiel n'existe que si $a + b \\neq 0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le barycentre partiel",
+          "stepTheme": "Retenir : relier le barycentre partiel",
+          "stepBadge": "Retenir : relier le barycentre partiel",
+          "paragraphText": "Le barycentre partiel ramène trois points à deux.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p05_relier",
+            "type": "match",
+            "prompt": "Réduction et barycentre partiel pour $G$, barycentre de $(A, a)$, $(B, b)$ et $(C, c)$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Somme $a\\overrightarrow{MA} + \\ldots + c\\overrightarrow{MC}$",
+                "right": "$(a + b + c)\\overrightarrow{MG}$"
+              },
+              {
+                "left": "$H$ barycentre partiel de $(A, a)$ et $(B, b)$",
+                "right": "$G = \\mathrm{bar}\\{(H, a + b) ; (C, c)\\}$"
+              },
+              {
+                "left": "Masses $2$ en $A$ et $5$ en $B$",
+                "right": "$H$ affecté du coefficient $7$"
+              },
+              {
+                "left": "Utiliser un barycentre partiel",
+                "right": "Possible seulement si $a + b \\neq 0$"
+              }
+            ],
+            "explanation": "Pour tout $M$, la somme pondérée vaut $(a + b + c)\\overrightarrow{MG}$. Si $H$ est le barycentre de $(A, a)$ et $(B, b)$, on remplace ces deux points par $(H, a + b)$ : pour la plaque, $H$ reçoit $2 + 5 = 7$, puis $G = \\mathrm{bar}\\{(H, 7) ; (C, 3)\\}$. Il faut $a + b \\neq 0$."
+          }
         }
       ],
       "exercises": [
@@ -1183,6 +1439,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le barycentre partiel n'existe que si $a + b \\neq 0$."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p05_relier",
+          "type": "match",
+          "prompt": "Réduction et barycentre partiel pour $G$, barycentre de $(A, a)$, $(B, b)$ et $(C, c)$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Somme $a\\overrightarrow{MA} + \\ldots + c\\overrightarrow{MC}$",
+              "right": "$(a + b + c)\\overrightarrow{MG}$"
+            },
+            {
+              "left": "$H$ barycentre partiel de $(A, a)$ et $(B, b)$",
+              "right": "$G = \\mathrm{bar}\\{(H, a + b) ; (C, c)\\}$"
+            },
+            {
+              "left": "Masses $2$ en $A$ et $5$ en $B$",
+              "right": "$H$ affecté du coefficient $7$"
+            },
+            {
+              "left": "Utiliser un barycentre partiel",
+              "right": "Possible seulement si $a + b \\neq 0$"
+            }
+          ],
+          "explanation": "Pour tout $M$, la somme pondérée vaut $(a + b + c)\\overrightarrow{MG}$. Si $H$ est le barycentre de $(A, a)$ et $(B, b)$, on remplace ces deux points par $(H, a + b)$ : pour la plaque, $H$ reçoit $2 + 5 = 7$, puis $G = \\mathrm{bar}\\{(H, 7) ; (C, 3)\\}$. Il faut $a + b \\neq 0$."
         }
       ]
     },
@@ -1335,6 +1615,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La somme $1 + 2 - 1 - 2$ vaut $0$ : pas de barycentre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le barycentre de quatre points",
+          "stepTheme": "Retenir : relier le barycentre de quatre points",
+          "stepBadge": "Retenir : relier le barycentre de quatre points",
+          "paragraphText": "Pour quatre points, seule compte la somme des coefficients.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p06_relier",
+            "type": "match",
+            "prompt": "Barycentre de quatre points pondérés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Existence du barycentre",
+                "right": "Si $a + b + c + d \\neq 0$"
+              },
+              {
+                "left": "Coefficients $1$, $-1$, $4$, $-2$",
+                "right": "Somme $2$ : le barycentre existe"
+              },
+              {
+                "left": "Coefficients $1$, $2$, $-1$, $-2$",
+                "right": "Somme nulle : pas de barycentre"
+              },
+              {
+                "left": "Isobarycentre d'un parallélogramme",
+                "right": "Centre du parallélogramme"
+              }
+            ],
+            "explanation": "Quatre points pondérés ont un barycentre si la somme des quatre coefficients est non nulle : $1 - 1 + 4 - 2 = 2$, il existe ; $1 + 2 - 1 - 2 = 0$, il n'existe pas, même si aucun coefficient n'est nul. L'isobarycentre des sommets d'un parallélogramme est son centre."
+          }
         }
       ],
       "exercises": [
@@ -1415,6 +1727,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La somme $1 + 2 - 1 - 2$ vaut $0$ : pas de barycentre."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p06_relier",
+          "type": "match",
+          "prompt": "Barycentre de quatre points pondérés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Existence du barycentre",
+              "right": "Si $a + b + c + d \\neq 0$"
+            },
+            {
+              "left": "Coefficients $1$, $-1$, $4$, $-2$",
+              "right": "Somme $2$ : le barycentre existe"
+            },
+            {
+              "left": "Coefficients $1$, $2$, $-1$, $-2$",
+              "right": "Somme nulle : pas de barycentre"
+            },
+            {
+              "left": "Isobarycentre d'un parallélogramme",
+              "right": "Centre du parallélogramme"
+            }
+          ],
+          "explanation": "Quatre points pondérés ont un barycentre si la somme des quatre coefficients est non nulle : $1 - 1 + 4 - 2 = 2$, il existe ; $1 + 2 - 1 - 2 = 0$, il n'existe pas, même si aucun coefficient n'est nul. L'isobarycentre des sommets d'un parallélogramme est son centre."
         }
       ]
     },
@@ -1567,6 +1903,38 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Le dénominateur $MB$ s'annule en $B$ : ce point est exclu du domaine."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lignes de niveau",
+          "stepTheme": "Retenir : relier les lignes de niveau",
+          "stepBadge": "Retenir : relier les lignes de niveau",
+          "paragraphText": "Une ligne de niveau regroupe les points qui donnent la même valeur.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_maths_geometrie_l02_barycentre_p07_relier",
+            "type": "match",
+            "prompt": "Lignes de niveau d'applications du plan dans $\\mathbb{R}$, avec $A$ et $B$ distincts : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ligne de niveau $k$ de $f$",
+                "right": "Points $M$ tels que $f(M) = k$"
+              },
+              {
+                "left": "$M \\mapsto OM$, niveau $3$",
+                "right": "Cercle de centre $O$ et de rayon $3$"
+              },
+              {
+                "left": "$MA^2 + MB^2 = 122$ avec $AB = 12$",
+                "right": "Cercle de centre le milieu de $[AB]$, rayon $5$"
+              },
+              {
+                "left": "$\\frac{MA}{MB} = 1$",
+                "right": "Médiatrice de $[AB]$"
+              }
+            ],
+            "explanation": "La ligne de niveau $k$ est l'ensemble des $M$ tels que $f(M) = k$. Avec $G$ milieu de $[AB]$, $MA^2 + MB^2 = 2MG^2 + \\frac{AB^2}{2} = 2MG^2 + 72$ ; l'équation $2MG^2 + 72 = 122$ donne $MG = 5$. $MA = MB$ décrit la médiatrice de $[AB]$."
+          }
         }
       ],
       "exercises": [
@@ -1647,6 +2015,30 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Le dénominateur $MB$ s'annule en $B$ : ce point est exclu du domaine."
+        },
+        {
+          "id": "premiere_c_maths_geometrie_l02_barycentre_p07_relier",
+          "type": "match",
+          "prompt": "Lignes de niveau d'applications du plan dans $\\mathbb{R}$, avec $A$ et $B$ distincts : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ligne de niveau $k$ de $f$",
+              "right": "Points $M$ tels que $f(M) = k$"
+            },
+            {
+              "left": "$M \\mapsto OM$, niveau $3$",
+              "right": "Cercle de centre $O$ et de rayon $3$"
+            },
+            {
+              "left": "$MA^2 + MB^2 = 122$ avec $AB = 12$",
+              "right": "Cercle de centre le milieu de $[AB]$, rayon $5$"
+            },
+            {
+              "left": "$\\frac{MA}{MB} = 1$",
+              "right": "Médiatrice de $[AB]$"
+            }
+          ],
+          "explanation": "La ligne de niveau $k$ est l'ensemble des $M$ tels que $f(M) = k$. Avec $G$ milieu de $[AB]$, $MA^2 + MB^2 = 2MG^2 + \\frac{AB^2}{2} = 2MG^2 + 72$ ; l'équation $2MG^2 + 72 = 122$ donne $MG = 5$. $MA = MB$ décrit la médiatrice de $[AB]$."
         }
       ]
     }

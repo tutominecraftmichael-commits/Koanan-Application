@@ -1647,10 +1647,47 @@ select,
   will-change: transform, opacity;
 }
 
+/* ============================================================================
+   MICRO-INTERACTIONS TACTILES SOBRES (COURS & SÉRIES DE RÉPONSES)
+   ============================================================================ */
+@keyframes konan-tile-pop {
+  0% { transform: scale(1); }
+  42% { transform: scale(1.018); }
+  100% { transform: scale(1); }
+}
+
+@keyframes konan-tile-nudge {
+  0%, 100% { transform: translateX(0); }
+  22% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  78% { transform: translateX(-2px); }
+}
+
+@keyframes konan-combo-pop {
+  0% { transform: scale(0.84); opacity: 0.4; }
+  65% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.konan-tile-pop {
+  animation: konan-tile-pop 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.konan-tile-nudge {
+  animation: konan-tile-nudge 260ms ease-in-out both;
+}
+
+.konan-combo-pop {
+  animation: konan-combo-pop 260ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .konan-av-eye,
   .konan-gold-shimmer-beam,
-  .konan-gold-sparkle {
+  .konan-gold-sparkle,
+  .konan-tile-pop,
+  .konan-tile-nudge,
+  .konan-combo-pop {
     animation: none !important;
   }
 }

@@ -170,6 +170,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les 220 V du secteur sont une valeur efficace ; la valeur maximale correspondante est 220 × √2 ≈ 311 V."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les valeurs du courant alternatif",
+          "stepTheme": "Retenir : relier les valeurs du courant alternatif",
+          "stepBadge": "Retenir : relier les valeurs du courant alternatif",
+          "paragraphText": "Valeurs maximales et valeurs efficaces ne se mesurent pas avec le même appareil.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l13_rlc_p01_relier",
+            "type": "match",
+            "prompt": "Courant alternatif sinusoïdal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Valeur efficace I",
+                "right": "Im/√2"
+              },
+              {
+                "left": "Multimètre",
+                "right": "Mesure les valeurs efficaces"
+              },
+              {
+                "left": "Oscilloscope",
+                "right": "Donne les valeurs maximales"
+              },
+              {
+                "left": "« 220 V » du secteur",
+                "right": "Une valeur efficace"
+              }
+            ],
+            "explanation": "Pour un signal sinusoïdal, la valeur efficace vaut la valeur maximale divisée par √2. Le multimètre (ampèremètre, voltmètre) mesure les valeurs efficaces ; l'oscilloscope montre les valeurs maximales. Les 220 V du secteur sont une valeur efficace (311 V au maximum)."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les 220 V du secteur sont une valeur efficace ; la valeur maximale correspondante est 220 × √2 ≈ 311 V."
+        },
+        {
+          "id": "terminale_c_physique_l13_rlc_p01_relier",
+          "type": "match",
+          "prompt": "Courant alternatif sinusoïdal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Valeur efficace I",
+              "right": "Im/√2"
+            },
+            {
+              "left": "Multimètre",
+              "right": "Mesure les valeurs efficaces"
+            },
+            {
+              "left": "Oscilloscope",
+              "right": "Donne les valeurs maximales"
+            },
+            {
+              "left": "« 220 V » du secteur",
+              "right": "Une valeur efficace"
+            }
+          ],
+          "explanation": "Pour un signal sinusoïdal, la valeur efficace vaut la valeur maximale divisée par √2. Le multimètre (ampèremètre, voltmètre) mesure les valeurs efficaces ; l'oscilloscope montre les valeurs maximales. Les 220 V du secteur sont une valeur efficace (311 V au maximum)."
         }
       ]
     },
@@ -408,6 +464,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Une période complète correspond à 2π radians : |φ| = 2π·τ/T."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier impédance et oscillations forcées",
+          "stepTheme": "Retenir : relier impédance et oscillations forcées",
+          "stepBadge": "Retenir : relier impédance et oscillations forcées",
+          "paragraphText": "L'impédance remplace la résistance en régime sinusoïdal.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l13_rlc_p02_relier",
+            "type": "match",
+            "prompt": "Circuit RLC série en régime sinusoïdal : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Impédance Z",
+                "right": "Z = U/I (valeurs efficaces)"
+              },
+              {
+                "left": "Z dépend de",
+                "right": "La pulsation ω"
+              },
+              {
+                "left": "Ohmmètre",
+                "right": "Ne mesure pas l'impédance"
+              },
+              {
+                "left": "Phase |φ|",
+                "right": "2π·τ/T (τ : décalage horaire)"
+              }
+            ],
+            "explanation": "Z = U/I, rapport des valeurs efficaces ; elle varie avec ω. Un ohmmètre travaille en continu : il ne peut pas mesurer Z. Le déphasage se lit à l'oscilloscope : |φ| = 2π·τ/T."
+          }
         }
       ],
       "exercises": [
@@ -488,6 +576,30 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Une période complète correspond à 2π radians : |φ| = 2π·τ/T."
+        },
+        {
+          "id": "terminale_c_physique_l13_rlc_p02_relier",
+          "type": "match",
+          "prompt": "Circuit RLC série en régime sinusoïdal : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Impédance Z",
+              "right": "Z = U/I (valeurs efficaces)"
+            },
+            {
+              "left": "Z dépend de",
+              "right": "La pulsation ω"
+            },
+            {
+              "left": "Ohmmètre",
+              "right": "Ne mesure pas l'impédance"
+            },
+            {
+              "left": "Phase |φ|",
+              "right": "2π·τ/T (τ : décalage horaire)"
+            }
+          ],
+          "explanation": "Z = U/I, rapport des valeurs efficaces ; elle varie avec ω. Un ohmmètre travaille en continu : il ne peut pas mesurer Z. Le déphasage se lit à l'oscilloscope : |φ| = 2π·τ/T."
         }
       ]
     },
@@ -646,6 +758,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le courant est le même dans tout le circuit série : on prend donc l'axe des intensités comme origine des phases."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les déphasages de Fresnel",
+          "stepTheme": "Retenir : relier les déphasages de Fresnel",
+          "stepBadge": "Retenir : relier les déphasages de Fresnel",
+          "paragraphText": "La construction de Fresnel repose sur le déphasage de chaque tension par rapport au courant.\nAvant de continuer, vérifie que tu sais les retrouver, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l13_rlc_p03_relier",
+            "type": "match",
+            "prompt": "Construction de Fresnel d'un circuit RLC série : relie chaque tension à son déphasage par rapport à i.",
+            "pairs": [
+              {
+                "left": "uR (conducteur ohmique)",
+                "right": "En phase avec i"
+              },
+              {
+                "left": "uL (bobine pure)",
+                "right": "En avance de π/2 sur i"
+              },
+              {
+                "left": "uC (condensateur)",
+                "right": "En retard de π/2 sur i"
+              },
+              {
+                "left": "Origine des phases",
+                "right": "L'axe des intensités"
+              }
+            ],
+            "explanation": "uR = R·i est en phase avec i ; uL = L·di/dt est en avance de π/2 ; uC, intégrale du courant, est en retard de π/2. Par convention, l'origine des phases est l'axe des intensités."
+          }
         }
       ],
       "exercises": [
@@ -726,6 +870,30 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le courant est le même dans tout le circuit série : on prend donc l'axe des intensités comme origine des phases."
+        },
+        {
+          "id": "terminale_c_physique_l13_rlc_p03_relier",
+          "type": "match",
+          "prompt": "Construction de Fresnel d'un circuit RLC série : relie chaque tension à son déphasage par rapport à i.",
+          "pairs": [
+            {
+              "left": "uR (conducteur ohmique)",
+              "right": "En phase avec i"
+            },
+            {
+              "left": "uL (bobine pure)",
+              "right": "En avance de π/2 sur i"
+            },
+            {
+              "left": "uC (condensateur)",
+              "right": "En retard de π/2 sur i"
+            },
+            {
+              "left": "Origine des phases",
+              "right": "L'axe des intensités"
+            }
+          ],
+          "explanation": "uR = R·i est en phase avec i ; uL = L·di/dt est en avance de π/2 ; uC, intégrale du courant, est en retard de π/2. Par convention, l'origine des phases est l'axe des intensités."
         }
       ]
     },
@@ -884,6 +1052,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Z = √(R² + X²) ≥ R ; l'égalité a lieu quand X = 0, c'est-à-dire à la résonance (leçon suivante)."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les impédances",
+          "stepTheme": "Retenir : relier les impédances",
+          "stepBadge": "Retenir : relier les impédances",
+          "paragraphText": "Chaque dipôle a son impédance, et celle du RLC les combine.\nAvant de continuer, vérifie que tu sais associer chaque dipôle à son impédance, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l13_rlc_p04_relier",
+            "type": "match",
+            "prompt": "Régime sinusoïdal de pulsation ω : relie chaque dipôle à son impédance.",
+            "pairs": [
+              {
+                "left": "Dipôle RLC série",
+                "right": "√(R² + (Lω − 1/(Cω))²)"
+              },
+              {
+                "left": "Condensateur seul",
+                "right": "1/(Cω)"
+              },
+              {
+                "left": "Bobine pure seule",
+                "right": "L·ω"
+              },
+              {
+                "left": "cos φ du dipôle RLC",
+                "right": "R/Z"
+              }
+            ],
+            "explanation": "Z = √(R² + (Lω − 1/(Cω))²) pour le RLC série, donc Z ≥ R ; un condensateur seul a Z = 1/(Cω), qui décroît avec ω ; une bobine pure a Z = L·ω, qui croît avec ω. La phase vérifie cos φ = R/Z."
+          }
         }
       ],
       "exercises": [
@@ -964,6 +1164,30 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Z = √(R² + X²) ≥ R ; l'égalité a lieu quand X = 0, c'est-à-dire à la résonance (leçon suivante)."
+        },
+        {
+          "id": "terminale_c_physique_l13_rlc_p04_relier",
+          "type": "match",
+          "prompt": "Régime sinusoïdal de pulsation ω : relie chaque dipôle à son impédance.",
+          "pairs": [
+            {
+              "left": "Dipôle RLC série",
+              "right": "√(R² + (Lω − 1/(Cω))²)"
+            },
+            {
+              "left": "Condensateur seul",
+              "right": "1/(Cω)"
+            },
+            {
+              "left": "Bobine pure seule",
+              "right": "L·ω"
+            },
+            {
+              "left": "cos φ du dipôle RLC",
+              "right": "R/Z"
+            }
+          ],
+          "explanation": "Z = √(R² + (Lω − 1/(Cω))²) pour le RLC série, donc Z ≥ R ; un condensateur seul a Z = 1/(Cω), qui décroît avec ω ; une bobine pure a Z = L·ω, qui croît avec ω. La phase vérifie cos φ = R/Z."
         }
       ]
     },
@@ -1117,6 +1341,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pythagore dans le diagramme de Fresnel : U² = UR² + (UL − UC)², par exemple 5,8² + (9 − 0,9)² ≈ 10²."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la nature du circuit",
+          "stepTheme": "Retenir : relier la nature du circuit",
+          "stepBadge": "Retenir : relier la nature du circuit",
+          "paragraphText": "Comparer Lω et 1/(Cω) suffit pour connaître la nature du circuit.\nAvant de continuer, vérifie que tu sais conclure dans chaque cas, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l13_rlc_p05_relier",
+            "type": "match",
+            "prompt": "Circuit RLC série : relie chaque comparaison à la nature du circuit.",
+            "pairs": [
+              {
+                "left": "Lω > 1/(Cω)",
+                "right": "Inductif : φ > 0"
+              },
+              {
+                "left": "Lω < 1/(Cω)",
+                "right": "Capacitif : φ < 0"
+              },
+              {
+                "left": "Lω = 1/(Cω)",
+                "right": "Résonance d'intensité : φ = 0"
+              },
+              {
+                "left": "Tensions efficaces UR, UL, UC",
+                "right": "Ne s'ajoutent pas simplement"
+              }
+            ],
+            "explanation": "Si Lω > 1/(Cω), u est en avance sur i (inductif) ; si Lω < 1/(Cω), u est en retard (capacitif) ; s'ils sont égaux, u et i sont en phase : résonance. Les tensions efficaces sont déphasées, elles s'ajoutent comme des vecteurs, pas comme des nombres."
+          }
         }
       ],
       "exercises": [
@@ -1197,6 +1453,30 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pythagore dans le diagramme de Fresnel : U² = UR² + (UL − UC)², par exemple 5,8² + (9 − 0,9)² ≈ 10²."
+        },
+        {
+          "id": "terminale_c_physique_l13_rlc_p05_relier",
+          "type": "match",
+          "prompt": "Circuit RLC série : relie chaque comparaison à la nature du circuit.",
+          "pairs": [
+            {
+              "left": "Lω > 1/(Cω)",
+              "right": "Inductif : φ > 0"
+            },
+            {
+              "left": "Lω < 1/(Cω)",
+              "right": "Capacitif : φ < 0"
+            },
+            {
+              "left": "Lω = 1/(Cω)",
+              "right": "Résonance d'intensité : φ = 0"
+            },
+            {
+              "left": "Tensions efficaces UR, UL, UC",
+              "right": "Ne s'ajoutent pas simplement"
+            }
+          ],
+          "explanation": "Si Lω > 1/(Cω), u est en avance sur i (inductif) ; si Lω < 1/(Cω), u est en retard (capacitif) ; s'ils sont égaux, u et i sont en phase : résonance. Les tensions efficaces sont déphasées, elles s'ajoutent comme des vecteurs, pas comme des nombres."
         }
       ]
     },
@@ -1355,6 +1635,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le circuit bouchon « bouche » le passage de certaines fréquences : il sert à éliminer des parasites dans un récepteur."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lectures d'oscillogramme",
+          "stepTheme": "Retenir : relier les lectures d'oscillogramme",
+          "stepBadge": "Retenir : relier les lectures d'oscillogramme",
+          "paragraphText": "Lire un oscillogramme demande de savoir quoi multiplier par quoi.\nAvant de continuer, vérifie que tu sais ce que donne chaque lecture, de tête.",
+          "exercise": {
+            "id": "terminale_c_physique_l13_rlc_p06_relier",
+            "type": "match",
+            "prompt": "Oscillogramme d'un circuit RLC : relie chaque lecture à ce qu'elle permet d'obtenir.",
+            "pairs": [
+              {
+                "left": "Divisions horizontales × balayage",
+                "right": "La période T"
+              },
+              {
+                "left": "Divisions verticales × sensibilité",
+                "right": "Une valeur maximale"
+              },
+              {
+                "left": "Tension aux bornes d'un résistor R₁",
+                "right": "L'image du courant : Im = U₁m/R₁"
+              },
+              {
+                "left": "Courbe qui atteint son maximum en premier",
+                "right": "La grandeur en avance"
+              }
+            ],
+            "explanation": "La période se lit en divisions horizontales multipliées par le balayage ; une amplitude en divisions verticales multipliées par la sensibilité. La tension aux bornes d'un résistor est l'image du courant : Im = U₁m/R₁. La sinusoïde qui atteint son maximum la première est en avance."
+          }
         }
       ],
       "exercises": [
@@ -1435,6 +1747,30 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le circuit bouchon « bouche » le passage de certaines fréquences : il sert à éliminer des parasites dans un récepteur."
+        },
+        {
+          "id": "terminale_c_physique_l13_rlc_p06_relier",
+          "type": "match",
+          "prompt": "Oscillogramme d'un circuit RLC : relie chaque lecture à ce qu'elle permet d'obtenir.",
+          "pairs": [
+            {
+              "left": "Divisions horizontales × balayage",
+              "right": "La période T"
+            },
+            {
+              "left": "Divisions verticales × sensibilité",
+              "right": "Une valeur maximale"
+            },
+            {
+              "left": "Tension aux bornes d'un résistor R₁",
+              "right": "L'image du courant : Im = U₁m/R₁"
+            },
+            {
+              "left": "Courbe qui atteint son maximum en premier",
+              "right": "La grandeur en avance"
+            }
+          ],
+          "explanation": "La période se lit en divisions horizontales multipliées par le balayage ; une amplitude en divisions verticales multipliées par la sensibilité. La tension aux bornes d'un résistor est l'image du courant : Im = U₁m/R₁. La sinusoïde qui atteint son maximum la première est en avance."
         }
       ]
     }

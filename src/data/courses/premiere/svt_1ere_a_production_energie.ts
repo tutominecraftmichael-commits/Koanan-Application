@@ -158,6 +158,38 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "1 gramme de lipide fournit 38 KJ, contre 17 KJ pour 1 gramme de glucide ou de protide."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier respiration et fermentation",
+          "stepTheme": "Retenir : relier respiration et fermentation",
+          "stepBadge": "Retenir : relier respiration et fermentation",
+          "paragraphText": "Avec ou sans dioxygène, la levure ne tire pas la même énergie du glucose.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l08_production_energie_cellule_p01_relier",
+            "type": "match",
+            "prompt": "Les deux voies de production d'énergie de la levure : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Respiration",
+                "right": "Voie aérobie, dégradation totale du glucose"
+              },
+              {
+                "left": "Fermentation alcoolique",
+                "right": "Voie anaérobie, produit de l'éthanol"
+              },
+              {
+                "left": "1 gramme de lipide",
+                "right": "38 kJ"
+              },
+              {
+                "left": "1 gramme de glucide ou de protide",
+                "right": "17 kJ"
+              }
+            ],
+            "explanation": "En présence de dioxygène, la levure respire : le glucose est dégradé totalement et libère beaucoup d'énergie. Sans dioxygène, elle fermente : la dégradation est partielle, produit de l'éthanol et peu d'énergie. Les sources d'énergie sont les composés organiques : 17 kJ par gramme de glucide ou de protide, 38 kJ par gramme de lipide."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "1 gramme de lipide fournit 38 KJ, contre 17 KJ pour 1 gramme de glucide ou de protide."
+        },
+        {
+          "id": "premiere_a1_svt_l08_production_energie_cellule_p01_relier",
+          "type": "match",
+          "prompt": "Les deux voies de production d'énergie de la levure : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Respiration",
+              "right": "Voie aérobie, dégradation totale du glucose"
+            },
+            {
+              "left": "Fermentation alcoolique",
+              "right": "Voie anaérobie, produit de l'éthanol"
+            },
+            {
+              "left": "1 gramme de lipide",
+              "right": "38 kJ"
+            },
+            {
+              "left": "1 gramme de glucide ou de protide",
+              "right": "17 kJ"
+            }
+          ],
+          "explanation": "En présence de dioxygène, la levure respire : le glucose est dégradé totalement et libère beaucoup d'énergie. Sans dioxygène, elle fermente : la dégradation est partielle, produit de l'éthanol et peu d'énergie. Les sources d'énergie sont les composés organiques : 17 kJ par gramme de glucide ou de protide, 38 kJ par gramme de lipide."
         }
       ]
     },
@@ -384,6 +440,38 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La fermentation alcoolique dégrade partiellement le glucose en éthanol et dioxyde de carbone, dans le hyaloplasme, avec un peu d'énergie."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les lieux de production d'énergie",
+          "stepTheme": "Retenir : relier les lieux de production d'énergie",
+          "stepBadge": "Retenir : relier les lieux de production d'énergie",
+          "paragraphText": "La dégradation du glucose commence hors de la mitochondrie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l08_production_energie_cellule_p02_relier",
+            "type": "match",
+            "prompt": "Hyaloplasme et mitochondrie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Hyaloplasme",
+                "right": "Le glucose y devient acide pyruvique"
+              },
+              {
+                "left": "Mitochondrie",
+                "right": "Dégrade acide pyruvique, acides gras et aminés"
+              },
+              {
+                "left": "ATP",
+                "right": "Forme de stockage de l'énergie"
+              },
+              {
+                "left": "Fermentation du glucose",
+                "right": "Se fait sans mitochondrie"
+              }
+            ],
+            "explanation": "Le glucose est d'abord dégradé dans le hyaloplasme en acide pyruvique. Celui-ci entre dans la mitochondrie, où il est dégradé comme les acides gras et les acides aminés. L'énergie libérée est stockée sous forme d'ATP. La production d'énergie ne se fait donc pas uniquement dans la mitochondrie."
+          }
         }
       ],
       "exercises": [
@@ -464,6 +552,30 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La fermentation alcoolique dégrade partiellement le glucose en éthanol et dioxyde de carbone, dans le hyaloplasme, avec un peu d'énergie."
+        },
+        {
+          "id": "premiere_a1_svt_l08_production_energie_cellule_p02_relier",
+          "type": "match",
+          "prompt": "Hyaloplasme et mitochondrie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Hyaloplasme",
+              "right": "Le glucose y devient acide pyruvique"
+            },
+            {
+              "left": "Mitochondrie",
+              "right": "Dégrade acide pyruvique, acides gras et aminés"
+            },
+            {
+              "left": "ATP",
+              "right": "Forme de stockage de l'énergie"
+            },
+            {
+              "left": "Fermentation du glucose",
+              "right": "Se fait sans mitochondrie"
+            }
+          ],
+          "explanation": "Le glucose est d'abord dégradé dans le hyaloplasme en acide pyruvique. Celui-ci entre dans la mitochondrie, où il est dégradé comme les acides gras et les acides aminés. L'énergie libérée est stockée sous forme d'ATP. La production d'énergie ne se fait donc pas uniquement dans la mitochondrie."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Les 12 hydrogènes du glucose donnent 6 H₂O, comme il y a 6 CO₂."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les étapes de la respiration",
+          "stepTheme": "Retenir : relier les étapes de la respiration",
+          "stepBadge": "Retenir : relier les étapes de la respiration",
+          "paragraphText": "Trois étapes, trois lieux, un bilan de 38 ATP.\nAvant de continuer, vérifie que tu sais relier chaque étape à son lieu, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l08_production_energie_cellule_p03_relier",
+            "type": "match",
+            "prompt": "Le mécanisme de la respiration cellulaire : relie chaque étape ou bilan à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Glycolyse",
+                "right": "Dans le hyaloplasme"
+              },
+              {
+                "left": "Cycle de Krebs",
+                "right": "Dans la matrice mitochondriale"
+              },
+              {
+                "left": "Phosphorylation oxydative",
+                "right": "Dans les crêtes de la membrane interne"
+              },
+              {
+                "left": "Bilan par glucose",
+                "right": "38 ATP"
+              }
+            ],
+            "explanation": "La glycolyse coupe le glucose en deux acides pyruviques dans le hyaloplasme (2 ATP). Le cycle de Krebs les décarboxyle dans la matrice ; la phosphorylation oxydative, dans les crêtes, produit l'essentiel de l'ATP (36). Bilan : $\\mathrm{C_6H_{12}O_6 + 6O_2 \\to 6CO_2 + 6H_2O}$ + 38 ATP."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les 12 hydrogènes du glucose donnent 6 H₂O, comme il y a 6 CO₂."
+        },
+        {
+          "id": "premiere_a1_svt_l08_production_energie_cellule_p03_relier",
+          "type": "match",
+          "prompt": "Le mécanisme de la respiration cellulaire : relie chaque étape ou bilan à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Glycolyse",
+              "right": "Dans le hyaloplasme"
+            },
+            {
+              "left": "Cycle de Krebs",
+              "right": "Dans la matrice mitochondriale"
+            },
+            {
+              "left": "Phosphorylation oxydative",
+              "right": "Dans les crêtes de la membrane interne"
+            },
+            {
+              "left": "Bilan par glucose",
+              "right": "38 ATP"
+            }
+          ],
+          "explanation": "La glycolyse coupe le glucose en deux acides pyruviques dans le hyaloplasme (2 ATP). Le cycle de Krebs les décarboxyle dans la matrice ; la phosphorylation oxydative, dans les crêtes, produit l'essentiel de l'ATP (36). Bilan : $\\mathrm{C_6H_{12}O_6 + 6O_2 \\to 6CO_2 + 6H_2O}$ + 38 ATP."
         }
       ]
     },
@@ -848,6 +1016,38 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Conclusion de la partie II."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fermentation et respiration",
+          "stepTheme": "Retenir : relier fermentation et respiration",
+          "stepBadge": "Retenir : relier fermentation et respiration",
+          "paragraphText": "Même départ, mais un rendement très différent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_a1_svt_l08_production_energie_cellule_p04_relier",
+            "type": "match",
+            "prompt": "La fermentation alcoolique comparée à la respiration : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Bilan de la fermentation",
+                "right": "2 ATP par glucose"
+              },
+              {
+                "left": "Étape commune aux deux voies",
+                "right": "La glycolyse"
+              },
+              {
+                "left": "Levures en milieu aérobie",
+                "right": "Mitochondries nombreuses et développées"
+              },
+              {
+                "left": "Fermentation",
+                "right": "Réaction incomplète, peu rentable"
+              }
+            ],
+            "explanation": "Respiration et fermentation commencent toutes deux par la glycolyse. La fermentation s'arrête à l'éthanol : $\\mathrm{C_6H_{12}O_6 \\to 2CH_3CH_2OH + 2CO_2}$ + 2 ATP, contre 38 ATP pour la respiration complète. Les levures en milieu aérobie ont des mitochondries nombreuses, aux crêtes développées."
+          }
         }
       ],
       "exercises": [
@@ -928,6 +1128,30 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Conclusion de la partie II."
+        },
+        {
+          "id": "premiere_a1_svt_l08_production_energie_cellule_p04_relier",
+          "type": "match",
+          "prompt": "La fermentation alcoolique comparée à la respiration : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Bilan de la fermentation",
+              "right": "2 ATP par glucose"
+            },
+            {
+              "left": "Étape commune aux deux voies",
+              "right": "La glycolyse"
+            },
+            {
+              "left": "Levures en milieu aérobie",
+              "right": "Mitochondries nombreuses et développées"
+            },
+            {
+              "left": "Fermentation",
+              "right": "Réaction incomplète, peu rentable"
+            }
+          ],
+          "explanation": "Respiration et fermentation commencent toutes deux par la glycolyse. La fermentation s'arrête à l'éthanol : $\\mathrm{C_6H_{12}O_6 \\to 2CH_3CH_2OH + 2CO_2}$ + 2 ATP, contre 38 ATP pour la respiration complète. Les levures en milieu aérobie ont des mitochondries nombreuses, aux crêtes développées."
         }
       ]
     }

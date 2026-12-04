@@ -162,6 +162,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "7 milliards en 2012, puis 7,6 milliards en 2017."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les repères de la population mondiale",
+          "stepTheme": "Retenir : relier les repères de la population mondiale",
+          "stepBadge": "Retenir : relier les repères de la population mondiale",
+          "paragraphText": "La population mondiale a d'abord crû lentement, puis très vite.\nAvant de continuer, vérifie que tu sais relier chaque année à la population mondiale, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_relier",
+            "type": "match",
+            "prompt": "La croissance de la population mondiale : relie chaque année à la population mondiale.",
+            "pairs": [
+              {
+                "left": "1800",
+                "right": "1 milliard d'habitants"
+              },
+              {
+                "left": "1950",
+                "right": "2,5 milliards d'habitants"
+              },
+              {
+                "left": "2012",
+                "right": "7 milliards d'habitants"
+              },
+              {
+                "left": "2022",
+                "right": "Plus de 8 milliards d'habitants"
+              }
+            ],
+            "explanation": "La population mondiale passe de 1 milliard en 1800 à 2,5 milliards en 1950, 7 milliards en 2012 et plus de 8 milliards en 2022. La croissance est très lente avant 1800 et s'accélère surtout à partir du XXe siècle."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "7 milliards en 2012, puis 7,6 milliards en 2017."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_relier",
+          "type": "match",
+          "prompt": "La croissance de la population mondiale : relie chaque année à la population mondiale.",
+          "pairs": [
+            {
+              "left": "1800",
+              "right": "1 milliard d'habitants"
+            },
+            {
+              "left": "1950",
+              "right": "2,5 milliards d'habitants"
+            },
+            {
+              "left": "2012",
+              "right": "7 milliards d'habitants"
+            },
+            {
+              "left": "2022",
+              "right": "Plus de 8 milliards d'habitants"
+            }
+          ],
+          "explanation": "La population mondiale passe de 1 milliard en 1800 à 2,5 milliards en 1950, 7 milliards en 2012 et plus de 8 milliards en 2022. La croissance est très lente avant 1800 et s'accélère surtout à partir du XXe siècle."
         }
       ]
     },
@@ -390,6 +446,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "Les trois raisons de la leçon, dans leur ordre : économie et mentalités, politiques antinatalistes, transition achevée."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la croissance lente des pays développés",
+          "stepTheme": "Retenir : relier la croissance lente des pays développés",
+          "stepBadge": "Retenir : relier la croissance lente des pays développés",
+          "paragraphText": "Dans les pays développés, la population augmente très peu.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_relier",
+            "type": "match",
+            "prompt": "La croissance lente des pays développés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Transition démographique achevée",
+                "right": "Natalité et mortalité en baisse"
+              },
+              {
+                "left": "Coût élevé de la vie et de l'éducation",
+                "right": "Effet du développement économique"
+              },
+              {
+                "left": "Politiques antinatalistes",
+                "right": "Reposent sur les méthodes contraceptives"
+              },
+              {
+                "left": "0,07 pour mille",
+                "right": "Croissance naturelle des pays développés"
+              }
+            ],
+            "explanation": "La plupart des pays industrialisés ont achevé leur transition démographique : natalité et mortalité ont baissé. Le développement économique rend la vie et l'éducation chères, et les politiques antinatalistes s'appuient sur la contraception. Résultat : une croissance naturelle de seulement 0,07 pour mille."
+          }
         }
       ],
       "exercises": [
@@ -470,6 +558,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "Les trois raisons de la leçon, dans leur ordre : économie et mentalités, politiques antinatalistes, transition achevée."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_relier",
+          "type": "match",
+          "prompt": "La croissance lente des pays développés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Transition démographique achevée",
+              "right": "Natalité et mortalité en baisse"
+            },
+            {
+              "left": "Coût élevé de la vie et de l'éducation",
+              "right": "Effet du développement économique"
+            },
+            {
+              "left": "Politiques antinatalistes",
+              "right": "Reposent sur les méthodes contraceptives"
+            },
+            {
+              "left": "0,07 pour mille",
+              "right": "Croissance naturelle des pays développés"
+            }
+          ],
+          "explanation": "La plupart des pays industrialisés ont achevé leur transition démographique : natalité et mortalité ont baissé. Le développement économique rend la vie et l'éducation chères, et les politiques antinatalistes s'appuient sur la contraception. Résultat : une croissance naturelle de seulement 0,07 pour mille."
         }
       ]
     },
@@ -618,6 +730,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "0,07 pour mille d'un côté, un écart de près de 20 pour mille de l'autre : voilà la double vitesse."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'explosion démographique",
+          "stepTheme": "Retenir : relier l'explosion démographique",
+          "stepBadge": "Retenir : relier l'explosion démographique",
+          "paragraphText": "Dans les pays en développement, l'écart entre deux taux fait exploser la population.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_relier",
+            "type": "match",
+            "prompt": "L'explosion démographique des pays en développement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "8,4 pour mille",
+                "right": "Taux de mortalité"
+              },
+              {
+                "left": "28,2 pour mille",
+                "right": "Taux de natalité"
+              },
+              {
+                "left": "Meilleur système de santé",
+                "right": "Fait baisser la mortalité"
+              },
+              {
+                "left": "Pratiques culturelles et religieuses",
+                "right": "Rejettent la contraception"
+              }
+            ],
+            "explanation": "Dans les pays en développement, la mortalité est descendue à 8,4 pour mille grâce aux infrastructures et au système de santé, mais la natalité reste à 28,2 pour mille, notamment parce que des pratiques culturelles et religieuses rejettent la contraception. Cet écart produit l'explosion démographique."
+          }
         }
       ],
       "exercises": [
@@ -698,6 +842,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "0,07 pour mille d'un côté, un écart de près de 20 pour mille de l'autre : voilà la double vitesse."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_relier",
+          "type": "match",
+          "prompt": "L'explosion démographique des pays en développement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "8,4 pour mille",
+              "right": "Taux de mortalité"
+            },
+            {
+              "left": "28,2 pour mille",
+              "right": "Taux de natalité"
+            },
+            {
+              "left": "Meilleur système de santé",
+              "right": "Fait baisser la mortalité"
+            },
+            {
+              "left": "Pratiques culturelles et religieuses",
+              "right": "Rejettent la contraception"
+            }
+          ],
+          "explanation": "Dans les pays en développement, la mortalité est descendue à 8,4 pour mille grâce aux infrastructures et au système de santé, mais la natalité reste à 28,2 pour mille, notamment parce que des pratiques culturelles et religieuses rejettent la contraception. Cet écart produit l'explosion démographique."
         }
       ]
     },
@@ -846,6 +1014,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "Sommet écrasé ou élargi dans les pays développés ; sommet effilé dans les pays en développement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les formes de pyramides",
+          "stepTheme": "Retenir : relier les formes de pyramides",
+          "stepBadge": "Retenir : relier les formes de pyramides",
+          "paragraphText": "Les pyramides des âges des pays développés et en développement s'opposent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_relier",
+            "type": "match",
+            "prompt": "La structure par âge dans le monde : relie chaque élément de pyramide à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Forme en parasol",
+                "right": "Pyramide des pays en développement"
+              },
+              {
+                "left": "Base large",
+                "right": "Natalité et fécondité élevées"
+              },
+              {
+                "left": "Base rétrécie",
+                "right": "Natalité et fécondité faibles"
+              },
+              {
+                "left": "Ogive, as de pique, urne",
+                "right": "Formes des pays développés"
+              }
+            ],
+            "explanation": "Les pays en développement ont une pyramide en parasol, ou triangulaire : base large (natalité et fécondité élevées) et sommet effilé. Les pays développés ont des pyramides en ogive, en as de pique ou en urne : base rétrécie (natalité faible) et sommet large, signe de vieillissement."
+          }
         }
       ],
       "exercises": [
@@ -926,6 +1126,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "Sommet écrasé ou élargi dans les pays développés ; sommet effilé dans les pays en développement."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_relier",
+          "type": "match",
+          "prompt": "La structure par âge dans le monde : relie chaque élément de pyramide à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Forme en parasol",
+              "right": "Pyramide des pays en développement"
+            },
+            {
+              "left": "Base large",
+              "right": "Natalité et fécondité élevées"
+            },
+            {
+              "left": "Base rétrécie",
+              "right": "Natalité et fécondité faibles"
+            },
+            {
+              "left": "Ogive, as de pique, urne",
+              "right": "Formes des pays développés"
+            }
+          ],
+          "explanation": "Les pays en développement ont une pyramide en parasol, ou triangulaire : base large (natalité et fécondité élevées) et sommet effilé. Les pays développés ont des pyramides en ogive, en as de pique ou en urne : base rétrécie (natalité faible) et sommet large, signe de vieillissement."
         }
       ]
     },
@@ -1074,6 +1298,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "Froid extrême, montagnes, déserts et forêts denses repoussent le peuplement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la répartition de la population",
+          "stepTheme": "Retenir : relier la répartition de la population",
+          "stepBadge": "Retenir : relier la répartition de la population",
+          "paragraphText": "La population mondiale est très inégalement répartie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_relier",
+            "type": "match",
+            "prompt": "L'inégale répartition de la population mondiale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Foyer de peuplement",
+                "right": "Espace qui concentre de nombreux individus"
+              },
+              {
+                "left": "56 habitants au km²",
+                "right": "Densité moyenne mondiale"
+              },
+              {
+                "left": "Asie de l'Est",
+                "right": "2,3 milliards d'habitants"
+              },
+              {
+                "left": "Golfe de Guinée",
+                "right": "260 millions d'habitants"
+              }
+            ],
+            "explanation": "Les trois principaux foyers regroupent 4,75 milliards d'habitants, soit 61 % de l'humanité ; l'Asie de l'Est compte à elle seule 2,3 milliards d'habitants. Le golfe de Guinée (260 millions) est un foyer secondaire. La densité moyenne est de 56 habitants au km², mais les pôles, les déserts chauds et les forêts denses restent presque vides."
+          }
         }
       ],
       "exercises": [
@@ -1154,6 +1410,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "Froid extrême, montagnes, déserts et forêts denses repoussent le peuplement."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_relier",
+          "type": "match",
+          "prompt": "L'inégale répartition de la population mondiale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Foyer de peuplement",
+              "right": "Espace qui concentre de nombreux individus"
+            },
+            {
+              "left": "56 habitants au km²",
+              "right": "Densité moyenne mondiale"
+            },
+            {
+              "left": "Asie de l'Est",
+              "right": "2,3 milliards d'habitants"
+            },
+            {
+              "left": "Golfe de Guinée",
+              "right": "260 millions d'habitants"
+            }
+          ],
+          "explanation": "Les trois principaux foyers regroupent 4,75 milliards d'habitants, soit 61 % de l'humanité ; l'Asie de l'Est compte à elle seule 2,3 milliards d'habitants. Le golfe de Guinée (260 millions) est un foyer secondaire. La densité moyenne est de 56 habitants au km², mais les pôles, les déserts chauds et les forêts denses restent presque vides."
         }
       ]
     },
@@ -1302,6 +1582,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "Famine et sous-alimentation accompagnent la pauvreté généralisée : ce sont des problèmes socio-économiques."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les problèmes des pays en développement",
+          "stepTheme": "Retenir : relier les problèmes des pays en développement",
+          "stepBadge": "Retenir : relier les problèmes des pays en développement",
+          "paragraphText": "Quand la population croît plus vite que les ressources, les problèmes s'accumulent.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_relier",
+            "type": "match",
+            "prompt": "Les problèmes liés à la croissance démographique dans les pays en développement : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Déséquilibre",
+                "right": "Population qui croît plus vite que les ressources"
+              },
+              {
+                "left": "Eau et électricité",
+                "right": "Infrastructures de base insuffisantes"
+              },
+              {
+                "left": "Bidonvilles",
+                "right": "Problème socio-économique"
+              },
+              {
+                "left": "Désertification",
+                "right": "Problème environnemental"
+              }
+            ],
+            "explanation": "Le déséquilibre entre croissance de la population et ressources entraîne des infrastructures de base insuffisantes (eau, électricité…). La leçon sépare les problèmes socio-économiques (pauvreté, famine, bidonvilles, immigrations clandestines) et les problèmes environnementaux (désertification, pollution, insalubrité, disparition du couvert végétal)."
+          }
         }
       ],
       "exercises": [
@@ -1382,6 +1694,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "Famine et sous-alimentation accompagnent la pauvreté généralisée : ce sont des problèmes socio-économiques."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_relier",
+          "type": "match",
+          "prompt": "Les problèmes liés à la croissance démographique dans les pays en développement : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Déséquilibre",
+              "right": "Population qui croît plus vite que les ressources"
+            },
+            {
+              "left": "Eau et électricité",
+              "right": "Infrastructures de base insuffisantes"
+            },
+            {
+              "left": "Bidonvilles",
+              "right": "Problème socio-économique"
+            },
+            {
+              "left": "Désertification",
+              "right": "Problème environnemental"
+            }
+          ],
+          "explanation": "Le déséquilibre entre croissance de la population et ressources entraîne des infrastructures de base insuffisantes (eau, électricité…). La leçon sépare les problèmes socio-économiques (pauvreté, famine, bidonvilles, immigrations clandestines) et les problèmes environnementaux (désertification, pollution, insalubrité, disparition du couvert végétal)."
         }
       ]
     },
@@ -1530,6 +1866,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "L'infanticide en Chine et des crises en Inde : ce sont les dérives signalées par la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les politiques antinatalistes",
+          "stepTheme": "Retenir : relier les politiques antinatalistes",
+          "stepBadge": "Retenir : relier les politiques antinatalistes",
+          "paragraphText": "Les politiques antinatalistes, inspirées de Malthus, prennent deux formes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_relier",
+            "type": "match",
+            "prompt": "Les politiques antinatalistes : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Thomas Robert Malthus",
+                "right": "Pasteur et économiste britannique"
+              },
+              {
+                "left": "Remèdes de Malthus",
+                "right": "Espacer les naissances, retarder le mariage"
+              },
+              {
+                "left": "Forme souple",
+                "right": "Sensibiliser : planning familial, scolarisation"
+              },
+              {
+                "left": "Forme radicale",
+                "right": "Contraindre : un enfant par famille en Chine"
+              }
+            ],
+            "explanation": "Malthus (1766-1834) propose de restreindre les naissances : espacement des naissances, recul de l'âge du mariage, abstinence. La forme souple sensibilise (planning familial, scolarisation de la jeune fille, contraceptifs) mais donne des résultats lents en Afrique. La forme radicale contraint : un enfant par famille en Chine, stérilisation, impôts sur les familles nombreuses."
+          }
         }
       ],
       "exercises": [
@@ -1610,6 +1978,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'infanticide en Chine et des crises en Inde : ce sont les dérives signalées par la leçon."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_relier",
+          "type": "match",
+          "prompt": "Les politiques antinatalistes : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Thomas Robert Malthus",
+              "right": "Pasteur et économiste britannique"
+            },
+            {
+              "left": "Remèdes de Malthus",
+              "right": "Espacer les naissances, retarder le mariage"
+            },
+            {
+              "left": "Forme souple",
+              "right": "Sensibiliser : planning familial, scolarisation"
+            },
+            {
+              "left": "Forme radicale",
+              "right": "Contraindre : un enfant par famille en Chine"
+            }
+          ],
+          "explanation": "Malthus (1766-1834) propose de restreindre les naissances : espacement des naissances, recul de l'âge du mariage, abstinence. La forme souple sensibilise (planning familial, scolarisation de la jeune fille, contraceptifs) mais donne des résultats lents en Afrique. La forme radicale contraint : un enfant par famille en Chine, stérilisation, impôts sur les familles nombreuses."
         }
       ]
     },
@@ -1758,6 +2150,38 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
             "correctAnswerIndex": 2,
             "explanation": "La cherté du coût de la vie freine l'effet des allocations et des aides au logement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier vieillissement et anti-malthusianisme",
+          "stepTheme": "Retenir : relier vieillissement et anti-malthusianisme",
+          "stepBadge": "Retenir : relier vieillissement et anti-malthusianisme",
+          "paragraphText": "Les pays développés vieillissent et cherchent à relancer les naissances.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_relier",
+            "type": "match",
+            "prompt": "Vieillissement et anti-malthusianisme dans les pays développés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Anti-malthusianisme",
+                "right": "Encourager les naissances de façon maîtrisée"
+              },
+              {
+                "left": "Vieillissement",
+                "right": "Pensions à la charge de l'État"
+              },
+              {
+                "left": "Europe",
+                "right": "Solde de croissance de plus en plus négatif"
+              },
+              {
+                "left": "Allocations familiales augmentées",
+                "right": "Mesure pronataliste"
+              }
+            ],
+            "explanation": "Face au vieillissement, qui alourdit la prise en charge du troisième âge (pensions…), et à un solde de plus en plus négatif en Europe, les anti-malthusiens encouragent les naissances. Mesures : frais de scolarité subventionnés, allocations familiales augmentées, logement facilité, congés de maternité allongés, impôts réduits. La cherté de la vie limite leurs effets."
+          }
         }
       ],
       "exercises": [
@@ -1838,6 +2262,30 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           ],
           "correctAnswerIndex": 2,
           "explanation": "La cherté du coût de la vie freine l'effet des allocations et des aides au logement."
+        },
+        {
+          "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_relier",
+          "type": "match",
+          "prompt": "Vieillissement et anti-malthusianisme dans les pays développés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Anti-malthusianisme",
+              "right": "Encourager les naissances de façon maîtrisée"
+            },
+            {
+              "left": "Vieillissement",
+              "right": "Pensions à la charge de l'État"
+            },
+            {
+              "left": "Europe",
+              "right": "Solde de croissance de plus en plus négatif"
+            },
+            {
+              "left": "Allocations familiales augmentées",
+              "right": "Mesure pronataliste"
+            }
+          ],
+          "explanation": "Face au vieillissement, qui alourdit la prise en charge du troisième âge (pensions…), et à un solde de plus en plus négatif en Europe, les anti-malthusiens encouragent les naissances. Mesures : frais de scolarité subventionnés, allocations familiales augmentées, logement facilité, congés de maternité allongés, impôts réduits. La cherté de la vie limite leurs effets."
         }
       ]
     }

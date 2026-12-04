@@ -158,6 +158,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les éléments minéraux des engrais chimiques sont directement absorbés : l’effet est immédiat, mais ils sont vite consommés ou lessivés, donc l’effet ne dure que le temps d’une récolte."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dose d'engrais et rendement",
+          "stepTheme": "Retenir : relier dose d'engrais et rendement",
+          "stepBadge": "Retenir : relier dose d'engrais et rendement",
+          "paragraphText": "Le rendement ne suit pas indéfiniment la dose d'engrais.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_relier",
+            "type": "match",
+            "prompt": "Engrais chimiques N, P, K et rendement d'un champ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dose optimale d'engrais",
+                "right": "150 kg par hectare"
+              },
+              {
+                "left": "Au-delà de la dose optimale",
+                "right": "Le rendement chute"
+              },
+              {
+                "left": "Éléments des engrais chimiques",
+                "right": "Directement assimilables"
+              },
+              {
+                "left": "Effet des engrais chimiques",
+                "right": "Immédiat mais bref"
+              }
+            ],
+            "explanation": "Les engrais chimiques N, P, K libèrent des éléments directement assimilables : leur effet est immédiat mais bref. Le rendement augmente jusqu'à la dose optimale de 150 kg par hectare, puis chute : trop d'engrais devient toxique."
+          }
         }
       ],
       "exercises": [
@@ -238,6 +270,30 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les éléments minéraux des engrais chimiques sont directement absorbés : l’effet est immédiat, mais ils sont vite consommés ou lessivés, donc l’effet ne dure que le temps d’une récolte."
+        },
+        {
+          "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_relier",
+          "type": "match",
+          "prompt": "Engrais chimiques N, P, K et rendement d'un champ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dose optimale d'engrais",
+              "right": "150 kg par hectare"
+            },
+            {
+              "left": "Au-delà de la dose optimale",
+              "right": "Le rendement chute"
+            },
+            {
+              "left": "Éléments des engrais chimiques",
+              "right": "Directement assimilables"
+            },
+            {
+              "left": "Effet des engrais chimiques",
+              "right": "Immédiat mais bref"
+            }
+          ],
+          "explanation": "Les engrais chimiques N, P, K libèrent des éléments directement assimilables : leur effet est immédiat mais bref. Le rendement augmente jusqu'à la dose optimale de 150 kg par hectare, puis chute : trop d'engrais devient toxique."
         }
       ]
     },
@@ -386,6 +442,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "La matière organique n’est pas directement assimilable : les micro-organismes du sol doivent d’abord la décomposer et la minéraliser pour libérer des éléments minéraux absorbables."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'amendement organique",
+          "stepTheme": "Retenir : relier l'amendement organique",
+          "stepBadge": "Retenir : relier l'amendement organique",
+          "paragraphText": "La matière organique doit être transformée avant d'être utile aux plantes.\nAvant de continuer, vérifie que tu sais relier chaque mot à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_relier",
+            "type": "match",
+            "prompt": "Amendement organique, vers de terre et engrais verts : relie chaque mot à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Turricules",
+                "right": "Excréments des vers de terre"
+              },
+              {
+                "left": "Minéralisation",
+                "right": "Libération des sels minéraux"
+              },
+              {
+                "left": "Engrais vert",
+                "right": "Culture rapide incorporée au sol"
+              },
+              {
+                "left": "Sol avec vers de terre",
+                "right": "Plus riche en éléments minéraux"
+              }
+            ],
+            "explanation": "Les vers de terre consomment la terre mêlée de matière organique et rejettent des turricules ; un sol avec vers est plus riche en éléments minéraux. La minéralisation libère les sels minéraux de la matière organique, qui n'est pas directement assimilable. L'engrais vert est une culture rapide incorporée au sol."
+          }
         }
       ],
       "exercises": [
@@ -466,6 +554,30 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "La matière organique n’est pas directement assimilable : les micro-organismes du sol doivent d’abord la décomposer et la minéraliser pour libérer des éléments minéraux absorbables."
+        },
+        {
+          "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_relier",
+          "type": "match",
+          "prompt": "Amendement organique, vers de terre et engrais verts : relie chaque mot à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Turricules",
+              "right": "Excréments des vers de terre"
+            },
+            {
+              "left": "Minéralisation",
+              "right": "Libération des sels minéraux"
+            },
+            {
+              "left": "Engrais vert",
+              "right": "Culture rapide incorporée au sol"
+            },
+            {
+              "left": "Sol avec vers de terre",
+              "right": "Plus riche en éléments minéraux"
+            }
+          ],
+          "explanation": "Les vers de terre consomment la terre mêlée de matière organique et rejettent des turricules ; un sol avec vers est plus riche en éléments minéraux. La minéralisation libère les sels minéraux de la matière organique, qui n'est pas directement assimilable. L'engrais vert est une culture rapide incorporée au sol."
         }
       ]
     },
@@ -614,6 +726,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Le tableau des résultats indique très peu d’humus, pas d’ions calcium et beaucoup d’ions H+."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le diagnostic du sol",
+          "stepTheme": "Retenir : relier le diagnostic du sol",
+          "stepBadge": "Retenir : relier le diagnostic du sol",
+          "paragraphText": "Un sol infertile se reconnaît à plusieurs signes.\nAvant de continuer, vérifie que tu sais relier chaque observation à ce qu'elle révèle, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_relier",
+            "type": "match",
+            "prompt": "Diagnostic d'un sol de pH 4,5, sans calcium, compact et presque sans vie : relie chaque observation à ce qu'elle révèle.",
+            "pairs": [
+              {
+                "left": "pH de 4,5, beaucoup d'ions H⁺",
+                "right": "Mauvaise propriété chimique"
+              },
+              {
+                "left": "Structure compacte, sans granulation",
+                "right": "Mauvaise propriété physique"
+              },
+              {
+                "left": "Vie microbienne presque inexistante",
+                "right": "Mauvaise propriété biologique"
+              },
+              {
+                "left": "Remède pour ce sol",
+                "right": "Amendement calcaire ou humifère"
+              }
+            ],
+            "explanation": "Un pH de 4,5 avec beaucoup d'ions H⁺ et pas de calcium signale une mauvaise propriété chimique ; une structure compacte, une mauvaise propriété physique ; une vie microbienne presque nulle, une mauvaise propriété biologique. Plus d'engrais ne suffit pas : il faut amender le sol en calcaire ou en humus."
+          }
         }
       ],
       "exercises": [
@@ -694,6 +838,30 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le tableau des résultats indique très peu d’humus, pas d’ions calcium et beaucoup d’ions H+."
+        },
+        {
+          "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_relier",
+          "type": "match",
+          "prompt": "Diagnostic d'un sol de pH 4,5, sans calcium, compact et presque sans vie : relie chaque observation à ce qu'elle révèle.",
+          "pairs": [
+            {
+              "left": "pH de 4,5, beaucoup d'ions H⁺",
+              "right": "Mauvaise propriété chimique"
+            },
+            {
+              "left": "Structure compacte, sans granulation",
+              "right": "Mauvaise propriété physique"
+            },
+            {
+              "left": "Vie microbienne presque inexistante",
+              "right": "Mauvaise propriété biologique"
+            },
+            {
+              "left": "Remède pour ce sol",
+              "right": "Amendement calcaire ou humifère"
+            }
+          ],
+          "explanation": "Un pH de 4,5 avec beaucoup d'ions H⁺ et pas de calcium signale une mauvaise propriété chimique ; une structure compacte, une mauvaise propriété physique ; une vie microbienne presque nulle, une mauvaise propriété biologique. Plus d'engrais ne suffit pas : il faut amender le sol en calcaire ou en humus."
         }
       ]
     },
@@ -863,6 +1031,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L’affirmation retenue comme juste dans la leçon est que l’amendement calcaire élève le pH des sols acides."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier l'amendement calcaire",
+          "stepTheme": "Retenir : relier l'amendement calcaire",
+          "stepBadge": "Retenir : relier l'amendement calcaire",
+          "paragraphText": "L'apport de calcium corrige un sol acide.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_relier",
+            "type": "match",
+            "prompt": "Amendement calcaire d'un sol acide : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chaux vive CaO",
+                "right": "Sols très acides"
+              },
+              {
+                "left": "Carbonate de calcium CaCO₃",
+                "right": "Sols légers, sableux"
+              },
+              {
+                "left": "Ca²⁺ fixé à la place des H⁺",
+                "right": "Le pH s'élève"
+              },
+              {
+                "left": "Signe de réussite",
+                "right": "Structure grumeleuse"
+              }
+            ],
+            "explanation": "La chaux vive (CaO) convient aux sols très acides, le carbonate de calcium (CaCO₃) aux sols légers et sableux. Les ions calcium se fixent sur le complexe argilo-humique à la place des ions H⁺ : le pH s'élève et la structure redevient grumeleuse."
+          }
         }
       ],
       "exercises": [
@@ -956,6 +1156,30 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L’affirmation retenue comme juste dans la leçon est que l’amendement calcaire élève le pH des sols acides."
+        },
+        {
+          "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_relier",
+          "type": "match",
+          "prompt": "Amendement calcaire d'un sol acide : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chaux vive CaO",
+              "right": "Sols très acides"
+            },
+            {
+              "left": "Carbonate de calcium CaCO₃",
+              "right": "Sols légers, sableux"
+            },
+            {
+              "left": "Ca²⁺ fixé à la place des H⁺",
+              "right": "Le pH s'élève"
+            },
+            {
+              "left": "Signe de réussite",
+              "right": "Structure grumeleuse"
+            }
+          ],
+          "explanation": "La chaux vive (CaO) convient aux sols très acides, le carbonate de calcium (CaCO₃) aux sols légers et sableux. Les ions calcium se fixent sur le complexe argilo-humique à la place des ions H⁺ : le pH s'élève et la structure redevient grumeleuse."
         }
       ]
     },
@@ -1103,6 +1327,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "La leçon présente les amendements humifères comme servant de supports et d’aliments aux micro-organismes et comme source de l’humus."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les rôles de l'humus",
+          "stepTheme": "Retenir : relier les rôles de l'humus",
+          "stepBadge": "Retenir : relier les rôles de l'humus",
+          "paragraphText": "L'humus agit sur les trois propriétés du sol.\nAvant de continuer, vérifie que tu sais relier chaque propriété au rôle de l'humus, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_relier",
+            "type": "match",
+            "prompt": "Amendement humifère et rôle de l'humus : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Humus",
+                "right": "Matière organique brune ou noirâtre"
+              },
+              {
+                "left": "Rôle physique de l'humus",
+                "right": "Forme le complexe argilo-humique"
+              },
+              {
+                "left": "Rôle chimique de l'humus",
+                "right": "Libère des éléments minéraux"
+              },
+              {
+                "left": "Rôle biologique de l'humus",
+                "right": "Nourrit les micro-organismes"
+              }
+            ],
+            "explanation": "L'humus est une matière organique brune ou noirâtre. Sur le plan physique, il s'associe à l'argile en complexe argilo-humique ; sur le plan chimique, sa minéralisation libère des éléments minéraux ; sur le plan biologique, il nourrit les micro-organismes du sol."
+          }
         }
       ],
       "exercises": [
@@ -1183,6 +1439,30 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon présente les amendements humifères comme servant de supports et d’aliments aux micro-organismes et comme source de l’humus."
+        },
+        {
+          "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_relier",
+          "type": "match",
+          "prompt": "Amendement humifère et rôle de l'humus : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Humus",
+              "right": "Matière organique brune ou noirâtre"
+            },
+            {
+              "left": "Rôle physique de l'humus",
+              "right": "Forme le complexe argilo-humique"
+            },
+            {
+              "left": "Rôle chimique de l'humus",
+              "right": "Libère des éléments minéraux"
+            },
+            {
+              "left": "Rôle biologique de l'humus",
+              "right": "Nourrit les micro-organismes"
+            }
+          ],
+          "explanation": "L'humus est une matière organique brune ou noirâtre. Sur le plan physique, il s'associe à l'argile en complexe argilo-humique ; sur le plan chimique, sa minéralisation libère des éléments minéraux ; sur le plan biologique, il nourrit les micro-organismes du sol."
         }
       ]
     },
@@ -1351,6 +1631,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On compare les rendements : 5900 kg par hectare avec la légumineuse, contre 3800 avec l’engrais azoté et 2100 pour le témoin."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les techniques de protection",
+          "stepTheme": "Retenir : relier les techniques de protection",
+          "stepBadge": "Retenir : relier les techniques de protection",
+          "paragraphText": "Chaque technique protège le sol contre un danger précis.\nAvant de continuer, vérifie que tu sais relier chaque technique à ce qui la définit, de tête.",
+          "exercise": {
+            "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_relier",
+            "type": "match",
+            "prompt": "Techniques de protection des sols : relie chaque technique à ce qui la définit.",
+            "pairs": [
+              {
+                "left": "Paillage",
+                "right": "Couverture de paille sur le sol"
+              },
+              {
+                "left": "Terrassement",
+                "right": "Cultures en escaliers sur une pente"
+              },
+              {
+                "left": "Engazonnement",
+                "right": "Plante de couverture contre l'érosion"
+              },
+              {
+                "left": "Assolement",
+                "right": "Alternance de cultures aux besoins différents"
+              }
+            ],
+            "explanation": "Le paillage couvre le sol de paille contre la battance et l'érosion. Le terrassement aménage une pente en terrasses pour freiner le ruissellement. L'engazonnement couvre le sol d'une plante de couverture. L'assolement fait alterner des cultures aux besoins minéraux différents. La jachère met le sol au repos."
+          }
         }
       ],
       "exercises": [
@@ -1444,6 +1756,30 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On compare les rendements : 5900 kg par hectare avec la légumineuse, contre 3800 avec l’engrais azoté et 2100 pour le témoin."
+        },
+        {
+          "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_relier",
+          "type": "match",
+          "prompt": "Techniques de protection des sols : relie chaque technique à ce qui la définit.",
+          "pairs": [
+            {
+              "left": "Paillage",
+              "right": "Couverture de paille sur le sol"
+            },
+            {
+              "left": "Terrassement",
+              "right": "Cultures en escaliers sur une pente"
+            },
+            {
+              "left": "Engazonnement",
+              "right": "Plante de couverture contre l'érosion"
+            },
+            {
+              "left": "Assolement",
+              "right": "Alternance de cultures aux besoins différents"
+            }
+          ],
+          "explanation": "Le paillage couvre le sol de paille contre la battance et l'érosion. Le terrassement aménage une pente en terrasses pour freiner le ruissellement. L'engazonnement couvre le sol d'une plante de couverture. L'assolement fait alterner des cultures aux besoins minéraux différents. La jachère met le sol au repos."
         }
       ]
     }

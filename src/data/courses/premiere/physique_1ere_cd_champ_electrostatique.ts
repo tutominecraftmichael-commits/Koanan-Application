@@ -159,6 +159,38 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Deux corps électrisés exercent ces forces « l’un sur l’autre » : chaque corps agit sur l’autre, l’action est réciproque."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les interactions électriques",
+          "stepTheme": "Retenir : relier les interactions électriques",
+          "stepBadge": "Retenir : relier les interactions électriques",
+          "paragraphText": "Les charges agissent à distance, sans contact.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l10_champ_electrostatique_p01_relier",
+            "type": "match",
+            "prompt": "La force électrostatique entre deux corps électrisés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Charges de même signe",
+                "right": "Se repoussent"
+              },
+              {
+                "left": "Charges de signes opposés",
+                "right": "S'attirent"
+              },
+              {
+                "left": "Force électrostatique",
+                "right": "Force à distance, sans contact"
+              },
+              {
+                "left": "Éclair d'orage",
+                "right": "Décharge entre nuages chargés"
+              }
+            ],
+            "explanation": "Deux charges de même signe se repoussent ; deux charges de signes opposés s'attirent. Ces forces s'exercent à distance, sans contact, et l'interaction est réciproque. Les éclairs d'orage sont des décharges entre nuages électrisés."
+          }
         }
       ],
       "exercises": [
@@ -239,6 +271,30 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Deux corps électrisés exercent ces forces « l’un sur l’autre » : chaque corps agit sur l’autre, l’action est réciproque."
+        },
+        {
+          "id": "premiere_c_physique_l10_champ_electrostatique_p01_relier",
+          "type": "match",
+          "prompt": "La force électrostatique entre deux corps électrisés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Charges de même signe",
+              "right": "Se repoussent"
+            },
+            {
+              "left": "Charges de signes opposés",
+              "right": "S'attirent"
+            },
+            {
+              "left": "Force électrostatique",
+              "right": "Force à distance, sans contact"
+            },
+            {
+              "left": "Éclair d'orage",
+              "right": "Décharge entre nuages chargés"
+            }
+          ],
+          "explanation": "Deux charges de même signe se repoussent ; deux charges de signes opposés s'attirent. Ces forces s'exercent à distance, sans contact, et l'interaction est réciproque. Les éclairs d'orage sont des décharges entre nuages électrisés."
         }
       ]
     },
@@ -397,6 +453,38 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "$\\vec{E}(M)$ est créé par le corps électrisé et ne dépend pas des charges placées en M : il existe même sans charge d’épreuve."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier champ et force",
+          "stepTheme": "Retenir : relier champ et force",
+          "stepBadge": "Retenir : relier champ et force",
+          "paragraphText": "Le champ existe au point M même sans charge d'épreuve.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l10_champ_electrostatique_p02_relier",
+            "type": "match",
+            "prompt": "Le champ électrostatique (exemples dans un champ de $2 \\times 10^{3}$ V/m : une force de $6 \\times 10^{-3}$ N dans le sens du champ, puis une force de $2 \\times 10^{-3}$ N de sens contraire) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\vec{E}(M)$",
+                "right": "$\\frac{\\vec{F}}{q}$"
+              },
+              {
+                "left": "Force subie par une charge en M",
+                "right": "$q \\times \\vec{E}(M)$"
+              },
+              {
+                "left": "Charge qui subit $6 \\times 10^{-3}$ N",
+                "right": "$3 \\times 10^{-6}$ C"
+              },
+              {
+                "left": "Charge qui subit $2 \\times 10^{-3}$ N en sens contraire",
+                "right": "$-10^{-6}$ C"
+              }
+            ],
+            "explanation": "$\\vec{E}(M) = \\frac{\\vec{F}}{q}$ ne dépend pas de la charge d'épreuve ; une charge en M subit $\\vec{F} = q\\vec{E}$. Force dans le sens du champ : $q = \\frac{6 \\times 10^{-3}}{2 \\times 10^{3}} = 3 \\times 10^{-6}$ C. Force de sens contraire : la charge est négative, $q = -\\frac{2 \\times 10^{-3}}{2 \\times 10^{3}} = -10^{-6}$ C."
+          }
         }
       ],
       "exercises": [
@@ -477,6 +565,30 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "$\\vec{E}(M)$ est créé par le corps électrisé et ne dépend pas des charges placées en M : il existe même sans charge d’épreuve."
+        },
+        {
+          "id": "premiere_c_physique_l10_champ_electrostatique_p02_relier",
+          "type": "match",
+          "prompt": "Le champ électrostatique (exemples dans un champ de $2 \\times 10^{3}$ V/m : une force de $6 \\times 10^{-3}$ N dans le sens du champ, puis une force de $2 \\times 10^{-3}$ N de sens contraire) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\vec{E}(M)$",
+              "right": "$\\frac{\\vec{F}}{q}$"
+            },
+            {
+              "left": "Force subie par une charge en M",
+              "right": "$q \\times \\vec{E}(M)$"
+            },
+            {
+              "left": "Charge qui subit $6 \\times 10^{-3}$ N",
+              "right": "$3 \\times 10^{-6}$ C"
+            },
+            {
+              "left": "Charge qui subit $2 \\times 10^{-3}$ N en sens contraire",
+              "right": "$-10^{-6}$ C"
+            }
+          ],
+          "explanation": "$\\vec{E}(M) = \\frac{\\vec{F}}{q}$ ne dépend pas de la charge d'épreuve ; une charge en M subit $\\vec{F} = q\\vec{E}$. Force dans le sens du champ : $q = \\frac{6 \\times 10^{-3}}{2 \\times 10^{3}} = 3 \\times 10^{-6}$ C. Force de sens contraire : la charge est négative, $q = -\\frac{2 \\times 10^{-3}}{2 \\times 10^{3}} = -10^{-6}$ C."
         }
       ]
     },
@@ -630,6 +742,38 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "La valeur de la force s’écrit F = |q| × E : on utilise la valeur absolue de la charge, et la valeur du champ est positive."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les caractéristiques du champ",
+          "stepTheme": "Retenir : relier les caractéristiques du champ",
+          "stepBadge": "Retenir : relier les caractéristiques du champ",
+          "paragraphText": "Le sens du champ dépend du signe de la charge.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l10_champ_electrostatique_p03_relier",
+            "type": "match",
+            "prompt": "Caractéristiques du vecteur champ électrostatique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Direction de $\\vec{E}$",
+                "right": "Celle de la force subie en M"
+              },
+              {
+                "left": "Charge positive",
+                "right": "$\\vec{E}$ de même sens que la force"
+              },
+              {
+                "left": "Charge négative",
+                "right": "$\\vec{E}$ de sens contraire à la force"
+              },
+              {
+                "left": "Valeur du champ",
+                "right": "$E = \\frac{F}{|q|}$"
+              }
+            ],
+            "explanation": "$\\vec{E}$ a la direction de la force subie en M. Son sens est celui de la force si la charge est positive, contraire si elle est négative. Sa valeur $E = \\frac{F}{|q|}$, toujours positive, s'exprime en N/C ou en V/m."
+          }
         }
       ],
       "exercises": [
@@ -710,6 +854,30 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "La valeur de la force s’écrit F = |q| × E : on utilise la valeur absolue de la charge, et la valeur du champ est positive."
+        },
+        {
+          "id": "premiere_c_physique_l10_champ_electrostatique_p03_relier",
+          "type": "match",
+          "prompt": "Caractéristiques du vecteur champ électrostatique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Direction de $\\vec{E}$",
+              "right": "Celle de la force subie en M"
+            },
+            {
+              "left": "Charge positive",
+              "right": "$\\vec{E}$ de même sens que la force"
+            },
+            {
+              "left": "Charge négative",
+              "right": "$\\vec{E}$ de sens contraire à la force"
+            },
+            {
+              "left": "Valeur du champ",
+              "right": "$E = \\frac{F}{|q|}$"
+            }
+          ],
+          "explanation": "$\\vec{E}$ a la direction de la force subie en M. Son sens est celui de la force si la charge est positive, contraire si elle est négative. Sa valeur $E = \\frac{F}{|q|}$, toujours positive, s'exprime en N/C ou en V/m."
         }
       ]
     },
@@ -857,6 +1025,38 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Par définition, une ligne de champ est tangente au vecteur champ en chacun de ses points."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les spectres",
+          "stepTheme": "Retenir : relier les spectres",
+          "stepBadge": "Retenir : relier les spectres",
+          "paragraphText": "Les lignes de champ dessinent le spectre électrostatique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l10_champ_electrostatique_p04_relier",
+            "type": "match",
+            "prompt": "Lignes de champ et spectres électrostatiques : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ligne de champ",
+                "right": "Tangente au vecteur champ en chaque point"
+              },
+              {
+                "left": "Spectre radial divergent",
+                "right": "Lignes qui s'éloignent de la charge"
+              },
+              {
+                "left": "Spectre radial convergent",
+                "right": "Lignes dirigées vers la charge"
+              },
+              {
+                "left": "Ligne de champ et trajectoire",
+                "right": "Pas la même chose"
+              }
+            ],
+            "explanation": "Une ligne de champ est tangente au vecteur champ en chaque point et orientée dans son sens. Autour d'une charge positive, le spectre est radial divergent ; autour d'une charge négative, radial convergent. Une ligne de champ n'est pas la trajectoire d'une particule."
+          }
         }
       ],
       "exercises": [
@@ -937,6 +1137,30 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Par définition, une ligne de champ est tangente au vecteur champ en chacun de ses points."
+        },
+        {
+          "id": "premiere_c_physique_l10_champ_electrostatique_p04_relier",
+          "type": "match",
+          "prompt": "Lignes de champ et spectres électrostatiques : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ligne de champ",
+              "right": "Tangente au vecteur champ en chaque point"
+            },
+            {
+              "left": "Spectre radial divergent",
+              "right": "Lignes qui s'éloignent de la charge"
+            },
+            {
+              "left": "Spectre radial convergent",
+              "right": "Lignes dirigées vers la charge"
+            },
+            {
+              "left": "Ligne de champ et trajectoire",
+              "right": "Pas la même chose"
+            }
+          ],
+          "explanation": "Une ligne de champ est tangente au vecteur champ en chaque point et orientée dans son sens. Autour d'une charge positive, le spectre est radial divergent ; autour d'une charge négative, radial convergent. Une ligne de champ n'est pas la trajectoire d'une particule."
         }
       ]
     },
@@ -1091,6 +1315,38 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "5 cm = $0{,}05$ m ; avec U = 100 V, on obtient bien E = 100 / 0,05 = 2 000 V/m."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le champ uniforme",
+          "stepTheme": "Retenir : relier le champ uniforme",
+          "stepBadge": "Retenir : relier le champ uniforme",
+          "paragraphText": "Entre deux plaques, le champ est le même partout.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l10_champ_electrostatique_p05_relier",
+            "type": "match",
+            "prompt": "Le champ uniforme entre deux plaques (exemple : plaques distantes de 5 cm, champ de 2 000 V/m) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Valeur du champ uniforme",
+                "right": "$E = \\frac{U}{d}$"
+              },
+              {
+                "left": "Sens du champ entre les plaques",
+                "right": "De la plaque + vers la plaque −"
+              },
+              {
+                "left": "Tension entre les plaques de l'exemple",
+                "right": "100 V"
+              },
+              {
+                "left": "Force sur une charge dans ce champ",
+                "right": "Constante"
+              }
+            ],
+            "explanation": "Entre deux plaques parallèles, le champ est uniforme : lignes parallèles, perpendiculaires aux plaques, de la plaque positive vers la négative. $E = \\frac{U}{d}$ avec d en mètres : $U = E \\times d = 2\\,000 \\times 0{,}05 = 100$ V. La force $F = qE$ y est constante."
+          }
         }
       ],
       "exercises": [
@@ -1171,6 +1427,30 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "5 cm = $0{,}05$ m ; avec U = 100 V, on obtient bien E = 100 / 0,05 = 2 000 V/m."
+        },
+        {
+          "id": "premiere_c_physique_l10_champ_electrostatique_p05_relier",
+          "type": "match",
+          "prompt": "Le champ uniforme entre deux plaques (exemple : plaques distantes de 5 cm, champ de 2 000 V/m) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Valeur du champ uniforme",
+              "right": "$E = \\frac{U}{d}$"
+            },
+            {
+              "left": "Sens du champ entre les plaques",
+              "right": "De la plaque + vers la plaque −"
+            },
+            {
+              "left": "Tension entre les plaques de l'exemple",
+              "right": "100 V"
+            },
+            {
+              "left": "Force sur une charge dans ce champ",
+              "right": "Constante"
+            }
+          ],
+          "explanation": "Entre deux plaques parallèles, le champ est uniforme : lignes parallèles, perpendiculaires aux plaques, de la plaque positive vers la négative. $E = \\frac{U}{d}$ avec d en mètres : $U = E \\times d = 2\\,000 \\times 0{,}05 = 100$ V. La force $F = qE$ y est constante."
         }
       ]
     },
@@ -1330,6 +1610,38 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Dans un champ de 2 000 V/m, F = $1{,}6 \\times 10^{-19} \\times 2000$ = $3{,}2 \\times 10^{-16}$ N, alors que le poids vaut environ $9{,}1 \\times 10^{-30}$ N : le poids est négligeable devant la force électrostatique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le pendule électrostatique",
+          "stepTheme": "Retenir : relier le pendule électrostatique",
+          "stepBadge": "Retenir : relier le pendule électrostatique",
+          "paragraphText": "À l'équilibre, le fil incliné révèle la force électrique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_physique_l10_champ_electrostatique_p06_relier",
+            "type": "match",
+            "prompt": "Le pendule électrostatique (sphère de 0,1 g, fil incliné de 30°, champ de 2 000 V/m, g = 10 N/kg) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Force à l'équilibre",
+                "right": "$F = m g \\tan\\alpha$"
+              },
+              {
+                "left": "Force sur la sphère",
+                "right": "$5{,}77 \\times 10^{-4}$ N"
+              },
+              {
+                "left": "Valeur absolue de la charge",
+                "right": "$\\frac{F}{E} \\approx 2{,}88 \\times 10^{-7}$ C"
+              },
+              {
+                "left": "Espace champ électrostatique",
+                "right": "Tout corps chargé y subit une force"
+              }
+            ],
+            "explanation": "À l'équilibre, $F = m g \\tan\\alpha = 10^{-4} \\times 10 \\times \\tan 30° \\approx 5{,}77 \\times 10^{-4}$ N. Puis $|q| = \\frac{F}{E} = \\frac{5{,}77 \\times 10^{-4}}{2\\,000} \\approx 2{,}88 \\times 10^{-7}$ C ; le sens de la déviation donne le signe. Ne néglige le poids d'une particule qu'après l'avoir comparé à la force électrique."
+          }
         }
       ],
       "exercises": [
@@ -1410,6 +1722,30 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Dans un champ de 2 000 V/m, F = $1{,}6 \\times 10^{-19} \\times 2000$ = $3{,}2 \\times 10^{-16}$ N, alors que le poids vaut environ $9{,}1 \\times 10^{-30}$ N : le poids est négligeable devant la force électrostatique."
+        },
+        {
+          "id": "premiere_c_physique_l10_champ_electrostatique_p06_relier",
+          "type": "match",
+          "prompt": "Le pendule électrostatique (sphère de 0,1 g, fil incliné de 30°, champ de 2 000 V/m, g = 10 N/kg) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Force à l'équilibre",
+              "right": "$F = m g \\tan\\alpha$"
+            },
+            {
+              "left": "Force sur la sphère",
+              "right": "$5{,}77 \\times 10^{-4}$ N"
+            },
+            {
+              "left": "Valeur absolue de la charge",
+              "right": "$\\frac{F}{E} \\approx 2{,}88 \\times 10^{-7}$ C"
+            },
+            {
+              "left": "Espace champ électrostatique",
+              "right": "Tout corps chargé y subit une force"
+            }
+          ],
+          "explanation": "À l'équilibre, $F = m g \\tan\\alpha = 10^{-4} \\times 10 \\times \\tan 30° \\approx 5{,}77 \\times 10^{-4}$ N. Puis $|q| = \\frac{F}{E} = \\frac{5{,}77 \\times 10^{-4}}{2\\,000} \\approx 2{,}88 \\times 10^{-7}$ C ; le sens de la déviation donne le signe. Ne néglige le poids d'une particule qu'après l'avoir comparé à la force électrique."
         }
       ]
     }

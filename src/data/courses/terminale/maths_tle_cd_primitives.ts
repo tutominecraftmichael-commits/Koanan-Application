@@ -10,7 +10,9 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
     "terminale_d"
   ],
   "order": 4,
-  "orderForGrades": {"terminale_c":4.5},
+  "orderForGrades": {
+    "terminale_c": 4.5
+  },
   "title": "Leçon 4 : Primitives",
   "summary": "Notion de primitive, ensemble des primitives, primitive vérifiant une condition initiale, primitives usuelles, opérations et compositions, et application à l'optimisation du coût d'un trajet.",
   "contentVersion": 2,
@@ -166,6 +168,38 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$ et $P$ n'est même pas définie en $0$ : $P$ n'est pas une primitive de $f$ sur $\\mathbb{R}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la notion de primitive",
+          "stepTheme": "Retenir : relier la notion de primitive",
+          "stepBadge": "Retenir : relier la notion de primitive",
+          "paragraphText": "Une primitive est une fonction dont la dérivée est f.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_primitives_p01_relier",
+            "type": "match",
+            "prompt": "Notion de primitive : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$F$ primitive de $f$ sur $I$",
+                "right": "$F' = f$ sur $I$"
+              },
+              {
+                "left": "$x^3 + x - 9$",
+                "right": "Une primitive de $3x^2 + 1$"
+              },
+              {
+                "left": "$x^2 + 5x - 7$",
+                "right": "Une primitive de $2x + 5$"
+              },
+              {
+                "left": "Fonction continue sur un intervalle",
+                "right": "Admet des primitives"
+              }
+            ],
+            "explanation": "$F$ est une primitive de $f$ sur $I$ si $F$ est dérivable et $F' = f$. On vérifie en dérivant : $(x^3 + x - 9)' = 3x^2 + 1$ et $(x^2 + 5x - 7)' = 2x + 5$. Toute fonction continue sur un intervalle admet des primitives."
+          }
         }
       ],
       "exercises": [
@@ -246,6 +280,30 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$ et $P$ n'est même pas définie en $0$ : $P$ n'est pas une primitive de $f$ sur $\\mathbb{R}$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_primitives_p01_relier",
+          "type": "match",
+          "prompt": "Notion de primitive : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$F$ primitive de $f$ sur $I$",
+              "right": "$F' = f$ sur $I$"
+            },
+            {
+              "left": "$x^3 + x - 9$",
+              "right": "Une primitive de $3x^2 + 1$"
+            },
+            {
+              "left": "$x^2 + 5x - 7$",
+              "right": "Une primitive de $2x + 5$"
+            },
+            {
+              "left": "Fonction continue sur un intervalle",
+              "right": "Admet des primitives"
+            }
+          ],
+          "explanation": "$F$ est une primitive de $f$ sur $I$ si $F$ est dérivable et $F' = f$. On vérifie en dérivant : $(x^3 + x - 9)' = 3x^2 + 1$ et $(x^2 + 5x - 7)' = 2x + 5$. Toute fonction continue sur un intervalle admet des primitives."
         }
       ]
     },
@@ -399,6 +457,38 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Sans condition initiale, il y a une infinité de primitives ($F + c$) ; la condition initiale fixe $c$ et sélectionne une primitive unique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier primitives et condition initiale",
+          "stepTheme": "Retenir : relier primitives et condition initiale",
+          "stepBadge": "Retenir : relier primitives et condition initiale",
+          "paragraphText": "Les primitives diffèrent d'une constante ; une condition la fixe.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_primitives_p02_relier",
+            "type": "match",
+            "prompt": "Ensemble des primitives et condition initiale : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Toutes les primitives de $f$",
+                "right": "$F + c$, $c$ réel"
+              },
+              {
+                "left": "Primitive de $-\\frac{1}{x^2}$ sur $]0 ; +\\infty[$",
+                "right": "$\\frac{1}{x}$"
+              },
+              {
+                "left": "Primitive de $x^2 - x$",
+                "right": "$\\frac{x^3}{3} - \\frac{x^2}{2}$"
+              },
+              {
+                "left": "Condition $F(x_0) = y_0$",
+                "right": "Une seule primitive"
+              }
+            ],
+            "explanation": "Si $F$ est une primitive de $f$, toutes les primitives sont $F + c$. $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$ et $\\left(\\frac{x^3}{3} - \\frac{x^2}{2}\\right)' = x^2 - x$. Une condition initiale fixe la constante $c$ : il n'y a plus qu'une primitive."
+          }
         }
       ],
       "exercises": [
@@ -479,6 +569,30 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sans condition initiale, il y a une infinité de primitives ($F + c$) ; la condition initiale fixe $c$ et sélectionne une primitive unique."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_primitives_p02_relier",
+          "type": "match",
+          "prompt": "Ensemble des primitives et condition initiale : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Toutes les primitives de $f$",
+              "right": "$F + c$, $c$ réel"
+            },
+            {
+              "left": "Primitive de $-\\frac{1}{x^2}$ sur $]0 ; +\\infty[$",
+              "right": "$\\frac{1}{x}$"
+            },
+            {
+              "left": "Primitive de $x^2 - x$",
+              "right": "$\\frac{x^3}{3} - \\frac{x^2}{2}$"
+            },
+            {
+              "left": "Condition $F(x_0) = y_0$",
+              "right": "Une seule primitive"
+            }
+          ],
+          "explanation": "Si $F$ est une primitive de $f$, toutes les primitives sont $F + c$. $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$ et $\\left(\\frac{x^3}{3} - \\frac{x^2}{2}\\right)' = x^2 - x$. Une condition initiale fixe la constante $c$ : il n'y a plus qu'une primitive."
         }
       ]
     },
@@ -636,6 +750,38 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Pour $r = -1$, on aurait $r + 1 = 0$ : la formule donnerait une division par zéro. La primitive de $\\frac{1}{x}$ est $\\ln|x|$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les primitives usuelles",
+          "stepTheme": "Retenir : relier les primitives usuelles",
+          "stepBadge": "Retenir : relier les primitives usuelles",
+          "paragraphText": "Il faut connaître par cœur les primitives des fonctions de référence.\nAvant de continuer, vérifie que tu sais relier chaque fonction à une primitive, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_primitives_p03_relier",
+            "type": "match",
+            "prompt": "Primitives des fonctions usuelles : relie chaque fonction à une de ses primitives.",
+            "pairs": [
+              {
+                "left": "$\\frac{1}{x^5}$",
+                "right": "$-\\frac{1}{4x^4}$"
+              },
+              {
+                "left": "$\\frac{1}{\\sqrt{x}}$",
+                "right": "$2\\sqrt{x}$"
+              },
+              {
+                "left": "$\\sin x$",
+                "right": "$-\\cos x$"
+              },
+              {
+                "left": "$\\frac{1}{\\cos^2 x}$",
+                "right": "$\\tan x$"
+              }
+            ],
+            "explanation": "$x^{-5}$ a pour primitive $\\frac{x^{-4}}{-4} = -\\frac{1}{4x^4}$. $(2\\sqrt{x})' = \\frac{1}{\\sqrt{x}}$. $(-\\cos x)' = \\sin x$ et $(\\tan x)' = \\frac{1}{\\cos^2 x}$. La règle des puissances ne marche pas pour $r = -1$."
+          }
         }
       ],
       "exercises": [
@@ -716,6 +862,30 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Pour $r = -1$, on aurait $r + 1 = 0$ : la formule donnerait une division par zéro. La primitive de $\\frac{1}{x}$ est $\\ln|x|$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_primitives_p03_relier",
+          "type": "match",
+          "prompt": "Primitives des fonctions usuelles : relie chaque fonction à une de ses primitives.",
+          "pairs": [
+            {
+              "left": "$\\frac{1}{x^5}$",
+              "right": "$-\\frac{1}{4x^4}$"
+            },
+            {
+              "left": "$\\frac{1}{\\sqrt{x}}$",
+              "right": "$2\\sqrt{x}$"
+            },
+            {
+              "left": "$\\sin x$",
+              "right": "$-\\cos x$"
+            },
+            {
+              "left": "$\\frac{1}{\\cos^2 x}$",
+              "right": "$\\tan x$"
+            }
+          ],
+          "explanation": "$x^{-5}$ a pour primitive $\\frac{x^{-4}}{-4} = -\\frac{1}{4x^4}$. $(2\\sqrt{x})' = \\frac{1}{\\sqrt{x}}$. $(-\\cos x)' = \\sin x$ et $(\\tan x)' = \\frac{1}{\\cos^2 x}$. La règle des puissances ne marche pas pour $r = -1$."
         }
       ]
     },
@@ -869,6 +1039,38 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "On décompose $f(x) = x^2 - \\frac{3}{2}x^{-3} + 4x^{-4}$ puis on primitive terme à terme : $\\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les opérations sur les primitives",
+          "stepTheme": "Retenir : relier les opérations sur les primitives",
+          "stepBadge": "Retenir : relier les opérations sur les primitives",
+          "paragraphText": "On primitive terme à terme, en gardant les constantes.\nAvant de continuer, vérifie que tu sais relier chaque fonction à une primitive, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_primitives_p04_relier",
+            "type": "match",
+            "prompt": "Opérations sur les primitives : relie chaque fonction à une de ses primitives.",
+            "pairs": [
+              {
+                "left": "$x + \\sin x$",
+                "right": "$\\frac{x^2}{2} - \\cos x$"
+              },
+              {
+                "left": "$\\sin x + \\cos x$",
+                "right": "$-\\cos x + \\sin x$"
+              },
+              {
+                "left": "$8x^2 + 5x - 9$",
+                "right": "$\\frac{8}{3}x^3 + \\frac{5}{2}x^2 - 9x$"
+              },
+              {
+                "left": "$\\frac{2x^6 - 3x + 8}{2x^4}$",
+                "right": "$\\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3}$"
+              }
+            ],
+            "explanation": "La primitive d'une somme est la somme des primitives, et $ku$ a pour primitive $kU$. Pour le quotient, on décompose d'abord : $x^2 - \\frac{3}{2}x^{-3} + 4x^{-4}$, puis on primitive chaque puissance."
+          }
         }
       ],
       "exercises": [
@@ -949,6 +1151,30 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "On décompose $f(x) = x^2 - \\frac{3}{2}x^{-3} + 4x^{-4}$ puis on primitive terme à terme : $\\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_primitives_p04_relier",
+          "type": "match",
+          "prompt": "Opérations sur les primitives : relie chaque fonction à une de ses primitives.",
+          "pairs": [
+            {
+              "left": "$x + \\sin x$",
+              "right": "$\\frac{x^2}{2} - \\cos x$"
+            },
+            {
+              "left": "$\\sin x + \\cos x$",
+              "right": "$-\\cos x + \\sin x$"
+            },
+            {
+              "left": "$8x^2 + 5x - 9$",
+              "right": "$\\frac{8}{3}x^3 + \\frac{5}{2}x^2 - 9x$"
+            },
+            {
+              "left": "$\\frac{2x^6 - 3x + 8}{2x^4}$",
+              "right": "$\\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3}$"
+            }
+          ],
+          "explanation": "La primitive d'une somme est la somme des primitives, et $ku$ a pour primitive $kU$. Pour le quotient, on décompose d'abord : $x^2 - \\frac{3}{2}x^{-3} + 4x^{-4}$, puis on primitive chaque puissance."
         }
       ]
     },
@@ -1107,6 +1333,38 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Avec $u(x) = x^2+x+1$, $h = \\frac{u'}{\\sqrt{u}}$ : une primitive est $2\\sqrt{u} = 2\\sqrt{x^2+x+1}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les primitives par composition",
+          "stepTheme": "Retenir : relier les primitives par composition",
+          "stepBadge": "Retenir : relier les primitives par composition",
+          "paragraphText": "On reconnaît u' multiplié par une fonction de u.\nAvant de continuer, vérifie que tu sais relier chaque fonction à une primitive, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_primitives_p05_relier",
+            "type": "match",
+            "prompt": "Primitives par composition : relie chaque fonction à une de ses primitives.",
+            "pairs": [
+              {
+                "left": "$3\\sin 2x$",
+                "right": "$-\\frac{3}{2}\\cos 2x$"
+              },
+              {
+                "left": "$\\frac{3}{(3x + 5)^2}$",
+                "right": "$-\\frac{1}{3x + 5}$"
+              },
+              {
+                "left": "$(2x + 1)(x^2 + x + 6)^3$",
+                "right": "$\\frac{1}{4}(x^2 + x + 6)^4$"
+              },
+              {
+                "left": "$\\frac{2x + 1}{\\sqrt{x^2 + x + 1}}$",
+                "right": "$2\\sqrt{x^2 + x + 1}$"
+              }
+            ],
+            "explanation": "$\\sin(ax)$ a pour primitive $-\\frac{1}{a}\\cos(ax)$. $\\frac{u'}{u^2}$ a pour primitive $-\\frac{1}{u}$. $u'u^3$ a pour primitive $\\frac{u^4}{4}$. $\\frac{u'}{\\sqrt{u}}$ a pour primitive $2\\sqrt{u}$. Ici, $u' = 3$ ou $u' = 2x + 1$ est bien présent."
+          }
         }
       ],
       "exercises": [
@@ -1187,6 +1445,30 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Avec $u(x) = x^2+x+1$, $h = \\frac{u'}{\\sqrt{u}}$ : une primitive est $2\\sqrt{u} = 2\\sqrt{x^2+x+1}$."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_primitives_p05_relier",
+          "type": "match",
+          "prompt": "Primitives par composition : relie chaque fonction à une de ses primitives.",
+          "pairs": [
+            {
+              "left": "$3\\sin 2x$",
+              "right": "$-\\frac{3}{2}\\cos 2x$"
+            },
+            {
+              "left": "$\\frac{3}{(3x + 5)^2}$",
+              "right": "$-\\frac{1}{3x + 5}$"
+            },
+            {
+              "left": "$(2x + 1)(x^2 + x + 6)^3$",
+              "right": "$\\frac{1}{4}(x^2 + x + 6)^4$"
+            },
+            {
+              "left": "$\\frac{2x + 1}{\\sqrt{x^2 + x + 1}}$",
+              "right": "$2\\sqrt{x^2 + x + 1}$"
+            }
+          ],
+          "explanation": "$\\sin(ax)$ a pour primitive $-\\frac{1}{a}\\cos(ax)$. $\\frac{u'}{u^2}$ a pour primitive $-\\frac{1}{u}$. $u'u^3$ a pour primitive $\\frac{u^4}{4}$. $\\frac{u'}{\\sqrt{u}}$ a pour primitive $2\\sqrt{u}$. Ici, $u' = 3$ ou $u' = 2x + 1$ est bien présent."
         }
       ]
     },
@@ -1341,6 +1623,38 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le minimum de $P$ est $P(\\sqrt{1350}) \\approx 220500$ F CFA."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le coût du trajet",
+          "stepTheme": "Retenir : relier le coût du trajet",
+          "stepBadge": "Retenir : relier le coût du trajet",
+          "paragraphText": "On modélise un coût, puis on le minimise avec la dérivée.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_c_maths_numerique_l04_primitives_p06_relier",
+            "type": "match",
+            "prompt": "Trajet de $1500$ km à la vitesse $v$, coût total $P(v) = \\frac{4050000}{v} + 3000v$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Durée du trajet",
+                "right": "$\\frac{1500}{v}$ heures"
+              },
+              {
+                "left": "$P'(v)$",
+                "right": "$-\\frac{4050000}{v^2} + 3000$"
+              },
+              {
+                "left": "Vitesse qui minimise $P$",
+                "right": "$v = \\sqrt{1350}$"
+              },
+              {
+                "left": "Coût minimal",
+                "right": "Environ $220500$ F"
+              }
+            ],
+            "explanation": "La durée est $\\frac{1500}{v}$ heures. $P'(v) = -\\frac{4050000}{v^2} + 3000$ s'annule quand $v^2 = 1350$, et $P'$ passe de négatif à positif : minimum en $v = \\sqrt{1350} \\approx 36{,}7$ km/h. Le coût minimal est alors d'environ $220500$ F."
+          }
         }
       ],
       "exercises": [
@@ -1421,6 +1735,30 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le minimum de $P$ est $P(\\sqrt{1350}) \\approx 220500$ F CFA."
+        },
+        {
+          "id": "terminale_c_maths_numerique_l04_primitives_p06_relier",
+          "type": "match",
+          "prompt": "Trajet de $1500$ km à la vitesse $v$, coût total $P(v) = \\frac{4050000}{v} + 3000v$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Durée du trajet",
+              "right": "$\\frac{1500}{v}$ heures"
+            },
+            {
+              "left": "$P'(v)$",
+              "right": "$-\\frac{4050000}{v^2} + 3000$"
+            },
+            {
+              "left": "Vitesse qui minimise $P$",
+              "right": "$v = \\sqrt{1350}$"
+            },
+            {
+              "left": "Coût minimal",
+              "right": "Environ $220500$ F"
+            }
+          ],
+          "explanation": "La durée est $\\frac{1500}{v}$ heures. $P'(v) = -\\frac{4050000}{v^2} + 3000$ s'annule quand $v^2 = 1350$, et $P'$ passe de négatif à positif : minimum en $v = \\sqrt{1350} \\approx 36{,}7$ km/h. Le coût minimal est alors d'environ $220500$ F."
         }
       ]
     }

@@ -170,6 +170,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Avec un seul carbone, le méthane $\\mathrm{CH_4}$ est le premier et le plus simple des alcanes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la structure des alcanes",
+          "stepTheme": "Retenir : relier la structure des alcanes",
+          "stepBadge": "Retenir : relier la structure des alcanes",
+          "paragraphText": "Le carbone forme quatre liaisons, en tétraèdre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p01_relier",
+            "type": "match",
+            "prompt": "Généralités sur les alcanes et structure du méthane : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Liaison covalente",
+                "right": "Mise en commun de deux électrons"
+              },
+              {
+                "left": "Valence du carbone",
+                "right": "4"
+              },
+              {
+                "left": "Formule brute des alcanes",
+                "right": "$\\mathrm{C_nH_{2n+2}}$"
+              },
+              {
+                "left": "Géométrie du méthane",
+                "right": "Tétraédrique"
+              }
+            ],
+            "explanation": "Une liaison covalente met en commun deux électrons. La valence d'un atome est le nombre de liaisons qu'il peut former : 4 pour le carbone. Dans un alcane, tous les carbones sont tétraédriques et la formule brute est $\\mathrm{C_nH_{2n+2}}$. Le méthane $\\mathrm{CH_4}$ en est le plus simple."
+          }
         }
       ],
       "exercises": [
@@ -250,6 +282,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Avec un seul carbone, le méthane $\\mathrm{CH_4}$ est le premier et le plus simple des alcanes."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p01_relier",
+          "type": "match",
+          "prompt": "Généralités sur les alcanes et structure du méthane : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Liaison covalente",
+              "right": "Mise en commun de deux électrons"
+            },
+            {
+              "left": "Valence du carbone",
+              "right": "4"
+            },
+            {
+              "left": "Formule brute des alcanes",
+              "right": "$\\mathrm{C_nH_{2n+2}}$"
+            },
+            {
+              "left": "Géométrie du méthane",
+              "right": "Tétraédrique"
+            }
+          ],
+          "explanation": "Une liaison covalente met en commun deux électrons. La valence d'un atome est le nombre de liaisons qu'il peut former : 4 pour le carbone. Dans un alcane, tous les carbones sont tétraédriques et la formule brute est $\\mathrm{C_nH_{2n+2}}$. Le méthane $\\mathrm{CH_4}$ en est le plus simple."
         }
       ]
     },
@@ -403,6 +459,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Deux carbones simplement liés portant chacun 3 hydrogènes : CH₃–CH₃. Les autres formules sont celles de l'éthène, de l'éthyne et du propane."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la chaîne carbonée",
+          "stepTheme": "Retenir : relier la chaîne carbonée",
+          "stepBadge": "Retenir : relier la chaîne carbonée",
+          "paragraphText": "On lit d'abord le squelette de carbones.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p02_relier",
+            "type": "match",
+            "prompt": "L'éthane et la chaîne carbonée : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chaîne carbonée",
+                "right": "Enchaînement des atomes de carbone"
+              },
+              {
+                "left": "Formule brute de l'éthane",
+                "right": "$\\mathrm{C_2H_6}$"
+              },
+              {
+                "left": "Chaîne linéaire",
+                "right": "Carbones liés à la suite, sans boucle"
+              },
+              {
+                "left": "Chaîne ramifiée",
+                "right": "Un carbone lié à 3 ou 4 carbones"
+              }
+            ],
+            "explanation": "La chaîne carbonée est l'enchaînement des carbones d'une molécule. L'éthane $\\mathrm{C_2H_6}$ s'écrit CH₃–CH₃ ; ses deux groupes méthyle tournent autour de la liaison C–C. Une chaîne est linéaire si les carbones se suivent, ramifiée dès qu'un carbone est lié à trois ou quatre autres carbones."
+          }
         }
       ],
       "exercises": [
@@ -483,6 +571,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Deux carbones simplement liés portant chacun 3 hydrogènes : CH₃–CH₃. Les autres formules sont celles de l'éthène, de l'éthyne et du propane."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p02_relier",
+          "type": "match",
+          "prompt": "L'éthane et la chaîne carbonée : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chaîne carbonée",
+              "right": "Enchaînement des atomes de carbone"
+            },
+            {
+              "left": "Formule brute de l'éthane",
+              "right": "$\\mathrm{C_2H_6}$"
+            },
+            {
+              "left": "Chaîne linéaire",
+              "right": "Carbones liés à la suite, sans boucle"
+            },
+            {
+              "left": "Chaîne ramifiée",
+              "right": "Un carbone lié à 3 ou 4 carbones"
+            }
+          ],
+          "explanation": "La chaîne carbonée est l'enchaînement des carbones d'une molécule. L'éthane $\\mathrm{C_2H_6}$ s'écrit CH₃–CH₃ ; ses deux groupes méthyle tournent autour de la liaison C–C. Une chaîne est linéaire si les carbones se suivent, ramifiée dès qu'un carbone est lié à trois ou quatre autres carbones."
         }
       ]
     },
@@ -641,6 +753,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "L'éthyle compte 2 carbones après perte d'un hydrogène de l'éthane : CH₃–CH₂–."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les noms des alcanes",
+          "stepTheme": "Retenir : relier les noms des alcanes",
+          "stepBadge": "Retenir : relier les noms des alcanes",
+          "paragraphText": "Le préfixe compte les carbones, le suffixe donne la famille.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p03_relier",
+            "type": "match",
+            "prompt": "Nommer les alcanes linéaires et les groupes alkyles : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Groupe alkyle",
+                "right": "Alcane qui a perdu un hydrogène"
+              },
+              {
+                "left": "Alcane linéaire à 7 carbones",
+                "right": "Heptane"
+              },
+              {
+                "left": "Groupe éthyle",
+                "right": "CH₃–CH₂–"
+              },
+              {
+                "left": "Groupe isopropyle",
+                "right": "Groupe à 3 carbones ramifié"
+              }
+            ],
+            "explanation": "Un alcane linéaire se nomme par le préfixe du nombre de carbones suivi de « ane » : 7 carbones donnent l'heptane. Les quatre premiers ont un nom d'usage : méthane, éthane, propane, butane. Un groupe alkyle dérive d'un alcane par perte d'un hydrogène, avec le suffixe « yle » : éthyle CH₃–CH₂–. Le propyle est linéaire, l'isopropyle ramifié."
+          }
         }
       ],
       "exercises": [
@@ -721,6 +865,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'éthyle compte 2 carbones après perte d'un hydrogène de l'éthane : CH₃–CH₂–."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p03_relier",
+          "type": "match",
+          "prompt": "Nommer les alcanes linéaires et les groupes alkyles : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Groupe alkyle",
+              "right": "Alcane qui a perdu un hydrogène"
+            },
+            {
+              "left": "Alcane linéaire à 7 carbones",
+              "right": "Heptane"
+            },
+            {
+              "left": "Groupe éthyle",
+              "right": "CH₃–CH₂–"
+            },
+            {
+              "left": "Groupe isopropyle",
+              "right": "Groupe à 3 carbones ramifié"
+            }
+          ],
+          "explanation": "Un alcane linéaire se nomme par le préfixe du nombre de carbones suivi de « ane » : 7 carbones donnent l'heptane. Les quatre premiers ont un nom d'usage : méthane, éthane, propane, butane. Un groupe alkyle dérive d'un alcane par perte d'un hydrogène, avec le suffixe « yle » : éthyle CH₃–CH₂–. Le propyle est linéaire, l'isopropyle ramifié."
         }
       ]
     },
@@ -868,6 +1036,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Quatre carbones en ligne : c'est le butane, sans aucune ramification."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la nomenclature des ramifiés",
+          "stepTheme": "Retenir : relier la nomenclature des ramifiés",
+          "stepBadge": "Retenir : relier la nomenclature des ramifiés",
+          "paragraphText": "Trois étapes, toujours dans le même ordre.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p04_relier",
+            "type": "match",
+            "prompt": "Nommer les alcanes ramifiés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Chaîne principale",
+                "right": "La chaîne la plus longue"
+              },
+              {
+                "left": "Numérotation",
+                "right": "Indices des ramifications les plus petits"
+              },
+              {
+                "left": "Ordre des ramifications",
+                "right": "Alphabétique"
+              },
+              {
+                "left": "Deux ramifications identiques",
+                "right": "Préfixe « di »"
+              }
+            ],
+            "explanation": "On cherche d'abord la chaîne la plus longue, qui donne le nom de base. On la numérote pour que les indices des groupes alkyles soient les plus petits. On cite les ramifications par ordre alphabétique, précédées de leurs indices ; pour des groupes identiques, on utilise di, tri, tétra."
+          }
         }
       ],
       "exercises": [
@@ -948,6 +1148,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Quatre carbones en ligne : c'est le butane, sans aucune ramification."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p04_relier",
+          "type": "match",
+          "prompt": "Nommer les alcanes ramifiés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Chaîne principale",
+              "right": "La chaîne la plus longue"
+            },
+            {
+              "left": "Numérotation",
+              "right": "Indices des ramifications les plus petits"
+            },
+            {
+              "left": "Ordre des ramifications",
+              "right": "Alphabétique"
+            },
+            {
+              "left": "Deux ramifications identiques",
+              "right": "Préfixe « di »"
+            }
+          ],
+          "explanation": "On cherche d'abord la chaîne la plus longue, qui donne le nom de base. On la numérote pour que les indices des groupes alkyles soient les plus petits. On cite les ramifications par ordre alphabétique, précédées de leurs indices ; pour des groupes identiques, on utilise di, tri, tétra."
         }
       ]
     },
@@ -1101,6 +1325,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "On cite les ramifications par ordre alphabétique sur le cycle : 1-éthyl-3-méthylcyclopentane."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier cyclanes et isomères",
+          "stepTheme": "Retenir : relier cyclanes et isomères",
+          "stepBadge": "Retenir : relier cyclanes et isomères",
+          "paragraphText": "Fermer la chaîne fait perdre deux hydrogènes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p05_relier",
+            "type": "match",
+            "prompt": "Les cyclanes et l'isomérie de chaîne : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Formule brute des cyclanes",
+                "right": "$\\mathrm{C_nH_{2n}}$"
+              },
+              {
+                "left": "Nommer un cyclane",
+                "right": "Préfixe « cyclo » + nom de l'alcane"
+              },
+              {
+                "left": "Isomères de chaîne",
+                "right": "Même formule brute, semi-développées différentes"
+              },
+              {
+                "left": "Isomère de chaîne du n-butane",
+                "right": "Le méthylpropane"
+              }
+            ],
+            "explanation": "Un cyclane a une chaîne fermée de liaisons simples : $\\mathrm{C_nH_{2n}}$, deux hydrogènes de moins que l'alcane $\\mathrm{C_nH_{2n+2}}$. On le nomme avec le préfixe « cyclo ». Des isomères de chaîne ont la même formule brute mais des formules semi-développées différentes : n-butane et méthylpropane."
+          }
         }
       ],
       "exercises": [
@@ -1181,6 +1437,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "On cite les ramifications par ordre alphabétique sur le cycle : 1-éthyl-3-méthylcyclopentane."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p05_relier",
+          "type": "match",
+          "prompt": "Les cyclanes et l'isomérie de chaîne : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Formule brute des cyclanes",
+              "right": "$\\mathrm{C_nH_{2n}}$"
+            },
+            {
+              "left": "Nommer un cyclane",
+              "right": "Préfixe « cyclo » + nom de l'alcane"
+            },
+            {
+              "left": "Isomères de chaîne",
+              "right": "Même formule brute, semi-développées différentes"
+            },
+            {
+              "left": "Isomère de chaîne du n-butane",
+              "right": "Le méthylpropane"
+            }
+          ],
+          "explanation": "Un cyclane a une chaîne fermée de liaisons simples : $\\mathrm{C_nH_{2n}}$, deux hydrogènes de moins que l'alcane $\\mathrm{C_nH_{2n+2}}$. On le nomme avec le préfixe « cyclo ». Des isomères de chaîne ont la même formule brute mais des formules semi-développées différentes : n-butane et méthylpropane."
         }
       ]
     },
@@ -1339,6 +1619,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Les quantités de matière de $\\mathrm{CO_2}$ (0,25 mol) et d'eau (0,3 mol) donnent $n = 5$, soit $\\mathrm{C_5H_{12}}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la combustion des alcanes",
+          "stepTheme": "Retenir : relier la combustion des alcanes",
+          "stepBadge": "Retenir : relier la combustion des alcanes",
+          "paragraphText": "Assez de dioxygène : combustion complète ; pas assez : incomplète.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p06_relier",
+            "type": "match",
+            "prompt": "La combustion des alcanes (exemple : 3,6 g d'un alcane donnent 11 g de $\\mathrm{CO_2}$ et 5,4 g d'eau) : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Produits de la combustion complète",
+                "right": "$\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ seulement"
+              },
+              {
+                "left": "Produits en plus si $\\mathrm{O_2}$ manque",
+                "right": "Carbone et monoxyde de carbone"
+              },
+              {
+                "left": "Coefficient de $\\mathrm{O_2}$ pour le butane",
+                "right": "$\\frac{13}{2}$"
+              },
+              {
+                "left": "Alcane de l'exemple",
+                "right": "Le pentane"
+              }
+            ],
+            "explanation": "Complète : $\\mathrm{C_nH_{2n+2} + \\frac{3n+1}{2} O_2 \\to n\\,CO_2 + (n+1)\\,H_2O}$ ; pour le butane, n = 4 donne $\\frac{13}{2}$. Incomplète : carbone et monoxyde de carbone, dangereux. Exemple : 0,25 mol de $\\mathrm{CO_2}$ et 0,3 mol d'eau, donc $\\frac{n}{n+1} = \\frac{0{,}25}{0{,}3}$, n = 5 : le pentane."
+          }
         }
       ],
       "exercises": [
@@ -1419,6 +1731,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Les quantités de matière de $\\mathrm{CO_2}$ (0,25 mol) et d'eau (0,3 mol) donnent $n = 5$, soit $\\mathrm{C_5H_{12}}$."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p06_relier",
+          "type": "match",
+          "prompt": "La combustion des alcanes (exemple : 3,6 g d'un alcane donnent 11 g de $\\mathrm{CO_2}$ et 5,4 g d'eau) : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Produits de la combustion complète",
+              "right": "$\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ seulement"
+            },
+            {
+              "left": "Produits en plus si $\\mathrm{O_2}$ manque",
+              "right": "Carbone et monoxyde de carbone"
+            },
+            {
+              "left": "Coefficient de $\\mathrm{O_2}$ pour le butane",
+              "right": "$\\frac{13}{2}$"
+            },
+            {
+              "left": "Alcane de l'exemple",
+              "right": "Le pentane"
+            }
+          ],
+          "explanation": "Complète : $\\mathrm{C_nH_{2n+2} + \\frac{3n+1}{2} O_2 \\to n\\,CO_2 + (n+1)\\,H_2O}$ ; pour le butane, n = 4 donne $\\frac{13}{2}$. Incomplète : carbone et monoxyde de carbone, dangereux. Exemple : 0,25 mol de $\\mathrm{CO_2}$ et 0,3 mol d'eau, donc $\\frac{n}{n+1} = \\frac{0{,}25}{0{,}3}$, n = 5 : le pentane."
         }
       ]
     },
@@ -1577,6 +1913,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "C'est l'usage principal de $\\mathrm{CCl_4}$ ; ce sont les fréons qui sont cités comme gaz à effet de serre."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier la chloration du méthane",
+          "stepTheme": "Retenir : relier la chloration du méthane",
+          "stepBadge": "Retenir : relier la chloration du méthane",
+          "paragraphText": "Sous la lumière, le chlore remplace les hydrogènes un à un.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_c_chimie_l01_alcanes_p07_relier",
+            "type": "match",
+            "prompt": "La chloration du méthane et les dérivés chlorés : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Substitution",
+                "right": "Un atome en remplace un autre"
+              },
+              {
+                "left": "Réaction photochimique",
+                "right": "Se fait en présence de lumière"
+              },
+              {
+                "left": "Trichlorométhane",
+                "right": "Le chloroforme"
+              },
+              {
+                "left": "Dernier produit de la chloration",
+                "right": "$\\mathrm{CCl_4}$"
+              }
+            ],
+            "explanation": "La chloration du méthane est une substitution photochimique : $\\mathrm{CH_4 + Cl_2 \\to CH_3Cl + HCl}$, puis dichlorométhane, trichlorométhane (chloroforme) et tétrachlorométhane $\\mathrm{CCl_4}$, excellent solvant. Le chloroforme, ancien anesthésique, sert aujourd'hui de solvant."
+          }
         }
       ],
       "exercises": [
@@ -1657,6 +2025,30 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est l'usage principal de $\\mathrm{CCl_4}$ ; ce sont les fréons qui sont cités comme gaz à effet de serre."
+        },
+        {
+          "id": "premiere_c_chimie_l01_alcanes_p07_relier",
+          "type": "match",
+          "prompt": "La chloration du méthane et les dérivés chlorés : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Substitution",
+              "right": "Un atome en remplace un autre"
+            },
+            {
+              "left": "Réaction photochimique",
+              "right": "Se fait en présence de lumière"
+            },
+            {
+              "left": "Trichlorométhane",
+              "right": "Le chloroforme"
+            },
+            {
+              "left": "Dernier produit de la chloration",
+              "right": "$\\mathrm{CCl_4}$"
+            }
+          ],
+          "explanation": "La chloration du méthane est une substitution photochimique : $\\mathrm{CH_4 + Cl_2 \\to CH_3Cl + HCl}$, puis dichlorométhane, trichlorométhane (chloroforme) et tétrachlorométhane $\\mathrm{CCl_4}$, excellent solvant. Le chloroforme, ancien anesthésique, sert aujourd'hui de solvant."
         }
       ]
     }

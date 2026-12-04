@@ -161,6 +161,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 1,
             "explanation": "Platon fait partie des penseurs socratiques de l'Antiquité, élève de Socrate."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les périodes de la philosophie",
+          "stepTheme": "Retenir : relier les périodes de la philosophie",
+          "stepBadge": "Retenir : relier les périodes de la philosophie",
+          "paragraphText": "Quatre grandes périodes, et l'Antiquité en premier.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_relier",
+            "type": "match",
+            "prompt": "Présentation de l'histoire de la philosophie et de l'Antiquité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Nombre de grandes périodes",
+                "right": "Quatre"
+              },
+              {
+                "left": "Antiquité",
+                "right": "Du VIe siècle av. J.-C. au Ve après"
+              },
+              {
+                "left": "Sous-périodes de l'Antiquité",
+                "right": "Présocratique, socratique, post-socratique"
+              },
+              {
+                "left": "Préoccupations de l'Antiquité",
+                "right": "L'Être, la vérité, le bonheur"
+              }
+            ],
+            "explanation": "L'histoire de la philosophie compte quatre périodes : Antiquité, Moyen Âge et Renaissance, période moderne, période contemporaine. L'Antiquité va du VIe siècle avant au Ve siècle après J.-C. ; elle se divise en périodes présocratique, socratique et post-socratique et s'interroge sur l'Être, la vérité et le bonheur."
+          }
         }
       ],
       "exercises": [
@@ -241,6 +273,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 1,
           "explanation": "Platon fait partie des penseurs socratiques de l'Antiquité, élève de Socrate."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_relier",
+          "type": "match",
+          "prompt": "Présentation de l'histoire de la philosophie et de l'Antiquité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Nombre de grandes périodes",
+              "right": "Quatre"
+            },
+            {
+              "left": "Antiquité",
+              "right": "Du VIe siècle av. J.-C. au Ve après"
+            },
+            {
+              "left": "Sous-périodes de l'Antiquité",
+              "right": "Présocratique, socratique, post-socratique"
+            },
+            {
+              "left": "Préoccupations de l'Antiquité",
+              "right": "L'Être, la vérité, le bonheur"
+            }
+          ],
+          "explanation": "L'histoire de la philosophie compte quatre périodes : Antiquité, Moyen Âge et Renaissance, période moderne, période contemporaine. L'Antiquité va du VIe siècle avant au Ve siècle après J.-C. ; elle se divise en périodes présocratique, socratique et post-socratique et s'interroge sur l'Être, la vérité et le bonheur."
         }
       ]
     },
@@ -388,6 +444,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 0,
             "explanation": "C'est l'identification de la position de l'auteur dans la leçon : instabilité et mouvement."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Héraclite et le devenir",
+          "stepTheme": "Retenir : relier Héraclite et le devenir",
+          "stepBadge": "Retenir : relier Héraclite et le devenir",
+          "paragraphText": "Pour Héraclite, tout coule.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_relier",
+            "type": "match",
+            "prompt": "Héraclite et la question ontologique : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Ontologie",
+                "right": "Réflexion sur la signification de l'Être"
+              },
+              {
+                "left": "Surnom d'Héraclite",
+                "right": "« L'obscur »"
+              },
+              {
+                "left": "« On ne descend pas deux fois dans le même fleuve »",
+                "right": "Tout s'écoule"
+              },
+              {
+                "left": "L'Être selon Héraclite",
+                "right": "Instabilité et mouvement"
+              }
+            ],
+            "explanation": "L'ontologie s'interroge sur l'Être. Pour Héraclite, « l'obscur », présocratique d'Éphèse, tout coule : on ne descend pas deux fois dans le même fleuve. L'Être est devenir et harmonie des contraires en tension (vie et mort, veille et sommeil), organisés par le logos."
+          }
         }
       ],
       "exercises": [
@@ -468,6 +556,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est l'identification de la position de l'auteur dans la leçon : instabilité et mouvement."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_relier",
+          "type": "match",
+          "prompt": "Héraclite et la question ontologique : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Ontologie",
+              "right": "Réflexion sur la signification de l'Être"
+            },
+            {
+              "left": "Surnom d'Héraclite",
+              "right": "« L'obscur »"
+            },
+            {
+              "left": "« On ne descend pas deux fois dans le même fleuve »",
+              "right": "Tout s'écoule"
+            },
+            {
+              "left": "L'Être selon Héraclite",
+              "right": "Instabilité et mouvement"
+            }
+          ],
+          "explanation": "L'ontologie s'interroge sur l'Être. Pour Héraclite, « l'obscur », présocratique d'Éphèse, tout coule : on ne descend pas deux fois dans le même fleuve. L'Être est devenir et harmonie des contraires en tension (vie et mort, veille et sommeil), organisés par le logos."
         }
       ]
     },
@@ -616,6 +728,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 2,
             "explanation": "La définition finale réunit les deux thèses opposées : Un et Multiple, permanence et devenir."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Parménide et l'Être",
+          "stepTheme": "Retenir : relier Parménide et l'Être",
+          "stepBadge": "Retenir : relier Parménide et l'Être",
+          "paragraphText": "Pour Parménide, l'Être ne change pas.\nAvant de continuer, vérifie que tu sais relier chaque caractère à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_relier",
+            "type": "match",
+            "prompt": "Parménide et l'Être immobile : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Incréé",
+                "right": "Existe sans avoir été créé"
+              },
+              {
+                "left": "Impérissable",
+                "right": "Ne prend jamais fin"
+              },
+              {
+                "left": "Courant de Parménide",
+                "right": "L'immobilisme"
+              },
+              {
+                "left": "Le Non-Être",
+                "right": "Impensable et inexprimable"
+              }
+            ],
+            "explanation": "Pour Parménide, contemporain d'Héraclite et père de l'ontologie éléatique, l'Être est : incréé, impérissable, immobile et éternel, tout entier dans le présent. Le Non-Être ne peut être ni pensé ni dit. Héraclite voit l'Être changeant ; Parménide, immuable."
+          }
         }
       ],
       "exercises": [
@@ -696,6 +840,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 2,
           "explanation": "La définition finale réunit les deux thèses opposées : Un et Multiple, permanence et devenir."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_relier",
+          "type": "match",
+          "prompt": "Parménide et l'Être immobile : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Incréé",
+              "right": "Existe sans avoir été créé"
+            },
+            {
+              "left": "Impérissable",
+              "right": "Ne prend jamais fin"
+            },
+            {
+              "left": "Courant de Parménide",
+              "right": "L'immobilisme"
+            },
+            {
+              "left": "Le Non-Être",
+              "right": "Impensable et inexprimable"
+            }
+          ],
+          "explanation": "Pour Parménide, contemporain d'Héraclite et père de l'ontologie éléatique, l'Être est : incréé, impérissable, immobile et éternel, tout entier dans le présent. Le Non-Être ne peut être ni pensé ni dit. Héraclite voit l'Être changeant ; Parménide, immuable."
         }
       ]
     },
@@ -844,6 +1012,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 1,
             "explanation": "Il oppose la morale conventionnelle des faibles aux lois de la nature qui consacrent le plus fort."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les sophistes et Calliclès",
+          "stepTheme": "Retenir : relier les sophistes et Calliclès",
+          "stepBadge": "Retenir : relier les sophistes et Calliclès",
+          "paragraphText": "Pour les sophistes, la vérité dépend de chacun.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_relier",
+            "type": "match",
+            "prompt": "La relativité de la vérité : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Sophistes",
+                "right": "Maîtres de la rhétorique"
+              },
+              {
+                "left": "Vérité selon les sophistes",
+                "right": "Relative à chaque individu"
+              },
+              {
+                "left": "Calliclès",
+                "right": "Personnage du Gorgias de Platon"
+              },
+              {
+                "left": "Loi de la nature selon Calliclès",
+                "right": "Le plus fort commande au plus faible"
+              }
+            ],
+            "explanation": "Les sophistes, maîtres de la rhétorique et marchands de savoir, font de l'homme la source des valeurs : la vérité devient relative à chacun. Dans le Gorgias de Platon, Calliclès affirme que la nature donne raison au plus fort et qu'il faut laisser libre cours à ses passions, contre la loi des faibles."
+          }
         }
       ],
       "exercises": [
@@ -924,6 +1124,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 1,
           "explanation": "Il oppose la morale conventionnelle des faibles aux lois de la nature qui consacrent le plus fort."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_relier",
+          "type": "match",
+          "prompt": "La relativité de la vérité : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Sophistes",
+              "right": "Maîtres de la rhétorique"
+            },
+            {
+              "left": "Vérité selon les sophistes",
+              "right": "Relative à chaque individu"
+            },
+            {
+              "left": "Calliclès",
+              "right": "Personnage du Gorgias de Platon"
+            },
+            {
+              "left": "Loi de la nature selon Calliclès",
+              "right": "Le plus fort commande au plus faible"
+            }
+          ],
+          "explanation": "Les sophistes, maîtres de la rhétorique et marchands de savoir, font de l'homme la source des valeurs : la vérité devient relative à chacun. Dans le Gorgias de Platon, Calliclès affirme que la nature donne raison au plus fort et qu'il faut laisser libre cours à ses passions, contre la loi des faibles."
         }
       ]
     },
@@ -1072,6 +1296,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 2,
             "explanation": "C'est la conclusion de la partie : contre les sophistes, la vérité est une, universelle et absolue."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier Platon et Aristote",
+          "stepTheme": "Retenir : relier Platon et Aristote",
+          "stepBadge": "Retenir : relier Platon et Aristote",
+          "paragraphText": "Contre les sophistes, une vérité universelle.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_relier",
+            "type": "match",
+            "prompt": "Platon, Aristote et la vérité universelle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Platon",
+                "right": "Élève de Socrate, fondateur de l'Académie"
+              },
+              {
+                "left": "Prisonniers de la caverne",
+                "right": "Ne voient que des ombres"
+              },
+              {
+                "left": "Vérité selon Platon",
+                "right": "Intelligible, elle relève de l'Idée"
+              },
+              {
+                "left": "Moyens d'apprendre selon Aristote",
+                "right": "Induction et démonstration"
+              }
+            ],
+            "explanation": "Platon, élève de Socrate et fondateur de l'Académie, montre avec l'allégorie de la caverne que les sensations ne donnent que des ombres : la vérité est intelligible. Pour Aristote, on apprend par induction ou par démonstration ; la sensation seule ne donne pas la science. Tous deux défendent une vérité universelle."
+          }
         }
       ],
       "exercises": [
@@ -1152,6 +1408,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 2,
           "explanation": "C'est la conclusion de la partie : contre les sophistes, la vérité est une, universelle et absolue."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_relier",
+          "type": "match",
+          "prompt": "Platon, Aristote et la vérité universelle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Platon",
+              "right": "Élève de Socrate, fondateur de l'Académie"
+            },
+            {
+              "left": "Prisonniers de la caverne",
+              "right": "Ne voient que des ombres"
+            },
+            {
+              "left": "Vérité selon Platon",
+              "right": "Intelligible, elle relève de l'Idée"
+            },
+            {
+              "left": "Moyens d'apprendre selon Aristote",
+              "right": "Induction et démonstration"
+            }
+          ],
+          "explanation": "Platon, élève de Socrate et fondateur de l'Académie, montre avec l'allégorie de la caverne que les sensations ne donnent que des ombres : la vérité est intelligible. Pour Aristote, on apprend par induction ou par démonstration ; la sensation seule ne donne pas la science. Tous deux défendent une vérité universelle."
         }
       ]
     },
@@ -1300,6 +1580,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 2,
             "explanation": "Épochè (suspension du jugement) et aphasie (silence absolu) sont requises pour la vie équilibrée du sceptique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier le scepticisme de Pyrrhon",
+          "stepTheme": "Retenir : relier le scepticisme de Pyrrhon",
+          "stepBadge": "Retenir : relier le scepticisme de Pyrrhon",
+          "paragraphText": "Le sceptique suspend son jugement pour trouver la paix.\nAvant de continuer, vérifie que tu sais relier chaque mot à sa définition, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_relier",
+            "type": "match",
+            "prompt": "Le scepticisme de Pyrrhon : relie chaque mot à sa définition.",
+            "pairs": [
+              {
+                "left": "Épochè",
+                "right": "Suspension du jugement"
+              },
+              {
+                "left": "Aphasie",
+                "right": "Silence absolu"
+              },
+              {
+                "left": "Ataraxie",
+                "right": "Quiétude de l'âme"
+              },
+              {
+                "left": "Pyrrhon",
+                "right": "Fondateur de l'école sceptique"
+              }
+            ],
+            "explanation": "Pyrrhon, fondateur de l'école sceptique, n'a rien écrit. Face à des jugements contradictoires d'égale force, le sceptique suspend son jugement (épochè) et se tait (aphasie) ; il atteint ainsi la quiétude (ataraxie). Croire qu'une chose est bonne ou mauvaise par nature trouble l'âme."
+          }
         }
       ],
       "exercises": [
@@ -1380,6 +1692,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 2,
           "explanation": "Épochè (suspension du jugement) et aphasie (silence absolu) sont requises pour la vie équilibrée du sceptique."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_relier",
+          "type": "match",
+          "prompt": "Le scepticisme de Pyrrhon : relie chaque mot à sa définition.",
+          "pairs": [
+            {
+              "left": "Épochè",
+              "right": "Suspension du jugement"
+            },
+            {
+              "left": "Aphasie",
+              "right": "Silence absolu"
+            },
+            {
+              "left": "Ataraxie",
+              "right": "Quiétude de l'âme"
+            },
+            {
+              "left": "Pyrrhon",
+              "right": "Fondateur de l'école sceptique"
+            }
+          ],
+          "explanation": "Pyrrhon, fondateur de l'école sceptique, n'a rien écrit. Face à des jugements contradictoires d'égale force, le sceptique suspend son jugement (épochè) et se tait (aphasie) ; il atteint ainsi la quiétude (ataraxie). Croire qu'une chose est bonne ou mauvaise par nature trouble l'âme."
         }
       ]
     },
@@ -1527,6 +1863,38 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
             "correctAnswerIndex": 1,
             "explanation": "Conformité à la nature, raison, détachement des biens extérieurs et indifférence aux opinions : c'est la position stoïcienne de la leçon."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier épicurisme et stoïcisme",
+          "stepTheme": "Retenir : relier épicurisme et stoïcisme",
+          "stepBadge": "Retenir : relier épicurisme et stoïcisme",
+          "paragraphText": "Deux voies du bonheur : bien choisir ses désirs, ou ce qui dépend de soi.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_relier",
+            "type": "match",
+            "prompt": "Épicurisme et stoïcisme : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "La mort selon Épicure",
+                "right": "N'est rien pour nous"
+              },
+              {
+                "left": "Désirs à satisfaire selon Épicure",
+                "right": "Naturels et nécessaires"
+              },
+              {
+                "left": "Ce qui dépend de nous selon Épictète",
+                "right": "Jugements, désirs, aversions"
+              },
+              {
+                "left": "Homme libre selon les stoïciens",
+                "right": "Suit la nature et la raison"
+              }
+            ],
+            "explanation": "Pour Épicure, la mort n'est rien pour nous ; le bonheur vient des seuls désirs naturels et nécessaires, comme le pain d'orge et l'eau. Pour le stoïcien Épictète, seuls nos jugements, désirs et aversions dépendent de nous ; l'homme libre ne prend pas pour sien ce qui est à autrui et suit la nature et la raison."
+          }
         }
       ],
       "exercises": [
@@ -1607,6 +1975,30 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           ],
           "correctAnswerIndex": 1,
           "explanation": "Conformité à la nature, raison, détachement des biens extérieurs et indifférence aux opinions : c'est la position stoïcienne de la leçon."
+        },
+        {
+          "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_relier",
+          "type": "match",
+          "prompt": "Épicurisme et stoïcisme : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "La mort selon Épicure",
+              "right": "N'est rien pour nous"
+            },
+            {
+              "left": "Désirs à satisfaire selon Épicure",
+              "right": "Naturels et nécessaires"
+            },
+            {
+              "left": "Ce qui dépend de nous selon Épictète",
+              "right": "Jugements, désirs, aversions"
+            },
+            {
+              "left": "Homme libre selon les stoïciens",
+              "right": "Suit la nature et la raison"
+            }
+          ],
+          "explanation": "Pour Épicure, la mort n'est rien pour nous ; le bonheur vient des seuls désirs naturels et nécessaires, comme le pain d'orge et l'eau. Pour le stoïcien Épictète, seuls nos jugements, désirs et aversions dépendent de nous ; l'homme libre ne prend pas pour sien ce qui est à autrui et suit la nature et la raison."
         }
       ]
     }

@@ -169,6 +169,38 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les premières valeurs de exp",
+          "stepTheme": "Retenir : relier les premières valeurs de exp",
+          "stepBadge": "Retenir : relier les premières valeurs de exp",
+          "paragraphText": "La fonction exponentielle est liée au logarithme népérien.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_relier",
+            "type": "match",
+            "prompt": "Fonction exponentielle népérienne : relie chaque expression à sa valeur.",
+            "pairs": [
+              {
+                "left": "$e^0$",
+                "right": "$1$"
+              },
+              {
+                "left": "$e^1$",
+                "right": "$e$"
+              },
+              {
+                "left": "$\\ln(e^a)$",
+                "right": "$a$, pour tout réel $a$"
+              },
+              {
+                "left": "$e^{\\ln a}$",
+                "right": "$a$, pour $a > 0$"
+              }
+            ],
+            "explanation": "exp est la réciproque de ln : $e^0 = 1$, $e^1 = e$, $\\ln(e^a) = a$ pour tout réel $a$, et $e^{\\ln a} = a$ pour $a$ strictement positif."
+          }
         }
       ],
       "exercises": [
@@ -249,6 +281,30 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_relier",
+          "type": "match",
+          "prompt": "Fonction exponentielle népérienne : relie chaque expression à sa valeur.",
+          "pairs": [
+            {
+              "left": "$e^0$",
+              "right": "$1$"
+            },
+            {
+              "left": "$e^1$",
+              "right": "$e$"
+            },
+            {
+              "left": "$\\ln(e^a)$",
+              "right": "$a$, pour tout réel $a$"
+            },
+            {
+              "left": "$e^{\\ln a}$",
+              "right": "$a$, pour $a > 0$"
+            }
+          ],
+          "explanation": "exp est la réciproque de ln : $e^0 = 1$, $e^1 = e$, $\\ln(e^a) = a$ pour tout réel $a$, et $e^{\\ln a} = a$ pour $a$ strictement positif."
         }
       ]
     },
@@ -405,6 +461,38 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$(e^2)^3 = e^{2 \\times 3} = e^6$ : on multiplie les exposants, on ne les additionne pas."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les règles de calcul",
+          "stepTheme": "Retenir : relier les règles de calcul",
+          "stepBadge": "Retenir : relier les règles de calcul",
+          "paragraphText": "Les exponentielles se calculent avec des règles sur les exposants.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa forme simplifiée, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_relier",
+            "type": "match",
+            "prompt": "Propriétés algébriques de l'exponentielle : relie chaque expression à sa forme simplifiée.",
+            "pairs": [
+              {
+                "left": "$e^a \\times e^b$",
+                "right": "$e^{a + b}$"
+              },
+              {
+                "left": "$\\frac{e^a}{e^b}$",
+                "right": "$e^{a - b}$"
+              },
+              {
+                "left": "$(e^a)^r$",
+                "right": "$e^{a \\times r}$"
+              },
+              {
+                "left": "$\\frac{1}{e^a}$",
+                "right": "$e^{-a}$"
+              }
+            ],
+            "explanation": "Un produit d'exponentielles additionne les exposants, un quotient les soustrait, une puissance les multiplie, et l'inverse change le signe de l'exposant : $\\frac{1}{e^a} = e^{-a}$."
+          }
         }
       ],
       "exercises": [
@@ -485,6 +573,30 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$(e^2)^3 = e^{2 \\times 3} = e^6$ : on multiplie les exposants, on ne les additionne pas."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_relier",
+          "type": "match",
+          "prompt": "Propriétés algébriques de l'exponentielle : relie chaque expression à sa forme simplifiée.",
+          "pairs": [
+            {
+              "left": "$e^a \\times e^b$",
+              "right": "$e^{a + b}$"
+            },
+            {
+              "left": "$\\frac{e^a}{e^b}$",
+              "right": "$e^{a - b}$"
+            },
+            {
+              "left": "$(e^a)^r$",
+              "right": "$e^{a \\times r}$"
+            },
+            {
+              "left": "$\\frac{1}{e^a}$",
+              "right": "$e^{-a}$"
+            }
+          ],
+          "explanation": "Un produit d'exponentielles additionne les exposants, un quotient les soustrait, une puissance les multiplie, et l'inverse change le signe de l'exposant : $\\frac{1}{e^a} = e^{-a}$."
         }
       ]
     },
@@ -666,6 +778,38 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "$f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites et dérivée de exp",
+          "stepTheme": "Retenir : relier limites et dérivée de exp",
+          "stepBadge": "Retenir : relier limites et dérivée de exp",
+          "paragraphText": "La fonction exponentielle a quatre limites de référence.\nAvant de continuer, vérifie que tu sais relier chaque expression à sa valeur, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_relier",
+            "type": "match",
+            "prompt": "Limites et dérivée de la fonction exponentielle : relie chaque expression à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to -\\infty} e^x$",
+                "right": "$0$"
+              },
+              {
+                "left": "$\\lim_{x \\to +\\infty} \\frac{e^x}{x}$",
+                "right": "$+\\infty$"
+              },
+              {
+                "left": "$e^0$",
+                "right": "$1$"
+              },
+              {
+                "left": "$(e^x)'$",
+                "right": "$e^x$"
+              }
+            ],
+            "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et vers $+\\infty$ en $+\\infty$, plus vite que $x$ : $\\frac{e^x}{x}$ tend vers $+\\infty$. On a aussi $e^0 = 1$, et exp est sa propre dérivée."
+          }
         }
       ],
       "exercises": [
@@ -759,6 +903,30 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "$f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_relier",
+          "type": "match",
+          "prompt": "Limites et dérivée de la fonction exponentielle : relie chaque expression à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to -\\infty} e^x$",
+              "right": "$0$"
+            },
+            {
+              "left": "$\\lim_{x \\to +\\infty} \\frac{e^x}{x}$",
+              "right": "$+\\infty$"
+            },
+            {
+              "left": "$e^0$",
+              "right": "$1$"
+            },
+            {
+              "left": "$(e^x)'$",
+              "right": "$e^x$"
+            }
+          ],
+          "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et vers $+\\infty$ en $+\\infty$, plus vite que $x$ : $\\frac{e^x}{x}$ tend vers $+\\infty$. On a aussi $e^0 = 1$, et exp est sa propre dérivée."
         }
       ]
     },
@@ -933,6 +1101,38 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "$e^x \\leq 2$ équivaut à $x \\leq \\ln 2$ et $e^x \\geq 3$ équivaut à $x \\geq \\ln 3$ : $S_{\\mathbb{R}} = ]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$."
           }
+        },
+        {
+          "stepNumber": 8,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier les réflexes de résolution",
+          "stepTheme": "Retenir : relier les réflexes de résolution",
+          "stepBadge": "Retenir : relier les réflexes de résolution",
+          "paragraphText": "Les équations avec exponentielles se résolvent avec quelques réflexes.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_relier",
+            "type": "match",
+            "prompt": "Équations et inéquations avec l'exponentielle : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$e^a = e^b$",
+                "right": "$a = b$"
+              },
+              {
+                "left": "$e^a < e^b$",
+                "right": "$a < b$"
+              },
+              {
+                "left": "Pour $e^{x - 2} = 5$",
+                "right": "On écrit $5 = e^{\\ln 5}$"
+              },
+              {
+                "left": "$X = e^x$ et $X = -3$",
+                "right": "Solution rejetée"
+              }
+            ],
+            "explanation": "exp conserve l'égalité et l'ordre : $e^a = e^b$ équivaut à $a = b$ et $e^a < e^b$ à $a < b$. Pour un second membre réel, on l'écrit sous forme d'exponentielle avec ln. Après avoir posé $X = e^x$, une valeur négative de $X$ est rejetée car $e^x > 0$."
+          }
         }
       ],
       "exercises": [
@@ -1026,6 +1226,30 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "$e^x \\leq 2$ équivaut à $x \\leq \\ln 2$ et $e^x \\geq 3$ équivaut à $x \\geq \\ln 3$ : $S_{\\mathbb{R}} = ]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_relier",
+          "type": "match",
+          "prompt": "Équations et inéquations avec l'exponentielle : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$e^a = e^b$",
+              "right": "$a = b$"
+            },
+            {
+              "left": "$e^a < e^b$",
+              "right": "$a < b$"
+            },
+            {
+              "left": "Pour $e^{x - 2} = 5$",
+              "right": "On écrit $5 = e^{\\ln 5}$"
+            },
+            {
+              "left": "$X = e^x$ et $X = -3$",
+              "right": "Solution rejetée"
+            }
+          ],
+          "explanation": "exp conserve l'égalité et l'ordre : $e^a = e^b$ équivaut à $a = b$ et $e^a < e^b$ à $a < b$. Pour un second membre réel, on l'écrit sous forme d'exponentielle avec ln. Après avoir posé $X = e^x$, une valeur négative de $X$ est rejetée car $e^x > 0$."
         }
       ]
     },
@@ -1182,6 +1406,38 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Avec $a = 4$, le coefficient est $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$ ; en dérivant, on retrouve bien $e^{4x}$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier dérivées et primitives",
+          "stepTheme": "Retenir : relier dérivées et primitives",
+          "stepBadge": "Retenir : relier dérivées et primitives",
+          "paragraphText": "Dériver et primitiver une exponentielle composée suivent des règles précises.\nAvant de continuer, vérifie que tu sais relier chaque fonction à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_relier",
+            "type": "match",
+            "prompt": "Dérivée de $e^u$ et primitives liées à exp : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Dérivée de $e^u$",
+                "right": "$u' e^u$"
+              },
+              {
+                "left": "Primitive de $u' e^u$",
+                "right": "$e^u + \\alpha$"
+              },
+              {
+                "left": "Dérivée de $e^{-4x + 3}$",
+                "right": "$-4 e^{-4x + 3}$"
+              },
+              {
+                "left": "Primitive de $e^{-3x + 7}$",
+                "right": "$-\\frac{1}{3} e^{-3x + 7} + \\alpha$"
+              }
+            ],
+            "explanation": "La dérivée de $e^u$ est $u' e^u$ : pour $e^{-4x + 3}$, on obtient $-4 e^{-4x + 3}$. Inversement, $u' e^u$ a pour primitives $e^u + \\alpha$ : pour primitiver $e^{-3x + 7}$, on divise par $-3$."
+          }
         }
       ],
       "exercises": [
@@ -1262,6 +1518,30 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Avec $a = 4$, le coefficient est $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$ ; en dérivant, on retrouve bien $e^{4x}$."
+        },
+        {
+          "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_relier",
+          "type": "match",
+          "prompt": "Dérivée de $e^u$ et primitives liées à exp : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Dérivée de $e^u$",
+              "right": "$u' e^u$"
+            },
+            {
+              "left": "Primitive de $u' e^u$",
+              "right": "$e^u + \\alpha$"
+            },
+            {
+              "left": "Dérivée de $e^{-4x + 3}$",
+              "right": "$-4 e^{-4x + 3}$"
+            },
+            {
+              "left": "Primitive de $e^{-3x + 7}$",
+              "right": "$-\\frac{1}{3} e^{-3x + 7} + \\alpha$"
+            }
+          ],
+          "explanation": "La dérivée de $e^u$ est $u' e^u$ : pour $e^{-4x + 3}$, on obtient $-4 e^{-4x + 3}$. Inversement, $u' e^u$ a pour primitives $e^u + \\alpha$ : pour primitiver $e^{-3x + 7}$, on divise par $-3$."
         }
       ]
     }
