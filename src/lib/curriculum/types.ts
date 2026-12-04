@@ -37,6 +37,11 @@ export interface GradeLevelMeta {
   description: string;
 }
 
+/** Retourne vrai uniquement pour les niveaux du lycée (Seconde, Première, Terminale). */
+export function isLyceeGrade(grade: CurriculumGradeLevel): boolean {
+  return grade.startsWith('seconde_') || grade.startsWith('premiere_') || grade.startsWith('terminale_');
+}
+
 export const GRADE_LEVELS: GradeLevelMeta[] = [
   // Collège (Côte d'Ivoire) - Classe d'examen BEPC
   {

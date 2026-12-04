@@ -53,6 +53,7 @@ import {
   readResumeBookmark
 } from '../../lib/curriculum/studentProgressService';
 import type { ResumeBookmark, OralStorySpec, InteractiveLabSpec } from '../../lib/curriculum/types';
+import { isLyceeGrade } from '../../lib/curriculum/types';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
 import { KonanMascot } from '../../components/common/KonanMascot';
@@ -2185,13 +2186,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <VisualSchemaRenderer schema={activeCourseSlice.visualSchema} />
             )}
 
-            {/* Récit oral illustré (Histoire-Géo) si présent */}
-            {activeCourseSlice.oralStory && (
+            {/* Récit oral illustré (Histoire-Géo, lycée uniquement) si présent */}
+            {isLyceeGrade(gradeLevel) && activeCourseSlice.oralStory && (
               <OralStoryCard key={`story-${activeStepIndex}-${activeCourseSlice.oralStory.title}`} story={activeCourseSlice.oralStory} />
             )}
 
-            {/* Expérience de laboratoire interactive (Physique-Chimie) si présente */}
-            {activeCourseSlice.interactiveLab && (
+            {/* Expérience de laboratoire interactive (Physique-Chimie, lycée uniquement) si présente */}
+            {isLyceeGrade(gradeLevel) && activeCourseSlice.interactiveLab && (
               <InteractiveLabCard key={`lab-${activeStepIndex}-${activeCourseSlice.interactiveLab.title}`} lab={activeCourseSlice.interactiveLab} />
             )}
 
