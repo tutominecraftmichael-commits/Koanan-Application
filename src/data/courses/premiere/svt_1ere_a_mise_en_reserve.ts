@@ -745,8 +745,8 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
                 "right": "La glycémie redevient normale"
               },
               {
-                "left": "Injection d'extraits pancréatiques",
-                "right": "Glycémie normale aussi"
+                "left": "Voie d'action du pancréas",
+                "right": "Par le sang (et non par un canal)"
               },
               {
                 "left": "Hormone",
@@ -850,8 +850,8 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
               "right": "La glycémie redevient normale"
             },
             {
-              "left": "Injection d'extraits pancréatiques",
-              "right": "Glycémie normale aussi"
+              "left": "Voie d'action du pancréas",
+              "right": "Par le sang (et non par un canal)"
             },
             {
               "left": "Hormone",

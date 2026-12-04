@@ -33,10 +33,12 @@ interface Props {
   seed: string;
   /** Après la vérification : plus aucune touche, toutes les paires restent reliées. */
   locked?: boolean;
+  /** Appelé dès qu'une liaison fausse est tentée (permet de réinitialiser la série sans attendre la fin). */
+  onMistake?: () => void;
   onComplete: (mistakes: number) => void;
 }
 
-export function MatchPairsExercise({ pairs, seed, locked = false, onComplete }: Props) {
+export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onComplete }: Props) {
   const leftOrder = useMemo(() => seededOrder(pairs.length, `${seed}::gauche`), [pairs.length, seed]);
   const rightOrder = useMemo(() => {
     const order = seededOrder(pairs.length, `${seed}::droite`);
@@ -56,6 +58,8 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onComplete }: 
   const boxRef = useRef<HTMLDivElement>(null);
   const leftRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const rightRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const onMistakeRef = useRef(onMistake);
+  onMistakeRef.current = onMistake;
 
   const allMatched = locked ? pairs.map((_, i) => i) : matched;
 
@@ -92,6 +96,7 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onComplete }: 
     } else {
       setMistakes((n) => n + 1);
       setWrong({ l: pickLeft, r: pickRight });
+      onMistakeRef.current?.();
       try { soundFX.playWrong(); } catch { /* idem */ }
       try { navigator.vibrate?.(60); } catch { /* idem */ }
     }

@@ -802,11 +802,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
                 "right": "$0$"
               },
               {
-                "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$",
-                "right": "$0$ aussi"
+                "left": "$(\\ln x)'$",
+                "right": "$\\frac{1}{x}$"
               }
             ],
-            "explanation": "ln tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $0^+$. En $0^+$, $x \\ln x$ tend vers $0$ ; en $+\\infty$, $\\frac{\\ln x}{x}$ tend vers $0$. ln est strictement croissante car $\\frac{1}{x} > 0$."
+            "explanation": "ln tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $0^+$. En $0^+$, $x \\ln x$ tend vers $0$. Enfin, la dérivée de $\\ln x$ est $\\frac{1}{x}$, strictement positive sur $]0 ; +\\infty[$."
           }
         }
       ],
@@ -920,11 +920,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
               "right": "$0$"
             },
             {
-              "left": "$\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$",
-              "right": "$0$ aussi"
+              "left": "$(\\ln x)'$",
+              "right": "$\\frac{1}{x}$"
             }
           ],
-          "explanation": "ln tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $0^+$. En $0^+$, $x \\ln x$ tend vers $0$ ; en $+\\infty$, $\\frac{\\ln x}{x}$ tend vers $0$. ln est strictement croissante car $\\frac{1}{x} > 0$."
+          "explanation": "ln tend vers $+\\infty$ en $+\\infty$ et vers $-\\infty$ en $0^+$. En $0^+$, $x \\ln x$ tend vers $0$. Enfin, la dérivée de $\\ln x$ est $\\frac{1}{x}$, strictement positive sur $]0 ; +\\infty[$."
         }
       ]
     },

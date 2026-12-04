@@ -1659,8 +1659,8 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
                 "right": "Une rotation"
               },
               {
-                "left": "Antidéplacement avec les mêmes images",
-                "right": "Lui aussi unique"
+                "left": "Condition sur les longueurs",
+                "right": "$AB = A'B'$"
               }
             ],
             "explanation": "Si $AB = A'B'$, il existe un unique déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ : une translation si $\\overrightarrow{AB} = \\overrightarrow{A'B'}$, une rotation sinon. Il existe aussi un unique antidéplacement qui fait de même."
@@ -1764,8 +1764,8 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
               "right": "Une rotation"
             },
             {
-              "left": "Antidéplacement avec les mêmes images",
-              "right": "Lui aussi unique"
+              "left": "Condition sur les longueurs",
+              "right": "$AB = A'B'$"
             }
           ],
           "explanation": "Si $AB = A'B'$, il existe un unique déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ : une translation si $\\overrightarrow{AB} = \\overrightarrow{A'B'}$, une rotation sinon. Il existe aussi un unique antidéplacement qui fait de même."

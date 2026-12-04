@@ -486,15 +486,15 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
                 "right": "$+\\infty$"
               },
               {
-                "left": "$\\lim_{x \\to -\\infty} (-x)$",
-                "right": "$+\\infty$ aussi"
+                "left": "Plus haut degré de $-3x^3 + 2x + x^5$",
+                "right": "$x^5$"
               },
               {
                 "left": "Terme qui décide à l'infini",
                 "right": "Le monôme de plus haut degré"
               }
             ],
-            "explanation": "À l'infini, la limite d'un polynôme est celle de son monôme de plus haut degré. $-4x^2$ tend vers $-\\infty$ en $+\\infty$. En $-\\infty$, $x^3$ tend vers $-\\infty$ donc $-x^3$ vers $+\\infty$, et $-x$ tend aussi vers $+\\infty$."
+            "explanation": "À l'infini, la limite d'un polynôme est celle de son monôme de plus haut degré (pour $-3x^3 + 2x + x^5$, c'est $x^5$). $-4x^2$ tend vers $-\\infty$ en $+\\infty$. En $-\\infty$, $x^3$ tend vers $-\\infty$ donc $-x^3$ tend vers $+\\infty$."
           }
         }
       ],
@@ -591,15 +591,15 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
               "right": "$+\\infty$"
             },
             {
-              "left": "$\\lim_{x \\to -\\infty} (-x)$",
-              "right": "$+\\infty$ aussi"
+              "left": "Plus haut degré de $-3x^3 + 2x + x^5$",
+              "right": "$x^5$"
             },
             {
               "left": "Terme qui décide à l'infini",
               "right": "Le monôme de plus haut degré"
             }
           ],
-          "explanation": "À l'infini, la limite d'un polynôme est celle de son monôme de plus haut degré. $-4x^2$ tend vers $-\\infty$ en $+\\infty$. En $-\\infty$, $x^3$ tend vers $-\\infty$ donc $-x^3$ vers $+\\infty$, et $-x$ tend aussi vers $+\\infty$."
+          "explanation": "À l'infini, la limite d'un polynôme est celle de son monôme de plus haut degré (pour $-3x^3 + 2x + x^5$, c'est $x^5$). $-4x^2$ tend vers $-\\infty$ en $+\\infty$. En $-\\infty$, $x^3$ tend vers $-\\infty$ donc $-x^3$ tend vers $+\\infty$."
         }
       ]
     },
@@ -1081,8 +1081,8 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
                 "right": "Forme indéterminée"
               },
               {
-                "left": "$0$ fois l'infini",
-                "right": "Forme indéterminée aussi"
+                "left": "$+\\infty$ plus $+\\infty$",
+                "right": "$+\\infty$"
               },
               {
                 "left": "Réel $l$ plus $-\\infty$",
@@ -1093,7 +1093,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
                 "right": "$\\lim (f + g) = l + l'$"
               }
             ],
-            "explanation": "Quand les deux limites sont finies, on additionne : $l + l'$. Un réel ajouté à $-\\infty$ donne $-\\infty$. Mais $+\\infty$ plus $-\\infty$ et $0$ fois l'infini sont des formes indéterminées : il faut transformer l'expression."
+            "explanation": "Quand les deux limites sont finies, on additionne : $l + l'$. Un réel ajouté à $-\\infty$ donne $-\\infty$, et $+\\infty$ plus $+\\infty$ donne $+\\infty$. Mais $+\\infty$ plus $-\\infty$ est une forme indéterminée : il faut transformer l'expression."
           }
         }
       ],
@@ -1186,8 +1186,8 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
               "right": "Forme indéterminée"
             },
             {
-              "left": "$0$ fois l'infini",
-              "right": "Forme indéterminée aussi"
+              "left": "$+\\infty$ plus $+\\infty$",
+              "right": "$+\\infty$"
             },
             {
               "left": "Réel $l$ plus $-\\infty$",
@@ -1198,7 +1198,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
               "right": "$\\lim (f + g) = l + l'$"
             }
           ],
-          "explanation": "Quand les deux limites sont finies, on additionne : $l + l'$. Un réel ajouté à $-\\infty$ donne $-\\infty$. Mais $+\\infty$ plus $-\\infty$ et $0$ fois l'infini sont des formes indéterminées : il faut transformer l'expression."
+          "explanation": "Quand les deux limites sont finies, on additionne : $l + l'$. Un réel ajouté à $-\\infty$ donne $-\\infty$, et $+\\infty$ plus $+\\infty$ donne $+\\infty$. Mais $+\\infty$ plus $-\\infty$ est une forme indéterminée : il faut transformer l'expression."
         }
       ]
     },

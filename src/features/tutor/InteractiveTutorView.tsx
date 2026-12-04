@@ -761,7 +761,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   const applyAnswerResult = (isCorrect: boolean, wrongPick?: string) => {
     if (!activeExercise) return;
-    const nextStreak = isCorrect ? correctStreak + 1 : 0;
+    const nextStreak = isCorrect && phase !== 'catchup' ? correctStreak + 1 : 0;
     setIsAnswerChecked(true);
     setIsAnswerCorrect(isCorrect);
     setCorrectStreak(nextStreak);
@@ -2281,6 +2281,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 pairs={activeExercise.pairs!}
                 seed={activeExercise.id}
                 locked={isAnswerChecked}
+                onMistake={() => setCorrectStreak(0)}
                 onComplete={handleMatchDone}
               />
             )}

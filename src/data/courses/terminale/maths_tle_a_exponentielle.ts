@@ -800,15 +800,15 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
                 "right": "$+\\infty$"
               },
               {
-                "left": "$\\lim_{x \\to -\\infty} x e^x$",
-                "right": "$0$ aussi"
+                "left": "$e^0$",
+                "right": "$1$"
               },
               {
                 "left": "$(e^x)'$",
                 "right": "$e^x$"
               }
             ],
-            "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et vers $+\\infty$ en $+\\infty$, plus vite que $x$ : $\\frac{e^x}{x}$ tend vers $+\\infty$. En $-\\infty$, $x e^x$ tend vers $0$. Enfin, exp est sa propre dérivée."
+            "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et vers $+\\infty$ en $+\\infty$, plus vite que $x$ : $\\frac{e^x}{x}$ tend vers $+\\infty$. On a aussi $e^0 = 1$, et exp est sa propre dérivée."
           }
         }
       ],
@@ -918,15 +918,15 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
               "right": "$+\\infty$"
             },
             {
-              "left": "$\\lim_{x \\to -\\infty} x e^x$",
-              "right": "$0$ aussi"
+              "left": "$e^0$",
+              "right": "$1$"
             },
             {
               "left": "$(e^x)'$",
               "right": "$e^x$"
             }
           ],
-          "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et vers $+\\infty$ en $+\\infty$, plus vite que $x$ : $\\frac{e^x}{x}$ tend vers $+\\infty$. En $-\\infty$, $x e^x$ tend vers $0$. Enfin, exp est sa propre dérivée."
+          "explanation": "$e^x$ tend vers $0$ en $-\\infty$ et vers $+\\infty$ en $+\\infty$, plus vite que $x$ : $\\frac{e^x}{x}$ tend vers $+\\infty$. On a aussi $e^0 = 1$, et exp est sa propre dérivée."
         }
       ]
     },

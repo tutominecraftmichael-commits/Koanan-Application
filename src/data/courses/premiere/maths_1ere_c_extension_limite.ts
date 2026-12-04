@@ -1985,8 +1985,8 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
                 "right": "$2x - 1 \\leq f(x) \\leq 2x + 1$"
               },
               {
-                "left": "$\\lim_{x \\to -\\infty} (2x + 1)$",
-                "right": "$-\\infty$, donc $f$ aussi"
+                "left": "Encadrement de $\\cos(x^2)$",
+                "right": "$-1 \\leq \\cos(x^2) \\leq 1$"
               }
             ],
             "explanation": "Pour conclure vers $+\\infty$, on minore $f$ ; vers $-\\infty$, on la majore. Comme $-1 \\leq \\cos(x^2) \\leq 1$, on a $2x - 1 \\leq f(x) \\leq 2x + 1$. En $-\\infty$, $2x + 1$ tend vers $-\\infty$ et majore $f$ : $f$ tend vers $-\\infty$. En $+\\infty$, $2x - 1$ minore $f$ : $f$ tend vers $+\\infty$."
@@ -2090,8 +2090,8 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
               "right": "$2x - 1 \\leq f(x) \\leq 2x + 1$"
             },
             {
-              "left": "$\\lim_{x \\to -\\infty} (2x + 1)$",
-              "right": "$-\\infty$, donc $f$ aussi"
+              "left": "Encadrement de $\\cos(x^2)$",
+              "right": "$-1 \\leq \\cos(x^2) \\leq 1$"
             }
           ],
           "explanation": "Pour conclure vers $+\\infty$, on minore $f$ ; vers $-\\infty$, on la majore. Comme $-1 \\leq \\cos(x^2) \\leq 1$, on a $2x - 1 \\leq f(x) \\leq 2x + 1$. En $-\\infty$, $2x + 1$ tend vers $-\\infty$ et majore $f$ : $f$ tend vers $-\\infty$. En $+\\infty$, $2x - 1$ minore $f$ : $f$ tend vers $+\\infty$."
