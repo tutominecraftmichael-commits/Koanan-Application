@@ -52,7 +52,10 @@ import {
   saveResumeBookmark,
   readResumeBookmark
 } from '../../lib/curriculum/studentProgressService';
-import type { ResumeBookmark } from '../../lib/curriculum/types';
+import type { ResumeBookmark, OralStorySpec, InteractiveLabSpec } from '../../lib/curriculum/types';
+import { isLyceeGrade } from '../../lib/curriculum/types';
+import { OralStoryCard } from './OralStoryCard';
+import { InteractiveLabCard } from './InteractiveLabCard';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
@@ -120,6 +123,8 @@ interface ProgressiveCourseSlice {
   konanTip?: string;
   keyRule?: string;
   visualSchema?: PointVisualSchema;
+  oralStory?: OralStorySpec;
+  interactiveLab?: InteractiveLabSpec;
   stepKind?: StepKind;
 }
 
@@ -302,6 +307,8 @@ function buildProgressiveCourseSlice(
       // Figure dédiée à la question de cette étape en priorité, sinon celle de l'étape,
       // sinon la figure de la mini-leçon (tableau, schéma) sur la 2e carte si aucune étape n'a la sienne
       visualSchema: exercise?.courseVisualSchema ?? step.visualSchema ?? pointLevelVisual(point, stepIndex),
+      oralStory: step.oralStory,
+      interactiveLab: step.interactiveLab,
     };
   }
 
@@ -2177,6 +2184,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Support Visuel / Schéma si présent */}
             {activeCourseSlice.visualSchema && (
               <VisualSchemaRenderer schema={activeCourseSlice.visualSchema} />
+            )}
+
+            {/* Récit oral illustré (Histoire-Géo, lycée uniquement) si présent */}
+            {isLyceeGrade(gradeLevel) && activeCourseSlice.oralStory && (
+              <OralStoryCard key={`story-${activeStepIndex}-${activeCourseSlice.oralStory.title}`} story={activeCourseSlice.oralStory} />
+            )}
+
+            {/* Expérience de laboratoire interactive (Physique-Chimie, lycée uniquement) si présente */}
+            {isLyceeGrade(gradeLevel) && activeCourseSlice.interactiveLab && (
+              <InteractiveLabCard key={`lab-${activeStepIndex}-${activeCourseSlice.interactiveLab.title}`} lab={activeCourseSlice.interactiveLab} />
             )}
 
             {/* Point clé / Règle d'or de l'étape si présente */}

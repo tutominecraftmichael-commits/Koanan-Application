@@ -43,6 +43,34 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "stepTheme": "Définir l'indirect rule",
           "stepBadge": "Définir l'indirect rule",
           "paragraphText": "• Indirect rule ou self-government : système d'administration indirecte appliqué par les Anglais.\nIl consiste à gérer la colonie en s'appuyant sur les autorités traditionnelles, qui participent à la gestion des affaires aux côtés des Britanniques.",
+          "oralStory": {
+            "title": "L'administration indirecte (Indirect Rule)",
+            "era": "Afrique de l'Ouest · Début XXe siècle",
+            "beats": [
+              {
+                "id": "indirect_b1",
+                "sceneKey": "village_chief",
+                "heading": "1. Avant l'administration britannique : les chefs locaux",
+                "narration": "En Afrique de l'Ouest, les sociétés possèdent déjà leurs propres autorités : émirs, rois et chefs de village rendent la justice et organisent la vie de la communauté.",
+                "caption": "Autorités et institutions traditionnelles déjà en place"
+              },
+              {
+                "id": "indirect_b2",
+                "sceneKey": "colonial_treaty",
+                "heading": "2. La méthode imaginée par Lord Lugard",
+                "narration": "À partir de 1900 au Nigeria du Nord puis en Gold Coast, le Britannique Lord Frédéric Lugard choisit de ne pas supprimer ces chefferies pour administrer d'immenses territoires.",
+                "caption": "Lord Lugard : Nigeria du Nord (1900) et Gold Coast"
+              },
+              {
+                "id": "indirect_b3",
+                "sceneKey": "indirect_council",
+                "heading": "3. Gouverner ensemble : l'Indirect Rule",
+                "narration": "Les autorités traditionnelles restent en poste, collectent l'impôt et rendent la justice locale aux côtés de l'administration britannique : c'est la politique d'association.",
+                "caption": "Politique d'association : chefs traditionnels + Britanniques"
+              }
+            ],
+            "konanPrompt": "Maintenant que tu as vécu le récit, réponds juste en dessous : en quoi consiste l'administration indirecte anglaise ?"
+          },
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q1",
             "type": "mcq",

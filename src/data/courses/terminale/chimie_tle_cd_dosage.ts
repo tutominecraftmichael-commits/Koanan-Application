@@ -111,6 +111,16 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "stepTheme": "La solution à doser est dans l'Erlenmeyer",
           "stepBadge": "La solution à doser est dans l'Erlenmeyer",
           "paragraphText": "Dans le protocole, le volume Va de solution à doser est versé dans un Erlenmeyer, avec quelques gouttes d'indicateur coloré.\nLa solution titrante, de concentration connue, est dans la burette graduée.",
+          "interactiveLab": {
+            "labKind": "acid_base_titration",
+            "title": "Dosage colorimétrique d'un acide par la soude (NaOH)",
+            "subtitle": "Manipule la burette et observe le virage du Bleu de Bromothymol",
+            "titrantLabel": "Soude (NaOH) · Cb connue",
+            "analyteLabel": "Solution acide (Va = 20 mL)",
+            "indicatorName": "Bleu de Bromothymol (BBT)",
+            "equivalenceVolumeMl": 12.0,
+            "konanFinishNote": "Bravo ! À Véq = 12,0 mL, la solution passe au vert : l'équivalence est atteinte."
+          },
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p01_q4",
             "type": "mcq",
