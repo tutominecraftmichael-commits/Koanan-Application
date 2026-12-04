@@ -1822,6 +1822,17 @@ select,
   animation: konan-guide-pulse 1.3s ease-in-out infinite;
 }
 
+@keyframes konan-ken-burns {
+  0% { transform: scale(1) translate3d(0, 0, 0); }
+  50% { transform: scale(1.06) translate3d(-1.2%, -0.8%, 0); }
+  100% { transform: scale(1) translate3d(0, 0, 0); }
+}
+
+.konan-ken-burns {
+  animation: konan-ken-burns 14s ease-in-out infinite;
+  will-change: transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .konan-av-eye,
   .konan-gold-shimmer-beam,
@@ -1841,7 +1852,8 @@ select,
   .konan-head-nod,
   .konan-walk-bob,
   .konan-flag-wave,
-  .konan-guide-pulse {
+  .konan-guide-pulse,
+  .konan-ken-burns {
     animation: none !important;
   }
 }

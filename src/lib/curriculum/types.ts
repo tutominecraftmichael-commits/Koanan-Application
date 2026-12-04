@@ -1086,6 +1086,9 @@ export interface OralStoryBeat {
   heading: string;
   narration: string;
   caption: string;
+  /** Illustration dédiée de qualité studio (sans texte dans l'image). */
+  imageSrc?: string;
+  imageAlt?: string;
   /** Fichier audio dédié optionnel (prioritaire sur la synthèse serveur/navigateur). */
   audioSrc?: string;
 }

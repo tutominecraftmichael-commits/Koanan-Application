@@ -699,9 +699,21 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
         </span>
       </div>
 
-      {/* Scène animée avec personnages complets */}
-      <div className="relative aspect-[2/1] w-full bg-slate-900 overflow-hidden">
-        <StorySceneSvg key={currentBeat.id} sceneKey={currentBeat.sceneKey} />
+      {/* Scène animée (illustration studio animée en priorité, sinon dessin SVG) */}
+      <div className="relative aspect-[16/9] w-full bg-slate-900 overflow-hidden">
+        {currentBeat.imageSrc ? (
+          <>
+            <img
+              key={currentBeat.id}
+              src={currentBeat.imageSrc}
+              alt={currentBeat.imageAlt || currentBeat.heading}
+              className="w-full h-full object-cover object-center konan-ken-burns konan-scene-enter"
+            />
+            <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-slate-950/80 via-slate-950/30 to-transparent pointer-events-none" />
+          </>
+        ) : (
+          <StorySceneSvg key={currentBeat.id} sceneKey={currentBeat.sceneKey} />
+        )}
         <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
           <span className="px-2.5 py-1 rounded-lg bg-slate-950/75 text-white text-xs font-semibold backdrop-blur-xs border border-white/10">
             {currentBeat.caption}
