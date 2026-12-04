@@ -1,8 +1,9 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, Pause, RotateCcw, Volume2 } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Loader2, Pause, RotateCcw, Volume2 } from 'lucide-react';
 import type { OralStorySceneKey, OralStorySpec } from '../../lib/curriculum/types';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
+import { speakTutor } from '../../services/tutorApi';
 
 interface OralStoryCardProps {
   story: OralStorySpec;
@@ -451,15 +452,38 @@ function StorySceneSvg({ sceneKey }: { sceneKey: OralStorySceneKey }) {
   );
 }
 
+/**
+ * Choisit la voix française locale la plus naturelle et juvénile disponible en repli
+ * (évite les vieilles voix robotiques de bureau quand une voix neurale/naturelle existe).
+ */
+function pickYouthfulFrenchVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | undefined {
+  const fr = voices.filter((v) => v.lang.toLowerCase().startsWith('fr'));
+  if (fr.length === 0) return undefined;
+  const preferredOrder = [
+    /eloise|denise|henri.*online|online.*natural|natural/i,
+    /google.*fran|am[eé]lie|audrey|thomas/i,
+    /julie|lea|claire|celine/i,
+  ];
+  for (const rx of preferredOrder) {
+    const match = fr.find((v) => rx.test(`${v.name} ${v.voiceURI}`));
+    if (match) return match;
+  }
+  return fr[0];
+}
+
 export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
   const [beatIndex, setBeatIndex] = useState(0);
   const [isSpeaking, setIsSpeaking] = useState(false);
+  const [isPreparingVoice, setIsPreparingVoice] = useState(false);
   const [heardCompleted, setHeardCompleted] = useState(false);
   const speechSupported =
     typeof window !== 'undefined' &&
     'speechSynthesis' in window &&
     typeof SpeechSynthesisUtterance !== 'undefined';
+  const canPlayAnyVoice = typeof Audio !== 'undefined' || speechSupported;
   const playRunRef = useRef(0);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const audioCacheRef = useRef<Map<string, string>>(new Map());
 
   const beats = story.beats;
   const currentBeat = beats[beatIndex] ?? beats[0];
@@ -468,6 +492,18 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
   const stopVoice = useCallback(() => {
     playRunRef.current += 1;
     setIsSpeaking(false);
+    setIsPreparingVoice(false);
+    if (audioRef.current) {
+      try {
+        audioRef.current.onended = null;
+        audioRef.current.onerror = null;
+        audioRef.current.pause();
+        audioRef.current.currentTime = 0;
+      } catch {
+        // Ignore media stop error
+      }
+      audioRef.current = null;
+    }
     if (speechSupported) {
       try {
         window.speechSynthesis.cancel();
@@ -479,69 +515,154 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
 
   const speakFrom = useCallback(
     (startIndex: number) => {
-      if (!speechSupported || !beats[startIndex]) return;
+      if (!canPlayAnyVoice || !beats[startIndex]) return;
       playRunRef.current += 1;
       const runId = playRunRef.current;
 
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-        // Ignore browser cancel error
+      if (audioRef.current) {
+        try {
+          audioRef.current.onended = null;
+          audioRef.current.pause();
+        } catch { /* noop */ }
+        audioRef.current = null;
+      }
+      if (speechSupported) {
+        try {
+          window.speechSynthesis.cancel();
+        } catch {
+          // Ignore browser cancel error
+        }
       }
 
-      const playBeat = (idx: number) => {
-        if (playRunRef.current !== runId || idx >= beats.length) {
-          if (playRunRef.current === runId) {
-            setIsSpeaking(false);
-            setHeardCompleted(true);
-          }
+      const finishStory = () => {
+        if (playRunRef.current !== runId) return;
+        setIsSpeaking(false);
+        setIsPreparingVoice(false);
+        setHeardCompleted(true);
+        try {
+          soundFX.playCheckmarkPop();
+        } catch {
+          /* noop */
+        }
+      };
+
+      const advanceAfter = (idx: number, playBeatFn: (next: number) => void) => {
+        if (playRunRef.current !== runId) return;
+        if (idx + 1 < beats.length) {
+          window.setTimeout(() => { void playBeatFn(idx + 1); }, 280);
+        } else {
+          finishStory();
+        }
+      };
+
+      const speakLocalFallback = (idx: number, playBeatFn: (next: number) => void) => {
+        if (!speechSupported || playRunRef.current !== runId) {
+          setIsSpeaking(false);
+          setIsPreparingVoice(false);
           return;
         }
-
-        setBeatIndex(idx);
+        setIsPreparingVoice(false);
         setIsSpeaking(true);
 
         const utterance = new SpeechSynthesisUtterance(beats[idx].narration);
         utterance.lang = 'fr-FR';
-        utterance.rate = 0.98;
-        utterance.pitch = 1.0;
+        utterance.rate = 1.01;
+        utterance.pitch = 1.24; // Timbre plus jeune, moins monocorde
 
         const voices = window.speechSynthesis.getVoices?.() ?? [];
-        const frVoice = voices.find((v) => v.lang.toLowerCase().startsWith('fr'));
-        if (frVoice) utterance.voice = frVoice;
+        const youthfulVoice = pickYouthfulFrenchVoice(voices);
+        if (youthfulVoice) utterance.voice = youthfulVoice;
 
-        utterance.onend = () => {
-          if (playRunRef.current !== runId) return;
-          if (idx + 1 < beats.length) {
-            window.setTimeout(() => playBeat(idx + 1), 280);
-          } else {
-            setIsSpeaking(false);
-            setHeardCompleted(true);
-            try {
-              soundFX.playCheckmarkPop();
-            } catch {
-              /* noop */
-            }
-          }
-        };
-
+        utterance.onend = () => advanceAfter(idx, playBeatFn);
         utterance.onerror = () => {
           if (playRunRef.current === runId) {
             setIsSpeaking(false);
+            setIsPreparingVoice(false);
           }
         };
 
         window.speechSynthesis.speak(utterance);
       };
 
-      playBeat(startIndex);
+      const playAudioSrc = (src: string, idx: number, playBeatFn: (next: number) => void): Promise<boolean> =>
+        new Promise((resolve) => {
+          if (typeof Audio === 'undefined' || playRunRef.current !== runId) {
+            resolve(false);
+            return;
+          }
+          const audio = new Audio(src);
+          audioRef.current = audio;
+          audio.onended = () => {
+            if (audioRef.current === audio) audioRef.current = null;
+            advanceAfter(idx, playBeatFn);
+          };
+          audio.onerror = () => {
+            if (audioRef.current === audio) audioRef.current = null;
+            resolve(false);
+          };
+          audio.onplay = () => {
+            if (playRunRef.current !== runId) return;
+            setIsPreparingVoice(false);
+            setIsSpeaking(true);
+            resolve(true);
+          };
+          audio.play().catch(() => {
+            if (audioRef.current === audio) audioRef.current = null;
+            resolve(false);
+          });
+        });
+
+      const playBeat = async (idx: number) => {
+        if (playRunRef.current !== runId || idx >= beats.length) {
+          finishStory();
+          return;
+        }
+
+        const beat = beats[idx];
+        setBeatIndex(idx);
+
+        // 1. Fichier audio pré-enregistré éventuel
+        if (beat.audioSrc) {
+          setIsPreparingVoice(true);
+          const played = await playAudioSrc(beat.audioSrc, idx, playBeat);
+          if (played || playRunRef.current !== runId) return;
+        }
+
+        // 2. Cache en mémoire ou vraie voix humaine/enfantine de KONAN (Gemini TTS)
+        const cachedSrc = audioCacheRef.current.get(beat.id);
+        if (cachedSrc) {
+          const played = await playAudioSrc(cachedSrc, idx, playBeat);
+          if (played || playRunRef.current !== runId) return;
+        } else {
+          setIsPreparingVoice(true);
+          const res = await speakTutor(beat.narration, idx > 0 ? 1 : 0);
+          if (playRunRef.current !== runId) return;
+          if (res.ok && res.src) {
+            audioCacheRef.current.set(beat.id, res.src);
+            const played = await playAudioSrc(res.src, idx, playBeat);
+            if (played || playRunRef.current !== runId) return;
+          }
+        }
+
+        // 3. Repli local plus jeune si hors-ligne ou sans accès serveur
+        speakLocalFallback(idx, playBeat);
+      };
+
+      void playBeat(startIndex);
     },
-    [beats, speechSupported],
+    [beats, canPlayAnyVoice, speechSupported],
   );
 
   useEffect(() => {
     return () => {
       playRunRef.current += 1;
+      if (audioRef.current) {
+        try {
+          audioRef.current.onended = null;
+          audioRef.current.pause();
+        } catch { /* noop */ }
+        audioRef.current = null;
+      }
       if (speechSupported) {
         try {
           window.speechSynthesis.cancel();
@@ -602,18 +723,30 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
       <div className="p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            {speechSupported && (
+            {canPlayAnyVoice && (
               <button
                 type="button"
-                onClick={() => (isSpeaking ? stopVoice() : speakFrom(beatIndex))}
+                onClick={() => (isSpeaking || isPreparingVoice ? stopVoice() : speakFrom(beatIndex))}
                 className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer ${
-                  isSpeaking
+                  isSpeaking || isPreparingVoice
                     ? 'bg-amber-100 text-amber-900 dark:bg-amber-400/20 dark:text-amber-200 border border-amber-300 dark:border-amber-400/40'
                     : 'bg-sky-600 hover:bg-sky-700 text-white shadow-xs'
                 }`}
               >
-                {isSpeaking ? <Pause className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
-                <span>{isSpeaking ? 'Mettre en pause' : 'Écouter le récit'}</span>
+                {isPreparingVoice ? (
+                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                ) : isSpeaking ? (
+                  <Pause className="w-3.5 h-3.5" />
+                ) : (
+                  <Volume2 className="w-3.5 h-3.5" />
+                )}
+                <span>
+                  {isPreparingVoice
+                    ? 'KONAN prépare sa voix…'
+                    : isSpeaking
+                    ? 'Mettre en pause'
+                    : 'Écouter le récit'}
+                </span>
               </button>
             )}
 
@@ -622,7 +755,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
               onClick={() => {
                 stopVoice();
                 setBeatIndex(0);
-                if (speechSupported) speakFrom(0);
+                if (canPlayAnyVoice) speakFrom(0);
               }}
               title="Recommencer depuis la scène 1"
               className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
@@ -674,7 +807,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({ story }) => {
           <p className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-200">
             {currentBeat.narration}
           </p>
-          {!speechSupported && (
+          {!canPlayAnyVoice && (
             <p className="text-xs text-slate-500 dark:text-slate-400 pt-1">
               Lecture vocale indisponible sur ce navigateur — fais défiler les scènes avec les flèches.
             </p>

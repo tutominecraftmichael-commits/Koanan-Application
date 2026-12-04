@@ -1086,6 +1086,8 @@ export interface OralStoryBeat {
   heading: string;
   narration: string;
   caption: string;
+  /** Fichier audio dédié optionnel (prioritaire sur la synthèse serveur/navigateur). */
+  audioSrc?: string;
 }
 
 export interface OralStorySpec {
