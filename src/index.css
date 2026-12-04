@@ -1756,6 +1756,72 @@ select,
   animation: konan-route-draw 2.4s ease-out forwards;
 }
 
+@keyframes konan-arm-gesture {
+  0%, 100% { transform: rotate(0deg); }
+  35% { transform: rotate(-16deg); }
+  70% { transform: rotate(-6deg); }
+}
+
+@keyframes konan-arm-receive {
+  0%, 100% { transform: rotate(0deg); }
+  45% { transform: rotate(14deg); }
+}
+
+@keyframes konan-head-nod {
+  0%, 100% { transform: rotate(0deg); }
+  40% { transform: rotate(4deg); }
+  75% { transform: rotate(-2deg); }
+}
+
+@keyframes konan-walk-bob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2.2px); }
+}
+
+@keyframes konan-flag-wave {
+  0%, 100% { transform: skewY(0deg) scaleX(1); }
+  50% { transform: skewY(4deg) scaleX(0.95); }
+}
+
+@keyframes konan-guide-pulse {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.92; }
+  50% { transform: translate(3px, -2px) scale(1.06); opacity: 1; }
+}
+
+.konan-arm-gesture {
+  transform-box: fill-box;
+  transform-origin: top left;
+  animation: konan-arm-gesture 2.6s ease-in-out infinite;
+}
+
+.konan-arm-receive {
+  transform-box: fill-box;
+  transform-origin: top right;
+  animation: konan-arm-receive 2.8s ease-in-out infinite;
+}
+
+.konan-head-nod {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: konan-head-nod 3.4s ease-in-out infinite;
+}
+
+.konan-walk-bob {
+  animation: konan-walk-bob 3.2s ease-in-out infinite;
+}
+
+.konan-flag-wave {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: konan-flag-wave 2.4s ease-in-out infinite;
+}
+
+.konan-guide-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: konan-guide-pulse 1.3s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .konan-av-eye,
   .konan-gold-shimmer-beam,
@@ -1769,7 +1835,13 @@ select,
   .konan-stir,
   .konan-wave,
   .konan-scene-enter,
-  .konan-route-draw {
+  .konan-route-draw,
+  .konan-arm-gesture,
+  .konan-arm-receive,
+  .konan-head-nod,
+  .konan-walk-bob,
+  .konan-flag-wave,
+  .konan-guide-pulse {
     animation: none !important;
   }
 }
