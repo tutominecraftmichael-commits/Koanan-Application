@@ -1,0 +1,339 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { ArrowLeft, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin } from 'lucide-react';
+import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
+import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
+import { soundFX } from '../../lib/audioEffects';
+import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
+import { LessonPath } from './LessonPath';
+import { TeacherPositionSheet } from './TeacherPositionSheet';
+import { rememberLastSubject, useSubjectCards } from './useSubjectCards';
+
+export interface LaunchLessonArgs {
+  card: SubjectCardModel;
+  volet: StemSubCategory;
+  pointId: string;
+}
+
+interface Props {
+  userId: string;
+  grade: CurriculumGradeLevel | null;
+  classLabel: string;
+  /** Matière à ouvrir directement (depuis l'accueil). */
+  openKey?: string | null;
+  onOpenKeyConsumed?: () => void;
+  onLaunchLesson: (args: LaunchLessonArgs) => void;
+  onToast?: (message: string) => void;
+}
+
+const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
+
+/** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onToast }) => {
+  const { cards, failed, refresh } = useSubjectCards(userId, grade);
+  const [selectedKey, setSelectedKey] = useState<string | null>(openKey || null);
+  const [menuKey, setMenuKey] = useState<string | null>(null);
+  const [profSheetKey, setProfSheetKey] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (openKey) {
+      setSelectedKey(openKey);
+      onOpenKeyConsumed?.();
+    }
+  }, [openKey, onOpenKeyConsumed]);
+
+  const selected = cards?.find((c) => c.key === selectedKey) || null;
+  const profCard = cards?.find((c) => c.key === profSheetKey) || null;
+
+  if (!grade) {
+    return (
+      <EmptyState
+        title="Indique ta classe"
+        text="KONAN a besoin de ta classe exacte (ex : Tle D, 1re A1) pour t'ouvrir les cours de ton programme. Change-la depuis ton profil."
+      />
+    );
+  }
+  if (failed) {
+    return <EmptyState title="Connexion trop faible" text="Les cours n'ont pas pu être chargés. Vérifie ta connexion puis reviens ici." />;
+  }
+  if (!cards) return <ListSkeleton />;
+  if (cards.length === 0) {
+    return <EmptyState title="Cours en préparation" text="Les cours guidés de ta classe arrivent bientôt sur KONAN." />;
+  }
+
+  return (
+    <div className="mx-auto w-full max-w-xl">
+      {selected ? (
+        <SubjectMap
+          card={selected}
+          onBack={() => { click(); setSelectedKey(null); }}
+          onAskProf={() => setProfSheetKey(selected.key)}
+          onLaunch={(volet, point) => {
+            rememberLastSubject(selected.key);
+            onLaunchLesson({ card: selected, volet, pointId: point.id });
+          }}
+          onToast={onToast}
+        />
+      ) : (
+        <>
+          <header className="mb-4 px-1">
+            <h1 className="text-[22px] font-extrabold tracking-tight text-slate-900 dark:text-white">Matières</h1>
+            {classLabel && <p className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">{classLabel} · programme officiel</p>}
+          </header>
+          <ul className="space-y-2.5">
+            {cards.map((card) => (
+              <li key={card.key} className="relative">
+                <div className="flex items-stretch rounded-2xl border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.05)] dark:border-slate-800 dark:bg-slate-900">
+                  <button
+                    type="button"
+                    onClick={() => { click(); setSelectedKey(card.key); }}
+                    className="flex min-w-0 flex-1 items-center gap-3 py-3.5 pl-3.5 text-left cursor-pointer"
+                  >
+                    <SubjectGlyph glyph={card.glyph} color={card.color} />
+                    <span className="min-w-0 flex-1">
+                      <span className="flex items-baseline justify-between gap-2">
+                        <span className="truncate text-[15px] font-extrabold text-slate-900 dark:text-white">{card.title}</span>
+                        <span className="shrink-0 text-[13px] font-extrabold tabular-nums text-slate-700 dark:text-slate-200">{card.percent} %</span>
+                      </span>
+                      <span className="mt-0.5 block truncate text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
+                        {card.next
+                          ? `Chapitre ${card.next.chapterNumber} · ${card.next.chapterTitle}`
+                          : card.started
+                            ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
+                            : 'Où en est ton prof ? Réponds pour commencer'}
+                      </span>
+                      <MasteryBar percent={card.percent} color={card.color} className="mt-2" />
+                    </span>
+                  </button>
+                  <div className="flex items-center pr-1">
+                    <button
+                      type="button"
+                      onClick={(e) => { e.stopPropagation(); click(); setMenuKey(menuKey === card.key ? null : card.key); }}
+                      aria-label={`Options ${card.title}`}
+                      aria-expanded={menuKey === card.key}
+                      className="rounded-lg p-2 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer"
+                    >
+                      <MoreVertical className="h-[18px] w-[18px]" />
+                    </button>
+                    <ChevronRight className="mr-1.5 h-[18px] w-[18px] text-slate-400" aria-hidden="true" />
+                  </div>
+                </div>
+                {menuKey === card.key && (
+                  <CardMenu
+                    onClose={() => setMenuKey(null)}
+                    onHomework={() => { setMenuKey(null); onToast?.(`Mes devoirs de ${card.title} : bientôt disponible.`); }}
+                    onProf={() => { setMenuKey(null); setProfSheetKey(card.key); }}
+                    onChapters={() => { setMenuKey(null); setSelectedKey(card.key); }}
+                  />
+                )}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {profCard && grade && (
+        <TeacherPositionSheet
+          userId={userId}
+          grade={grade}
+          card={profCard}
+          onClose={() => setProfSheetKey(null)}
+          onSaved={() => { setProfSheetKey(null); refresh(); }}
+        />
+      )}
+    </div>
+  );
+};
+
+const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: () => void; onChapters: () => void }> = ({ onClose, onHomework, onProf, onChapters }) => {
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const onDown = (e: MouseEvent | TouchEvent) => { if (ref.current && !ref.current.contains(e.target as Node)) onClose(); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('touchstart', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onDown);
+      document.removeEventListener('touchstart', onDown);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [onClose]);
+  const item = 'flex w-full items-center gap-2.5 px-3.5 py-2.5 text-left text-[13.5px] font-semibold text-slate-800 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer';
+  return (
+    <div ref={ref} role="menu" className="absolute right-2 top-[calc(100%-6px)] z-30 w-60 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+      <button type="button" role="menuitem" onClick={onHomework} className={item}>
+        <ClipboardList className="h-4 w-4 text-slate-500" />
+        <span className="flex-1">Mes devoirs</span>
+        <span className="rounded-md bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:bg-slate-800 dark:text-slate-400">Bientôt</span>
+      </button>
+      <button type="button" role="menuitem" onClick={onProf} className={item}>
+        <MapPin className="h-4 w-4 text-slate-500" />
+        Où en est mon prof ?
+      </button>
+      <button type="button" role="menuitem" onClick={onChapters} className={item}>
+        <Flag className="h-4 w-4 text-slate-500" />
+        Voir les chapitres
+      </button>
+    </div>
+  );
+};
+
+/** Carte détaillée d'une matière : maîtrise globale, chapitres avec leur %, chemin des mini-leçons. */
+const SubjectMap: React.FC<{
+  card: SubjectCardModel;
+  onBack: () => void;
+  onAskProf: () => void;
+  onLaunch: (volet: StemSubCategory, point: PointNode) => void;
+  onToast?: (message: string) => void;
+}> = ({ card, onBack, onAskProf, onLaunch, onToast }) => {
+  const [trackIdx, setTrackIdx] = useState(() => Math.max(0, card.tracks.findIndex((t) => t.volet === card.next?.volet)));
+  const track = card.tracks[Math.min(trackIdx, card.tracks.length - 1)];
+  const defaultOpen = useMemo(() => track.chapters.find((c) => c.status === 'current')?.id || null, [track]);
+  const [openChapter, setOpenChapter] = useState<string | null>(defaultOpen);
+  const [lockedNote, setLockedNote] = useState<string | null>(null);
+  useEffect(() => { setOpenChapter(defaultOpen); setLockedNote(null); }, [defaultOpen]);
+
+  const toggleChapter = (c: ChapterNode) => {
+    click();
+    if (c.status === 'locked') {
+      setLockedNote(lockedNote === c.id ? null : c.id);
+      return;
+    }
+    setLockedNote(null);
+    setOpenChapter(openChapter === c.id ? null : c.id);
+  };
+
+  return (
+    <div>
+      <button type="button" onClick={onBack} className="mb-3 inline-flex items-center gap-1.5 rounded-lg px-1 py-1 text-[13px] font-bold text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer">
+        <ArrowLeft className="h-4 w-4" /> Matières
+      </button>
+
+      {/* En-tête de la matière */}
+      <section className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex items-center gap-3">
+          <SubjectGlyph glyph={card.glyph} color={card.color} size="lg" />
+          <div className="min-w-0 flex-1">
+            <h1 className="truncate text-[19px] font-extrabold text-slate-900 dark:text-white">{card.title}</h1>
+            <p className="text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
+              {card.chaptersDone} / {card.chaptersTotal} chapitres terminés
+            </p>
+          </div>
+          <div className="text-right">
+            <p className="text-[24px] font-black leading-none tabular-nums text-slate-900 dark:text-white">{card.percent}<span className="text-[15px]"> %</span></p>
+            <p className="mt-1 text-[10.5px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">maîtrise</p>
+          </div>
+        </div>
+        <MasteryBar percent={card.percent} color={card.color} className="mt-3.5" />
+      </section>
+
+      {/* Volets (ex. Numérique / Géométrie) */}
+      {card.tracks.length > 1 && (
+        <div role="tablist" className="mt-3 grid grid-cols-2 gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/70">
+          {card.tracks.map((t, i) => (
+            <button
+              key={t.volet}
+              type="button"
+              role="tab"
+              aria-selected={i === trackIdx}
+              onClick={() => { click(); setTrackIdx(i); }}
+              className={`rounded-lg py-2 text-[13px] font-extrabold transition-colors cursor-pointer ${
+                i === trackIdx ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-white' : 'text-slate-500 dark:text-slate-400'
+              }`}
+            >
+              {t.name} <span className="font-bold tabular-nums opacity-70">{t.percent} %</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {!track.positioned ? (
+        <section className="mt-3 rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-5 text-center dark:border-slate-700 dark:bg-slate-900/60">
+          <MapPin className="mx-auto h-6 w-6" style={{ color: card.color }} />
+          <h2 className="mt-2 text-[16px] font-extrabold text-slate-900 dark:text-white">Ton prof en est à quel chapitre ?</h2>
+          <p className="mx-auto mt-1 max-w-xs text-[13px] leading-snug text-slate-600 dark:text-slate-400">
+            KONAN ouvre les chapitres déjà vus en classe et te propose la bonne mini-leçon.
+          </p>
+          <button type="button" onClick={() => { click(); onAskProf(); }} className="mt-4 rounded-xl px-5 py-2.5 text-[13px] font-extrabold text-white cursor-pointer" style={{ backgroundColor: card.color }}>
+            Répondre
+          </button>
+        </section>
+      ) : (
+        <ol className="mt-3 space-y-2">
+          {track.chapters.map((c) => {
+            const isOpen = openChapter === c.id;
+            return (
+              <li key={c.id} className={`rounded-2xl border bg-white dark:bg-slate-900 ${c.status === 'current' ? 'border-slate-300 dark:border-slate-600' : 'border-slate-200 dark:border-slate-800'}`}>
+                <button
+                  type="button"
+                  onClick={() => toggleChapter(c)}
+                  aria-expanded={c.status !== 'locked' ? isOpen : undefined}
+                  className="flex w-full items-center gap-3 px-3.5 py-3 text-left cursor-pointer"
+                >
+                  <span
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12.5px] font-extrabold tabular-nums ${
+                      c.status === 'done' ? 'text-white' : c.status === 'locked' ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                    }`}
+                    style={c.status === 'done' ? { backgroundColor: card.color } : c.status === 'current' ? { boxShadow: `inset 0 0 0 2px ${card.color}`, color: card.color, background: 'transparent' } : undefined}
+                  >
+                    {c.status === 'done' ? <Check className="h-4 w-4" strokeWidth={3} /> : c.status === 'locked' ? <Lock className="h-3.5 w-3.5" /> : c.number}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className={`block text-[14px] font-bold leading-snug ${c.status === 'locked' ? 'text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
+                      {c.title}
+                    </span>
+                    {c.status !== 'locked' && (
+                      <span className="mt-1.5 flex items-center gap-2">
+                        <MasteryBar percent={c.percent} color={card.color} className="flex-1" />
+                        <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>
+                      </span>
+                    )}
+                  </span>
+                  {c.status !== 'locked' && (
+                    <ChevronDown className={`h-4 w-4 shrink-0 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
+                  )}
+                </button>
+                {lockedNote === c.id && (
+                  <p className="mx-3.5 mb-3 rounded-xl bg-slate-50 px-3 py-2.5 text-[12.5px] leading-snug text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
+                    Ce chapitre s'ouvre quand tu termines le précédent, ou quand ton prof y arrive (« Où en est mon prof ? »). Bientôt : un test à 80 % pour le débloquer plus tôt.
+                  </p>
+                )}
+                {isOpen && c.status !== 'locked' && (
+                  <div className="px-3.5 pb-1 pt-1">
+                    <LessonPath
+                      points={c.points}
+                      color={card.color}
+                      onOpen={(p) => { click(); onLaunch(track.volet, p); }}
+                      onLocked={() => onToast?.('Termine d’abord la mini-leçon précédente.')}
+                    />
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      )}
+
+      {track.positioned && (
+        <button type="button" onClick={() => { click(); onAskProf(); }} className="mx-auto mt-4 flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-[13px] font-bold text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer">
+          <MapPin className="h-4 w-4" /> Mon prof a avancé
+        </button>
+      )}
+    </div>
+  );
+};
+
+const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) => (
+  <div className="mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
+    <h2 className="text-[17px] font-extrabold text-slate-900 dark:text-white">{title}</h2>
+    <p className="mt-1.5 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">{text}</p>
+  </div>
+);
+
+export const ListSkeleton: React.FC = () => (
+  <div className="mx-auto w-full max-w-xl space-y-2.5" aria-busy="true" aria-label="Chargement">
+    {[0, 1, 2, 3].map((i) => (
+      <div key={i} className="h-[78px] animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" />
+    ))}
+  </div>
+);

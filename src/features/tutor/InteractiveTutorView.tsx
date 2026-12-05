@@ -42,6 +42,7 @@ import type {
 } from '../../lib/curriculum/types';
 import { STEM_SUBJECTS } from '../../lib/curriculum/types';
 import {
+  buildFocusedPointPayload,
   buildTutorSessionPayload,
   initializeSubCategoryPosition,
   recordCompletedTutorSession,
@@ -96,6 +97,9 @@ export interface InteractiveTutorViewProps {
   onMiniLessonCompleted?: (pointId: string) => void;
   /** Ouvre les mini-jeux (XP à gogo, Course aux Questions) sans modifier le planning du lendemain. */
   onOpenMiniGames?: () => void;
+  /** KONAN V2 : mini-leçon choisie sur la carte de la matière (séance d'une seule mini-leçon, sans échauffement). */
+  focusPointId?: string;
+  focusSubCategory?: StemSubCategory;
 }
 
 /** Questions « à revoir aujourd'hui » (révision espacée), posées au début de la séance. */
@@ -372,6 +376,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   onNotUnderstood,
   onMiniLessonCompleted,
   onOpenMiniGames,
+  focusPointId,
+  focusSubCategory,
 }) => {
   const isHistoireGeo = stemSubjectId === 'histoire_geo';
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
@@ -518,7 +524,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   // Charger ou recharger le payload de session avec la sous-catégorie active
   const refreshSessionPayload = (subCatToUse?: StemSubCategory) => {
-    const res = buildTutorSessionPayload(
+    const focused = focusPointId && focusSubCategory
+      ? buildFocusedPointPayload(userId, stemSubjectId, subjectTitle, gradeLevel, focusSubCategory, focusPointId, durationMinutes)
+      : null;
+    const res = focused || buildTutorSessionPayload(
       userId,
       stemSubjectId,
       subjectTitle,
@@ -563,6 +572,22 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       } else {
         resumeRef.current = null;
         if (bookmark) saveResumeBookmark(userId, stemSubjectId, gradeLevel, res.subCategory, null);
+      }
+      if (focused) {
+        // Mini-leçon choisie sur la carte : directement la leçon, la révision espacée reste dans l'EDT
+        setWarmupItems([]);
+        setWarmupIndex(0);
+        setPhase('intro');
+        setExerciseIndex(0);
+        setSelectedOptionIndex(null);
+        setIsAnswerChecked(false);
+        setIsAnswerCorrect(false);
+        setShowExplanation(false);
+        setMissedIndices([]);
+        setMasteredIndices([]);
+        setCatchupQueue([]);
+        setCurrentCatchupQueueIndex(0);
+        return;
       }
       if (isTwoMinutes) {
         // Règle des 2 minutes : on se lance tout de suite dans la leçon (la révision du jour attendra)
@@ -937,8 +962,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       // Score réel de la mini-leçon : étapes réussies du premier coup (les ratées restent comptées comme ratées,
       // même après le rattrapage)
       const total = pointExercises.length;
+      let scorePercent: number | undefined;
       if (total > 0) {
         const firstTry = Math.max(0, total - new Set(missedIndices).size);
+        scorePercent = (100 * firstTry) / total;
         setPointScores(prev => ({ ...prev, [currentItem.point.id]: { firstTry, total } }));
       }
       recordCompletedTutorSession(
@@ -948,7 +975,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         activeSubCategory,
         [currentItem],
         totalExercisesAnswered - recordedCountsRef.current.answered,
-        totalFirstTryCorrect - recordedCountsRef.current.correct
+        totalFirstTryCorrect - recordedCountsRef.current.correct,
+        scorePercent
       );
       recordedCountsRef.current = { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
       onMiniLessonCompleted?.(currentItem.point.id);

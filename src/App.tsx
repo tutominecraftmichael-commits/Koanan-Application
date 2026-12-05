@@ -163,7 +163,14 @@ const AdminDashboard = lazyView(() => import('./features/admin/AdminDashboard').
 const InteractiveTutorView = lazyView(() => import('./features/tutor/InteractiveTutorView').then(m => m.InteractiveTutorView));
 const ExamQcmView = lazyView(() => import('./features/exam/ExamQcmView').then(m => m.ExamQcmView));
 const ExamSujetView = lazyView(() => import('./features/exam/ExamSujetView').then(m => m.ExamSujetView));
-import type { StemSubjectId, CurriculumGradeLevel } from './lib/curriculum/types';
+// KONAN V2 : accueil (chemin du chapitre en cours) et section Matières (cartes + carte des chapitres)
+const loadHomeV2 = () => import('./features/v2/HomeV2').then(m => m.HomeV2);
+const loadMatieresV2 = () => import('./features/v2/MatieresV2').then(m => m.MatieresV2);
+const HomeV2 = lazyView(loadHomeV2);
+const MatieresV2 = lazyView(loadMatieresV2);
+import type { LaunchLessonArgs } from './features/v2/MatieresV2';
+import { recordCandleActivity } from './lib/candle';
+import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
 export function App() {
@@ -187,7 +194,15 @@ export function App() {
     studySessionId?: string;
     durationMinutes?: number;
     pacingMethod?: string;
+    /** KONAN V2 : une mini-leçon choisie sur la carte de la matière */
+    focusPointId?: string;
+    focusSubCategory?: StemSubCategory;
+    /** Carte de matière (ex. « physique_chimie:chimie ») : allume la bougie de cette matière */
+    subjectKey?: string;
+    returnView?: ActiveAppView;
   } | null>(null);
+  // Matière à ouvrir dans la section Matières (depuis l'accueil V2)
+  const [matiereOpenKey, setMatiereOpenKey] = useState<string | null>(null);
   // Séance de préparation au devoir : 30 questions ou sujet complet de 2 h
   const [activeExamSession, setActiveExamSession] = useState<{
     mode: 'qcm30' | 'sujet2h';
@@ -1436,6 +1451,7 @@ export function App() {
     prefetchViews([
       loadAuthPage, loadPlannerView, loadScheduleManager,
       loadSubjectManager, loadFocusMode, loadAnalyticsDashboard, loadPdfUploadView,
+      loadHomeV2, loadMatieresV2,
     ]);
   }, []);
 
@@ -1705,7 +1721,8 @@ export function App() {
       const rawPendingOnboarding = sessionStorage.getItem('konan_pending_onboarding_payload');
       if (rawPendingOnboarding) {
         const parsedOnboarding = JSON.parse(rawPendingOnboarding);
-        if (parsedOnboarding && Array.isArray(parsedOnboarding.subjects) && parsedOnboarding.subjects.length > 0) {
+        // KONAN V2 : inscription sans emploi du temps (la classe suffit ; BTS peut n'avoir aucune matière à cours)
+        if (parsedOnboarding && Array.isArray(parsedOnboarding.subjects) && (parsedOnboarding.subjects.length > 0 || parsedOnboarding.preferences?.gradeLevel)) {
           userState.subjects = parsedOnboarding.subjects;
           userState.classSlots = parsedOnboarding.classSlots || [];
           userState.studySessions = parsedOnboarding.studySessions || [];
@@ -1754,7 +1771,7 @@ export function App() {
     userState.isDemoMode = false;
 
     // Sauvegarder immédiatement l'état local pour que tout rafraîchissement conserve l'emploi du temps extrait
-    if (userState.completedOnboarding && userState.subjects.length > 0) {
+    if (userState.completedOnboarding && (userState.subjects.length > 0 || onboardingPlanTier)) {
       await saveUserState(profile.googleId, userState);
     }
 
@@ -2369,7 +2386,9 @@ export function App() {
       return;
     }
 
-    showToast('Emploi du temps synchronisé & planning d’étude optimisé généré !');
+    showToast(cleanPayload.classSlots.length > 0
+      ? 'Emploi du temps synchronisé & planning d’étude optimisé généré !'
+      : 'Bienvenue sur KONAN ! Choisis une matière et commence ta première mini-leçon.');
     setActiveView('dashboard');
   };
 
@@ -2767,6 +2786,27 @@ export function App() {
    * Callback de complétion du Tuteur Interactif Duolingo / Séries de préparation examen :
    * Valide la séance, incrémente les statistiques et affiche la célébration avec le temps exact réalisé.
    */
+  /** KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. */
+  const handleLaunchMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
+    const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
+    if (!grade) {
+      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil pour ouvrir tes cours.', 6000);
+      return;
+    }
+    setActiveTutorSession({
+      subjectTitle: card.tutorTitle,
+      stemSubjectId: card.subjectId,
+      gradeLevel: grade,
+      durationMinutes: 25,
+      focusPointId: pointId,
+      focusSubCategory: volet,
+      subjectKey: card.key,
+      returnView: activeView === 'matieres' ? 'matieres' : 'dashboard',
+    });
+    setActiveView('tutor');
+    soundFX.playCheckmarkPop();
+  };
+
   const handleCompleteTutorSession = (studySessionId?: string, durationSec?: number, mistakes?: number, noXp?: boolean) => {
     if (studySessionId) {
       handleToggleSessionComplete(studySessionId, true, mistakes, noXp);
@@ -3141,8 +3181,33 @@ export function App() {
           )
         )}
 
-        {/* Dashboard: STRICTLY PROTECTED */}
-        {activeView === 'dashboard' && (
+        {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
+        {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+          <HomeV2
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            studentName={effectiveStudentName}
+            onLaunchLesson={handleLaunchMapLesson}
+            onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+            onToast={(m) => showToast(m, 4000)}
+          />
+        )}
+
+        {/* KONAN V2 : Matières (cartes, maîtrise en %, chapitres et mini-leçons) */}
+        {activeView === 'matieres' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+          <MatieresV2
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            classLabel={effectiveClassLabel}
+            openKey={matiereOpenKey}
+            onOpenKeyConsumed={() => setMatiereOpenKey(null)}
+            onLaunchLesson={handleLaunchMapLesson}
+            onToast={(m) => showToast(m, 4000)}
+          />
+        )}
+
+        {/* Ancien tableau de bord (séances du jour, devoirs, Plus…), rangé dans « … » */}
+        {(activeView === 'overview' || (activeView === 'dashboard' && !(state.userAccount?.isLoggedIn || state.isDemoMode))) && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
             <>
             {state.userAccount?.isLoggedIn && !state.isDemoMode && (
@@ -3344,18 +3409,38 @@ export function App() {
             studySessionId={activeTutorSession.studySessionId}
             durationMinutes={activeTutorSession.durationMinutes}
             pacingMethod={activeTutorSession.pacingMethod}
+            focusPointId={activeTutorSession.focusPointId}
+            focusSubCategory={activeTutorSession.focusSubCategory}
             onExit={() => {
+              const back = activeTutorSession.returnView || 'dashboard';
+              if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
               setActiveTutorSession(null);
-              setActiveView('dashboard');
+              setActiveView(back);
             }}
             onSessionCompleted={(sessionId, stats) => {
+              if (activeTutorSession.focusPointId) {
+                // Mini-leçon de la carte : retour là où l'élève était (accueil ou carte de la matière)
+                const back = activeTutorSession.returnView || 'dashboard';
+                if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
+                setActiveTutorSession(null);
+                setActiveView(back);
+                return;
+              }
               handleCompleteTutorSession(sessionId, undefined, stats?.mistakes);
             }}
             // KONAN Pro : « Explique à KONAN » (Feynman) après chaque mini-leçon ; il faut un compte connecté (serveur)
             canExplain={(effectivePlanTier === 'pro' || effectivePlanTier === 'plus') && Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-            onMiniLessonCompleted={() => handleRechargeKoneBattery('mini-leçon')}
+            onMiniLessonCompleted={() => {
+              handleRechargeKoneBattery('mini-leçon');
+              // Bougie bleue : une matière de plus aujourd'hui (Physique et Chimie comptent séparément)
+              const key = activeTutorSession.subjectKey
+                || (activeTutorSession.stemSubjectId === 'physique_chimie' || activeTutorSession.stemSubjectId === 'histoire_geo'
+                  ? `${activeTutorSession.stemSubjectId}:${activeTutorSession.focusSubCategory || activeTutorSession.subjectTitle}`
+                  : activeTutorSession.stemSubjectId);
+              recordCandleActivity(state.userAccount?.googleId || 'local_student', key);
+            }}
             onOpenMiniGames={() => setIsExerciseOpen(true)}
           />
         )}

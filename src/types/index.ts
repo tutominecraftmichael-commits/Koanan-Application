@@ -306,8 +306,12 @@ export type ActiveAppView =
   | 'plan-objectif'
   | 'auth'
   | 'upload-schedule'
-  | 'dashboard' 
-  | 'schedule' 
+  | 'dashboard'
+  /** KONAN V2 : cartes des matières + carte des chapitres (maîtrise en %) */
+  | 'matieres'
+  /** Ancien tableau de bord (planning du jour, devoirs, Plus…), rangé dans « … » */
+  | 'overview'
+  | 'schedule'
   | 'subjects' 
   | 'planner' 
   | 'analytics'

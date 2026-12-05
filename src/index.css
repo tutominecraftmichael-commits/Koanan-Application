@@ -1857,3 +1857,25 @@ select,
     animation: none !important;
   }
 }
+
+/* KONAN V2 : bougie bleue (flamme qui vacille, fumée de la bougie éteinte) */
+@keyframes konan-candle-flicker {
+  0%, 100% { transform: scale(1, 1) rotate(0deg); }
+  30% { transform: scale(0.96, 1.05) rotate(-2deg); }
+  60% { transform: scale(1.03, 0.97) rotate(1.5deg); }
+}
+@keyframes konan-candle-smoke {
+  0% { opacity: 0; transform: translateY(2px); }
+  40% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateY(-3px); }
+}
+@keyframes konan-candle-halo {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+.konan-candle-flame { animation: konan-candle-flicker 1.6s ease-in-out infinite; }
+.konan-candle-smoke { animation: konan-candle-smoke 2.4s ease-out infinite; }
+.konan-candle-halo { animation: konan-candle-halo 2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .konan-candle-flame, .konan-candle-smoke, .konan-candle-halo { animation: none; }
+}
