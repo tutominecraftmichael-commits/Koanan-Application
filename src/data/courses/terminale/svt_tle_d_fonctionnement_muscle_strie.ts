@@ -1156,7 +1156,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Analyser le tableau des constituants du muscle au repos et en activité",
-        "statement": "Dans le tableau de la leçon, le dioxygène utilisé passe de 0,307 litre au repos à 5,207 litres en activité, le dioxyde de carbone produit de 0,220 à 5,950 litres, et l’ATP reste de 4 à 6 milligrammes par gramme. Analyse ces variations.",
+        "statement": "Des mesures sur un muscle montrent que le dioxygène utilisé passe de 0,307 litre au repos à 5,207 litres en activité, le dioxyde de carbone produit de 0,220 à 5,950 litres, et l’ATP reste de 4 à 6 milligrammes par gramme. Analyse ces variations.",
         "methodSteps": [
           "Le muscle en activité consomme beaucoup plus de dioxygène et rejette beaucoup plus de dioxyde de carbone que le muscle au repos.",
           "L’acide lactique, absent au repos dans le tableau, apparaît en activité à 1,958 gramme.",
@@ -1171,7 +1171,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "stepTitle": "La constance de l’ATP",
           "stepTheme": "La constance de l’ATP",
           "stepBadge": "La constance de l’ATP",
-          "paragraphText": "Dans le tableau, l’ATP utilisé vaut 4 à 6 milligrammes par gramme de muscle frais, au repos comme en activité.\nCette constance s’explique par la régénération permanente de l’ATP.",
+          "paragraphText": "L’ATP mesuré vaut 4 à 6 milligrammes par gramme de muscle frais, au repos comme en activité.\nCette constance s’explique par la régénération permanente de l’ATP.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q1",
             "type": "mcq",
@@ -1192,7 +1192,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "stepTitle": "Consommation et productions en activité",
           "stepTheme": "Consommation et productions en activité",
           "stepBadge": "Consommation et productions en activité",
-          "paragraphText": "En activité, la quantité de dioxygène utilisé augmente fortement, de même que le dioxyde de carbone produit.\nL’acide lactique produit passe de 0 gramme au repos à 1,958 gramme en activité dans le tableau.",
+          "paragraphText": "En activité, la quantité de dioxygène utilisé augmente fortement, de même que le dioxyde de carbone produit.\nL’acide lactique produit passe de 0 gramme au repos à 1,958 gramme en activité.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q2",
             "type": "mcq",
@@ -1273,14 +1273,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Les protides dans le tableau",
-          "stepTheme": "Les protides dans le tableau",
-          "stepBadge": "Les protides dans le tableau",
-          "paragraphText": "Le tableau indique des protides utilisés de 0 au repos comme en activité.\nLe muscle en activité n’utilise donc pas les protides comme source mesurée dans cette expérience, mais bien les glucides.",
+          "stepTitle": "Les protides ne sont pas utilisés",
+          "stepTheme": "Les protides ne sont pas utilisés",
+          "stepBadge": "Les protides ne sont pas utilisés",
+          "paragraphText": "Les mesures donnent 0 gramme de protides utilisés, au repos comme en activité.\nLe muscle en activité n’utilise donc pas les protides comme source mesurée dans cette expérience, mais bien les glucides.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q6",
             "type": "mcq",
-            "prompt": "D’après le tableau, les protides utilisés par le muscle en activité valent :",
+            "prompt": "On mesure les constituants d’un muscle au repos puis en activité : les protides consommés valent 0 au repos, et le muscle en activité ne puise que dans ses glucides. Les protides utilisés par le muscle en activité valent :",
             "options": [
               "8,432 grammes",
               "1,958 gramme",
@@ -1288,7 +1288,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
               "5,950 litres"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Ligne des protides du tableau de mesure des constituants du muscle."
+            "explanation": "Les protides consommés valent 0 au repos comme en activité : le muscle travaille avec ses glucides."
           }
         },
         {
@@ -1393,7 +1393,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q6",
           "type": "mcq",
-          "prompt": "D’après le tableau, les protides utilisés par le muscle en activité valent :",
+          "prompt": "On mesure les constituants d’un muscle au repos puis en activité : les protides consommés valent 0 au repos, et le muscle en activité ne puise que dans ses glucides. Les protides utilisés par le muscle en activité valent :",
           "options": [
             "8,432 grammes",
             "1,958 gramme",
@@ -1401,7 +1401,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
             "5,950 litres"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Ligne des protides du tableau de mesure des constituants du muscle."
+          "explanation": "Les protides consommés valent 0 au repos comme en activité : le muscle travaille avec ses glucides."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_relier",

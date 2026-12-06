@@ -308,7 +308,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
       "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02",
       "order": 2,
       "title": "Fonction dérivée et fonctions de référence",
-      "summary": "Définir la fonction dérivée et connaître les dérivées des fonctions de référence du tableau de la leçon.",
+      "summary": "Définir la fonction dérivée et connaître les dérivées des fonctions de référence.",
       "conceptExplanation": "Soit une fonction $f$ dérivable en tout élément d'un intervalle ouvert $I$ de $\\mathbb{R}$. La fonction qui à tout nombre $x$ élément de $I$ associe $f'(x)$ est appelée la fonction dérivée de $f$ ; elle se note $f'$.\nTableau des dérivées de référence : la dérivée de $x \\mapsto k$ est $x \\mapsto 0$ ; celle de $x \\mapsto x$ est $x \\mapsto 1$ ; celle de $x \\mapsto ax + b$ est $x \\mapsto a$ ; celle de $x \\mapsto x^2$ est $x \\mapsto 2x$ ; celle de $x \\mapsto x^3$ est $x \\mapsto 3x^2$ ; celle de $x \\mapsto \\frac{1}{x}$ est $x \\mapsto -\\frac{1}{x^2}$, sur $]-\\infty ; 0[$ ou sur $]0 ; +\\infty[$.",
       "keyRule": "Le tableau de référence se retient par cœur : constante, identité, affine, carré, cube, inverse.",
       "formulas": [
@@ -372,7 +372,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$x \\mapsto a$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "D'après le tableau des dérivées de référence, la dérivée de $x \\mapsto ax + b$ est la constante $a$."
+            "explanation": "La dérivée de $x \\mapsto ax + b$ est la constante $a$."
           }
         },
         {
@@ -393,7 +393,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$x \\mapsto 3$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D'après le tableau, la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x^2$."
+            "explanation": "Par la règle $(x^n)' = nx^{n-1}$, la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x^2$."
           }
         },
         {
@@ -414,7 +414,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$x \\mapsto 1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D'après le tableau des fonctions de référence, la dérivée de l'inverse est $x \\mapsto -\\frac{1}{x^2}$."
+            "explanation": "La dérivée de l'inverse est $x \\mapsto -\\frac{1}{x^2}$."
           }
         },
         {
@@ -517,7 +517,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$x \\mapsto a$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "D'après le tableau des dérivées de référence, la dérivée de $x \\mapsto ax + b$ est la constante $a$."
+          "explanation": "La dérivée de $x \\mapsto ax + b$ est la constante $a$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q3",
@@ -530,7 +530,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$x \\mapsto 3$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D'après le tableau, la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x^2$."
+          "explanation": "Par la règle $(x^n)' = nx^{n-1}$, la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x^2$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q4",
@@ -543,7 +543,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$x \\mapsto 1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D'après le tableau des fonctions de référence, la dérivée de l'inverse est $x \\mapsto -\\frac{1}{x^2}$."
+          "explanation": "La dérivée de l'inverse est $x \\mapsto -\\frac{1}{x^2}$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q5",
@@ -645,7 +645,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$\\frac{u'}{v'}$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D'après le tableau des opérations, $(u + v)' = u' + v'$."
+            "explanation": "Règle de dérivation : $(u + v)' = u' + v'$."
           }
         },
         {
@@ -666,7 +666,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$uv$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D'après le tableau des opérations, $(uv)' = u'v + uv'$."
+            "explanation": "Règle de dérivation : $(uv)' = u'v + uv'$."
           }
         },
         {
@@ -687,7 +687,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
               "$\\frac{u - v}{v^2}$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après le tableau des opérations, le numérateur est $u'v - uv'$ et le dénominateur est $v^2$."
+            "explanation": "Pour la dérivée de $\\frac{u}{v}$, le numérateur est $u'v - uv'$ et le dénominateur est $v^2$."
           }
         },
         {
@@ -798,7 +798,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$\\frac{u'}{v'}$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D'après le tableau des opérations, $(u + v)' = u' + v'$."
+          "explanation": "Règle de dérivation : $(u + v)' = u' + v'$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q2",
@@ -811,7 +811,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$uv$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D'après le tableau des opérations, $(uv)' = u'v + uv'$."
+          "explanation": "Règle de dérivation : $(uv)' = u'v + uv'$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q3",
@@ -824,7 +824,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
             "$\\frac{u - v}{v^2}$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après le tableau des opérations, le numérateur est $u'v - uv'$ et le dénominateur est $v^2$."
+          "explanation": "Pour la dérivée de $\\frac{u}{v}$, le numérateur est $u'v - uv'$ et le dénominateur est $v^2$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q4",

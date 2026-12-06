@@ -1272,7 +1272,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Les vaisseaux sous-cutanés"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le schéma de la leçon montre le feed-back des glucocorticoïdes vers le complexe hypothalamo-hypophysaire."
+            "explanation": "Les glucocorticoïdes exercent un rétrocontrôle (feed-back) sur le complexe hypothalamo-hypophysaire."
           }
         },
         {
@@ -1393,7 +1393,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Les vaisseaux sous-cutanés"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le schéma de la leçon montre le feed-back des glucocorticoïdes vers le complexe hypothalamo-hypophysaire."
+          "explanation": "Les glucocorticoïdes exercent un rétrocontrôle (feed-back) sur le complexe hypothalamo-hypophysaire."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q6",

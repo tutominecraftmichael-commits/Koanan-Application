@@ -604,7 +604,7 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "stepTitle": "La pancréatectomie",
           "stepTheme": "La pancréatectomie",
           "stepBadge": "La pancréatectomie",
-          "paragraphText": "• Pancréatectomie : ablation totale du pancréas.\nC'est l'expérience 1 du tableau : elle sert à observer ce qui se passe sans pancréas.",
+          "paragraphText": "• Pancréatectomie : ablation totale du pancréas.\nCette première expérience sert à observer ce qui se passe sans pancréas.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q1",
             "type": "mcq",

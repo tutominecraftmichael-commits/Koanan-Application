@@ -23,9 +23,9 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "formulas": [],
       "workedExample": {
         "title": "Lire la carte des gisements pétrolifères de la Côte d'Ivoire",
-        "statement": "Sur la carte de la Côte d'Ivoire observée dans la leçon, où se situent les gisements pétrolifères et dans quel ensemble géologique ?",
+        "statement": "En Côte d'Ivoire, où se situent les gisements pétrolifères et dans quel ensemble géologique ?",
         "methodSteps": [
-          "La carte présente des gisements pétrolifères au large de Grand-Bassam et de Jacqueville.",
+          "Les gisements pétrolifères ivoiriens se trouvent au large de Grand-Bassam et de Jacqueville.",
           "Ces gisements se trouvent dans le bassin côtier formé de roches sédimentaires.",
           "La plus grande partie est dans le bassin sédimentaire marin, sur le plateau continental."
         ],

@@ -18,7 +18,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "order": 1,
       "title": "Séismes et volcanisme : les déformations de la surface terrestre",
       "summary": "Lister les effets des séismes et du volcanisme qui déforment la surface externe de la Terre.",
-      "conceptExplanation": "Les documents de la leçon montrent les effets dévastateurs d’un tsunami, formé à la suite d’un tremblement de terre, les effets d’un séisme en Alaska et les effets d’un volcanisme sur un village du Japon.\nLes séismes provoquent la fissuration de la terre, la destruction des habitations, des édifices publics, des ponts et des barrages, des pertes en vies humaines, la destruction de la végétation et des animaux, des glissements de terrains, un raz de marée ou tsunami lorsque le séisme se déroule dans les terres sous-marines, et le volcanisme.\nLe volcanisme provoque le rejet des cendres, qui entraîne l’engloutissement des habitations, l’incinération de la végétation et des animaux, l’intoxication des hommes et des animaux et la perturbation de la navigation aérienne.\nLe séisme et le volcanisme entraînent donc des déformations sur la structure externe de la Terre : les mouvements internes de la terre se manifestent en déformant sa surface externe.",
+      "conceptExplanation": "On observe les effets dévastateurs d’un tsunami, formé à la suite d’un tremblement de terre, les effets d’un séisme en Alaska et les effets d’un volcanisme sur un village du Japon.\nLes séismes provoquent la fissuration de la terre, la destruction des habitations, des édifices publics, des ponts et des barrages, des pertes en vies humaines, la destruction de la végétation et des animaux, des glissements de terrains, un raz de marée ou tsunami lorsque le séisme se déroule dans les terres sous-marines, et le volcanisme.\nLe volcanisme provoque le rejet des cendres, qui entraîne l’engloutissement des habitations, l’incinération de la végétation et des animaux, l’intoxication des hommes et des animaux et la perturbation de la navigation aérienne.\nLe séisme et le volcanisme entraînent donc des déformations sur la structure externe de la Terre : les mouvements internes de la terre se manifestent en déformant sa surface externe.",
       "keyRule": "Séisme : fissuration et destructions, tsunami en mer ; volcanisme : cendres, engloutissement et intoxication — la surface est déformée.",
       "formulas": [],
       "workedExample": {
@@ -101,7 +101,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "stepTitle": "Des exemples chiffrés de magnitude",
           "stepTheme": "Des exemples chiffrés de magnitude",
           "stepBadge": "Des exemples chiffrés de magnitude",
-          "paragraphText": "Le tsunami de la photo de la leçon fait suite au plus fort tremblement de terre jamais enregistré, de magnitude élevée sur l’échelle de Richter.\nLe séisme en Alaska montré dans un autre document fut aussi l’un des plus violents d’Amérique du Nord.",
+          "paragraphText": "Un tsunami peut faire suite à un très fort tremblement de terre, de magnitude élevée sur l’échelle de Richter. Le séisme de 1964 en Alaska fut aussi l’un des plus violents d’Amérique du Nord.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q4",
             "type": "mcq",

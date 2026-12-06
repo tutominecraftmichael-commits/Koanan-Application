@@ -589,7 +589,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "order": 3,
       "title": "Les alliances et la course aux armements",
       "summary": "Distinguer la Triple Alliance et la Triple Entente et comprendre pourquoi leurs membres se lancent dans une course aux armements.",
-      "conceptExplanation": "Les Européens forment deux systèmes d’alliance : la Triplice ou Triple Alliance et la Triple Entente.\nLa Triple Alliance, formée entre 1879 et 1882 selon le schéma de la leçon, est composée de l’Allemagne, de l’Autriche-Hongrie et de l’Italie. La Triple Entente est composée de la France, du Royaume-Uni et de la Russie, avec des rapprochements datés de 1892, 1904 et 1907 dans le schéma de la leçon.\nCes alliances sont des systèmes défensifs dont l’objectif est d’intervenir immédiatement lorsque l’un des membres est attaqué. Après la formation des alliances, ces blocs se lancent dans une course aux armements : ils s’équipent d’armes sophistiquées et augmentent leurs effectifs militaires. La leçon cite en exemple la Russie avec un million deux cent mille soldats, la Grande-Bretagne avec 64 bateaux cuirassés contre 40 pour l’Allemagne, la France consacrant une part importante de son budget à l’armement et l’Autriche-Hongrie disposant de la meilleure artillerie d’Europe.\nAinsi, l’Europe devient une véritable poudrière, au point où la guerre devient inévitable.",
+      "conceptExplanation": "Les Européens forment deux systèmes d’alliance : la Triplice ou Triple Alliance et la Triple Entente.\nLa Triple Alliance, formée entre 1879 et 1882, est composée de l’Allemagne, de l’Autriche-Hongrie et de l’Italie. La Triple Entente est composée de la France, du Royaume-Uni et de la Russie, avec des rapprochements datés de 1892, 1904 et 1907.\nCes alliances sont des systèmes défensifs dont l’objectif est d’intervenir immédiatement lorsque l’un des membres est attaqué. Après la formation des alliances, ces blocs se lancent dans une course aux armements : ils s’équipent d’armes sophistiquées et augmentent leurs effectifs militaires. La leçon cite en exemple la Russie avec un million deux cent mille soldats, la Grande-Bretagne avec 64 bateaux cuirassés contre 40 pour l’Allemagne, la France consacrant une part importante de son budget à l’armement et l’Autriche-Hongrie disposant de la meilleure artillerie d’Europe.\nAinsi, l’Europe devient une véritable poudrière, au point où la guerre devient inévitable.",
       "keyRule": "Deux blocs défensifs rivaux qui s’arment sans cesse transforment l’Europe en poudrière : une attaque contre un membre peut entraîner tous les autres.",
       "formulas": [],
       "workedExample": {
@@ -610,7 +610,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "La Triple Alliance",
           "stepTheme": "La Triple Alliance",
           "stepBadge": "La Triple Alliance",
-          "paragraphText": "• Triple Alliance, ou Triplice : alliance formée de l’Allemagne, de l’Autriche-Hongrie et de l’Italie.\nLe schéma de la leçon la date de 1879 à 1882.",
+          "paragraphText": "• Triple Alliance, ou Triplice : alliance formée de l’Allemagne, de l’Autriche-Hongrie et de l’Italie.\nElle se forme de 1879 à 1882.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q1",
             "type": "mcq",
@@ -631,7 +631,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "stepTitle": "La Triple Entente",
           "stepTheme": "La Triple Entente",
           "stepBadge": "La Triple Entente",
-          "paragraphText": "• Triple Entente : alliance composée de la France, du Royaume-Uni et de la Russie.\nLe schéma de la leçon associe à sa formation les dates 1892, 1904 et 1907.",
+          "paragraphText": "• Triple Entente : alliance composée de la France, du Royaume-Uni et de la Russie.\nElle se forme par étapes, en 1892, 1904 et 1907.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q2",
             "type": "mcq",

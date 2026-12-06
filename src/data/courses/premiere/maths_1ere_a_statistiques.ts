@@ -1008,7 +1008,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
               "$Q_1$ environ $26$ et $Q_3$ environ $78$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La lecture graphique de la leçon donne environ $7$ pour $Q_1$ et environ $13$ pour $Q_3$."
+            "explanation": "$Q_1$ (rang $26$) tombe dans $[5 ; 8[$ : environ $6{,}5 \\approx 7$. $Q_3$ (rang $78$) tombe dans $[13 ; 14[$ : environ $13{,}25 \\approx 13$."
           }
         },
         {
@@ -1129,7 +1129,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "$Q_1$ environ $26$ et $Q_3$ environ $78$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La lecture graphique de la leçon donne environ $7$ pour $Q_1$ et environ $13$ pour $Q_3$."
+          "explanation": "$Q_1$ (rang $26$) tombe dans $[5 ; 8[$ : environ $6{,}5 \\approx 7$. $Q_3$ (rang $78$) tombe dans $[13 ; 14[$ : environ $13{,}25 \\approx 13$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q6",

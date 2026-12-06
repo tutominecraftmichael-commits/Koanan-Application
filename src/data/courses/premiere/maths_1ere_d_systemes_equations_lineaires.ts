@@ -583,9 +583,9 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L’exemple graphique de la leçon",
-          "stepTheme": "L’exemple graphique de la leçon",
-          "stepBadge": "L’exemple graphique de la leçon",
+          "stepTitle": "Un exemple de résolution graphique",
+          "stepTheme": "Un exemple de résolution graphique",
+          "stepBadge": "Un exemple de résolution graphique",
           "paragraphText": "• Exemple de la leçon : pour le système formé de $x + 2y - 5 = 0$ et de $x - y + 1 = 0$, on trace les deux droites dans un repère orthonormé.\nLes droites sont sécantes en $A$ et $A$ a pour coordonnées $(1 ; 2)$ : la solution du système est le couple $(1 ; 2)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q3",

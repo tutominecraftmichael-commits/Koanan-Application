@@ -321,7 +321,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "L’événement, partie de l’univers",
           "stepTheme": "L’événement, partie de l’univers",
           "stepBadge": "L’événement, partie de l’univers",
-          "paragraphText": "• Définition : $U$ étant l’univers d’une expérience aléatoire, un événement de $U$ est toute partie de $U$.\nDans le tableau récapitulatif, $A \\subset U$ se lit « $A$ est un événement ».",
+          "paragraphText": "• Définition : $U$ étant l’univers d’une expérience aléatoire, un événement de $U$ est toute partie de $U$.\nEn langage probabiliste, $A \\subset U$ se lit « $A$ est un événement ».",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p02_q1",
             "type": "mcq",

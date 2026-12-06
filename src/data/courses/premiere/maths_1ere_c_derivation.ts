@@ -1009,7 +1009,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
               "$x \\mapsto -\\cos x$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "D’après le tableau des fonctions de référence, la dérivée de $\\cos$ est $-\\sin$."
+            "explanation": "La dérivée de $\\cos$ est $-\\sin$."
           }
         },
         {
@@ -1022,7 +1022,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p04_q6",
             "type": "mcq",
-            "prompt": "Sur quel ensemble la fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable d’après le tableau ?",
+            "prompt": "Sur quel ensemble la fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable ?",
             "options": [
               "Sur $\\mathbb{R}$",
               "Sur $\\mathbb{R}^*$",
@@ -1130,12 +1130,12 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
             "$x \\mapsto -\\cos x$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "D’après le tableau des fonctions de référence, la dérivée de $\\cos$ est $-\\sin$."
+          "explanation": "La dérivée de $\\cos$ est $-\\sin$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q6",
           "type": "mcq",
-          "prompt": "Sur quel ensemble la fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable d’après le tableau ?",
+          "prompt": "Sur quel ensemble la fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable ?",
           "options": [
             "Sur $\\mathbb{R}$",
             "Sur $\\mathbb{R}^*$",

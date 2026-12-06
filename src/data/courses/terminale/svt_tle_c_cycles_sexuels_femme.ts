@@ -23,7 +23,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Suivre l'évolution des follicules (figure 1)",
-        "statement": "La figure 1 du cycle ovarien montre l'évolution des follicules au cours du cycle. Que devient la majorité des follicules pendant la phase folliculaire ?",
+        "statement": "Au cours du cycle ovarien, plusieurs follicules commencent à grandir. Que devient la majorité des follicules pendant la phase folliculaire ?",
         "methodSteps": [
           "Plusieurs follicules commencent leur maturation dans l'ovaire.",
           "Un seul follicule, le plus souvent, achève sa croissance et devient le follicule de De Graaf.",
@@ -50,7 +50,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
               "L'apparition des premières règles"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les résultats de l'observation opposent la figure 1 (évolution des follicules ovariens) à la figure 2 (muqueuse utérine)."
+            "explanation": "Le cycle ovarien correspond à l'évolution des follicules ovariens ; le cycle utérin, à la modification de la muqueuse utérine."
           }
         },
         {
@@ -140,14 +140,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Lire la figure du cycle ovarien",
-          "stepTheme": "Lire la figure du cycle ovarien",
-          "stepBadge": "Lire la figure du cycle ovarien",
-          "paragraphText": "La figure 1 de la leçon montre une évolution des follicules ovariens au cours du cycle ovarien.\nOn y suit la croissance folliculaire jusqu'au follicule mûr, avant l'ovulation.",
+          "stepTitle": "Suivre les follicules au cours du cycle",
+          "stepTheme": "Suivre les follicules au cours du cycle",
+          "stepBadge": "Suivre les follicules au cours du cycle",
+          "paragraphText": "Le cycle ovarien correspond à l'évolution des follicules ovariens.\nOn suit la croissance folliculaire jusqu'au follicule mûr, avant l'ovulation.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q6",
             "type": "mcq",
-            "prompt": "D'après les résultats de l'observation, la figure 1 montre :",
+            "prompt": "Le cycle ovarien correspond à :",
             "options": [
               "Une modification de l'épaisseur de la muqueuse utérine",
               "Une évolution des follicules ovariens au cours du cycle ovarien",
@@ -155,7 +155,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
               "Le schéma de régulation du cycle"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les résultats distinguent la figure 1 (follicules ovariens) de la figure 2 (muqueuse utérine)."
+            "explanation": "Le cycle ovarien suit les follicules ovariens ; le cycle utérin suit la muqueuse utérine."
           }
         },
         {
@@ -203,7 +203,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "L'apparition des premières règles"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les résultats de l'observation opposent la figure 1 (évolution des follicules ovariens) à la figure 2 (muqueuse utérine)."
+          "explanation": "Le cycle ovarien correspond à l'évolution des follicules ovariens ; le cycle utérin, à la modification de la muqueuse utérine."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q2",
@@ -260,7 +260,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q6",
           "type": "mcq",
-          "prompt": "D'après les résultats de l'observation, la figure 1 montre :",
+          "prompt": "Le cycle ovarien correspond à :",
           "options": [
             "Une modification de l'épaisseur de la muqueuse utérine",
             "Une évolution des follicules ovariens au cours du cycle ovarien",
@@ -268,7 +268,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "Le schéma de régulation du cycle"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les résultats distinguent la figure 1 (follicules ovariens) de la figure 2 (muqueuse utérine)."
+          "explanation": "Le cycle ovarien suit les follicules ovariens ; le cycle utérin suit la muqueuse utérine."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_relier",
@@ -664,14 +664,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Lire la figure du cycle utérin",
-          "stepTheme": "Lire la figure du cycle utérin",
-          "stepBadge": "Lire la figure du cycle utérin",
-          "paragraphText": "La figure 2 de la leçon montre une modification de l'épaisseur de la muqueuse utérine au cours du cycle utérin.\nOn y lit successivement la chute d'épaisseur des menstrues, la remontée de la prolifération, puis le maximum de la phase lutéinique.",
+          "stepTitle": "Suivre la muqueuse utérine au cours du cycle",
+          "stepTheme": "Suivre la muqueuse utérine au cours du cycle",
+          "stepBadge": "Suivre la muqueuse utérine au cours du cycle",
+          "paragraphText": "Le cycle utérin correspond à une modification de l'épaisseur de la muqueuse utérine.\nOn observe successivement la chute d'épaisseur des menstrues, la remontée de la prolifération, puis le maximum de la phase lutéinique.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q4",
             "type": "mcq",
-            "prompt": "D'après les résultats de l'observation, la figure 2 montre :",
+            "prompt": "Le cycle utérin correspond à :",
             "options": [
               "L'évolution des follicules ovariens",
               "Une modification de l'épaisseur de la muqueuse utérine au cours du cycle utérin",
@@ -679,7 +679,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
               "L'action de la GnRH"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les résultats attribuent à la figure 2 la modification de l'épaisseur de la muqueuse utérine."
+            "explanation": "Le cycle utérin est la modification de l'épaisseur de la muqueuse utérine au cours du cycle."
           }
         },
         {
@@ -800,7 +800,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q4",
           "type": "mcq",
-          "prompt": "D'après les résultats de l'observation, la figure 2 montre :",
+          "prompt": "Le cycle utérin correspond à :",
           "options": [
             "L'évolution des follicules ovariens",
             "Une modification de l'épaisseur de la muqueuse utérine au cours du cycle utérin",
@@ -808,7 +808,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
             "L'action de la GnRH"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les résultats attribuent à la figure 2 la modification de l'épaisseur de la muqueuse utérine."
+          "explanation": "Le cycle utérin est la modification de l'épaisseur de la muqueuse utérine au cours du cycle."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q5",
@@ -1492,14 +1492,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "methode",
-          "stepTitle": "Lire le schéma de régulation",
-          "stepTheme": "Lire le schéma de régulation",
-          "stepBadge": "Lire le schéma de régulation",
+          "stepTitle": "La chaîne de régulation du cycle",
+          "stepTheme": "La chaîne de régulation du cycle",
+          "stepBadge": "La chaîne de régulation du cycle",
           "paragraphText": "Méthode : lire le schéma de régulation de haut en bas, de l'hypothalamus vers l'utérus, puis remonter par les flèches de rétrocontrôle.\nOn vérifie ainsi chaque maillon : GnRH, FSH et LH, ovaire, hormones ovariennes, utérus, rétrocontrôles.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q3",
             "type": "mcq",
-            "prompt": "Dans le schéma de régulation, la première hormone de la chaîne de commande est :",
+            "prompt": "Dans la régulation du cycle sexuel, la première hormone de la chaîne de commande est :",
             "options": [
               "La progestérone",
               "La GnRH de l'hypothalamus",
@@ -1636,7 +1636,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q3",
           "type": "mcq",
-          "prompt": "Dans le schéma de régulation, la première hormone de la chaîne de commande est :",
+          "prompt": "Dans la régulation du cycle sexuel, la première hormone de la chaîne de commande est :",
           "options": [
             "La progestérone",
             "La GnRH de l'hypothalamus",

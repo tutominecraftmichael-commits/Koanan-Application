@@ -950,7 +950,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "L'ensemble de définition d'une somme",
           "stepTheme": "L'ensemble de définition d'une somme",
           "stepBadge": "L'ensemble de définition d'une somme",
-          "paragraphText": "• Définition du tableau de la leçon : la somme $f + g$ est définie sur l'intersection des ensembles de définition de $f$ et de $g$.\nIl en va de même pour le produit $fg$.",
+          "paragraphText": "• Définition : la somme $f + g$ est définie sur l'intersection des ensembles de définition de $f$ et de $g$.\nIl en va de même pour le produit $fg$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q3",
             "type": "mcq",

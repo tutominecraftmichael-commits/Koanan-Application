@@ -662,7 +662,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "La règle du gamma",
           "stepTheme": "La règle du gamma",
           "stepBadge": "La règle du gamma",
-          "paragraphText": "Si le potentiel du premier couple dépasse celui du second, l'oxydant du premier couple oxyde le réducteur du second.\nSur le schéma en gamma, on relie l'oxydant le plus fort au réducteur le plus fort.",
+          "paragraphText": "Si le potentiel du premier couple dépasse celui du second, l'oxydant du premier couple oxyde le réducteur du second.\nAvec la règle du gamma (couples rangés par potentiel croissant), on relie l'oxydant le plus fort au réducteur le plus fort.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p03_q2",
             "type": "mcq",

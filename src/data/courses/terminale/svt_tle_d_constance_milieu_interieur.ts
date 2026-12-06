@@ -38,7 +38,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "stepTitle": "Les parties visibles du rein",
           "stepTheme": "Les parties visibles du rein",
           "stepBadge": "Les parties visibles du rein",
-          "paragraphText": "La structure du rein montre plusieurs éléments sur la coupe.\n• Une capsule fibreuse, un cortex et des pyramides de Malpighi.\n• Un bassinet et un uretère pour la collecte et l’évacuation de l’urine.",
+          "paragraphText": "Une coupe de rein montre plusieurs éléments.\n• Une capsule fibreuse, un cortex et des pyramides de Malpighi.\n• Un bassinet et un uretère pour la collecte et l’évacuation de l’urine.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q1",
             "type": "mcq",
@@ -1247,7 +1247,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
               "Bloqué dans le glomérule"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du schéma de régulation de la teneur en sodium."
+            "explanation": "Excès de sodium → peu de rénine, d’angiotensine et d’aldostérone → faible réabsorption tubulaire → forte élimination du sodium dans l’urine."
           }
         },
         {
@@ -1376,7 +1376,7 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
             "Bloqué dans le glomérule"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du schéma de régulation de la teneur en sodium."
+          "explanation": "Excès de sodium → peu de rénine, d’angiotensine et d’aldostérone → faible réabsorption tubulaire → forte élimination du sodium dans l’urine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q5",

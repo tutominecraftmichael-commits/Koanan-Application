@@ -693,7 +693,7 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "stepTitle": "Le cas où le discriminant est positif",
           "stepTheme": "Le cas où le discriminant est positif",
           "stepBadge": "Le cas où le discriminant est positif",
-          "paragraphText": "• Si $\\Delta > 0$, l'équation a deux solutions distinctes $x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$.\nMéthode : calculer $\\Delta$, lire son signe, puis appliquer le tableau de la leçon.",
+          "paragraphText": "• Si $\\Delta > 0$, l'équation a deux solutions distinctes $x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$.\nMéthode : calculer $\\Delta$, lire son signe, puis appliquer le cas correspondant ($\\Delta < 0$ : aucune solution ; $\\Delta = 0$ : une solution ; $\\Delta > 0$ : deux solutions).",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q4",
             "type": "mcq",
@@ -2080,9 +2080,9 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         {
           "stepNumber": 2,
           "stepKind": "propriete",
-          "stepTitle": "Lire le signe dans le tableau",
-          "stepTheme": "Lire le signe dans le tableau",
-          "stepBadge": "Lire le signe dans le tableau",
+          "stepTitle": "Lire le signe dans le tableau de signes",
+          "stepTheme": "Lire le signe dans le tableau de signes",
+          "stepBadge": "Lire le signe dans le tableau de signes",
           "paragraphText": "• On étudie ensuite le signe de la fraction à l'aide d'un tableau de signe portant les lignes du numérateur, du dénominateur et de la fraction.\nPour $x > 1$, le numérateur $x - 1$ et le dénominateur $2x - 1$ sont tous deux positifs.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q2",

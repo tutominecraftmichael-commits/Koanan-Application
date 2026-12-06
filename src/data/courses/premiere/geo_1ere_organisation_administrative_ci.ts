@@ -1494,7 +1494,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
               "Le budget de l'État"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les attributions de délibération listées dans le tableau de la leçon."
+            "explanation": "Le conseil municipal délibère notamment sur les projets de budget et les programmes triennaux de la commune."
           }
         },
         {
@@ -1639,7 +1639,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
             "Le budget de l'État"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les attributions de délibération listées dans le tableau de la leçon."
+          "explanation": "Le conseil municipal délibère notamment sur les projets de budget et les programmes triennaux de la commune."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q3",

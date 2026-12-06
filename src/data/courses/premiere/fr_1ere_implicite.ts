@@ -579,9 +579,9 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "methode",
-          "stepTitle": "Lire la figure dans son contexte",
-          "stepTheme": "Lire la figure dans son contexte",
-          "stepBadge": "Lire la figure dans son contexte",
+          "stepTitle": "Lire la figure de style dans son contexte",
+          "stepTheme": "Lire la figure de style dans son contexte",
+          "stepBadge": "Lire la figure de style dans son contexte",
           "paragraphText": "Méthode : identifier la figure, puis interroger le contexte qui l’entoure.\nIci, le « bagne terrestre » — lieu clos et pénible — rend sensible l’absence d’aile, donc l’absence de liberté.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q3",
@@ -600,9 +600,9 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "piege",
-          "stepTitle": "Lire la figure au premier degré",
-          "stepTheme": "Lire la figure au premier degré",
-          "stepBadge": "Lire la figure au premier degré",
+          "stepTitle": "Lire la figure de style au premier degré",
+          "stepTheme": "Lire la figure de style au premier degré",
+          "stepBadge": "Lire la figure de style au premier degré",
           "paragraphText": "Piège : ne retenir que le sens explicite de l’expression figurée.\nDire que le vers parle seulement d’oiseaux sans ailes ferait perdre tout le sens implicite du texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q4",

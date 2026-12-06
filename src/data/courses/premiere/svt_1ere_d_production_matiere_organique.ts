@@ -23,7 +23,7 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Comparer la fougère et la tomate sur la courbe d’éclairement",
-        "statement": "Sur les courbes de la leçon, le maximum d’intensité photosynthétique est atteint à 20 pour cent d’éclairement pour la fougère et à 70 pour cent pour la tomate. Explique cette différence.",
+        "statement": "Des mesures montrent que le maximum d’intensité photosynthétique est atteint à 20 pour cent d’éclairement pour la fougère et à 70 pour cent pour la tomate. Explique cette différence.",
         "methodSteps": [
           "La fougère atteint son maximum à un éclairement plus faible : c’est une plante d’ombre, ou plante sciaphile.",
           "La tomate atteint son maximum à un éclairement plus important : c’est une plante de lumière, ou plante héliophile.",
@@ -272,7 +272,7 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Interpréter la courbe d’influence de la température",
-        "statement": "Sur la courbe de la leçon, l’intensité photosynthétique est nulle à 0 degré, maximale à 30 degrés et nulle à nouveau vers 45 degrés. Explique ces trois situations.",
+        "statement": "Selon les mesures, l’intensité photosynthétique est nulle à 0 degré, maximale à 30 degrés et nulle à nouveau vers 45 degrés. Explique ces trois situations.",
         "methodSteps": [
           "À 0 degré, les enzymes permettant la photosynthèse sont inhibées : l’intensité est nulle.",
           "De 0 à 30 degrés, les enzymes sont de plus en plus stimulées : l’intensité croît jusqu’au maximum.",

@@ -4,6 +4,8 @@
  * sorties de leur leçon (test de déblocage, entraînement d'un devoir), elles deviennent incompréhensibles.
  * Règle KONAN : chaque question redonne TOUTES ses données — celles-ci sont à réécrire.
  */
+import { missingVisualRef } from './visualReference';
+
 const CONTEXT_REF = new RegExp(
   [
     String.raw`\b(de|dans|par|selon|d['’]après|pour) l['’]exemple\b`,
@@ -34,6 +36,8 @@ const INTRODUCED_BEFORE = /[«:$;.,?!]|\b(soit|définie?s?|on considère|voici)\
 export function dependsOnLessonContext(prompt: string | undefined): boolean {
   if (!prompt) return false;
   if (CONTEXT_REF.test(prompt)) return true;
+  // « Sur le schéma… », « D'après le tableau… » : l'illustration n'est jamais affichée dans un test
+  if (missingVisualRef(prompt)) return true;
   const m = DEMONSTRATIVE.exec(prompt);
   return Boolean(m && !INTRODUCED_BEFORE.test(prompt.slice(0, m.index)));
 }

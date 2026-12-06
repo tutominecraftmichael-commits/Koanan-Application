@@ -1282,9 +1282,9 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Lire le schéma dans le désordre",
-          "stepTheme": "Lire le schéma dans le désordre",
-          "stepBadge": "Lire le schéma dans le désordre",
+          "stepTitle": "Lire le schéma de rimes dans le désordre",
+          "stepTheme": "Lire le schéma de rimes dans le désordre",
+          "stepBadge": "Lire le schéma de rimes dans le désordre",
           "paragraphText": "Piège : nommer la disposition sans écrire le schéma lettre par lettre, dans l’ordre des vers.\nÉcris d’abord A pour la première sonorité, B pour la nouvelle sonorité, puis suis l’ordre réel : AA BB, ABAB ou ABBA décident du nom.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q6",

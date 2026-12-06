@@ -93,7 +93,7 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "stepTitle": "Le module d'un quotient donne un rapport de distances",
           "stepTheme": "Le module d'un quotient donne un rapport de distances",
           "stepBadge": "Le module d'un quotient donne un rapport de distances",
-          "paragraphText": "• $\\left|\\frac{z_A - z_B}{z_C - z_D}\\right| = \\frac{AB}{CD}$.\nLe module d'un quotient de différences d'affixes est le rapport des distances correspondantes.\nExemple : pour les points $A$, $B$, $C$ ci-dessus, $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right| = \\left|\\frac{1 - i\\sqrt{3}}{2}\\right| = 1$, donc $\\frac{AB}{BC} = 1$ et $AB = BC$.",
+          "paragraphText": "• $\\left|\\frac{z_A - z_B}{z_C - z_D}\\right| = \\frac{AB}{CD}$.\nLe module d'un quotient de différences d'affixes est le rapport des distances correspondantes.\nExemple : pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, $\\left|\\frac{z_A - z_B}{z_C - z_B}\\right| = \\left|\\frac{1 - i\\sqrt{3}}{2}\\right| = 1$, donc $\\frac{AB}{BC} = 1$ et $AB = BC$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q3",
             "type": "mcq",

@@ -362,7 +362,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
               "Les interprétations"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'ordre du tableau de la leçon est : indices textuels, procédés d'écriture, interprétations."
+            "explanation": "L'ordre des colonnes du tableau d'analyse est : indices textuels, procédés d'écriture, interprétations."
           }
         },
         {
@@ -507,7 +507,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
             "Les interprétations"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'ordre du tableau de la leçon est : indices textuels, procédés d'écriture, interprétations."
+          "explanation": "L'ordre des colonnes du tableau d'analyse est : indices textuels, procédés d'écriture, interprétations."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q3",

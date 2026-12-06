@@ -140,7 +140,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "La liste des textes et un certificat de scolarité"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les deux documents de la leçon énumèrent les mêmes trois pièces : convocation, pièce d'identité et liste des textes."
+            "explanation": "Il faut présenter trois pièces : convocation, pièce d'identité et liste des textes."
           }
         },
         {
@@ -261,7 +261,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "La liste des textes et un certificat de scolarité"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les deux documents de la leçon énumèrent les mêmes trois pièces : convocation, pièce d'identité et liste des textes."
+          "explanation": "Il faut présenter trois pièces : convocation, pièce d'identité et liste des textes."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q6",
@@ -340,7 +340,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Aucune préparation"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Les deux documents de la leçon donnent le même temps : quinze minutes de préparation après le choix du texte."
+            "explanation": "On dispose de quinze minutes de préparation après le choix du texte."
           }
         },
         {
@@ -493,7 +493,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Aucune préparation"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Les deux documents de la leçon donnent le même temps : quinze minutes de préparation après le choix du texte."
+          "explanation": "On dispose de quinze minutes de préparation après le choix du texte."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q2",
@@ -909,7 +909,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
               "Du bilan de l'étude"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois éléments énumérés dans les deux documents de la leçon."
+            "explanation": "L'hypothèse générale s'appuie sur trois éléments du texte : sa typologie, sa tonalité et sa thématique."
           }
         },
         {
@@ -1062,7 +1062,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
             "Du bilan de l'étude"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois éléments énumérés dans les deux documents de la leçon."
+          "explanation": "L'hypothèse générale s'appuie sur trois éléments du texte : sa typologie, sa tonalité et sa thématique."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q2",

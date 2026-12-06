@@ -314,7 +314,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
       "order": 2,
       "title": "Le vocabulaire des probabilités",
       "summary": "Traduire les opérations ensemblistes en langage probabiliste : impossible, et, ou, incompatibles et contraire.",
-      "conceptExplanation": "Le tableau de la leçon associe vocabulaire ensembliste et vocabulaire probabiliste. L'ensemble vide correspond à l'événement impossible, et $\\Omega$ à l'univers.\nL'intersection $A \\cap B$ est l'événement « $A$ et $B$ » : il ne se réalise que si $A$ et $B$ se réalisent à la fois. La réunion $A \\cup B$ est l'événement « $A$ ou $B$ » : il se réalise si l'un au moins des événements $A$ et $B$ se réalise.\nSi $A \\cap B = \\emptyset$, les événements $A$ et $B$ sont disjoints, donc incompatibles. Le complémentaire de $A$, noté $\\bar{A}$, est l'événement contraire de $A$ : $A$ se réalise si et seulement si $\\bar{A}$ ne se réalise pas.\nSi $A \\subset B$, la réalisation de $A$ entraîne celle de $B$ : on dit que $A$ implique $B$.",
+      "conceptExplanation": "On associe vocabulaire ensembliste et vocabulaire probabiliste. L'ensemble vide correspond à l'événement impossible, et $\\Omega$ à l'univers.\nL'intersection $A \\cap B$ est l'événement « $A$ et $B$ » : il ne se réalise que si $A$ et $B$ se réalisent à la fois. La réunion $A \\cup B$ est l'événement « $A$ ou $B$ » : il se réalise si l'un au moins des événements $A$ et $B$ se réalise.\nSi $A \\cap B = \\emptyset$, les événements $A$ et $B$ sont disjoints, donc incompatibles. Le complémentaire de $A$, noté $\\bar{A}$, est l'événement contraire de $A$ : $A$ se réalise si et seulement si $\\bar{A}$ ne se réalise pas.\nSi $A \\subset B$, la réalisation de $A$ entraîne celle de $B$ : on dit que $A$ implique $B$.",
       "keyRule": "« Et » égale intersection, « ou » égale réunion, intersection vide égale incompatibles, et le contraire est le complémentaire.",
       "formulas": [
         {
@@ -1355,7 +1355,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
               "$\\frac{1}{2}$ et $\\frac{1}{2}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Trois cas sur six pour chaque valeur : la loi donne $\\frac{1}{2}$ pour $0$ et $\\frac{1}{2}$ pour $1$, comme dans le tableau de la leçon."
+            "explanation": "Trois cas sur six pour chaque valeur : la loi donne $\\frac{1}{2}$ pour $0$ et $\\frac{1}{2}$ pour $1$."
           }
         },
         {
@@ -1468,7 +1468,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
             "$\\frac{1}{2}$ et $\\frac{1}{2}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Trois cas sur six pour chaque valeur : la loi donne $\\frac{1}{2}$ pour $0$ et $\\frac{1}{2}$ pour $1$, comme dans le tableau de la leçon."
+          "explanation": "Trois cas sur six pour chaque valeur : la loi donne $\\frac{1}{2}$ pour $0$ et $\\frac{1}{2}$ pour $1$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_relier",

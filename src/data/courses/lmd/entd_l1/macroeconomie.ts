@@ -3142,7 +3142,7 @@ export const MACROECONOMIE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             paragraphText:
               'Pourquoi le multiplicateur budgétaire réel dans IS-LM est-il toujours **plus faible** que le multiplicateur simple $1/(1-c)$ ? C’est l’**effet d’éviction financière**.\n' +
               '• **Chaîne causale en 5 maillons** : $\\Delta G > 0$ (financé par emprunt) $\\implies$ IS glisse à droite $\\implies$ le revenu $Y$ commence à croître $\\implies$ la demande de monnaie de transaction $kY$ augmente $\\implies$ à offre de monnaie $M$ inchangée, le taux d’intérêt **$i$ monte** $\\implies$ cette hausse de $i$ freine l’investissement privé $I(i)$ ($\\Delta I < 0$) !\n' +
-              '• **Bilan** : la dépense publique « évince » une partie de la dépense privée ; sur le graphique IS-LM précédent, la relance ne fait croître le PIB que de $5 \\to 6$ au lieu de $5 \\to 7$ !',
+              '• **Bilan** : la dépense publique « évince » une partie de la dépense privée ; dans l’exemple IS-LM précédent, la relance ne fait croître le PIB que de $5 \\to 6$ au lieu de $5 \\to 7$ !',
             formula: {
               name: 'Décomposition de l’effet sur le PIB d’une relance budgétaire',
               formula: '\\Delta Y_{\\text{IS-LM}} = \\underbrace{k_G \\Delta G}_{\\text{Effet brut à } i \\text{ fixe}} + \\underbrace{k_G \\Delta I(i)}_{\\text{Effet d’éviction (< 0)}}',

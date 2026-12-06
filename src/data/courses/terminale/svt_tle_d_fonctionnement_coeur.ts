@@ -1551,7 +1551,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
               "De la solution de Ringer"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Présentation des traitements du cœur B dans le tableau de Loewi."
+            "explanation": "Dans l’expérience de Loewi, l’ergotoxine inhibe l’effet des substances orthosympathiques ; l’atropine, celui des nerfs vagues."
           }
         },
         {
@@ -1672,7 +1672,7 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
             "De la solution de Ringer"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Présentation des traitements du cœur B dans le tableau de Loewi."
+          "explanation": "Dans l’expérience de Loewi, l’ergotoxine inhibe l’effet des substances orthosympathiques ; l’atropine, celui des nerfs vagues."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q6",

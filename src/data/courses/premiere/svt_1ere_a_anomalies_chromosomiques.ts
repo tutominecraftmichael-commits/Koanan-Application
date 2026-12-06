@@ -364,7 +364,7 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "stepTitle": "Le syndrome de Turner",
           "stepTheme": "Le syndrome de Turner",
           "stepBadge": "Le syndrome de Turner",
-          "paragraphText": "Le syndrome de Turner correspond à la présence d'un seul chromosome X dans le caryotype.\nLe tableau note sa garniture 44 ; XO.",
+          "paragraphText": "Le syndrome de Turner correspond à la présence d'un seul chromosome X dans le caryotype.\nSa garniture chromosomique s'écrit 44 ; XO (45 chromosomes).",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q3",
             "type": "mcq",

@@ -23,7 +23,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Annoter le schéma d’une villosité intestinale",
-        "statement": "Sur le schéma d’une villosité intestinale, identifie les structures qui reçoivent les nutriments et celle qui les sépare du contenu intestinal.",
+        "statement": "Dans une villosité intestinale, identifie les structures qui reçoivent les nutriments et celle qui les sépare du contenu intestinal.",
         "methodSteps": [
           "Les vaisseaux sanguins, artériole et veinule, reçoivent une partie des nutriments.",
           "Le chylifère central, vaisseau lymphatique, reçoit l’autre partie des nutriments.",
@@ -50,7 +50,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Des glandes digestives uniquement"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ce sont les résultats de l’observation du schéma de la villosité."
+            "explanation": "Une villosité contient une artériole et une veinule (vaisseaux sanguins) et un chylifère central (vaisseau lymphatique)."
           }
         },
         {
@@ -92,7 +92,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Un contact seulement après la digestion complète"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse du schéma de la villosité dans la leçon."
+            "explanation": "Les cellules épithéliales sont collées aux vaisseaux sanguins et lymphatiques : la zone de contact est très grande."
           }
         },
         {
@@ -113,7 +113,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Passent dans les vaisseaux sanguins et lymphatiques"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est l’interprétation de l’analyse du schéma de la villosité."
+            "explanation": "Les vaisseaux étant collés aux cellules épithéliales, les nutriments passent de ces cellules dans les vaisseaux."
           }
         },
         {
@@ -203,7 +203,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Des glandes digestives uniquement"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ce sont les résultats de l’observation du schéma de la villosité."
+          "explanation": "Une villosité contient une artériole et une veinule (vaisseaux sanguins) et un chylifère central (vaisseau lymphatique)."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q2",
@@ -229,7 +229,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Un contact seulement après la digestion complète"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse du schéma de la villosité dans la leçon."
+          "explanation": "Les cellules épithéliales sont collées aux vaisseaux sanguins et lymphatiques : la zone de contact est très grande."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q4",
@@ -242,7 +242,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Passent dans les vaisseaux sanguins et lymphatiques"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est l’interprétation de l’analyse du schéma de la villosité."
+          "explanation": "Les vaisseaux étant collés aux cellules épithéliales, les nutriments passent de ces cellules dans les vaisseaux."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q5",
@@ -588,7 +588,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Interpréter les vitesses de passage du fructose",
-        "statement": "Dans le tableau 1, le fructose se déplace du bain vers la solution interne à une vitesse de 44 unités, et de la solution interne vers le bain à la même vitesse de 44 unités. Interprète ce résultat.",
+        "statement": "Dans l’expérience des sacs d’intestin de hamster, le fructose se déplace du bain vers la solution interne à une vitesse de 44 unités, et de la solution interne vers le bain à la même vitesse de 44 unités. Interprète ce résultat.",
         "methodSteps": [
           "Le fructose se déplace toujours du compartiment le plus concentré vers le moins concentré.",
           "La vitesse est identique dans les deux sens, ce qui montre que la paroi se comporte comme une membrane perméable ordinaire.",
@@ -636,7 +636,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Sans tenir compte des concentrations"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "C’est l’analyse du tableau 1 pour le fructose."
+            "explanation": "Le fructose passe du compartiment le plus concentré vers le moins concentré : c’est un transport passif."
           }
         },
         {
@@ -657,7 +657,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Variable selon l’oxygène présent"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau 1 donne la même vitesse de 44 unités dans les deux sens pour le fructose."
+            "explanation": "Les mesures donnent la même vitesse de 44 unités dans les deux sens pour le fructose."
           }
         },
         {
@@ -781,7 +781,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Sans tenir compte des concentrations"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "C’est l’analyse du tableau 1 pour le fructose."
+          "explanation": "Le fructose passe du compartiment le plus concentré vers le moins concentré : c’est un transport passif."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q3",
@@ -794,7 +794,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Variable selon l’oxygène présent"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau 1 donne la même vitesse de 44 unités dans les deux sens pour le fructose."
+          "explanation": "Les mesures donnent la même vitesse de 44 unités dans les deux sens pour le fructose."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q4",
@@ -886,7 +886,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "stepTitle": "Une vitesse très différente selon le sens",
           "stepTheme": "Une vitesse très différente selon le sens",
           "stepBadge": "Une vitesse très différente selon le sens",
-          "paragraphText": "Le glucose se déplace de la solution interne vers le bain beaucoup plus vite que dans le sens inverse.\nLe tableau 1 donne un passage vingt fois plus rapide dans le sens de l’absorption que dans le sens inverse.",
+          "paragraphText": "Le glucose se déplace de la solution interne vers le bain beaucoup plus vite que dans le sens inverse.\nLes mesures donnent un passage vingt fois plus rapide (100 unités contre 5) dans le sens de l’absorption que dans le sens inverse.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p04_q1",
             "type": "mcq",
@@ -898,7 +898,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Vingt fois plus rapide"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "L’analyse compare les vitesses de 100 unités et de 5 unités du tableau 1."
+            "explanation": "L’analyse compare les vitesses mesurées : 100 unités dans le sens de l’absorption, 5 unités dans le sens inverse."
           }
         },
         {
@@ -961,7 +961,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
               "Restent identiques"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "C’est le résultat du tableau 2 pour le sac en présence d’azote."
+            "explanation": "Sous azote, sans oxygène, les concentrations de glucose restent identiques des deux côtés : le transport actif s’arrête."
           }
         },
         {
@@ -1051,7 +1051,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Vingt fois plus rapide"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "L’analyse compare les vitesses de 100 unités et de 5 unités du tableau 1."
+          "explanation": "L’analyse compare les vitesses mesurées : 100 unités dans le sens de l’absorption, 5 unités dans le sens inverse."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_q2",
@@ -1090,7 +1090,7 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
             "Restent identiques"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "C’est le résultat du tableau 2 pour le sac en présence d’azote."
+          "explanation": "Sous azote, sans oxygène, les concentrations de glucose restent identiques des deux côtés : le transport actif s’arrête."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_q5",

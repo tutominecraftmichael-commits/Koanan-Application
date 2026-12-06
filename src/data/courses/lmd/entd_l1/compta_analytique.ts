@@ -2417,7 +2417,7 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch4_p2_q2',
               type: 'mcq',
               prompt:
-                'Une entreprise a une marge sur coût variable $MCV(x) = 0{,}4x$ et des charges fixes $CF = 2$ M FCFA, où $x$ est le chiffre d’affaires en millions de FCFA. Sur le graphique, que représente l’écart vertical entre la droite bleue ($MCV$) et la droite orange ($CF$) pour $x = 8$ millions FCFA ?',
+                'Une entreprise a une marge sur coût variable $MCV(x) = 0{,}4x$ et des charges fixes $CF = 2$ M FCFA, où $x$ est le chiffre d’affaires en millions de FCFA. Si l’on trace les droites $MCV$ et $CF$, que représente l’écart vertical entre elles pour $x = 8$ millions FCFA ?',
               options: [
                 'Le coût variable total',
                 'Un bénéfice net de +1,2 million FCFA (3,2 − 2,0)',

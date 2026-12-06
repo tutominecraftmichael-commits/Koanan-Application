@@ -743,7 +743,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Calculer $v_7$ à partir de $v_3$",
           "stepTheme": "Calculer $v_7$ à partir de $v_3$",
           "stepBadge": "Calculer $v_7$ à partir de $v_3$",
-          "paragraphText": "• La suite $(v_n)$ est géométrique de raison $q = \\frac{1}{2}$ et $v_3 = 12$.\nOn applique $v_n = v_p \\times q^{n-p}$ avec $n = 7$ et $p = 3$ : $v_7 = 12 \\times \\left(\\frac{1}{2}\\right)^4$.\nComme $\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$, on obtient le résultat ci-dessous.",
+          "paragraphText": "• La suite $(v_n)$ est géométrique de raison $q = \\frac{1}{2}$ et $v_3 = 12$.\nOn applique $v_n = v_p \\times q^{n-p}$ avec $n = 7$ et $p = 3$ : $v_7 = 12 \\times \\left(\\frac{1}{2}\\right)^4$.\nComme $\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$, on obtient $v_7 = \\frac{12}{16} = \\frac{3}{4}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q4",
             "type": "mcq",
@@ -1101,7 +1101,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "stepTitle": "Exprimer la somme $S_n = v_1 + \\cdots + v_n$",
           "stepTheme": "Exprimer la somme $S_n = v_1 + \\cdots + v_n$",
           "stepBadge": "Exprimer la somme $S_n = v_1 + \\cdots + v_n$",
-          "paragraphText": "• Avec $v_1 = 48$ et $q = \\frac{1}{2}$, la somme $S_n = v_1 + v_2 + \\cdots + v_n$ compte $n$ termes.\nOn applique la formule : $S_n = 48 \\times \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{1 - \\frac{1}{2}}$.\nComme $1 - \\frac{1}{2} = \\frac{1}{2}$, on obtient la forme simplifiée ci-dessous.",
+          "paragraphText": "• Avec $v_1 = 48$ et $q = \\frac{1}{2}$, la somme $S_n = v_1 + v_2 + \\cdots + v_n$ compte $n$ termes.\nOn applique la formule : $S_n = 48 \\times \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{1 - \\frac{1}{2}}$.\nComme $1 - \\frac{1}{2} = \\frac{1}{2}$, on obtient la forme simplifiée $S_n = 96\\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q7",
             "type": "mcq",

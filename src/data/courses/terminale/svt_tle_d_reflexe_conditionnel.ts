@@ -590,7 +590,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Classer les structures du trajet de l'influx",
-        "statement": "Classe les éléments suivants dans le tableau de l’activité : oreille interne, neurone d’association, nouvelle liaison nerveuse, neurone moteur, neurone sensitif, aire auditive, bulbe rachidien, aire gustative, glandes salivaires.",
+        "statement": "Classe les éléments suivants selon leur rôle dans le réflexe conditionnel (récepteur, voies nerveuses, centres nerveux, effecteur) : oreille interne, neurone d’association, nouvelle liaison nerveuse, neurone moteur, neurone sensitif, aire auditive, bulbe rachidien, aire gustative, glandes salivaires.",
         "methodSteps": [
           "Récepteur : l’oreille interne capte le son.",
           "Structures nerveuses : neurone d’association, nouvelle liaison nerveuse, neurone moteur et neurone sensitif assurent la transmission.",
@@ -666,9 +666,9 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "methode",
-          "stepTitle": "Lire le schéma du trajet de l’influx",
-          "stepTheme": "Lire le schéma du trajet de l’influx",
-          "stepBadge": "Lire le schéma du trajet de l’influx",
+          "stepTitle": "Le trajet de l’influx",
+          "stepTheme": "Le trajet de l’influx",
+          "stepBadge": "Le trajet de l’influx",
           "paragraphText": "Méthode : suivre le message du récepteur vers l’effecteur en passant par les centres.\nPour le son devenu conditionnel : oreille, aire auditive, nouvelle liaison, aire gustative, centre salivaire, puis glandes salivaires.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q4",
@@ -1477,7 +1477,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "stepTitle": "La réponse du chien à toutes les couleurs",
           "stepTheme": "La réponse du chien à toutes les couleurs",
           "stepBadge": "La réponse du chien à toutes les couleurs",
-          "paragraphText": "Chez le chien, les éclairs bleu, vert et rouge donnent le même résultat que l’éclair blanc.\nLe tableau 1 indique 10 gouttes de salive par 30 secondes pour chaque couleur.",
+          "paragraphText": "Chez le chien, les éclairs bleu, vert et rouge donnent le même résultat que l’éclair blanc.\nOn mesure 10 gouttes de salive par 30 secondes pour chaque couleur.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q2",
             "type": "mcq",
@@ -1489,7 +1489,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Une salivation seulement après plusieurs essais"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le tableau 1 donne 10 gouttes par 30 secondes pour la lumière rouge, comme pour les autres couleurs, chez le chien."
+            "explanation": "Chez le chien, la lumière rouge donne 10 gouttes de salive par 30 secondes, comme les autres couleurs."
           }
         },
         {
@@ -1510,7 +1510,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
               "Une salivation retardée"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau 2 indique 0 goutte pour les lumières bleue, verte et rouge chez le chimpanzé."
+            "explanation": "Chez le chimpanzé, les lumières bleue, verte et rouge donnent 0 goutte de salive : seule la lumière du dressage déclenche la réponse."
           }
         },
         {
@@ -1634,7 +1634,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Une salivation seulement après plusieurs essais"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le tableau 1 donne 10 gouttes par 30 secondes pour la lumière rouge, comme pour les autres couleurs, chez le chien."
+          "explanation": "Chez le chien, la lumière rouge donne 10 gouttes de salive par 30 secondes, comme les autres couleurs."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q3",
@@ -1647,7 +1647,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
             "Une salivation retardée"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau 2 indique 0 goutte pour les lumières bleue, verte et rouge chez le chimpanzé."
+          "explanation": "Chez le chimpanzé, les lumières bleue, verte et rouge donnent 0 goutte de salive : seule la lumière du dressage déclenche la réponse."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q4",

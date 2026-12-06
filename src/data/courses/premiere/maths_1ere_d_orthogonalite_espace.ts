@@ -1202,7 +1202,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "order": 5,
       "title": "Projections orthogonales sur un plan et sur une droite",
       "summary": "Définir le projeté orthogonal d’un point sur un plan ou sur une droite, et la distance associée.",
-      "conceptExplanation": "Soit $A$ un point et $(P)$ un plan : l’unique droite passant par $A$ et perpendiculaire à $(P)$ coupe ce plan en $H$. Le point $H$ est le projeté orthogonal de $A$ sur $(P)$ et la distance $AH$ est la distance du point $A$ au plan $(P)$.\nSoit $B$ un point et $(\\Delta)$ une droite : l’unique plan passant par $B$ et perpendiculaire à $(\\Delta)$ coupe cette droite en $K$. Le point $K$ est le projeté orthogonal de $B$ sur $(\\Delta)$ et la distance $BK$ est la distance du point $B$ à la droite $(\\Delta)$.\nSur les figures de la leçon, $AH < AM$ pour tout autre point $M$ du plan et $BK < BN$ pour tout autre point $N$ de la droite : le projeté réalise la plus courte distance.\nExemple du cube : pour la projection $p$ sur le plan $(EHD)$, la table donne $p(B) = A$, $p(C) = D$, $p(F) = E$, $p(G) = H$, et les points du plan sont leurs propres images.",
+      "conceptExplanation": "Soit $A$ un point et $(P)$ un plan : l’unique droite passant par $A$ et perpendiculaire à $(P)$ coupe ce plan en $H$. Le point $H$ est le projeté orthogonal de $A$ sur $(P)$ et la distance $AH$ est la distance du point $A$ au plan $(P)$.\nSoit $B$ un point et $(\\Delta)$ une droite : l’unique plan passant par $B$ et perpendiculaire à $(\\Delta)$ coupe cette droite en $K$. Le point $K$ est le projeté orthogonal de $B$ sur $(\\Delta)$ et la distance $BK$ est la distance du point $B$ à la droite $(\\Delta)$.\nOn a $AH < AM$ pour tout autre point $M$ du plan et $BK < BN$ pour tout autre point $N$ de la droite : le projeté réalise la plus courte distance.\nExemple du cube : pour la projection $p$ sur le plan $(EHD)$, la table donne $p(B) = A$, $p(C) = D$, $p(F) = E$, $p(G) = H$, et les points du plan sont leurs propres images.",
       "keyRule": "Projeter un point, c’est faire tomber la perpendiculaire : sur un plan par une droite, sur une droite par un plan.",
       "formulas": [],
       "workedExample": {
@@ -1264,7 +1264,7 @@ export const MATHS_1ERE_D_L13_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "stepTitle": "La distance est le plus court chemin",
           "stepTheme": "La distance est le plus court chemin",
           "stepBadge": "La distance est le plus court chemin",
-          "paragraphText": "Sur la figure de la leçon, $H$ est le projeté orthogonal de $A$ sur $(P)$ et $M$ un point du plan : on a $AH < AM$.\nDe même, $K$ projeté de $B$ sur $(\\Delta)$ et $N$ point de la droite donnent $BK < BN$ : la distance est atteinte au projeté orthogonal.",
+          "paragraphText": "Quand $H$ est le projeté orthogonal de $A$ sur $(P)$ et $M$ un point du plan : on a $AH < AM$.\nDe même, $K$ projeté de $B$ sur $(\\Delta)$ et $N$ point de la droite donnent $BK < BN$ : la distance est atteinte au projeté orthogonal.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l13_orthogonalite_espace_p05_q3",
             "type": "mcq",

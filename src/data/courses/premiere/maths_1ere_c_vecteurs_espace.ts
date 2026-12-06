@@ -364,7 +364,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "stepTitle": "L’orthogonalité par les droites directrices",
           "stepTheme": "L’orthogonalité par les droites directrices",
           "stepBadge": "L’orthogonalité par les droites directrices",
-          "paragraphText": "• Propriété : deux vecteurs non nuls sont orthogonaux lorsqu’ils sont vecteurs directeurs respectifs de deux droites orthogonales.\nC’est cette forme qui sert dans les figures de l’espace, comme les pavés droits.",
+          "paragraphText": "• Propriété : deux vecteurs non nuls sont orthogonaux lorsqu’ils sont vecteurs directeurs respectifs de deux droites orthogonales.\nC’est cette forme qui sert dans les solides de l’espace, comme les pavés droits.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q2",
             "type": "mcq",

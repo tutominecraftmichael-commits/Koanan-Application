@@ -400,7 +400,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q4",
             "type": "mcq",
-            "prompt": "Dans le tableau des fréquences marginales de $X$, la fréquence de la valeur $0$ est :",
+            "prompt": "Dans une série double d'effectif total $100$, la valeur $0$ du caractère $X$ a un effectif marginal de $10$. Sa fréquence marginale est :",
             "options": [
               "$\\frac{10}{100}$",
               "$\\frac{6}{100}$",
@@ -429,7 +429,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$30$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Fréquence égale effectif de la modalité sur effectif total : $\\frac{30}{100}$, d'après le tableau des fréquences marginales de $Y$ construit comme celui de $X$ dans la leçon."
+            "explanation": "Fréquence égale effectif de la modalité sur effectif total : $\\frac{30}{100}$."
           }
         },
         {
@@ -529,7 +529,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q4",
           "type": "mcq",
-          "prompt": "Dans le tableau des fréquences marginales de $X$, la fréquence de la valeur $0$ est :",
+          "prompt": "Dans une série double d'effectif total $100$, la valeur $0$ du caractère $X$ a un effectif marginal de $10$. Sa fréquence marginale est :",
           "options": [
             "$\\frac{10}{100}$",
             "$\\frac{6}{100}$",
@@ -550,7 +550,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$30$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Fréquence égale effectif de la modalité sur effectif total : $\\frac{30}{100}$, d'après le tableau des fréquences marginales de $Y$ construit comme celui de $X$ dans la leçon."
+          "explanation": "Fréquence égale effectif de la modalité sur effectif total : $\\frac{30}{100}$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q6",
@@ -654,7 +654,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
               "$40$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans le tableau de la série, la superficie $7{,}6$ est associée au nombre d'exploitations $50$ : le point est $(7{,}6 ; 50)$."
+            "explanation": "Dans la série, la superficie $7{,}6$ est associée au nombre d'exploitations $50$ : le point est $(7{,}6 ; 50)$."
           }
         },
         {
@@ -799,7 +799,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
             "$40$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans le tableau de la série, la superficie $7{,}6$ est associée au nombre d'exploitations $50$ : le point est $(7{,}6 ; 50)$."
+          "explanation": "Dans la série, la superficie $7{,}6$ est associée au nombre d'exploitations $50$ : le point est $(7{,}6 ; 50)$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q3",

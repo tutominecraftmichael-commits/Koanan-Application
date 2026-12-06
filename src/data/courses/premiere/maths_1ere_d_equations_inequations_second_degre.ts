@@ -494,7 +494,7 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "stepTitle": "Retenir : relier équations et solutions",
           "stepTheme": "Retenir : relier équations et solutions",
           "stepBadge": "Retenir : relier équations et solutions",
-          "paragraphText": "Résoudre une équation du second degré, c'est chercher les zéros du polynôme, par le calcul ou sur le graphique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "paragraphText": "Résoudre une équation du second degré, c'est chercher les zéros du polynôme, par le calcul ou par lecture graphique.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p02_relier",
             "type": "match",

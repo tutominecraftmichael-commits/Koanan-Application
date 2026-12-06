@@ -956,7 +956,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La vérification graphique",
           "stepTheme": "La vérification graphique",
           "stepBadge": "La vérification graphique",
-          "paragraphText": "• Méthode graphique de la leçon : pour une application d’un intervalle $K$ dans un intervalle $L$, on vérifie que toute droite d’équation $y = b$ coupe la courbe en un unique point d’abscisse dans $K$.\nSi une droite horizontale coupe la courbe deux fois, l’application n’est pas bijective.",
+          "paragraphText": "• Méthode graphique : pour une application d’un intervalle $K$ dans un intervalle $L$, on vérifie que toute droite d’équation $y = b$ coupe la courbe en un unique point d’abscisse dans $K$.\nSi une droite horizontale coupe la courbe deux fois, l’application n’est pas bijective.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p04_q4",
             "type": "mcq",
@@ -1547,7 +1547,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Somme et produit : intersection des domaines",
           "stepTheme": "Somme et produit : intersection des domaines",
           "stepBadge": "Somme et produit : intersection des domaines",
-          "paragraphText": "• D’après le tableau de la leçon : $D_{f + g} = D_f \\cap D_g$ et $D_{fg} = D_f \\cap D_g$.\nUne valeur n’est admise que si elle appartient aux deux ensembles de définition à la fois.",
+          "paragraphText": "• Règle : $D_{f + g} = D_f \\cap D_g$ et $D_{fg} = D_f \\cap D_g$.\nUne valeur n’est admise que si elle appartient aux deux ensembles de définition à la fois.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_q3",
             "type": "mcq",
@@ -1870,7 +1870,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "Comparer par les courbes",
           "stepTheme": "Comparer par les courbes",
           "stepBadge": "Comparer par les courbes",
-          "paragraphText": "• Point méthode graphique de la leçon : si la courbe de $f$ est au-dessous de celle de $g$ sur $I$, alors $f \\leq g$ sur $I$.\nSi elle est au-dessus, alors $f \\geq g$ sur $I$.",
+          "paragraphText": "• Point méthode graphique : si la courbe de $f$ est au-dessous de celle de $g$ sur $I$, alors $f \\leq g$ sur $I$.\nSi elle est au-dessus, alors $f \\geq g$ sur $I$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p07_q3",
             "type": "mcq",

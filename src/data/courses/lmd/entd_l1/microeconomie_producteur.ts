@@ -372,7 +372,7 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: `${C5}_p2_q6`,
               type: 'mcq',
-              prompt: 'Sur le graphique de la courbe de produit total PT, comment lit-on la productivité marginale en un point ?',
+              prompt: 'Sur la courbe de produit total PT, comment lit-on la productivité marginale en un point ?',
               options: [
                 'C’est la pente du rayon qui part de l’origine et passe par ce point',
                 'C’est la pente de la tangente à la courbe de PT en ce point',
