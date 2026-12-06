@@ -97,15 +97,17 @@ export const WeekCompareChart: React.FC<{ thisWeek: number[]; lastWeek: number[]
           <span className="font-semibold text-slate-500 dark:text-slate-400"> (sem. dern. {formatMinutes(lastWeek[shown])})</span>
         </div>
       </div>
-      <table className="sr-only">
-        <caption>{label}</caption>
-        <thead><tr><th scope="col">Jour</th><th scope="col">Cette semaine</th><th scope="col">Semaine dernière</th></tr></thead>
-        <tbody>
-          {WEEK_LONG.map((d, i) => (
-            <tr key={d}><th scope="row">{d}</th><td>{i <= todayIdx ? formatMinutes(thisWeek[i]) : '—'}</td><td>{formatMinutes(lastWeek[i])}</td></tr>
-          ))}
-        </tbody>
-      </table>
+      {/* Tableau pour les lecteurs d'écran : masqué dans un bloc (un <caption> échappe au masquage posé sur le tableau) */}
+      <div className="sr-only">
+        <table aria-label={label}>
+          <thead><tr><th scope="col">Jour</th><th scope="col">Cette semaine</th><th scope="col">Semaine dernière</th></tr></thead>
+          <tbody>
+            {WEEK_LONG.map((d, i) => (
+              <tr key={d}><th scope="row">{d}</th><td>{i <= todayIdx ? formatMinutes(thisWeek[i]) : '—'}</td><td>{formatMinutes(lastWeek[i])}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </figure>
   );
 };
