@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowLeft, ChevronRight, Clock, Sparkles } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Sparkles } from 'lucide-react';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { getMinutesBySubject, getSubjectMinutes } from '../../lib/studyChrono';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
@@ -14,20 +14,11 @@ export function formatMinutes(min: number): string {
   return r ? `${h} h ${String(r).padStart(2, '0')}` : `${h} h`;
 }
 
-const WEEKDAYS = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
-function dayLabel(ymd: string, today: string): string {
-  if (ymd === today) return 'Auj.';
-  const [y, m, d] = ymd.split('-').map(Number);
-  return WEEKDAYS[new Date(y, m - 1, d).getDay()];
-}
-function dayLong(ymd: string, today: string): string {
-  if (ymd === today) return "Aujourd'hui";
-  const [y, m, d] = ymd.split('-').map(Number);
-  const date = new Date(y, m - 1, d);
-  return date.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
-}
+const WEEK_SHORT = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
+const WEEK_LONG = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+const LAST_WEEK_COLOR = '#94A3B8'; // gris : la semaine dernière sert de repère
 
-/** Pas de graduation lisible : 15, 30, 60, 120… minutes. */
+/** Graduation lisible : 15, 30, 60, 120… minutes. */
 function niceMax(max: number): { top: number; step: number } {
   const steps = [5, 10, 15, 30, 60, 120, 180, 240];
   for (const step of steps) if (max <= step * 3) return { top: step * 3, step };
@@ -35,31 +26,39 @@ function niceMax(max: number): { top: number; step: number } {
   return { top: step * 3, step };
 }
 
-const W = 320;
-const H = 168;
-const PAD = { l: 44, r: 14, t: 18, b: 26 };
+/** Minutes d'une matière, lundi → dimanche : semaine en cours (jusqu'à aujourd'hui) et semaine dernière. */
+export function weekComparison(userId: string, subjectKey: string, today: string = localYmd()): { thisWeek: number[]; lastWeek: number[]; todayIdx: number } {
+  const [y, m, d] = today.split('-').map(Number);
+  const todayIdx = (new Date(y, m - 1, d).getDay() + 6) % 7; // 0 = lundi
+  const days = getSubjectMinutes(userId, subjectKey, 7 + todayIdx + 1, today).map((p) => p.min);
+  return { lastWeek: days.slice(0, 7), thisWeek: days.slice(7), todayIdx };
+}
 
-/** Courbe du temps d'étude jour par jour (une seule série : pas de légende, le titre la nomme). */
-export const MinutesLineChart: React.FC<{ points: { ymd: string; min: number }[]; color: string; label: string }> = ({ points, color, label }) => {
-  const today = localYmd();
+const W = 320;
+const H = 176;
+const PAD = { l: 44, r: 14, t: 34, b: 26 };
+
+/** Courbe de la semaine : cette semaine (couleur de la matière) contre la semaine dernière (gris). */
+export const WeekCompareChart: React.FC<{ thisWeek: number[]; lastWeek: number[]; todayIdx: number; color: string; label: string }> = ({ thisWeek, lastWeek, todayIdx, color, label }) => {
   const [hover, setHover] = useState<number | null>(null);
-  const { top, step } = niceMax(Math.max(...points.map((p) => p.min), 1));
+  const { top, step } = niceMax(Math.max(...thisWeek, ...lastWeek, 1));
   const iw = W - PAD.l - PAD.r;
   const ih = H - PAD.t - PAD.b;
-  const x = (i: number) => PAD.l + (points.length > 1 ? (i * iw) / (points.length - 1) : iw / 2);
+  const x = (i: number) => PAD.l + (i * iw) / 6;
   const y = (v: number) => PAD.t + ih - (v / top) * ih;
-  const path = points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.min).toFixed(1)}`).join(' ');
-  const area = `${path} L${x(points.length - 1).toFixed(1)},${(PAD.t + ih).toFixed(1)} L${x(0).toFixed(1)},${(PAD.t + ih).toFixed(1)} Z`;
+  const line = (vals: number[]) => vals.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+  const shown = hover ?? todayIdx;
   const ticks = [0, step, step * 2, step * 3];
-  const last = points.length - 1;
-  const shown = hover ?? last;
-  const colW = points.length > 1 ? iw / (points.length - 1) : iw;
 
   return (
     <figure className="m-0">
+      {/* Légende (2 séries) */}
+      <div className="mb-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] font-bold text-slate-700 dark:text-slate-200">
+        <span className="inline-flex items-center gap-1.5"><span className="h-[3px] w-4 rounded-full" style={{ backgroundColor: color }} />Cette semaine</span>
+        <span className="inline-flex items-center gap-1.5"><span className="h-[3px] w-4 rounded-full" style={{ backgroundColor: LAST_WEEK_COLOR }} />Semaine dernière</span>
+      </div>
       <div className="relative">
         <svg viewBox={`0 0 ${W} ${H}`} className="block h-auto w-full" role="img" aria-label={label} onMouseLeave={() => setHover(null)}>
-          {/* Grille discrète */}
           {ticks.map((t) => (
             <g key={t}>
               <line x1={PAD.l} x2={W - PAD.r} y1={y(t)} y2={y(t)} className="stroke-slate-200 dark:stroke-slate-800" strokeWidth={1} />
@@ -68,59 +67,103 @@ export const MinutesLineChart: React.FC<{ points: { ymd: string; min: number }[]
               </text>
             </g>
           ))}
-          <path d={area} fill={color} opacity={0.1} />
-          <path d={path} fill="none" stroke={color} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
-          {/* Repère du jour survolé */}
           <line x1={x(shown)} x2={x(shown)} y1={PAD.t} y2={PAD.t + ih} className="stroke-slate-300 dark:stroke-slate-600" strokeWidth={1} strokeDasharray="3 3" />
-          {points.map((p, i) => (
-            <circle
-              key={p.ymd}
-              cx={x(i)}
-              cy={y(p.min)}
-              r={i === shown ? 5 : 4}
-              fill={color}
-              className="stroke-white dark:stroke-slate-900"
-              strokeWidth={2}
-            />
+          {/* Semaine dernière : en dessous, en gris */}
+          <path d={line(lastWeek)} fill="none" stroke={LAST_WEEK_COLOR} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
+          {lastWeek.map((v, i) => (
+            <circle key={`p${i}`} cx={x(i)} cy={y(v)} r={3.5} fill={LAST_WEEK_COLOR} className="stroke-white dark:stroke-slate-900" strokeWidth={2} />
           ))}
-          {points.map((p, i) => (
-            <text key={`l${p.ymd}`} x={x(i)} y={H - 8} textAnchor="middle" fontSize={9.5} fontWeight={i === last ? 800 : 600} className={i === last ? 'fill-slate-800 dark:fill-slate-100' : 'fill-slate-500 dark:fill-slate-400'}>
-              {dayLabel(p.ymd, today)}
+          {/* Cette semaine : jusqu'à aujourd'hui */}
+          <path d={line(thisWeek)} fill="none" stroke={color} strokeWidth={2.5} strokeLinejoin="round" strokeLinecap="round" />
+          {thisWeek.map((v, i) => (
+            <circle key={`c${i}`} cx={x(i)} cy={y(v)} r={i === todayIdx ? 5.5 : 4} fill={color} className="stroke-white dark:stroke-slate-900" strokeWidth={2} />
+          ))}
+          {WEEK_SHORT.map((d, i) => (
+            <text key={d} x={x(i)} y={H - 8} textAnchor="middle" fontSize={9.5} fontWeight={i === todayIdx ? 800 : 600} className={i === todayIdx ? 'fill-slate-800 dark:fill-slate-100' : 'fill-slate-500 dark:fill-slate-400'}>
+              {i === todayIdx ? 'Auj.' : d}
             </text>
           ))}
-          {/* Zones de survol / toucher plus larges que les points */}
-          {points.map((p, i) => (
-            <rect
-              key={`h${p.ymd}`}
-              x={x(i) - colW / 2}
-              y={0}
-              width={colW}
-              height={H}
-              fill="transparent"
-              onMouseEnter={() => setHover(i)}
-              onClick={() => setHover(i)}
-              className="cursor-pointer"
-            />
+          {WEEK_SHORT.map((d, i) => (
+            <rect key={`h${d}`} x={x(i) - iw / 12} y={0} width={iw / 6} height={H} fill="transparent" onMouseEnter={() => setHover(i)} onClick={() => setHover(i)} className="cursor-pointer" />
           ))}
         </svg>
-        {/* Infobulle */}
+        {/* Infobulle : les deux semaines pour le jour choisi */}
         <div
           className="pointer-events-none absolute top-0 -translate-x-1/2 whitespace-nowrap rounded-lg border border-slate-200 bg-white px-2 py-1 text-[11.5px] font-bold text-slate-800 shadow-sm dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
-          style={{ left: `${(Math.min(Math.max(x(shown), 60), W - 60) / W) * 100}%` }}
+          style={{ left: `${(Math.min(Math.max(x(shown), 80), W - 80) / W) * 100}%` }}
         >
-          <span className="font-semibold text-slate-500 dark:text-slate-400">{dayLong(points[shown].ymd, today)} · </span>
-          {formatMinutes(points[shown].min)}
+          <span className="capitalize text-slate-500 dark:text-slate-400">{shown === todayIdx ? "aujourd'hui" : WEEK_LONG[shown]} · </span>
+          {shown <= todayIdx ? formatMinutes(thisWeek[shown]) : '—'}
+          <span className="font-semibold text-slate-500 dark:text-slate-400"> (sem. dern. {formatMinutes(lastWeek[shown])})</span>
         </div>
       </div>
-      {/* Vue tableau pour les lecteurs d'écran */}
       <table className="sr-only">
         <caption>{label}</caption>
+        <thead><tr><th scope="col">Jour</th><th scope="col">Cette semaine</th><th scope="col">Semaine dernière</th></tr></thead>
         <tbody>
-          {points.map((p) => (
-            <tr key={p.ymd}><th scope="row">{dayLong(p.ymd, today)}</th><td>{formatMinutes(p.min)}</td></tr>
+          {WEEK_LONG.map((d, i) => (
+            <tr key={d}><th scope="row">{d}</th><td>{i <= todayIdx ? formatMinutes(thisWeek[i]) : '—'}</td><td>{formatMinutes(lastWeek[i])}</td></tr>
           ))}
         </tbody>
       </table>
+    </figure>
+  );
+};
+
+const RW = 340;
+const RH = 300;
+const CX = RW / 2;
+const CY = RH / 2 + 4;
+const RADIUS = 92;
+const shortName = (s: string) => (s.length > 14 ? `${s.slice(0, 13)}…` : s);
+
+/**
+ * Toutes les matières sur une figure à N côtés (6 matières = hexagone, 8 = octogone) :
+ * chaque pointe est une matière, la forme remplie montre les heures passées.
+ */
+export const SubjectRadarChart: React.FC<{ items: { key: string; title: string; color: string; min: number }[]; onPick: (key: string) => void; label: string }> = ({ items, onPick, label }) => {
+  const n = items.length;
+  // Bord de la figure : la valeur ronde juste au-dessus de la matière la plus travaillée (la forme remplit bien)
+  const max = Math.max(...items.map((i) => i.min), 1);
+  const top = [15, 30, 60, 90, 120, 180, 240, 300, 360, 480, 600].find((v) => v >= max) ?? Math.ceil(max / 120) * 120;
+  const angle = (i: number) => -Math.PI / 2 + (2 * Math.PI * i) / n;
+  const pt = (i: number, r: number) => [CX + r * Math.cos(angle(i)), CY + r * Math.sin(angle(i))] as const;
+  const ring = (f: number) => items.map((_, i) => pt(i, RADIUS * f).map((v) => v.toFixed(1)).join(',')).join(' ');
+  const data = items.map((it, i) => pt(i, RADIUS * Math.min(1, it.min / top)).map((v) => v.toFixed(1)).join(',')).join(' ');
+  const empty = items.every((i) => i.min === 0);
+
+  return (
+    <figure className="m-0">
+      <svg viewBox={`0 0 ${RW} ${RH}`} className="mx-auto block h-auto w-full max-w-[420px]" role="img" aria-label={label}>
+        {/* Grille : la figure à N côtés, en 3 anneaux */}
+        {[1 / 3, 2 / 3, 1].map((f) => (
+          <polygon key={f} points={ring(f)} fill="none" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={1} />
+        ))}
+        {items.map((it, i) => {
+          const [ex, ey] = pt(i, RADIUS);
+          return <line key={`a${it.key}`} x1={CX} y1={CY} x2={ex} y2={ey} className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={1} />;
+        })}
+        <text x={CX + 4} y={CY - RADIUS + 11} fontSize={8.5} fontWeight={600} className="fill-slate-400 dark:fill-slate-500">{formatMinutes(top)}</text>
+        {/* Les heures de l'élève : la forme remplie */}
+        {!empty && <polygon points={data} fill="#2563EB" fillOpacity={0.22} stroke="#2563EB" strokeWidth={2} strokeLinejoin="round" />}
+        {items.map((it, i) => {
+          const [px, py] = pt(i, RADIUS * Math.min(1, it.min / top));
+          return <circle key={`d${it.key}`} cx={px} cy={py} r={4} fill={it.color} className="stroke-white dark:stroke-slate-900" strokeWidth={2} />;
+        })}
+        {/* Nom et temps de chaque matière, à chaque pointe (touchable) */}
+        {items.map((it, i) => {
+          const [lx, ly] = pt(i, RADIUS + 16);
+          const cos = Math.cos(angle(i));
+          const anchor = Math.abs(cos) < 0.25 ? 'middle' : cos > 0 ? 'start' : 'end';
+          const dy = Math.sin(angle(i)) < -0.5 ? -8 : Math.sin(angle(i)) > 0.5 ? 8 : 0;
+          return (
+            <g key={`l${it.key}`} onClick={() => onPick(it.key)} className="cursor-pointer">
+              <text x={lx} y={ly + dy - 2} textAnchor={anchor} fontSize={10.5} fontWeight={800} className="fill-slate-800 dark:fill-slate-100">{shortName(it.title)}</text>
+              <text x={lx} y={ly + dy + 10} textAnchor={anchor} fontSize={9.5} fontWeight={700} className="fill-slate-500 dark:fill-slate-400">{formatMinutes(it.min)}</text>
+            </g>
+          );
+        })}
+      </svg>
     </figure>
   );
 };
@@ -131,16 +174,16 @@ const BackButton: React.FC<{ label: string; onClick: () => void }> = ({ label, o
   </button>
 );
 
-/** Statistiques d'une matière : courbe des heures (Maths = Numérique + Géométrie) et XP gagnés au total. */
+/** Statistiques d'une matière : courbe de la semaine (Maths = Numérique + Géométrie) et XP gagnés au total. */
 export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel; xp: number; onBack: () => void }> = ({ userId, card, xp, onBack }) => {
-  const points = useMemo(() => getSubjectMinutes(userId, card.key, 7), [userId, card.key]);
-  const today = points[points.length - 1].min;
-  const yesterday = points[points.length - 2]?.min ?? 0;
-  const week = points.reduce((a, p) => a + p.min, 0);
-  const diff = today - yesterday;
-  const compare = !today && !yesterday
-    ? 'Pas encore de temps compté hier ni aujourd’hui'
-    : diff > 0 ? `${formatMinutes(diff)} de plus qu’hier` : diff < 0 ? `${formatMinutes(-diff)} de moins qu’hier` : 'Autant qu’hier';
+  const { thisWeek, lastWeek, todayIdx } = useMemo(() => weekComparison(userId, card.key), [userId, card.key]);
+  const total = thisWeek.reduce((a, v) => a + v, 0);
+  // Comparaison juste : la semaine dernière jusqu'au même jour
+  const lastSamePeriod = lastWeek.slice(0, todayIdx + 1).reduce((a, v) => a + v, 0);
+  const diff = total - lastSamePeriod;
+  const compare = !total && !lastSamePeriod
+    ? 'Fais une mini-leçon : ton temps s’affiche ici'
+    : diff > 0 ? `${formatMinutes(diff)} de plus que la semaine dernière` : diff < 0 ? `${formatMinutes(-diff)} de moins que la semaine dernière` : 'Autant que la semaine dernière';
 
   return (
     <div>
@@ -158,8 +201,8 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
       <section className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1">
-            <h2 className="text-[13px] font-extrabold text-slate-900 dark:text-white">Temps d’étude · 7 derniers jours</h2>
-            <p className="mt-0.5 text-[22px] font-black leading-tight tabular-nums text-slate-900 dark:text-white">{formatMinutes(today)} <span className="text-[13px] font-bold text-slate-500 dark:text-slate-400">aujourd’hui</span></p>
+            <h2 className="text-[13px] font-extrabold text-slate-900 dark:text-white">Temps d’étude cette semaine</h2>
+            <p className="mt-0.5 text-[24px] font-black leading-tight tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</p>
             <p className={`text-[12.5px] font-bold ${diff > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`}>{compare}</p>
           </div>
           {/* XP gagnés au total dans la matière, à côté de la courbe */}
@@ -170,17 +213,15 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
           </div>
         </div>
         <div className="mt-3">
-          <MinutesLineChart points={points} color={card.color} label={`Temps d’étude en ${card.title}, 7 derniers jours`} />
+          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color={card.color} label={`Temps d’étude en ${card.title} : cette semaine et la semaine dernière`} />
         </div>
-        <p className="mt-2 flex items-center gap-1.5 text-[12px] font-semibold text-slate-500 dark:text-slate-400">
-          <Clock className="h-3.5 w-3.5" /> {formatMinutes(week)} cette semaine · seul le temps où tu travailles vraiment est compté
-        </p>
+        <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Seul le temps où tu travailles vraiment est compté.</p>
       </section>
     </div>
   );
 };
 
-/** Statistiques de toutes les matières : heures passées dans chaque matière. */
+/** Statistiques de toutes les matières : figure à N côtés (une pointe par matière) + liste détaillée. */
 export const AllSubjectsStatsView: React.FC<{
   userId: string;
   cards: SubjectCardModel[];
@@ -189,11 +230,9 @@ export const AllSubjectsStatsView: React.FC<{
 }> = ({ userId, cards, onBack, onOpenSubject }) => {
   const [period, setPeriod] = useState<7 | 0>(7);
   const minutes = useMemo(() => getMinutesBySubject(userId, period), [userId, period]);
-  const rows = cards
-    .map((c) => ({ card: c, min: minutes[c.key] || 0 }))
-    .sort((a, b) => b.min - a.min);
-  const max = Math.max(1, ...rows.map((r) => r.min));
-  const total = rows.reduce((a, r) => a + r.min, 0);
+  const items = cards.map((c) => ({ key: c.key, title: c.title, color: c.color, min: minutes[c.key] || 0 }));
+  const total = items.reduce((a, r) => a + r.min, 0);
+  const ranked = [...items].sort((a, b) => b.min - a.min);
 
   return (
     <div>
@@ -223,26 +262,28 @@ export const AllSubjectsStatsView: React.FC<{
         <p className="text-[13px] font-semibold text-slate-600 dark:text-slate-300">
           Total : <span className="font-black tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</span>
         </p>
-        {total === 0 && (
-          <p className="mt-2 text-[12.5px] leading-snug text-slate-500 dark:text-slate-400">Fais une mini-leçon : le temps où tu travailles vraiment s’ajoute ici, matière par matière.</p>
+        {items.length >= 3 && (
+          <div className="mt-1">
+            <SubjectRadarChart items={items} onPick={onOpenSubject} label={`Heures passées dans chaque matière (${period ? '7 derniers jours' : 'depuis le début'})`} />
+          </div>
         )}
-        <ul className="mt-3 space-y-1">
-          {rows.map(({ card, min }) => (
-            <li key={card.key}>
-              <button type="button" onClick={() => onOpenSubject(card.key)} className="group flex w-full items-center gap-2.5 rounded-xl px-1.5 py-1.5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer" aria-label={`${card.title} : ${formatMinutes(min)}`}>
-                <span className="w-[86px] shrink-0 truncate text-[12.5px] font-bold text-slate-700 dark:text-slate-200">{card.title}</span>
-                <span className="relative h-3.5 flex-1 rounded-full bg-slate-100 dark:bg-slate-800">
-                  {min > 0 && (
-                    <span className="absolute inset-y-0 left-0 rounded-full" style={{ width: `${Math.max(3, (min / max) * 100)}%`, backgroundColor: card.color }} />
-                  )}
-                </span>
-                <span className="w-[52px] shrink-0 text-right text-[12.5px] font-extrabold tabular-nums text-slate-800 dark:text-slate-100">{formatMinutes(min)}</span>
+        {total === 0 && (
+          <p className="mt-1 text-center text-[12.5px] leading-snug text-slate-500 dark:text-slate-400">Fais une mini-leçon : la figure se remplit avec le temps passé dans chaque matière.</p>
+        )}
+        {/* Détail (et vue lisible sans la figure) */}
+        <ul className="mt-3 divide-y divide-slate-100 dark:divide-slate-800">
+          {ranked.map((r) => (
+            <li key={r.key}>
+              <button type="button" onClick={() => onOpenSubject(r.key)} className="group flex w-full items-center gap-2.5 px-1 py-2 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer">
+                <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: r.color }} aria-hidden="true" />
+                <span className="min-w-0 flex-1 truncate text-[13px] font-bold text-slate-800 dark:text-slate-100">{r.title}</span>
+                <span className="shrink-0 text-[13px] font-extrabold tabular-nums text-slate-800 dark:text-slate-100">{formatMinutes(r.min)}</span>
                 <ChevronRight className="h-4 w-4 shrink-0 text-slate-300 group-hover:text-slate-500 dark:text-slate-600" aria-hidden="true" />
               </button>
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>
+        <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>
       </section>
     </div>
   );
