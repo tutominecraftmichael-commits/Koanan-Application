@@ -9,6 +9,7 @@
 import type { CurriculumChapter, CurriculumGradeLevel, InteractiveExercise, StemSubCategory, StemSubjectId } from './types';
 import { getVoletChapters, getVoletFrontier, getVoletProgress, initializeSubCategoryPosition } from './studentProgressService';
 import { shuffleExerciseOptions } from './optionShuffle';
+import { dependsOnLessonContext } from './contextDependence';
 
 export const UNLOCK_QUESTIONS = 10;
 export const UNLOCK_MIN_QUESTIONS = 5;
@@ -73,6 +74,8 @@ export function pointQuestions(chapter: CurriculumChapter, pointIdx: number): In
   const seen = new Set<string>();
   return raw.filter((e): e is InteractiveExercise => {
     if (!isQcm(e)) return false;
+    // Hors de sa leçon, une question qui renvoie à « l'exemple » ou à « ce contrat » n'a plus de sens
+    if (dependsOnLessonContext(e.prompt)) return false;
     const key = e.prompt.trim();
     if (seen.has(key)) return false;
     seen.add(key);

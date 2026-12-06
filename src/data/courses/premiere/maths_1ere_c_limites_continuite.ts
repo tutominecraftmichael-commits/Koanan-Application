@@ -378,7 +378,7 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q3",
             "type": "mcq",
-            "prompt": "Pourquoi cette fonction n’est-elle pas continue en $0$ ?",
+            "prompt": "Une fonction $f$ est définie sur $\\mathbb{R}^*$ (tous les réels sauf $0$). Pourquoi $f$ n’est-elle pas continue en $0$ ?",
             "options": [
               "Parce que sa limite en $0$ vaut $2$",
               "Parce que $0$ est trop petit",
@@ -515,7 +515,7 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q3",
           "type": "mcq",
-          "prompt": "Pourquoi cette fonction n’est-elle pas continue en $0$ ?",
+          "prompt": "Une fonction $f$ est définie sur $\\mathbb{R}^*$ (tous les réels sauf $0$). Pourquoi $f$ n’est-elle pas continue en $0$ ?",
           "options": [
             "Parce que sa limite en $0$ vaut $2$",
             "Parce que $0$ est trop petit",
@@ -1026,7 +1026,7 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q6",
             "type": "mcq",
-            "prompt": "Pour calculer la limite de cette fonction à droite en $3$, quelle expression utilise-t-on ?",
+            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Pour calculer sa limite à droite en $3$, quelle expression utilise-t-on ?",
             "options": [
               "$x^2$",
               "$x + 3$",
@@ -1139,7 +1139,7 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q6",
           "type": "mcq",
-          "prompt": "Pour calculer la limite de cette fonction à droite en $3$, quelle expression utilise-t-on ?",
+          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Pour calculer sa limite à droite en $3$, quelle expression utilise-t-on ?",
           "options": [
             "$x^2$",
             "$x + 3$",
@@ -1831,7 +1831,7 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q1",
             "type": "mcq",
-            "prompt": "Avec ce contrat, que vaut $f(5)$, le coût de $5$ minutes de communication ?",
+            "prompt": "Un contrat téléphonique coûte $f(x) = 150x$ francs CFA pour $x$ minutes de communication, avec $0 \\leq x \\leq 5$. Que vaut $f(5)$, le coût de $5$ minutes de communication ?",
             "options": [
               "$700$",
               "$150$",
@@ -1984,7 +1984,7 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q1",
           "type": "mcq",
-          "prompt": "Avec ce contrat, que vaut $f(5)$, le coût de $5$ minutes de communication ?",
+          "prompt": "Un contrat téléphonique coûte $f(x) = 150x$ francs CFA pour $x$ minutes de communication, avec $0 \\leq x \\leq 5$. Que vaut $f(5)$, le coût de $5$ minutes de communication ?",
           "options": [
             "$700$",
             "$150$",
