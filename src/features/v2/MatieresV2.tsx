@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin } from 'lucide-react';
+import { ArrowLeft, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
@@ -8,6 +8,17 @@ import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
 import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { rememberLastSubject, useSubjectCards } from './useSubjectCards';
+import { UnlockTestView } from './UnlockTestView';
+import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
+
+/** Test de déblocage réussi : XP et vérification par le serveur (App). */
+export interface UnlockPassedArgs {
+  subjectKey: string;
+  chapterId: string;
+  total: number;
+  correct: number;
+  seconds: number;
+}
 
 export interface LaunchLessonArgs {
   card: SubjectCardModel;
@@ -23,17 +34,31 @@ interface Props {
   openKey?: string | null;
   onOpenKeyConsumed?: () => void;
   onLaunchLesson: (args: LaunchLessonArgs) => void;
+  onUnlockPassed?: (args: UnlockPassedArgs) => void;
   onToast?: (message: string) => void;
 }
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
 
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onToast }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onToast }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [selectedKey, setSelectedKey] = useState<string | null>(openKey || null);
   const [menuKey, setMenuKey] = useState<string | null>(null);
   const [profSheetKey, setProfSheetKey] = useState<string | null>(null);
+  const [unlock, setUnlock] = useState<{ card: SubjectCardModel; volet: StemSubCategory; test: UnlockTest } | null>(null);
+  const unlockDone = useRef(false);
+
+  const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode) => {
+    if (!grade) return;
+    const test = buildUnlockTest(userId, card.subjectId, grade, volet, chapter.id);
+    if (!test) {
+      onToast?.('Pas encore assez de questions pour ce test : termine le chapitre précédent ou réponds à « Où en est mon prof ? ».');
+      return;
+    }
+    unlockDone.current = false;
+    setUnlock({ card, volet, test });
+  };
 
   useEffect(() => {
     if (openKey) {
@@ -73,6 +98,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             onLaunchLesson({ card: selected, volet, pointId: point.id });
           }}
           onToast={onToast}
+          onUnlockTest={(volet, chapter) => startUnlock(selected, volet, chapter)}
         />
       ) : (
         <>
@@ -132,6 +158,20 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         </>
       )}
 
+      {unlock && grade && (
+        <UnlockTestView
+          test={unlock.test}
+          color={unlock.card.color}
+          onPassed={({ correct, total, seconds }) => {
+            if (unlockDone.current) return;
+            unlockDone.current = true;
+            applyUnlock(userId, unlock.card.subjectId, grade, unlock.volet, unlock.test.targetChapterId);
+            onUnlockPassed?.({ subjectKey: unlock.card.key, chapterId: unlock.test.targetChapterId, total, correct, seconds });
+          }}
+          onClose={() => { setUnlock(null); refresh(); }}
+        />
+      )}
+
       {profCard && grade && (
         <TeacherPositionSheet
           userId={userId}
@@ -186,7 +226,8 @@ const SubjectMap: React.FC<{
   onAskProf: () => void;
   onLaunch: (volet: StemSubCategory, point: PointNode) => void;
   onToast?: (message: string) => void;
-}> = ({ card, onBack, onAskProf, onLaunch, onToast }) => {
+  onUnlockTest: (volet: StemSubCategory, chapter: ChapterNode) => void;
+}> = ({ card, onBack, onAskProf, onLaunch, onToast, onUnlockTest }) => {
   const [trackIdx, setTrackIdx] = useState(() => Math.max(0, card.tracks.findIndex((t) => t.volet === card.next?.volet)));
   const track = card.tracks[Math.min(trackIdx, card.tracks.length - 1)];
   const defaultOpen = useMemo(() => track.chapters.find((c) => c.status === 'current')?.id || null, [track]);
@@ -295,9 +336,19 @@ const SubjectMap: React.FC<{
                   )}
                 </button>
                 {lockedNote === c.id && (
-                  <p className="mx-3.5 mb-3 rounded-xl bg-slate-50 px-3 py-2.5 text-[12.5px] leading-snug text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
-                    Ce chapitre s'ouvre quand tu termines le précédent, ou quand ton prof y arrive (« Où en est mon prof ? »). Bientôt : un test à 80 % pour le débloquer plus tôt.
-                  </p>
+                  <div className="mx-3.5 mb-3 rounded-xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800/60">
+                    <p className="text-[12.5px] leading-snug text-slate-600 dark:text-slate-300">
+                      Ce chapitre s'ouvre quand tu termines le précédent, ou quand ton prof y arrive. Tu le connais déjà ? Réussis le test à 80 % pour l'ouvrir tout de suite.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => { click(); onUnlockTest(track.volet, c); }}
+                      className="mt-2.5 flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-[13px] font-extrabold text-white cursor-pointer"
+                      style={{ backgroundColor: card.color }}
+                    >
+                      <Unlock className="h-4 w-4" /> Passer le test de déblocage
+                    </button>
+                  </div>
                 )}
                 {isOpen && c.status !== 'locked' && (
                   <div className="px-3.5 pb-1 pt-1">

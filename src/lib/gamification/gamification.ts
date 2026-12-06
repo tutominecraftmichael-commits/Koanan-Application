@@ -243,6 +243,40 @@ export function awardMiniLesson(
   };
 }
 
+/**
+ * KONAN V2 : test de déblocage réussi (≥ 80 %). 1 XP par bonne réponse ; le serveur revérifie
+ * le score, la durée et enregistre le chapitre débloqué.
+ */
+export function awardUnlockTest(
+  g0: GamificationState | undefined,
+  info: { subjectKey: string; chapterId: string; total: number; correct: number; seconds: number },
+  now: Date = new Date(),
+): { gamification: GamificationState; gained: number } {
+  const g = gamificationOf(g0);
+  const gained = Math.max(0, Math.round(info.correct));
+  const leagueEvent: LeagueEvent = {
+    id: `U_${now.getTime().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+    kind: 'unlock',
+    amount: gained,
+    at: now.getTime(),
+    subjectKey: info.subjectKey,
+    chapterId: info.chapterId,
+    total: info.total,
+    correct: info.correct,
+    seconds: Math.max(0, Math.round(info.seconds)),
+  };
+  return {
+    gamification: {
+      ...g,
+      xp: g.xp + gained,
+      history: pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: gained, reason: `Test de déblocage réussi (${info.correct}/${info.total})` }]),
+      pendingEvents: withPending(g, [leagueEvent]),
+      updatedAt: now.toISOString(),
+    },
+    gained,
+  };
+}
+
 /** XP d'une séance terminée selon sa durée (palier le plus proche de 25, 45, 75 ou 120 min). */
 export function lessonXp(durationMinutes: number): number {
   const m = Number(durationMinutes) || 25;

@@ -49,6 +49,11 @@ export const MAX_DAY_LESSON_XP = 600;
 export const MINI_LESSON_XP_MIN = 4;
 export const MINI_LESSON_XP_MAX = 12;
 const MIN_SECONDS_PER_STEP = 3;
+// Test de déblocage d'un chapitre (KONAN V2, lot C)
+export const UNLOCK_MIN_QUESTIONS = 5;
+export const UNLOCK_MAX_QUESTIONS = 20;
+const MIN_SECONDS_PER_UNLOCK_QUESTION = 4;
+export const MAX_UNLOCKS_PER_DAY = 10;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const WEEK_MS = 7 * DAY_MS;
 
@@ -250,6 +255,27 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       xp = Math.min(base * multiplier, dayRoom());
       player.dayXp = (Number(player.dayXp) || 0) + xp;
       lessonsCounted += 1;
+    } else if (e.kind === 'unlock') {
+      // KONAN V2 : test de déblocage d'un chapitre réussi (≥ 80 %), 1 XP par bonne réponse
+      const subjectKey = String(e.subjectKey || '').slice(0, 60);
+      const chapterId = String(e.chapterId || '').slice(0, 160);
+      const total = Math.round(Number(e.total));
+      const correct = Math.round(Number(e.correct));
+      const seconds = Number(e.seconds);
+      if (!/^[a-z0-9_:\-]{2,60}$/i.test(subjectKey) || !chapterId) { reject('chapitre inconnu'); continue; }
+      if (!Number.isFinite(total) || total < UNLOCK_MIN_QUESTIONS || total > UNLOCK_MAX_QUESTIONS
+        || !Number.isFinite(correct) || correct > total || correct * 5 < total * 4) { reject('test non réussi'); continue; }
+      if (!Number.isFinite(seconds) || seconds < total * MIN_SECONDS_PER_UNLOCK_QUESTION || seconds > 2 * 60 * 60) { reject('durée impossible'); continue; }
+      if (Number(e.amount) !== correct) { reject('XP du test incorrects'); continue; }
+      const dayUnlocks = player.unlockDay === day ? Number(player.dayUnlocks) || 0 : 0;
+      if (dayUnlocks >= MAX_UNLOCKS_PER_DAY) { reject('trop de tests dans la journée'); continue; }
+      player.unlockDay = day;
+      player.dayUnlocks = dayUnlocks + 1;
+      const tag = `${subjectKey}|${chapterId}`;
+      const unlocks = Array.isArray(player.unlocks) ? player.unlocks.filter((u) => u !== tag) : [];
+      player.unlocks = [...unlocks, tag].slice(-300);
+      xp = Math.min(correct, dayRoom());
+      player.dayXp = (Number(player.dayXp) || 0) + xp;
     } else if (e.kind === 'series') {
       const lvl = SERIES_LEVELS.find((l) => l.level === Number(e.level));
       const questions = Math.round(Number(e.questions));

@@ -71,7 +71,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, awardMiniLesson, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -3065,6 +3065,7 @@ export function App() {
             openKey={matiereOpenKey}
             onOpenKeyConsumed={() => setMatiereOpenKey(null)}
             onLaunchLesson={handleLaunchMapLesson}
+            onUnlockPassed={(info) => updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification)}
             onToast={(m) => showToast(m, 4000)}
           />
         )}

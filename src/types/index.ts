@@ -278,7 +278,7 @@ export interface GamificationState {
 /** Gain d'XP envoyé au serveur de la ligue, qui le vérifie et le recompte. */
 export interface LeagueEvent {
   id: string;
-  kind: 'lesson' | 'series' | 'minilesson';
+  kind: 'lesson' | 'series' | 'minilesson' | 'unlock';
   amount: number;
   at: number; // ms
   durationMinutes?: number;
@@ -292,6 +292,9 @@ export interface LeagueEvent {
   total?: number;
   firstTry?: number;
   inSession?: boolean;
+  /** KONAN V2 (test de déblocage) : chapitre ouvert et bonnes réponses sur `total` */
+  chapterId?: string;
+  correct?: number;
 }
 
 export interface UserStreak {
