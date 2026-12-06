@@ -68,6 +68,7 @@ import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
+import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
 import { KonanCube } from '../../components/common/KonanCube';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
@@ -400,6 +401,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const isFeynman = pacingMethod === 'feynman' && canExplain;
   // Règle des 2 minutes : on démarre tout de suite, sans écran d'accueil ; après 2 minutes, « Tu continues ? »
   const isTwoMinutes = pacingMethod === 'two_minutes_rule';
+  // KONAN V2 : chrono discret du travail réel (statistiques + suggestion de pause), jamais affiché ici
+  useEffect(() => startStudyActivity('tutor', userId), [userId]);
   // 1. Sous-catégorie active calculée selon la règle d'alternance officielle ivoirienne
   // (Physique-Chimie -> Chimie ↔ Physique, Maths -> Géométrie ↔ Numérique)
   const [activeSubCategory, setActiveSubCategory] = useState<StemSubCategory>(() => {
@@ -825,6 +828,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     setCorrectStreak(nextStreak);
     setTotalExercisesAnswered(prev => prev + 1);
     coach.answered(isCorrect);
+    reportStudyAnswer(isCorrect);
 
     // Révision espacée : KONAN retient le résultat pour faire revenir la question au bon moment
     // (premier essai seulement : une réussite après correction ne prouve pas qu'on sait)

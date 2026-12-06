@@ -87,6 +87,8 @@ export interface StudyPreferences {
   /** Pays de l'élève (code « CI », « GH »…, voir lib/country). Absent = ancien compte = Côte d'Ivoire. */
   country?: string;
   targetDailyStudyMinutes: number;
+  /** KONAN V2 (lot E) : organisation facultative des séances (rythme par jour). Absent = mode libre. */
+  v2Organizer?: { enabled: boolean; rhythm: 15 | 30 | 60; updatedAt: string };
   chronotype: Chronotype;
   pacing: StudyPacing;
   combinedPacings?: StudyPacing[]; // Option KONAN PRO : jusqu'à 3 méthodes combinées simultanément

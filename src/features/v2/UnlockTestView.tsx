@@ -5,6 +5,7 @@ import type { UnlockTest } from '../../lib/curriculum/unlockTest';
 import { MathRenderer, VisualSchemaRenderer } from '../../components/common/MathRenderer';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
+import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
 
 const sfx = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };
 
@@ -45,9 +46,13 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
     onPassed?.({ correct, total, seconds: Math.round((Date.now() - startedAt.current) / 1000) });
   }, [phase, passed, correct, total, onPassed]);
 
+  // Chrono discret (statistiques + suggestion de pause) pendant les questions
+  useEffect(() => (phase === 'quiz' ? startStudyActivity('unlock-test') : undefined), [phase]);
+
   const choose = (i: number) => {
     if (answered) return;
     setPicked(i);
+    reportStudyAnswer(i === q.correctAnswerIndex);
     if (i === q.correctAnswerIndex) {
       setCorrect((n) => n + 1);
       sfx(() => soundFX.playCorrect());

@@ -105,6 +105,9 @@ import { ExerciseFab } from './features/gamification/ExerciseFab';
 import { TutorFab } from './features/tutor/TutorFab';
 import { useCandle } from './features/v2/useCandle';
 import { CandleCelebration } from './features/v2/CandleCelebration';
+import { BreakSuggestion } from './features/v2/BreakSuggestion';
+import { OrganiserV2 } from './features/v2/OrganiserV2';
+import { recordPlanLesson } from './lib/studyOrganizer';
 import { SeriesErrorBoundary } from './features/gamification/SeriesErrorBoundary';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
@@ -196,6 +199,9 @@ export function App() {
   } | null>(null);
   // Matière à ouvrir dans la section Matières (depuis l'accueil V2)
   const [matiereOpenKey, setMatiereOpenKey] = useState<string | null>(null);
+  // Onglet EDT (lot E) : grille de l'emploi du temps ouverte depuis « Mes séances » ; retour après l'envoi de l'EDT
+  const [edtGridOpen, setEdtGridOpen] = useState(false);
+  const returnToEdtRef = useRef(false);
   // Séance de préparation au devoir : 30 questions ou sujet complet de 2 h
   const [activeExamSession, setActiveExamSession] = useState<{
     mode: 'qcm30' | 'sujet2h';
@@ -2213,6 +2219,8 @@ export function App() {
           academicLevel: effectiveAcademicLevel,
           gradeLevel: effectiveGradeLevel,
           country: effectiveCountry,
+          // Un nouvel emploi du temps ne change pas le rythme choisi dans « Mes séances »
+          v2Organizer: payload.preferences.v2Organizer || prev.preferences?.v2Organizer,
         },
         studySessions: sanitizedSessions,
         logs: [],
@@ -2252,6 +2260,13 @@ export function App() {
       return;
     }
 
+    // Envoyé depuis « Mes séances » (onglet EDT) : on y revient, le plan tient compte des cours
+    if (returnToEdtRef.current) {
+      returnToEdtRef.current = false;
+      showToast(cleanPayload.classSlots.length > 0 ? 'Emploi du temps enregistré : ton plan tient compte de tes cours.' : 'Aucun cours trouvé dans ce document.');
+      setActiveView('schedule');
+      return;
+    }
     showToast(cleanPayload.classSlots.length > 0
       ? 'Emploi du temps synchronisé & planning d’étude optimisé généré !'
       : 'Bienvenue sur KONAN ! Choisis une matière et commence ta première mini-leçon.');
@@ -2336,6 +2351,21 @@ export function App() {
     });
     showToast("Préférences d'étude enregistrées !");
   };
+
+  // KONAN V2 (lot E) : rythme de l'organisation facultative (enregistré avec le compte)
+  const handleSetOrganizer = (newPrefs: StudyPreferences) => {
+    setState(prev => {
+      const nextState: AppState = { ...prev, preferences: { ...prev.preferences, v2Organizer: newPrefs.v2Organizer } };
+      if (prev.userAccount?.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, nextState);
+      return nextState;
+    });
+    showToast(newPrefs.v2Organizer?.enabled ? 'C’est noté ! Voici ton plan du jour.' : 'Mode libre : travaille les matières que tu veux.', 3500);
+  };
+  // En quittant l'onglet EDT, il se rouvrira sur « Mes séances »
+  useEffect(() => {
+    if (activeView !== 'schedule') setEdtGridOpen(false);
+    if (activeView !== 'schedule' && activeView !== 'upload-schedule') returnToEdtRef.current = false;
+  }, [activeView]);
 
   const handleUpdateProfile = (updated: {
     name: string;
@@ -3001,7 +3031,7 @@ export function App() {
               initialAcademicLevel={state.userAccount?.academicLevel || state.academicLevel}
               initialGradeLevel={(state.userAccount?.gradeLevel || state.preferences?.gradeLevel) as any}
               onApplyExtractedSchedule={handleApplyExtractedSchedule}
-              onCancel={() => setActiveView('dashboard')}
+              onCancel={() => setActiveView(returnToEdtRef.current ? 'schedule' : 'dashboard')}
               onViewPricing={handleViewPricing}
               onUpgradeToPro={() => handleSelectPlan('pro')}
             />
@@ -3140,6 +3170,28 @@ export function App() {
         {/* Schedule: STRICTLY PROTECTED */}
         {activeView === 'schedule' && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
+            !edtGridOpen ? (
+              <OrganiserV2
+                userId={state.userAccount?.googleId || 'local_student'}
+                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                preferences={state.preferences}
+                subjects={state.subjects}
+                classSlots={state.classSlots}
+                isDemoMode={state.isDemoMode}
+                onUpdatePreferences={handleSetOrganizer}
+                onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
+                onOpenTimetable={() => { setEdtGridOpen(true); window.scrollTo({ top: 0 }); }}
+                onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+              />
+            ) : (
+            <>
+            <button
+              type="button"
+              onClick={() => setEdtGridOpen(false)}
+              className="mb-3 inline-flex items-center gap-1.5 rounded-xl px-2 py-1.5 text-[14px] font-bold text-sky-700 hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-500/10 cursor-pointer"
+            >
+              ← Mes séances
+            </button>
             <ScheduleManager
               studentName={effectiveStudentName}
               academicLevel={effectiveClassLabel}
@@ -3160,6 +3212,8 @@ export function App() {
                 if (state.isDemoMode) setIsPresetModalOpen(true);
               }}
             />
+            </>
+            )
           ) : (
             <div className="text-center py-16 space-y-4">
               <p className="text-lg text-white font-bold">Connexion requise pour consulter votre emploi du temps.</p>
@@ -3306,6 +3360,7 @@ export function App() {
               const uid = state.userAccount?.googleId || 'local_student';
               const { after } = recordCandleActivity(uid, key);
               const firstTimeToday = markPointDoneToday(uid, pointId);
+              recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
               if (stats.total > 0) {
                 updateGamification((prev) => awardMiniLesson(prev.gamification, {
                   subjectKey: key,
@@ -3463,6 +3518,13 @@ export function App() {
 
       {/* KONAN V2 : animation centrée quand la bougie bleue change d'état */}
       <CandleCelebration />
+      {/* Lot E : suggestion de pause après 45 min de travail continu (ou erreurs en série tard le soir) */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
+        <BreakSuggestion
+          userId={state.userAccount?.googleId || 'local_student'}
+          suppressed={Boolean(activeTutorSession && ['pomodoro', 'time_blocking', 'deep_work'].includes(String(activeTutorSession.pacingMethod || '')))}
+        />
+      )}
 
       {/* Peluche KONÉ + bougie du jour juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'matieres', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (

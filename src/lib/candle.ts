@@ -35,6 +35,11 @@ function readLog(uid: string): CandleLog {
   }
 }
 
+/** Matières validées par jour (AAAA-MM-JJ -> clés de matières), pour l'organisation des séances. */
+export function getCandleHistory(uid: string): CandleLog {
+  return readLog(uid);
+}
+
 function dayBefore(ymd: string): string {
   const [y, m, d] = ymd.split('-').map(Number);
   return localYmd(new Date(y, m - 1, d - 1));
