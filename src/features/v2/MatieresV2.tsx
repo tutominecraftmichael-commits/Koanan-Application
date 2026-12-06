@@ -515,7 +515,24 @@ const SubjectMap: React.FC<{
                       <p className="mb-3 mt-1 flex items-center justify-center gap-1.5 text-[12.5px] font-extrabold text-yellow-800 dark:text-yellow-300">
                         <Crown className="h-4 w-4" /> Chapitre maîtrisé{c.masteryBest !== null ? ` · ${c.masteryBest} %` : ''}
                       </p>
-                    ) : c.status === 'done' && (
+                    ) : c.status !== 'done' ? (
+                      // Visible avant la fin du chapitre (grisé) : l'élève sait que la maîtrise existe
+                      <div className="mb-3 mt-1">
+                        <button
+                          type="button"
+                          onClick={() => { click(); onToast?.('Termine d’abord toutes les mini-leçons de ce chapitre pour passer la maîtrise.'); }}
+                          className="flex w-full items-center justify-center gap-2 rounded-xl border-2 border-dashed border-[#E9B949] bg-[#FFF8E1] py-2.5 text-[13.5px] font-extrabold text-yellow-800 dark:border-[#B8891A] dark:bg-[#2A2208] dark:text-yellow-300 cursor-pointer"
+                        >
+                          <Lock className="h-4 w-4" /> Maîtriser le chapitre
+                        </button>
+                        <p className="mt-1.5 text-center text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">
+                          {(() => {
+                            const left = c.points.filter((p) => p.status !== 'done').length;
+                            return `Encore ${left} mini-leçon${left > 1 ? 's' : ''} à finir, puis ${MASTERY_QUESTIONS} questions difficiles pour passer ce chapitre en or`;
+                          })()}
+                        </p>
+                      </div>
+                    ) : (
                       <div className="mb-3 mt-1">
                         <button
                           type="button"
