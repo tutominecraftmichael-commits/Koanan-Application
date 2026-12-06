@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronRight, MapPin, Play } from 'lucide-react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
@@ -11,6 +11,8 @@ import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubjectCards';
+import { KoneNudgeBubble } from './KoneNudgeBubble';
+import { closeKoneNudge, nudgeTargetPoint, pickKoneNudge, type KoneNudge } from '../../lib/koneNudge';
 
 interface Props {
   userId: string;
@@ -61,6 +63,39 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
   const chapter = track ? track.chapters.find((c) => c.status === 'current') || track.chapters.find((c) => c.status === 'open') || track.chapters[track.chapters.length - 1] : undefined;
   const firstName = (studentName || '').trim().split(/\s+/)[0];
 
+  // Lot F : KONÉ relance une matière délaissée (au plus une fois tous les 2-3 jours)
+  const [nudge, setNudge] = useState<KoneNudge | null>(null);
+  const launchAfterProf = useRef(false);
+  useEffect(() => {
+    setNudge(cards && cards.length > 1 ? pickKoneNudge(userId, firstName, cards) : null);
+  }, [cards, userId, firstName]);
+
+  const nudgeLater = () => { click(); closeKoneNudge(userId); setNudge(null); };
+  const nudgeLaunch = () => {
+    click();
+    const target = cards?.find((c) => c.key === nudge?.laggardKey);
+    closeKoneNudge(userId);
+    setNudge(null);
+    if (!target) return;
+    rememberLastSubject(target.key);
+    setKey(target.key);
+    const point = nudgeTargetPoint(target);
+    if (point) onLaunchLesson({ card: target, volet: point.volet, pointId: point.pointId });
+    else { launchAfterProf.current = true; setProfOpen(true); } // pas encore commencée : « Ton prof en est où ? » d'abord
+  };
+  const afterProfSaved = async () => {
+    setProfOpen(false);
+    refresh();
+    if (!launchAfterProf.current || !card || !grade) return;
+    launchAfterProf.current = false;
+    try {
+      const { buildSubjectCardModel } = await import('../../lib/curriculum/mastery');
+      const fresh = buildSubjectCardModel(userId, grade, card);
+      const point = nudgeTargetPoint(fresh);
+      if (point) onLaunchLesson({ card: fresh, volet: point.volet, pointId: point.pointId });
+    } catch { /* l'accueil affiche la matière avec CONTINUER */ }
+  };
+
   if (!grade) {
     return (
       <Notice title="Indique ta classe" text="KONAN a besoin de ta classe exacte (ex : Tle D, 1re A1) pour t'ouvrir tes cours. Change-la depuis ton profil." />
@@ -79,6 +114,15 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
     <div className="mx-auto w-full max-w-xl">
       {firstName && (
         <p className="mb-3 px-1 text-[13px] font-semibold text-slate-500 dark:text-slate-400">Bonjour {firstName}</p>
+      )}
+
+      {nudge && (
+        <KoneNudgeBubble
+          nudge={nudge}
+          color={cards.find((c) => c.key === nudge.laggardKey)?.color || '#2563EB'}
+          onLaunch={nudgeLaunch}
+          onLater={nudgeLater}
+        />
       )}
 
       {/* Choix rapide de la matière */}
@@ -177,8 +221,8 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
           userId={userId}
           grade={grade}
           card={card}
-          onClose={() => setProfOpen(false)}
-          onSaved={() => { setProfOpen(false); refresh(); }}
+          onClose={() => { launchAfterProf.current = false; setProfOpen(false); }}
+          onSaved={afterProfSaved}
         />
       )}
     </div>
