@@ -24,7 +24,6 @@ import {
 
 import { generateOptimizedStudyPlan, mergePreservingCompletedSessions, synchronizeSessionsWithExamCountdowns, setPlannerWorkload, replanFromToday, sanitizePollutedScheduleState, PLANNER_VERSION } from './services/plannerAlgorithm';
 import { transitionUserState } from './services/tierTransitionService';
-import { harmonizeAndDeduplicateSlots } from './services/pdfParserService';
 import {
   onFirebaseAuthStateChange,
   signOutReal,
@@ -132,7 +131,6 @@ import { isLocalAdminEnvironment } from './lib/adminAccess';
 
 const loadAuthPage = () => import('./features/auth/AuthPage').then(m => m.AuthPage);
 const loadPdfUploadView = () => import('./features/schedule/PdfUploadView').then(m => m.PdfUploadView);
-const loadScheduleManager = () => import('./features/schedule/ScheduleManager').then(m => m.ScheduleManager);
 const loadSubjectManager = () => import('./features/subjects/SubjectManager').then(m => m.SubjectManager);
 const loadPlannerView = () => import('./features/planner/PlannerView').then(m => m.PlannerView);
 const loadAnalyticsDashboard = () => import('./features/analytics/AnalyticsDashboard').then(m => m.AnalyticsDashboard);
@@ -148,7 +146,6 @@ const HomeworkPhotoView = lazyView(() => import('./features/plus/HomeworkPhotoVi
 const StudyGoalSheet = lazyView(() => import('./features/plus/StudyGoalSheet').then((m) => m.StudyGoalSheet));
 const AuthPage = lazyView(loadAuthPage);
 const PdfUploadView = lazyView(loadPdfUploadView);
-const ScheduleManager = lazyView(loadScheduleManager);
 const SubjectManager = lazyView(loadSubjectManager);
 const PlannerView = lazyView(loadPlannerView);
 const AnalyticsDashboard = lazyView(loadAnalyticsDashboard);
@@ -200,7 +197,6 @@ export function App() {
   // Matière à ouvrir dans la section Matières (depuis l'accueil V2)
   const [matiereOpenKey, setMatiereOpenKey] = useState<string | null>(null);
   // Onglet EDT (lot E) : grille de l'emploi du temps ouverte depuis « Mes séances » ; retour après l'envoi de l'EDT
-  const [edtGridOpen, setEdtGridOpen] = useState(false);
   const returnToEdtRef = useRef(false);
   // Séance de préparation au devoir : 30 questions ou sujet complet de 2 h
   const [activeExamSession, setActiveExamSession] = useState<{
@@ -1319,7 +1315,7 @@ export function App() {
   // pour qu'elles s'ouvrent instantanément. Seuls les cours guidés (trop lourds) attendent la séance.
   useEffect(() => {
     prefetchViews([
-      loadAuthPage, loadPlannerView, loadScheduleManager,
+      loadAuthPage, loadPlannerView,
       loadSubjectManager, loadFocusMode, loadAnalyticsDashboard, loadPdfUploadView,
       loadHomeV2, loadMatieresV2,
     ]);
@@ -2294,24 +2290,6 @@ export function App() {
     showToast('Matières mises à jour et planning recalculé !');
   };
 
-  const handleUpdateClassSlots = (newSlots: ClassSlot[]) => {
-    const harmonized = harmonizeAndDeduplicateSlots(newSlots);
-    const updatedPlan = generateOptimizedStudyPlan(state.subjects, harmonized, state.preferences, effectivePlanTier);
-    setState(prev => {
-      const mergedSessions = mergePreservingCompletedSessions(prev.studySessions, updatedPlan);
-      const nextState: AppState = {
-        ...prev,
-        classSlots: harmonized,
-        studySessions: mergedSessions,
-      };
-      if (prev.userAccount?.googleId && !prev.isDemoMode) {
-        saveUserState(prev.userAccount.googleId, nextState);
-      }
-      return nextState;
-    });
-    showToast("Emploi du temps mis à jour avec succès !");
-  };
-
   /**
    * KONAN Plus : planning réglé sur l'objectif. Moyennes actuelles et notes visées enregistrées dans les matières,
    * temps par jour conseillé (si l'élève l'accepte), puis UN seul recalcul du planning (séances faites gardées).
@@ -2363,7 +2341,6 @@ export function App() {
   };
   // En quittant l'onglet EDT, il se rouvrira sur « Mes séances »
   useEffect(() => {
-    if (activeView !== 'schedule') setEdtGridOpen(false);
     if (activeView !== 'schedule' && activeView !== 'upload-schedule') returnToEdtRef.current = false;
   }, [activeView]);
 
@@ -3170,50 +3147,17 @@ export function App() {
         {/* Schedule: STRICTLY PROTECTED */}
         {activeView === 'schedule' && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            !edtGridOpen ? (
-              <OrganiserV2
-                userId={state.userAccount?.googleId || 'local_student'}
-                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-                preferences={state.preferences}
-                subjects={state.subjects}
-                classSlots={state.classSlots}
-                isDemoMode={state.isDemoMode}
-                onUpdatePreferences={handleSetOrganizer}
-                onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
-                onOpenTimetable={() => { setEdtGridOpen(true); window.scrollTo({ top: 0 }); }}
-                onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
-              />
-            ) : (
-            <>
-            <button
-              type="button"
-              onClick={() => setEdtGridOpen(false)}
-              className="mb-3 inline-flex items-center gap-1.5 rounded-xl px-2 py-1.5 text-[14px] font-bold text-sky-700 hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-500/10 cursor-pointer"
-            >
-              ← Mes séances
-            </button>
-            <ScheduleManager
-              studentName={effectiveStudentName}
-              academicLevel={effectiveClassLabel}
+            <OrganiserV2
+              userId={state.userAccount?.googleId || 'local_student'}
+              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+              preferences={state.preferences}
               subjects={state.subjects}
               classSlots={state.classSlots}
-              studySessions={state.studySessions}
-              preferences={state.preferences}
               isDemoMode={state.isDemoMode}
-              planTier={effectivePlanTier}
-              onUpdateClassSlots={handleUpdateClassSlots}
-              onUpdateSubjects={handleUpdateSubjects}
-              onUpdatePreferences={handleUpdatePreferences}
-              onTriggerPlanner={() => setActiveView('planner')}
-              onNavigate={handleNavigate}
-              onViewPricing={handleViewPricing}
-              onUpgradeToPro={() => handleSelectPlan('pro')}
-              onOpenPresetModal={() => {
-                if (state.isDemoMode) setIsPresetModalOpen(true);
-              }}
+              onUpdatePreferences={handleSetOrganizer}
+              onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
+              onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
             />
-            </>
-            )
           ) : (
             <div className="text-center py-16 space-y-4">
               <p className="text-lg text-white font-bold">Connexion requise pour consulter votre emploi du temps.</p>

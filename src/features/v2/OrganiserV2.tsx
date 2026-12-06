@@ -41,7 +41,6 @@ interface Props {
   isDemoMode?: boolean;
   onUpdatePreferences: (prefs: StudyPreferences) => void;
   onUploadSchedule: () => void;
-  onOpenTimetable: () => void;
   onOpenSubject: (key: string) => void;
 }
 
@@ -70,7 +69,7 @@ function classDaysByCard(cards: SubjectCardModel[], subjects: Subject[], slots: 
  * Sans réglage : une invitation. Avec : le plan du jour (mini-leçons, pas de chrono), les jours suivants,
  * le temps de travail de la semaine et l'emploi du temps.
  */
-export const OrganiserV2: React.FC<Props> = ({ userId, grade, preferences, subjects, classSlots, isDemoMode, onUpdatePreferences, onUploadSchedule, onOpenTimetable, onOpenSubject }) => {
+export const OrganiserV2: React.FC<Props> = ({ userId, grade, preferences, subjects, classSlots, isDemoMode, onUpdatePreferences, onUploadSchedule, onOpenSubject }) => {
   const settings = readOrganizer(preferences);
   const [setupOpen, setSetupOpen] = useState(false);
   const { cards } = useSubjectCards(userId, grade);
@@ -140,7 +139,6 @@ export const OrganiserV2: React.FC<Props> = ({ userId, grade, preferences, subje
             onSave={(r) => { click(); saveRhythm(r); }}
           />
         )}
-        <TimetableLink count={classSlots.length} onOpen={onOpenTimetable} />
         <WorkTime minutes={minutes} />
       </div>
     );
@@ -238,7 +236,6 @@ export const OrganiserV2: React.FC<Props> = ({ userId, grade, preferences, subje
       )}
 
       <WorkTime minutes={minutes} />
-      <TimetableLink count={classSlots.length} onOpen={onOpenTimetable} />
 
       <section className="flex flex-wrap gap-2">
         <button type="button" onClick={() => { click(); setSetupOpen(true); }} className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-[13px] font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">
@@ -344,17 +341,6 @@ const Setup: React.FC<{
     </section>
   );
 };
-
-const TimetableLink: React.FC<{ count: number; onOpen: () => void }> = ({ count, onOpen }) => (
-  <button type="button" onClick={() => { click(); onOpen(); }} className="flex w-full items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 text-left hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800/60 cursor-pointer">
-    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-50 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300"><CalendarDays className="h-5 w-5" /></span>
-    <span className="min-w-0 flex-1">
-      <span className="block text-[15px] font-black text-slate-900 dark:text-white">Mon emploi du temps</span>
-      <span className="block text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">{count ? `${count} cours dans la semaine` : 'Pas encore enregistré'}</span>
-    </span>
-    <ChevronRight className="h-5 w-5 text-slate-400" />
-  </button>
-);
 
 const WorkTime: React.FC<{ minutes: { today: number; week: { ymd: string; min: number }[] } }> = ({ minutes }) => {
   const max = Math.max(30, ...minutes.week.map((d) => d.min));
