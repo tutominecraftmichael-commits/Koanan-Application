@@ -125,20 +125,8 @@ export const TutorFab: React.FC<TutorFabProps> = ({
         </div>
       )}
 
-      <div className="pointer-events-auto flex flex-col items-center gap-1">
-        {/* Bougie bleue du jour, juste au-dessus de KONÉ */}
-        <button
-          type="button"
-          onClick={!lit && onLightCandle && !canChat ? onLightCandle : handlePressKone}
-          title={candleLabel}
-          aria-label={candleLabel}
-          className={`flex items-center justify-center w-9 h-9 rounded-full border-2 bg-white/95 dark:bg-[#0B1324]/95 shadow-md cursor-pointer transition-transform hover:scale-105 active:scale-95 focus:outline-none ${
-            lit ? 'border-sky-300 dark:border-sky-400/70' : 'border-slate-300 dark:border-slate-600'
-          }`}
-        >
-          <CandleIcon level={candleLevel} size={24} />
-        </button>
-
+      {/* Plus de bougie au-dessus de KONÉ (retirée le 2026-12-06, demande du fondateur) : elle est déjà en haut de l'écran */}
+      <div className="pointer-events-auto flex flex-col items-center">
         <button
           type="button"
           onClick={handlePressKone}

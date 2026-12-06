@@ -28,7 +28,7 @@ import {
   AnimatedSubjectsIcon,
   AnimatedScheduleIcon,
 } from '../common/AnimatedNavIcons';
-import { BarChart3, BookOpen, Infinity as InfinityIcon, LayoutDashboard, List, MoreHorizontal, Settings2, Store, Trophy, UserRound, Zap } from 'lucide-react';
+import { BarChart3, BookOpen, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, Trophy, UserRound, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 
@@ -545,7 +545,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'league', label: 'Ligue', icon: LeagueTabIcon },
     { id: 'schedule', label: 'EDT', icon: ScheduleTabIcon },
   ];
-  const moreViews: ActiveAppView[] = ['overview', 'planner', 'analytics', 'subjects'];
+  const moreViews: ActiveAppView[] = ['analytics', 'subjects'];
   const isMoreActive = moreViews.includes(activeView);
   const [isMoreOpen, setIsMoreOpen] = useState(false);
   const goTo = (view: ActiveAppView) => {
@@ -1297,8 +1297,6 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="relative w-full lg:w-80 rounded-t-3xl lg:rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl px-3 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
           <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-slate-200 dark:bg-slate-700 lg:hidden" />
           {([
-            { view: 'overview' as ActiveAppView, label: 'Tableau de bord', hint: 'Séances du jour, devoirs, objectifs', Icon: LayoutDashboard },
-            { view: 'planner' as ActiveAppView, label: 'Planning', hint: 'Tes séances de la semaine', Icon: List },
             { view: 'analytics' as ActiveAppView, label: 'Statistiques', hint: 'Temps de travail et progrès', Icon: BarChart3 },
             { view: 'subjects' as ActiveAppView, label: 'Réglages des matières', hint: 'Coefficients, dates d’examen', Icon: Settings2 },
           ]).map(({ view, label, hint, Icon }) => (
