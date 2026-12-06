@@ -693,13 +693,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                 role="img"
                 aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui`}
                 title={candle.litToday ? 'Bougie allumée aujourd’hui' : 'Une mini-leçon allume ta bougie'}
-                className={`flex items-center gap-1 pl-2 pr-2.5 py-1 rounded-full border text-sm font-black tabular-nums ${
-                  candle.litToday
-                    ? 'bg-sky-50 border-sky-200 text-sky-800 dark:bg-sky-500/10 dark:border-sky-400/30 dark:text-sky-200'
-                    : 'bg-slate-50 border-slate-200 text-slate-500 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-400'
+                className={`flex items-center gap-1 px-1 text-[17px] font-black tabular-nums ${
+                  candle.litToday ? 'text-sky-600 dark:text-sky-300' : 'text-slate-400 dark:text-slate-500'
                 }`}
               >
-                <CandleIcon level={candle.level} size={20} />
+                <CandleIcon level={candle.level} size={30} />
                 <span>{candle.streak}</span>
               </span>
             )}

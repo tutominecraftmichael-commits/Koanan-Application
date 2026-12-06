@@ -1876,13 +1876,81 @@ select,
 .konan-candle-flame { animation: konan-candle-flicker 1.6s ease-in-out infinite; }
 .konan-candle-smoke { animation: konan-candle-smoke 2.4s ease-out infinite; }
 .konan-candle-halo { animation: konan-candle-halo 2s ease-in-out infinite; }
-/* Changement d'état de la bougie : la carte surgit au centre */
-@keyframes konan-candle-pop {
-  0% { transform: scale(0.6); opacity: 0; }
-  60% { transform: scale(1.06); opacity: 1; }
-  100% { transform: scale(1); }
+/* Grande flamme : étincelles qui montent */
+@keyframes konan-candle-spark {
+  0% { opacity: 0; transform: translateY(3px) scale(0.6); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-6px) scale(1); }
 }
-.konan-candle-pop { animation: konan-candle-pop 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+.konan-candle-spark { animation: konan-candle-spark 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.konan-candle-spark--b { animation-delay: 0.6s; }
+.konan-candle-spark--c { animation-delay: 1.2s; }
+
+/* Changement d'état de la bougie : animation centrée (3,5 s, jamais coupée par un toucher) */
+.konan-cc { animation: konan-cc-fade 3.5s linear both; }
+@keyframes konan-cc-fade {
+  0% { opacity: 0; }
+  7% { opacity: 1; }
+  86% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.konan-cc-backdrop { background: radial-gradient(circle at 50% 42%, rgba(15, 40, 90, 0.92) 0%, rgba(2, 6, 23, 0.94) 70%); backdrop-filter: blur(3px); }
+.konan-cc-light { opacity: 0; transition: opacity 0.6s ease-out; background: radial-gradient(circle at 50% 38%, rgba(56, 189, 248, 0.38) 0%, rgba(56, 189, 248, 0) 45%); }
+.konan-cc-light--on { opacity: 1; }
+.konan-cc-light--on[data-level='3'] { background: radial-gradient(circle at 50% 38%, rgba(56, 189, 248, 0.55) 0%, rgba(56, 189, 248, 0) 58%); }
+
+/* La bougie monte doucement puis se pose */
+.konan-cc-candle { animation: konan-cc-rise 0.7s cubic-bezier(0.2, 0.85, 0.25, 1.15) both; }
+@keyframes konan-cc-rise {
+  0% { opacity: 0; transform: translateY(46px) scale(0.7); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+/* Allumage : petit sursaut de la bougie */
+.konan-cc-ignite { animation: konan-cc-ignite 0.55s cubic-bezier(0.3, 1.6, 0.4, 1) both; }
+@keyframes konan-cc-ignite {
+  0% { transform: scale(1); filter: brightness(1); }
+  35% { transform: scale(1.1); filter: brightness(1.35) drop-shadow(0 0 24px rgba(56, 189, 248, 0.9)); }
+  100% { transform: scale(1); filter: brightness(1) drop-shadow(0 0 14px rgba(56, 189, 248, 0.55)); }
+}
+/* Éclat en anneau */
+.konan-cc-burst { border: 3px solid rgba(186, 230, 253, 0.9); box-shadow: 0 0 24px rgba(56, 189, 248, 0.8); animation: konan-cc-burst 0.9s ease-out both; }
+.konan-cc-burst--late { animation-delay: 0.18s; border-width: 2px; }
+@keyframes konan-cc-burst {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(0.2); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(2.6); }
+}
+/* Étincelles projetées tout autour de la flamme */
+.konan-cc-spark { left: -3px; top: -3px; background: #e0f2fe; box-shadow: 0 0 8px 2px rgba(56, 189, 248, 0.9); animation: konan-cc-spark 1s cubic-bezier(0.15, 0.7, 0.3, 1) both; }
+@keyframes konan-cc-spark {
+  0% { opacity: 0; transform: rotate(var(--a)) translateY(0) scale(1.2); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(var(--a)) translateY(calc(-1 * var(--d))) scale(0.3); }
+}
+/* Rayons de lumière qui tournent lentement */
+.konan-cc-rays {
+  background: repeating-conic-gradient(from 0deg at 50% 40%, rgba(125, 211, 252, 0.16) 0deg 9deg, rgba(125, 211, 252, 0) 9deg 24deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 62%);
+  mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 62%);
+  animation: konan-cc-rays-in 0.8s ease-out both, konan-cc-spin 14s linear infinite;
+}
+.konan-cc-rays[data-level='1'] { opacity: 0.6; }
+@keyframes konan-cc-rays-in { from { opacity: 0; } }
+@keyframes konan-cc-spin { to { transform: rotate(360deg); } }
+/* Texte qui arrive */
+.konan-cc-text { opacity: 0; transform: translateY(14px); }
+.konan-cc-text--in { animation: konan-cc-text 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) both; }
+@keyframes konan-cc-text {
+  0% { opacity: 0; transform: translateY(14px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.konan-cc-mult { animation: konan-cc-mult 0.5s 0.25s cubic-bezier(0.3, 1.7, 0.4, 1) both; }
+@keyframes konan-cc-mult {
+  0% { opacity: 0; transform: scale(0.4); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .konan-candle-flame, .konan-candle-smoke, .konan-candle-halo, .konan-candle-pop { animation: none; }
+  .konan-candle-flame, .konan-candle-smoke, .konan-candle-halo, .konan-candle-spark,
+  .konan-cc-candle, .konan-cc-ignite, .konan-cc-burst, .konan-cc-spark, .konan-cc-rays, .konan-cc-mult { animation: none; }
+  .konan-cc-burst, .konan-cc-spark { display: none; }
 }

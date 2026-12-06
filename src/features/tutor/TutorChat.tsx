@@ -8,7 +8,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { X, Send, RotateCcw, Sparkles, Lock, Volume2, VolumeX, Loader2, Square, Camera, Mic } from 'lucide-react';
 import { KonanPlush, type PlushMood } from '../../components/common/KonanPlush';
-import { CandleIcon } from '../v2/CandleIcon';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { prepareExercisePhoto, sendTutorMessage, speakTutor, splitForVoice, type TutorContext, type TutorError, type TutorMessage, type TutorPiece } from '../../services/tutorApi';
 import { getReviewMap } from '../../lib/curriculum/reviewMemory';
@@ -608,17 +607,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
           <div className="flex items-center gap-3">
             <KonanPlush variant="bust" size={54} mood={mood} battery={batteryPct} talkLevel={talkLevel} />
             <div className="flex-1 min-w-0">
-              <div className="flex flex-wrap items-center gap-2">
-                <p className="text-[15px] font-black text-slate-900 dark:text-white leading-tight">KONÉ</p>
-                <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10.5px] font-extrabold border ${
-                  candleLit
-                    ? 'bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-500/15 dark:text-sky-200 dark:border-sky-400/30'
-                    : 'bg-slate-100 text-slate-700 border-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-600'
-                }`}>
-                  <CandleIcon level={Math.min(3, Math.max(0, candleLevel)) as 0 | 1 | 2 | 3} size={14} />
-                  {candleLit ? 'Bougie allumée' : 'Bougie éteinte'}
-                </span>
-              </div>
+              <p className="text-[15px] font-black text-slate-900 dark:text-white leading-tight">KONÉ</p>
               <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
                 {candleLit
                   ? 'KONÉ t’explique jusqu’à ce que tu comprennes'

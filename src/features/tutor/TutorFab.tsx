@@ -29,8 +29,8 @@ function bubblesFor(level: CandleLevel, name?: string): string[] {
   }
   if (level === 1) {
     return [
-      `${p}ta bougie est allumée, je suis content ! Une 2ᵉ matière et la flamme grandit (XP ×2).`,
-      'Bien joué pour aujourd’hui ! On tente une autre matière ?',
+      `${p}bien joué pour aujourd’hui, je suis content ! Une 2ᵉ matière et la flamme grandit (XP ×2).`,
+      'On tente une autre matière ?',
     ];
   }
   if (level === 2) {
@@ -101,8 +101,6 @@ export const TutorFab: React.FC<TutorFabProps> = ({
     bubbleHideTimer.current = setTimeout(() => setHint(false), 7000);
   };
 
-  const candleLabel = lit ? 'Bougie allumée' : 'Bougie éteinte';
-
   return (
     <div className="fixed right-3 sm:right-6 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-8 z-40 flex items-end gap-2.5 pointer-events-none">
       {hint && (
@@ -130,8 +128,8 @@ export const TutorFab: React.FC<TutorFabProps> = ({
         <button
           type="button"
           onClick={handlePressKone}
-          aria-label={canChat ? 'Discuter avec KONÉ' : `KONÉ (${candleLabel.toLowerCase()})`}
-          title={canChat ? 'Je ne comprends pas ? KONÉ t’explique' : candleLabel}
+          aria-label={canChat ? 'Discuter avec KONÉ' : 'KONÉ'}
+          title={canChat ? 'Je ne comprends pas ? KONÉ t’explique' : 'KONÉ'}
           className="relative rounded-full cursor-pointer focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-400/60"
           style={{ width: SIZE, height: SIZE }}
         >
