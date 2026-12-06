@@ -17,6 +17,7 @@ import { STEM_SUBJECTS } from './types';
 import { getCurriculumChapters } from './curriculumRegistry';
 import { getLmdAllowedSubjects, isLmdTrackGrade } from './lmdTracks';
 import { getReviewMap } from './reviewMemory';
+import { isChapterMastered } from './chapterMastery';
 import {
   defaultSubCategoryFor,
   getSubCategoryName,
@@ -47,6 +48,10 @@ export interface ChapterNode {
   percent: number;
   status: ChapterStatus;
   points: PointNode[];
+  /** Meilleur score au test de maîtrise (0-100), null = jamais passé. */
+  masteryBest: number | null;
+  /** Maîtrise réussie (80 % ou plus) : le chapitre s'affiche en or. */
+  mastered: boolean;
 }
 
 export interface VoletTrack {
@@ -83,6 +88,8 @@ export interface SubjectCardModel extends SubjectCardDef {
   next: (VoletTrack['next'] & { volet: StemSubCategory }) | null;
   chaptersDone: number;
   chaptersTotal: number;
+  /** Chapitres maîtrisés (en or). */
+  chaptersMastered: number;
 }
 
 const LYCEE_ORDER: StemSubjectId[] = ['maths', 'physique_chimie', 'svt', 'francais', 'histoire_geo', 'philosophie'];
@@ -195,7 +202,8 @@ function buildTrack(userId: string, subjectId: StemSubjectId, grade: CurriculumG
     else if (ci === frontierIdx) status = 'current';
     else if (points.length > 0 && points.every((p) => p.status === 'done')) status = 'done';
     else status = 'open';
-    return { id: chapter.id, title: chapter.title, number: ci + 1, volet, percent, status, points };
+    const masteryBest = typeof prog?.chapterMastery?.[chapter.id] === 'number' ? prog.chapterMastery[chapter.id] : null;
+    return { id: chapter.id, title: chapter.title, number: ci + 1, volet, percent, status, points, masteryBest, mastered: isChapterMastered(masteryBest) };
   });
 
   const next = frontier
@@ -234,6 +242,7 @@ export function buildSubjectCardModel(userId: string, grade: CurriculumGradeLeve
     next: first?.next ? { ...first.next, volet: first.volet } : null,
     chaptersDone: allChapters.filter((c) => c.status === 'done').length,
     chaptersTotal: allChapters.length,
+    chaptersMastered: allChapters.filter((c) => c.mastered).length,
   };
 }
 

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
+import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Crown, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
@@ -13,6 +13,12 @@ import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
+import { KonanMascot } from '../../components/common/KonanMascot';
+import { getVoletChapters, recordChapterMasteryScore } from '../../lib/curriculum/studentProgressService';
+import {
+  buildMasteryTest, fetchMasteryQuestions, masteryErrorMessage, masteryRequestBody,
+  MASTERY_GOLD, MASTERY_GOLD_INK, MASTERY_PASS_PERCENT, MASTERY_QUESTIONS,
+} from '../../lib/curriculum/chapterMastery';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
 export interface UnlockPassedArgs {
@@ -77,6 +83,11 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const [practice, setPractice] = useState<{ color: string; key: string; test: UnlockTest } | null>(null);
   const unlockDone = useRef(false);
   const afterUnlock = useRef<(() => void) | null>(null);
+  // Maîtrise d'un chapitre terminé : préparation des questions (serveur), puis le test
+  const [masteryLoading, setMasteryLoading] = useState<string | null>(null);
+  const [masteryRun, setMasteryRun] = useState<{ card: SubjectCardModel; volet: StemSubCategory; test: UnlockTest } | null>(null);
+  const masteryToken = useRef(0);
+  const masterySaved = useRef(false);
   const upcoming = useUpcomingHomework(userId);
 
   const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode, onPassed?: () => void) => {
@@ -89,6 +100,26 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
     unlockDone.current = false;
     afterUnlock.current = onPassed || null;
     setUnlock({ card, volet, test });
+  };
+
+  const startMastery = async (card: SubjectCardModel, volet: StemSubCategory, node: ChapterNode) => {
+    if (!grade || masteryLoading) return;
+    const chapter = getVoletChapters(card.subjectId, grade, volet).find((c) => c.id === node.id);
+    if (!chapter) return;
+    const token = ++masteryToken.current;
+    setMasteryLoading(chapter.title);
+    try {
+      const generated = await fetchMasteryQuestions(masteryRequestBody(chapter, grade, classLabel, card.title));
+      if (token !== masteryToken.current) return; // annulé
+      const test = buildMasteryTest(userId, card.subjectId, chapter, node.number, generated);
+      if (test.questions.length < 10) throw Object.assign(new Error('AI_UNAVAILABLE'), { code: 'AI_UNAVAILABLE' });
+      masterySaved.current = false;
+      setMasteryRun({ card, volet, test });
+    } catch (e: any) {
+      if (token === masteryToken.current) onToast?.(masteryErrorMessage(e?.code));
+    } finally {
+      if (token === masteryToken.current) setMasteryLoading(null);
+    }
   };
 
   useEffect(() => {
@@ -155,6 +186,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           }}
           onToast={onToast}
           onUnlockTest={(volet, chapter) => startUnlock(selected, volet, chapter)}
+          onMastery={(volet, chapter) => { void startMastery(selected, volet, chapter); }}
         />
       ) : (
         <>
@@ -242,6 +274,25 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         />
       )}
 
+      {masteryRun && grade && (
+        <UnlockTestView
+          variant="mastery"
+          test={masteryRun.test}
+          color={masteryRun.card.color}
+          subjectKey={masteryRun.card.key}
+          onFinished={({ correct, total }) => {
+            if (masterySaved.current || !total) return;
+            masterySaved.current = true;
+            recordChapterMasteryScore(userId, masteryRun.card.subjectId, grade, masteryRun.volet, masteryRun.test.targetChapterId, (100 * correct) / total);
+          }}
+          onClose={() => { setMasteryRun(null); refresh(); }}
+        />
+      )}
+
+      {masteryLoading && (
+        <MasteryLoading title={masteryLoading} onCancel={() => { masteryToken.current++; setMasteryLoading(null); }} />
+      )}
+
       {practice && (
         <UnlockTestView
           variant="practice"
@@ -310,7 +361,8 @@ const SubjectMap: React.FC<{
   onLaunch: (volet: StemSubCategory, point: PointNode) => void;
   onToast?: (message: string) => void;
   onUnlockTest: (volet: StemSubCategory, chapter: ChapterNode) => void;
-}> = ({ card, onBack, onAskProf, onLaunch, onToast, onUnlockTest }) => {
+  onMastery: (volet: StemSubCategory, chapter: ChapterNode) => void;
+}> = ({ card, onBack, onAskProf, onLaunch, onToast, onUnlockTest, onMastery }) => {
   const [trackIdx, setTrackIdx] = useState(() => Math.max(0, card.tracks.findIndex((t) => t.volet === card.next?.volet)));
   const track = card.tracks[Math.min(trackIdx, card.tracks.length - 1)];
   const defaultOpen = useMemo(() => track.chapters.find((c) => c.status === 'current')?.id || null, [track]);
@@ -342,6 +394,9 @@ const SubjectMap: React.FC<{
             <h1 className="truncate text-[19px] font-extrabold text-slate-900 dark:text-white">{card.title}</h1>
             <p className="text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
               {card.chaptersDone} / {card.chaptersTotal} chapitres terminés
+              {card.chaptersMastered > 0 && (
+                <span className="text-yellow-700 dark:text-yellow-300"> · {card.chaptersMastered} en or</span>
+              )}
             </p>
           </div>
           <div className="text-right">
@@ -387,21 +442,33 @@ const SubjectMap: React.FC<{
         <ol className="mt-3 space-y-2">
           {track.chapters.map((c) => {
             const isOpen = openChapter === c.id;
+            // Chapitre maîtrisé : en or, sans animation
+            const gold = c.mastered;
             return (
-              <li key={c.id} className={`rounded-2xl border bg-white dark:bg-slate-900 ${c.status === 'current' ? 'border-slate-300 dark:border-slate-600' : 'border-slate-200 dark:border-slate-800'}`}>
+              <li
+                key={c.id}
+                className={`rounded-2xl border ${
+                  gold
+                    ? 'border-[#E9B949] bg-[#FFF8E1] dark:border-[#B8891A] dark:bg-[#2A2208]'
+                    : `bg-white dark:bg-slate-900 ${c.status === 'current' ? 'border-slate-300 dark:border-slate-600' : 'border-slate-200 dark:border-slate-800'}`
+                }`}
+              >
                 <button
                   type="button"
                   onClick={() => toggleChapter(c)}
                   aria-expanded={c.status !== 'locked' ? isOpen : undefined}
+                  aria-label={gold ? `Chapitre ${c.number} maîtrisé` : undefined}
                   className="flex w-full items-center gap-3 px-3.5 py-3 text-left cursor-pointer"
                 >
                   <span
                     className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12.5px] font-extrabold tabular-nums ${
-                      c.status === 'done' ? 'text-white' : c.status === 'locked' ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                      gold || c.status === 'done' ? 'text-white' : c.status === 'locked' ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
                     }`}
-                    style={c.status === 'done' ? { backgroundColor: card.color } : c.status === 'current' ? { boxShadow: `inset 0 0 0 2px ${card.color}`, color: card.color, background: 'transparent' } : undefined}
+                    style={gold
+                      ? { backgroundColor: MASTERY_GOLD, color: MASTERY_GOLD_INK }
+                      : c.status === 'done' ? { backgroundColor: card.color } : c.status === 'current' ? { boxShadow: `inset 0 0 0 2px ${card.color}`, color: card.color, background: 'transparent' } : undefined}
                   >
-                    {c.status === 'done' ? <Check className="h-4 w-4" strokeWidth={3} /> : c.status === 'locked' ? <Lock className="h-3.5 w-3.5" /> : c.number}
+                    {gold ? <Crown className="h-4 w-4" strokeWidth={2.5} /> : c.status === 'done' ? <Check className="h-4 w-4" strokeWidth={3} /> : c.status === 'locked' ? <Lock className="h-3.5 w-3.5" /> : c.number}
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className={`block text-[14px] font-bold leading-snug ${c.status === 'locked' ? 'text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
@@ -409,8 +476,10 @@ const SubjectMap: React.FC<{
                     </span>
                     {c.status !== 'locked' && (
                       <span className="mt-1.5 flex items-center gap-2">
-                        <MasteryBar percent={c.percent} color={card.color} className="flex-1" />
-                        <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>
+                        <MasteryBar percent={gold ? 100 : c.percent} color={gold ? MASTERY_GOLD : card.color} className="flex-1" />
+                        {gold
+                          ? <span className="shrink-0 text-right text-[12px] font-extrabold text-yellow-800 dark:text-yellow-300">Maîtrisé</span>
+                          : <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>}
                       </span>
                     )}
                   </span>
@@ -441,6 +510,27 @@ const SubjectMap: React.FC<{
                       onOpen={(p) => { click(); onLaunch(track.volet, p); }}
                       onLocked={() => onToast?.('Termine d’abord la mini-leçon précédente.')}
                     />
+                    {/* Maîtrise : seulement quand toutes les mini-leçons du chapitre sont faites */}
+                    {gold ? (
+                      <p className="mb-3 mt-1 flex items-center justify-center gap-1.5 text-[12.5px] font-extrabold text-yellow-800 dark:text-yellow-300">
+                        <Crown className="h-4 w-4" /> Chapitre maîtrisé{c.masteryBest !== null ? ` · ${c.masteryBest} %` : ''}
+                      </p>
+                    ) : c.status === 'done' && (
+                      <div className="mb-3 mt-1">
+                        <button
+                          type="button"
+                          onClick={() => { click(); onMastery(track.volet, c); }}
+                          className="flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-[13.5px] font-extrabold cursor-pointer"
+                          style={{ backgroundColor: MASTERY_GOLD, color: MASTERY_GOLD_INK }}
+                        >
+                          <Crown className="h-4 w-4" /> Maîtriser le chapitre
+                        </button>
+                        <p className="mt-1.5 text-center text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">
+                          {MASTERY_QUESTIONS} questions difficiles · {MASTERY_PASS_PERCENT} % pour le passer en or
+                          {c.masteryBest !== null ? ` · ton meilleur score : ${c.masteryBest} %` : ''}
+                        </p>
+                      </div>
+                    )}
                   </div>
                 )}
               </li>
@@ -480,7 +570,26 @@ function useUpcomingHomework(userId: string): Record<string, string> {
   return value;
 }
 
-const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) => (
+/** Pendant que KONAN prépare les questions de maîtrise (réserve déjà prête : instantané ; sinon 1 à 3 minutes). */
+const MasteryLoading: React.FC<{ title: string; onCancel: () => void }> = ({ title, onCancel }) => (
+  <div className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true" aria-labelledby="mastery-loading">
+    <div className="w-full max-w-sm rounded-3xl border border-slate-200 bg-white p-5 text-center shadow-2xl dark:border-slate-800 dark:bg-slate-900">
+      <div className="flex justify-center"><KonanMascot pose="notes" size={110} /></div>
+      <h2 id="mastery-loading" className="mt-2 text-[17px] font-black text-slate-900 dark:text-white">KONAN prépare ta maîtrise</h2>
+      <p className="mt-1 text-[13px] leading-snug text-slate-600 dark:text-slate-300">
+        {MASTERY_QUESTIONS} questions difficiles sur « <MathRenderer text={title} /> ». La première fois, cela peut prendre jusqu’à 3 minutes : garde l’appli ouverte.
+      </p>
+      <div className="mx-auto mt-4 h-1.5 w-40 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" aria-hidden="true">
+        <div className="h-full w-1/3 animate-pulse rounded-full" style={{ backgroundColor: MASTERY_GOLD }} />
+      </div>
+      <button type="button" onClick={onCancel} className="mt-4 rounded-xl px-4 py-2 text-[13px] font-bold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">
+        Annuler
+      </button>
+    </div>
+  </div>
+);
+
+const EmptyState: React.FC<{ title: string; text: string }> =({ title, text }) => (
   <div className="mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
     <h2 className="text-[17px] font-extrabold text-slate-900 dark:text-white">{title}</h2>
     <p className="mt-1.5 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">{text}</p>
