@@ -1,6 +1,7 @@
 import React from 'react';
 import { Check, Lock, Play } from 'lucide-react';
 import type { PointNode } from '../../lib/curriculum/mastery';
+import { MathRenderer } from '../../components/common/MathRenderer';
 
 interface Props {
   points: PointNode[];
@@ -11,7 +12,7 @@ interface Props {
 
 /**
  * Chemin vertical des mini-leçons d'un chapitre : 1 → 2 → 3…
- * Faite = pastille pleine avec son meilleur score · Prochaine = anneau + « Commencer » ·
+ * Faite = pastille pleine avec son score réel · Prochaine = anneau + « Commencer » ·
  * Ouverte = à faire quand tu veux · Verrouillée = cadenas.
  */
 export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked }) => (
@@ -66,10 +67,12 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
               <span className={`block text-[14px] leading-snug ${
                 p.status === 'locked' ? 'font-semibold text-slate-400 dark:text-slate-500' : p.status === 'next' ? 'font-extrabold text-slate-900 dark:text-white' : 'font-semibold text-slate-800 dark:text-slate-200'
               }`}>
-                {p.title}
+                <MathRenderer text={p.title} />
               </span>
               <span className="mt-0.5 block text-[12px] font-semibold text-slate-500 dark:text-slate-400">
-                {p.status === 'done' && p.score !== null && <>Meilleur score : <span className="tabular-nums">{p.score} %</span> · refaire</>}
+                {p.status === 'done' && (p.score !== null
+                  ? <>Score : <span className="tabular-nums">{p.score} %</span> · refaire</>
+                  : 'Faite · refais-la pour mesurer ton score')}
                 {p.status === 'next' && 'Prochaine mini-leçon'}
                 {p.status === 'open' && 'Ouverte · à faire quand tu veux'}
                 {p.status === 'locked' && 'Verrouillée'}

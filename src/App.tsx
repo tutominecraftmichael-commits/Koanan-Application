@@ -1840,7 +1840,9 @@ export function App() {
           setIsSubscriptionOpen(true);
           return;
         }
-        setActiveView('pro-wizard');
+        // KONAN V2 : plus de guide « EDT Pro », retour à l'accueil
+        showToast(planId === 'plus' ? 'Tu es déjà sur KONAN Plus.' : 'Tu es déjà sur KONAN Pro.');
+        setActiveView('dashboard');
         return;
       }
       // Paiement ouvert dans l'appli mais réponse du serveur pas encore là (ou KONAN_PAYMENTS pas encore
@@ -1859,7 +1861,7 @@ export function App() {
           planTier: planId,
         } : undefined,
       }));
-      setActiveView('pro-wizard');
+      setActiveView('dashboard');
       return;
     }
 
@@ -3905,7 +3907,7 @@ export function App() {
                 });
                 setIsSubscriptionOpen(false);
                 showToast(info.status.provisional ? 'Bienvenue dans KONAN Pro ! Ton paiement sera vérifié.' : 'Paiement confirmé : bienvenue dans KONAN Pro !');
-                setActiveView('pro-wizard');
+                setActiveView('dashboard');
               }
             }}
           />

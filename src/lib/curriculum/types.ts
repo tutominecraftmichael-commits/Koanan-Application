@@ -1239,8 +1239,8 @@ export interface SubCategoryStudentProgress {
   correctExercisesCount: number;
   lastSessionAt?: string;
   /**
-   * KONAN V2 : meilleur score (0-100, étapes réussies du premier coup) de chaque mini-leçon faite.
-   * Une mini-leçon maîtrisée avant cette mesure compte pour 100.
+   * KONAN V2 : score réel (0-100, étapes réussies du premier coup) de la dernière fois où l'élève
+   * a fini chaque mini-leçon.
    */
   pointScores?: Record<string, number>;
   /**

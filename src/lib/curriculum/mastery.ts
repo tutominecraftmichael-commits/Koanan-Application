@@ -1,9 +1,10 @@
 /**
  * KONAN V2 — Maîtrise par matière, chapitre et mini-leçon.
  *
- * Règles (validées par le fondateur le 2026-12-05) :
- *  - % d'une mini-leçon = son meilleur score (étapes réussies du premier coup) ; une mini-leçon
- *    maîtrisée avant cette mesure compte 100 ; jamais faite = 0.
+ * Règles (validées par le fondateur le 2026-12-05, score réel exigé le 2026-12-06) :
+ *  - % d'une mini-leçon = son score RÉEL de la dernière fois (étapes réussies du premier coup) ;
+ *    faite avant cette mesure = score retrouvé dans la mémoire des réponses, sinon sans score (compte 0) ;
+ *    jamais faite = 0.
  *  - % d'un chapitre = moyenne de ses mini-leçons ; % d'une matière = moyenne de ses chapitres.
  *  - Accès : avant de commencer, l'élève dit où en est son prof (« Ton prof en est à quel chapitre ? »).
  *    Les chapitres d'avant sont ouverts (révision libre), le chapitre du prof s'ouvre jusqu'à la
@@ -15,6 +16,7 @@ import type { CurriculumChapter, CurriculumGradeLevel, StemSubCategory, StemSubj
 import { STEM_SUBJECTS } from './types';
 import { getCurriculumChapters } from './curriculumRegistry';
 import { getLmdAllowedSubjects, isLmdTrackGrade } from './lmdTracks';
+import { getReviewMap } from './reviewMemory';
 import {
   defaultSubCategoryFor,
   getSubCategoryName,
@@ -31,7 +33,7 @@ export interface PointNode {
   id: string;
   title: string;
   index: number;
-  /** Meilleur score 0-100 ; null = jamais faite. */
+  /** Score réel 0-100 de la dernière fois ; null = jamais faite, ou faite sans score mesuré. */
   score: number | null;
   status: PointStatus;
 }
@@ -153,16 +155,36 @@ function buildTrack(userId: string, subjectId: StemSubjectId, grade: CurriculumG
   const positioned = Boolean(prog?.positioningCompleted && chapters.some((c) => c.id === prog.currentChapterId));
   const mastered = new Set(prog?.masteredPointIds || []);
   const scores = prog?.pointScores || {};
+  // Mini-leçons faites avant la mesure du score : score réel retrouvé dans la mémoire des réponses
+  // (bonnes réponses / questions de la leçon). Sans trace, la leçon est « faite » mais sans score.
+  const answers = new Map<string, { ok: number; n: number }>();
+  try {
+    for (const e of Object.values(getReviewMap(userId))) {
+      if (e.subject !== subjectId) continue;
+      const a = answers.get(e.pointId) || { ok: 0, n: 0 };
+      a.n += 1;
+      if (e.lastResult === 'ok') a.ok += 1;
+      answers.set(e.pointId, a);
+    }
+  } catch {
+    // mémoire illisible : pas de score retrouvé
+  }
+  const legacyScore = (pointId: string): number | null => {
+    const a = answers.get(pointId);
+    return a && a.n > 0 ? Math.round((100 * a.ok) / a.n) : null;
+  };
   const frontier = positioned ? getVoletFrontier(chapters, prog) : null;
   const frontierIdx = frontier ? chapters.indexOf(frontier.chapter) : positioned ? chapters.length : -1;
 
   const nodes: ChapterNode[] = chapters.map((chapter, ci) => {
     const points: PointNode[] = chapter.points.map((p, pi) => {
-      const score = typeof scores[p.id] === 'number' ? scores[p.id] : mastered.has(p.id) ? 100 : null;
+      const measured = typeof scores[p.id] === 'number';
+      const done = measured || mastered.has(p.id);
+      const score = measured ? scores[p.id] : done ? legacyScore(p.id) : null;
       let status: PointStatus;
       if (!positioned) status = 'locked';
       else if (frontier && ci === frontierIdx && pi === frontier.index) status = 'next';
-      else if (score !== null) status = 'done';
+      else if (done) status = 'done';
       else if (ci < frontierIdx || (ci === frontierIdx && frontier && pi < frontier.index)) status = 'open';
       else status = 'locked';
       return { id: p.id, title: p.title, index: pi, score, status };
@@ -171,7 +193,7 @@ function buildTrack(userId: string, subjectId: StemSubjectId, grade: CurriculumG
     let status: ChapterStatus;
     if (!positioned || (ci > frontierIdx && points.every((p) => p.status === 'locked'))) status = 'locked';
     else if (ci === frontierIdx) status = 'current';
-    else if (points.length > 0 && points.every((p) => p.score !== null)) status = 'done';
+    else if (points.length > 0 && points.every((p) => p.status === 'done')) status = 'done';
     else status = 'open';
     return { id: chapter.id, title: chapter.title, number: ci + 1, volet, percent, status, points };
   });

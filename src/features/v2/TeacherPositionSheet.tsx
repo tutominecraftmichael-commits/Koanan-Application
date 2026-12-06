@@ -5,6 +5,7 @@ import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { getVoletChapters, getVoletProgress, initializeSubCategoryPosition } from '../../lib/curriculum/studentProgressService';
 import { soundFX } from '../../lib/audioEffects';
+import { MathRenderer } from '../../components/common/MathRenderer';
 
 interface Props {
   userId: string;
@@ -92,7 +93,7 @@ export const TeacherPositionSheet: React.FC<Props> = ({ userId, grade, card, onC
                         }`}>
                           {selected ? <Check className="w-4 h-4" strokeWidth={3} /> : i + 1}
                         </span>
-                        <span className="min-w-0 flex-1 text-[13.5px] font-semibold leading-snug">{c.title}</span>
+                        <span className="min-w-0 flex-1 text-[13.5px] font-semibold leading-snug"><MathRenderer text={c.title} /></span>
                       </button>
                     </li>
                   );

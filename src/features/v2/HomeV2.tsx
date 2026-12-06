@@ -5,6 +5,7 @@ import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { soundFX } from '../../lib/audioEffects';
 import { KonanCube } from '../../components/common/KonanCube';
+import { MathRenderer } from '../../components/common/MathRenderer';
 import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
 import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
@@ -118,7 +119,7 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
             {card.title}{card.tracks.length > 1 && track.positioned ? ` · ${track.name}` : ''}
           </span>
           <span className="mt-0.5 block truncate text-[16px] font-extrabold text-slate-900 dark:text-white">
-            {chapter && track.positioned ? `Chapitre ${chapter.number} · ${chapter.title}` : 'Pas encore commencé'}
+            {chapter && track.positioned ? <>Chapitre {chapter.number} · <MathRenderer text={chapter.title} /></> : 'Pas encore commencé'}
           </span>
           {chapter && track.positioned && (
             <span className="mt-2 flex items-center gap-2">
@@ -157,7 +158,7 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
       <div className="mt-4 flex items-end gap-2.5">
         <div className="shrink-0 pb-0.5"><KonanCube size={40} showStars={false} glow={false} /></div>
         <p className="relative flex-1 rounded-2xl rounded-bl-md border border-slate-200 bg-white px-3.5 py-2.5 text-[13.5px] font-semibold leading-snug text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200">
-          {mascotLine(card, candle)}
+          <MathRenderer text={mascotLine(card, candle)} />
         </p>
       </div>
 

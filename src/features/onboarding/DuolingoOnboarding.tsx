@@ -1082,7 +1082,8 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
     }
     onComplete({
       ...payload,
-      launchProWizard: planId === 'pro',
+      // KONAN V2 : plus de guide « EDT Pro » (l'emploi du temps est facultatif, onglet EDT)
+      launchProWizard: false,
       openSubscription: wantsPaidPro,
     });
   };

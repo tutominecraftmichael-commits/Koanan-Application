@@ -24,7 +24,8 @@ import {
   Mic,
   HelpCircle,
   Gamepad2,
-  Volume2
+  Volume2,
+  X
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
 import type {
@@ -496,6 +497,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [kickSeconds, setKickSeconds] = useState<number>(0);
   const [showKickPrompt, setShowKickPrompt] = useState<boolean>(false);
   const kickDoneRef = useRef<boolean>(false);
+  // Croix « quitter » : KONAN triste demande confirmation avant d'abandonner la mini-leçon
+  const [showQuitConfirm, setShowQuitConfirm] = useState<boolean>(false);
 
   /**
    * Prépare la révision du jour : les questions dues dans ce volet (3 pour 25 min, 4 pour 45 min, 5 au-delà),
@@ -1261,6 +1264,47 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     </div>
   ) : null;
 
+  /** Croix en haut à gauche : quitter la mini-leçon (avec confirmation). */
+  const quitButton = (
+    <button
+      type="button"
+      onClick={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(true); }}
+      aria-label="Quitter la mini-leçon"
+      className="shrink-0 -ml-1 p-1.5 rounded-xl text-slate-500 hover:text-slate-800 hover:bg-slate-100 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800 cursor-pointer"
+    >
+      <X className="w-6 h-6" strokeWidth={2.6} />
+    </button>
+  );
+
+  /** « Tu veux vraiment abandonner ? » : KONAN triste, ABANDONNER en rouge. La place dans la leçon est gardée. */
+  const quitConfirm = showQuitConfirm ? (
+    <div className="fixed inset-0 z-[60] flex items-end sm:items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true" aria-labelledby="quit-title">
+      <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 text-center space-y-4 shadow-2xl animate-in slide-in-from-bottom-6 duration-300">
+        <div className="flex justify-center"><KonanMascot pose="sad" size={120} /></div>
+        <div className="space-y-1">
+          <h3 id="quit-title" className="text-lg font-black text-slate-900 dark:text-white">Tu veux vraiment abandonner ?</h3>
+          <p className="text-sm text-slate-600 dark:text-slate-300">Tu es en plein dans ta mini-leçon. Si tu pars, tu reprendras à cette question la prochaine fois.</p>
+        </div>
+        <div className="grid gap-2">
+          <button
+            type="button"
+            onClick={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(false); }}
+            className="w-full py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#1E40AF] active:translate-y-1 cursor-pointer"
+          >
+            Continuer la leçon
+          </button>
+          <button
+            type="button"
+            onClick={() => { setShowQuitConfirm(false); onExit(); }}
+            className="w-full py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#991B1B] active:translate-y-1 cursor-pointer"
+          >
+            Abandonner
+          </button>
+        </div>
+      </div>
+    </div>
+  ) : null;
+
   /** Règle des 2 minutes : « Tu t'es lancé ! Tu continues ? » */
   const kickPrompt = showKickPrompt ? (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true">
@@ -1680,7 +1724,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   }`}
                 >
                   <span className="text-xs sm:text-sm font-bold break-words min-w-0">
-                    {ch.title.startsWith('Leçon') ? ch.title : `Ch. ${ch.order} — ${ch.title}`}
+                    <MathRenderer text={ch.title.startsWith('Leçon') ? ch.title : `Ch. ${ch.order} — ${ch.title}`} />
                   </span>
                   <span className="text-[11px] font-mono text-slate-400 shrink-0 font-semibold">{ch.officialVolumeHours || 10}h</span>
                 </button>
@@ -1961,6 +2005,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
     return (
       <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-6 text-center animate-in zoom-in-95 duration-300">
+        {quitConfirm}
+        <div className="flex justify-start -mt-2 -mb-4">{quitButton}</div>
         {/* Top bar avec alternance */}
         <div className="flex flex-col items-center gap-2 pb-3 border-b border-slate-200/80 dark:border-slate-800">
           <div className="flex items-center gap-2">
@@ -2115,8 +2161,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
         {kickPrompt}
         {pomodoroBreakOverlay}
+        {quitConfirm}
         <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100 dark:border-slate-800/60">
           <div className="flex items-center gap-2 min-w-0">
+            {quitButton}
             <span
               className="w-2.5 h-2.5 rounded-full shrink-0"
               style={{ backgroundColor: subjectMeta.color }}
@@ -2151,9 +2199,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
       {kickPrompt}
       {pomodoroBreakOverlay}
+      {quitConfirm}
       {/* 1. BARRE DE PROGRESSION STYLE DUOLINGO (TOP) : toute la largeur, bien visible sur téléphone */}
       <div className="space-y-2 w-full pb-1">
         <div className="flex items-center gap-2.5 w-full">
+          {quitButton}
           {/* Barre de progression continue Style Duolingo (dynamique selon le combo) */}
           <div className="flex-1 min-w-0 h-4 sm:h-5 bg-slate-200 dark:bg-slate-900 rounded-full overflow-hidden border border-slate-300 dark:border-slate-800/80 p-0.5 shadow-inner">
             <div

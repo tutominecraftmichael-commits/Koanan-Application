@@ -873,7 +873,7 @@ export function recordCompletedTutorSession(
   completedItems: TutorPointSessionItem[],
   totalExercisesAnswered: number,
   correctExercisesCount: number,
-  /** Score de la mini-leçon (0-100, réussies du premier coup) : on garde le meilleur. */
+  /** Score de la mini-leçon (0-100, réussies du premier coup) : on garde celui de la dernière fois. */
   scorePercent?: number
 ): void {
   if (completedItems.length === 0) return;
@@ -949,8 +949,9 @@ export function recordCompletedTutorSession(
   const pointScores = { ...(currentSubProg.pointScores || {}) };
   if (typeof scorePercent === 'number' && Number.isFinite(scorePercent)) {
     const score = Math.max(0, Math.min(100, Math.round(scorePercent)));
+    // Score RÉEL de la dernière fois où l'élève a fini la mini-leçon (pas le meilleur)
     for (const item of completedItems) {
-      pointScores[item.point.id] = Math.max(pointScores[item.point.id] ?? 0, score);
+      pointScores[item.point.id] = score;
     }
   }
 

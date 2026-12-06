@@ -3,6 +3,7 @@ import { ArrowLeft, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock,
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
+import { MathRenderer } from '../../components/common/MathRenderer';
 import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
 import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
@@ -96,7 +97,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                       </span>
                       <span className="mt-0.5 block truncate text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
                         {card.next
-                          ? `Chapitre ${card.next.chapterNumber} · ${card.next.chapterTitle}`
+                          ? <>Chapitre {card.next.chapterNumber} · <MathRenderer text={card.next.chapterTitle} /></>
                           : card.started
                             ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
                             : 'Où en est ton prof ? Réponds pour commencer'}
@@ -280,7 +281,7 @@ const SubjectMap: React.FC<{
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className={`block text-[14px] font-bold leading-snug ${c.status === 'locked' ? 'text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
-                      {c.title}
+                      <MathRenderer text={c.title} />
                     </span>
                     {c.status !== 'locked' && (
                       <span className="mt-1.5 flex items-center gap-2">

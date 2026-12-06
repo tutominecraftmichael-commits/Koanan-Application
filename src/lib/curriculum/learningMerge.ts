@@ -11,12 +11,6 @@ const time = (iso?: string) => {
   return Number.isFinite(t) ? t : 0;
 };
 
-function maxScores(a?: Record<string, number>, b?: Record<string, number>): Record<string, number> {
-  const out: Record<string, number> = { ...(a || {}) };
-  for (const [id, v] of Object.entries(b || {})) out[id] = Math.max(out[id] ?? 0, v);
-  return out;
-}
-
 function mergeSubject(a: SubjectStudentProgress, b: SubjectStudentProgress): SubjectStudentProgress {
   const newer = time(b.lastSessionAt) > time(a.lastSessionAt) ? b : a;
   const subCategories: NonNullable<SubjectStudentProgress['subCategories']> = {};
@@ -31,8 +25,10 @@ function mergeSubject(a: SubjectStudentProgress, b: SubjectStudentProgress): Sub
       // Les notions maîtrisées s'additionnent, d'où qu'elles viennent
       masteredPointIds: Array.from(new Set([...(sa.masteredPointIds || []), ...(sb.masteredPointIds || [])])),
       completedChapterIds: Array.from(new Set([...(sa.completedChapterIds || []), ...(sb.completedChapterIds || [])])),
-      // Meilleur score de chaque mini-leçon : on garde le plus haut des deux téléphones
-      ...(sa.pointScores || sb.pointScores ? { pointScores: maxScores(sa.pointScores, sb.pointScores) } : {}),
+      // Score de chaque mini-leçon : celui du téléphone le plus récent l'emporte
+      ...(sa.pointScores || sb.pointScores
+        ? { pointScores: { ...((winner === sa ? sb : sa).pointScores || {}), ...(winner.pointScores || {}) } }
+        : {}),
     };
   }
   return {
