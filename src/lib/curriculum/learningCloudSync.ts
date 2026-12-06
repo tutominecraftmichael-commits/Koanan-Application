@@ -9,6 +9,7 @@ import { getStudentProgressMap, saveStudentProgressMap } from './studentProgress
 import { getReviewMap, replaceReviewMap } from './reviewMemory';
 import { mergeProgressMaps, mergeReviewMaps } from './learningMerge';
 import { setLearningChangeListener } from './learningEvents';
+import { getHomeworkMap, mergeHomeworkMaps, replaceHomeworkMap } from '../homework';
 
 const PUSH_DELAY_MS = 4000;
 let pushTimer: ReturnType<typeof setTimeout> | null = null;
@@ -40,6 +41,7 @@ async function pushNow(userId: string): Promise<void> {
     action: 'put',
     progress: JSON.stringify(getStudentProgressMap(userId)),
     reviews: JSON.stringify(getReviewMap(userId)),
+    homework: JSON.stringify(getHomeworkMap(userId)),
   });
 }
 
@@ -101,10 +103,15 @@ export async function pullLearning(userId: string, timeoutMs = 3500): Promise<bo
     const localReviews = getReviewMap(userId);
     const mergedProgress = mergeProgressMaps(localProgress, remoteProgress);
     const mergedReviews = mergeReviewMaps(localReviews, remoteReviews);
+    // KONAN V2 : « Mes devoirs » voyage avec la progression
+    const remoteHomework = remote.homework ? JSON.parse(remote.homework) : {};
+    const mergedHomework = mergeHomeworkMaps(getHomeworkMap(userId), remoteHomework);
     saveStudentProgressMap(userId, mergedProgress, { silent: true });
     replaceReviewMap(userId, mergedReviews);
+    replaceHomeworkMap(userId, mergedHomework);
     // Si ce téléphone avait du nouveau, le compte reçoit la version fusionnée
-    if (JSON.stringify(mergedProgress) !== JSON.stringify(remoteProgress) || JSON.stringify(mergedReviews) !== JSON.stringify(remoteReviews)) {
+    if (JSON.stringify(mergedProgress) !== JSON.stringify(remoteProgress) || JSON.stringify(mergedReviews) !== JSON.stringify(remoteReviews)
+      || JSON.stringify(mergedHomework) !== JSON.stringify(remoteHomework)) {
       schedulePush(userId);
     }
     return true;

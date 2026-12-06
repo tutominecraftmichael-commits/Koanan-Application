@@ -9,6 +9,8 @@ import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { UnlockTestView } from './UnlockTestView';
+import { HomeworkView } from './HomeworkView';
+import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
@@ -35,21 +37,44 @@ interface Props {
   onOpenKeyConsumed?: () => void;
   onLaunchLesson: (args: LaunchLessonArgs) => void;
   onUnlockPassed?: (args: UnlockPassedArgs) => void;
+  /** KONAN Plus : corriger la copie d'un devoir en photo. */
+  onHomeworkPhoto?: () => void;
   onToast?: (message: string) => void;
 }
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
 
+/** Mini-leçon lancée depuis le plan d'un devoir : on revient sur ce devoir après. */
+const RETURN_HW_KEY = 'konan_v2_return_homework';
+function readReturnHomework(cardKey: string): string | null {
+  try {
+    const raw = sessionStorage.getItem(RETURN_HW_KEY);
+    sessionStorage.removeItem(RETURN_HW_KEY);
+    const [key, id] = (raw || '').split('|');
+    return key === cardKey && id ? id : null;
+  } catch {
+    return null;
+  }
+}
+
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onToast }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onToast }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
-  const [selectedKey, setSelectedKey] = useState<string | null>(openKey || null);
+  // Retour d'une mini-leçon lancée depuis « Mes devoirs » : on rouvre ce devoir, sinon la carte de la matière
+  const [homework, setHomework] = useState<{ key: string; id: string | null } | null>(() => {
+    const id = openKey ? readReturnHomework(openKey) : null;
+    return openKey && id ? { key: openKey, id } : null;
+  });
+  const [selectedKey, setSelectedKey] = useState<string | null>(homework ? null : openKey || null);
   const [menuKey, setMenuKey] = useState<string | null>(null);
   const [profSheetKey, setProfSheetKey] = useState<string | null>(null);
   const [unlock, setUnlock] = useState<{ card: SubjectCardModel; volet: StemSubCategory; test: UnlockTest } | null>(null);
+  const [practice, setPractice] = useState<{ color: string; test: UnlockTest } | null>(null);
   const unlockDone = useRef(false);
+  const afterUnlock = useRef<(() => void) | null>(null);
+  const upcoming = useUpcomingHomework(userId);
 
-  const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode) => {
+  const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode, onPassed?: () => void) => {
     if (!grade) return;
     const test = buildUnlockTest(userId, card.subjectId, grade, volet, chapter.id);
     if (!test) {
@@ -57,18 +82,21 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
       return;
     }
     unlockDone.current = false;
+    afterUnlock.current = onPassed || null;
     setUnlock({ card, volet, test });
   };
 
   useEffect(() => {
     if (openKey) {
-      setSelectedKey(openKey);
+      if (!homework || homework.key !== openKey) setSelectedKey(openKey);
       onOpenKeyConsumed?.();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [openKey, onOpenKeyConsumed]);
 
   const selected = cards?.find((c) => c.key === selectedKey) || null;
   const profCard = cards?.find((c) => c.key === profSheetKey) || null;
+  const homeworkCard = homework ? cards?.find((c) => c.key === homework.key) || null : null;
 
   if (!grade) {
     return (
@@ -88,7 +116,25 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
 
   return (
     <div className="mx-auto w-full max-w-xl">
-      {selected ? (
+      {homeworkCard ? (
+        <HomeworkView
+          key={homeworkCard.key}
+          userId={userId}
+          grade={grade}
+          card={homeworkCard}
+          initialId={homework?.id}
+          onBack={() => setHomework(null)}
+          onLaunch={(volet, pointId, homeworkId) => {
+            try { sessionStorage.setItem(RETURN_HW_KEY, `${homeworkCard.key}|${homeworkId}`); } catch { /* sans effet */ }
+            rememberLastSubject(homeworkCard.key);
+            onLaunchLesson({ card: homeworkCard, volet, pointId });
+          }}
+          onUnlock={(volet, chapter, onPassed) => startUnlock(homeworkCard, volet, chapter, onPassed)}
+          onPractice={(test) => setPractice({ color: homeworkCard.color, test })}
+          onPhoto={onHomeworkPhoto}
+          onToast={onToast}
+        />
+      ) : selected ? (
         <SubjectMap
           card={selected}
           onBack={() => { click(); setSelectedKey(null); }}
@@ -129,6 +175,11 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                             : 'Où en est ton prof ? Réponds pour commencer'}
                       </span>
                       <MasteryBar percent={card.percent} color={card.color} className="mt-2" />
+                      {upcoming[card.key] && (
+                        <span className="mt-2 inline-flex items-center gap-1 rounded-md bg-orange-50 px-1.5 py-0.5 text-[11px] font-extrabold text-orange-700 dark:bg-orange-500/15 dark:text-orange-300">
+                          <ClipboardList className="h-3 w-3" /> {upcoming[card.key]}
+                        </span>
+                      )}
                     </span>
                   </button>
                   <div className="flex items-center pr-1">
@@ -147,7 +198,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                 {menuKey === card.key && (
                   <CardMenu
                     onClose={() => setMenuKey(null)}
-                    onHomework={() => { setMenuKey(null); onToast?.(`Mes devoirs de ${card.title} : bientôt disponible.`); }}
+                    onHomework={() => { setMenuKey(null); setHomework({ key: card.key, id: null }); }}
                     onProf={() => { setMenuKey(null); setProfSheetKey(card.key); }}
                     onChapters={() => { setMenuKey(null); setSelectedKey(card.key); }}
                   />
@@ -167,8 +218,19 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             unlockDone.current = true;
             applyUnlock(userId, unlock.card.subjectId, grade, unlock.volet, unlock.test.targetChapterId);
             onUnlockPassed?.({ subjectKey: unlock.card.key, chapterId: unlock.test.targetChapterId, total, correct, seconds });
+            afterUnlock.current?.();
+            afterUnlock.current = null;
           }}
           onClose={() => { setUnlock(null); refresh(); }}
+        />
+      )}
+
+      {practice && (
+        <UnlockTestView
+          variant="practice"
+          test={practice.test}
+          color={practice.color}
+          onClose={() => setPractice(null)}
         />
       )}
 
@@ -204,8 +266,7 @@ const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: 
     <div ref={ref} role="menu" className="absolute right-2 top-[calc(100%-6px)] z-30 w-60 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900">
       <button type="button" role="menuitem" onClick={onHomework} className={item}>
         <ClipboardList className="h-4 w-4 text-slate-500" />
-        <span className="flex-1">Mes devoirs</span>
-        <span className="rounded-md bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:bg-slate-800 dark:text-slate-400">Bientôt</span>
+        Mes devoirs
       </button>
       <button type="button" role="menuitem" onClick={onProf} className={item}>
         <MapPin className="h-4 w-4 text-slate-500" />
@@ -374,6 +435,28 @@ const SubjectMap: React.FC<{
     </div>
   );
 };
+
+/** Prochain devoir de chaque matière dans les 7 jours (« Devoir demain »), pour la liste des matières. */
+function useUpcomingHomework(userId: string): Record<string, string> {
+  const compute = () => {
+    const out: Record<string, string> = {};
+    for (const h of listHomework(userId)) {
+      const n = daysUntil(h.date);
+      if (n < 0 || n > 7 || out[h.subjectKey]) continue;
+      out[h.subjectKey] = `${HOMEWORK_KIND_LABEL[h.kind]} ${whenLabel(h.date).toLowerCase()}`;
+    }
+    return out;
+  };
+  const [value, setValue] = useState<Record<string, string>>(compute);
+  useEffect(() => {
+    const update = () => setValue(compute());
+    update();
+    window.addEventListener(HOMEWORK_EVENT, update);
+    return () => window.removeEventListener(HOMEWORK_EVENT, update);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId]);
+  return value;
+}
 
 const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) => (
   <div className="mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">

@@ -102,6 +102,16 @@ export function getCandleSnapshot(uid: string): CandleSnapshot {
 
 /** Mini-leçon déjà faite aujourd'hui ? (refaite le même jour : bougie seulement, pas d'XP) */
 const POINTS_KEY = (uid: string) => `konan_v2_points_today_${uid}`;
+
+/** Mini-leçons validées aujourd'hui (plan de révision d'un devoir : objectif du jour). */
+export function pointsDoneToday(uid: string): string[] {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(POINTS_KEY(uid)) || 'null');
+    return parsed && parsed.day === localYmd() && Array.isArray(parsed.ids) ? parsed.ids : [];
+  } catch {
+    return [];
+  }
+}
 export function markPointDoneToday(uid: string, pointId: string): boolean {
   const today = localYmd();
   let data: { day: string; ids: string[] } = { day: today, ids: [] };

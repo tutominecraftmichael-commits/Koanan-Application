@@ -41,8 +41,33 @@ function shuffle<T>(list: T[]): T[] {
   return a;
 }
 
+/**
+ * Tirage équilibré : une question par mini-leçon, tour après tour, jusqu'à `count` ;
+ * ordre et options mélangés.
+ */
+export function pickBalancedQuestions(piles: InteractiveExercise[][], count = UNLOCK_QUESTIONS): InteractiveExercise[] {
+  const order = shuffle(piles.map((p) => shuffle(p)));
+  const picked: InteractiveExercise[] = [];
+  const seen = new Set<string>();
+  for (let round = 0; picked.length < count; round++) {
+    let added = false;
+    for (const pile of order) {
+      if (picked.length >= count) break;
+      const q = pile[round];
+      if (!q) continue;
+      added = true;
+      const key = q.prompt.trim();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      picked.push(q);
+    }
+    if (!added) break;
+  }
+  return shuffle(picked).map(shuffleExerciseOptions);
+}
+
 /** Questions d'une mini-leçon (étapes puis exercices), sans doublon d'énoncé. */
-function pointQuestions(chapter: CurriculumChapter, pointIdx: number): InteractiveExercise[] {
+export function pointQuestions(chapter: CurriculumChapter, pointIdx: number): InteractiveExercise[] {
   const p = chapter.points[pointIdx];
   const raw = [...(p.structuredSteps || []).map((s) => s.exercise), ...(p.exercises || [])];
   const seen = new Set<string>();
@@ -78,23 +103,12 @@ export function buildUnlockTest(
   for (let ci = fromIdx; ci < targetIdx; ci++) {
     const ch = chapters[ci];
     for (let pi = ci === fromIdx ? frontier.index : 0; pi < ch.points.length; pi++) {
-      const qs = shuffle(pointQuestions(ch, pi));
+      const qs = pointQuestions(ch, pi);
       if (qs.length) piles.push(qs);
     }
   }
-  // Tirage équilibré : une question par mini-leçon, tour après tour
-  const order = shuffle(piles);
-  const picked: InteractiveExercise[] = [];
-  for (let round = 0; picked.length < UNLOCK_QUESTIONS; round++) {
-    let added = false;
-    for (const pile of order) {
-      if (picked.length >= UNLOCK_QUESTIONS) break;
-      if (pile[round]) { picked.push(pile[round]); added = true; }
-    }
-    if (!added) break;
-  }
-  if (picked.length < UNLOCK_MIN_QUESTIONS) return null;
-  const questions = shuffle(picked).map(shuffleExerciseOptions);
+  const questions = pickBalancedQuestions(piles);
+  if (questions.length < UNLOCK_MIN_QUESTIONS) return null;
   const target = chapters[targetIdx];
   return {
     targetChapterId: target.id,

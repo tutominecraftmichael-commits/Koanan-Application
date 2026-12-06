@@ -3066,6 +3066,7 @@ export function App() {
             onOpenKeyConsumed={() => setMatiereOpenKey(null)}
             onLaunchLesson={handleLaunchMapLesson}
             onUnlockPassed={(info) => updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification)}
+            onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
             onToast={(m) => showToast(m, 4000)}
           />
         )}
