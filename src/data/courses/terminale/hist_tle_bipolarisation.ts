@@ -1822,7 +1822,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q4",
             "type": "mcq",
-            "prompt": "Laquelle de ces affirmations du cours est fausse ?",
+            "prompt": "Laquelle de ces affirmations sur la fin de la guerre froide est fausse ?",
             "options": [
               "« Après l'éclatement de l'URSS le monde devient unipolaire »",
               "« La guerre froide commencée en 1947 prend fin en 1991 »",
@@ -1951,7 +1951,7 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q4",
           "type": "mcq",
-          "prompt": "Laquelle de ces affirmations du cours est fausse ?",
+          "prompt": "Laquelle de ces affirmations sur la fin de la guerre froide est fausse ?",
           "options": [
             "« Après l'éclatement de l'URSS le monde devient unipolaire »",
             "« La guerre froide commencée en 1947 prend fin en 1991 »",

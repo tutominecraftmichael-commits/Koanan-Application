@@ -975,7 +975,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q5",
             "type": "mcq",
-            "prompt": "Selon l'analyse de la leçon, en plus de la commande de l'hypophyse sur les ovaires :",
+            "prompt": "Chez la femme, l'hypothalamus contrôle l'hypophyse, qui commande à son tour les ovaires et l'utérus. Quelle autre relation existe-t-il entre ces organes ?",
             "options": [
               "L'utérus commande l'hypothalamus",
               "Les ovaires contrôlent l'activité de l'hypophyse",
@@ -1096,7 +1096,7 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q5",
           "type": "mcq",
-          "prompt": "Selon l'analyse de la leçon, en plus de la commande de l'hypophyse sur les ovaires :",
+          "prompt": "Chez la femme, l'hypothalamus contrôle l'hypophyse, qui commande à son tour les ovaires et l'utérus. Quelle autre relation existe-t-il entre ces organes ?",
           "options": [
             "L'utérus commande l'hypothalamus",
             "Les ovaires contrôlent l'activité de l'hypophyse",

@@ -105,7 +105,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q4",
             "type": "mcq",
-            "prompt": "D’après le texte de la leçon, la zone H traverse :",
+            "prompt": "À fort grossissement, une fibre musculaire présente une alternance de bandes sombres et de bandes claires, traversées par la zone H ou par la strie Z. Quelle bande la zone H traverse-t-elle ?",
             "options": [
               "La bande claire",
               "La bande sombre",
@@ -234,7 +234,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q4",
           "type": "mcq",
-          "prompt": "D’après le texte de la leçon, la zone H traverse :",
+          "prompt": "À fort grossissement, une fibre musculaire présente une alternance de bandes sombres et de bandes claires, traversées par la zone H ou par la strie Z. Quelle bande la zone H traverse-t-elle ?",
           "options": [
             "La bande claire",
             "La bande sombre",
@@ -976,7 +976,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q5",
             "type": "mcq",
-            "prompt": "D’après la conclusion de la leçon, le muscle entier obéit à la loi de :",
+            "prompt": "La fibre musculaire obéit à la loi du tout ou rien. À quelle loi obéit le muscle entier ?",
             "options": [
               "Tout ou rien",
               "Sommation",
@@ -1097,7 +1097,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q5",
           "type": "mcq",
-          "prompt": "D’après la conclusion de la leçon, le muscle entier obéit à la loi de :",
+          "prompt": "La fibre musculaire obéit à la loi du tout ou rien. À quelle loi obéit le muscle entier ?",
           "options": [
             "Tout ou rien",
             "Sommation",
@@ -1196,7 +1196,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q2",
             "type": "mcq",
-            "prompt": "En activité, d’après le tableau de la leçon, le muscle produit :",
+            "prompt": "On mesure les échanges d’un muscle au repos puis en activité : le dioxygène utilisé passe de 0,307 L à 5,207 L, le dioxyde de carbone produit de 0,220 L à 5,950 L et l’acide lactique produit de 0 g à 1,958 g. Que produit le muscle en activité ?",
             "options": [
               "Moins de dioxyde de carbone qu’au repos",
               "De l’acide lactique, absent au repos",
@@ -1341,7 +1341,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q2",
           "type": "mcq",
-          "prompt": "En activité, d’après le tableau de la leçon, le muscle produit :",
+          "prompt": "On mesure les échanges d’un muscle au repos puis en activité : le dioxygène utilisé passe de 0,307 L à 5,207 L, le dioxyde de carbone produit de 0,220 L à 5,950 L et l’acide lactique produit de 0 g à 1,958 g. Que produit le muscle en activité ?",
           "options": [
             "Moins de dioxyde de carbone qu’au repos",
             "De l’acide lactique, absent au repos",
@@ -1563,7 +1563,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q6",
             "type": "mcq",
-            "prompt": "Dans l’équation bilan de la leçon, la respiration cellulaire du glucose produit :",
+            "prompt": "Quels sont les produits de la respiration cellulaire d’une molécule de glucose en présence de dioxygène ?",
             "options": [
               "De l’acide lactique et 2 ATP seulement",
               "Du dioxyde de carbone, de l’eau et 38 ATP",
@@ -1676,7 +1676,7 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q6",
           "type": "mcq",
-          "prompt": "Dans l’équation bilan de la leçon, la respiration cellulaire du glucose produit :",
+          "prompt": "Quels sont les produits de la respiration cellulaire d’une molécule de glucose en présence de dioxygène ?",
           "options": [
             "De l’acide lactique et 2 ATP seulement",
             "Du dioxyde de carbone, de l’eau et 38 ATP",

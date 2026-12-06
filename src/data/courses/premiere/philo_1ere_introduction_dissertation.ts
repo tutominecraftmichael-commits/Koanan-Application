@@ -316,7 +316,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q2",
             "type": "mcq",
-            "prompt": "Dans la leçon, la généralité désigne :",
+            "prompt": "Dans l’introduction d’une dissertation philosophique, que désigne la « généralité » ?",
             "options": [
               "Les aspects du problème",
               "L’amorce",
@@ -440,7 +440,7 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q2",
           "type": "mcq",
-          "prompt": "Dans la leçon, la généralité désigne :",
+          "prompt": "Dans l’introduction d’une dissertation philosophique, que désigne la « généralité » ?",
           "options": [
             "Les aspects du problème",
             "L’amorce",

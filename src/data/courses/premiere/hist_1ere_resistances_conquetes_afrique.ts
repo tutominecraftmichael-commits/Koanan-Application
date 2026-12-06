@@ -750,7 +750,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q6",
             "type": "mcq",
-            "prompt": "Selon les exercices de la leçon, les résistances ont eu lieu :",
+            "prompt": "En Côte d’Ivoire, où ont eu lieu les résistances aux conquêtes coloniales (Baoulé, Agni, peuples de la forêt, Samory au Nord) ?",
             "options": [
               "Uniquement en zone savanicole",
               "Uniquement sur le littoral",
@@ -863,7 +863,7 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q6",
           "type": "mcq",
-          "prompt": "Selon les exercices de la leçon, les résistances ont eu lieu :",
+          "prompt": "En Côte d’Ivoire, où ont eu lieu les résistances aux conquêtes coloniales (Baoulé, Agni, peuples de la forêt, Samory au Nord) ?",
           "options": [
             "Uniquement en zone savanicole",
             "Uniquement sur le littoral",

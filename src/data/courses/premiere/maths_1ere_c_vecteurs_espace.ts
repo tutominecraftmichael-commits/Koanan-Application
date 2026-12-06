@@ -752,7 +752,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q6",
             "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est une remarque de la leçon ?",
+            "prompt": "Laquelle de ces affirmations sur la coplanarité des vecteurs de l’espace est vraie ?",
             "options": [
               "La coplanarité dépend du point $O$ choisi",
               "Des vecteurs colinéaires empêchent la coplanarité",
@@ -865,7 +865,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q6",
           "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est une remarque de la leçon ?",
+          "prompt": "Laquelle de ces affirmations sur la coplanarité des vecteurs de l’espace est vraie ?",
           "options": [
             "La coplanarité dépend du point $O$ choisi",
             "Des vecteurs colinéaires empêchent la coplanarité",
@@ -1327,7 +1327,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q5",
             "type": "mcq",
-            "prompt": "Dans ce repère de la leçon, les coordonnées de $K$ sont :",
+            "prompt": "Dans un cube $ABCDEFGH$ de côté $1$, on utilise le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$, dans lequel $C(1 ; 1 ; 0)$ et $G(1 ; 1 ; 1)$. Le point $K$ est le symétrique de $G$ par rapport à $C$. Quelles sont les coordonnées de $K$ ?",
             "options": [
               "Le triplet $(1 ; 1 ; -1)$",
               "Le triplet $(1 ; -1 ; 1)$",
@@ -1452,7 +1452,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q5",
           "type": "mcq",
-          "prompt": "Dans ce repère de la leçon, les coordonnées de $K$ sont :",
+          "prompt": "Dans un cube $ABCDEFGH$ de côté $1$, on utilise le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$, dans lequel $C(1 ; 1 ; 0)$ et $G(1 ; 1 ; 1)$. Le point $K$ est le symétrique de $G$ par rapport à $C$. Quelles sont les coordonnées de $K$ ?",
           "options": [
             "Le triplet $(1 ; 1 ; -1)$",
             "Le triplet $(1 ; -1 ; 1)$",
@@ -1951,7 +1951,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q6",
             "type": "mcq",
-            "prompt": "Dans la situation complexe, la forme des vecteurs orthogonaux aux deux vecteurs donnés est :",
+            "prompt": "Dans une base orthonormée, on cherche les vecteurs $\\vec{w}$ orthogonaux à la fois à $\\vec{u}(1 ; 1 ; 0)$ et à $\\vec{v}(0 ; 2 ; 1)$. Quelle est la forme de ces vecteurs, $\\alpha$ étant un réel ?",
             "options": [
               "Proportionnelle au triplet $(\\alpha ; \\alpha ; \\alpha)$",
               "Toujours le vecteur nul",
@@ -2064,7 +2064,7 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q6",
           "type": "mcq",
-          "prompt": "Dans la situation complexe, la forme des vecteurs orthogonaux aux deux vecteurs donnés est :",
+          "prompt": "Dans une base orthonormée, on cherche les vecteurs $\\vec{w}$ orthogonaux à la fois à $\\vec{u}(1 ; 1 ; 0)$ et à $\\vec{v}(0 ; 2 ; 1)$. Quelle est la forme de ces vecteurs, $\\alpha$ étant un réel ?",
           "options": [
             "Proportionnelle au triplet $(\\alpha ; \\alpha ; \\alpha)$",
             "Toujours le vecteur nul",

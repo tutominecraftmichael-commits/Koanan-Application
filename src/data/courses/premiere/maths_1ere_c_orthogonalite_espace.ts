@@ -84,7 +84,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q3",
             "type": "mcq",
-            "prompt": "Dans le cube de la leçon, les droites $(AE)$ et $(DC)$ sont :",
+            "prompt": "Dans le cube $ABCDEFGH$, $(GH)$ est parallèle à $(DC)$, $(CG)$ est parallèle à $(AE)$, et $(GH)$ est perpendiculaire à $(CG)$. Comment sont les droites $(AE)$ et $(DC)$ ?",
             "options": [
               "Parallèles",
               "Perpendiculaires",
@@ -221,7 +221,7 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q3",
           "type": "mcq",
-          "prompt": "Dans le cube de la leçon, les droites $(AE)$ et $(DC)$ sont :",
+          "prompt": "Dans le cube $ABCDEFGH$, $(GH)$ est parallèle à $(DC)$, $(CG)$ est parallèle à $(AE)$, et $(GH)$ est perpendiculaire à $(CG)$. Comment sont les droites $(AE)$ et $(DC)$ ?",
           "options": [
             "Parallèles",
             "Perpendiculaires",

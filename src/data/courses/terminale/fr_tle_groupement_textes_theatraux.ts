@@ -1202,7 +1202,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q2",
             "type": "mcq",
-            "prompt": "Selon l'interprétation de la leçon, Nolivé était pour Chaka :",
+            "prompt": "Dans la pièce Chaka, le héros tue sa fiancée Nolivé, d'une grande beauté, qu'il aimait passionnément, pour se consacrer à sa mission libératrice. Comment justifie-t-il ce meurtre ? Nolivé était pour lui :",
             "options": [
               "Une alliée dans sa mission libératrice",
               "Un frein à l'accomplissement de sa mission envers son peuple",
@@ -1347,7 +1347,7 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q2",
           "type": "mcq",
-          "prompt": "Selon l'interprétation de la leçon, Nolivé était pour Chaka :",
+          "prompt": "Dans la pièce Chaka, le héros tue sa fiancée Nolivé, d'une grande beauté, qu'il aimait passionnément, pour se consacrer à sa mission libératrice. Comment justifie-t-il ce meurtre ? Nolivé était pour lui :",
           "options": [
             "Une alliée dans sa mission libératrice",
             "Un frein à l'accomplissement de sa mission envers son peuple",

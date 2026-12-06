@@ -372,7 +372,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q3",
             "type": "mcq",
-            "prompt": "Pour la brachydactylie, le couple d'allèles choisi dans la leçon est :",
+            "prompt": "La brachydactylie (doigts courts) est due à un allèle dominant. On note n l'allèle normal. Quel est le couple d'allèles ?",
             "options": [
               "A/a",
               "N/n",
@@ -509,7 +509,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q3",
           "type": "mcq",
-          "prompt": "Pour la brachydactylie, le couple d'allèles choisi dans la leçon est :",
+          "prompt": "La brachydactylie (doigts courts) est due à un allèle dominant. On note n l'allèle normal. Quel est le couple d'allèles ?",
           "options": [
             "A/a",
             "N/n",
@@ -980,7 +980,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q5",
             "type": "mcq",
-            "prompt": "La conclusion générale de la leçon affirme qu'un caractère héréditaire peut se transmettre chez l'Homme :",
+            "prompt": "Chez l'Homme, l'albinisme et la brachydactylie se transmettent par un autosome, alors que le daltonisme est lié au chromosome X. Quelle conclusion générale en tirer ?",
             "options": [
               "Uniquement par un autosome",
               "Uniquement par un hétérochromosome",
@@ -1101,7 +1101,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q5",
           "type": "mcq",
-          "prompt": "La conclusion générale de la leçon affirme qu'un caractère héréditaire peut se transmettre chez l'Homme :",
+          "prompt": "Chez l'Homme, l'albinisme et la brachydactylie se transmettent par un autosome, alors que le daltonisme est lié au chromosome X. Quelle conclusion générale en tirer ?",
           "options": [
             "Uniquement par un autosome",
             "Uniquement par un hétérochromosome",
@@ -1179,7 +1179,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q1",
             "type": "mcq",
-            "prompt": "Dans la démarche de la leçon, un pedigree sert à :",
+            "prompt": "En génétique humaine, à quoi sert un pedigree ?",
             "options": [
               "Mesurer la charge virale d'un patient",
               "Représenter la transmission d'un caractère dans une famille sur plusieurs générations",
@@ -1200,7 +1200,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q2",
             "type": "mcq",
-            "prompt": "Quel est l'ordre de la démarche d'analyse d'un pedigree dans la leçon ?",
+            "prompt": "Pour étudier la transmission d'une anomalie dans une famille, dans quel ordre analyse-t-on un pedigree ?",
             "options": [
               "Génotypes, puis symboles, puis pedigree",
               "Présentation, résultats, analyse, interprétation, conclusion",
@@ -1332,7 +1332,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q1",
           "type": "mcq",
-          "prompt": "Dans la démarche de la leçon, un pedigree sert à :",
+          "prompt": "En génétique humaine, à quoi sert un pedigree ?",
           "options": [
             "Mesurer la charge virale d'un patient",
             "Représenter la transmission d'un caractère dans une famille sur plusieurs générations",
@@ -1345,7 +1345,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q2",
           "type": "mcq",
-          "prompt": "Quel est l'ordre de la démarche d'analyse d'un pedigree dans la leçon ?",
+          "prompt": "Pour étudier la transmission d'une anomalie dans une famille, dans quel ordre analyse-t-on un pedigree ?",
           "options": [
             "Génotypes, puis symboles, puis pedigree",
             "Présentation, résultats, analyse, interprétation, conclusion",

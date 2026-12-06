@@ -130,7 +130,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q5",
             "type": "mcq",
-            "prompt": "Selon la définition du criticisme dans la leçon, la connaissance naît :",
+            "prompt": "Selon le criticisme de Kant, qui réconcilie empirisme et rationalisme, d’où naît la connaissance ?",
             "options": [
               "De la raison seule, sans les sens",
               "Des sens seuls, sans la raison",
@@ -251,7 +251,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q5",
           "type": "mcq",
-          "prompt": "Selon la définition du criticisme dans la leçon, la connaissance naît :",
+          "prompt": "Selon le criticisme de Kant, qui réconcilie empirisme et rationalisme, d’où naît la connaissance ?",
           "options": [
             "De la raison seule, sans les sens",
             "Des sens seuls, sans la raison",
@@ -329,7 +329,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q1",
             "type": "mcq",
-            "prompt": "Parmi les œuvres de Descartes citées dans la leçon figure :",
+            "prompt": "Laquelle de ces œuvres a été écrite par René Descartes ?",
             "options": [
               "L'Essai concernant l'entendement humain",
               "La Critique de la raison pure",
@@ -482,7 +482,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q1",
           "type": "mcq",
-          "prompt": "Parmi les œuvres de Descartes citées dans la leçon figure :",
+          "prompt": "Laquelle de ces œuvres a été écrite par René Descartes ?",
           "options": [
             "L'Essai concernant l'entendement humain",
             "La Critique de la raison pure",
@@ -959,7 +959,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q4",
             "type": "mcq",
-            "prompt": "L'expérience se définit, dans la leçon, comme :",
+            "prompt": "Chez John Locke, pour qui toutes nos connaissances viennent de l’expérience, comment définit-on l’expérience ?",
             "options": [
               "L'ensemble des objets et phénomènes extérieurs qui frappent nos sens",
               "La faculté de bien juger",
@@ -1088,7 +1088,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q4",
           "type": "mcq",
-          "prompt": "L'expérience se définit, dans la leçon, comme :",
+          "prompt": "Chez John Locke, pour qui toutes nos connaissances viennent de l’expérience, comment définit-on l’expérience ?",
           "options": [
             "L'ensemble des objets et phénomènes extérieurs qui frappent nos sens",
             "La faculté de bien juger",
@@ -1181,7 +1181,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q1",
             "type": "mcq",
-            "prompt": "Parmi les œuvres de Kant citées dans la leçon figure :",
+            "prompt": "Laquelle de ces œuvres a été écrite par Emmanuel Kant ?",
             "options": [
               "Le Discours de la méthode",
               "L'Essai concernant l'entendement humain",
@@ -1334,7 +1334,7 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q1",
           "type": "mcq",
-          "prompt": "Parmi les œuvres de Kant citées dans la leçon figure :",
+          "prompt": "Laquelle de ces œuvres a été écrite par Emmanuel Kant ?",
           "options": [
             "Le Discours de la méthode",
             "L'Essai concernant l'entendement humain",

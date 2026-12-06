@@ -897,7 +897,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q1",
             "type": "mcq",
-            "prompt": "Les sophistes sont définis dans la leçon comme :",
+            "prompt": "Contemporains de Socrate, comment définit-on les sophistes ?",
             "options": [
               "Des fondateurs d'écoles sceptiques",
               "Des maîtres de la rhétorique, marchands du savoir",
@@ -939,7 +939,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q3",
             "type": "mcq",
-            "prompt": "Calliclès est, selon la présentation de la leçon :",
+            "prompt": "Calliclès est le personnage principal du Gorgias de Platon, mais son nom n’est mentionné nulle part ailleurs. Qui est-il, selon les spécialistes ?",
             "options": [
               "Un élève historique de Socrate",
               "Le fondateur du stoïcisme",
@@ -1050,7 +1050,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q1",
           "type": "mcq",
-          "prompt": "Les sophistes sont définis dans la leçon comme :",
+          "prompt": "Contemporains de Socrate, comment définit-on les sophistes ?",
           "options": [
             "Des fondateurs d'écoles sceptiques",
             "Des maîtres de la rhétorique, marchands du savoir",
@@ -1076,7 +1076,7 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q3",
           "type": "mcq",
-          "prompt": "Calliclès est, selon la présentation de la leçon :",
+          "prompt": "Calliclès est le personnage principal du Gorgias de Platon, mais son nom n’est mentionné nulle part ailleurs. Qui est-il, selon les spécialistes ?",
           "options": [
             "Un élève historique de Socrate",
             "Le fondateur du stoïcisme",

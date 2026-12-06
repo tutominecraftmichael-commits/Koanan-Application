@@ -106,7 +106,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q4",
             "type": "mcq",
-            "prompt": "Les deux types de fibres nerveuses distingués dans la leçon sont :",
+            "prompt": "Quels sont les deux types de fibres nerveuses ?",
             "options": [
               "Les fibres sensitives et motrices",
               "Les fibres myélinisées et les fibres amyélinisées",
@@ -235,7 +235,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q4",
           "type": "mcq",
-          "prompt": "Les deux types de fibres nerveuses distingués dans la leçon sont :",
+          "prompt": "Quels sont les deux types de fibres nerveuses ?",
           "options": [
             "Les fibres sensitives et motrices",
             "Les fibres myélinisées et les fibres amyélinisées",
@@ -913,7 +913,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q2",
             "type": "mcq",
-            "prompt": "Le temps utile vaut, dans l’expérience de la leçon :",
+            "prompt": "Sur la courbe d'excitabilité d'un nerf, une intensité de 1 volt (la rhéobase) provoque une réponse si on l'applique pendant au moins 1,8 milliseconde ; une intensité de 2 volts provoque une réponse en 0,6 milliseconde. Que vaut le temps utile ?",
             "options": [
               "0,6 milliseconde",
               "1 volt",
@@ -1058,7 +1058,7 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q2",
           "type": "mcq",
-          "prompt": "Le temps utile vaut, dans l’expérience de la leçon :",
+          "prompt": "Sur la courbe d'excitabilité d'un nerf, une intensité de 1 volt (la rhéobase) provoque une réponse si on l'applique pendant au moins 1,8 milliseconde ; une intensité de 2 volts provoque une réponse en 0,6 milliseconde. Que vaut le temps utile ?",
           "options": [
             "0,6 milliseconde",
             "1 volt",

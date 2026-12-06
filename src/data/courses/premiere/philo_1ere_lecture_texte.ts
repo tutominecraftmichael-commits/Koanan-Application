@@ -639,7 +639,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q2",
             "type": "mcq",
-            "prompt": "Parmi les fonctions citées dans la leçon figure :",
+            "prompt": "Dans un texte philosophique, les connecteurs logiques remplissent des fonctions bien déterminées. Laquelle de ces fonctions en fait partie ?",
             "options": [
               "La problématisation",
               "La critique externe",
@@ -784,7 +784,7 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q2",
           "type": "mcq",
-          "prompt": "Parmi les fonctions citées dans la leçon figure :",
+          "prompt": "Dans un texte philosophique, les connecteurs logiques remplissent des fonctions bien déterminées. Laquelle de ces fonctions en fait partie ?",
           "options": [
             "La problématisation",
             "La critique externe",

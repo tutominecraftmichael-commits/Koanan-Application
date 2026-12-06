@@ -105,7 +105,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q4",
             "type": "mcq",
-            "prompt": "Parmi les plaques suivantes, laquelle est une plaque mineure citée dans la leçon ?",
+            "prompt": "Parmi ces plaques lithosphériques, laquelle est une plaque mineure ?",
             "options": [
               "La plaque africaine",
               "La plaque pacifique",
@@ -234,7 +234,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q4",
           "type": "mcq",
-          "prompt": "Parmi les plaques suivantes, laquelle est une plaque mineure citée dans la leçon ?",
+          "prompt": "Parmi ces plaques lithosphériques, laquelle est une plaque mineure ?",
           "options": [
             "La plaque africaine",
             "La plaque pacifique",
@@ -431,7 +431,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q6",
             "type": "mcq",
-            "prompt": "La tectonique des plaques est définie dans la leçon comme :",
+            "prompt": "L’accrétion à la dorsale entraîne l’expansion des fonds océaniques. Comment définit-on la tectonique des plaques ?",
             "options": [
               "La formation des sédiments océaniques",
               "L’ensemble des volcans du globe",
@@ -544,7 +544,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q6",
           "type": "mcq",
-          "prompt": "La tectonique des plaques est définie dans la leçon comme :",
+          "prompt": "L’accrétion à la dorsale entraîne l’expansion des fonds océaniques. Comment définit-on la tectonique des plaques ?",
           "options": [
             "La formation des sédiments océaniques",
             "L’ensemble des volcans du globe",
@@ -610,7 +610,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q1",
             "type": "mcq",
-            "prompt": "Dans l’expérience de la leçon, les grains de riz se déplacent :",
+            "prompt": "On verse une poignée de riz dans un ballon à fond plat contenant de l’eau, puis on porte l’eau à ébullition. Comment se déplacent les grains de riz ?",
             "options": [
               "Du fond vers la surface en suivant un trajet circulaire",
               "Sans aucun mouvement",
@@ -694,7 +694,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q5",
             "type": "mcq",
-            "prompt": "Selon la conclusion générale de la leçon, le moteur de la tectonique des plaques est :",
+            "prompt": "La dorsale océanique est le siège de la tectonique des plaques. Quel en est le moteur ?",
             "options": [
               "La dorsale océanique",
               "Les séismes",
@@ -763,7 +763,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q1",
           "type": "mcq",
-          "prompt": "Dans l’expérience de la leçon, les grains de riz se déplacent :",
+          "prompt": "On verse une poignée de riz dans un ballon à fond plat contenant de l’eau, puis on porte l’eau à ébullition. Comment se déplacent les grains de riz ?",
           "options": [
             "Du fond vers la surface en suivant un trajet circulaire",
             "Sans aucun mouvement",
@@ -815,7 +815,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q5",
           "type": "mcq",
-          "prompt": "Selon la conclusion générale de la leçon, le moteur de la tectonique des plaques est :",
+          "prompt": "La dorsale océanique est le siège de la tectonique des plaques. Quel en est le moteur ?",
           "options": [
             "La dorsale océanique",
             "Les séismes",

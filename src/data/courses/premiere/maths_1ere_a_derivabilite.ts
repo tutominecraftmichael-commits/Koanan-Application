@@ -50,7 +50,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q1",
             "type": "mcq",
-            "prompt": "Comment obtient-on la tangente en $A$ à une courbe dans la présentation de la leçon ?",
+            "prompt": "Soient $A$ un point fixe de la courbe $(C_f)$ d'une fonction $f$ et $M$ un point mobile de $(C_f)$. Comment obtient-on la tangente en $A$ à $(C_f)$ ?",
             "options": [
               "En traçant une parallèle à l'axe des ordonnées",
               "En joignant deux points quelconques de la courbe",
@@ -134,7 +134,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q5",
             "type": "mcq",
-            "prompt": "Quel est le coefficient directeur de la sécante $(AM)$ rappelé dans la leçon ?",
+            "prompt": "Soient $A(a ; f(a))$ et $M(x ; f(x))$ deux points de la courbe d'une fonction $f$, avec $x \\neq a$. Quel est le coefficient directeur de la sécante $(AM)$ ?",
             "options": [
               "$\\frac{f(x) - f(a)}{x - a}$",
               "$\\frac{f(a) - f(x)}{a + x}$",
@@ -203,7 +203,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q1",
           "type": "mcq",
-          "prompt": "Comment obtient-on la tangente en $A$ à une courbe dans la présentation de la leçon ?",
+          "prompt": "Soient $A$ un point fixe de la courbe $(C_f)$ d'une fonction $f$ et $M$ un point mobile de $(C_f)$. Comment obtient-on la tangente en $A$ à $(C_f)$ ?",
           "options": [
             "En traçant une parallèle à l'axe des ordonnées",
             "En joignant deux points quelconques de la courbe",
@@ -255,7 +255,7 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q5",
           "type": "mcq",
-          "prompt": "Quel est le coefficient directeur de la sécante $(AM)$ rappelé dans la leçon ?",
+          "prompt": "Soient $A(a ; f(a))$ et $M(x ; f(x))$ deux points de la courbe d'une fonction $f$, avec $x \\neq a$. Quel est le coefficient directeur de la sécante $(AM)$ ?",
           "options": [
             "$\\frac{f(x) - f(a)}{x - a}$",
             "$\\frac{f(a) - f(x)}{a + x}$",

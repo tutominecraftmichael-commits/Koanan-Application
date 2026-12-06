@@ -63,7 +63,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q2",
             "type": "mcq",
-            "prompt": "Parmi les effets suivants, lequel est attribué aux séismes dans la leçon ?",
+            "prompt": "Parmi les effets suivants, lequel est une conséquence directe des séismes ?",
             "options": [
               "La fissuration de la terre et la destruction des habitations",
               "Le réchauffement du climat",
@@ -105,7 +105,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q4",
             "type": "mcq",
-            "prompt": "Les documents de la leçon illustrent les séismes par :",
+            "prompt": "Lequel de ces ensembles d’événements illustre les effets dévastateurs des séismes et du volcanisme ?",
             "options": [
               "Des pluies et des inondations",
               "Un tsunami après un séisme majeur, un séisme destructeur en Alaska et une éruption au Japon",
@@ -113,7 +113,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
               "Des expériences de laboratoire"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les trois documents montrent un tsunami, un séisme en Alaska et un volcanisme au Japon."
+            "explanation": "Un tsunami après un séisme majeur, un séisme destructeur en Alaska et une éruption volcanique au Japon montrent les effets dévastateurs des séismes et du volcanisme."
           }
         },
         {
@@ -187,7 +187,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q2",
           "type": "mcq",
-          "prompt": "Parmi les effets suivants, lequel est attribué aux séismes dans la leçon ?",
+          "prompt": "Parmi les effets suivants, lequel est une conséquence directe des séismes ?",
           "options": [
             "La fissuration de la terre et la destruction des habitations",
             "Le réchauffement du climat",
@@ -213,7 +213,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q4",
           "type": "mcq",
-          "prompt": "Les documents de la leçon illustrent les séismes par :",
+          "prompt": "Lequel de ces ensembles d’événements illustre les effets dévastateurs des séismes et du volcanisme ?",
           "options": [
             "Des pluies et des inondations",
             "Un tsunami après un séisme majeur, un séisme destructeur en Alaska et une éruption au Japon",
@@ -221,7 +221,7 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
             "Des expériences de laboratoire"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les trois documents montrent un tsunami, un séisme en Alaska et un volcanisme au Japon."
+          "explanation": "Un tsunami après un séisme majeur, un séisme destructeur en Alaska et une éruption volcanique au Japon montrent les effets dévastateurs des séismes et du volcanisme."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q5",

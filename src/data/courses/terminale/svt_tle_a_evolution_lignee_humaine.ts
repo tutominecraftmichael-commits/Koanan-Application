@@ -1283,7 +1283,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q6",
             "type": "mcq",
-            "prompt": "Selon l'interprétation de la leçon pour Darwin :",
+            "prompt": "Pour Darwin, les êtres vivants se reproduisent en surnombre, mais seuls les plus aptes survivent : c'est la sélection naturelle. Qu'en résulte-t-il ?",
             "options": [
               "Les plus faibles vivent toujours",
               "Les plus faibles meurent et les plus forts vivent",
@@ -1396,7 +1396,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q6",
           "type": "mcq",
-          "prompt": "Selon l'interprétation de la leçon pour Darwin :",
+          "prompt": "Pour Darwin, les êtres vivants se reproduisent en surnombre, mais seuls les plus aptes survivent : c'est la sélection naturelle. Qu'en résulte-t-il ?",
           "options": [
             "Les plus faibles vivent toujours",
             "Les plus faibles meurent et les plus forts vivent",

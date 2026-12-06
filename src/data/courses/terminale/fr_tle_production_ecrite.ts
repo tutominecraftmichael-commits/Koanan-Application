@@ -46,7 +46,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q1",
             "type": "mcq",
-            "prompt": "Que demande le sujet de production écrite de la leçon ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Que demande ce sujet ?",
             "options": [
               "Résumer un texte au quart de son volume",
               "Étayer une affirmation dans un développement organisé et argumenté",
@@ -67,7 +67,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q2",
             "type": "mcq",
-            "prompt": "Dans le sujet de la leçon, quelle est l'information ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est l'information de ce sujet ?",
             "options": [
               "Vous étayerez cette affirmation",
               "Dans un développement organisé et argumenté",
@@ -88,7 +88,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q3",
             "type": "mcq",
-            "prompt": "Quelle est la consigne du sujet de la leçon ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est la consigne de ce sujet ?",
             "options": [
               "Réduire la pauvreté en Afrique",
               "Lutter contre l'immigration clandestine",
@@ -199,7 +199,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q1",
           "type": "mcq",
-          "prompt": "Que demande le sujet de production écrite de la leçon ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Que demande ce sujet ?",
           "options": [
             "Résumer un texte au quart de son volume",
             "Étayer une affirmation dans un développement organisé et argumenté",
@@ -212,7 +212,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q2",
           "type": "mcq",
-          "prompt": "Dans le sujet de la leçon, quelle est l'information ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est l'information de ce sujet ?",
           "options": [
             "Vous étayerez cette affirmation",
             "Dans un développement organisé et argumenté",
@@ -225,7 +225,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q3",
           "type": "mcq",
-          "prompt": "Quelle est la consigne du sujet de la leçon ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est la consigne de ce sujet ?",
           "options": [
             "Réduire la pauvreté en Afrique",
             "Lutter contre l'immigration clandestine",
@@ -436,7 +436,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q6",
             "type": "mcq",
-            "prompt": "Où se trouve la thèse dans le sujet de la leçon ?",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Où se trouve la thèse ?",
             "options": [
               "Dans la consigne « vous étayerez »",
               "Dans l'affirmation citée, qui forme l'information du sujet",
@@ -549,7 +549,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q6",
           "type": "mcq",
-          "prompt": "Où se trouve la thèse dans le sujet de la leçon ?",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Où se trouve la thèse ?",
           "options": [
             "Dans la consigne « vous étayerez »",
             "Dans l'affirmation citée, qui forme l'information du sujet",
@@ -614,7 +614,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q1",
             "type": "mcq",
-            "prompt": "À quoi sert la recherche des idées dans la production écrite de la leçon ?",
+            "prompt": "En production écrite, à quoi sert l'étape de recherche des idées ?",
             "options": [
               "À recopier les idées d'un texte",
               "À trouver les idées qui étayent l'affirmation du sujet",
@@ -635,7 +635,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q2",
             "type": "mcq",
-            "prompt": "Laquelle de ces idées appartient au plan social dans la recherche de la leçon ?",
+            "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », on classe les idées en trois plans : social, économique et politique. Laquelle de ces idées appartient au plan social ?",
             "options": [
               "Créer des emplois",
               "Acheter les matières premières à leur juste prix",
@@ -719,7 +719,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q6",
             "type": "mcq",
-            "prompt": "Dans la recherche de la leçon, à quel plan appartient l'idée « créer des emplois » ?",
+            "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », on classe les idées en trois plans : social, économique et politique. À quel plan appartient l'idée « créer des emplois » ?",
             "options": [
               "Au plan social",
               "Au plan politique",
@@ -767,7 +767,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q1",
           "type": "mcq",
-          "prompt": "À quoi sert la recherche des idées dans la production écrite de la leçon ?",
+          "prompt": "En production écrite, à quoi sert l'étape de recherche des idées ?",
           "options": [
             "À recopier les idées d'un texte",
             "À trouver les idées qui étayent l'affirmation du sujet",
@@ -780,7 +780,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q2",
           "type": "mcq",
-          "prompt": "Laquelle de ces idées appartient au plan social dans la recherche de la leçon ?",
+          "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », on classe les idées en trois plans : social, économique et politique. Laquelle de ces idées appartient au plan social ?",
           "options": [
             "Créer des emplois",
             "Acheter les matières premières à leur juste prix",
@@ -832,7 +832,7 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q6",
           "type": "mcq",
-          "prompt": "Dans la recherche de la leçon, à quel plan appartient l'idée « créer des emplois » ?",
+          "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », on classe les idées en trois plans : social, économique et politique. À quel plan appartient l'idée « créer des emplois » ?",
           "options": [
             "Au plan social",
             "Au plan politique",
@@ -918,12 +918,12 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q2",
             "type": "mcq",
-            "prompt": "Dans l'organisation de la leçon, que contient la deuxième partie ?",
+            "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », le développement compte trois parties : le plan social, puis le plan économique, puis le plan politique. Que contient la deuxième partie ?",
             "options": [
-              "Les idées du plan politique",
-              "Les idées du plan social",
-              "Les idées du plan économique",
-              "La définition des mots-clés"
+              "Pratiquer la vraie démocratie et adopter une volonté politique d'insertion des jeunes",
+              "Former les jeunes et favoriser l'entrepreneuriat",
+              "Acheter les matières premières à leur juste prix, répartir équitablement les ressources et créer des emplois",
+              "La définition des mots-clés du sujet"
             ],
             "correctAnswerIndex": 2,
             "explanation": "L'ordre de la leçon est : plan social, puis plan économique, puis plan politique."
@@ -1063,12 +1063,12 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q2",
           "type": "mcq",
-          "prompt": "Dans l'organisation de la leçon, que contient la deuxième partie ?",
+          "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », le développement compte trois parties : le plan social, puis le plan économique, puis le plan politique. Que contient la deuxième partie ?",
           "options": [
-            "Les idées du plan politique",
-            "Les idées du plan social",
-            "Les idées du plan économique",
-            "La définition des mots-clés"
+            "Pratiquer la vraie démocratie et adopter une volonté politique d'insertion des jeunes",
+            "Former les jeunes et favoriser l'entrepreneuriat",
+            "Acheter les matières premières à leur juste prix, répartir équitablement les ressources et créer des emplois",
+            "La définition des mots-clés du sujet"
           ],
           "correctAnswerIndex": 2,
           "explanation": "L'ordre de la leçon est : plan social, puis plan économique, puis plan politique."

@@ -634,7 +634,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q2",
             "type": "mcq",
-            "prompt": "Parmi ces moyens, lequel figure dans la liste de la leçon ?",
+            "prompt": "La colonisation a mis en place des moyens de communication qui ont relié les territoires colonisés aux échanges mondiaux. Lequel de ces moyens en fait partie ?",
             "options": [
               "Le satellite",
               "L'ordinateur",
@@ -779,7 +779,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q2",
           "type": "mcq",
-          "prompt": "Parmi ces moyens, lequel figure dans la liste de la leçon ?",
+          "prompt": "La colonisation a mis en place des moyens de communication qui ont relié les territoires colonisés aux échanges mondiaux. Lequel de ces moyens en fait partie ?",
           "options": [
             "Le satellite",
             "L'ordinateur",
@@ -897,7 +897,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q1",
             "type": "mcq",
-            "prompt": "La spécialisation des moyens de transport est illustrée dans la leçon par :",
+            "prompt": "Après la Deuxième Guerre mondiale, la révolution des transports passe notamment par la spécialisation des moyens de transport. Quel exemple l’illustre ?",
             "options": [
               "Les TGV",
               "La construction d'oléoducs et de gazoducs",
@@ -1050,7 +1050,7 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q1",
           "type": "mcq",
-          "prompt": "La spécialisation des moyens de transport est illustrée dans la leçon par :",
+          "prompt": "Après la Deuxième Guerre mondiale, la révolution des transports passe notamment par la spécialisation des moyens de transport. Quel exemple l’illustre ?",
           "options": [
             "Les TGV",
             "La construction d'oléoducs et de gazoducs",

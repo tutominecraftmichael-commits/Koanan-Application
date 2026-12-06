@@ -111,7 +111,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p01_q4",
             "type": "mcq",
-            "prompt": "Dans la situation de la leçon, combien d’élèves pratiquent au moins un des deux sports ?",
+            "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Combien d’élèves pratiquent au moins un des deux sports ?",
             "options": [
               "$25$",
               "$20$",
@@ -240,7 +240,7 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q4",
           "type": "mcq",
-          "prompt": "Dans la situation de la leçon, combien d’élèves pratiquent au moins un des deux sports ?",
+          "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Combien d’élèves pratiquent au moins un des deux sports ?",
           "options": [
             "$25$",
             "$20$",

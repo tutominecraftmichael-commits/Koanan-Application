@@ -76,7 +76,7 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q2",
             "type": "mcq",
-            "prompt": "Dans l'exemple du cours, $f$ vérifie $f_g'(1) = -1$ et $f_d'(1) = 1$. Que peut-on dire de la dérivabilité de $f$ en $1$ ?",
+            "prompt": "Une fonction $f$ vérifie $f_g'(1) = -1$ et $f_d'(1) = 1$. Que peut-on dire de la dérivabilité de $f$ en $1$ ?",
             "options": [
               "$f$ est dérivable en $1$ et $f'(1) = 0$",
               "$f$ est dérivable en $1$ et $f'(1) = -1$",
@@ -221,7 +221,7 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q2",
           "type": "mcq",
-          "prompt": "Dans l'exemple du cours, $f$ vérifie $f_g'(1) = -1$ et $f_d'(1) = 1$. Que peut-on dire de la dérivabilité de $f$ en $1$ ?",
+          "prompt": "Une fonction $f$ vérifie $f_g'(1) = -1$ et $f_d'(1) = 1$. Que peut-on dire de la dérivabilité de $f$ en $1$ ?",
           "options": [
             "$f$ est dérivable en $1$ et $f'(1) = 0$",
             "$f$ est dérivable en $1$ et $f'(1) = -1$",

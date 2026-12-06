@@ -443,7 +443,7 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_generale_ch1_p2_q5',
               type: 'mcq',
               prompt:
-                'D’après le tableau du Bilan ci-dessus, quel est le montant total de l’Actif circulant (hors trésorerie) ?',
+                'Le Bilan de la société SORO et BONI comprend : Actif immobilisé 15 000 000 F, Marchandises 5 000 000 F, Clients 4 000 000 F, Banque 4 000 000 F et Caisse 1 000 000 F. Quel est le montant total de l’Actif circulant (hors trésorerie) ?',
               options: [
                 '5 000 000 FCFA',
                 '9 000 000 FCFA',
@@ -1335,7 +1335,7 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_generale_ch2_p3_q3',
               type: 'mcq',
               prompt:
-                'Dans la balance à 6 colonnes ci-dessus, comment retrouve-t-on le solde final créditeur de 1 900 (en milliers) du compte 401 Fournisseurs ?',
+                'Dans une balance à 6 colonnes (en milliers de F), le compte 401 Fournisseurs a un solde d’ouverture créditeur de 1 200, des mouvements débit de 800 et des mouvements crédit de 1 500. Comment retrouve-t-on son solde final créditeur de 1 900 ?',
               options: [
                 '1 200 + 800 − 1 500 = 500',
                 '1 200 (SC ouv.) + 1 500 (Mvt C) − 800 (Mvt D) = 1 900',
@@ -2034,7 +2034,7 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_generale_ch3_p3_q3',
               type: 'mcq',
               prompt:
-                'D’après le tableau comparatif ci-dessus, pourquoi le Net à Payer du Cas 2 (10 956 226 F) est-il inférieur de 54 000 F à celui du Cas 1 ?',
+                'Pour un Net Financier de 9 030 700 F et un transport de 300 000 F (TVA 18 %), le Net à Payer vaut 11 010 226 F avec un port facturé (Cas 1) et 10 956 226 F avec un port débours (Cas 2). Pourquoi le Cas 2 est-il inférieur de 54 000 F ?',
               options: [
                 'Parce que le client bénéficie d’une remise supplémentaire de 54 000 F',
                 'Parce que le port débours de 300 000 F placé après la TVA n’a pas supporté les 18 % de TVA (54 000 F)',
@@ -2564,7 +2564,7 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_generale_ch4_p1_q6',
               type: 'mcq',
               prompt:
-                'Dans l’exemple ci-dessus (NF = 2 744 000 F, TVA = 493 920 F, port débours = 300 000 F, consignation = 900 000 F), pourquoi la TVA de 493 920 F n’inclut-elle pas les 900 000 F d’emballages ?',
+                'Une facture comporte : Net Financier 2 744 000 F, TVA 18 % = 493 920 F, port débours 300 000 F et consignation de 1 000 casiers à 900 F (900 000 F). Pourquoi la TVA de 493 920 F n’inclut-elle pas les 900 000 F d’emballages ?',
               options: [
                 'Parce que les casiers consignés sont prêtés et restent la propriété du fournisseur (pas une vente)',
                 'Parce que les emballages sont taxés à 50 %',
@@ -3019,7 +3019,7 @@ export const COMPTA_GENERALE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_generale_ch4_p3_q6',
               type: 'mcq',
               prompt:
-                'D’après le journal ci-dessus, quel est l’impact net sur le résultat financier de BROU entre les intérêts facturés au client (14 160 F) et les agios prélevés par NSIA BANQUE (22 460 F) ?',
+                'Le fournisseur BROU facture à son client Kouamé 14 160 F d’intérêts de retard pour reporter une lettre de change, puis NSIA BANQUE lui prélève 22 460 F d’agios en escomptant la nouvelle traite. Quel est l’impact net sur le résultat financier de BROU ?',
               options: [
                 'Un gain financier net de +14 160 F',
                 'Une charge financière nette de −8 300 F (14 160 − 22 460)',

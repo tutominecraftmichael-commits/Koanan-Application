@@ -1688,7 +1688,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q7",
             "type": "mcq",
-            "prompt": "Parmi les avantages cités dans la leçon figure :",
+            "prompt": "Parmi ces propositions, laquelle est un avantage des pilules contraceptives ?",
             "options": [
               "L’augmentation des grossesses rapprochées",
               "La suppression définitive des règles",
@@ -1814,7 +1814,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q7",
           "type": "mcq",
-          "prompt": "Parmi les avantages cités dans la leçon figure :",
+          "prompt": "Parmi ces propositions, laquelle est un avantage des pilules contraceptives ?",
           "options": [
             "L’augmentation des grossesses rapprochées",
             "La suppression définitive des règles",

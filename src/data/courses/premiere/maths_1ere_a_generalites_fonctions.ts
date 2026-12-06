@@ -733,7 +733,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q6",
             "type": "mcq",
-            "prompt": "Dans la situation complexe, comment complète-t-on la figure dont l'axe des ordonnées est un axe de symétrie ?",
+            "prompt": "La courbe d'une fonction $f$ n'est dessinée que pour $x \\geq 0$, et l'axe des ordonnées $(OJ)$ est un axe de symétrie de la courbe. Comment complète-t-on la courbe pour $x < 0$ ?",
             "options": [
               "En construisant le symétrique par rapport à l'axe $(OJ)$",
               "Par une translation",
@@ -846,7 +846,7 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q6",
           "type": "mcq",
-          "prompt": "Dans la situation complexe, comment complète-t-on la figure dont l'axe des ordonnées est un axe de symétrie ?",
+          "prompt": "La courbe d'une fonction $f$ n'est dessinée que pour $x \\geq 0$, et l'axe des ordonnées $(OJ)$ est un axe de symétrie de la courbe. Comment complète-t-on la courbe pour $x < 0$ ?",
           "options": [
             "En construisant le symétrique par rapport à l'axe $(OJ)$",
             "Par une translation",

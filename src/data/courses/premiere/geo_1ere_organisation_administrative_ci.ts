@@ -110,7 +110,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q4",
             "type": "mcq",
-            "prompt": "Laquelle de ces entités n'est pas une circonscription déconcentrée citée dans la leçon ?",
+            "prompt": "En Côte d’Ivoire, laquelle de ces entités n’est pas une circonscription administrative déconcentrée ?",
             "options": [
               "Le district",
               "La région",
@@ -239,7 +239,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q4",
           "type": "mcq",
-          "prompt": "Laquelle de ces entités n'est pas une circonscription déconcentrée citée dans la leçon ?",
+          "prompt": "En Côte d’Ivoire, laquelle de ces entités n’est pas une circonscription administrative déconcentrée ?",
           "options": [
             "Le district",
             "La région",
@@ -394,7 +394,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q4",
             "type": "mcq",
-            "prompt": "La paix durable est présentée dans la leçon comme :",
+            "prompt": "Parmi les objectifs de la déconcentration administrative en Côte d’Ivoire, comment la paix durable est-elle présentée ?",
             "options": [
               "Un obstacle au développement",
               "Le pilier du développement, lié à la cohésion sociale",
@@ -523,7 +523,7 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q4",
           "type": "mcq",
-          "prompt": "La paix durable est présentée dans la leçon comme :",
+          "prompt": "Parmi les objectifs de la déconcentration administrative en Côte d’Ivoire, comment la paix durable est-elle présentée ?",
           "options": [
             "Un obstacle au développement",
             "Le pilier du développement, lié à la cohésion sociale",

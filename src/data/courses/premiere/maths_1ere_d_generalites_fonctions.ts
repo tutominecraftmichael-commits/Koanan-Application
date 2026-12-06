@@ -105,7 +105,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p01_q4",
             "type": "mcq",
-            "prompt": "Dans la situation de la leçon, pourquoi la correspondance « salaire » est-elle une application ?",
+            "prompt": "Dans une PME, le directeur est payé 200 000 francs, le comptable 150 000 francs et chacun des autres employés 70 000 francs. Pourquoi la correspondance qui associe son salaire à chaque personne est-elle une application ?",
             "options": [
               "Parce que chaque personne reçoit un salaire et un seul",
               "Parce que tous les salaires sont égaux",
@@ -234,7 +234,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p01_q4",
           "type": "mcq",
-          "prompt": "Dans la situation de la leçon, pourquoi la correspondance « salaire » est-elle une application ?",
+          "prompt": "Dans une PME, le directeur est payé 200 000 francs, le comptable 150 000 francs et chacun des autres employés 70 000 francs. Pourquoi la correspondance qui associe son salaire à chaque personne est-elle une application ?",
           "options": [
             "Parce que chaque personne reçoit un salaire et un seul",
             "Parce que tous les salaires sont égaux",
@@ -394,7 +394,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_q4",
             "type": "mcq",
-            "prompt": "Pour l’application $f(x) = \\sqrt{x} + 1$ de la leçon, l’équation $f(x) = y$ admet au plus :",
+            "prompt": "Soit l’application $f$ de $[0 ; +\\infty[$ vers $\\mathbb{R}$ définie par $f(x) = \\sqrt{x} + 1$. Pour un réel $y$ donné, combien de solutions l’équation $f(x) = y$ admet-elle au plus ?",
             "options": [
               "Une solution",
               "Toujours deux solutions",
@@ -523,7 +523,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p02_q4",
           "type": "mcq",
-          "prompt": "Pour l’application $f(x) = \\sqrt{x} + 1$ de la leçon, l’équation $f(x) = y$ admet au plus :",
+          "prompt": "Soit l’application $f$ de $[0 ; +\\infty[$ vers $\\mathbb{R}$ définie par $f(x) = \\sqrt{x} + 1$. Pour un réel $y$ donné, combien de solutions l’équation $f(x) = y$ admet-elle au plus ?",
           "options": [
             "Une solution",
             "Toujours deux solutions",
@@ -1530,7 +1530,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_q2",
             "type": "mcq",
-            "prompt": "Quelle est la restriction à $]1 ; +\\infty[$ de la fonction de l’exemple ?",
+            "prompt": "Soit $f$ la fonction définie par $f(x) = x + 1$ si $x \\leq 1$ et $f(x) = \\sqrt{x} + 3$ si $x > 1$. Quelle est la restriction de $f$ à $]1 ; +\\infty[$ ?",
             "options": [
               "$h(x) = \\sqrt{x} + 3$",
               "$g(x) = x + 1$",
@@ -1614,7 +1614,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_q6",
             "type": "mcq",
-            "prompt": "Après simplification, l’ensemble de définition du produit de l’exemple est :",
+            "prompt": "On considère $f(x) = \\frac{x + 1}{x - 1}$ et $g(x) = x - 1$. Le produit $fg$ se simplifie en $x + 1$. Sur quel ensemble le produit $fg$ est-il défini ?",
             "options": [
               "$\\mathbb{R} \\setminus \\{1\\}$",
               "$\\mathbb{R}$ tout entier",
@@ -1696,7 +1696,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_q2",
           "type": "mcq",
-          "prompt": "Quelle est la restriction à $]1 ; +\\infty[$ de la fonction de l’exemple ?",
+          "prompt": "Soit $f$ la fonction définie par $f(x) = x + 1$ si $x \\leq 1$ et $f(x) = \\sqrt{x} + 3$ si $x > 1$. Quelle est la restriction de $f$ à $]1 ; +\\infty[$ ?",
           "options": [
             "$h(x) = \\sqrt{x} + 3$",
             "$g(x) = x + 1$",
@@ -1748,7 +1748,7 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p06_q6",
           "type": "mcq",
-          "prompt": "Après simplification, l’ensemble de définition du produit de l’exemple est :",
+          "prompt": "On considère $f(x) = \\frac{x + 1}{x - 1}$ et $g(x) = x - 1$. Le produit $fg$ se simplifie en $x + 1$. Sur quel ensemble le produit $fg$ est-il défini ?",
           "options": [
             "$\\mathbb{R} \\setminus \\{1\\}$",
             "$\\mathbb{R}$ tout entier",

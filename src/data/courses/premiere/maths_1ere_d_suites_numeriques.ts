@@ -109,7 +109,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q4",
             "type": "mcq",
-            "prompt": "Pourquoi la fonction de la colonne C de l’exemple de la leçon est-elle la seule à être une suite numérique ?",
+            "prompt": "On considère trois fonctions : $f$ définie sur $\\mathbb{R}$ par $f(x) = 2x + 1$, $g$ définie sur $\\mathbb{R}$ par $g(x) = x^2$, et $u$ définie sur $\\mathbb{N}$ par $u(n) = \\frac{1}{n + 1}$. Pourquoi $u$ est-elle la seule à être une suite numérique ?",
             "options": [
               "Parce que ses valeurs sont des fractions",
               "Parce que son expression contient la lettre $n$",
@@ -206,7 +206,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q4",
           "type": "mcq",
-          "prompt": "Pourquoi la fonction de la colonne C de l’exemple de la leçon est-elle la seule à être une suite numérique ?",
+          "prompt": "On considère trois fonctions : $f$ définie sur $\\mathbb{R}$ par $f(x) = 2x + 1$, $g$ définie sur $\\mathbb{R}$ par $g(x) = x^2$, et $u$ définie sur $\\mathbb{N}$ par $u(n) = \\frac{1}{n + 1}$. Pourquoi $u$ est-elle la seule à être une suite numérique ?",
           "options": [
             "Parce que ses valeurs sont des fractions",
             "Parce que son expression contient la lettre $n$",
@@ -1591,7 +1591,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q6",
             "type": "mcq",
-            "prompt": "Dans la situation complexe de la leçon, la production de l’année $2011$ est de :",
+            "prompt": "Une usine produit $65\\ 000$ articles en $2010$ ; sa production baisse ensuite de $3\\,\\%$ par an, soit $U_n = 65\\ 000 \\times \\left(\\frac{97}{100}\\right)^n$ articles $n$ années après $2010$. Quelle est la production de l’année $2011$ ?",
             "options": [
               "$65\\ 000$ articles",
               "$63\\ 050$ articles",
@@ -1612,7 +1612,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q7",
             "type": "mcq",
-            "prompt": "D’après la situation complexe de la leçon, à partir de quelle année la production de l’usine n’est-elle plus rentable ?",
+            "prompt": "Une usine produit $U_n = 65\\ 000 \\times \\left(\\frac{97}{100}\\right)^n$ articles $n$ années après $2010$ (baisse de $3\\,\\%$ par an). Elle n’est rentable que si elle produit au moins $56\\ 000$ articles. À partir de quelle année la production n’est-elle plus rentable ?",
             "options": [
               "À partir de $2013$",
               "À partir de $2014$",
@@ -1693,7 +1693,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q6",
           "type": "mcq",
-          "prompt": "Dans la situation complexe de la leçon, la production de l’année $2011$ est de :",
+          "prompt": "Une usine produit $65\\ 000$ articles en $2010$ ; sa production baisse ensuite de $3\\,\\%$ par an, soit $U_n = 65\\ 000 \\times \\left(\\frac{97}{100}\\right)^n$ articles $n$ années après $2010$. Quelle est la production de l’année $2011$ ?",
           "options": [
             "$65\\ 000$ articles",
             "$63\\ 050$ articles",
@@ -1706,7 +1706,7 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q7",
           "type": "mcq",
-          "prompt": "D’après la situation complexe de la leçon, à partir de quelle année la production de l’usine n’est-elle plus rentable ?",
+          "prompt": "Une usine produit $U_n = 65\\ 000 \\times \\left(\\frac{97}{100}\\right)^n$ articles $n$ années après $2010$ (baisse de $3\\,\\%$ par an). Elle n’est rentable que si elle produit au moins $56\\ 000$ articles. À partir de quelle année la production n’est-elle plus rentable ?",
           "options": [
             "À partir de $2013$",
             "À partir de $2014$",

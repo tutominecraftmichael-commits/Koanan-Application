@@ -996,7 +996,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q6",
             "type": "mcq",
-            "prompt": "La conclusion générale de la leçon recommande :",
+            "prompt": "Les drogues diminuent, suppriment ou excitent l'activité du système nerveux au niveau des synapses. Quelle conclusion de prévention faut-il en tirer ?",
             "options": [
               "De choisir la drogue la moins forte",
               "D'essayer chaque groupe de drogues",
@@ -1109,7 +1109,7 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q6",
           "type": "mcq",
-          "prompt": "La conclusion générale de la leçon recommande :",
+          "prompt": "Les drogues diminuent, suppriment ou excitent l'activité du système nerveux au niveau des synapses. Quelle conclusion de prévention faut-il en tirer ?",
           "options": [
             "De choisir la drogue la moins forte",
             "D'essayer chaque groupe de drogues",

@@ -434,7 +434,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
             "type": "mcq",
-            "prompt": "Selon l'analyse de la leçon, un seul codon peut correspondre à :",
+            "prompt": "Le code génétique compte $64$ codons pour une vingtaine d'acides aminés. Lequel de ces acides aminés ne correspond qu'à un seul codon ?",
             "options": [
               "La leucine",
               "La glutamine",
@@ -547,7 +547,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
           "type": "mcq",
-          "prompt": "Selon l'analyse de la leçon, un seul codon peut correspondre à :",
+          "prompt": "Le code génétique compte $64$ codons pour une vingtaine d'acides aminés. Lequel de ces acides aminés ne correspond qu'à un seul codon ?",
           "options": [
             "La leucine",
             "La glutamine",

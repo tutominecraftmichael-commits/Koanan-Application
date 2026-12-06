@@ -338,7 +338,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q1",
             "type": "mcq",
-            "prompt": "Selon la propriété de la leçon, combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
+            "prompt": "Soit $f$ une fonction admettant des primitives sur un intervalle $I$, $x_0$ un élément de $I$ et $y_0$ un réel. Combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
             "options": [
               "Une seule",
               "Aucune",
@@ -491,7 +491,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q1",
           "type": "mcq",
-          "prompt": "Selon la propriété de la leçon, combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
+          "prompt": "Soit $f$ une fonction admettant des primitives sur un intervalle $I$, $x_0$ un élément de $I$ et $y_0$ un réel. Combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
           "options": [
             "Une seule",
             "Aucune",

@@ -330,7 +330,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q1",
             "type": "mcq",
-            "prompt": "La weltpolitik désigne, dans la leçon :",
+            "prompt": "Avant la Première Guerre mondiale, que désigne la weltpolitik ?",
             "options": [
               "La politique de désarmement de l’Angleterre",
               "La politique mondiale expansionniste de l’Allemagne",
@@ -435,7 +435,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q6",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, l’Allemagne écarte les autres nations européennes en :",
+            "prompt": "À partir de 1906, l’Angleterre perd la domination du marché mondial au profit de l’Allemagne. Comment l’Allemagne écarte-t-elle les autres nations européennes ?",
             "options": [
               "Signant le traité de Versailles",
               "Inondant le marché de sa production industrielle",
@@ -483,7 +483,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q1",
           "type": "mcq",
-          "prompt": "La weltpolitik désigne, dans la leçon :",
+          "prompt": "Avant la Première Guerre mondiale, que désigne la weltpolitik ?",
           "options": [
             "La politique de désarmement de l’Angleterre",
             "La politique mondiale expansionniste de l’Allemagne",
@@ -548,7 +548,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q6",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, l’Allemagne écarte les autres nations européennes en :",
+          "prompt": "À partir de 1906, l’Angleterre perd la domination du marché mondial au profit de l’Allemagne. Comment l’Allemagne écarte-t-elle les autres nations européennes ?",
           "options": [
             "Signant le traité de Versailles",
             "Inondant le marché de sa production industrielle",
@@ -719,7 +719,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q6",
             "type": "mcq",
-            "prompt": "Selon les exemples de la leçon, la Grande-Bretagne compte :",
+            "prompt": "Dans la course aux armements d’avant 1914, l’Allemagne aligne 40 bateaux cuirassés. Combien la Grande-Bretagne en compte-t-elle ?",
             "options": [
               "40 bateaux cuirassés",
               "64 bateaux cuirassés",
@@ -832,7 +832,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q6",
           "type": "mcq",
-          "prompt": "Selon les exemples de la leçon, la Grande-Bretagne compte :",
+          "prompt": "Dans la course aux armements d’avant 1914, l’Allemagne aligne 40 bateaux cuirassés. Combien la Grande-Bretagne en compte-t-elle ?",
           "options": [
             "40 bateaux cuirassés",
             "64 bateaux cuirassés",
@@ -898,7 +898,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q1",
             "type": "mcq",
-            "prompt": "Dans la leçon, les agitations nationalistes expriment la volonté de peuples :",
+            "prompt": "Avant 1914, les Serbes veulent quitter la tutelle austro-hongroise et les Polonais celles de l’Allemagne, de la Russie et de l’Autriche-Hongrie. Qu’expriment ces agitations nationalistes ?",
             "options": [
               "De renforcer les alliances militaires",
               "De s’affranchir d’une tutelle pour créer leur propre État",
@@ -982,7 +982,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q5",
             "type": "mcq",
-            "prompt": "Dans le plan de la leçon, les agitations nationalistes sont :",
+            "prompt": "Parmi les causes de la Première Guerre mondiale, comment classe-t-on les agitations nationalistes (Serbes, Polonais…) ?",
             "options": [
               "Une conséquence politique",
               "Une cause économique lointaine",
@@ -1051,7 +1051,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q1",
           "type": "mcq",
-          "prompt": "Dans la leçon, les agitations nationalistes expriment la volonté de peuples :",
+          "prompt": "Avant 1914, les Serbes veulent quitter la tutelle austro-hongroise et les Polonais celles de l’Allemagne, de la Russie et de l’Autriche-Hongrie. Qu’expriment ces agitations nationalistes ?",
           "options": [
             "De renforcer les alliances militaires",
             "De s’affranchir d’une tutelle pour créer leur propre État",
@@ -1103,7 +1103,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q5",
           "type": "mcq",
-          "prompt": "Dans le plan de la leçon, les agitations nationalistes sont :",
+          "prompt": "Parmi les causes de la Première Guerre mondiale, comment classe-t-on les agitations nationalistes (Serbes, Polonais…) ?",
           "options": [
             "Une conséquence politique",
             "Une cause économique lointaine",
@@ -1571,7 +1571,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q6",
             "type": "mcq",
-            "prompt": "L’exemple de la France sert, dans la leçon, à illustrer :",
+            "prompt": "Après la Première Guerre mondiale, la France perd une part importante de sa population active. Qu’illustre cet exemple ?",
             "options": [
               "La perte de population active, surtout masculine",
               "La victoire de la Triple Entente au Maroc",
@@ -1684,7 +1684,7 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q6",
           "type": "mcq",
-          "prompt": "L’exemple de la France sert, dans la leçon, à illustrer :",
+          "prompt": "Après la Première Guerre mondiale, la France perd une part importante de sa population active. Qu’illustre cet exemple ?",
           "options": [
             "La perte de population active, surtout masculine",
             "La victoire de la Triple Entente au Maroc",

@@ -70,7 +70,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q2",
             "type": "mcq",
-            "prompt": "Dans le tableau de contingence de la leçon, les valeurs du caractère $Y$ (nombre de pièces) sont :",
+            "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d’enfants (de $0$ à $5$), et $Y$, le nombre de pièces de l’appartement (de $1$ à $4$). Dans le tableau de contingence, quelles valeurs prend le caractère $Y$ ?",
             "options": [
               "$0, 1, 2, 3, 4, 5$",
               "$1, 2, 3, 4, 5, 6$",
@@ -91,7 +91,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q3",
             "type": "mcq",
-            "prompt": "Dans le tableau de la leçon, l'effectif du couple $(0 ; 1)$ est :",
+            "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants (en lignes), et $Y$, le nombre de pièces de l'appartement (en colonnes). À l'intersection de la ligne $X = 0$ et de la colonne $Y = 1$, on lit $6$. Quel est l'effectif du couple $(0 ; 1)$ ?",
             "options": [
               "$3$",
               "$6$",
@@ -112,7 +112,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q4",
             "type": "mcq",
-            "prompt": "Dans le tableau de la leçon, combien de ménages ont deux enfants et occupent un appartement de trois pièces ?",
+            "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants, et $Y$, le nombre de pièces de l'appartement. Dans le tableau de contingence, la ligne $X = 2$ contient les effectifs $1$, $10$, $16$ et $3$ pour $Y = 1$, $2$, $3$ et $4$. Combien de ménages ont deux enfants et occupent un appartement de trois pièces ?",
             "options": [
               "$10$",
               "$30$",
@@ -215,7 +215,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q2",
           "type": "mcq",
-          "prompt": "Dans le tableau de contingence de la leçon, les valeurs du caractère $Y$ (nombre de pièces) sont :",
+          "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d’enfants (de $0$ à $5$), et $Y$, le nombre de pièces de l’appartement (de $1$ à $4$). Dans le tableau de contingence, quelles valeurs prend le caractère $Y$ ?",
           "options": [
             "$0, 1, 2, 3, 4, 5$",
             "$1, 2, 3, 4, 5, 6$",
@@ -228,7 +228,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q3",
           "type": "mcq",
-          "prompt": "Dans le tableau de la leçon, l'effectif du couple $(0 ; 1)$ est :",
+          "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants (en lignes), et $Y$, le nombre de pièces de l'appartement (en colonnes). À l'intersection de la ligne $X = 0$ et de la colonne $Y = 1$, on lit $6$. Quel est l'effectif du couple $(0 ; 1)$ ?",
           "options": [
             "$3$",
             "$6$",
@@ -241,7 +241,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q4",
           "type": "mcq",
-          "prompt": "Dans le tableau de la leçon, combien de ménages ont deux enfants et occupent un appartement de trois pièces ?",
+          "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants, et $Y$, le nombre de pièces de l'appartement. Dans le tableau de contingence, la ligne $X = 2$ contient les effectifs $1$, $10$, $16$ et $3$ pour $Y = 1$, $2$, $3$ et $4$. Combien de ménages ont deux enfants et occupent un appartement de trois pièces ?",
           "options": [
             "$10$",
             "$30$",
@@ -1002,7 +1002,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q5",
             "type": "mcq",
-            "prompt": "D'après la remarque de la leçon, la droite d'ajustement de Mayer $(G_1G_2)$ :",
+            "prompt": "Par la méthode de Mayer, on partage un nuage de points en deux sous-nuages de points moyens $G_1$ et $G_2$. Par quel point passe toujours la droite d'ajustement $(G_1G_2)$ ?",
             "options": [
               "Passe par l'origine du repère",
               "Passe par le point moyen $G$ du nuage",
@@ -1144,7 +1144,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q5",
           "type": "mcq",
-          "prompt": "D'après la remarque de la leçon, la droite d'ajustement de Mayer $(G_1G_2)$ :",
+          "prompt": "Par la méthode de Mayer, on partage un nuage de points en deux sous-nuages de points moyens $G_1$ et $G_2$. Par quel point passe toujours la droite d'ajustement $(G_1G_2)$ ?",
           "options": [
             "Passe par l'origine du repère",
             "Passe par le point moyen $G$ du nuage",
@@ -1544,7 +1544,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q1",
             "type": "mcq",
-            "prompt": "D'après la partie « Estimation » de la leçon, l'équation de la droite d'ajustement permet :",
+            "prompt": "Une droite d'ajustement d'un nuage de points a été tracée et son équation calculée. À quoi sert cette équation ?",
             "options": [
               "De calculer une estimation de $y$ connaissant $x$ (ou de $x$ connaissant $y$)",
               "De retrouver le tableau de contingence",
@@ -1739,7 +1739,7 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q1",
           "type": "mcq",
-          "prompt": "D'après la partie « Estimation » de la leçon, l'équation de la droite d'ajustement permet :",
+          "prompt": "Une droite d'ajustement d'un nuage de points a été tracée et son équation calculée. À quoi sert cette équation ?",
           "options": [
             "De calculer une estimation de $y$ connaissant $x$ (ou de $x$ connaissant $y$)",
             "De retrouver le tableau de contingence",

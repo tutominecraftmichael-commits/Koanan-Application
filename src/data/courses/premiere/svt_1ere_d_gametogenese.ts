@@ -1351,7 +1351,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p06_q4",
             "type": "mcq",
-            "prompt": "Le syndrome de Klinefelter, dans le tableau de la leçon, concerne :",
+            "prompt": "Parmi les aberrations portant sur les chromosomes sexuels, qui le syndrome de Klinefelter concerne-t-il ?",
             "options": [
               "Des femelles fertiles",
               "Des mâles stériles, aux testicules réduits et sans spermatogonies",
@@ -1459,7 +1459,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q4",
           "type": "mcq",
-          "prompt": "Le syndrome de Klinefelter, dans le tableau de la leçon, concerne :",
+          "prompt": "Parmi les aberrations portant sur les chromosomes sexuels, qui le syndrome de Klinefelter concerne-t-il ?",
           "options": [
             "Des femelles fertiles",
             "Des mâles stériles, aux testicules réduits et sans spermatogonies",

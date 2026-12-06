@@ -389,7 +389,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q4",
             "type": "mcq",
-            "prompt": "Dans la leçon, les symboles choisis pour l'albinisme sont :",
+            "prompt": "L'albinisme est dû à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
             "options": [
               "Normal S, malade A",
               "Normal a, albinos A",
@@ -518,7 +518,7 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q4",
           "type": "mcq",
-          "prompt": "Dans la leçon, les symboles choisis pour l'albinisme sont :",
+          "prompt": "L'albinisme est dû à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
           "options": [
             "Normal S, malade A",
             "Normal a, albinos A",

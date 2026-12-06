@@ -64,7 +64,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q2",
             "type": "mcq",
-            "prompt": "Les engrais simples cités dans la leçon sont :",
+            "prompt": "Quels sont les engrais chimiques simples, directement assimilables par les plantes ?",
             "options": [
               "Le calcium et l’humus",
               "N, P et K",
@@ -209,7 +209,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q2",
           "type": "mcq",
-          "prompt": "Les engrais simples cités dans la leçon sont :",
+          "prompt": "Quels sont les engrais chimiques simples, directement assimilables par les plantes ?",
           "options": [
             "Le calcium et l’humus",
             "N, P et K",
@@ -611,7 +611,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q1",
             "type": "mcq",
-            "prompt": "Le sol diagnostiqué dans la leçon a un pH de :",
+            "prompt": "Les études pédologiques d’un champ révèlent beaucoup d’ions H+, aucun ion calcium et très peu d’humus. Quel pH peut-on attendre pour ce sol ?",
             "options": [
               "4,5, donc acide",
               "7, donc neutre",
@@ -764,7 +764,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q1",
           "type": "mcq",
-          "prompt": "Le sol diagnostiqué dans la leçon a un pH de :",
+          "prompt": "Les études pédologiques d’un champ révèlent beaucoup d’ions H+, aucun ion calcium et très peu d’humus. Quel pH peut-on attendre pour ce sol ?",
           "options": [
             "4,5, donc acide",
             "7, donc neutre",

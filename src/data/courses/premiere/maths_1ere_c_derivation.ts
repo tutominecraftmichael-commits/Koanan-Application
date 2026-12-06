@@ -153,7 +153,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p01_q6",
             "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{x + 2}{x + 1}$, que vaut $f^\\prime(0)$ d’après les exercices de la leçon ?",
+            "prompt": "Soit $f$ la fonction définie par $f(x) = \\frac{x + 2}{x + 1}$. Que vaut $f^\\prime(0)$ ?",
             "options": [
               "$2$",
               "$1$",
@@ -266,7 +266,7 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p01_q6",
           "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{x + 2}{x + 1}$, que vaut $f^\\prime(0)$ d’après les exercices de la leçon ?",
+          "prompt": "Soit $f$ la fonction définie par $f(x) = \\frac{x + 2}{x + 1}$. Que vaut $f^\\prime(0)$ ?",
           "options": [
             "$2$",
             "$1$",

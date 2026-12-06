@@ -1822,7 +1822,7 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q5",
             "type": "mcq",
-            "prompt": "Quelle est la thèse de Kant dans ce texte ?",
+            "prompt": "Dans la Critique de la raison pure, Kant écrit : « Que toute notre connaissance commence avec l'expérience, cela ne soulève aucun doute », mais « cela ne prouve pas qu'elle dérive toute de l'expérience ». Quelle est sa thèse ?",
             "options": [
               "La connaissance vient uniquement de l'expérience",
               "La connaissance vient uniquement de la raison",
@@ -1943,7 +1943,7 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q5",
           "type": "mcq",
-          "prompt": "Quelle est la thèse de Kant dans ce texte ?",
+          "prompt": "Dans la Critique de la raison pure, Kant écrit : « Que toute notre connaissance commence avec l'expérience, cela ne soulève aucun doute », mais « cela ne prouve pas qu'elle dérive toute de l'expérience ». Quelle est sa thèse ?",
           "options": [
             "La connaissance vient uniquement de l'expérience",
             "La connaissance vient uniquement de la raison",

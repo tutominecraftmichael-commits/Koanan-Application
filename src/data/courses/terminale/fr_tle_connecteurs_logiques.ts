@@ -1263,7 +1263,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q5",
             "type": "mcq",
-            "prompt": "Dans la leçon, « pourvu que » exprime :",
+            "prompt": "Dans la phrase « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail », qu'exprime le connecteur « pourvu que » ?",
             "options": [
               "Le but",
               "La condition",
@@ -1384,7 +1384,7 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q5",
           "type": "mcq",
-          "prompt": "Dans la leçon, « pourvu que » exprime :",
+          "prompt": "Dans la phrase « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail », qu'exprime le connecteur « pourvu que » ?",
           "options": [
             "Le but",
             "La condition",

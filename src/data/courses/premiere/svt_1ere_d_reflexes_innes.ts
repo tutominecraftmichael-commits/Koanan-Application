@@ -1127,7 +1127,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p05_q5",
             "type": "mcq",
-            "prompt": "La conclusion générale de la leçon affirme que les réflexes innés sont effectués :",
+            "prompt": "Le retrait du bras au contact d’un objet brûlant et le réflexe rotulien sont des réflexes innés. Comment l’organisme les effectue-t-il ?",
             "options": [
               "Consciemment, grâce au cerveau",
               "De manière inconsciente, grâce à l’intervention de certains organes",
@@ -1227,7 +1227,7 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q5",
           "type": "mcq",
-          "prompt": "La conclusion générale de la leçon affirme que les réflexes innés sont effectués :",
+          "prompt": "Le retrait du bras au contact d’un objet brûlant et le réflexe rotulien sont des réflexes innés. Comment l’organisme les effectue-t-il ?",
           "options": [
             "Consciemment, grâce au cerveau",
             "De manière inconsciente, grâce à l’intervention de certains organes",

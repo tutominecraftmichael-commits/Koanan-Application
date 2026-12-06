@@ -156,7 +156,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q6",
             "type": "mcq",
-            "prompt": "Avec le tableau du cours ($\\lim_{x \\to +\\infty} f(x) = 1$), que vaut $\\lim_{x \\to -\\infty} f(x^2)$ ?",
+            "prompt": "Soit $f$ une fonction continue sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$, avec $\\lim_{x \\to -\\infty} f(x) = -2$, $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $\\lim_{x \\to -\\infty} f(x^2)$ ?",
             "options": [
               "$-2$",
               "$0$",
@@ -269,7 +269,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q6",
           "type": "mcq",
-          "prompt": "Avec le tableau du cours ($\\lim_{x \\to +\\infty} f(x) = 1$), que vaut $\\lim_{x \\to -\\infty} f(x^2)$ ?",
+          "prompt": "Soit $f$ une fonction continue sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$, avec $\\lim_{x \\to -\\infty} f(x) = -2$, $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $\\lim_{x \\to -\\infty} f(x^2)$ ?",
           "options": [
             "$-2$",
             "$0$",
@@ -393,7 +393,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q3",
             "type": "mcq",
-            "prompt": "Dans l'exemple du cours, quel encadrement de la limite $\\ell$ de $f$ en $+\\infty$ obtient-on ?",
+            "prompt": "Soit $f$ la fonction définie sur $\\mathbb{R}$ telle que $f(0) = 0$ et $f'(x) = \\frac{1}{1+x^2}$. Pour tout $x \\in [1 ; +\\infty[$, on a $f(1) \\leq f(x) \\leq -\\frac{1}{x} + 1 + f(1)$. Quel encadrement de la limite $\\ell$ de $f$ en $+\\infty$ obtient-on ?",
             "options": [
               "$0 \\leq \\ell \\leq 1$",
               "$f(1) \\leq \\ell \\leq 1 + f(1)$",
@@ -530,7 +530,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q3",
           "type": "mcq",
-          "prompt": "Dans l'exemple du cours, quel encadrement de la limite $\\ell$ de $f$ en $+\\infty$ obtient-on ?",
+          "prompt": "Soit $f$ la fonction définie sur $\\mathbb{R}$ telle que $f(0) = 0$ et $f'(x) = \\frac{1}{1+x^2}$. Pour tout $x \\in [1 ; +\\infty[$, on a $f(1) \\leq f(x) \\leq -\\frac{1}{x} + 1 + f(1)$. Quel encadrement de la limite $\\ell$ de $f$ en $+\\infty$ obtient-on ?",
           "options": [
             "$0 \\leq \\ell \\leq 1$",
             "$f(1) \\leq \\ell \\leq 1 + f(1)$",
@@ -973,7 +973,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q3",
             "type": "mcq",
-            "prompt": "Dans l'exemple du cours, $f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Que vaut $f(]-\\infty ; -1])$ ?",
+            "prompt": "Une fonction $f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Que vaut $f(]-\\infty ; -1])$ ?",
             "options": [
               "$[-2 ; 5]$",
               "$]-2 ; 5]$",
@@ -994,7 +994,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
             "type": "mcq",
-            "prompt": "Dans l'exemple du cours, $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $f(]0 ; +\\infty[)$ ?",
+            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $f(]0 ; +\\infty[)$ ?",
             "options": [
               "$]1 ; +\\infty[$",
               "$]-\\infty ; 1[$",
@@ -1015,7 +1015,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q5",
             "type": "mcq",
-            "prompt": "Dans l'exemple du cours, $f$ est continue et strictement décroissante sur $[-1 ; 0[$, avec $f(-1) = 5$ et $\\lim_{x \\to 0^-} f(x) = 1$. Que vaut $f([-1 ; 0[)$ ?",
+            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; 0[$, avec $f(-1) = 5$ et $\\lim_{x \\to 0^-} f(x) = 1$. Que vaut $f([-1 ; 0[)$ ?",
             "options": [
               "$[1 ; 5]$",
               "$]1 ; 5]$",
@@ -1110,7 +1110,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q3",
           "type": "mcq",
-          "prompt": "Dans l'exemple du cours, $f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Que vaut $f(]-\\infty ; -1])$ ?",
+          "prompt": "Une fonction $f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Que vaut $f(]-\\infty ; -1])$ ?",
           "options": [
             "$[-2 ; 5]$",
             "$]-2 ; 5]$",
@@ -1123,7 +1123,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
           "type": "mcq",
-          "prompt": "Dans l'exemple du cours, $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $f(]0 ; +\\infty[)$ ?",
+          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $f(]0 ; +\\infty[)$ ?",
           "options": [
             "$]1 ; +\\infty[$",
             "$]-\\infty ; 1[$",
@@ -1136,7 +1136,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q5",
           "type": "mcq",
-          "prompt": "Dans l'exemple du cours, $f$ est continue et strictement décroissante sur $[-1 ; 0[$, avec $f(-1) = 5$ et $\\lim_{x \\to 0^-} f(x) = 1$. Que vaut $f([-1 ; 0[)$ ?",
+          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; 0[$, avec $f(-1) = 5$ et $\\lim_{x \\to 0^-} f(x) = 1$. Que vaut $f([-1 ; 0[)$ ?",
           "options": [
             "$[1 ; 5]$",
             "$]1 ; 5]$",
@@ -1289,7 +1289,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q4",
             "type": "mcq",
-            "prompt": "Dans l'exemple du cours, $f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$ et $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ admet-elle une solution ?",
+            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$ et $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ admet-elle une solution ?",
             "options": [
               "Oui, une unique solution",
               "Oui, deux solutions",
@@ -1418,7 +1418,7 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q4",
           "type": "mcq",
-          "prompt": "Dans l'exemple du cours, $f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$ et $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ admet-elle une solution ?",
+          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$ et $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ admet-elle une solution ?",
           "options": [
             "Oui, une unique solution",
             "Oui, deux solutions",

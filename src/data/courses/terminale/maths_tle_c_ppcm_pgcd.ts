@@ -1522,7 +1522,7 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q1",
             "type": "mcq",
-            "prompt": "Dans le codage de la leçon, quel numéro correspond à la lettre N ?",
+            "prompt": "Pour coder un message, on numérote les lettres de l'alphabet : $A = 0$, $B = 1$, $\\ldots$, $Z = 25$. Quel numéro correspond à la lettre N ?",
             "options": [
               "$11$",
               "$13$",
@@ -1676,7 +1676,7 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q1",
           "type": "mcq",
-          "prompt": "Dans le codage de la leçon, quel numéro correspond à la lettre N ?",
+          "prompt": "Pour coder un message, on numérote les lettres de l'alphabet : $A = 0$, $B = 1$, $\\ldots$, $Z = 25$. Quel numéro correspond à la lettre N ?",
           "options": [
             "$11$",
             "$13$",

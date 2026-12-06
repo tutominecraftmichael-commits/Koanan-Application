@@ -1798,7 +1798,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q1",
             "type": "mcq",
-            "prompt": "Dans le modèle de la leçon, quels sont les trois types de tirage de boules distingués ?",
+            "prompt": "Pour dénombrer, on ramène souvent un problème au modèle d'une urne de $n$ boules dont on tire $p$ boules. Quels sont les trois types de tirage distingués ?",
             "options": [
               "Simultané, successif avec remise, successif sans remise",
               "Simple, double, triple",
@@ -1951,7 +1951,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q1",
           "type": "mcq",
-          "prompt": "Dans le modèle de la leçon, quels sont les trois types de tirage de boules distingués ?",
+          "prompt": "Pour dénombrer, on ramène souvent un problème au modèle d'une urne de $n$ boules dont on tire $p$ boules. Quels sont les trois types de tirage distingués ?",
           "options": [
             "Simultané, successif avec remise, successif sans remise",
             "Simple, double, triple",

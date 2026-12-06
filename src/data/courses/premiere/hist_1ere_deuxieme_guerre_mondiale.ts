@@ -699,7 +699,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q5",
             "type": "mcq",
-            "prompt": "Le fascisme est associé, dans la leçon, à :",
+            "prompt": "Avant la Deuxième Guerre mondiale, à quel dirigeant et à quel pays associe-t-on le fascisme ?",
             "options": [
               "Mussolini en Italie",
               "Hitler en Allemagne",
@@ -820,7 +820,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q5",
           "type": "mcq",
-          "prompt": "Le fascisme est associé, dans la leçon, à :",
+          "prompt": "Avant la Deuxième Guerre mondiale, à quel dirigeant et à quel pays associe-t-on le fascisme ?",
           "options": [
             "Mussolini en Italie",
             "Hitler en Allemagne",
@@ -1267,7 +1267,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q5",
             "type": "mcq",
-            "prompt": "Dans la liste des camps de la leçon, l’URSS de Staline est classée parmi :",
+            "prompt": "En août 1939, l’URSS signe un pacte de non-agression avec l’Allemagne. Pendant la Deuxième Guerre mondiale, dans quel camp l’URSS de Staline se range-t-elle finalement ?",
             "options": [
               "Les puissances de l’Axe",
               "Les Alliés",
@@ -1388,7 +1388,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q5",
           "type": "mcq",
-          "prompt": "Dans la liste des camps de la leçon, l’URSS de Staline est classée parmi :",
+          "prompt": "En août 1939, l’URSS signe un pacte de non-agression avec l’Allemagne. Pendant la Deuxième Guerre mondiale, dans quel camp l’URSS de Staline se range-t-elle finalement ?",
           "options": [
             "Les puissances de l’Axe",
             "Les Alliés",
@@ -1551,7 +1551,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q5",
             "type": "mcq",
-            "prompt": "Dans le récit de la leçon, la situation de la minorité allemande de Dantzig sert à Hitler de :",
+            "prompt": "En 1939, Hitler affirme que la minorité allemande de Dantzig est atrocement maltraitée. À quoi lui sert cette affirmation ?",
             "options": [
               "Traité de paix",
               "Prétexte pour exiger le retour de Dantzig",
@@ -1672,7 +1672,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q5",
           "type": "mcq",
-          "prompt": "Dans le récit de la leçon, la situation de la minorité allemande de Dantzig sert à Hitler de :",
+          "prompt": "En 1939, Hitler affirme que la minorité allemande de Dantzig est atrocement maltraitée. À quoi lui sert cette affirmation ?",
           "options": [
             "Traité de paix",
             "Prétexte pour exiger le retour de Dantzig",
@@ -2035,7 +2035,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q1",
             "type": "mcq",
-            "prompt": "Le déclin de l’Europe signifie, dans la leçon, que :",
+            "prompt": "Que signifie le « déclin de l’Europe » à la fin de la Deuxième Guerre mondiale ?",
             "options": [
               "L’Europe devient la seule puissance mondiale",
               "L’Europe ruinée cède la domination à l’URSS et aux États-Unis",
@@ -2188,7 +2188,7 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q1",
           "type": "mcq",
-          "prompt": "Le déclin de l’Europe signifie, dans la leçon, que :",
+          "prompt": "Que signifie le « déclin de l’Europe » à la fin de la Deuxième Guerre mondiale ?",
           "options": [
             "L’Europe devient la seule puissance mondiale",
             "L’Europe ruinée cède la domination à l’URSS et aux États-Unis",

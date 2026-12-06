@@ -68,7 +68,7 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q2",
             "type": "mcq",
-            "prompt": "Parmi les fonctions suivantes, laquelle est paire d’après les exemples de la leçon ?",
+            "prompt": "Une fonction $f$ est paire lorsque $f(-x) = f(x)$ pour tout $x$ de son ensemble de définition. Parmi les fonctions suivantes, laquelle est paire ?",
             "options": [
               "$x \\mapsto x^3$",
               "$x \\mapsto \\sin x$",
@@ -213,7 +213,7 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q2",
           "type": "mcq",
-          "prompt": "Parmi les fonctions suivantes, laquelle est paire d’après les exemples de la leçon ?",
+          "prompt": "Une fonction $f$ est paire lorsque $f(-x) = f(x)$ pour tout $x$ de son ensemble de définition. Parmi les fonctions suivantes, laquelle est paire ?",
           "options": [
             "$x \\mapsto x^3$",
             "$x \\mapsto \\sin x$",
@@ -356,7 +356,7 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q2",
             "type": "mcq",
-            "prompt": "Parmi les fonctions suivantes, laquelle est impaire d’après les exemples de la leçon ?",
+            "prompt": "Une fonction $f$ est impaire lorsque $f(-x) = -f(x)$ pour tout $x$ de son ensemble de définition. Parmi les fonctions suivantes, laquelle est impaire ?",
             "options": [
               "$x \\mapsto |x|$",
               "$x \\mapsto \\cos x$",
@@ -501,7 +501,7 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q2",
           "type": "mcq",
-          "prompt": "Parmi les fonctions suivantes, laquelle est impaire d’après les exemples de la leçon ?",
+          "prompt": "Une fonction $f$ est impaire lorsque $f(-x) = -f(x)$ pour tout $x$ de son ensemble de définition. Parmi les fonctions suivantes, laquelle est impaire ?",
           "options": [
             "$x \\mapsto |x|$",
             "$x \\mapsto \\cos x$",
@@ -1605,7 +1605,7 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q6",
             "type": "mcq",
-            "prompt": "D’après la situation complexe, le nombre d’ampoules à fabriquer pour minimiser le coût de production est :",
+            "prompt": "Le coût de production de $x$ ampoules est $U(x) = x - 10 + \\frac{900}{x}$ pour $x \\in [10 ; 100]$, avec $U’(x) = \\frac{(x - 30)(x + 30)}{x^2}$. Combien d’ampoules faut-il fabriquer pour que ce coût soit minimal ?",
             "options": [
               "$10$",
               "$50$",
@@ -1718,7 +1718,7 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q6",
           "type": "mcq",
-          "prompt": "D’après la situation complexe, le nombre d’ampoules à fabriquer pour minimiser le coût de production est :",
+          "prompt": "Le coût de production de $x$ ampoules est $U(x) = x - 10 + \\frac{900}{x}$ pour $x \\in [10 ; 100]$, avec $U’(x) = \\frac{(x - 30)(x + 30)}{x^2}$. Combien d’ampoules faut-il fabriquer pour que ce coût soit minimal ?",
           "options": [
             "$10$",
             "$50$",

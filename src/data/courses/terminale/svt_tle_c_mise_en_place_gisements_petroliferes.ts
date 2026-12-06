@@ -84,12 +84,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q3",
             "type": "mcq",
-            "prompt": "Quelle est la largeur du plateau continental indiquée dans la leçon ?",
+            "prompt": "En Côte d'Ivoire, les gisements pétrolifères se trouvent en grande partie dans le bassin sédimentaire marin, situé sur le plateau continental. Quelle est la largeur de ce plateau ?",
             "options": [
               "3 km",
               "30 km",
               "300 km",
-              "Elle n'est pas indiquée"
+              "1 000 km"
             ],
             "correctAnswerIndex": 1,
             "explanation": "Le texte précise que le bassin marin est situé sur le plateau continental, d'une largeur de 30 km."
@@ -105,7 +105,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q4",
             "type": "mcq",
-            "prompt": "Les roches encaissantes citées dans la leçon sont :",
+            "prompt": "Le pétrole et le gaz se trouvent dans des roches sédimentaires appelées roches encaissantes. Lesquelles en sont des exemples ?",
             "options": [
               "Le granite et le basalte",
               "Le sable, le grès et l'argile",
@@ -221,12 +221,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q3",
           "type": "mcq",
-          "prompt": "Quelle est la largeur du plateau continental indiquée dans la leçon ?",
+          "prompt": "En Côte d'Ivoire, les gisements pétrolifères se trouvent en grande partie dans le bassin sédimentaire marin, situé sur le plateau continental. Quelle est la largeur de ce plateau ?",
           "options": [
             "3 km",
             "30 km",
             "300 km",
-            "Elle n'est pas indiquée"
+            "1 000 km"
           ],
           "correctAnswerIndex": 1,
           "explanation": "Le texte précise que le bassin marin est situé sur le plateau continental, d'une largeur de 30 km."
@@ -234,7 +234,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q4",
           "type": "mcq",
-          "prompt": "Les roches encaissantes citées dans la leçon sont :",
+          "prompt": "Le pétrole et le gaz se trouvent dans des roches sédimentaires appelées roches encaissantes. Lesquelles en sont des exemples ?",
           "options": [
             "Le granite et le basalte",
             "Le sable, le grès et l'argile",

@@ -680,7 +680,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q3",
             "type": "mcq",
-            "prompt": "Pour ce système, que vaut $D_x$ ?",
+            "prompt": "On résout par les déterminants le système formé de $x + 2y = 5$ et $3x - y = -2$. Que vaut $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres ?",
             "options": [
               "$-17$",
               "$-7$",
@@ -722,7 +722,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q5",
             "type": "mcq",
-            "prompt": "Pourquoi ce système n’admet-il aucune solution ?",
+            "prompt": "Le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ a un déterminant nul, et le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième. Pourquoi ce système n’admet-il aucune solution ?",
             "options": [
               "Parce que la méthode du déterminant est interdite",
               "Parce que son déterminant vaut $-7$",
@@ -817,7 +817,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q3",
           "type": "mcq",
-          "prompt": "Pour ce système, que vaut $D_x$ ?",
+          "prompt": "On résout par les déterminants le système formé de $x + 2y = 5$ et $3x - y = -2$. Que vaut $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres ?",
           "options": [
             "$-17$",
             "$-7$",
@@ -843,7 +843,7 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q5",
           "type": "mcq",
-          "prompt": "Pourquoi ce système n’admet-il aucune solution ?",
+          "prompt": "Le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ a un déterminant nul, et le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième. Pourquoi ce système n’admet-il aucune solution ?",
           "options": [
             "Parce que la méthode du déterminant est interdite",
             "Parce que son déterminant vaut $-7$",

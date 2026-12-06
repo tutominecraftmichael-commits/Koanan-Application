@@ -435,7 +435,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q6",
             "type": "mcq",
-            "prompt": "La révolution des transports citée dans la leçon comprend :",
+            "prompt": "Au XIXe siècle, en quoi consiste la révolution des transports ?",
             "options": [
               "L'ouverture des canaux de Suez et de Panama",
               "La seule invention du vaccin",
@@ -548,7 +548,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q6",
           "type": "mcq",
-          "prompt": "La révolution des transports citée dans la leçon comprend :",
+          "prompt": "Au XIXe siècle, en quoi consiste la révolution des transports ?",
           "options": [
             "L'ouverture des canaux de Suez et de Panama",
             "La seule invention du vaccin",
@@ -676,7 +676,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q4",
             "type": "mcq",
-            "prompt": "D'après le tableau de la leçon, la première révolution entraîne :",
+            "prompt": "Sur le plan social, qu’entraîne la première révolution industrielle (Royaume-Uni, 1780-1810) ?",
             "options": [
               "Une baisse de la population urbaine",
               "Un retour massif à l'artisanat",
@@ -805,7 +805,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q4",
           "type": "mcq",
-          "prompt": "D'après le tableau de la leçon, la première révolution entraîne :",
+          "prompt": "Sur le plan social, qu’entraîne la première révolution industrielle (Royaume-Uni, 1780-1810) ?",
           "options": [
             "Une baisse de la population urbaine",
             "Un retour massif à l'artisanat",
@@ -1546,7 +1546,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q5",
             "type": "mcq",
-            "prompt": "Selon les exercices de la leçon, la croissance démographique est :",
+            "prompt": "Quel lien y a-t-il entre la croissance démographique du XIXe siècle et les révolutions industrielles ?",
             "options": [
               "Sans lien avec les révolutions industrielles",
               "Uniquement une cause externe",
@@ -1667,7 +1667,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q5",
           "type": "mcq",
-          "prompt": "Selon les exercices de la leçon, la croissance démographique est :",
+          "prompt": "Quel lien y a-t-il entre la croissance démographique du XIXe siècle et les révolutions industrielles ?",
           "options": [
             "Sans lien avec les révolutions industrielles",
             "Uniquement une cause externe",

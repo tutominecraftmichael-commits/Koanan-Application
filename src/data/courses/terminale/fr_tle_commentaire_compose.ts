@@ -396,7 +396,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q4",
             "type": "mcq",
-            "prompt": "Les mots « rayonnant », « dorées » et « lumineuses » relèvent, dans le tableau de la leçon, du :",
+            "prompt": "Dans le poème « Le palais hanté », les mots « gloire », « rayonnant », « dorées », « lumineuses » et « s'empourprait » montrent la beauté éclatante du palais. De quel champ lexical relèvent « rayonnant », « dorées » et « lumineuses » ?",
             "options": [
               "Champ lexical de la mort",
               "Champ lexical de la réminiscence",
@@ -525,7 +525,7 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q4",
           "type": "mcq",
-          "prompt": "Les mots « rayonnant », « dorées » et « lumineuses » relèvent, dans le tableau de la leçon, du :",
+          "prompt": "Dans le poème « Le palais hanté », les mots « gloire », « rayonnant », « dorées », « lumineuses » et « s'empourprait » montrent la beauté éclatante du palais. De quel champ lexical relèvent « rayonnant », « dorées » et « lumineuses » ?",
           "options": [
             "Champ lexical de la mort",
             "Champ lexical de la réminiscence",

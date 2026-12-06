@@ -435,7 +435,7 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch1_p2_q4',
               type: 'mcq',
-              prompt: 'D’après le tableau ci-dessus (arrivées de clients en 10 min), que vaut $F(3{,}7)$ et quelle est la proportion d’intervalles vérifiant $2 < X \\le 5$ ?',
+              prompt: 'Sur $100$ intervalles de 10 min, le nombre $X$ d’arrivées de clients à un guichet a pour fréquences : $1 \\to 0{,}15$, $2 \\to 0{,}25$, $3 \\to 0{,}26$, $4 \\to 0{,}20$, $5 \\to 0{,}07$, $6 \\to 0{,}07$. Que vaut $F(3{,}7)$ et quelle est la proportion d’intervalles vérifiant $2 < X \\le 5$ ?',
               options: [
                 '$F(3{,}7) = 0{,}86$ et $P(2 < X \\le 5) = 0{,}78$.',
                 '$F(3{,}7) = 0{,}66$ et $P(2 < X \\le 5) = F(5) - F(2) = 0{,}93 - 0{,}40 = 0{,}53$.',
@@ -1482,7 +1482,7 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p3_q6',
               type: 'mcq',
-              prompt: 'Dans l’exemple précédent ($\\{4, 6, 7, 8, 9, 10, 11, 13, 14, 16, 35\\}$, $B_{\\sup} = 24{,}5$), à quelle abscisse exacte s’arrête la **moustache droite** du diagramme de Tukey ?',
+              prompt: 'Pour la série triée $\\{4, 6, 7, 8, 9, 10, 11, 13, 14, 16, 35\\}$, on a $Q_1 = 7$, $Q_3 = 14$ et $B_{\\sup} = 24{,}5$. À quelle abscisse exacte s’arrête la **moustache droite** du diagramme de Tukey ?',
               options: [
                 '$35$',
                 '$24{,}5$',
@@ -1714,7 +1714,7 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch3_p1_q6',
               type: 'mcq',
-              prompt: 'Dans cette même série de $400$ œufs ($N_3 = 128$ à $53$ g, classe $[53, 58[$ d’effectif $n_4 = 112$ et $N_4 = 240$), quelle est la **médiane** $Me$ ?',
+              prompt: 'Sur une ponte de $400$ œufs, l’effectif cumulé vaut $N_3 = 128$ jusqu’à $53$ g ; la classe $[53, 58[$ a pour effectif $n_4 = 112$, avec $N_4 = 240$. Quelle est la **médiane** $Me$ ?',
               options: [
                 '$53 + 5 \\times \\frac{200 - 128}{112} \\approx 56{,}21$ g',
                 '$53 + 5 \\times \\frac{200 - 240}{112}$',
@@ -2505,7 +2505,7 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p1_q1',
               type: 'mcq',
-              prompt: 'D’après le tableau de contingence ci-dessus, quelle est la **fréquence conjointe** $f_{\\text{Safari}, \\text{Mac}}$ et la **fréquence marginale** $f_{\\text{Safari}, \\bullet}$ ?',
+              prompt: 'Sur $113\\,457$ visiteurs d’un site web, $7\\,084$ utilisent Safari, dont $6\\,416$ sous Mac ($12\\,057$ visiteurs sous Mac au total). Quelle est la **fréquence conjointe** $f_{\\text{Safari}, \\text{Mac}}$ et la **fréquence marginale** $f_{\\text{Safari}, \\bullet}$ ?',
               options: [
                 '$f_{\\text{Safari}, \\text{Mac}} = \\frac{6\\,416}{113\\,457} \\approx 5{,}65\\%$ et $f_{\\text{Safari}, \\bullet} = \\frac{7\\,084}{113\\,457} \\approx 6{,}24\\%$.',
                 '$f_{\\text{Safari}, \\text{Mac}} = \\frac{6\\,416}{12\\,057} \\approx 53{,}21\\%$ et $f_{\\text{Safari}, \\bullet} = 6{,}24\\%$.',
@@ -2645,7 +2645,7 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p1_q6',
               type: 'mcq',
-              prompt: 'Dans l’exemple précédent ($300$ Social avec $30$ achats ; $200$ Recherche avec $40$ achats ; total $500$), pourquoi un tuyau d’orgue des **profils conditionnels** ($10\\%$ vs $20\\%$) révèle-t-il l’absence d’indépendance ?',
+              prompt: 'Un site compare $2$ canaux sur $500$ visiteurs : $300$ via le canal Social, dont $30$ achètent, et $200$ via le canal Recherche, dont $40$ achètent (taux global $14\\%$). Pourquoi un tuyau d’orgue des **profils conditionnels** ($10\\%$ contre $20\\%$) révèle-t-il l’absence d’indépendance ?',
               options: [
                 'Parce que les hauteurs des barres d’achat ($10\\%$ et $20\\%$) diffèrent nettement d’un canal à l’autre au lieu d’être toutes égales au taux marginal $14\\%$.',
                 'Parce que $300 \\neq 200$.',

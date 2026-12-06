@@ -914,7 +914,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q2",
             "type": "mcq",
-            "prompt": "Parmi les conditions suivantes, laquelle figure dans la leçon ?",
+            "prompt": "Parmi ces propositions, laquelle est une condition de mise en place d'un réflexe conditionnel chez un animal ?",
             "options": [
               "L’animal doit être endormi",
               "L’animal doit être stressé pour mieux apprendre",
@@ -1059,7 +1059,7 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q2",
           "type": "mcq",
-          "prompt": "Parmi les conditions suivantes, laquelle figure dans la leçon ?",
+          "prompt": "Parmi ces propositions, laquelle est une condition de mise en place d'un réflexe conditionnel chez un animal ?",
           "options": [
             "L’animal doit être endormi",
             "L’animal doit être stressé pour mieux apprendre",

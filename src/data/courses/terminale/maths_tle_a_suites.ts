@@ -979,7 +979,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q1",
             "type": "mcq",
-            "prompt": "La propriété de sens de variation énoncée dans la leçon s'applique aux suites géométriques :",
+            "prompt": "La règle « si $0 < q < 1$, la suite est décroissante ; si $q > 1$, elle est croissante » s’applique aux suites géométriques de raison $q$ :",
             "options": [
               "De raison négative",
               "À termes positifs",
@@ -1153,7 +1153,7 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q1",
           "type": "mcq",
-          "prompt": "La propriété de sens de variation énoncée dans la leçon s'applique aux suites géométriques :",
+          "prompt": "La règle « si $0 < q < 1$, la suite est décroissante ; si $q > 1$, elle est croissante » s’applique aux suites géométriques de raison $q$ :",
           "options": [
             "De raison négative",
             "À termes positifs",

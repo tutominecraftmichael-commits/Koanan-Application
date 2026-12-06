@@ -698,7 +698,7 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q5",
             "type": "mcq",
-            "prompt": "L'opinion est qualifiée dans la leçon de :",
+            "prompt": "Pour Gaston Bachelard, l’opinion prend les besoins pour des connaissances. Comment la qualifie-t-il ?",
             "options": [
               "Véritable obstacle épistémologique",
               "Connaissance approchée",
@@ -819,7 +819,7 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q5",
           "type": "mcq",
-          "prompt": "L'opinion est qualifiée dans la leçon de :",
+          "prompt": "Pour Gaston Bachelard, l’opinion prend les besoins pour des connaissances. Comment la qualifie-t-il ?",
           "options": [
             "Véritable obstacle épistémologique",
             "Connaissance approchée",
@@ -898,7 +898,7 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q1",
             "type": "mcq",
-            "prompt": "Sartre est notamment connu dans la leçon pour avoir :",
+            "prompt": "Pour quel fait Jean-Paul Sartre (1905-1980) est-il notamment connu ?",
             "options": [
               "Refusé le prix Nobel de littérature obtenu en 1964",
               "Fondé l'école sceptique",
@@ -1051,7 +1051,7 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q1",
           "type": "mcq",
-          "prompt": "Sartre est notamment connu dans la leçon pour avoir :",
+          "prompt": "Pour quel fait Jean-Paul Sartre (1905-1980) est-il notamment connu ?",
           "options": [
             "Refusé le prix Nobel de littérature obtenu en 1964",
             "Fondé l'école sceptique",

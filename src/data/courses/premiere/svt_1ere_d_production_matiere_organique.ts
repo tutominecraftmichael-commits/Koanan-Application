@@ -333,7 +333,7 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p02_q3",
             "type": "mcq",
-            "prompt": "Dans la leçon, le dioxyde de carbone de l’air est présenté comme :",
+            "prompt": "Quand on augmente la teneur en dioxyde de carbone de l’air (température et éclairement constants), le dégagement de dioxygène d’une plante augmente, puis plafonne. Quel rôle joue le dioxyde de carbone pour la photosynthèse ?",
             "options": [
               "Un facteur toujours en excès",
               "Un facteur limitant pour l’activité photosynthétique",
@@ -449,7 +449,7 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p02_q3",
           "type": "mcq",
-          "prompt": "Dans la leçon, le dioxyde de carbone de l’air est présenté comme :",
+          "prompt": "Quand on augmente la teneur en dioxyde de carbone de l’air (température et éclairement constants), le dégagement de dioxygène d’une plante augmente, puis plafonne. Quel rôle joue le dioxyde de carbone pour la photosynthèse ?",
           "options": [
             "Un facteur toujours en excès",
             "Un facteur limitant pour l’activité photosynthétique",

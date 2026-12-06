@@ -112,7 +112,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q4",
             "type": "mcq",
-            "prompt": "Quelle est la conclusion de l’exemple 2 pour $g(x) = \\sqrt{x}$ en $0$ ?",
+            "prompt": "Pour $g(x) = \\sqrt{x}$, le taux d’accroissement en $0$ vaut $\\frac{1}{\\sqrt{x}}$ pour $x > 0$ et tend vers $+\\infty$ quand $x$ tend vers $0$. Quelle conclusion en tirer ?",
             "options": [
               "$g$ est dérivable en $0$ et $g'(0) = 0$",
               "$g$ est dérivable en $0$ et $g'(0) = 1$",
@@ -241,7 +241,7 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q4",
           "type": "mcq",
-          "prompt": "Quelle est la conclusion de l’exemple 2 pour $g(x) = \\sqrt{x}$ en $0$ ?",
+          "prompt": "Pour $g(x) = \\sqrt{x}$, le taux d’accroissement en $0$ vaut $\\frac{1}{\\sqrt{x}}$ pour $x > 0$ et tend vers $+\\infty$ quand $x$ tend vers $0$. Quelle conclusion en tirer ?",
           "options": [
             "$g$ est dérivable en $0$ et $g'(0) = 0$",
             "$g$ est dérivable en $0$ et $g'(0) = 1$",

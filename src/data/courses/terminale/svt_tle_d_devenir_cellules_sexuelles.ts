@@ -487,7 +487,7 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q7",
             "type": "mcq",
-            "prompt": "Quelle est la dernière étape de la fécondation listée dans la leçon ?",
+            "prompt": "La fécondation comporte quatre étapes, données ici dans le désordre : la pénétration d’un spermatozoïde, la caryogamie, la migration des gamètes et la rencontre des gamètes. Laquelle vient en dernier ?",
             "options": [
               "La migration des gamètes",
               "La rencontre des gamètes",
@@ -613,7 +613,7 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q7",
           "type": "mcq",
-          "prompt": "Quelle est la dernière étape de la fécondation listée dans la leçon ?",
+          "prompt": "La fécondation comporte quatre étapes, données ici dans le désordre : la pénétration d’un spermatozoïde, la caryogamie, la migration des gamètes et la rencontre des gamètes. Laquelle vient en dernier ?",
           "options": [
             "La migration des gamètes",
             "La rencontre des gamètes",

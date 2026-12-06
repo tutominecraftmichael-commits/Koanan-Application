@@ -1227,7 +1227,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q3",
             "type": "mcq",
-            "prompt": "Dans l'exemple, les vers V9 à V11 et V12 à V14 forment :",
+            "prompt": "Un poème de 14 vers est réparti en V1 à V4, V5 à V8, V9 à V11 et V12 à V14. Que forment les vers V9 à V11 et V12 à V14 ?",
             "options": [
               "Deux quatrains",
               "Un distique et un quatrain",
@@ -1364,7 +1364,7 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q3",
           "type": "mcq",
-          "prompt": "Dans l'exemple, les vers V9 à V11 et V12 à V14 forment :",
+          "prompt": "Un poème de 14 vers est réparti en V1 à V4, V5 à V8, V9 à V11 et V12 à V14. Que forment les vers V9 à V11 et V12 à V14 ?",
           "options": [
             "Deux quatrains",
             "Un distique et un quatrain",

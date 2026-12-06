@@ -615,7 +615,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q1",
             "type": "mcq",
-            "prompt": "La Shoah désigne, dans la leçon :",
+            "prompt": "Que désigne la Shoah ?",
             "options": [
               "La répression coloniale en Côte d’Ivoire",
               "L’extermination systématique des Juifs d’Europe par l’Allemagne nazie",
@@ -768,7 +768,7 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q1",
           "type": "mcq",
-          "prompt": "La Shoah désigne, dans la leçon :",
+          "prompt": "Que désigne la Shoah ?",
           "options": [
             "La répression coloniale en Côte d’Ivoire",
             "L’extermination systématique des Juifs d’Europe par l’Allemagne nazie",
@@ -1288,12 +1288,12 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q6",
             "type": "mcq",
-            "prompt": "Selon la conclusion de la leçon, le génocide le plus meurtrier est :",
+            "prompt": "Plusieurs génocides ont eu lieu au XXe siècle, sur tous les continents. Sur 8 300 000 Juifs vivant en Europe en 1939, 5 978 000 ont péri. Quel est le génocide le plus meurtrier du XXe siècle ?",
             "options": [
               "Celui des Juifs",
               "La répression coloniale en Côte d’Ivoire",
               "Le massacre de Srebrenica",
-              "Aucun génocide n’est cité"
+              "Aucun génocide ne peut être comparé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le génocide des Juifs est présenté comme le plus meurtrier dans la conclusion."
@@ -1401,12 +1401,12 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q6",
           "type": "mcq",
-          "prompt": "Selon la conclusion de la leçon, le génocide le plus meurtrier est :",
+          "prompt": "Plusieurs génocides ont eu lieu au XXe siècle, sur tous les continents. Sur 8 300 000 Juifs vivant en Europe en 1939, 5 978 000 ont péri. Quel est le génocide le plus meurtrier du XXe siècle ?",
           "options": [
             "Celui des Juifs",
             "La répression coloniale en Côte d’Ivoire",
             "Le massacre de Srebrenica",
-            "Aucun génocide n’est cité"
+            "Aucun génocide ne peut être comparé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le génocide des Juifs est présenté comme le plus meurtrier dans la conclusion."

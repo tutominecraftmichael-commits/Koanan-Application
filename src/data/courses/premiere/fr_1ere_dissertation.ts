@@ -69,7 +69,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q2",
             "type": "mcq",
-            "prompt": "Le sujet 1 de la leçon relève du modèle :",
+            "prompt": "Le sujet de dissertation « Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois) relève du modèle :",
             "options": [
               "De la consigne sans citation adressée directement au candidat",
               "Du jugement donné sous la forme d’une citation avec le nom de l’auteur",
@@ -214,7 +214,7 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q2",
           "type": "mcq",
-          "prompt": "Le sujet 1 de la leçon relève du modèle :",
+          "prompt": "Le sujet de dissertation « Toute littérature participe d’une civilisation, aucun livre ne sort des battements d’un cœur. Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois) relève du modèle :",
           "options": [
             "De la consigne sans citation adressée directement au candidat",
             "Du jugement donné sous la forme d’une citation avec le nom de l’auteur",

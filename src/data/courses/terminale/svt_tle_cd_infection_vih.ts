@@ -152,7 +152,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p01_q6",
             "type": "mcq",
-            "prompt": "Selon la conclusion de la leçon, la structure du VIH est particulière à cause :",
+            "prompt": "Le VIH, virus du SIDA, a une structure particulière. À quoi est due cette particularité ?",
             "options": [
               "De sa très grande taille",
               "De protéines spécifiques sur sa membrane",
@@ -265,7 +265,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q6",
           "type": "mcq",
-          "prompt": "Selon la conclusion de la leçon, la structure du VIH est particulière à cause :",
+          "prompt": "Le VIH, virus du SIDA, a une structure particulière. À quoi est due cette particularité ?",
           "options": [
             "De sa très grande taille",
             "De protéines spécifiques sur sa membrane",
@@ -1003,7 +1003,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p04_q6",
             "type": "mcq",
-            "prompt": "En phase III, selon les courbes de la leçon :",
+            "prompt": "Chez un patient infecté, on suit de la contamination à la mort la quantité de VIH, de LT4 et d'anticorps anti-VIH. Comment évoluent-elles en phase III (SIDA déclaré, au-delà de 56 mois) ?",
             "options": [
               "Le VIH diminue et les LT4 augmentent",
               "Le VIH et les LT4 augmentent ensemble",
@@ -1116,7 +1116,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q6",
           "type": "mcq",
-          "prompt": "En phase III, selon les courbes de la leçon :",
+          "prompt": "Chez un patient infecté, on suit de la contamination à la mort la quantité de VIH, de LT4 et d'anticorps anti-VIH. Comment évoluent-elles en phase III (SIDA déclaré, au-delà de 56 mois) ?",
           "options": [
             "Le VIH diminue et les LT4 augmentent",
             "Le VIH et les LT4 augmentent ensemble",

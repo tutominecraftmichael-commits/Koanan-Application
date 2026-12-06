@@ -1031,7 +1031,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q5",
             "type": "mcq",
-            "prompt": "Quelle expression indique, selon la remarque de la leçon, que le modèle est l'équiprobabilité ?",
+            "prompt": "Dans un énoncé de probabilités, quelle expression indique que le modèle à utiliser est l’équiprobabilité ?",
             "options": [
               "« Dé pipé »",
               "« Boules indiscernables au toucher »",
@@ -1152,7 +1152,7 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q5",
           "type": "mcq",
-          "prompt": "Quelle expression indique, selon la remarque de la leçon, que le modèle est l'équiprobabilité ?",
+          "prompt": "Dans un énoncé de probabilités, quelle expression indique que le modèle à utiliser est l’équiprobabilité ?",
           "options": [
             "« Dé pipé »",
             "« Boules indiscernables au toucher »",

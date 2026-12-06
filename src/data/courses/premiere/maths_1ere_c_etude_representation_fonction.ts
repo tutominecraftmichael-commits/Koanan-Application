@@ -69,7 +69,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q2",
             "type": "mcq",
-            "prompt": "Laquelle de ces fonctions est paire d’après les exemples de la leçon ?",
+            "prompt": "Une fonction $f$ est paire lorsque $f(-x) = f(x)$ pour tout $x$ de son ensemble de définition. Laquelle de ces fonctions est paire ?",
             "options": [
               "$x \\mapsto x^3$",
               "$x \\mapsto \\sin x$",
@@ -214,7 +214,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q2",
           "type": "mcq",
-          "prompt": "Laquelle de ces fonctions est paire d’après les exemples de la leçon ?",
+          "prompt": "Une fonction $f$ est paire lorsque $f(-x) = f(x)$ pour tout $x$ de son ensemble de définition. Laquelle de ces fonctions est paire ?",
           "options": [
             "$x \\mapsto x^3$",
             "$x \\mapsto \\sin x$",
@@ -358,7 +358,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q2",
             "type": "mcq",
-            "prompt": "Laquelle de ces fonctions est impaire d’après les exemples de la leçon ?",
+            "prompt": "Une fonction $f$ est impaire lorsque $f(-x) = -f(x)$ pour tout $x$ de son ensemble de définition. Laquelle de ces fonctions est impaire ?",
             "options": [
               "$x \\mapsto x^3$",
               "$x \\mapsto |x|$",
@@ -503,7 +503,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q2",
           "type": "mcq",
-          "prompt": "Laquelle de ces fonctions est impaire d’après les exemples de la leçon ?",
+          "prompt": "Une fonction $f$ est impaire lorsque $f(-x) = -f(x)$ pour tout $x$ de son ensemble de définition. Laquelle de ces fonctions est impaire ?",
           "options": [
             "$x \\mapsto x^3$",
             "$x \\mapsto |x|$",
@@ -960,7 +960,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q3",
             "type": "mcq",
-            "prompt": "La période de $x \\mapsto \\sin(2x)$ établie dans la leçon est :",
+            "prompt": "On sait que la fonction sinus est périodique de période $2\\pi$. Quelle est la période de la fonction $x \\mapsto \\sin(2x)$, définie sur $\\mathbb{R}$ ?",
             "options": [
               "$2\\pi$",
               "$\\frac{\\pi}{2}$",
@@ -1097,7 +1097,7 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q3",
           "type": "mcq",
-          "prompt": "La période de $x \\mapsto \\sin(2x)$ établie dans la leçon est :",
+          "prompt": "On sait que la fonction sinus est périodique de période $2\\pi$. Quelle est la période de la fonction $x \\mapsto \\sin(2x)$, définie sur $\\mathbb{R}$ ?",
           "options": [
             "$2\\pi$",
             "$\\frac{\\pi}{2}$",

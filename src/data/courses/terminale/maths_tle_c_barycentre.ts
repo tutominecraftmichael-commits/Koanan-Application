@@ -1585,7 +1585,7 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q4",
             "type": "mcq",
-            "prompt": "Dans la situation complexe, où se trouve le centre de gravité $G$ du cube ?",
+            "prompt": "On cherche le centre de gravité $G$ d'un cube homogène. $O$ et $D$ sont deux sommets opposés du cube, reliés par la diagonale $[OD]$. Où se trouve $G$ ?",
             "options": [
               "Sur une arête du cube",
               "Sur la diagonale $[OD]$ du cube",
@@ -1714,7 +1714,7 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q4",
           "type": "mcq",
-          "prompt": "Dans la situation complexe, où se trouve le centre de gravité $G$ du cube ?",
+          "prompt": "On cherche le centre de gravité $G$ d'un cube homogène. $O$ et $D$ sont deux sommets opposés du cube, reliés par la diagonale $[OD]$. Où se trouve $G$ ?",
           "options": [
             "Sur une arête du cube",
             "Sur la diagonale $[OD]$ du cube",
