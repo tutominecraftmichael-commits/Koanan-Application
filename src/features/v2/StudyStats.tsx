@@ -4,6 +4,8 @@ import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { getMinutesBySubject, getSubjectMinutes } from '../../lib/studyChrono';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { SubjectGlyph } from './SubjectGlyph';
+import { useSubjectCards } from './useSubjectCards';
+import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 
 /** « 35 min », « 1 h », « 1 h 05 ». */
 export function formatMinutes(min: number): string {
@@ -177,7 +179,7 @@ const BackButton: React.FC<{ label: string; onClick: () => void }> = ({ label, o
 );
 
 /** Statistiques d'une matière : courbe de la semaine (Maths = Numérique + Géométrie) et XP gagnés au total. */
-export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel; xp: number; onBack: () => void }> = ({ userId, card, xp, onBack }) => {
+export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel; xp: number; onBack: () => void; backLabel?: string }> = ({ userId, card, xp, onBack, backLabel = 'Matières' }) => {
   const { thisWeek, lastWeek, todayIdx } = useMemo(() => weekComparison(userId, card.key), [userId, card.key]);
   const total = thisWeek.reduce((a, v) => a + v, 0);
   // Comparaison juste : la semaine dernière jusqu'au même jour
@@ -189,7 +191,7 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
 
   return (
     <div>
-      <BackButton label="Matières" onClick={onBack} />
+      <BackButton label={backLabel} onClick={onBack} />
       <header className="mb-3 flex items-center gap-3">
         <SubjectGlyph glyph={card.glyph} color={card.color} />
         <div className="min-w-0">
@@ -227,7 +229,8 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
 export const AllSubjectsStatsView: React.FC<{
   userId: string;
   cards: SubjectCardModel[];
-  onBack: () => void;
+  /** Absent : page Statistiques du menu (pas de retour). */
+  onBack?: () => void;
   onOpenSubject: (key: string) => void;
 }> = ({ userId, cards, onBack, onOpenSubject }) => {
   const [period, setPeriod] = useState<7 | 0>(7);
@@ -238,7 +241,7 @@ export const AllSubjectsStatsView: React.FC<{
 
   return (
     <div>
-      <BackButton label="Matières" onClick={onBack} />
+      {onBack && <BackButton label="Matières" onClick={onBack} />}
       <header className="mb-3 flex items-end justify-between gap-3 px-1">
         <div>
           <h1 className="text-[20px] font-extrabold tracking-tight text-slate-900 dark:text-white">Mes statistiques</h1>
@@ -287,6 +290,29 @@ export const AllSubjectsStatsView: React.FC<{
         </ul>
         <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>
       </section>
+    </div>
+  );
+};
+
+/**
+ * Page « Statistiques » (menu Plus) : la figure de toutes les matières, puis la courbe et les XP
+ * de la matière touchée. Remplace l'ancien tableau « Progression & Analytics d'Étude ».
+ */
+export const StatsPageV2: React.FC<{ userId: string; grade: CurriculumGradeLevel | null; xpBySubject?: Record<string, number> }> = ({ userId, grade, xpBySubject }) => {
+  const { cards, failed } = useSubjectCards(userId, grade);
+  const [key, setKey] = useState<string | null>(null);
+  const card = key ? cards?.find((c) => c.key === key) || null : null;
+  const box = 'mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center text-[13.5px] font-semibold text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400';
+  if (!grade) return <p className={box}>Indique ta classe dans ton profil pour voir tes statistiques.</p>;
+  if (failed) return <p className={box}>Connexion trop faible : reviens ici dans un instant.</p>;
+  if (!cards) return <div className="mx-auto h-[420px] w-full max-w-xl animate-pulse rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" aria-busy="true" />;
+  return (
+    <div className="mx-auto w-full max-w-xl pb-28">
+      {card ? (
+        <SubjectStatsView userId={userId} card={card} xp={xpBySubject?.[card.key] || 0} backLabel="Statistiques" onBack={() => setKey(null)} />
+      ) : (
+        <AllSubjectsStatsView userId={userId} cards={cards} onOpenSubject={setKey} />
+      )}
     </div>
   );
 };

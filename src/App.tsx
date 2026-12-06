@@ -133,7 +133,7 @@ const loadAuthPage = () => import('./features/auth/AuthPage').then(m => m.AuthPa
 const loadPdfUploadView = () => import('./features/schedule/PdfUploadView').then(m => m.PdfUploadView);
 const loadSubjectManager = () => import('./features/subjects/SubjectManager').then(m => m.SubjectManager);
 const loadPlannerView = () => import('./features/planner/PlannerView').then(m => m.PlannerView);
-const loadAnalyticsDashboard = () => import('./features/analytics/AnalyticsDashboard').then(m => m.AnalyticsDashboard);
+const loadStatsPageV2 = () => import('./features/v2/StudyStats').then(m => m.StatsPageV2);
 const loadFocusMode = () => import('./features/focus/FocusMode').then(m => m.FocusMode);
 const loadMiniGamesHubView = () => import('./features/gamification/MiniGamesHubView').then((m) => m.MiniGamesHubView);
 const MiniGamesHubView = lazyView(loadMiniGamesHubView);
@@ -148,7 +148,7 @@ const AuthPage = lazyView(loadAuthPage);
 const PdfUploadView = lazyView(loadPdfUploadView);
 const SubjectManager = lazyView(loadSubjectManager);
 const PlannerView = lazyView(loadPlannerView);
-const AnalyticsDashboard = lazyView(loadAnalyticsDashboard);
+const StatsPageV2 = lazyView(loadStatsPageV2);
 const FocusMode = lazyView(loadFocusMode);
 const PresetModal = lazyView(() => import('./features/onboarding/PresetModal').then(m => m.PresetModal));
 const ProWizardView = lazyView(() => import('./features/pro/ProWizardView').then(m => m.ProWizardView));
@@ -1316,7 +1316,7 @@ export function App() {
   useEffect(() => {
     prefetchViews([
       loadAuthPage, loadPlannerView,
-      loadSubjectManager, loadFocusMode, loadAnalyticsDashboard, loadPdfUploadView,
+      loadSubjectManager, loadFocusMode, loadStatsPageV2, loadPdfUploadView,
       loadHomeV2, loadMatieresV2,
     ]);
   }, []);
@@ -3407,12 +3407,10 @@ export function App() {
         {/* Analytics: STRICTLY PROTECTED */}
         {activeView === 'analytics' && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <AnalyticsDashboard
-              subjects={state.subjects}
-              studySessions={state.studySessions}
-              logs={state.logs}
-              preferences={state.preferences}
-              weeklySummaries={state.weeklySummaries}
+            <StatsPageV2
+              userId={state.userAccount?.googleId || 'local_student'}
+              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+              xpBySubject={state.gamification?.xpBySubject}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
