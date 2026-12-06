@@ -41,8 +41,14 @@ export const ENERGY_MAX = 25;
 export const ENERGY_COST = 5;
 export const ENERGY_UNIT_MS = (23 * 60 * 60 * 1000) / ENERGY_MAX;
 const MIN_SECONDS_PER_QUESTION = 2;
-const MAX_LESSONS_PER_DAY = 12;
 const MAX_SERIES_PER_DAY = 80;
+// KONAN V2 (2026-12-06) : plus de limite de 12 séances par jour, mais un plafond d'XP par jour
+// pour les leçons (séances du planning + mini-leçons de la carte). Les séries ont leur propre limite.
+export const MAX_DAY_LESSON_XP = 600;
+// Mini-leçon de la carte : 4 à 12 XP selon le score réel (réussies du premier coup), × la bougie (1, 2 ou 3)
+export const MINI_LESSON_XP_MIN = 4;
+export const MINI_LESSON_XP_MAX = 12;
+const MIN_SECONDS_PER_STEP = 3;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const WEEK_MS = 7 * DAY_MS;
 
@@ -114,6 +120,47 @@ function lessonTierXp(minutes) {
   return 140;
 }
 
+// ---------------------------------------------------------------------------
+// Bougie bleue (KONAN V2) : tenue par le serveur
+// ---------------------------------------------------------------------------
+/**
+ * Bougie du jour = nombre de matières DIFFÉRENTES où l'élève a validé une mini-leçon ce jour-là
+ * (0 éteinte, 1 étincelle, 2 flamme, 3+ grande flamme) ; elle repart de zéro à minuit et ne baisse jamais
+ * pendant la journée. Série = jours d'affilée avec la bougie allumée.
+ * Champs du joueur : candleDay, candleSubjects[], streak, streakDay, bestStreak.
+ */
+export function candleOf(player, nowMs) {
+  const today = dayKeyOf(nowMs);
+  const subjects = player?.candleDay === today && Array.isArray(player.candleSubjects) ? player.candleSubjects : [];
+  const yesterday = dayKeyOf(nowMs - DAY_MS);
+  const alive = player?.streakDay === today || player?.streakDay === yesterday;
+  return {
+    dayKey: today,
+    level: Math.min(3, subjects.length),
+    subjectsToday: subjects.length,
+    litToday: subjects.length > 0,
+    streak: alive ? Math.max(0, Number(player?.streak) || 0) : 0,
+    bestStreak: Math.max(0, Number(player?.bestStreak) || 0),
+  };
+}
+
+/** Une mini-leçon validée dans `subjectKey` le jour de `atMs` : la bougie et la série avancent. */
+function lightCandle(player, subjectKey, atMs) {
+  const day = dayKeyOf(atMs);
+  if (player.candleDay !== day) {
+    // Un événement d'un jour déjà dépassé (envoyé hors ligne) ne rallume pas une ancienne bougie
+    if (player.candleDay && day < player.candleDay) return;
+    player.candleDay = day;
+    player.candleSubjects = [];
+  }
+  if (!player.candleSubjects.includes(subjectKey)) player.candleSubjects = [...player.candleSubjects, subjectKey].slice(0, 20);
+  if (player.streakDay !== day && (!player.streakDay || day > player.streakDay)) {
+    player.streak = player.streakDay === dayKeyOf(Date.parse(`${day}T12:00:00Z`) - DAY_MS) ? (Number(player.streak) || 0) + 1 : 1;
+    player.streakDay = day;
+    player.bestStreak = Math.max(Number(player.bestStreak) || 0, player.streak);
+  }
+}
+
 function energyNow(player, nowMs) {
   if (!Number.isFinite(player.energy) || !player.energyAt) return ENERGY_MAX;
   const units = Math.max(0, Math.floor((nowMs - player.energyAt) / ENERGY_UNIT_MS));
@@ -130,7 +177,8 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
   //   Paiement éteint (Pro offert, formule écrite par l'appli) : les séries d'un élève Pro « offert » vu Gratuit
   //   par le serveur étaient refusées en silence (« plus d'énergie ») → ses XP d'entraînement ne comptaient pas.
   const player = {
-    weekXp: 0, totalXp: 0, dayLessons: 0, daySeries: 0, seenIds: [], lastSeriesEndAt: 0,
+    weekXp: 0, totalXp: 0, dayLessons: 0, daySeries: 0, dayXp: 0, dayPoints: [], seenIds: [], lastSeriesEndAt: 0,
+    candleSubjects: [], streak: 0, bestStreak: 0,
     ...player0,
   };
   const weekId = weekIdOf(nowMs);
@@ -159,7 +207,12 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
     if (weekIdOf(at) !== weekId) { seen.add(id); accepted.push(id); continue; } // semaine passée : ne compte plus pour la ligue
 
     const day = dayKeyOf(at);
-    if (player.dayKey !== day) { player.dayKey = day; player.dayLessons = 0; player.daySeries = 0; }
+    if (player.dayKey !== day) {
+      // Un événement d'un jour passé (hors ligne) ne remet pas à zéro les compteurs du jour en cours
+      if (player.dayKey && day < player.dayKey) { seen.add(id); accepted.push(id); continue; }
+      player.dayKey = day; player.dayLessons = 0; player.daySeries = 0; player.dayXp = 0; player.dayPoints = [];
+    }
+    const dayRoom = () => Math.max(0, MAX_DAY_LESSON_XP - (Number(player.dayXp) || 0));
 
     let xp = 0;
     if (e.kind === 'lesson') {
@@ -168,10 +221,35 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       if (!Number.isFinite(mistakes) || mistakes < 0 || mistakes > 500) { reject('fautes invalides'); continue; }
       const expected = Math.max(0, lessonTierXp(e.durationMinutes) - mistakes * LESSON_MISTAKE_PENALTY);
       if (Number(e.amount) !== expected) { reject('XP de séance incorrects'); continue; }
-      if (player.dayLessons >= MAX_LESSONS_PER_DAY) { reject('trop de séances dans la journée'); continue; }
-      player.dayLessons += 1;
+      player.dayLessons = (Number(player.dayLessons) || 0) + 1;
       lessonsCounted += 1;
-      xp = expected;
+      // Plafond d'XP du jour (remplace l'ancienne limite de 12 séances)
+      xp = Math.min(expected, dayRoom());
+      player.dayXp = (Number(player.dayXp) || 0) + xp;
+    } else if (e.kind === 'minilesson') {
+      // KONAN V2 : mini-leçon validée (carte de la matière ou séance du planning)
+      const subjectKey = String(e.subjectKey || '').slice(0, 60);
+      const pointId = String(e.pointId || '').slice(0, 160);
+      const total = Math.round(Number(e.total));
+      const firstTry = Math.round(Number(e.firstTry));
+      const seconds = Number(e.seconds);
+      if (!/^[a-z0-9_:\-]{2,60}$/i.test(subjectKey) || !pointId) { reject('mini-leçon inconnue'); continue; }
+      if (!Number.isFinite(total) || total < 2 || total > 40 || !Number.isFinite(firstTry) || firstTry < 0 || firstTry > total) { reject('score invalide'); continue; }
+      if (!Number.isFinite(seconds) || seconds < total * MIN_SECONDS_PER_STEP || seconds > 6 * 60 * 60) { reject('durée impossible'); continue; }
+      // La bougie s'allume d'abord : le multiplicateur compte la matière de cette mini-leçon
+      lightCandle(player, subjectKey, at);
+      const multiplier = Math.max(1, Math.min(3, (player.candleSubjects || []).length));
+      const dayPoints = Array.isArray(player.dayPoints) ? player.dayPoints : [];
+      const firstTimeToday = !dayPoints.includes(pointId);
+      if (firstTimeToday) player.dayPoints = [...dayPoints, pointId].slice(-200);
+      // Mini-leçon d'une séance du planning : XP déjà donnés par la séance (bougie seulement).
+      // Même mini-leçon refaite le même jour : bougie seulement.
+      const base = e.inSession || !firstTimeToday
+        ? 0
+        : MINI_LESSON_XP_MIN + Math.round(((MINI_LESSON_XP_MAX - MINI_LESSON_XP_MIN) * firstTry) / total);
+      xp = Math.min(base * multiplier, dayRoom());
+      player.dayXp = (Number(player.dayXp) || 0) + xp;
+      lessonsCounted += 1;
     } else if (e.kind === 'series') {
       const lvl = SERIES_LEVELS.find((l) => l.level === Number(e.level));
       const questions = Math.round(Number(e.questions));

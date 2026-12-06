@@ -2,7 +2,8 @@
  * KONAN AI - Ligue (classement hebdomadaire par divisions).
  * Endpoint : POST /api/league   (en-tête Authorization: Bearer <jeton Firebase de l'élève>)
  *
- * Corps JSON : { events: [ { id, kind: 'lesson'|'series', amount, at, durationMinutes | level, questions, mistakes, seconds } ],
+ * Corps JSON : { events: [ { id, kind: 'lesson'|'series'|'minilesson', amount, at, durationMinutes | level, questions, mistakes, seconds
+ *                            | subjectKey, pointId, total, firstTry, seconds, inSession } ],
  *                displayName, classLabel, gradeLevel, avatar }
  * Réponse    : { success, accepted: [id], rejected: [{ id, reason }], board, gold }
  *
@@ -23,7 +24,7 @@ import {
 } from './_quests.js';
 import { buyAvatarItem, getAvatarState, sanitizeAvatarConfig, saveAvatarConfig } from './_avatar.js';
 import {
-  DIVISIONS, GROUP_SIZE, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, clampDivision, cleanAvatar, gradeInLeague,
+  DIVISIONS, GROUP_SIZE, PROMOTE_COUNT, DEMOTE_COUNT, applyXpEvents, candleOf, clampDivision, cleanAvatar, gradeInLeague,
   isParticipant, leagueCol, publicName, rankPlayers, weekEndMs, weekIdOf,
 } from './_leagueRules.js';
 
@@ -89,6 +90,8 @@ async function buildBoard(db, player, nowMs) {
     keepCount: division === DIVISIONS.length ? PROMOTE_COUNT : 0,
     demoteCount: division === 1 ? 0 : division === DIVISIONS.length ? null : DEMOTE_COUNT,
     lastResult: player.lastResult || null,
+    // KONAN V2 : bougie du jour et série, comptées par le serveur
+    candle: candleOf(player, nowMs),
     rows: [],
   };
   if (!base.eligible || !player.groupId) return base;

@@ -71,7 +71,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -92,10 +92,7 @@ import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, s
 import { studyGoalInfo } from './lib/studyGoals';
 import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
 import {
-  getServerKoneBattery,
   getTutorStatus,
-  rechargeKoneOnServer,
-  reportKoneMissedSessions,
   type TutorContext,
   type TutorStatus,
 } from './services/tutorApi';
@@ -106,12 +103,8 @@ import { getDisplayAvatar } from './lib/avatar';
 import { XpBurst } from './features/gamification/XpBurst';
 import { ExerciseFab } from './features/gamification/ExerciseFab';
 import { TutorFab } from './features/tutor/TutorFab';
-import {
-  clampKoneBattery,
-  KONE_BATTERY_DEFAULT,
-  rechargeKoneBattery,
-  settleKoneBatteryForMissedSessions,
-} from './lib/gamification/koneBattery';
+import { useCandle } from './features/v2/useCandle';
+import { CandleCelebration } from './features/v2/CandleCelebration';
 import { SeriesErrorBoundary } from './features/gamification/SeriesErrorBoundary';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
@@ -169,7 +162,7 @@ const loadMatieresV2 = () => import('./features/v2/MatieresV2').then(m => m.Mati
 const HomeV2 = lazyView(loadHomeV2);
 const MatieresV2 = lazyView(loadMatieresV2);
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
-import { recordCandleActivity } from './lib/candle';
+import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
@@ -699,10 +692,6 @@ export function App() {
     return () => clearTimeout(timer);
   }, [state]);
 
-  // Batterie KONÉ : séances ratées repérées ici, à signaler au serveur (qui tient la valeur de référence).
-  // Rempli dans la mise à jour d'état ci-dessous, envoyé par un effet plus bas (jamais d'appel réseau dans setState).
-  const pendingKoneMissedRef = useRef<Set<string>>(new Set());
-
   // Dynamic Real-Time Adaptability: Detect missed sessions of today and reschedule for evening catch-up
   useEffect(() => {
     // Never run catch-up checks if user is logged out or guest
@@ -713,23 +702,7 @@ export function App() {
       setState(prev => {
         // Strict guard: Never trigger reorganization toasts when user is logged out
         if (!prev.userAccount?.isLoggedIn && !prev.isDemoMode) return prev;
-        if (!prev.studySessions || prev.studySessions.length === 0) {
-          // Garantir que le champ koneBattery (défaut 100) est toujours initialisé sur tous les profils
-          if (typeof prev.koneBattery !== 'number') {
-            const nowIso = new Date().toISOString();
-            const initialized: AppState = {
-              ...prev,
-              koneBattery: KONE_BATTERY_DEFAULT,
-              koneBatteryUpdatedAt: nowIso,
-              ...(prev.userAccount ? { userAccount: { ...prev.userAccount, koneBattery: KONE_BATTERY_DEFAULT, koneBatteryUpdatedAt: nowIso } } : {}),
-            };
-            if (prev.userAccount?.googleId && !prev.isDemoMode) {
-              saveUserState(prev.userAccount.googleId, initialized);
-            }
-            return initialized;
-          }
-          return prev;
-        }
+        if (!prev.studySessions || prev.studySessions.length === 0) return prev;
 
         // RÈGLE STRICTE : Purger immédiatement les matières et sessions non académiques parasites (EPS, Sport, devoirs, etc.)
         const hasInvalidSubject = prev.subjects.some(s => isNonAcademicSubject(s.name));
@@ -788,46 +761,14 @@ export function App() {
             || s.examPrepMode !== baseSessions[idx]?.examPrepMode || s.title !== baseSessions[idx]?.title
         );
 
-        // Batterie KONÉ : on attend l'arrivée du cloud (si connecté) avant de compter une séance ratée,
-        // pour ne jamais pénaliser à tort une séance déjà faite sur un autre téléphone/ordinateur.
-        const canSettleBattery = !needsCloud || cloudReadyRef.current || cloudGaveUp;
-        const batterySettlement = canSettleBattery
-          ? settleKoneBatteryForMissedSessions(
-              prev,
-              finalSessions,
-              validSubjects,
-              prev.currentWeekMonday,
-              new Date(),
-            )
-          : null;
-        if (batterySettlement && batterySettlement.newlyMissedCount > 0 && !prev.isDemoMode) {
-          const known = new Set(prev.konePenalizedKeys || []);
-          for (const key of batterySettlement.konePenalizedKeys) {
-            if (!known.has(key)) pendingKoneMissedRef.current.add(key);
-          }
-        }
-
-        if (rescheduledCount > 0 || restoredCount > 0 || hasSessionDurationChange || hasInvalidSubject || hasInvalidSession || hasInvalidSlots || batterySettlement?.changed) {
-          // Mise à jour silencieuse de l'emploi du temps et de la batterie KONÉ
+        // KONAN V2 : plus de batterie KONÉ (ni séance ratée qui la vide) — la bougie bleue la remplace.
+        if (rescheduledCount > 0 || restoredCount > 0 || hasSessionDurationChange || hasInvalidSubject || hasInvalidSession || hasInvalidSlots) {
+          // Mise à jour silencieuse de l'emploi du temps
           const nextState: AppState = {
             ...prev,
             subjects: validSubjects,
             classSlots: cleanedSlots,
             studySessions: finalSessions,
-            ...(batterySettlement ? {
-              koneBattery: batterySettlement.koneBattery,
-              koneBatteryUpdatedAt: batterySettlement.koneBatteryUpdatedAt,
-              konePenalizedKeys: batterySettlement.konePenalizedKeys,
-              koneBaselineDate: batterySettlement.koneBaselineDate,
-              koneBaselineAt: batterySettlement.koneBaselineAt,
-              ...(prev.userAccount ? {
-                userAccount: {
-                  ...prev.userAccount,
-                  koneBattery: batterySettlement.koneBattery,
-                  koneBatteryUpdatedAt: batterySettlement.koneBatteryUpdatedAt,
-                },
-              } : {}),
-            } : {}),
           };
 
           if (prev.userAccount?.googleId && !prev.isDemoMode) {
@@ -953,92 +894,17 @@ export function App() {
     updateGamification((prev) => spendEnergy(prev.gamification, exercisePlan));
     return true;
   };
-  // Message « +25 % » : préparé dans la mise à jour d'état, affiché une fois l'état réellement appliqué
-  // (une variable locale lue juste après setState restait souvent vide : React applique la mise à jour plus tard).
-  const pendingBatteryToastRef = useRef<string | null>(null);
-  useEffect(() => {
-    const msg = pendingBatteryToastRef.current;
-    if (!msg) return;
-    pendingBatteryToastRef.current = null;
-    showToast(msg, 4500);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.koneBattery, state.koneBatteryUpdatedAt]);
-  const handleRechargeKoneBattery = useCallback((activityLabel: string) => {
-    setState((prev) => {
-      const before = clampKoneBattery(prev.koneBattery, KONE_BATTERY_DEFAULT);
-      const after = rechargeKoneBattery(before, 1);
-      if (after === before && typeof prev.koneBattery === 'number') return prev;
-      const nowIso = new Date().toISOString();
-      if (after > before) {
-        pendingBatteryToastRef.current = `Batterie de KONÉ : ${after} % (+${after - before} % grâce à ta ${activityLabel}) !`;
-      }
-      const next: AppState = {
-        ...prev,
-        koneBattery: after,
-        koneBatteryUpdatedAt: nowIso,
-        ...(prev.userAccount ? {
-          userAccount: {
-            ...prev.userAccount,
-            koneBattery: after,
-            koneBatteryUpdatedAt: nowIso,
-          },
-        } : {}),
-      };
-      if (next.userAccount?.googleId && !next.isDemoMode) {
-        saveUserState(next.userAccount.googleId, next);
-      } else if (next.isDemoMode) {
-        saveDemoState(next);
-      }
-      return next;
-    });
-    // La valeur de référence est tenue par le serveur : il applique (ou refuse) la recharge, l'appli s'aligne
-    rechargeKoneOnServer().then((value) => { if (value !== null) adoptServerKoneBattery(value); });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Aligne l'affichage sur la batterie tenue par le serveur (seule valeur qui débloque ou bloque KONÉ)
-  const adoptServerKoneBattery = useCallback((value: number) => {
-    setState((prev) => {
-      if (prev.isDemoMode) return prev;
-      const v = clampKoneBattery(value, KONE_BATTERY_DEFAULT);
-      if (typeof prev.koneBattery === 'number' && clampKoneBattery(prev.koneBattery) === v) return prev;
-      const nowIso = new Date().toISOString();
-      const next: AppState = {
-        ...prev,
-        koneBattery: v,
-        koneBatteryUpdatedAt: nowIso,
-        ...(prev.userAccount ? { userAccount: { ...prev.userAccount, koneBattery: v, koneBatteryUpdatedAt: nowIso } } : {}),
-      };
-      if (next.userAccount?.googleId) saveUserState(next.userAccount.googleId, next);
-      return next;
-    });
-  }, []);
-
-  // Séances ratées repérées par le planning : signalées au serveur (chacune n'y est comptée qu'une fois)
-  useEffect(() => {
-    const keys = Array.from(pendingKoneMissedRef.current);
-    if (!keys.length) return;
-    pendingKoneMissedRef.current.clear();
-    reportKoneMissedSessions(keys).then((value) => {
-      if (value !== null) adoptServerKoneBattery(value);
-      else keys.forEach((k) => pendingKoneMissedRef.current.add(k)); // serveur injoignable : renvoyées au prochain passage
-    });
-  }, [state.konePenalizedKeys, adoptServerKoneBattery]);
-
   const handleFinishSeries =(mistakes: number, startedAt: Date, total: number): number => {
     const now = new Date();
     const preview = finishSeries(state.gamification, mistakes, startedAt, now, total);
     updateGamification((prev) => finishSeries(prev.gamification, mistakes, startedAt, now, total).gamification);
-    // +25 % de batterie KONÉ pour chaque mini-jeu / série d'exercices terminée
-    handleRechargeKoneBattery('série de mini-jeu');
     return preview.gained;
   };
   // Course aux Questions : le serveur a arbitré la partie et versé lui-même pièces et XP (ligue) ;
-  // l'appli met seulement à jour l'affichage (pièces, total d'XP) et la batterie de KONÉ.
+  // l'appli met seulement à jour l'affichage (pièces, total d'XP).
   const handleCourseFinished = (r: { won: boolean; xp: number; coins: number; gold: number | null }) => {
     if (typeof r.gold === 'number') setUserGold(r.gold);
     if (r.xp > 0) updateGamification((prev) => addServerXp(prev.gamification, r.xp, 'Course aux Questions gagnée'));
-    handleRechargeKoneBattery('partie de Course aux Questions');
   };
   const handleLoseSeries = useCallback((reason: string) => {
     updateGamification((prev) => loseSeries(prev.gamification, reason));
@@ -1054,6 +920,9 @@ export function App() {
   });
   const gamificationRef = useRef(state.gamification);
   gamificationRef.current = state.gamification;
+  const candleUidRef = useRef('local_student');
+  candleUidRef.current = state.userAccount?.googleId || 'local_student';
+  const candle = useCandle(state.userAccount?.googleId || 'local_student');
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Cours guidés et entraînement : Seconde à Terminale ; ligue : ces classes plus LMD et BTS (au chronomètre)
@@ -1077,6 +946,8 @@ export function App() {
       setLeagueError(r.success ? '' : String(r.error || ''));
       if (!r.success) return;
       if (r.board) setLeagueBoard(r.board);
+      // Bougie et série comptées par le serveur (KONAN V2)
+      if (r.board?.candle) adoptServerCandle(candleUidRef.current, r.board.candle);
       if (typeof r.gold === 'number') setUserGold(r.gold);
       // Gains refusés par le serveur : avant, ils disparaissaient sans un mot (« mes XP ne comptent pas »)
       const refused = r.rejected || [];
@@ -1131,13 +1002,6 @@ export function App() {
     getTutorStatus().then((s) => { if (alive) setTutorStatus(s); });
     return () => { alive = false; };
   }, [subscriptionAccount, subscriptionTierKey]);
-  // Batterie de KONÉ : à la connexion, l'appli reprend la valeur tenue par le serveur (Gratuit, Pro et Plus)
-  useEffect(() => {
-    if (!subscriptionAccount) return;
-    let alive = true;
-    getServerKoneBattery().then((value) => { if (alive && value !== null) adoptServerKoneBattery(value); });
-    return () => { alive = false; };
-  }, [subscriptionAccount, adoptServerKoneBattery]);
   // Réservé aux abonnés KONAN Pro (rappel du fondateur, 2026-11-23) : un élève Gratuit ne voit ni la peluche,
   // ni les boutons « Je ne comprends pas » (le serveur refuse aussi tout élève sans abonnement payé).
   const tutorAvailable = Boolean(tutorStatus?.enabled && tutorStatus.paid);
@@ -2877,9 +2741,6 @@ export function App() {
 
     setFocusSession(null);
     setActiveView('dashboard');
-    if (!gradeHasGuidedCourses) {
-      handleRechargeKoneBattery('séance de révision');
-    }
   };
 
   const handleContinueNewCycle = () => {
@@ -3434,14 +3295,27 @@ export function App() {
             canExplain={(effectivePlanTier === 'pro' || effectivePlanTier === 'plus') && Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-            onMiniLessonCompleted={() => {
-              handleRechargeKoneBattery('mini-leçon');
-              // Bougie bleue : une matière de plus aujourd'hui (Physique et Chimie comptent séparément)
+            onMiniLessonCompleted={(pointId, stats) => {
+              // Bougie bleue : une matière de plus aujourd'hui (Physique et Chimie comptent séparément),
+              // puis XP de la mini-leçon × la bougie, recomptés par le serveur de la ligue
+              const id = activeTutorSession.stemSubjectId;
               const key = activeTutorSession.subjectKey
-                || (activeTutorSession.stemSubjectId === 'physique_chimie' || activeTutorSession.stemSubjectId === 'histoire_geo'
-                  ? `${activeTutorSession.stemSubjectId}:${activeTutorSession.focusSubCategory || activeTutorSession.subjectTitle}`
-                  : activeTutorSession.stemSubjectId);
-              recordCandleActivity(state.userAccount?.googleId || 'local_student', key);
+                || (id === 'physique_chimie' || id === 'histoire_geo' ? `${id}:${stats.subCategory}` : id);
+              const uid = state.userAccount?.googleId || 'local_student';
+              const { after } = recordCandleActivity(uid, key);
+              const firstTimeToday = markPointDoneToday(uid, pointId);
+              if (stats.total > 0) {
+                updateGamification((prev) => awardMiniLesson(prev.gamification, {
+                  subjectKey: key,
+                  pointId,
+                  total: stats.total,
+                  firstTry: stats.firstTry,
+                  seconds: stats.seconds,
+                  inSession: !activeTutorSession.focusPointId,
+                  multiplier: Math.max(1, after),
+                  firstTimeToday,
+                }).gamification);
+              }
             }}
             onOpenMiniGames={() => setIsExerciseOpen(true)}
           />
@@ -3585,27 +3459,17 @@ export function App() {
         </button>
       )}
 
-      {/* Peluche KONÉ + dessin de batterie juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
-      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
+      {/* KONAN V2 : animation centrée quand la bougie bleue change d'état */}
+      <CandleCelebration />
+
+      {/* Peluche KONÉ + bougie du jour juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'matieres', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <TutorFab
-          battery={clampKoneBattery(state.koneBattery, KONE_BATTERY_DEFAULT)}
+          candleLevel={candle.level}
           canChat={tutorAvailable}
           studentName={effectiveStudentName}
           onOpen={tutorAvailable ? () => setTutorOpen({}) : undefined}
-          onRecharge={() => {
-            if (gamificationEnabled && gradeHasGuidedCourses && (hasUnlimitedEnergy(exercisePlan) || energyNow(state.gamification).energy > 0)) {
-              setIsExerciseOpen(true);
-              return;
-            }
-            const todayIdx = (new Date().getDay() + 6) % 7;
-            const nextToday = state.studySessions.find((s) => !s.completed && s.dayOfWeek === todayIdx);
-            if (nextToday) {
-              void handleStartFocusSession(nextToday);
-              return;
-            }
-            setActiveView('planner');
-            showToast('Lance une mini-leçon ou un mini-jeu pour recharger la batterie de KONÉ (+25 %) !', 4500);
-          }}
+          onLightCandle={() => setActiveView('dashboard')}
         />
       )}
       {tutorOpen && tutorStatus && subscriptionAccount && (
@@ -3620,28 +3484,7 @@ export function App() {
             limit={tutorStatus.limit}
             voiceRemaining={tutorStatus.voiceRemaining}
             goalLabel={studyGoalInfo(studyGoal)?.short}
-            koneBattery={clampKoneBattery(state.koneBattery, KONE_BATTERY_DEFAULT)}
-            koneBatteryUpdatedAt={state.koneBatteryUpdatedAt}
-            onServerStrike={() => adoptServerKoneBattery(0)}
-            onCalmKone={() => {
-              setTutorOpen(null);
-              if (activeView === 'tutor') {
-                showToast('Termine cette mini-leçon pour calmer KONÉ (+25 % de batterie) !', 4500);
-                return;
-              }
-              if (gamificationEnabled && gradeHasGuidedCourses && (hasUnlimitedEnergy(exercisePlan) || energyNow(state.gamification).energy > 0)) {
-                setIsExerciseOpen(true);
-                return;
-              }
-              const todayIdx = (new Date().getDay() + 6) % 7;
-              const nextToday = state.studySessions.find((s) => !s.completed && s.dayOfWeek === todayIdx);
-              if (nextToday) {
-                void handleStartFocusSession(nextToday);
-                return;
-              }
-              setActiveView('planner');
-              showToast('Lance une mini-leçon ou une séance pour calmer KONÉ (+25 %) !', 4500);
-            }}
+            candleLevel={candle.level}
             onRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, remaining: n } : s))}
             onVoiceRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, voiceRemaining: n } : s))}
             plus={tutorStatus.plus}

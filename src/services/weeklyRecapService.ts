@@ -1,7 +1,6 @@
 import type { Subject, StudySession, StudyLog, WeeklySummary, WeeklySubjectStat, PlanTier } from '../types';
 import { getWeekDateRange, isDateInWeek } from '../lib/utils';
 import { generateOptimizedStudyPlan } from './plannerAlgorithm';
-import { settleKoneBatteryForMissedSessions } from '../lib/gamification/koneBattery';
 import type { AppState } from './storage';
 
 /**
@@ -162,14 +161,7 @@ export function checkAndPerformWeeklyRollover(currentState: AppState): {
     ? existingSummaries.map(w => w.id === pastWeekSummary.id ? pastWeekSummary : w)
     : [pastWeekSummary, ...existingSummaries];
 
-  // Avant d'effacer les séances de la semaine écoulée, comptabiliser les séances ratées sur la batterie KONÉ
-  const settledBattery = settleKoneBatteryForMissedSessions(
-    currentState,
-    sessions,
-    currentState.subjects,
-    previousWeekMonday,
-    now,
-  );
+  // KONAN V2 : plus de batterie KONÉ (les séances ratées ne la vident plus) — la bougie bleue la remplace.
 
   // 3. Génération propre et neuve de la nouvelle semaine (toutes les séances réinitialisées à completed: false)
   const effectiveTier: PlanTier = currentState.planTier || currentState.userAccount?.planTier || 'free';
@@ -184,18 +176,6 @@ export function checkAndPerformWeeklyRollover(currentState: AppState): {
 
   const nextState: AppState = {
     ...currentState,
-    koneBattery: settledBattery.koneBattery,
-    koneBatteryUpdatedAt: settledBattery.koneBatteryUpdatedAt,
-    konePenalizedKeys: settledBattery.konePenalizedKeys,
-    koneBaselineDate: settledBattery.koneBaselineDate,
-    koneBaselineAt: settledBattery.koneBaselineAt,
-    ...(currentState.userAccount ? {
-      userAccount: {
-        ...currentState.userAccount,
-        koneBattery: settledBattery.koneBattery,
-        koneBatteryUpdatedAt: settledBattery.koneBatteryUpdatedAt,
-      },
-    } : {}),
     currentWeekMonday: currentMondayStr,
     weeklySummaries: updatedSummaries,
     pendingWeeklyRecap: null,

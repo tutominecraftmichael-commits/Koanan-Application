@@ -278,7 +278,7 @@ export interface GamificationState {
 /** Gain d'XP envoyé au serveur de la ligue, qui le vérifie et le recompte. */
 export interface LeagueEvent {
   id: string;
-  kind: 'lesson' | 'series';
+  kind: 'lesson' | 'series' | 'minilesson';
   amount: number;
   at: number; // ms
   durationMinutes?: number;
@@ -286,6 +286,12 @@ export interface LeagueEvent {
   questions?: number;
   mistakes?: number;
   seconds?: number;
+  /** KONAN V2 (mini-leçon) : matière de la bougie, mini-leçon, score réel, faite dans une séance du planning */
+  subjectKey?: string;
+  pointId?: string;
+  total?: number;
+  firstTry?: number;
+  inSession?: boolean;
 }
 
 export interface UserStreak {

@@ -5,7 +5,8 @@
  *   0 éteinte (fumée) · 1 étincelle · 2 flamme · 3 et plus grande flamme.
  * Remise à zéro à minuit, ne baisse jamais pendant la journée.
  *
- * Lot A : tenue sur ce téléphone. Lot B : comptée et vérifiée par le serveur (XP ×1/×2/×3).
+ * Le SERVEUR fait foi (api/_leagueRules.js : bougie, série et XP ×1/×2/×3). Ce téléphone garde une copie
+ * pour allumer la bougie tout de suite, même hors ligne ; la réponse de la ligue la corrige ensuite.
  */
 import { localYmd } from './curriculum/reviewMemory';
 
@@ -39,18 +40,83 @@ function dayBefore(ymd: string): string {
   return localYmd(new Date(y, m - 1, d - 1));
 }
 
+/** Bougie renvoyée par le serveur de la ligue (board.candle). */
+export interface ServerCandle {
+  dayKey: string;
+  level: number;
+  subjectsToday: number;
+  litToday: boolean;
+  streak: number;
+  bestStreak?: number;
+}
+const SERVER_KEY = (uid: string) => `konan_v2_candle_server_${uid}`;
+
+function readServer(uid: string): (ServerCandle & { savedDay: string }) | null {
+  try {
+    const raw = localStorage.getItem(SERVER_KEY(uid));
+    const parsed = raw ? JSON.parse(raw) : null;
+    return parsed && typeof parsed.streak === 'number' ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Réponse de la ligue : la série et la bougie du serveur deviennent la référence. */
+export function adoptServerCandle(uid: string, server: ServerCandle | null | undefined): void {
+  if (!server || typeof server.streak !== 'number') return;
+  try {
+    localStorage.setItem(SERVER_KEY(uid), JSON.stringify({ ...server, savedDay: localYmd() }));
+  } catch {
+    return;
+  }
+  try {
+    window.dispatchEvent(new CustomEvent(CANDLE_EVENT, { detail: { fromServer: true } }));
+  } catch {
+    // pas de fenêtre (tests)
+  }
+}
+
 export function getCandleSnapshot(uid: string): CandleSnapshot {
   const log = readLog(uid);
   const today = localYmd();
-  const subjectsToday = (log[today] || []).length;
-  const litToday = subjectsToday > 0;
-  let streak = 0;
-  let cursor = litToday ? today : dayBefore(today);
+  const localSubjects = (log[today] || []).length;
+  let localStreak = 0;
+  let cursor = localSubjects > 0 ? today : dayBefore(today);
   while ((log[cursor] || []).length > 0) {
-    streak += 1;
+    localStreak += 1;
     cursor = dayBefore(cursor);
   }
+  // Copie du serveur reçue aujourd'hui : sa série fait foi ; les mini-leçons pas encore envoyées comptent déjà
+  const server = readServer(uid);
+  const serverToday = server && server.savedDay === today ? server : null;
+  const subjectsToday = Math.max(localSubjects, serverToday?.litToday ? serverToday.subjectsToday : 0);
+  const litToday = subjectsToday > 0;
+  let streak = localStreak;
+  if (serverToday) {
+    streak = serverToday.streak;
+    // Bougie allumée sur ce téléphone mais pas encore comptée par le serveur : la série d'aujourd'hui est acquise
+    if (litToday && !serverToday.litToday) streak += 1;
+  }
   return { level: Math.min(3, subjectsToday) as CandleLevel, subjectsToday, streak, litToday };
+}
+
+/** Mini-leçon déjà faite aujourd'hui ? (refaite le même jour : bougie seulement, pas d'XP) */
+const POINTS_KEY = (uid: string) => `konan_v2_points_today_${uid}`;
+export function markPointDoneToday(uid: string, pointId: string): boolean {
+  const today = localYmd();
+  let data: { day: string; ids: string[] } = { day: today, ids: [] };
+  try {
+    const parsed = JSON.parse(localStorage.getItem(POINTS_KEY(uid)) || 'null');
+    if (parsed && parsed.day === today && Array.isArray(parsed.ids)) data = parsed;
+  } catch {
+    // illisible : on repart du jour
+  }
+  const first = !data.ids.includes(pointId);
+  if (first) {
+    data.ids = [...data.ids, pointId].slice(-200);
+    try { localStorage.setItem(POINTS_KEY(uid), JSON.stringify(data)); } catch { /* stockage plein */ }
+  }
+  return first;
 }
 
 /** Une mini-leçon validée dans cette matière : la bougie monte d'un cran si la matière est nouvelle aujourd'hui. */

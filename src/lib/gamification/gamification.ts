@@ -195,6 +195,54 @@ export function finishSeries(
   };
 }
 
+/** KONAN V2 : XP d'une mini-leçon (mêmes valeurs que api/_leagueRules.js). */
+export const MINI_LESSON_XP_MIN = 4;
+export const MINI_LESSON_XP_MAX = 12;
+export function miniLessonBaseXp(firstTry: number, total: number): number {
+  if (!total) return MINI_LESSON_XP_MIN;
+  return MINI_LESSON_XP_MIN + Math.round(((MINI_LESSON_XP_MAX - MINI_LESSON_XP_MIN) * Math.max(0, Math.min(total, firstTry))) / total);
+}
+
+/**
+ * Mini-leçon validée : envoyée au serveur, qui allume la bougie et compte les XP (×1, ×2 ou ×3 selon le
+ * nombre de matières différentes du jour). Ici : estimation affichée tout de suite (le serveur fait foi).
+ * `inSession` : mini-leçon d'une séance du planning (XP déjà donnés par la séance) → bougie seulement.
+ */
+export function awardMiniLesson(
+  g0: GamificationState | undefined,
+  info: { subjectKey: string; pointId: string; total: number; firstTry: number; seconds: number; inSession: boolean; multiplier: number; firstTimeToday: boolean },
+  now: Date = new Date(),
+): { gamification: GamificationState; gained: number } {
+  const g = gamificationOf(g0);
+  const mult = Math.max(1, Math.min(3, Math.round(info.multiplier) || 1));
+  const gained = info.inSession || !info.firstTimeToday ? 0 : miniLessonBaseXp(info.firstTry, info.total) * mult;
+  const leagueEvent: LeagueEvent = {
+    id: `M_${now.getTime().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+    kind: 'minilesson',
+    amount: gained,
+    at: now.getTime(),
+    subjectKey: info.subjectKey,
+    pointId: info.pointId,
+    total: info.total,
+    firstTry: info.firstTry,
+    seconds: Math.max(0, Math.round(info.seconds)),
+    inSession: info.inSession,
+  };
+  const history = gained > 0
+    ? pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: gained, reason: `Mini-leçon (${info.firstTry}/${info.total})${mult > 1 ? ` · bougie ×${mult}` : ''}` }])
+    : g.history;
+  return {
+    gamification: {
+      ...g,
+      xp: g.xp + gained,
+      history,
+      pendingEvents: withPending(g, [leagueEvent]),
+      updatedAt: now.toISOString(),
+    },
+    gained,
+  };
+}
+
 /** XP d'une séance terminée selon sa durée (palier le plus proche de 25, 45, 75 ou 120 min). */
 export function lessonXp(durationMinutes: number): number {
   const m = Number(durationMinutes) || 25;

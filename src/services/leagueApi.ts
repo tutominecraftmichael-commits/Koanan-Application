@@ -18,6 +18,8 @@ export interface LeagueBoard {
   weekXp: number;
   /** Total de tous les XP gagnés (toutes semaines et divisions), pour le profil. */
   totalXp?: number;
+  /** KONAN V2 : bougie du jour et série, comptées par le serveur. */
+  candle?: import('../lib/candle').ServerCandle;
   promoteCount: number;
   keepCount: number;
   demoteCount: number | null;

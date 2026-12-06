@@ -94,8 +94,8 @@ export interface InteractiveTutorViewProps {
   canExplain?: boolean;
   /** Mode « Je ne comprends pas » (KONAN Pro) : ouvre la discussion avec KONAN sur l'étape affichée. */
   onNotUnderstood?: (context: TutorContext) => void;
-  /** Appelé dès qu'une mini-leçon (point du cours) est validée : recharge la batterie de KONÉ (+25 %). */
-  onMiniLessonCompleted?: (pointId: string) => void;
+  /** Appelé dès qu'une mini-leçon est validée : score réel et durée (bougie bleue + XP, vérifiés par le serveur). */
+  onMiniLessonCompleted?: (pointId: string, stats: { firstTry: number; total: number; seconds: number; subCategory: StemSubCategory }) => void;
   /** Ouvre les mini-jeux (XP à gogo, Course aux Questions) sans modifier le planning du lendemain. */
   onOpenMiniGames?: () => void;
   /** KONAN V2 : mini-leçon choisie sur la carte de la matière (séance d'une seule mini-leçon, sans échauffement). */
@@ -499,6 +499,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const kickDoneRef = useRef<boolean>(false);
   // Croix « quitter » : KONAN triste demande confirmation avant d'abandonner la mini-leçon
   const [showQuitConfirm, setShowQuitConfirm] = useState<boolean>(false);
+  // Début de la mini-leçon en cours (durée envoyée au serveur avec le score)
+  const pointStartedAtRef = useRef<number>(Date.now());
 
   /**
    * Prépare la révision du jour : les questions dues dans ce volet (3 pour 25 min, 4 pour 45 min, 5 au-delà),
@@ -715,6 +717,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     }
     return [];
   }, [currentPoint]);
+
+  // Chronomètre discret de la mini-leçon : repart à chaque nouvelle mini-leçon
+  useEffect(() => { pointStartedAtRef.current = Date.now(); }, [currentPoint?.id]);
 
   const warmupItem: WarmupItem | undefined = phase === 'warmup' ? warmupItems[warmupIndex] : undefined;
 
@@ -966,8 +971,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       // même après le rattrapage)
       const total = pointExercises.length;
       let scorePercent: number | undefined;
+      const firstTry = Math.max(0, total - new Set(missedIndices).size);
       if (total > 0) {
-        const firstTry = Math.max(0, total - new Set(missedIndices).size);
         scorePercent = (100 * firstTry) / total;
         setPointScores(prev => ({ ...prev, [currentItem.point.id]: { firstTry, total } }));
       }
@@ -982,7 +987,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         scorePercent
       );
       recordedCountsRef.current = { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
-      onMiniLessonCompleted?.(currentItem.point.id);
+      onMiniLessonCompleted?.(currentItem.point.id, {
+        firstTry,
+        total,
+        seconds: Math.round((Date.now() - pointStartedAtRef.current) / 1000),
+        subCategory: activeSubCategory,
+      });
     }
   };
 
