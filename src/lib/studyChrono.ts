@@ -22,6 +22,7 @@ export type BreakReason = 'long' | 'late_errors';
 
 interface ChronoStore {
   days: Record<string, number>; // AAAA-MM-JJ -> secondes de travail réel
+  subj: Record<string, Record<string, number>>; // matière (clé de carte) -> AAAA-MM-JJ -> secondes
   cont: number; // secondes de travail continu
   lastAt: number; // dernier instant compté (ms)
   nextNudge: number; // seuil de travail continu pour la prochaine suggestion
@@ -30,7 +31,8 @@ interface ChronoStore {
 const KEY = (uid: string) => `konan_v2_studytime_${uid}`;
 
 let uid = 'local_student';
-const sources = new Set<string>();
+/** Sources ouvertes (mini-leçon, test…) et leur matière ; la dernière ouverte reçoit le temps. */
+const sources = new Map<string, string | undefined>();
 let timer: ReturnType<typeof setInterval> | null = null;
 let lastInput = Date.now();
 let answers: { t: number; ok: boolean }[] = [];
@@ -41,15 +43,17 @@ let listening = false;
 function read(): ChronoStore {
   try {
     const p = JSON.parse(localStorage.getItem(KEY(uid)) || 'null');
-    if (p && typeof p.days === 'object') return { days: p.days, cont: Number(p.cont) || 0, lastAt: Number(p.lastAt) || 0, nextNudge: Number(p.nextNudge) || LONG_WORK_SEC };
+    if (p && typeof p.days === 'object') return { days: p.days, subj: p.subj && typeof p.subj === 'object' ? p.subj : {}, cont: Number(p.cont) || 0, lastAt: Number(p.lastAt) || 0, nextNudge: Number(p.nextNudge) || LONG_WORK_SEC };
   } catch {
     // illisible
   }
-  return { days: {}, cont: 0, lastAt: 0, nextNudge: LONG_WORK_SEC };
+  return { days: {}, subj: {}, cont: 0, lastAt: 0, nextNudge: LONG_WORK_SEC };
 }
 function write(s: ChronoStore): void {
   const keys = Object.keys(s.days).sort();
   for (const k of keys.slice(0, Math.max(0, keys.length - 120))) delete s.days[k];
+  const oldest = keys.length > 120 ? keys[keys.length - 120] : '';
+  if (oldest) for (const m of Object.values(s.subj)) for (const k of Object.keys(m)) if (k < oldest) delete m[k];
   try { localStorage.setItem(KEY(uid), JSON.stringify(s)); } catch { /* stockage plein */ }
 }
 
@@ -76,6 +80,11 @@ export function tickChrono(now = Date.now(), visible = true): void {
   const step = s.lastAt && now - s.lastAt < TICK_MS * 2 ? Math.round((now - s.lastAt) / 1000) : TICK_MS / 1000;
   const day = localYmd(new Date(now));
   s.days[day] = (s.days[day] || 0) + step;
+  const subject = currentSubject();
+  if (subject) {
+    const m = (s.subj[subject] ||= {});
+    m[day] = (m[day] || 0) + step;
+  }
   s.cont += step;
   s.lastAt = now;
   if (s.cont >= s.nextNudge) {
@@ -93,10 +102,11 @@ export function setStudyChronoUser(userId: string): void {
 }
 
 /** Le chrono compte tant qu'au moins une source (mini-leçon, test…) est ouverte. Renvoie la fonction d'arrêt. */
-export function startStudyActivity(source: string, userId?: string): () => void {
+export function startStudyActivity(source: string, userId?: string, subjectKey?: string): () => void {
   if (userId) uid = userId;
   ensureListening();
-  sources.add(source);
+  sources.delete(source); // rouverte : elle devient la plus récente
+  sources.set(source, subjectKey);
   lastInput = Date.now();
   if (!timer && typeof window !== 'undefined') {
     timer = setInterval(() => tickChrono(Date.now(), typeof document === 'undefined' || document.visibilityState === 'visible'), TICK_MS);
@@ -159,6 +169,52 @@ export function getStudyMinutes(userId: string, today: string = localYmd()): { t
     week.push({ ymd, min: Math.round((s.days[ymd] || 0) / 60) });
   }
   return { today: week[6].min, week };
+}
+
+/** Matière de la source ouverte le plus récemment (celle qui a une matière). */
+function currentSubject(): string | undefined {
+  let found: string | undefined;
+  for (const subject of sources.values()) if (subject) found = subject;
+  return found;
+}
+
+/** Clé de carte d'une matière (Physique et Chimie, Histoire et Géographie séparées ; Maths = Numérique + Géométrie). */
+export function subjectCardKey(subjectId: string, volet?: string): string {
+  return (subjectId === 'physique_chimie' || subjectId === 'histoire_geo') && volet ? `${subjectId}:${volet}` : subjectId;
+}
+
+function readFor(userId: string): ChronoStore {
+  const prev = uid;
+  uid = userId;
+  const s = read();
+  uid = prev;
+  return s;
+}
+
+function lastDays(today: string, n: number): string[] {
+  const [y, m, d] = today.split('-').map(Number);
+  const out: string[] = [];
+  for (let i = n - 1; i >= 0; i--) out.push(localYmd(new Date(y, m - 1, d - i)));
+  return out;
+}
+
+/** Minutes de travail réel dans une matière, jour par jour (aujourd'hui en dernier). */
+export function getSubjectMinutes(userId: string, subjectKey: string, days = 7, today: string = localYmd()): { ymd: string; min: number }[] {
+  const m = readFor(userId).subj[subjectKey] || {};
+  return lastDays(today, days).map((ymd) => ({ ymd, min: Math.round((m[ymd] || 0) / 60) }));
+}
+
+/** Minutes de travail réel par matière sur les `days` derniers jours (0 = depuis le début). */
+export function getMinutesBySubject(userId: string, days = 7, today: string = localYmd()): Record<string, number> {
+  const s = readFor(userId);
+  const keep = days > 0 ? new Set(lastDays(today, days)) : null;
+  const out: Record<string, number> = {};
+  for (const [key, m] of Object.entries(s.subj)) {
+    let sec = 0;
+    for (const [ymd, v] of Object.entries(m)) if (!keep || keep.has(ymd)) sec += v;
+    out[key] = Math.round(sec / 60);
+  }
+  return out;
 }
 
 /** Tests uniquement. */

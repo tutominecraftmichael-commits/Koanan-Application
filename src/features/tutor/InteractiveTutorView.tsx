@@ -68,7 +68,7 @@ import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
-import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
+import { reportStudyAnswer, startStudyActivity, subjectCardKey } from '../../lib/studyChrono';
 import { KonanCube } from '../../components/common/KonanCube';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
@@ -401,14 +401,17 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const isFeynman = pacingMethod === 'feynman' && canExplain;
   // Règle des 2 minutes : on démarre tout de suite, sans écran d'accueil ; après 2 minutes, « Tu continues ? »
   const isTwoMinutes = pacingMethod === 'two_minutes_rule';
-  // KONAN V2 : chrono discret du travail réel (statistiques + suggestion de pause), jamais affiché ici
-  useEffect(() => startStudyActivity('tutor', userId), [userId]);
   // 1. Sous-catégorie active calculée selon la règle d'alternance officielle ivoirienne
   // (Physique-Chimie -> Chimie ↔ Physique, Maths -> Géométrie ↔ Numérique)
   const [activeSubCategory, setActiveSubCategory] = useState<StemSubCategory>(() => {
     const computed = getActiveSubCategoryForSession(userId, stemSubjectId, gradeLevel);
     return computed || defaultSubCategoryFor(stemSubjectId);
   });
+  // KONAN V2 : chrono discret du travail réel (statistiques par matière + suggestion de pause), jamais affiché ici
+  useEffect(
+    () => startStudyActivity('tutor', userId, subjectCardKey(stemSubjectId, activeSubCategory)),
+    [userId, stemSubjectId, activeSubCategory],
+  );
 
   // Aucun cours authentique publié pour cette classe et cette matière
   const [noContentAvailable, setNoContentAvailable] = useState<boolean>(false);

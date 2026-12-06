@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
+import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
@@ -12,6 +12,7 @@ import { UnlockTestView } from './UnlockTestView';
 import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
+import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
 export interface UnlockPassedArgs {
@@ -40,6 +41,8 @@ interface Props {
   /** KONAN Plus : corriger la copie d'un devoir en photo. */
   onHomeworkPhoto?: () => void;
   onToast?: (message: string) => void;
+  /** XP gagnés par matière (statistiques). */
+  xpBySubject?: Record<string, number>;
 }
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
@@ -58,7 +61,7 @@ function readReturnHomework(cardKey: string): string | null {
 }
 
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onToast }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onToast, xpBySubject }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   // Retour d'une mini-leçon lancée depuis « Mes devoirs » : on rouvre ce devoir, sinon la carte de la matière
   const [homework, setHomework] = useState<{ key: string; id: string | null } | null>(() => {
@@ -67,9 +70,11 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   });
   const [selectedKey, setSelectedKey] = useState<string | null>(homework ? null : openKey || null);
   const [menuKey, setMenuKey] = useState<string | null>(null);
+  // Statistiques : toutes les matières (« all ») ou une matière (sa clé)
+  const [stats, setStats] = useState<string | null>(null);
   const [profSheetKey, setProfSheetKey] = useState<string | null>(null);
   const [unlock, setUnlock] = useState<{ card: SubjectCardModel; volet: StemSubCategory; test: UnlockTest } | null>(null);
-  const [practice, setPractice] = useState<{ color: string; test: UnlockTest } | null>(null);
+  const [practice, setPractice] = useState<{ color: string; key: string; test: UnlockTest } | null>(null);
   const unlockDone = useRef(false);
   const afterUnlock = useRef<(() => void) | null>(null);
   const upcoming = useUpcomingHomework(userId);
@@ -97,6 +102,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const selected = cards?.find((c) => c.key === selectedKey) || null;
   const profCard = cards?.find((c) => c.key === profSheetKey) || null;
   const homeworkCard = homework ? cards?.find((c) => c.key === homework.key) || null : null;
+  const statsCard = stats && stats !== 'all' ? cards?.find((c) => c.key === stats) || null : null;
 
   if (!grade) {
     return (
@@ -130,10 +136,14 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             onLaunchLesson({ card: homeworkCard, volet, pointId });
           }}
           onUnlock={(volet, chapter, onPassed) => startUnlock(homeworkCard, volet, chapter, onPassed)}
-          onPractice={(test) => setPractice({ color: homeworkCard.color, test })}
+          onPractice={(test) => setPractice({ color: homeworkCard.color, key: homeworkCard.key, test })}
           onPhoto={onHomeworkPhoto}
           onToast={onToast}
         />
+      ) : statsCard ? (
+        <SubjectStatsView userId={userId} card={statsCard} xp={xpBySubject?.[statsCard.key] || 0} onBack={() => { click(); setStats(null); }} />
+      ) : stats === 'all' ? (
+        <AllSubjectsStatsView userId={userId} cards={cards} onBack={() => { click(); setStats(null); }} onOpenSubject={(key) => { click(); setStats(key); }} />
       ) : selected ? (
         <SubjectMap
           card={selected}
@@ -148,9 +158,14 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         />
       ) : (
         <>
-          <header className="mb-4 px-1">
-            <h1 className="text-[22px] font-extrabold tracking-tight text-slate-900 dark:text-white">Matières</h1>
-            {classLabel && <p className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">{classLabel} · programme officiel</p>}
+          <header className="mb-4 flex items-start justify-between gap-3 px-1">
+            <div className="min-w-0">
+              <h1 className="text-[22px] font-extrabold tracking-tight text-slate-900 dark:text-white">Matières</h1>
+              {classLabel && <p className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">{classLabel} · programme officiel</p>}
+            </div>
+            <button type="button" onClick={() => { click(); setStats('all'); }} className="mt-1 inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-[12.5px] font-extrabold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+              <BarChart3 className="h-4 w-4" /> Statistiques
+            </button>
           </header>
           <ul className="space-y-2.5">
             {cards.map((card) => (
@@ -201,6 +216,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                     onHomework={() => { setMenuKey(null); setHomework({ key: card.key, id: null }); }}
                     onProf={() => { setMenuKey(null); setProfSheetKey(card.key); }}
                     onChapters={() => { setMenuKey(null); setSelectedKey(card.key); }}
+                    onStats={() => { setMenuKey(null); setStats(card.key); }}
                   />
                 )}
               </li>
@@ -213,6 +229,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         <UnlockTestView
           test={unlock.test}
           color={unlock.card.color}
+          subjectKey={unlock.card.key}
           onPassed={({ correct, total, seconds }) => {
             if (unlockDone.current) return;
             unlockDone.current = true;
@@ -230,6 +247,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           variant="practice"
           test={practice.test}
           color={practice.color}
+          subjectKey={practice.key}
           onClose={() => setPractice(null)}
         />
       )}
@@ -247,7 +265,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   );
 };
 
-const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: () => void; onChapters: () => void }> = ({ onClose, onHomework, onProf, onChapters }) => {
+const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: () => void; onChapters: () => void; onStats: () => void }> = ({ onClose, onHomework, onProf, onChapters, onStats }) => {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const onDown = (e: MouseEvent | TouchEvent) => { if (ref.current && !ref.current.contains(e.target as Node)) onClose(); };
@@ -275,6 +293,10 @@ const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: 
       <button type="button" role="menuitem" onClick={onChapters} className={item}>
         <Flag className="h-4 w-4 text-slate-500" />
         Voir les chapitres
+      </button>
+      <button type="button" role="menuitem" onClick={onStats} className={item}>
+        <BarChart3 className="h-4 w-4 text-slate-500" />
+        Statistiques
       </button>
     </div>
   );

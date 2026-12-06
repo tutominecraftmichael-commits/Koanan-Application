@@ -46,7 +46,24 @@ export function gamificationOf(g?: Partial<GamificationState> | null): Gamificat
     energyAt: g.energyAt,
     seriesChain: g.seriesChain && Number.isFinite(g.seriesChain.count) ? g.seriesChain : undefined,
     pendingEvents: Array.isArray(g.pendingEvents) ? g.pendingEvents.filter((e) => e && e.id && Number.isFinite(e.at)) : [],
+    xpBySubject: cleanXpBySubject(g.xpBySubject),
   };
+}
+
+function cleanXpBySubject(raw: unknown): Record<string, number> | undefined {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const out: Record<string, number> = {};
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    const n = Number(v);
+    if (k && Number.isFinite(n) && n > 0) out[k] = Math.round(n);
+  }
+  return out;
+}
+
+/** KONAN V2 : ajoute des XP au total d'une matière (statistiques de la matière). */
+export function addSubjectXp(map: Record<string, number> | undefined, subjectKey: string, gained: number): Record<string, number> | undefined {
+  if (!subjectKey || !(gained > 0)) return map;
+  return { ...(map || {}), [subjectKey]: (map?.[subjectKey] || 0) + Math.round(gained) };
 }
 
 // ---------------------------------------------------------------------------
@@ -237,6 +254,7 @@ export function awardMiniLesson(
       xp: g.xp + gained,
       history,
       pendingEvents: withPending(g, [leagueEvent]),
+      xpBySubject: addSubjectXp(g.xpBySubject, info.subjectKey, gained),
       updatedAt: now.toISOString(),
     },
     gained,
@@ -271,6 +289,7 @@ export function awardUnlockTest(
       xp: g.xp + gained,
       history: pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: gained, reason: `Test de déblocage réussi (${info.correct}/${info.total})` }]),
       pendingEvents: withPending(g, [leagueEvent]),
+      xpBySubject: addSubjectXp(g.xpBySubject, info.subjectKey, gained),
       updatedAt: now.toISOString(),
     },
     gained,
@@ -400,5 +419,14 @@ export function mergeGamification(local?: Partial<GamificationState> | null, clo
     seriesChain: time(a.seriesChain?.lastEndAt) >= time(b.seriesChain?.lastEndAt) ? a.seriesChain : b.seriesChain,
     // Gains pas encore confirmés par la ligue : réunis (le serveur ignore ceux qu'il a déjà comptés)
     pendingEvents: withPending(a, b.pendingEvents || []),
+    // XP par matière : le plus grand total de chaque matière (comme le total d'XP)
+    xpBySubject: mergeMax(a.xpBySubject, b.xpBySubject),
   };
+}
+
+function mergeMax(a?: Record<string, number>, b?: Record<string, number>): Record<string, number> | undefined {
+  if (!a && !b) return undefined;
+  const out: Record<string, number> = { ...(b || {}) };
+  for (const [k, v] of Object.entries(a || {})) out[k] = Math.max(v, out[k] || 0);
+  return out;
 }

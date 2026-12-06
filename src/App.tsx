@@ -3069,6 +3069,7 @@ export function App() {
             userId={state.userAccount?.googleId || 'local_student'}
             grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
             classLabel={effectiveClassLabel}
+            xpBySubject={state.gamification?.xpBySubject}
             openKey={matiereOpenKey}
             onOpenKeyConsumed={() => setMatiereOpenKey(null)}
             onLaunchLesson={handleLaunchMapLesson}

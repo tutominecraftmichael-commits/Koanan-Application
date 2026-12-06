@@ -17,13 +17,15 @@ interface Props {
   onPassed?: (result: { correct: number; total: number; seconds: number }) => void;
   /** « practice » : entraînement d'un devoir (rien à débloquer, pas d'XP). */
   variant?: 'unlock' | 'practice';
+  /** Matière (clé de carte) : le temps passé compte dans ses statistiques. */
+  subjectKey?: string;
 }
 
 /**
  * KONAN V2 (lot C) : test de déblocage plein écran. Une question à la fois, correction immédiate,
  * réussite à 80 %. Lisible en mode jour et en mode nuit.
  */
-export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed, variant = 'unlock' }) => {
+export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed, variant = 'unlock', subjectKey }) => {
   const practice = variant === 'practice';
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [idx, setIdx] = useState(0);
@@ -47,7 +49,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
   }, [phase, passed, correct, total, onPassed]);
 
   // Chrono discret (statistiques + suggestion de pause) pendant les questions
-  useEffect(() => (phase === 'quiz' ? startStudyActivity('unlock-test') : undefined), [phase]);
+  useEffect(() => (phase === 'quiz' ? startStudyActivity('unlock-test', undefined, subjectKey) : undefined), [phase, subjectKey]);
 
   const choose = (i: number) => {
     if (answered) return;

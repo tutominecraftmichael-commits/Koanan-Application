@@ -275,6 +275,8 @@ export interface GamificationState {
   seriesChain?: { count: number; lastEndAt: string };
   /** Gains d'XP pas encore confirmés par le serveur de la ligue (envoyés dès que possible) */
   pendingEvents?: LeagueEvent[];
+  /** KONAN V2 : XP gagnés par matière (clé de carte : « maths », « physique_chimie:chimie »…), pour les statistiques */
+  xpBySubject?: Record<string, number>;
 }
 
 /** Gain d'XP envoyé au serveur de la ligue, qui le vérifie et le recompte. */
