@@ -143,7 +143,7 @@ export function cleanMasteryQuestions(raw) {
  * On garde seulement les questions où il trouve la même bonne réponse et les juge sans ambiguïté.
  * Si la relecture échoue (IA indisponible), on ne garde rien de douteux : erreur pour l'élève.
  */
-export async function reviewMasteryQuestions(apiKey, input, questions, budgetMs) {
+export async function reviewMasteryQuestions(apiKey, input, questions, budgetMs, extra = {}) {
   const prompt = [
     `Tu es un professeur de ${input.matiere} (${input.classe}) qui relit un test. Résous TOI-MÊME chaque question (refais les calculs).`,
     'Pour chacune, donne l’indice (0 à 3) de la bonne proposition, et « sur »: false si la question est ambiguë, fausse, a plusieurs bonnes réponses, renvoie à une image ou un document absent, ou demande une notion ABSENTE du contenu de la mini-leçon ci-dessous (hors programme pour un élève de ce niveau).',
@@ -156,7 +156,7 @@ export async function reviewMasteryQuestions(apiKey, input, questions, budgetMs)
     'Réponds en JSON : {"verdicts":[{"q":0,"bonne":2,"sur":true}]}',
   ].join('\n');
   const verdicts = await askGeminiJson(apiKey, [{ text: prompt }], (raw) => (Array.isArray(raw?.verdicts) ? raw.verdicts : null), 0.1, {}, {
-    budgetMs, attemptMs: 40_000, maxAttemptMs: Math.max(40_000, budgetMs - 30_000), reserveMs: 25_000,
+    budgetMs, attemptMs: 40_000, maxAttemptMs: Math.max(40_000, budgetMs - 30_000), reserveMs: 25_000, ...extra,
   });
   const ok = new Map();
   for (const v of verdicts) {
@@ -164,6 +164,37 @@ export async function reviewMasteryQuestions(apiKey, input, questions, budgetMs)
     if (Number.isInteger(i) && v?.sur === true && Number(v?.bonne) === questions[i]?.correctAnswerIndex) ok.set(i, true);
   }
   return questions.filter((_, i) => ok.has(i));
+}
+
+/**
+ * Rédaction puis relecture : les questions sûres d'une mini-leçon (≈ 1,5 à 2,5 min).
+ * `extra` : réglages passés à askGeminiJson (ex. `generate` pour compter les jetons dans le script de préparation).
+ */
+export async function prepareMasteryQuestions(apiKey, input, extra = {}) {
+  const t0 = Date.now();
+  // vercel.json : 300 s pour exam-sujet.js. Rédaction (≈ 60-90 s) puis relecture (≈ 30-45 s).
+  let questions;
+  try {
+    questions = await askGeminiJson(apiKey, [{ text: buildMasteryPrompt(input) }], cleanMasteryQuestions, 0.7, {}, {
+      budgetMs: 165_000, attemptMs: 70_000, maxAttemptMs: 130_000, reserveMs: 30_000, ...extra,
+    });
+  } catch (e) {
+    throw Object.assign(e instanceof Error ? e : new Error(String(e)), { step: 'rédaction' });
+  }
+  try {
+    const checked = await reviewMasteryQuestions(apiKey, input, questions, Math.max(45_000, 280_000 - (Date.now() - t0)), extra);
+    return { written: questions.length, checked, seconds: Math.round((Date.now() - t0) / 1000) };
+  } catch (e) {
+    throw Object.assign(e instanceof Error ? e : new Error(String(e)), { step: 'relecture' });
+  }
+}
+
+/** Réserve gardée pour tous les élèves (même document que celui que lit l'appli). */
+export function masteryBankDoc(input, questions, source = 'eleve') {
+  return {
+    questions, gradeId: input.gradeId, chapterId: input.chapterId, pointId: input.pointId,
+    lecon: input.lecon, createdAt: Date.now(), version: BANK_VERSION, source,
+  };
 }
 
 /** { action: 'mastery' } : renvoie les questions de maîtrise de la mini-leçon (réserve, ou nouvelle réserve). */
@@ -190,31 +221,18 @@ export async function handleMastery(ctx, body, res) {
   }
   if (!ctx.admin && usage.used >= DAILY_MASTERY_BANKS) return send(res, 429, { success: false, error: 'DAILY_LIMIT', limit: DAILY_MASTERY_BANKS, remaining: 0 });
 
-  const t0 = Date.now();
-  // vercel.json : 300 s pour exam-sujet.js. Rédaction (≈ 50-100 s) puis relecture (≈ 20-40 s).
-  let questions;
-  try {
-    questions = await askGeminiJson(ctx.apiKey, [{ text: buildMasteryPrompt(input) }], cleanMasteryQuestions, 0.7, {}, {
-      budgetMs: 165_000, attemptMs: 70_000, maxAttemptMs: 130_000, reserveMs: 30_000,
-    });
-  } catch (e) {
-    console.error('[mastery] rédaction', String(e?.message || e).slice(0, 200));
-    return send(res, 503, { success: false, error: aiErrorCode(e) });
-  }
   let checked;
   try {
-    checked = await reviewMasteryQuestions(ctx.apiKey, input, questions, Math.max(45_000, 280_000 - (Date.now() - t0)));
+    const r = await prepareMasteryQuestions(ctx.apiKey, input);
+    checked = r.checked;
+    console.log(`[mastery] ${input.pointId} : ${r.written} rédigées, ${checked.length} validées (${r.seconds} s)`);
   } catch (e) {
-    console.error('[mastery] relecture', String(e?.message || e).slice(0, 200));
+    console.error(`[mastery] ${e?.step || ''}`, String(e?.message || e).slice(0, 200));
     return send(res, 503, { success: false, error: aiErrorCode(e) });
   }
-  console.log(`[mastery] ${input.pointId} : ${questions.length} rédigées, ${checked.length} validées (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (checked.length >= MASTERY_MIN_KEEP) {
     try {
-      await ref.set({
-        questions: checked, gradeId: input.gradeId, chapterId: input.chapterId, pointId: input.pointId,
-        lecon: input.lecon, createdAt: Date.now(), version: BANK_VERSION,
-      });
+      await ref.set(masteryBankDoc(input, checked));
     } catch {
       // réserve non gardée : l'élève a quand même ses questions
     }
