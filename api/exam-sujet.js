@@ -13,8 +13,7 @@
 import { getExamTemplate, canonicalExamGrade, COMMON_STYLE_RULES } from './_examTemplates.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
-import { guard, requireProPlan, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer } from './_examCommon.js';
-import { handleMastery } from './_mastery.js';
+import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer } from './_examCommon.js';
 
 export const DAILY_SUJETS = 1;
 
@@ -384,8 +383,7 @@ export function cleanSujet(raw, template) {
 }
 
 export default async function handler(req, res) {
-  // Abonnement contrôlé après lecture du corps : la maîtrise d'un chapitre est ouverte à tous
-  const ctx = await guard(req, res, { requirePro: false });
+  const ctx = await guard(req, res);
   if (!ctx) return;
 
   let body;
@@ -394,10 +392,6 @@ export default async function handler(req, res) {
   } catch (e) {
     return send(res, e?.code === 413 ? 413 : 400, { success: false, error: 'BAD_BODY' });
   }
-
-  // Maîtrise d'un chapitre : 40 questions difficiles (api/_mastery.js)
-  if (body.action === 'mastery') return handleMastery(ctx, body, res);
-  if (!(await requireProPlan(ctx, res))) return;
 
   // Début de l'épreuve (« Commencer l'épreuve ») : l'heure est notée par le serveur, jamais par le téléphone
   if (body.action === 'start') {

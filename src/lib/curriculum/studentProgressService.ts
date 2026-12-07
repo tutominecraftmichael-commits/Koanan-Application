@@ -287,8 +287,6 @@ export function initializeSubCategoryPosition(
     lastSessionAt: nowIso,
     // KONAN V2 : changer la réponse « où en est ton prof » ne fait jamais perdre les scores
     ...(existingSubCategories[subCategory]?.pointScores ? { pointScores: existingSubCategories[subCategory]!.pointScores } : {}),
-    // … ni les mini-leçons maîtrisées (chapitres en or)
-    ...(existingSubCategories[subCategory]?.pointMastery ? { pointMastery: existingSubCategories[subCategory]!.pointMastery } : {}),
   };
 
   const updatedSubjectProg: SubjectStudentProgress = {
@@ -715,40 +713,6 @@ export function getVoletProgress(
   subCategory: StemSubCategory
 ): SubCategoryStudentProgress | undefined {
   return readSubjectProgress(getStudentProgressMap(userId), subjectId, gradeLevel)?.subCategories?.[subCategory];
-}
-
-/**
- * KONAN V2 : note le score (0-100) d'un test de maîtrise de mini-leçon. On garde le meilleur :
- * une mini-leçon maîtrisée le reste. Le volet doit déjà exister (élève positionné).
- */
-export function recordPointMasteryScore(
-  userId: string,
-  subjectId: StemSubjectId,
-  gradeLevel: CurriculumGradeLevel,
-  subCategory: StemSubCategory,
-  pointId: string,
-  percent: number
-): void {
-  const map = getStudentProgressMap(userId);
-  const prog = readSubjectProgress(map, subjectId, gradeLevel);
-  const sub = prog?.subCategories?.[subCategory];
-  if (!prog || !sub) return;
-  const score = Math.max(0, Math.min(100, Math.round(percent)));
-  const best = sub.pointMastery?.[pointId];
-  if (typeof best === 'number' && best >= score) return;
-  writeSubjectProgress(map, subjectId, gradeLevel, {
-    ...prog,
-    subCategories: {
-      ...prog.subCategories,
-      [subCategory]: {
-        ...sub,
-        pointMastery: { ...(sub.pointMastery || {}), [pointId]: score },
-        // Plus récent : cette copie l'emporte à la synchronisation entre appareils
-        lastSessionAt: new Date().toISOString(),
-      },
-    },
-  });
-  saveStudentProgressMap(userId, map);
 }
 
 /**

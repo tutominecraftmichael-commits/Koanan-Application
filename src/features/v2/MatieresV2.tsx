@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Crown, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
+import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
@@ -13,12 +13,6 @@ import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
-import { MasteryWaitScreen } from './MasteryWaitScreen';
-import { getVoletChapters, recordPointMasteryScore } from '../../lib/curriculum/studentProgressService';
-import {
-  buildMasteryTest, fetchMasteryQuestions, goldAnimationSeen, markGoldAnimationSeen, masteryErrorMessage, masteryRequestBody,
-  MASTERY_GOLD, MASTERY_GOLD_INK,
-} from '../../lib/curriculum/chapterMastery';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
 export interface UnlockPassedArgs {
@@ -83,11 +77,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const [practice, setPractice] = useState<{ color: string; key: string; test: UnlockTest } | null>(null);
   const unlockDone = useRef(false);
   const afterUnlock = useRef<(() => void) | null>(null);
-  // Maîtrise d'une mini-leçon finie : préparation des questions (serveur), puis le test
-  const [masteryLoading, setMasteryLoading] = useState<string | null>(null);
-  const [masteryRun, setMasteryRun] = useState<{ card: SubjectCardModel; volet: StemSubCategory; pointId: string; test: UnlockTest } | null>(null);
-  const masteryToken = useRef(0);
-  const masterySaved = useRef(false);
   const upcoming = useUpcomingHomework(userId);
 
   const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode, onPassed?: () => void) => {
@@ -100,27 +89,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
     unlockDone.current = false;
     afterUnlock.current = onPassed || null;
     setUnlock({ card, volet, test });
-  };
-
-  const startMastery = async (card: SubjectCardModel, volet: StemSubCategory, node: ChapterNode, point: PointNode) => {
-    if (!grade || masteryLoading) return;
-    const chapter = getVoletChapters(card.subjectId, grade, volet).find((c) => c.id === node.id);
-    const pointIdx = chapter ? chapter.points.findIndex((p) => p.id === point.id) : -1;
-    if (!chapter || pointIdx < 0) return;
-    const token = ++masteryToken.current;
-    setMasteryLoading(chapter.points[pointIdx].title);
-    try {
-      const generated = await fetchMasteryQuestions(masteryRequestBody(chapter, pointIdx, grade, classLabel, card.title));
-      if (token !== masteryToken.current) return; // annulé
-      const test = buildMasteryTest(userId, card.subjectId, chapter, pointIdx, generated);
-      if (test.questions.length < 10) throw Object.assign(new Error('AI_UNAVAILABLE'), { code: 'AI_UNAVAILABLE' });
-      masterySaved.current = false;
-      setMasteryRun({ card, volet, pointId: point.id, test });
-    } catch (e: any) {
-      if (token === masteryToken.current) onToast?.(masteryErrorMessage(e?.code));
-    } finally {
-      if (token === masteryToken.current) setMasteryLoading(null);
-    }
   };
 
   useEffect(() => {
@@ -187,8 +155,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           }}
           onToast={onToast}
           onUnlockTest={(volet, chapter) => startUnlock(selected, volet, chapter)}
-          onMastery={(volet, chapter, point) => { void startMastery(selected, volet, chapter, point); }}
-          userId={userId}
         />
       ) : (
         <>
@@ -276,25 +242,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         />
       )}
 
-      {masteryRun && grade && (
-        <UnlockTestView
-          variant="mastery"
-          test={masteryRun.test}
-          color={masteryRun.card.color}
-          subjectKey={masteryRun.card.key}
-          onFinished={({ correct, total }) => {
-            if (masterySaved.current || !total) return;
-            masterySaved.current = true;
-            recordPointMasteryScore(userId, masteryRun.card.subjectId, grade, masteryRun.volet, masteryRun.pointId, (100 * correct) / total);
-          }}
-          onClose={() => { setMasteryRun(null); refresh(); }}
-        />
-      )}
-
-      {masteryLoading && (
-        <MasteryWaitScreen title={masteryLoading} onCancel={() => { masteryToken.current++; setMasteryLoading(null); }} />
-      )}
-
       {practice && (
         <UnlockTestView
           variant="practice"
@@ -363,25 +310,13 @@ const SubjectMap: React.FC<{
   onLaunch: (volet: StemSubCategory, point: PointNode) => void;
   onToast?: (message: string) => void;
   onUnlockTest: (volet: StemSubCategory, chapter: ChapterNode) => void;
-  onMastery: (volet: StemSubCategory, chapter: ChapterNode, point: PointNode) => void;
-  userId: string;
-}> = ({ card, onBack, onAskProf, onLaunch, onToast, onUnlockTest, onMastery, userId }) => {
+}> = ({ card, onBack, onAskProf, onLaunch, onToast, onUnlockTest }) => {
   const [trackIdx, setTrackIdx] = useState(() => Math.max(0, card.tracks.findIndex((t) => t.volet === card.next?.volet)));
   const track = card.tracks[Math.min(trackIdx, card.tracks.length - 1)];
   const defaultOpen = useMemo(() => track.chapters.find((c) => c.status === 'current')?.id || null, [track]);
   const [openChapter, setOpenChapter] = useState<string | null>(defaultOpen);
   const [lockedNote, setLockedNote] = useState<string | null>(null);
   useEffect(() => { setOpenChapter(defaultOpen); setLockedNote(null); }, [defaultOpen]);
-
-  // Chapitre qui vient de passer en or : animation une seule fois, puis or fixe
-  const newGold = track.chapters.filter((c) => c.mastered && !goldAnimationSeen(userId, c.id)).map((c) => c.id);
-  const newGoldKey = newGold.join('|');
-  useEffect(() => {
-    if (!newGoldKey) return;
-    const ids = newGoldKey.split('|');
-    const t = window.setTimeout(() => ids.forEach((id) => markGoldAnimationSeen(userId, id)), 2600);
-    return () => window.clearTimeout(t);
-  }, [newGoldKey, userId]);
 
   const toggleChapter = (c: ChapterNode) => {
     click();
@@ -407,9 +342,6 @@ const SubjectMap: React.FC<{
             <h1 className="truncate text-[19px] font-extrabold text-slate-900 dark:text-white">{card.title}</h1>
             <p className="text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
               {card.chaptersDone} / {card.chaptersTotal} chapitres terminés
-              {card.chaptersMastered > 0 && (
-                <span className="text-yellow-700 dark:text-yellow-300"> · {card.chaptersMastered} en or</span>
-              )}
             </p>
           </div>
           <div className="text-right">
@@ -455,34 +387,21 @@ const SubjectMap: React.FC<{
         <ol className="mt-3 space-y-2">
           {track.chapters.map((c) => {
             const isOpen = openChapter === c.id;
-            // Toutes les mini-leçons maîtrisées : chapitre en or (animation la première fois)
-            const gold = c.mastered;
-            const animateGold = gold && newGold.includes(c.id);
             return (
-              <li
-                key={c.id}
-                className={`rounded-2xl border ${
-                  gold
-                    ? `border-[#E9B949] bg-[#FFF8E1] dark:border-[#B8891A] dark:bg-[#2A2208] ${animateGold ? 'konan-gold-reveal' : ''}`
-                    : `bg-white dark:bg-slate-900 ${c.status === 'current' ? 'border-slate-300 dark:border-slate-600' : 'border-slate-200 dark:border-slate-800'}`
-                }`}
-              >
+              <li key={c.id} className={`rounded-2xl border bg-white dark:bg-slate-900 ${c.status === 'current' ? 'border-slate-300 dark:border-slate-600' : 'border-slate-200 dark:border-slate-800'}`}>
                 <button
                   type="button"
                   onClick={() => toggleChapter(c)}
                   aria-expanded={c.status !== 'locked' ? isOpen : undefined}
-                  aria-label={gold ? `Chapitre ${c.number} maîtrisé` : undefined}
                   className="flex w-full items-center gap-3 px-3.5 py-3 text-left cursor-pointer"
                 >
                   <span
-                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12.5px] font-extrabold tabular-nums ${animateGold ? 'konan-gold-pop ' : ''}${
-                      gold || c.status === 'done' ? 'text-white' : c.status === 'locked' ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12.5px] font-extrabold tabular-nums ${
+                      c.status === 'done' ? 'text-white' : c.status === 'locked' ? 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
                     }`}
-                    style={gold
-                      ? { backgroundColor: MASTERY_GOLD, color: MASTERY_GOLD_INK }
-                      : c.status === 'done' ? { backgroundColor: card.color } : c.status === 'current' ? { boxShadow: `inset 0 0 0 2px ${card.color}`, color: card.color, background: 'transparent' } : undefined}
+                    style={c.status === 'done' ? { backgroundColor: card.color } : c.status === 'current' ? { boxShadow: `inset 0 0 0 2px ${card.color}`, color: card.color, background: 'transparent' } : undefined}
                   >
-                    {gold ? <Crown className="h-4 w-4" strokeWidth={2.5} /> : c.status === 'done' ? <Check className="h-4 w-4" strokeWidth={3} /> : c.status === 'locked' ? <Lock className="h-3.5 w-3.5" /> : c.number}
+                    {c.status === 'done' ? <Check className="h-4 w-4" strokeWidth={3} /> : c.status === 'locked' ? <Lock className="h-3.5 w-3.5" /> : c.number}
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className={`block text-[14px] font-bold leading-snug ${c.status === 'locked' ? 'text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
@@ -490,15 +409,8 @@ const SubjectMap: React.FC<{
                     </span>
                     {c.status !== 'locked' && (
                       <span className="mt-1.5 flex items-center gap-2">
-                        <MasteryBar percent={gold ? 100 : c.percent} color={gold ? MASTERY_GOLD : card.color} className="flex-1" />
-                        {gold
-                          ? <span className="shrink-0 text-right text-[12px] font-extrabold text-yellow-800 dark:text-yellow-300">Maîtrisé</span>
-                          : <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>}
-                      </span>
-                    )}
-                    {!gold && c.masteredPoints > 0 && (
-                      <span className="mt-1 flex items-center gap-1 text-[11.5px] font-bold text-yellow-800 dark:text-yellow-300">
-                        <Crown className="h-3.5 w-3.5" /> {c.masteredPoints} / {c.points.length} mini-leçons maîtrisées
+                        <MasteryBar percent={c.percent} color={card.color} className="flex-1" />
+                        <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>
                       </span>
                     )}
                   </span>
@@ -528,13 +440,7 @@ const SubjectMap: React.FC<{
                       color={card.color}
                       onOpen={(p) => { click(); onLaunch(track.volet, p); }}
                       onLocked={() => onToast?.('Termine d’abord la mini-leçon précédente.')}
-                      onMaster={(p) => { click(); onMastery(track.volet, c, p); }}
                     />
-                    {gold && (
-                      <p className="mb-3 mt-1 flex items-center justify-center gap-1.5 text-[12.5px] font-extrabold text-yellow-800 dark:text-yellow-300">
-                        <Crown className="h-4 w-4" /> Chapitre maîtrisé : toutes ses mini-leçons sont en or
-                      </p>
-                    )}
                   </div>
                 )}
               </li>
@@ -574,7 +480,7 @@ function useUpcomingHomework(userId: string): Record<string, string> {
   return value;
 }
 
-const EmptyState: React.FC<{ title: string; text: string }> =({ title, text }) => (
+const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) => (
   <div className="mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
     <h2 className="text-[17px] font-extrabold text-slate-900 dark:text-white">{title}</h2>
     <p className="mt-1.5 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">{text}</p>

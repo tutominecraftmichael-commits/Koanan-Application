@@ -61,13 +61,8 @@ export const str = (v, max) => (typeof v === 'string' ? v.replace(/[ \t]+/g, ' '
 
 const today = () => new Date().toISOString().slice(0, 10);
 
-/**
- * Contrôles d'entrée communs : méthode, origine, clé IA, élève connecté, abonnement Pro.
- * Renvoie { uid, apiKey, admin } ou null (réponse déjà envoyée).
- * `requirePro: false` : contrôle de l'abonnement laissé à l'appelant (requireProPlan), ex. la maîtrise
- * d'un chapitre, ouverte à tous, passe par le même point d'entrée que les devoirs.
- */
-export async function guard(req, res, { requirePro = true } = {}) {
+/** Contrôles d'entrée communs : méthode, origine, clé IA, élève connecté. Renvoie { uid, apiKey } ou null (réponse déjà envoyée). */
+export async function guard(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     send(res, 405, { success: false, error: 'METHOD_NOT_ALLOWED' });
@@ -95,29 +90,22 @@ export async function guard(req, res, { requirePro = true } = {}) {
     send(res, 503, { success: false, error: 'AI_NOT_CONFIGURED' });
     return null;
   }
-  const ctx = { uid, apiKey, admin };
-  if (requirePro && !(await requireProPlan(ctx, res))) return null;
-  return ctx;
-}
-
-/**
- * Devoirs = KONAN Pro. Quand le paiement est activé, seul un abonnement payé (vérifié par le serveur) y donne accès.
- * Le compte administrateur a toujours accès (isAdminPayload). false : réponse d'erreur déjà envoyée.
- */
-export async function requireProPlan(ctx, res) {
-  if (!paymentsEnabled() || ctx.admin) return true;
-  try {
-    const { serverPlanTier } = await import('./_subscriptionStore.js');
-    const tier = await serverPlanTier(await getDb(), ctx.uid, null);
-    if (tier !== 'pro' && tier !== 'plus') {
-      send(res, 403, { success: false, error: 'PRO_REQUIRED' });
-      return false;
+  // Devoirs = KONAN Pro. Quand le paiement est activé, seul un abonnement payé (vérifié par le serveur) y donne accès.
+  // Le compte administrateur a toujours accès (isAdminPayload).
+  if (paymentsEnabled() && !admin) {
+    try {
+      const { serverPlanTier } = await import('./_subscriptionStore.js');
+      const tier = await serverPlanTier(await getDb(), uid, null);
+      if (tier !== 'pro' && tier !== 'plus') {
+        send(res, 403, { success: false, error: 'PRO_REQUIRED' });
+        return null;
+      }
+    } catch {
+      send(res, 503, { success: false, error: 'SUBSCRIPTION_UNAVAILABLE' });
+      return null;
     }
-    return true;
-  } catch {
-    send(res, 503, { success: false, error: 'SUBSCRIPTION_UNAVAILABLE' });
-    return false;
   }
+  return { uid, apiKey, admin };
 }
 
 /** Compteur du jour par élève (Firestore exam_usage/<uid>, écrit par le serveur seulement). */
@@ -163,18 +151,6 @@ export function classifyAiError(e) {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /**
- * Demande une réponse JSON à Gemini et la valide avec `clean`. Pour ne pas laisser l'élève sur une erreur :
- * modèle principal, puis nouvel essai après une courte pause si la panne est passagère ou la réponse
- * inutilisable, puis modèle de secours (même chose). On ne lance un essai que s'il a le temps de finir
- * avant la limite de la fonction (vercel.json). Si toutes les limites du jour sont atteintes,
- * l'erreur a le code « AI_QUOTA » (message honnête côté élève).
- * `primaryConfig` : réglages ajoutés pour le modèle principal seulement (le modèle de secours ne les accepte pas tous).
- * `opts.budgetMs` : temps total disponible ; `opts.attemptMs` : durée prévue d'un essai.
- * Chaque essai a son propre délai (jamais au-delà du temps restant) : un appel bloqué ne peut plus empêcher
- * le nouvel essai ni le modèle de secours (2026-11-22 : sujets 49-55 s et corrections 40 s mesurés pour une
- * limite de 60 s — un essai lent faisait échouer toute la demande).
- */
-/**
  * JSON de l'IA. Gemini écrit souvent le LaTeX sans doubler les barres (« \vec », « \frac ») : JSON invalide.
  * En cas d'échec seulement, on double toute barre qui n'ouvre pas un vrai échappement : \" \\ \/ \uXXXX,
  * et \n \r \t quand ils ne sont pas suivis d'une minuscule (\neq, \right, \times restent du LaTeX).
@@ -189,6 +165,18 @@ export function parseAiJson(text) {
   }
 }
 
+/**
+ * Demande une réponse JSON à Gemini et la valide avec `clean`. Pour ne pas laisser l'élève sur une erreur :
+ * modèle principal, puis nouvel essai après une courte pause si la panne est passagère ou la réponse
+ * inutilisable, puis modèle de secours (même chose). On ne lance un essai que s'il a le temps de finir
+ * avant la limite de la fonction (vercel.json). Si toutes les limites du jour sont atteintes,
+ * l'erreur a le code « AI_QUOTA » (message honnête côté élève).
+ * `primaryConfig` : réglages ajoutés pour le modèle principal seulement (le modèle de secours ne les accepte pas tous).
+ * `opts.budgetMs` : temps total disponible ; `opts.attemptMs` : durée prévue d'un essai.
+ * Chaque essai a son propre délai (jamais au-delà du temps restant) : un appel bloqué ne peut plus empêcher
+ * le nouvel essai ni le modèle de secours (2026-11-22 : sujets 49-55 s et corrections 40 s mesurés pour une
+ * limite de 60 s — un essai lent faisait échouer toute la demande).
+ */
 export async function askGeminiJson(apiKey, parts, clean, temperature = 0.4, primaryConfig = {}, opts = {}) {
   const { GoogleGenAI } = await import('@google/genai');
   const ai = new GoogleGenAI({ apiKey });

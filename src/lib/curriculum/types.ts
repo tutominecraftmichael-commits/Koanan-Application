@@ -1244,11 +1244,6 @@ export interface SubCategoryStudentProgress {
    */
   pointScores?: Record<string, number>;
   /**
-   * KONAN V2 : meilleur score (0-100) au test de maîtrise de chaque mini-leçon (identifiant du point).
-   * 80 % ou plus : mini-leçon maîtrisée. Toutes celles d'un chapitre maîtrisées : chapitre en or.
-   */
-  pointMastery?: Record<string, number>;
-  /**
    * Marque-page : séance arrêtée au milieu d'une mini-leçon (fin du temps Pomodoro).
    * La prochaine séance de CE volet reprend à cette étape exacte.
    */

@@ -11,12 +11,6 @@ const time = (iso?: string) => {
   return Number.isFinite(t) ? t : 0;
 };
 
-function mergeBest(a: Record<string, number> = {}, b: Record<string, number> = {}): Record<string, number> {
-  const out = { ...a };
-  for (const [k, v] of Object.entries(b)) if (typeof v === 'number' && !(out[k] >= v)) out[k] = v;
-  return out;
-}
-
 function mergeSubject(a: SubjectStudentProgress, b: SubjectStudentProgress): SubjectStudentProgress {
   const newer = time(b.lastSessionAt) > time(a.lastSessionAt) ? b : a;
   const subCategories: NonNullable<SubjectStudentProgress['subCategories']> = {};
@@ -35,8 +29,6 @@ function mergeSubject(a: SubjectStudentProgress, b: SubjectStudentProgress): Sub
       ...(sa.pointScores || sb.pointScores
         ? { pointScores: { ...((winner === sa ? sb : sa).pointScores || {}), ...(winner.pointScores || {}) } }
         : {}),
-      // Maîtrise d'un chapitre : le meilleur score, d'où qu'il vienne (un chapitre en or le reste)
-      ...(sa.pointMastery || sb.pointMastery ? { pointMastery: mergeBest(sa.pointMastery, sb.pointMastery) } : {}),
     };
   }
   return {
