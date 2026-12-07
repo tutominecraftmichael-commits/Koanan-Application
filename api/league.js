@@ -29,6 +29,8 @@ import {
 } from './_leagueRules.js';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** Point vert « en ligne » dans le classement : synchronisé il y a moins de 5 minutes. */
+const ONLINE_WINDOW_MS = 5 * 60 * 1000;
 const isContention = (e) => e?.code === 10 || /ABORTED|contention|too much contention/i.test(String(e?.message || ''));
 
 /**
@@ -110,10 +112,13 @@ async function buildBoard(db, player, nowMs) {
         avatarConfig: sanitizeAvatarConfig(s.get('avatarConfig'), { isPro: tier === 'pro' || tier === 'plus' }),
         tier,
         konanId: s.get('konanId') || konanIdFromUid(s.id),
+        // En ligne : l'appli ouverte se synchronise toutes les 2 minutes (updatedAt)
+        online: nowMs - (Date.parse(s.get('updatedAt') || '') || 0) < ONLINE_WINDOW_MS,
       };
     });
   base.rows = rankPlayers(players).map((p, i) => ({
     rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
+    online: p.uid === player.uid || p.online,
   }));
   return base;
 }

@@ -971,7 +971,8 @@ export function App() {
   useEffect(() => {
     if (!gamificationEnabled) return;
     const first = setTimeout(syncLeague, pendingCount ? 1500 : 3000);
-    const every = setInterval(syncLeague, 2 * 60 * 1000);
+    // Seulement appli visible : la ligue montre « en ligne » (point vert) à partir de ces synchronisations
+    const every = setInterval(() => { if (document.visibilityState === 'visible') syncLeague(); }, 2 * 60 * 1000);
     const onVisible = () => { if (document.visibilityState === 'visible') syncLeague(); };
     document.addEventListener('visibilitychange', onVisible);
     return () => {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDown, ArrowUp, Crown, Info, Lock, Trophy, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, Info, Lock, Trophy, X } from 'lucide-react';
 import type { LeagueBoard } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
 import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
@@ -12,7 +12,6 @@ import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
 const DIVISION_ORDER = [1, 2, 3, 4, 5];
 /** Couleur pleine de chaque division (badge hexagonal de la maquette) */
 const HEX_COLORS: Record<number, string> = { 1: '#B45309', 2: '#94A3B8', 3: '#F5C451', 4: '#38BDF8', 5: '#F472B6' };
-const EXCELLENCE_COUNT = 5;
 const PROMOTE_COUNT = 15;
 const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
 
@@ -36,17 +35,33 @@ export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ d
 };
 
 /**
- * Zone d'un rang façon Duolingo :
- * - 1 à 5 : Zone d'excellence (jaune gold, montée en grade + élite)
- * - 6 à 15 (15 premiers) : Zone de montée (vert, montée en grade ou maintien en Perle)
- * - 16 et + (16 derniers) : Zone de relégation (rouge, descente de division)
+ * Zone d'un rang (mêmes règles que le serveur, api/_leagueRules.js computeMovements) :
+ * - 15 premiers : zone de montée (maintien en Perle) ;
+ * - les autres : zone de relégation, sauf en Bronze où personne ne descend (« stay »).
  */
-function zoneOf(board: LeagueBoard, rank: number): 'excellence' | 'up' | 'keep' | 'down' {
+function zoneOf(board: LeagueBoard, rank: number): 'up' | 'keep' | 'stay' | 'down' {
   const promoteLimit = Math.max(board.promoteCount || 0, board.keepCount || 0, PROMOTE_COUNT);
-  if (rank <= EXCELLENCE_COUNT) return 'excellence';
   if (rank <= promoteLimit) return board.division === 5 ? 'keep' : 'up';
-  return 'down';
+  return board.division > 1 ? 'down' : 'stay';
 }
+
+/** Médaille des 3 premiers (or, argent, bronze), avec le rang dessus, comme Duolingo. */
+const MEDALS: Record<number, { fill: string; edge: string; ribbon: string; ink: string; label: string }> = {
+  1: { fill: '#FFC83D', edge: '#E0A100', ribbon: '#F59E0B', ink: '#7A4B00', label: 'Premier' },
+  2: { fill: '#D9DEE5', edge: '#A8B1BD', ribbon: '#94A3B8', ink: '#475569', label: 'Deuxième' },
+  3: { fill: '#F0A66B', edge: '#C2733A', ribbon: '#D97706', ink: '#6B3410', label: 'Troisième' },
+};
+const RankMedal: React.FC<{ rank: number }> = ({ rank }) => {
+  const m = MEDALS[rank];
+  return (
+    <svg width="30" height="34" viewBox="0 0 30 34" role="img" aria-label={m.label}>
+      <path d="M8 22 L5 33 L10 30.5 L13 33 L15 24 Z M22 22 L25 33 L20 30.5 L17 33 L15 24 Z" fill={m.ribbon} />
+      <circle cx="15" cy="13" r="12" fill={m.fill} stroke={m.edge} strokeWidth="2.5" />
+      <circle cx="11" cy="8.5" r="3" fill="#FFFFFF" opacity="0.45" />
+      <text x="15" y="17.5" textAnchor="middle" fontSize="13" fontWeight="900" fill={m.ink} fontFamily="'Plus Jakarta Sans', Arial, sans-serif">{rank}</text>
+    </svg>
+  );
+};
 
 /** Raison lisible d'un échec de chargement de la ligue. */
 function leagueErrorLabel(error: string): string {
@@ -90,7 +105,6 @@ export const LeagueCard: React.FC<{ board: LeagueBoard | null; hasCourses?: bool
           {me ? `${ordinal(me.rank)} sur ${size}` : 'Classement en cours'} · <span className="tabular-nums">{board.weekXp} XP</span>
         </p>
         <p className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-          {zone === 'excellence' && <span className="text-amber-600 dark:text-[#F5C451] font-extrabold">Zone d’excellence ★ (Montée) · </span>}
           {zone === 'up' && <span className="text-emerald-600 dark:text-emerald-400 font-extrabold">Zone de montée ▲ · </span>}
           {zone === 'keep' && <span className="text-emerald-600 dark:text-emerald-400 font-extrabold">Maintien en Perle ✓ · </span>}
           {zone === 'down' && <span className="text-rose-600 dark:text-rose-400 font-extrabold">Zone de relégation ▼ · </span>}
@@ -168,11 +182,11 @@ const LeagueRules: React.FC = () => (
     </div>
     <div className="space-y-1">
       <p className="font-extrabold text-slate-900 dark:text-white">Zones du classement & Fin de semaine</p>
-      <p>Groupes de 30 élèves répartis en 3 zones :</p>
+      <p>Groupes de 30 élèves au plus :</p>
       <ul className="space-y-1 pl-1">
-        <li className="flex items-center gap-1.5"><span className="inline-block w-2.5 h-2.5 rounded-full bg-[#F5C451] shrink-0" /><span><b className="text-amber-600 dark:text-[#F5C451]">Zone d’excellence (5 premiers)</b> : élite de la semaine + montée en grade.</span></li>
-        <li className="flex items-center gap-1.5"><span className="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0" /><span><b className="text-emerald-600 dark:text-emerald-400">Zone de montée (15 premiers)</b> : les 15 premiers montent de division (ou restent en Perle).</span></li>
-        <li className="flex items-center gap-1.5"><span className="inline-block w-2.5 h-2.5 rounded-full bg-rose-500 shrink-0" /><span><b className="text-rose-600 dark:text-rose-400">Zone de relégation (16 derniers)</b> : descente d’une division à la fin de la semaine.</span></li>
+        <li><b className="text-emerald-600 dark:text-emerald-400">Zone de montée (15 premiers)</b> : ils montent d’une division (ou restent en Perle). Leur numéro est en vert.</li>
+        <li><b className="text-rose-600 dark:text-rose-400">Zone de relégation (les suivants)</b> : ils descendent d’une division à la fin de la semaine (sauf en Bronze). Leur numéro est en rouge.</li>
+        <li>Les 3 premiers ont une médaille. Le point vert sur un personnage : l’élève est en ligne.</li>
       </ul>
     </div>
   </div>
@@ -242,121 +256,63 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
           })}
         </div>
 
-        {/* Classement : séparé visuellement en 3 zones (Excellence en Jaune Gold, Montée en Vert, Relégation en Rouge) */}
-        <ol className="space-y-1.5">
-          {board.rows.map((row, idx) => {
+        {/* Classement sobre, comme Duolingo : médailles pour les 3 premiers, sinon le numéro seul
+            (vert en zone de montée, rouge en zone de relégation) ; deux repères seulement entre les zones. */}
+        <ol className="overflow-hidden rounded-2xl border border-slate-200 bg-white py-1 dark:border-slate-800 dark:bg-slate-900">
+          {board.rows.map((row) => {
             const zone = zoneOf(board, row.rank);
-            const isLastOfExcellence = row.rank === EXCELLENCE_COUNT || (row.rank < EXCELLENCE_COUNT && idx === size - 1);
-            const isLastOfPromotion = row.rank === promoteLimit || (row.rank > EXCELLENCE_COUNT && row.rank < promoteLimit && idx === size - 1);
-
-            const rowZoneStyle = zone === 'excellence'
-              ? (row.me
-                  ? 'bg-gradient-to-r from-amber-100/95 via-sky-50 to-amber-50/90 dark:from-[#F5C451]/25 dark:via-sky-500/15 dark:to-[#0F1626] border-2 border-[#F5C451] border-l-4 border-l-[#F5C451] shadow-sm shadow-amber-500/10'
-                  : 'bg-gradient-to-r from-amber-50/90 via-amber-50/35 to-white dark:from-[#F5C451]/14 dark:via-[#F5C451]/[0.05] dark:to-[#0F1626] border border-amber-300/80 dark:border-[#F5C451]/40 border-l-4 border-l-[#F5C451]')
-              : (zone === 'up' || zone === 'keep')
-                ? (row.me
-                    ? 'bg-gradient-to-r from-emerald-100/95 via-sky-50 to-emerald-50/90 dark:from-emerald-500/25 dark:via-sky-500/15 dark:to-[#0F1626] border-2 border-emerald-400 border-l-4 border-l-emerald-500 shadow-sm shadow-emerald-500/10'
-                    : 'bg-gradient-to-r from-emerald-50/85 via-emerald-50/25 to-white dark:from-emerald-500/14 dark:via-emerald-500/[0.05] dark:to-[#0F1626] border border-emerald-300/80 dark:border-emerald-500/40 border-l-4 border-l-emerald-500')
-                : (row.me
-                    ? 'bg-gradient-to-r from-rose-100/95 via-sky-50 to-rose-50/90 dark:from-rose-500/25 dark:via-sky-500/15 dark:to-[#0F1626] border-2 border-rose-400 border-l-4 border-l-rose-500 shadow-sm shadow-rose-500/10'
-                    : 'bg-gradient-to-r from-rose-50/85 via-rose-50/25 to-white dark:from-rose-500/14 dark:via-rose-500/[0.05] dark:to-[#0F1626] border border-rose-300/80 dark:border-rose-500/40 border-l-4 border-l-rose-500');
-
-            const rankBadgeStyle = zone === 'excellence'
-              ? 'bg-amber-400/25 text-amber-800 border-amber-400/70 dark:bg-[#F5C451]/20 dark:text-[#F5C451] dark:border-[#F5C451]/55'
-              : (zone === 'up' || zone === 'keep')
-                ? 'bg-emerald-500/15 text-emerald-800 border-emerald-400/60 dark:bg-emerald-500/20 dark:text-emerald-300 dark:border-emerald-500/50'
-                : 'bg-rose-500/15 text-rose-800 border-rose-400/60 dark:bg-rose-500/20 dark:text-rose-300 dark:border-rose-500/50';
-
+            const lastUp = row.rank === Math.min(promoteLimit, size);
+            const hasDownZone = board.division > 1 && size > promoteLimit;
             return (
               <React.Fragment key={`${row.rank}-${row.name}`}>
-                <li
-                  className={`relative isolate overflow-hidden flex items-center gap-3 px-3 py-2.5 rounded-2xl ${rowZoneStyle}`}
-                >
-                  {/* Toucher un élève ouvre sa fiche (XP au total, amis, abonnement, ID) */}
+                <li className={`relative flex items-center gap-3 px-3.5 py-2.5 ${row.me ? 'bg-emerald-50 dark:bg-emerald-500/10' : ''}`}>
+                  {/* Toucher un élève ouvre sa fiche */}
                   {onOpenPlayer && row.konanId && (
-                    <button type="button" onClick={() => onOpenPlayer(row.konanId!)} aria-label={`Voir le profil de ${row.name}`} className="absolute inset-0 z-10 rounded-2xl cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400" />
+                    <button type="button" onClick={() => onOpenPlayer(row.konanId!)} aria-label={`Voir le profil de ${row.name}`} className="absolute inset-0 z-10 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400" />
                   )}
-                  <span className={`w-7 h-7 rounded-xl border flex items-center justify-center text-[13px] font-black tabular-nums shrink-0 ${rankBadgeStyle}`}>
-                    {row.rank}
+                  <span className="flex w-8 shrink-0 justify-center">
+                    {row.rank <= 3 ? (
+                      <RankMedal rank={row.rank} />
+                    ) : (
+                      <span className={`text-[16px] font-black tabular-nums ${
+                        zone === 'down' ? 'text-rose-600 dark:text-rose-400' : zone === 'stay' ? 'text-slate-500 dark:text-slate-400' : 'text-emerald-600 dark:text-emerald-400'
+                      }`}>{row.rank}</span>
+                    )}
                   </span>
-                  <AnimatedAvatar
-                    config={row.avatarConfig}
-                    seed={row.konanId || row.name}
-                    size={40}
-                    className={
-                      zone === 'excellence'
-                        ? 'ring-2 ring-[#F5C451]'
-                        : (zone === 'up' || zone === 'keep')
-                          ? 'ring-2 ring-emerald-400/80'
-                          : 'ring-2 ring-rose-400/80'
-                    }
-                    alt={`Personnage de ${row.name}`}
-                  />
+                  <span className="relative shrink-0">
+                    <AnimatedAvatar config={row.avatarConfig} seed={row.konanId || row.name} size={46} alt={`Personnage de ${row.name}`} />
+                    {row.online && (
+                      <span aria-label="En ligne" title="En ligne" className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-500 dark:border-slate-900" />
+                    )}
+                  </span>
                   <span className="min-w-0 flex-1">
                     {/* Nom jaune pour les abonnés Pro, multicolore pour Plus (sans mention de la formule) */}
-                    <span className={`block truncate text-sm ${row.tier === 'plus' ? 'plus-multicolor-shimmer-text font-black'
+                    <span className={`block truncate text-[15px] ${row.tier === 'plus' ? 'plus-multicolor-shimmer-text font-black'
                       : row.tier === 'pro' ? 'gold-shimmer-text font-black'
-                        : 'font-bold text-slate-900 dark:text-white'
-                      }`}>{row.me ? `Toi · ${row.name}` : row.name}</span>
-                    <span className="block text-[11px] text-slate-600 dark:text-slate-400 truncate">
+                        : 'font-bold text-slate-800 dark:text-slate-100'
+                      }`}>{row.name}</span>
+                    <span className="block truncate text-[12px] font-semibold text-slate-500 dark:text-slate-400">
                       {row.classLabel}{row.me && gapToNext ? `${row.classLabel ? ' · ' : ''}encore ${gapToNext} XP pour la ${ordinal(row.rank - 1)} place` : ''}
                     </span>
                   </span>
-                  <span className="shrink-0 flex flex-col items-end gap-0.5">
-                    <span className="relative inline-flex items-center gap-1 text-sm font-extrabold tabular-nums text-slate-900 dark:text-white">
-                      {row.xp} XP
-                    </span>
-                    {zone === 'excellence' ? (
-                      <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-400/50 text-[9px] font-black uppercase tracking-wider text-amber-800 dark:text-[#F5C451]">
-                        <Crown className="w-2.5 h-2.5" />
-                        <span>Excellence</span>
-                      </span>
-                    ) : (zone === 'up' || zone === 'keep') ? (
-                      <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/40 text-[9px] font-black uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                        <ArrowUp className="w-2.5 h-2.5 stroke-[2.8]" />
-                        <span>{zone === 'keep' ? 'Maintien' : 'Montée'}</span>
-                      </span>
-                    ) : (
-                      <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-rose-500/15 border border-rose-500/40 text-[9px] font-black uppercase tracking-wider text-rose-800 dark:text-rose-300">
-                        <ArrowDown className="w-2.5 h-2.5 stroke-[2.8]" />
-                        <span>Relégation</span>
-                      </span>
-                    )}
+                  <span className={`shrink-0 text-[15px] font-extrabold tabular-nums ${row.me ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`}>
+                    {row.xp} XP
                   </span>
                 </li>
-
-                {/* Séparateur Duolingo après les 5 premiers : Zone d'excellence (or) */}
-                {isLastOfExcellence && (
-                  <li aria-hidden="true" className="py-1.5">
-                    <div className="flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-amber-500/15 border border-amber-400/50 dark:border-[#F5C451]/45 text-amber-800 dark:text-[#F5C451] text-[10.5px] font-black uppercase tracking-wider">
-                      <ArrowUp className="w-3.5 h-3.5 stroke-[2.8]" />
-                      <span>Zone d’excellence</span>
-                      <ArrowUp className="w-3.5 h-3.5 stroke-[2.8]" />
-                    </div>
+                {lastUp && (
+                  <li aria-hidden="true" className="flex items-center justify-center gap-2 py-2.5 text-[13px] font-black uppercase tracking-[0.12em] text-emerald-600 dark:text-emerald-400">
+                    <ArrowUp className="h-4 w-4 stroke-[3]" />{board.division === 5 ? 'Zone de maintien' : 'Zone de montée'}<ArrowUp className="h-4 w-4 stroke-[3]" />
                   </li>
                 )}
-
-                {/* Séparateur Duolingo après les 15 premiers : Zone de montée (vert) / Zone de relégation (rouge) */}
-                {(isLastOfPromotion || (size <= EXCELLENCE_COUNT && idx === size - 1)) && (
-                  <li aria-hidden="true" className="py-1.5 space-y-1.5">
-                    {size > EXCELLENCE_COUNT && (
-                      <div className="flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/60 dark:border-emerald-500/50 text-emerald-800 dark:text-emerald-300 text-[10.5px] font-black uppercase tracking-wider">
-                        <ArrowUp className="w-3.5 h-3.5 stroke-[2.8]" />
-                        <span>{board.division === 5 ? 'Zone de maintien' : 'Zone de montée'}</span>
-                        <ArrowUp className="w-3.5 h-3.5 stroke-[2.8]" />
-                      </div>
-                    )}
-                    <div className="flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-rose-500/15 border border-rose-400/60 dark:border-rose-500/50 text-rose-800 dark:text-rose-300 text-[10.5px] font-black uppercase tracking-wider">
-                      <ArrowDown className="w-3.5 h-3.5 stroke-[2.8]" />
-                      <span>Zone de relégation</span>
-                      <ArrowDown className="w-3.5 h-3.5 stroke-[2.8]" />
-                    </div>
+                {lastUp && hasDownZone && (
+                  <li aria-hidden="true" className="flex items-center justify-center gap-2 py-2.5 text-[13px] font-black uppercase tracking-[0.12em] text-rose-600 dark:text-rose-400">
+                    <ArrowDown className="h-4 w-4 stroke-[3]" />Zone de relégation<ArrowDown className="h-4 w-4 stroke-[3]" />
                   </li>
                 )}
               </React.Fragment>
             );
           })}
-          {!size && <li className="px-3 py-6 rounded-2xl bg-white dark:bg-[#0F1626] text-center text-sm text-slate-500">Ton groupe se remplit : gagne des XP pour lancer le classement !</li>}
+          {!size && <li className="px-3 py-6 text-center text-sm text-slate-500 dark:text-slate-400">Ton groupe se remplit : gagne des XP pour lancer le classement !</li>}
         </ol>
         <p className="text-xs text-center text-slate-500 dark:text-slate-400 pb-4">
           Groupe de {size} élève{size > 1 ? 's' : ''} (30 au maximum). Les XP sont vérifiés par KONAN. Les XP du classement repartent de 0 chaque semaine (et donc dans ta nouvelle division) ; ton total est dans ton profil.
