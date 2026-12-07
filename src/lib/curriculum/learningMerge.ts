@@ -36,7 +36,7 @@ function mergeSubject(a: SubjectStudentProgress, b: SubjectStudentProgress): Sub
         ? { pointScores: { ...((winner === sa ? sb : sa).pointScores || {}), ...(winner.pointScores || {}) } }
         : {}),
       // Maîtrise d'un chapitre : le meilleur score, d'où qu'il vienne (un chapitre en or le reste)
-      ...(sa.chapterMastery || sb.chapterMastery ? { chapterMastery: mergeBest(sa.chapterMastery, sb.chapterMastery) } : {}),
+      ...(sa.pointMastery || sb.pointMastery ? { pointMastery: mergeBest(sa.pointMastery, sb.pointMastery) } : {}),
     };
   }
   return {

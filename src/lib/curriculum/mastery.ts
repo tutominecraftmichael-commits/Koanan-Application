@@ -17,7 +17,7 @@ import { STEM_SUBJECTS } from './types';
 import { getCurriculumChapters } from './curriculumRegistry';
 import { getLmdAllowedSubjects, isLmdTrackGrade } from './lmdTracks';
 import { getReviewMap } from './reviewMemory';
-import { isChapterMastered } from './chapterMastery';
+import { isMastered } from './chapterMastery';
 import {
   defaultSubCategoryFor,
   getSubCategoryName,
@@ -37,6 +37,10 @@ export interface PointNode {
   /** Score réel 0-100 de la dernière fois ; null = jamais faite, ou faite sans score mesuré. */
   score: number | null;
   status: PointStatus;
+  /** Meilleur score au test de maîtrise de la mini-leçon (0-100), null = jamais passé. */
+  masteryBest: number | null;
+  /** Maîtrise réussie (80 % ou plus). */
+  mastered: boolean;
 }
 
 export interface ChapterNode {
@@ -48,9 +52,9 @@ export interface ChapterNode {
   percent: number;
   status: ChapterStatus;
   points: PointNode[];
-  /** Meilleur score au test de maîtrise (0-100), null = jamais passé. */
-  masteryBest: number | null;
-  /** Maîtrise réussie (80 % ou plus) : le chapitre s'affiche en or. */
+  /** Mini-leçons du chapitre maîtrisées. */
+  masteredPoints: number;
+  /** Toutes les mini-leçons maîtrisées : le chapitre s'affiche en or. */
   mastered: boolean;
 }
 
@@ -194,7 +198,9 @@ function buildTrack(userId: string, subjectId: StemSubjectId, grade: CurriculumG
       else if (done) status = 'done';
       else if (ci < frontierIdx || (ci === frontierIdx && frontier && pi < frontier.index)) status = 'open';
       else status = 'locked';
-      return { id: p.id, title: p.title, index: pi, score, status };
+      const best = prog?.pointMastery?.[p.id];
+      const masteryBest = typeof best === 'number' ? best : null;
+      return { id: p.id, title: p.title, index: pi, score, status, masteryBest, mastered: status === 'done' && isMastered(masteryBest) };
     });
     const percent = avg(points.map((p) => p.score ?? 0));
     let status: ChapterStatus;
@@ -202,8 +208,11 @@ function buildTrack(userId: string, subjectId: StemSubjectId, grade: CurriculumG
     else if (ci === frontierIdx) status = 'current';
     else if (points.length > 0 && points.every((p) => p.status === 'done')) status = 'done';
     else status = 'open';
-    const masteryBest = typeof prog?.chapterMastery?.[chapter.id] === 'number' ? prog.chapterMastery[chapter.id] : null;
-    return { id: chapter.id, title: chapter.title, number: ci + 1, volet, percent, status, points, masteryBest, mastered: isChapterMastered(masteryBest) };
+    const masteredPoints = points.filter((p) => p.mastered).length;
+    return {
+      id: chapter.id, title: chapter.title, number: ci + 1, volet, percent, status, points,
+      masteredPoints, mastered: points.length > 0 && masteredPoints === points.length,
+    };
   });
 
   const next = frontier

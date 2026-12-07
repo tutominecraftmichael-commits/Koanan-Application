@@ -1,12 +1,13 @@
 /**
- * KONAN V2 — Maîtrise d'un chapitre (2026-12-06, demande du fondateur).
+ * KONAN V2 — Maîtrise d'une mini-leçon (2026-12-07, demande du fondateur).
  *
- * Quand l'élève a fini un chapitre, il peut le « maîtriser » : 40 questions DIFFICILES, réussite à 80 %,
- * et le chapitre passe en or. Les questions sont nouvelles (pas celles des mini-leçons, que l'élève a déjà vues) :
- * Gemini les rédige à partir du contenu du chapitre, puis un second passage les résout lui-même et écarte
+ * Quand l'élève a fini une mini-leçon, il peut la « maîtriser » : 30 questions DIFFICILES sur cette mini-leçon,
+ * seulement des questions (ni leçon ni indice), réussite à 80 %. Toutes les mini-leçons d'un chapitre maîtrisées :
+ * le chapitre passe en or. Les questions sont nouvelles (pas celles de la mini-leçon, que l'élève a déjà vues) :
+ * Gemini les rédige à partir du contenu de la mini-leçon, puis un second passage les résout lui-même et écarte
  * toute question dont la bonne réponse n'est pas certaine.
  *
- * Réserve partagée : les questions d'un chapitre sont gardées dans Firestore (mastery_banks, écrit par le serveur
+ * Réserve partagée : les questions d'une mini-leçon sont gardées dans Firestore (mastery_banks, écrit par le serveur
  * seulement) et resservent à tous les élèves. La clé contient une empreinte du contenu envoyé : un cours modifié
  * reçoit de nouvelles questions, et personne ne peut remplacer les questions d'un autre contenu.
  * Appelé par api/exam-sujet.js ({ action: 'mastery' }) : la limite de 12 fonctions Vercel est atteinte.
@@ -15,37 +16,44 @@ import { createHash } from 'node:crypto';
 import { str, send, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb } from './_examCommon.js';
 import { NEUTRAL_COUNTRY_RULE } from './_country.js';
 
-/** Questions demandées à l'IA (une partie peut être écartée à la relecture). */
-export const MASTERY_ASKED = 48;
+/** Questions demandées à l'IA (une partie peut être écartée à la relecture ; l'élève en reçoit 30). */
+export const MASTERY_ASKED = 36;
 /** En dessous, la réserve n'est pas gardée (l'élève reçoit quand même ce qui est bon, complété par l'appli). */
-export const MASTERY_MIN_KEEP = 24;
+export const MASTERY_MIN_KEEP = 18;
 /** Nouvelles réserves créées par élève et par jour (les réserves déjà prêtes ne comptent pas). */
-export const DAILY_MASTERY_BANKS = 8;
-const BANK_VERSION = 1;
+export const DAILY_MASTERY_BANKS = 12;
+const BANK_VERSION = 2;
 
 /** Un renvoi à une illustration que l'élève ne verra pas (KONAN n'affiche aucune image dans ce test). */
 const VISUAL_REF = /\b(ci-dessous|ci-dessus|ci-contre)\b|\b(sur|dans|d['’]après) (le|la|l['’]|ce|cette|les) ?(schéma|figure|graphique|photo|dessin|document|tableau|carte|courbe)s?\b|\b(figure|schéma|document|tableau) \d/i;
 /** Renvoi au cours (« dans l'exemple », « de la leçon ») : la question doit se suffire à elle-même. */
-const LESSON_REF = /\b(de|dans|d['’]après|selon) (l['’]exemple|la leçon|le cours)\b|\bdu cours\b|\bla même situation\b/i;
+const LESSON_REF = /\b(de|dans|d['’]après|selon) (l['’]exemple|la leçon|la mini-leçon|le cours)\b|\bdu cours\b|\bla même situation\b/i;
+
+/** Mot glissé d'une autre écriture (chinois, japonais, coréen, cyrillique, arabe…) : l'IA s'est égarée. */
+const FOREIGN_SCRIPT = /[Ѐ-ӿ؀-ۿ฀-๿぀-ヿ㐀-鿿가-힯]/;
 
 const clip = (s, n) => str(String(s ?? ''), n);
+const safeId = (s, n) => clip(s, n).replace(/[^\w.-]/g, '_');
 
-/** Contenu du chapitre envoyé par l'appli, nettoyé et borné. */
+/** Contenu de la mini-leçon envoyé par l'appli, nettoyé et borné. */
 export function readMasteryInput(body) {
-  const lecons = Array.isArray(body.lecons)
-    ? body.lecons
-        .map((l) => ({ titre: clip(l?.titre, 200), contenu: clip(l?.contenu, 1600) }))
-        .filter((l) => l.titre)
-        .slice(0, 14)
+  const parties = Array.isArray(body.parties)
+    ? body.parties
+        .map((l) => ({ titre: clip(l?.titre, 200), contenu: clip(l?.contenu, 900) }))
+        .filter((l) => l.titre || l.contenu)
+        .slice(0, 12)
     : [];
-  const dejaVues = Array.isArray(body.dejaVues) ? body.dejaVues.map((q) => clip(q, 220)).filter(Boolean).slice(0, 90) : [];
+  const dejaVues = Array.isArray(body.dejaVues) ? body.dejaVues.map((q) => clip(q, 220)).filter(Boolean).slice(0, 40) : [];
   return {
-    gradeId: clip(body.gradeId, 40).replace(/[^\w.-]/g, '_'),
-    chapterId: clip(body.chapterId, 160).replace(/[^\w.-]/g, '_'),
+    gradeId: safeId(body.gradeId, 40),
+    chapterId: safeId(body.chapterId, 160),
+    pointId: safeId(body.pointId, 160),
     classe: clip(body.classe, 40) || 'Lycée',
     matiere: clip(body.matiere, 80),
     chapitre: clip(body.chapitre, 220),
-    lecons,
+    lecon: clip(body.lecon, 220),
+    resume: clip(body.resume, 1200),
+    parties,
     dejaVues,
     /** Histoire-Géographie du programme ivoirien : la Côte d'Ivoire fait partie du cours. */
     ivoirien: /histoire|géographie|geographie/i.test(clip(body.matiere, 80)),
@@ -54,37 +62,45 @@ export function readMasteryInput(body) {
 
 export function masteryBankId(input) {
   const digest = createHash('sha1')
-    .update(JSON.stringify([BANK_VERSION, input.gradeId, input.chapterId, input.chapitre, input.lecons]))
+    .update(JSON.stringify([BANK_VERSION, input.gradeId, input.chapterId, input.pointId, input.lecon, input.resume, input.parties]))
     .digest('hex')
     .slice(0, 12);
-  return `${input.gradeId}__${input.chapterId}`.slice(0, 1400) + `__${digest}`;
+  return `${input.gradeId}__${input.pointId}`.slice(0, 1400) + `__${digest}`;
+}
+
+/** Contenu de la mini-leçon en texte (rédaction et relecture). */
+function lessonText(input) {
+  return [
+    input.resume ? `Résumé : ${input.resume}` : '',
+    ...input.parties.map((l, i) => `${i + 1}. ${l.titre}${l.contenu ? ` : ${l.contenu}` : ''}`),
+  ].filter(Boolean).join('\n');
 }
 
 export function buildMasteryPrompt(input) {
   return [
-    `Tu es professeur de ${input.matiere} en classe de ${input.classe}. Un élève vient de terminer tout le chapitre « ${input.chapitre} ».`,
-    `Rédige ${MASTERY_ASKED} questions à choix multiple DIFFICILES pour vérifier qu'il MAÎTRISE vraiment ce chapitre.`,
+    `Tu es professeur de ${input.matiere} en classe de ${input.classe}. Un élève vient de terminer la mini-leçon « ${input.lecon} » (chapitre « ${input.chapitre} »).`,
+    `Rédige ${MASTERY_ASKED} questions à choix multiple DIFFICILES pour vérifier qu'il MAÎTRISE vraiment cette mini-leçon.`,
     '',
-    'Contenu du chapitre (mini-leçons) :',
-    ...input.lecons.map((l, i) => `${i + 1}. ${l.titre}${l.contenu ? `\n${l.contenu}` : ''}`),
+    'Contenu de la mini-leçon :',
+    lessonText(input),
     '',
     'Règles :',
-    '- Difficiles : au moins 3 questions sur 4 demandent d’appliquer le cours à un cas nouveau (expérience décrite avec ses résultats, situation, calcul en plusieurs étapes, piège classique, comparaison de notions proches). Au plus 1 sur 4 vérifie une connaissance, et alors sur un point précis, jamais une simple définition.',
-    '- Couvre TOUTES les mini-leçons, de façon équilibrée.',
+    '- Difficiles : au moins 3 questions sur 4 demandent d’appliquer la mini-leçon à un cas nouveau (expérience décrite avec ses résultats, situation, calcul en plusieurs étapes, piège classique, comparaison de notions proches). Au plus 1 sur 4 vérifie une connaissance, et alors sur un point précis, jamais une simple définition.',
+    '- Couvre TOUTES les parties de la mini-leçon, de façon équilibrée, et varie les situations : pas deux questions presque identiques.',
     '- NOUVELLES : ne reprends pas les questions déjà posées à l’élève (liste plus bas), ni avec d’autres nombres.',
     '- Chaque question se suffit à elle-même : elle redonne TOUTES ses données (valeurs, énoncé, texte cité). Jamais « dans l’exemple », « de la leçon », « du cours », « ce texte » sans le citer.',
     '- KONAN n’affiche AUCUNE image : jamais « schéma », « figure », « graphique », « tableau », « carte », « photo », « ci-dessous ». Décris en mots ou donne les valeurs.',
     '- Exactement 4 propositions, une seule bonne, sans ambiguïté ; les 3 autres sont des erreurs plausibles d’élève. Pas de « toutes les réponses », « aucune réponse ».',
     '- Formules en LaTeX entre $…$ (ex. $\\frac{1}{2}$, $x^2$) ; ions et formules chimiques en texte avec exposants Unicode (Na⁺, SO₄²⁻, H₂O).',
     '- « explication » : 1 à 3 phrases qui montrent le raisonnement ou le calcul menant à la bonne réponse.',
-    '- PROGRAMME : utilise SEULEMENT les notions, mots, molécules, expériences et formules présents dans le contenu du chapitre ci-dessus (niveau ). La difficulté vient du raisonnement, jamais d’une connaissance en plus (pas de notion universitaire, pas de nom de molécule ou de récepteur absent du cours).',
+    `- PROGRAMME : utilise SEULEMENT les notions, mots, molécules, expériences et formules présents dans le contenu ci-dessus (niveau ${input.classe}). La difficulté vient du raisonnement, jamais d’une connaissance en plus (pas de notion universitaire, pas de nom de molécule ou de récepteur absent du cours).`,
     input.ivoirien ? '' : NEUTRAL_COUNTRY_RULE,
     '',
     input.dejaVues.length ? `Questions déjà posées à l’élève (à NE PAS reprendre) :\n${input.dejaVues.map((q) => `- ${q}`).join('\n')}` : '',
     '',
     'Réponds en JSON : {"questions":[{"question":"…","propositions":["…","…","…","…"],"bonne":0,"explication":"…"}]}',
     '« bonne » = indice (0 à 3) de la bonne proposition.',
-  ].filter((l) => l !== null).join('\n');
+  ].join('\n');
 }
 
 /** Questions utilisables (structure, une seule bonne réponse, aucun renvoi). */
@@ -102,6 +118,7 @@ export function cleanMasteryQuestions(raw) {
     if (!Number.isInteger(correct) || correct < 0 || correct > 3) continue;
     if (/toutes les réponses|aucune des réponses|aucune réponse/i.test(options.join(' '))) continue;
     if (VISUAL_REF.test(prompt) || LESSON_REF.test(prompt)) continue;
+    if (FOREIGN_SCRIPT.test([prompt, ...options, explanation].join(' '))) continue;
     const key = prompt.toLowerCase().replace(/\s+/g, ' ');
     if (seen.has(key)) continue;
     seen.add(key);
@@ -118,10 +135,10 @@ export function cleanMasteryQuestions(raw) {
 export async function reviewMasteryQuestions(apiKey, input, questions, budgetMs) {
   const prompt = [
     `Tu es un professeur de ${input.matiere} (${input.classe}) qui relit un test. Résous TOI-MÊME chaque question (refais les calculs).`,
-    'Pour chacune, donne l’indice (0 à 3) de la bonne proposition, et « sur »: false si la question est ambiguë, fausse, a plusieurs bonnes réponses, renvoie à une image ou un document absent, ou demande une notion ABSENTE du contenu du chapitre ci-dessous (hors programme pour un élève de ce niveau).',
+    'Pour chacune, donne l’indice (0 à 3) de la bonne proposition, et « sur »: false si la question est ambiguë, fausse, a plusieurs bonnes réponses, renvoie à une image ou un document absent, ou demande une notion ABSENTE du contenu de la mini-leçon ci-dessous (hors programme pour un élève de ce niveau).',
     '',
-    `Contenu du chapitre « ${input.chapitre} » :`,
-    ...input.lecons.map((l, i) => `  ${i + 1}. ${l.titre}${l.contenu ? ` : ${l.contenu}` : ''}`),
+    `Contenu de la mini-leçon « ${input.lecon} » :`,
+    lessonText(input),
     '',
     ...questions.map((q, i) => `Q${i}. ${q.prompt}\n${q.options.map((o, j) => `  ${j}) ${o}`).join('\n')}`),
     '',
@@ -138,11 +155,11 @@ export async function reviewMasteryQuestions(apiKey, input, questions, budgetMs)
   return questions.filter((_, i) => ok.has(i));
 }
 
-/** { action: 'mastery' } : renvoie les questions de maîtrise du chapitre (réserve, ou nouvelle réserve). */
+/** { action: 'mastery' } : renvoie les questions de maîtrise de la mini-leçon (réserve, ou nouvelle réserve). */
 export async function handleMastery(ctx, body, res) {
   const input = readMasteryInput(body);
-  if (!input.gradeId || !input.chapterId || !input.chapitre || input.lecons.length === 0) {
-    return send(res, 400, { success: false, error: 'NO_CHAPTERS' });
+  if (!input.gradeId || !input.pointId || !input.lecon || (input.parties.length === 0 && !input.resume)) {
+    return send(res, 400, { success: false, error: 'NO_LESSON' });
   }
   const db = await getDb();
   const ref = db.collection('mastery_banks').doc(masteryBankId(input));
@@ -163,7 +180,7 @@ export async function handleMastery(ctx, body, res) {
   if (!ctx.admin && usage.used >= DAILY_MASTERY_BANKS) return send(res, 429, { success: false, error: 'DAILY_LIMIT', limit: DAILY_MASTERY_BANKS, remaining: 0 });
 
   const t0 = Date.now();
-  // vercel.json : 300 s pour exam-sujet.js. Rédaction (≈ 60-120 s) puis relecture (≈ 30-60 s).
+  // vercel.json : 300 s pour exam-sujet.js. Rédaction (≈ 50-100 s) puis relecture (≈ 20-40 s).
   let questions;
   try {
     questions = await askGeminiJson(ctx.apiKey, [{ text: buildMasteryPrompt(input) }], cleanMasteryQuestions, 0.7, {}, {
@@ -180,10 +197,13 @@ export async function handleMastery(ctx, body, res) {
     console.error('[mastery] relecture', String(e?.message || e).slice(0, 200));
     return send(res, 503, { success: false, error: aiErrorCode(e) });
   }
-  console.log(`[mastery] ${input.chapterId} : ${questions.length} rédigées, ${checked.length} validées (${Math.round((Date.now() - t0) / 1000)} s)`);
+  console.log(`[mastery] ${input.pointId} : ${questions.length} rédigées, ${checked.length} validées (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (checked.length >= MASTERY_MIN_KEEP) {
     try {
-      await ref.set({ questions: checked, gradeId: input.gradeId, chapterId: input.chapterId, chapitre: input.chapitre, createdAt: Date.now(), version: BANK_VERSION });
+      await ref.set({
+        questions: checked, gradeId: input.gradeId, chapterId: input.chapterId, pointId: input.pointId,
+        lecon: input.lecon, createdAt: Date.now(), version: BANK_VERSION,
+      });
     } catch {
       // réserve non gardée : l'élève a quand même ses questions
     }

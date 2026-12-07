@@ -6,7 +6,7 @@ import { MathRenderer, VisualSchemaRenderer } from '../../components/common/Math
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
 import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
-import { MASTERY_GOLD, MASTERY_GOLD_INK } from '../../lib/curriculum/chapterMastery';
+import { MASTERY_GOLD, MASTERY_GOLD_DARK, MASTERY_GOLD_INK } from '../../lib/curriculum/chapterMastery';
 
 const sfx = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };
 
@@ -16,11 +16,12 @@ interface Props {
   onClose: () => void;
   /** Test réussi : ouvrir le chapitre (score et durée pour le serveur). */
   onPassed?: (result: { correct: number; total: number; seconds: number }) => void;
-  /** Fin du test, réussi ou non (score gardé pour la maîtrise d'un chapitre). */
+  /** Fin du test, réussi ou non (score gardé pour la maîtrise d'une mini-leçon). */
   onFinished?: (result: { correct: number; total: number; seconds: number }) => void;
   /**
    * « practice » : entraînement d'un devoir (rien à débloquer, pas d'XP).
-   * « mastery » : maîtrise d'un chapitre terminé (40 questions difficiles, 80 % → chapitre en or).
+   * « mastery » : maîtrise d'une mini-leçon finie (30 questions difficiles, 80 %) ; toutes celles
+   * du chapitre maîtrisées → chapitre en or.
    */
   variant?: 'unlock' | 'practice' | 'mastery';
   /** Matière (clé de carte) : le temps passé compte dans ses statistiques. */
@@ -97,7 +98,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
       : `les chapitres ${nums.slice(0, -1).join(', ')} et ${nums[nums.length - 1]}`;
 
   return createPortal(
-    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={practice ? 'Entraînement du devoir' : mastery ? `Maîtrise du chapitre ${test.targetNumber}` : `Test pour débloquer le chapitre ${test.targetNumber}`}>
+    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={practice ? 'Entraînement du devoir' : mastery ? 'Maîtrise de la mini-leçon' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
       {/* Barre du haut : quitter + progression */}
       <div className="flex items-center gap-3 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3">
         <button type="button" onClick={requestClose} aria-label="Quitter le test" className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
@@ -120,12 +121,12 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
                 {practice ? <ClipboardList className="h-7 w-7" /> : mastery ? <Crown className="h-7 w-7" /> : <Lock className="h-7 w-7" />}
               </span>
               <h1 className="mt-4 text-[21px] font-extrabold text-slate-900 dark:text-white">
-                {practice ? `Entraînement · ${test.targetTitle}` : mastery ? `Maîtriser le chapitre ${test.targetNumber}` : `Débloquer le chapitre ${test.targetNumber}`}
+                {practice ? `Entraînement · ${test.targetTitle}` : mastery ? 'Maîtriser la mini-leçon' : `Débloquer le chapitre ${test.targetNumber}`}
               </h1>
               {!practice && <p className="mx-auto mt-1 max-w-sm text-[14px] font-semibold text-slate-700 dark:text-slate-200"><MathRenderer text={test.targetTitle} /></p>}
               <p className="mx-auto mt-4 max-w-sm text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">
                 {mastery
-                  ? <>{total} questions difficiles sur tout le chapitre. Réussis-en au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> ({Math.round((test.passMark / total) * 100)} %) : le chapitre passera en or.</>
+                  ? <>{total} questions difficiles, sans leçon ni indice. Réussis-en au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> ({Math.round((test.passMark / total) * 100)} %) pour maîtriser cette mini-leçon. Maîtrise toutes celles du chapitre : il passera en or.</>
                   : practice
                   ? <>{total} questions comme au devoir, sur {coveredText}. Vise au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> bonnes réponses ({Math.round((test.passMark / total) * 100)} %).</>
                   : <>{total} questions sur {coveredText}. Réussis-en au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> ({Math.round((test.passMark / total) * 100)} %) pour l’ouvrir.</>}
@@ -189,15 +190,15 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
                 passed ? (
                   <>
                     <h2 className="mt-3 flex items-center justify-center gap-2 text-[20px] font-extrabold text-yellow-700 dark:text-yellow-300">
-                      <Crown className="h-5 w-5" /> Chapitre {test.targetNumber} maîtrisé !
+                      <Crown className="h-5 w-5" /> Mini-leçon maîtrisée !
                     </h2>
-                    <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">Il est maintenant en or dans ta liste de chapitres.</p>
+                    <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">Maîtrise toutes les mini-leçons du chapitre pour le faire passer en or.</p>
                   </>
                 ) : (
                   <>
                     <h2 className="mt-3 text-[20px] font-extrabold text-slate-900 dark:text-white">Pas encore…</h2>
                     <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
-                      Il fallait {test.passMark} bonnes réponses. Refais les mini-leçons où tu t’es trompé, puis retente la maîtrise.
+                      Il fallait {test.passMark} bonnes réponses. Refais la mini-leçon, puis retente la maîtrise.
                     </p>
                   </>
                 )
@@ -238,7 +239,12 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
       <div className="border-t border-slate-200 px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] dark:border-slate-800">
         <div className="mx-auto w-full max-w-xl">
           {phase === 'intro' && (
-            <button type="button" onClick={() => { sfx(() => soundFX.playClick()); startedAt.current = Date.now(); setPhase('quiz'); }} className="w-full rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer" style={{ backgroundColor: color }}>
+            <button
+              type="button"
+              onClick={() => { sfx(() => soundFX.playClick()); startedAt.current = Date.now(); setPhase('quiz'); }}
+              className={`w-full rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide cursor-pointer ${mastery ? 'konan-btn-3d' : 'text-white'}`}
+              style={mastery ? { backgroundColor: MASTERY_GOLD, color: MASTERY_GOLD_INK, ['--btn-shadow' as string]: MASTERY_GOLD_DARK } : { backgroundColor: color }}
+            >
               {mastery ? 'Commencer la maîtrise' : 'Commencer le test'}
             </button>
           )}
@@ -256,7 +262,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
           )}
           {phase === 'result' && (
             <button type="button" onClick={onClose} className="w-full rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer" style={{ backgroundColor: passed ? '#16A34A' : color }}>
-              {practice ? 'Retour au devoir' : mastery ? 'Retour aux chapitres' : passed ? 'Voir le chapitre' : 'Retour aux chapitres'}
+              {practice ? 'Retour au devoir' : mastery ? 'Retour au chapitre' : passed ? 'Voir le chapitre' : 'Retour aux chapitres'}
             </button>
           )}
         </div>

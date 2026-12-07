@@ -287,8 +287,8 @@ export function initializeSubCategoryPosition(
     lastSessionAt: nowIso,
     // KONAN V2 : changer la réponse « où en est ton prof » ne fait jamais perdre les scores
     ...(existingSubCategories[subCategory]?.pointScores ? { pointScores: existingSubCategories[subCategory]!.pointScores } : {}),
-    // … ni les chapitres maîtrisés (en or)
-    ...(existingSubCategories[subCategory]?.chapterMastery ? { chapterMastery: existingSubCategories[subCategory]!.chapterMastery } : {}),
+    // … ni les mini-leçons maîtrisées (chapitres en or)
+    ...(existingSubCategories[subCategory]?.pointMastery ? { pointMastery: existingSubCategories[subCategory]!.pointMastery } : {}),
   };
 
   const updatedSubjectProg: SubjectStudentProgress = {
@@ -718,15 +718,15 @@ export function getVoletProgress(
 }
 
 /**
- * KONAN V2 : note le score (0-100) d'un test de maîtrise de chapitre. On garde le meilleur :
- * un chapitre maîtrisé (en or) le reste. Le volet doit déjà exister (élève positionné).
+ * KONAN V2 : note le score (0-100) d'un test de maîtrise de mini-leçon. On garde le meilleur :
+ * une mini-leçon maîtrisée le reste. Le volet doit déjà exister (élève positionné).
  */
-export function recordChapterMasteryScore(
+export function recordPointMasteryScore(
   userId: string,
   subjectId: StemSubjectId,
   gradeLevel: CurriculumGradeLevel,
   subCategory: StemSubCategory,
-  chapterId: string,
+  pointId: string,
   percent: number
 ): void {
   const map = getStudentProgressMap(userId);
@@ -734,7 +734,7 @@ export function recordChapterMasteryScore(
   const sub = prog?.subCategories?.[subCategory];
   if (!prog || !sub) return;
   const score = Math.max(0, Math.min(100, Math.round(percent)));
-  const best = sub.chapterMastery?.[chapterId];
+  const best = sub.pointMastery?.[pointId];
   if (typeof best === 'number' && best >= score) return;
   writeSubjectProgress(map, subjectId, gradeLevel, {
     ...prog,
@@ -742,7 +742,7 @@ export function recordChapterMasteryScore(
       ...prog.subCategories,
       [subCategory]: {
         ...sub,
-        chapterMastery: { ...(sub.chapterMastery || {}), [chapterId]: score },
+        pointMastery: { ...(sub.pointMastery || {}), [pointId]: score },
         // Plus récent : cette copie l'emporte à la synchronisation entre appareils
         lastSessionAt: new Date().toISOString(),
       },

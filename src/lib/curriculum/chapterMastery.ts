@@ -1,28 +1,29 @@
 /**
- * KONAN V2 — Maîtrise d'un chapitre (2026-12-06, demande du fondateur).
+ * KONAN V2 — Maîtrise des mini-leçons et chapitres en or (fondateur, 2026-12-07).
  *
- * Chapitre terminé (toutes ses mini-leçons faites) → l'élève peut passer la maîtrise :
- * 40 questions DIFFICILES, réussite à 80 % → le chapitre s'affiche en or (sans animation).
- * Les questions sont nouvelles : le serveur les fait rédiger puis relire par l'IA (api/_mastery.js)
- * et les garde pour tous les élèves. S'il en manque, on complète avec des questions du chapitre,
- * celles que l'élève a ratées d'abord.
+ * Mini-leçon finie → bouton « Maîtriser » : 30 questions DIFFICILES sur cette mini-leçon, seulement des
+ * questions (ni leçon ni indice), réussite à 80 %. Toutes les mini-leçons d'un chapitre maîtrisées → le
+ * chapitre passe en or, avec une animation la première fois.
+ * Les questions sont nouvelles : le serveur les fait rédiger puis relire par l'IA (api/_mastery.js) et les
+ * garde pour tous les élèves. S'il en manque, on complète avec les questions de la mini-leçon, ratées d'abord.
  */
 import type { CurriculumChapter, CurriculumGradeLevel, InteractiveExercise, StemSubjectId } from './types';
-import { pointQuestions, pickBalancedQuestions, type UnlockTest } from './unlockTest';
+import { pointQuestions, type UnlockTest } from './unlockTest';
 import { shuffleExerciseOptions } from './optionShuffle';
 import { dependsOnLessonContext } from './contextDependence';
 import { getReviewMap } from './reviewMemory';
 
-export const MASTERY_QUESTIONS = 40;
+export const MASTERY_QUESTIONS = 30;
 export const MASTERY_PASS_RATIO = 0.8;
-/** Score à atteindre (en %) pour que le chapitre passe en or. */
+/** Score à atteindre (en %) pour maîtriser une mini-leçon. */
 export const MASTERY_PASS_PERCENT = Math.round(MASTERY_PASS_RATIO * 100);
 
-/** Or des chapitres maîtrisés (sans animation) : pastille or, icône brun foncé lisible dessus. */
+/** Or de la maîtrise : pastille or, icône brun foncé lisible dessus, ombre du bouton façon Duolingo. */
 export const MASTERY_GOLD = '#F2C230';
+export const MASTERY_GOLD_DARK = '#C9971A';
 export const MASTERY_GOLD_INK = '#5C3D00';
 
-export const isChapterMastered =(best: number | null | undefined): boolean => typeof best === 'number' && best >= MASTERY_PASS_PERCENT;
+export const isMastered = (best: number | null | undefined): boolean => typeof best === 'number' && best >= MASTERY_PASS_PERCENT;
 
 const clip = (s: unknown, n: number) => String(s ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
 
@@ -35,24 +36,32 @@ function shuffle<T>(list: T[]): T[] {
   return a;
 }
 
-/** Toutes les questions des mini-leçons du chapitre (celles que l'élève a déjà vues). */
-function chapterQuestions(chapter: CurriculumChapter): InteractiveExercise[][] {
-  return chapter.points.map((_, i) => pointQuestions(chapter, i)).filter((p) => p.length > 0);
-}
-
-/** Corps envoyé au serveur : le contenu du chapitre et les questions déjà vues (à ne pas reprendre). */
-export function masteryRequestBody(chapter: CurriculumChapter, grade: CurriculumGradeLevel, classe: string, matiere: string) {
-  const lecons = chapter.points.map((p) => ({
-    titre: clip(p.title, 200),
-    contenu: clip([p.summary, p.keyRule, p.conceptExplanation].filter(Boolean).join(' '), 1600),
-  }));
-  const dejaVues = chapterQuestions(chapter).flat().map((q) => clip(q.prompt, 220)).slice(0, 90);
-  return { action: 'mastery', gradeId: grade, chapterId: chapter.id, classe, matiere, chapitre: chapter.title, lecons, dejaVues };
+/** Corps envoyé au serveur : le contenu de la mini-leçon et ses questions déjà vues (à ne pas reprendre). */
+export function masteryRequestBody(chapter: CurriculumChapter, pointIdx: number, grade: CurriculumGradeLevel, classe: string, matiere: string) {
+  const p = chapter.points[pointIdx];
+  const steps = p.structuredSteps || [];
+  const parties = steps.length
+    ? steps.map((s) => ({ titre: clip(s.stepTitle, 200), contenu: clip([s.paragraphText, s.keyRule].filter(Boolean).join(' '), 900) }))
+    : [{ titre: clip(p.title, 200), contenu: clip([p.conceptExplanation, p.workedExample?.statement, p.workedExample?.conclusion].filter(Boolean).join(' '), 900) }];
+  const dejaVues = pointQuestions(chapter, pointIdx).map((q) => clip(q.prompt, 220)).slice(0, 40);
+  return {
+    action: 'mastery',
+    gradeId: grade,
+    chapterId: chapter.id,
+    pointId: p.id,
+    classe,
+    matiere,
+    chapitre: chapter.title,
+    lecon: p.title,
+    resume: clip([p.summary, p.keyRule].filter(Boolean).join(' '), 1200),
+    parties,
+    dejaVues,
+  };
 }
 
 export type MasteryFetchError = 'NETWORK' | 'UNAUTHORIZED' | 'DAILY_LIMIT' | 'AI_QUOTA' | 'AI_UNAVAILABLE';
 
-/** Demande les questions difficiles au serveur (réserve du chapitre, ou nouvelle réserve : jusqu'à 2-3 minutes). */
+/** Demande les questions difficiles au serveur (réserve de la mini-leçon, ou nouvelle réserve : 1 à 3 minutes). */
 export async function fetchMasteryQuestions(body: ReturnType<typeof masteryRequestBody>): Promise<InteractiveExercise[]> {
   // Import à la demande : ce module sert aussi aux cartes des matières et aux scripts de contrôle
   const { auth } = await import('../firebase');
@@ -75,7 +84,7 @@ export async function fetchMasteryQuestions(body: ReturnType<typeof masteryReque
     throw Object.assign(new Error(code), { code });
   }
   return (json.questions as any[]).map((q, i) => ({
-    id: `mastery_${body.chapterId}_${i}`,
+    id: `mastery_${body.pointId}_${i}`,
     type: 'mcq',
     prompt: String(q?.prompt || ''),
     options: Array.isArray(q?.options) ? q.options.map(String) : [],
@@ -100,16 +109,17 @@ function isQcm(e: InteractiveExercise): boolean {
 }
 
 /**
- * Test de maîtrise : 40 questions nouvelles et difficiles ; s'il en manque, questions du chapitre
- * (ratées d'abord, puis jamais vues, puis réussies), sans doublon. Réussite à 80 %.
+ * Test de maîtrise d'une mini-leçon : 30 questions nouvelles et difficiles ; s'il en manque, questions de la
+ * mini-leçon (ratées d'abord, puis jamais vues, puis réussies), sans doublon. Réussite à 80 %.
  */
 export function buildMasteryTest(
   userId: string,
   subjectId: StemSubjectId,
   chapter: CurriculumChapter,
-  chapterNumber: number,
+  pointIdx: number,
   generated: InteractiveExercise[],
 ): UnlockTest {
+  const point = chapter.points[pointIdx];
   const seen = new Set<string>();
   const take = (q: InteractiveExercise) => {
     const key = q.prompt.trim().toLowerCase();
@@ -124,23 +134,54 @@ export function buildMasteryTest(
   if (missing > 0) {
     const results = new Map<string, 'ok' | 'ko'>();
     try {
-      for (const e of Object.values(getReviewMap(userId))) if (e.subject === subjectId && e.chapterId === chapter.id) results.set(e.exerciseId, e.lastResult);
+      for (const e of Object.values(getReviewMap(userId))) if (e.subject === subjectId && e.pointId === point.id) results.set(e.exerciseId, e.lastResult);
     } catch {
-      // mémoire illisible : ordre équilibré seulement
+      // mémoire illisible : ordre de la leçon seulement
     }
     const rank = (q: InteractiveExercise) => (results.get(q.id) === 'ko' ? 0 : results.has(q.id) ? 2 : 1);
-    // Tirage équilibré entre les mini-leçons, puis les questions ratées en tête
-    const balanced = pickBalancedQuestions(chapterQuestions(chapter), 400);
-    fill = balanced.sort((a, b) => rank(a) - rank(b)).filter(take).slice(0, missing);
+    fill = pointQuestions(chapter, pointIdx)
+      .filter((q) => isQcm(q) && !dependsOnLessonContext(q.prompt))
+      .sort((a, b) => rank(a) - rank(b))
+      .filter(take)
+      .slice(0, missing)
+      .map(shuffleExerciseOptions);
   }
 
   const questions = shuffle([...fresh.map(shuffleExerciseOptions), ...fill]);
   return {
     targetChapterId: chapter.id,
-    targetNumber: chapterNumber,
-    targetTitle: chapter.title,
-    covered: [{ number: chapterNumber, title: chapter.title }],
+    targetNumber: pointIdx + 1,
+    targetTitle: point.title,
+    covered: [{ number: pointIdx + 1, title: point.title }],
     questions,
     passMark: Math.ceil(questions.length * MASTERY_PASS_RATIO),
   };
+}
+
+/* ── Animation « le chapitre devient or » : jouée une seule fois par chapitre ── */
+
+const goldSeenKey = (userId: string) => `konan_gold_seen_v1_${userId}`;
+
+function readGoldSeen(userId: string): string[] {
+  try {
+    const raw = JSON.parse(localStorage.getItem(goldSeenKey(userId)) || '[]');
+    return Array.isArray(raw) ? raw.filter((x) => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+/** Le chapitre a déjà joué son animation d'or sur cet appareil. */
+export function goldAnimationSeen(userId: string, chapterId: string): boolean {
+  return readGoldSeen(userId).includes(chapterId);
+}
+
+export function markGoldAnimationSeen(userId: string, chapterId: string): void {
+  try {
+    const list = readGoldSeen(userId);
+    if (list.includes(chapterId)) return;
+    localStorage.setItem(goldSeenKey(userId), JSON.stringify([...list, chapterId].slice(-500)));
+  } catch {
+    // stockage plein ou bloqué : l'animation pourra rejouer, sans gravité
+  }
 }
