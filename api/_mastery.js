@@ -32,7 +32,18 @@ const LESSON_REF = /\b(de|dans|d['’]après|selon) (l['’]exemple|la leçon|la
 /** Mot glissé d'une autre écriture (chinois, japonais, coréen, cyrillique, arabe…) : l'IA s'est égarée. */
 const FOREIGN_SCRIPT = /[Ѐ-ӿ؀-ۿ฀-๿぀-ヿ㐀-鿿가-힯]/;
 
-const clip = (s, n) => str(String(s ?? ''), n);
+/**
+ * LaTeX lu comme des échappements JSON (« \frac » → saut de page + « rac », « \times » → tabulation + « imes ») :
+ * on remet la barre et la lettre.
+ */
+const restoreLatex = (s) => String(s ?? '')
+  .replace(/\f/g, '\\f')
+  .replace(/\x08/g, '\\b')
+  .replace(/\t(?=[a-z])/g, '\\t')
+  .replace(/\r(?=[a-z])/g, '\\r')
+  .replace(/\n(?=[a-z])/g, '\\n');
+
+const clip = (s, n) => str(restoreLatex(s), n);
 const safeId = (s, n) => clip(s, n).replace(/[^\w.-]/g, '_');
 
 /** Contenu de la mini-leçon envoyé par l'appli, nettoyé et borné. */

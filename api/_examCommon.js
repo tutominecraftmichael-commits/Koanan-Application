@@ -174,6 +174,21 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  * le nouvel essai ni le modèle de secours (2026-11-22 : sujets 49-55 s et corrections 40 s mesurés pour une
  * limite de 60 s — un essai lent faisait échouer toute la demande).
  */
+/**
+ * JSON de l'IA. Gemini écrit souvent le LaTeX sans doubler les barres (« \vec », « \frac ») : JSON invalide.
+ * En cas d'échec seulement, on double toute barre qui n'ouvre pas un vrai échappement : \" \\ \/ \uXXXX,
+ * et \n \r \t quand ils ne sont pas suivis d'une minuscule (\neq, \right, \times restent du LaTeX).
+ */
+export function parseAiJson(text) {
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    const repaired = text.replace(/\\(?:(\\|"|\/|u[0-9a-fA-F]{4}|[nrt](?![a-z]))|(.))/gs, (m, keep, bad) => (keep !== undefined ? m : `\\\\${bad}`));
+    if (repaired === text) throw e;
+    return JSON.parse(repaired);
+  }
+}
+
 export async function askGeminiJson(apiKey, parts, clean, temperature = 0.4, primaryConfig = {}, opts = {}) {
   const { GoogleGenAI } = await import('@google/genai');
   const ai = new GoogleGenAI({ apiKey });
@@ -206,7 +221,7 @@ export async function askGeminiJson(apiKey, parts, clean, temperature = 0.4, pri
           },
         });
         const text = String(response.text || '').trim().replace(/^```json\s*|```$/g, '');
-        const value = clean(JSON.parse(text));
+        const value = clean(parseAiJson(text));
         if (value) return value;
         lastErr = new Error('BAD_AI_ANSWER');
       } catch (e) {

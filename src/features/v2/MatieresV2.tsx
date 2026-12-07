@@ -13,11 +13,11 @@ import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
-import { KonanMascot } from '../../components/common/KonanMascot';
+import { MasteryWaitScreen } from './MasteryWaitScreen';
 import { getVoletChapters, recordPointMasteryScore } from '../../lib/curriculum/studentProgressService';
 import {
   buildMasteryTest, fetchMasteryQuestions, goldAnimationSeen, markGoldAnimationSeen, masteryErrorMessage, masteryRequestBody,
-  MASTERY_GOLD, MASTERY_GOLD_INK, MASTERY_QUESTIONS,
+  MASTERY_GOLD, MASTERY_GOLD_INK,
 } from '../../lib/curriculum/chapterMastery';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
@@ -292,7 +292,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
       )}
 
       {masteryLoading && (
-        <MasteryLoading title={masteryLoading} onCancel={() => { masteryToken.current++; setMasteryLoading(null); }} />
+        <MasteryWaitScreen title={masteryLoading} onCancel={() => { masteryToken.current++; setMasteryLoading(null); }} />
       )}
 
       {practice && (
@@ -573,25 +573,6 @@ function useUpcomingHomework(userId: string): Record<string, string> {
   }, [userId]);
   return value;
 }
-
-/** Pendant que KONAN prépare les questions de maîtrise (réserve déjà prête : instantané ; sinon 1 à 3 minutes). */
-const MasteryLoading: React.FC<{ title: string; onCancel: () => void }> = ({ title, onCancel }) => (
-  <div className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true" aria-labelledby="mastery-loading">
-    <div className="w-full max-w-sm rounded-3xl border border-slate-200 bg-white p-5 text-center shadow-2xl dark:border-slate-800 dark:bg-slate-900">
-      <div className="flex justify-center"><KonanMascot pose="notes" size={110} /></div>
-      <h2 id="mastery-loading" className="mt-2 text-[17px] font-black text-slate-900 dark:text-white">KONAN prépare ta maîtrise</h2>
-      <p className="mt-1 text-[13px] leading-snug text-slate-600 dark:text-slate-300">
-        {MASTERY_QUESTIONS} questions difficiles sur « <MathRenderer text={title} /> ». La première fois, cela peut prendre jusqu’à 3 minutes : garde l’appli ouverte.
-      </p>
-      <div className="mx-auto mt-4 h-1.5 w-40 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" aria-hidden="true">
-        <div className="h-full w-1/3 animate-pulse rounded-full" style={{ backgroundColor: MASTERY_GOLD }} />
-      </div>
-      <button type="button" onClick={onCancel} className="mt-4 rounded-xl px-4 py-2 text-[13px] font-bold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">
-        Annuler
-      </button>
-    </div>
-  </div>
-);
 
 const EmptyState: React.FC<{ title: string; text: string }> =({ title, text }) => (
   <div className="mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">

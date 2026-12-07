@@ -2039,3 +2039,30 @@ select,
   .konan-btn-3d { transition: none; }
   .konan-gold-reveal, .konan-gold-reveal::before, .konan-gold-reveal::after, .konan-gold-pop { animation-duration: 0.01s; animation-delay: 0s; }
 }
+
+/* Attente de la maîtrise (2026-12-07) : KONAN et KONÉ marchent ensemble, le sol défile sous eux */
+.konan-walk { transform-origin: 50% 100%; animation: konan-walk 0.9s ease-in-out infinite; }
+.konan-walk--late { animation-delay: -0.45s; }
+@keyframes konan-walk {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  25% { transform: translateY(-7px) rotate(0deg); }
+  50% { transform: translateY(0) rotate(5deg); }
+  75% { transform: translateY(-7px) rotate(0deg); }
+}
+.konan-walk-ground {
+  background: repeating-linear-gradient(90deg, #CBD5E1 0 16px, transparent 16px 30px);
+  animation: konan-walk-ground 0.6s linear infinite;
+}
+.dark .konan-walk-ground { background: repeating-linear-gradient(90deg, #334155 0 16px, transparent 16px 30px); animation: konan-walk-ground 0.6s linear infinite; }
+@keyframes konan-walk-ground { from { background-position-x: 0; } to { background-position-x: -30px; } }
+.konan-walk-note { animation: konan-walk-note 2.4s ease-in-out infinite; }
+@keyframes konan-walk-note {
+  0% { transform: translate(0, 6px) rotate(-10deg); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(14px, -16px) rotate(12deg); opacity: 0; }
+}
+.konan-walk-tip { animation: konan-walk-tip 0.4s ease-out both; }
+@keyframes konan-walk-tip { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .konan-walk, .konan-walk-ground, .dark .konan-walk-ground, .konan-walk-note, .konan-walk-tip { animation: none; }
+}
