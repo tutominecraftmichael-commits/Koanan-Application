@@ -19,8 +19,8 @@
 import { loadLocalEnvIfPresent } from './_env.js';
 import { verifyFirebaseIdToken } from './_firebaseToken.js';
 
-const KINDS = new Set(['avant', 'retard', 'manquee', 'rattrapage']);
-const SITUATIONS = new Set(['5_MIN_AVANT', 'RETARD_15_MIN', 'SEANCE_MANQUEE']);
+const KINDS = new Set(['avant', 'retard', 'manquee', 'rattrapage', 'rappel']);
+const SITUATIONS = new Set(['5_MIN_AVANT', 'RETARD_15_MIN', 'SEANCE_MANQUEE', 'RAPPEL_JOUR']);
 const MAX_ITEMS = 400;
 const MAX_KEEP = 3000;
 const DAY_MS = 24 * 60 * 60 * 1000;

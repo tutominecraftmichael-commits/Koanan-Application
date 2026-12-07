@@ -14,15 +14,24 @@ export const SITUATIONS = Object.freeze({
   AVANT: '5_MIN_AVANT',
   RETARD: 'RETARD_15_MIN',
   MANQUEE: 'SEANCE_MANQUEE',
+  RAPPEL: 'RAPPEL_JOUR',
 });
 
-/** Les 4 alertes possibles d'une séance, dans l'ordre de la journée. */
+/**
+ * Les 4 alertes possibles d'une séance, dans l'ordre de la journée, plus le rappel du jour : envoyé les
+ * jours SANS séance à heure fixe (mode libre), à 18 h puis à l'heure où l'élève travaille d'habitude,
+ * seulement s'il n'a encore rien fait ce jour-là (bougie éteinte).
+ */
 export const ALERT_KINDS = Object.freeze({
   avant: { situation: '5_MIN_AVANT', label: '5 minutes avant' },
   retard: { situation: 'RETARD_15_MIN', label: '15 minutes de retard' },
   manquee: { situation: 'SEANCE_MANQUEE', label: 'séance manquée' },
   rattrapage: { situation: '5_MIN_AVANT', label: '5 minutes avant le rattrapage' },
+  rappel: { situation: 'RAPPEL_JOUR', label: 'rappel du jour (mode libre)' },
 });
+
+/** Identifiant de « séance » des rappels du mode libre (aucune séance réelle derrière). */
+export const FREE_REMINDER_ID = 'rappel-libre';
 
 // La préparation aux devoirs et examens est en pause (src/lib/featureFlags.ts, EXAM_PREP_PAUSED) :
 // tant qu'elle l'est, KONAN ne parle pas des dates de devoirs. Passer à true quand elle revient.
@@ -262,6 +271,22 @@ const BANK = {
       'Aujourd’hui {matiere} t’a échappé. Demain est un nouveau jour, et je serai là dès le début.',
     ],
   },
+  // Mode libre : pas de matière ni d'heure imposées, juste « viens faire au moins une mini-leçon »
+  rappel: {
+    titles: [
+      'C’est KONAN 👋', '{prenom}, tu viens ?', 'Ta bougie est éteinte', 'Petit rappel du jour',
+      'Je t’attends…', 'Toujours rien aujourd’hui ?', 'Une mini-leçon ?',
+    ],
+    bodies: [
+      'Tu n’as encore rien révisé aujourd’hui. Une seule mini-leçon et ta bougie s’allume, c’est rapide.',
+      '{prenom}, ta bougie est encore éteinte. Choisis la matière que tu veux, je t’attends.',
+      'Les bonnes notes ne tombent pas du ciel. Juste une mini-leçon aujourd’hui, on y va ?',
+      'Range les réseaux 5 minutes : une mini-leçon et la journée n’est pas perdue.',
+      'Je ne te vois pas aujourd’hui… Tu m’as oublié ? Une mini-leçon suffit.',
+      'Tu es libre de choisir la matière, mais pas de m’oublier. Viens faire une mini-leçon.',
+      '{prenom}, ton futur toi compte sur toi : une mini-leçon maintenant, et c’est réglé.',
+    ],
+  },
 };
 
 /**
@@ -284,6 +309,7 @@ function pickFresh(list, seed, render, recent) {
 export function kindFromContext(ctx) {
   if (ctx.situation === SITUATIONS.RETARD) return 'retard';
   if (ctx.situation === SITUATIONS.MANQUEE) return 'manquee';
+  if (ctx.situation === SITUATIONS.RAPPEL) return 'rappel';
   return ctx.estRattrapage ? 'rattrapage' : 'avant';
 }
 
@@ -313,7 +339,7 @@ export function fallbackMessage(ctx, seed = '', recent = []) {
     extras.push(`Ton ${ctx.urgence.type} de ${ctx.matiere}, c’est ${quand}.`);
   }
   if ((kind === 'avant' || kind === 'retard') && ctx.historique?.rateeHier) extras.push('Hier aussi, tu m’as laissé tomber. Je l’ai vu.');
-  if (kind === 'avant' && (ctx.historique?.serie || 0) >= 3) extras.push(`${ctx.historique.serie} jours d’affilée : ne casse pas la série !`);
+  if ((kind === 'avant' || kind === 'rappel') && (ctx.historique?.serie || 0) >= 3) extras.push(`${ctx.historique.serie} jours d’affilée : ne casse pas la série !`);
   for (const extra of extras) {
     if (body.length + extra.length + 1 <= 180) body = `${body} ${extra}`;
   }
@@ -353,10 +379,14 @@ export function buildKonanPrompt(ctx, { angle = '', recent = [] } = {}) {
     SEANCE_MANQUEE: ctx.rattrapageA
       ? `L’élève vient de manquer toute la séance d’AUJOURD’HUI (prévue à ${frenchTime(ctx.heureSeance)}). Elle est replacée aujourd’hui à ${frenchTime(ctx.rattrapageA)} : dis-le clairement et rassure-le.`
       : `L’élève vient de manquer toute la séance d’AUJOURD’HUI (prévue à ${frenchTime(ctx.heureSeance)}) et il n’y a plus de créneau libre aujourd’hui : rassure-le pour demain.`,
+    RAPPEL_JOUR: 'L’élève est en mode libre (aucune séance à heure fixe) et n’a encore fait AUCUNE mini-leçon aujourd’hui : sa bougie du jour est éteinte. Donne-lui envie d’ouvrir KONAN maintenant pour faire au moins une mini-leçon, dans la matière de son choix.',
   };
+  const isReminder = ctx.situation === SITUATIONS.RAPPEL;
   return [
     `Situation : ${situations[ctx.situation] || situations['5_MIN_AVANT']}`,
-    `La séance porte UNIQUEMENT sur « ${ctx.matiere} » : ne cite aucune autre matière.`,
+    isReminder
+      ? 'Aucune matière n’est imposée : ne cite AUCUNE matière, ni aucune heure.'
+      : `La séance porte UNIQUEMENT sur « ${ctx.matiere} » : ne cite aucune autre matière.`,
     'Rappel : « historique.rateeHier » parle de la veille ; la séance de la situation est celle d’aujourd’hui.',
     `Contexte de l’élève (JSON) : ${JSON.stringify(ctx)}`,
     angle ? `Angle à utiliser pour CE message : ${angle}.` : '',

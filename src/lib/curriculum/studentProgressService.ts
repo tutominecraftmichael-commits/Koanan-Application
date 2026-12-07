@@ -17,6 +17,7 @@ import { voletFromSubjectName } from './curriculumMatcher';
 import { notifyLearningChanged } from './learningEvents';
 import { getReviewMap } from './reviewMemory';
 import { noteLessonsJustCompleted } from './lessonCelebration';
+import { rememberStudyMoment } from '../../services/studyHabit';
 
 const PROGRESS_STORAGE_PREFIX = 'konan_curriculum_progress_v1_';
 
@@ -900,6 +901,8 @@ export function recordCompletedTutorSession(
 
   // Animation au retour sur le chemin : seulement les mini-leçons finies pour la première fois
   noteLessonsJustCompleted(completedItems.filter(item => !item.isReview && !currentSubProg.masteredPointIds.includes(item.point.id)).map(item => item.point.id));
+  // Heure habituelle de travail : le rappel du mode libre se cale dessus
+  rememberStudyMoment();
 
   const updatedMastered = Array.from(new Set([...currentSubProg.masteredPointIds, ...completedItems.map(item => item.point.id)]));
   const updatedCompletedChapters = [...currentSubProg.completedChapterIds];

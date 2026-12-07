@@ -17,7 +17,8 @@
 import { callPushSync } from './pushApi';
 import type { ClassSlot, StudyPreferences, StudySession, Subject } from '../types';
 import { evaluateDailyCatchup, getTodayDateString } from './sessionRescheduler';
-import { ALERT_KINDS, type KonanAlertKind, type KonanSituation } from '../../api/_konanVoice.js';
+import { ALERT_KINDS, FREE_REMINDER_ID, type KonanAlertKind, type KonanSituation } from '../../api/_konanVoice.js';
+import { usualStudyTime } from './studyHabit';
 
 export interface PlannedAlert {
   /** Identifiant du document push_queue */
@@ -135,6 +136,10 @@ export function planAlerts(
   const minSendAt = options.minSendAt ?? now.getTime();
   const subjects = input.subjects || [];
   const out: PlannedAlert[] = [];
+  // Mode libre (aucune séance à heure fixe) : un rappel par jour, à 18 h puis à l'heure habituelle de l'élève.
+  // Le serveur ne l'envoie pas si l'élève a déjà fait une mini-leçon ce jour-là (bougie allumée).
+  const freeMode = !(input.studySessions || []).some((s) => s && !s.isExpired);
+  const reminderTime = freeMode ? usualStudyTime() : '';
 
   for (let d = 0; d < days; d++) {
     const day = addDays(now, d);
@@ -142,6 +147,21 @@ export function planAlerts(
     const dow = (day.getDay() + 6) % 7;
     if (input.cycleCompletedDate === ymd) continue; // programme du jour terminé : on laisse l'élève tranquille
     const started = d === 0 ? getStartedSessionIds(ymd) : new Set<string>();
+
+    if (freeMode) {
+      const sendAt = atLocal(ymd, reminderTime);
+      if (sendAt >= minSendAt) {
+        out.push({
+          id: alertDocId(uid, FREE_REMINDER_ID, ymd, 'rappel'),
+          key: `${FREE_REMINDER_ID}_${ymd}_rappel`,
+          kind: 'rappel', situation: ALERT_KINDS.rappel.situation, sendAt,
+          sessionId: FREE_REMINDER_ID, date: ymd, subjectId: '', subjectName: 'tes révisions',
+          startTime: reminderTime, endTime: reminderTime, durationMinutes: 10,
+          rattrapageA: null, isRattrapage: false,
+        });
+      }
+      continue;
+    }
 
     for (const raw of input.studySessions || []) {
       if (!raw || raw.dayOfWeek !== dow || raw.isExpired) continue;
