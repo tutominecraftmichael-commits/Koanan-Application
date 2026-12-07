@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Check, Lock, Play } from 'lucide-react';
 import type { PointNode } from '../../lib/curriculum/mastery';
 import { MathRenderer } from '../../components/common/MathRenderer';
-import { consumeLessonJustCompleted, isLessonJustCompleted } from '../../lib/curriculum/lessonCelebration';
+import { consumeLessonJustCompleted, justCompletedIds } from '../../lib/curriculum/lessonCelebration';
 
 interface Props {
   points: PointNode[];
@@ -29,7 +29,9 @@ const Gloss: React.FC = () => (
  * suivante, qui apparaît et se met à battre. Une seule fois.
  */
 export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked }) => {
-  const justDone = points.find((p) => p.status === 'done' && isLessonJustCompleted(p.id))?.id ?? null;
+  // Stockage lu une seule fois par affichage (et pas du tout s'il n'y a aucune mini-leçon venant d'être finie)
+  const justIds = justCompletedIds();
+  const justDone = justIds.size ? points.find((p) => p.status === 'done' && justIds.has(p.id))?.id ?? null : null;
   const [celebrating, setCelebrating] = useState<string | null>(justDone);
   // Chemin déjà affiché quand la séance se termine : l'animation part dès que la mini-leçon passe « faite »
   useEffect(() => { if (!celebrating && justDone) setCelebrating(justDone); }, [celebrating, justDone]);

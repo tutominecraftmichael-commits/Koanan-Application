@@ -48,6 +48,11 @@ export function isLessonJustCompleted(pointId: string): boolean {
   return pointId in readJustDone();
 }
 
+/** Toutes les mini-leçons venant d'être finies (une seule lecture du stockage). */
+export function justCompletedIds(): Set<string> {
+  return new Set(Object.keys(readJustDone()));
+}
+
 /** Animation jouée : on ne la rejoue plus. */
 export function consumeLessonJustCompleted(pointId: string): void {
   const map = readJustDone();
@@ -58,27 +63,38 @@ export function consumeLessonJustCompleted(pointId: string): void {
 
 const BAR_KEY = 'konan_bar_seen_v1';
 
+/** Lu une seule fois puis gardé en mémoire : des dizaines de barres ne relisent pas le stockage chacune. */
+let barsCache: Record<string, number> | null = null;
+let barsSaveTimer: number | null = null;
+
 function readBars(): Record<string, number> {
+  if (barsCache) return barsCache;
   try {
     const raw = JSON.parse(localStorage.getItem(BAR_KEY) || '{}');
-    return raw && typeof raw === 'object' ? raw : {};
+    barsCache = raw && typeof raw === 'object' ? raw : {};
   } catch {
-    return {};
+    barsCache = {};
   }
+  return barsCache!;
 }
 
 function rememberBar(key: string, value: number): void {
-  try {
-    const map = readBars();
-    if (map[key] === value) return;
-    map[key] = value;
-    const keys = Object.keys(map);
-    // Garde la taille raisonnable (quelques centaines de barres au plus)
-    if (keys.length > 400) for (const k of keys.slice(0, keys.length - 400)) delete map[k];
-    localStorage.setItem(BAR_KEY, JSON.stringify(map));
-  } catch {
-    // stockage bloqué : la barre s'affiche sans animation
-  }
+  const map = readBars();
+  if (map[key] === value) return;
+  map[key] = value;
+  // Une seule écriture groupée, après l'affichage de toutes les barres de l'écran
+  if (barsSaveTimer !== null) return;
+  barsSaveTimer = window.setTimeout(() => {
+    barsSaveTimer = null;
+    try {
+      const keys = Object.keys(map);
+      // Garde la taille raisonnable (quelques centaines de barres au plus)
+      if (keys.length > 400) for (const k of keys.slice(0, keys.length - 400)) delete map[k];
+      localStorage.setItem(BAR_KEY, JSON.stringify(map));
+    } catch {
+      // stockage bloqué : la barre s'affiche sans animation
+    }
+  }, 500);
 }
 
 const reducedMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
