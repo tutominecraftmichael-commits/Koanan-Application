@@ -10,6 +10,10 @@ export interface FriendCard {
   name: string;
   avatar?: string;
   avatarConfig?: AvatarConfig | null;
+  /** Classe (« Première C »), visible de tous comme dans la ligue */
+  classLabel?: string;
+  /** Appli ouverte il y a moins de 5 minutes */
+  online?: boolean;
   relation: 'self' | 'friend' | 'outgoing' | 'incoming' | 'none';
   /** Profil réservé aux amis : seuls le nom, la photo et l'ID sont visibles */
   limited?: boolean;

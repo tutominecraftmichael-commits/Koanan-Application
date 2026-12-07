@@ -94,6 +94,9 @@ export async function publicCards(db, uids) {
       avatarConfig: sanitizeAvatarConfig(us.avatarConfig, { isPro, owned: us.unlockedItems || [] })
         || sanitizeAvatarConfig(lp.avatarConfig, { isPro, owned: us.unlockedItems || [] }) || null,
       tier: tierRaw === 'pro' || tierRaw === 'plus' ? tierRaw : 'free',
+      // Classe (déjà visible de tous dans la ligue) et « en ligne » (appli ouverte il y a moins de 5 min)
+      classLabel: String(lp.classLabel || '').slice(0, 40),
+      online: Date.now() - (Date.parse(lp.updatedAt || '') || 0) < 5 * 60 * 1000,
       totalXp: Number(lp.totalXp) || 0,
       division: lp.division ? DIVISIONS[clampDivision(lp.division) - 1].name : null,
       friendsCount: Array.isArray(fr.friends) ? fr.friends.length : 0,
@@ -106,7 +109,7 @@ export async function publicCards(db, uids) {
 
 /** Ce qu'un élève voit d'un autre (fiche publique), selon le lien entre eux et les réglages de l'autre. */
 function cardFor(card, relation) {
-  const base = { konanId: card.konanId, name: card.name, avatar: card.avatar, avatarConfig: card.avatarConfig || null, relation };
+  const base = { konanId: card.konanId, name: card.name, avatar: card.avatar, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation };
   // Profil réservé aux amis : un inconnu ne voit que le nom, la photo et l'ID
   if (card.profileVisibility === 'friends' && relation !== 'friend' && relation !== 'self') return { ...base, limited: true, canRequest: card.allowRequests && relation === 'none' };
   return { ...base, totalXp: card.totalXp, friendsCount: card.friendsCount, tier: card.tier, division: card.division, canRequest: card.allowRequests && relation === 'none' };
