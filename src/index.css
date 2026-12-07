@@ -1975,3 +1975,55 @@ select,
 @media (prefers-reduced-motion: reduce) {
   .konan-break-nudge, .konan-break-breath, .konan-kone-nudge { animation: none; }
 }
+
+/* =========================================================================
+   Fin de mini-leçon (2026-12-07, comme Duolingo) : le rond saute, se retourne, retombe à la couleur
+   de la matière avec la coche ; reflet discret ; le trait descend ; la suivante apparaît et bat.
+   ========================================================================= */
+.konan-node-flip { transform-style: preserve-3d; animation: konan-node-flip 0.95s cubic-bezier(0.3, 0.7, 0.4, 1) 0.35s both; }
+@keyframes konan-node-flip {
+  0% { transform: translateY(0) rotateY(0deg); }
+  30% { transform: translateY(-22px) rotateY(80deg); }
+  55% { transform: translateY(-14px) rotateY(180deg); }
+  78% { transform: translateY(0) rotateY(180deg) scale(1.1, 0.88); }
+  90% { transform: translateY(-3px) rotateY(180deg) scale(0.97, 1.03); }
+  100% { transform: translateY(0) rotateY(180deg); }
+}
+.konan-node-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.konan-node-back { transform: rotateY(180deg); overflow: hidden; }
+/* Reflet discret qui traverse la pastille une fois retombée */
+.konan-node-back::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 45%;
+  background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.7) 50%, transparent 100%);
+  transform: translateX(-160%) skewX(-15deg);
+  animation: konan-node-shine 0.7s ease-out 1.25s both;
+  pointer-events: none;
+}
+@keyframes konan-node-shine {
+  from { transform: translateX(-160%) skewX(-15deg); }
+  to { transform: translateX(330%) skewX(-15deg); }
+}
+.konan-line-grow { transform-origin: top; animation: konan-line-grow 0.5s ease-out 1.3s both; }
+@keyframes konan-line-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.konan-node-arrive { animation: konan-node-arrive 0.45s cubic-bezier(0.3, 1.5, 0.5, 1) 1.7s both; }
+@keyframes konan-node-arrive { from { transform: scale(0.8); } to { transform: scale(1); } }
+.konan-late-in { animation: konan-late-in 0.35s ease-out 1.8s both; }
+@keyframes konan-late-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .konan-node-flip { animation: none; transform: rotateY(180deg); }
+  .konan-node-back::after, .konan-line-grow, .konan-node-arrive, .konan-late-in { animation: none; }
+}

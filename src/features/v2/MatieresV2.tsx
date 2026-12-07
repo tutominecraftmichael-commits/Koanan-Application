@@ -4,7 +4,7 @@ import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
 import { MathRenderer } from '../../components/common/MathRenderer';
-import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
+import { AnimatedPercent, MasteryBar, SubjectGlyph } from './SubjectGlyph';
 import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { rememberLastSubject, useSubjectCards } from './useSubjectCards';
@@ -180,7 +180,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                     <span className="min-w-0 flex-1">
                       <span className="flex items-baseline justify-between gap-2">
                         <span className="truncate text-[15px] font-extrabold text-slate-900 dark:text-white">{card.title}</span>
-                        <span className="shrink-0 text-[13px] font-extrabold tabular-nums text-slate-700 dark:text-slate-200">{card.percent} %</span>
+                        <span className="shrink-0 text-[13px] font-extrabold tabular-nums text-slate-700 dark:text-slate-200"><AnimatedPercent percent={card.percent} memoryKey={`subj:${card.key}`} /> %</span>
                       </span>
                       <span className="mt-0.5 block truncate text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
                         {card.next
@@ -189,7 +189,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                             ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
                             : 'Où en est ton prof ? Réponds pour commencer'}
                       </span>
-                      <MasteryBar percent={card.percent} color={card.color} className="mt-2" />
+                      <MasteryBar percent={card.percent} color={card.color} className="mt-2" memoryKey={`subj:${card.key}`} />
                       {upcoming[card.key] && (
                         <span className="mt-2 inline-flex items-center gap-1 rounded-md bg-orange-50 px-1.5 py-0.5 text-[11px] font-extrabold text-orange-700 dark:bg-orange-500/15 dark:text-orange-300">
                           <ClipboardList className="h-3 w-3" /> {upcoming[card.key]}
@@ -345,11 +345,11 @@ const SubjectMap: React.FC<{
             </p>
           </div>
           <div className="text-right">
-            <p className="text-[24px] font-black leading-none tabular-nums text-slate-900 dark:text-white">{card.percent}<span className="text-[15px]"> %</span></p>
+            <p className="text-[24px] font-black leading-none tabular-nums text-slate-900 dark:text-white"><AnimatedPercent percent={card.percent} memoryKey={`subjmap:${card.key}`} /><span className="text-[15px]"> %</span></p>
             <p className="mt-1 text-[10.5px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">maîtrise</p>
           </div>
         </div>
-        <MasteryBar percent={card.percent} color={card.color} className="mt-3.5" />
+        <MasteryBar percent={card.percent} color={card.color} className="mt-3.5" memoryKey={`subjmap:${card.key}`} />
       </section>
 
       {/* Volets (ex. Numérique / Géométrie) */}
@@ -409,8 +409,8 @@ const SubjectMap: React.FC<{
                     </span>
                     {c.status !== 'locked' && (
                       <span className="mt-1.5 flex items-center gap-2">
-                        <MasteryBar percent={c.percent} color={card.color} className="flex-1" />
-                        <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>
+                        <MasteryBar percent={c.percent} color={card.color} className="flex-1" memoryKey={`ch:${c.id}`} />
+                        <span className="w-9 shrink-0 text-right text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300"><AnimatedPercent percent={c.percent} memoryKey={`ch:${c.id}`} /> %</span>
                       </span>
                     )}
                   </span>

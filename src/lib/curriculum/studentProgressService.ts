@@ -16,6 +16,7 @@ import { isChimieChapter } from './curriculumExpander';
 import { voletFromSubjectName } from './curriculumMatcher';
 import { notifyLearningChanged } from './learningEvents';
 import { getReviewMap } from './reviewMemory';
+import { noteLessonsJustCompleted } from './lessonCelebration';
 
 const PROGRESS_STORAGE_PREFIX = 'konan_curriculum_progress_v1_';
 
@@ -896,6 +897,9 @@ export function recordCompletedTutorSession(
     totalExercisesAnswered: 0,
     correctExercisesCount: 0,
   };
+
+  // Animation au retour sur le chemin : seulement les mini-leçons finies pour la première fois
+  noteLessonsJustCompleted(completedItems.filter(item => !item.isReview && !currentSubProg.masteredPointIds.includes(item.point.id)).map(item => item.point.id));
 
   const updatedMastered = Array.from(new Set([...currentSubProg.masteredPointIds, ...completedItems.map(item => item.point.id)]));
   const updatedCompletedChapters = [...currentSubProg.completedChapterIds];

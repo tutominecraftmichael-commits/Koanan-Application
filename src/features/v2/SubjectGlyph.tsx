@@ -1,6 +1,7 @@
 import React from 'react';
 import { Atom, BookOpen, Brain, Calculator, FlaskConical, Globe2, Landmark, Leaf, GraduationCap } from 'lucide-react';
 import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
+import { useAnimatedPercent } from '../../lib/curriculum/lessonCelebration';
 
 const ICONS: Record<Glyph, React.FC<{ className?: string; strokeWidth?: number }>> = {
   maths: Calculator,
@@ -30,12 +31,23 @@ export const SubjectGlyph: React.FC<{ glyph: Glyph; color: string; size?: 'sm' |
   );
 };
 
-/** Barre de progression fine, couleur de la matière. */
-export const MasteryBar: React.FC<{ percent: number; color: string; className?: string }> = ({ percent, color, className }) => (
-  <div className={`h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden ${className || ''}`}>
-    <div
-      className="h-full rounded-full transition-[width] duration-500"
-      style={{ width: `${Math.max(0, Math.min(100, percent))}%`, backgroundColor: color }}
-    />
-  </div>
+/**
+ * Barre de progression fine, couleur de la matière.
+ * `memoryKey` : la barre part du dernier pourcentage affiché et file jusqu'au nouveau (fin de mini-leçon).
+ */
+export const MasteryBar: React.FC<{ percent: number; color: string; className?: string; memoryKey?: string }> = ({ percent, color, className, memoryKey }) => {
+  const shown = useAnimatedPercent(memoryKey, percent);
+  return (
+    <div className={`h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden ${className || ''}`}>
+      <div
+        className={`h-full rounded-full ${memoryKey ? '' : 'transition-[width] duration-500'}`}
+        style={{ width: `${shown}%`, backgroundColor: color }}
+      />
+    </div>
+  );
+};
+
+/** Pourcentage écrit à côté d'une barre : monte en même temps qu'elle (même `memoryKey`). */
+export const AnimatedPercent: React.FC<{ percent: number; memoryKey: string }> = ({ percent, memoryKey }) => (
+  <>{useAnimatedPercent(memoryKey, percent)}</>
 );

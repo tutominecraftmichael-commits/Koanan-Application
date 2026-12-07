@@ -6,7 +6,7 @@ import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/
 import { soundFX } from '../../lib/audioEffects';
 import { KonanCube } from '../../components/common/KonanCube';
 import { MathRenderer } from '../../components/common/MathRenderer';
-import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
+import { AnimatedPercent, MasteryBar, SubjectGlyph } from './SubjectGlyph';
 import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
@@ -167,8 +167,8 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
           </span>
           {chapter && track.positioned && (
             <span className="mt-2 flex items-center gap-2">
-              <MasteryBar percent={chapter.percent} color={card.color} className="flex-1" />
-              <span className="text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{chapter.percent} %</span>
+              <MasteryBar percent={chapter.percent} color={card.color} className="flex-1" memoryKey={`ch:${chapter.id}`} />
+              <span className="text-[12px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300"><AnimatedPercent percent={chapter.percent} memoryKey={`ch:${chapter.id}`} /> %</span>
             </span>
           )}
         </span>
