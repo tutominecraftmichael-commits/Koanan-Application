@@ -2023,6 +2023,13 @@ select,
 @keyframes konan-node-arrive { from { transform: scale(0.8); } to { transform: scale(1); } }
 .konan-late-in { animation: konan-late-in 0.35s ease-out 1.8s both; }
 @keyframes konan-late-in { from { opacity: 0; } to { opacity: 1; } }
+/* En attente tant que le rond n'est pas visible (écran de séance par-dessus, page qui se charge) :
+   tout reste figé sur l'état de départ, puis l'animation part quand l'élève peut la voir. */
+.konan-celebration-wait .konan-node-flip,
+.konan-celebration-wait .konan-node-back::after,
+.konan-celebration-wait .konan-line-grow,
+.konan-celebration-wait .konan-node-arrive,
+.konan-celebration-wait .konan-late-in { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
   .konan-node-flip { animation: none; transform: rotateY(180deg); }
   .konan-node-back::after, .konan-line-grow, .konan-node-arrive, .konan-late-in { animation: none; }

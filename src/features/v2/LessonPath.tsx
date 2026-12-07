@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Check, Lock, Play } from 'lucide-react';
 import type { PointNode } from '../../lib/curriculum/mastery';
 import { MathRenderer } from '../../components/common/MathRenderer';
@@ -33,17 +33,38 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
   const justIds = justCompletedIds();
   const justDone = justIds.size ? points.find((p) => p.status === 'done' && justIds.has(p.id))?.id ?? null : null;
   const [celebrating, setCelebrating] = useState<string | null>(justDone);
-  // Chemin déjà affiché quand la séance se termine : l'animation part dès que la mini-leçon passe « faite »
+  // L'animation attend que l'élève VOIE le rond : la séance s'affiche par-dessus le chemin et la page se
+  // recharge à la fin ; sans cette attente, elle se jouait cachée derrière et l'élève ne voyait rien.
+  const [playing, setPlaying] = useState(false);
+  const nodeRef = useRef<HTMLLIElement | null>(null);
+  // Chemin déjà affiché quand la séance se termine : l'animation est prête dès que la mini-leçon passe « faite »
   useEffect(() => { if (!celebrating && justDone) setCelebrating(justDone); }, [celebrating, justDone]);
   useEffect(() => {
-    if (!celebrating) return;
+    if (!celebrating || playing) return;
+    let seen = 0;
+    const timer = window.setInterval(() => {
+      const el = nodeRef.current;
+      if (!el || document.visibilityState !== 'visible') { seen = 0; return; }
+      // Centre du rond : à l'écran, et rien par-dessus (écran de séance, chargement, fenêtre…)
+      const r = el.getBoundingClientRect();
+      const x = r.left + 24;
+      const y = r.top + 24;
+      const onScreen = x > 0 && y > 0 && x < window.innerWidth && y < window.innerHeight;
+      const top = onScreen ? document.elementFromPoint(x, y) : null;
+      seen = top && el.contains(top) ? seen + 1 : 0;
+      if (seen >= 3) setPlaying(true); // visible depuis ~3/4 de seconde : la page a fini de se charger
+    }, 250);
+    return () => window.clearInterval(timer);
+  }, [celebrating, playing]);
+  useEffect(() => {
+    if (!celebrating || !playing) return;
     const t = window.setTimeout(() => consumeLessonJustCompleted(celebrating), CELEBRATION_MS);
     return () => window.clearTimeout(t);
-  }, [celebrating]);
+  }, [celebrating, playing]);
   const celebratedIdx = celebrating ? points.findIndex((p) => p.id === celebrating) : -1;
 
   return (
-    <ol className="relative">
+    <ol className={`relative ${celebrating && !playing ? 'konan-celebration-wait' : ''}`}>
       {points.map((p, i) => {
         const isLast = i === points.length - 1;
         const reachable = p.status !== 'locked';
@@ -52,7 +73,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
         // La mini-leçon suivante n'apparaît qu'une fois le trait descendu
         const arrives = celebratedIdx >= 0 && i === celebratedIdx + 1;
         return (
-          <li key={p.id} className="relative flex gap-3.5">
+          <li key={p.id} ref={flips ? nodeRef : undefined} className="relative flex gap-3.5">
             {/* Trait vertical vers la mini-leçon suivante (il descend après l'animation) */}
             {!isLast && (
               <span aria-hidden="true" className="absolute left-[23px] top-[50px] bottom-0 w-[2px] overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
