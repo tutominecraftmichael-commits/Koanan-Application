@@ -97,8 +97,6 @@ function rememberBar(key: string, value: number): void {
   }, 500);
 }
 
-const reducedMotion = () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-
 /**
  * Pourcentage affiché d'une barre : part de la dernière valeur vue pour `key` et file jusqu'à `target`
  * (vite au début, ralentit à la fin). Sans `key` : valeur directe.
@@ -117,7 +115,8 @@ export function useAnimatedPercent(key: string | undefined, target: number): num
     if (!key) { setShown(clamped); return; }
     rememberBar(key, clamped);
     const from = shownRef.current;
-    if (from >= clamped || reducedMotion()) { setShown(clamped); return; }
+    // Jouée même avec « réduire les animations » (souvent coché sans le savoir) : un seul passage court
+    if (from >= clamped) { setShown(clamped); return; }
     let raf = 0;
     const startAt = performance.now() + 250; // petite pause : l'écran est d'abord affiché
     const duration = 900;

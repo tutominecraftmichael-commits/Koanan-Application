@@ -11,8 +11,32 @@ interface Props {
   onLocked?: (point: PointNode) => void;
 }
 
-/** Durée totale de l'animation de fin de mini-leçon (saut + retournement + trait + battement). */
-const CELEBRATION_MS = 2400;
+/** Durée totale de l'animation de fin de mini-leçon (saut + retournement + reflet + trait + battement). */
+const CELEBRATION_MS = 4200;
+
+/**
+ * Le rond est-il vraiment sous les yeux de l'élève ? À l'écran, et pas caché par une page posée
+ * par-dessus (écran de séance, chargement). Une petite bulle ou un bandeau ne compte pas.
+ */
+function nodeIsVisible(el: HTMLElement): boolean {
+  if (document.visibilityState !== 'visible') return false;
+  const r = el.getBoundingClientRect();
+  const x = r.left + 24;
+  const y = r.top + 24;
+  if (x <= 0 || y <= 0 || x >= window.innerWidth || y >= window.innerHeight) return false;
+  const top = document.elementFromPoint(x, y);
+  if (!top) return false;
+  if (el.contains(top)) return true;
+  // Quelque chose est par-dessus : on ne bloque que si c'est une grande couche fixe (≥ 60 % de l'écran)
+  for (let n: HTMLElement | null = top as HTMLElement; n && n !== document.body; n = n.parentElement) {
+    const pos = getComputedStyle(n).position;
+    if (pos === 'fixed' || pos === 'sticky') {
+      const b = n.getBoundingClientRect();
+      return b.width * b.height < 0.6 * window.innerWidth * window.innerHeight;
+    }
+  }
+  return false;
+}
 
 /** Petit reflet en haut à gauche : la pastille faite a l'air propre, sans briller. */
 const Gloss: React.FC = () => (
@@ -44,14 +68,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
     let seen = 0;
     const timer = window.setInterval(() => {
       const el = nodeRef.current;
-      if (!el || document.visibilityState !== 'visible') { seen = 0; return; }
-      // Centre du rond : à l'écran, et rien par-dessus (écran de séance, chargement, fenêtre…)
-      const r = el.getBoundingClientRect();
-      const x = r.left + 24;
-      const y = r.top + 24;
-      const onScreen = x > 0 && y > 0 && x < window.innerWidth && y < window.innerHeight;
-      const top = onScreen ? document.elementFromPoint(x, y) : null;
-      seen = top && el.contains(top) ? seen + 1 : 0;
+      seen = el && nodeIsVisible(el) ? seen + 1 : 0;
       if (seen >= 3) setPlaying(true); // visible depuis ~3/4 de seconde : la page a fini de se charger
     }, 250);
     return () => window.clearInterval(timer);
@@ -86,7 +103,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
               aria-label={`Mini-leçon ${i + 1} : ${p.title}${p.status === 'locked' ? ' (verrouillée)' : ''}`}
               className="group relative z-[1] flex w-full items-center gap-3.5 pb-4 text-left cursor-pointer"
             >
-              <span className={`relative shrink-0 ${arrives ? 'konan-node-arrive' : ''}`} style={flips ? { perspective: 400 } : undefined}>
+              <span className={`relative shrink-0 ${arrives ? 'konan-node-arrive' : ''}`}>
                 {p.status === 'next' && (
                   <span aria-hidden="true" className={`absolute -inset-1.5 ${arrives ? 'konan-late-in' : ''}`}>
                     <span className="absolute inset-0 rounded-full animate-ping opacity-20" style={{ backgroundColor: color }} />
@@ -95,7 +112,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
                 {flips ? (
                   // Recto : le rond vide d'avant ; verso : la pastille faite. Le saut le retourne.
                   <span className="konan-node-flip relative block h-12 w-12">
-                    <span className="konan-node-face border-[3px] bg-white text-sm font-extrabold tabular-nums dark:bg-slate-900" style={{ borderColor: color, color }}>
+                    <span className="konan-node-face konan-node-front border-[3px] bg-white text-sm font-extrabold tabular-nums dark:bg-slate-900" style={{ borderColor: color, color }}>
                       {i + 1}
                     </span>
                     <span className="konan-node-face konan-node-back text-white" style={{ backgroundColor: color }}>
