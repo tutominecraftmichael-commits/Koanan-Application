@@ -2062,6 +2062,21 @@ select,
   45% { transform: scale(1.22) translateY(-8px); }
   100% { transform: scale(1); }
 }
+/* Chaque touche sur le coffre : il saute et tourne sur lui-même (comme Brawl Stars) */
+.konan-chest-tap { display: inline-block; animation: konan-chest-tap 0.55s cubic-bezier(0.3, 1.4, 0.5, 1) both; transform-origin: 50% 70%; }
+@keyframes konan-chest-tap {
+  0% { transform: translateY(0) scale(1, 1); }
+  20% { transform: translateY(6px) scale(1.12, 0.86); }
+  45% { transform: translateY(-34px) scale(-0.15, 1.08); }
+  65% { transform: translateY(-26px) scale(-1, 1); }
+  85% { transform: translateY(-6px) scale(0.2, 1); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+/* Le coffre monte de rareté : un anneau de sa nouvelle couleur s'élargit, le nom de la rareté rebondit */
+.konan-chest-ring { animation: konan-chest-ring 0.7s ease-out both; }
+@keyframes konan-chest-ring { from { transform: scale(0.3); opacity: 0.95; } to { transform: scale(1.6); opacity: 0; } }
+.konan-rarity-pop { display: inline-block; animation: konan-rarity-pop 0.5s cubic-bezier(0.3, 1.8, 0.5, 1) both; }
+@keyframes konan-rarity-pop { from { transform: scale(0.4); } to { transform: scale(1); } }
 .konan-chest-rays { animation: konan-chest-rays 0.9s ease-out both, konan-chest-glow 2.4s ease-in-out 0.9s infinite; }
 @keyframes konan-chest-rays { from { transform: scale(0.2); opacity: 0; } to { transform: scale(1.35); opacity: 1; } }
 @keyframes konan-chest-glow { 0%, 100% { transform: scale(1.35); opacity: 1; } 50% { transform: scale(1.5); opacity: 0.7; } }

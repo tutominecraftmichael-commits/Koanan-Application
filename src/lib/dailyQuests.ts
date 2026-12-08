@@ -21,7 +21,7 @@ import { GOLD_EVENT, QUEST_EVENT, questSeconds } from './questTime';
 export { addQuestTime, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
 export const QUEST_COUNT = 3;
-export const QUEST_REWARD_GOLD = 20;
+export const IMPORT_QUEST_GOLD = 20;
 /** Minutes par quête selon le total du jour (30 à 45 min). */
 const SPLITS: number[][] = [[10, 10, 10], [15, 10, 10], [15, 15, 10], [15, 15, 15]];
 
@@ -202,80 +202,71 @@ export function markQuestsSeen(uid: string, progress: QuestProgress[], today: st
 }
 
 // ---------------------------------------------------------------------------
-// Pièces : réclamées automatiquement au serveur dès qu'une quête est finie
+// Quête « Importe ton emploi du temps » : 20 pièces réclamées automatiquement, une seule fois
 // ---------------------------------------------------------------------------
-const CLAIMED_KEY = (uid: string) => `konan_quests_claimed_v1_${uid}`;
 const IMPORT_KEY = (uid: string) => `konan_quest_import_paid_v1_${uid}`;
 
-export function claimedQuestKeys(uid: string, today: string = localYmd()): string[] {
-  const saved = readJson<{ ymd: string; keys: string[] }>(CLAIMED_KEY(uid));
-  return saved && saved.ymd === today && Array.isArray(saved.keys) ? saved.keys : [];
-}
-function rememberClaimed(uid: string, keys: string[], today: string): void {
-  writeJson(CLAIMED_KEY(uid), { ymd: today, keys: [...new Set(keys)] });
-}
 export function importQuestPaid(uid: string): boolean {
   return readJson<boolean>(IMPORT_KEY(uid)) === true;
 }
 
-let claiming = false;
-let lastNotEnoughAt = 0;
-
-/**
- * Demande au serveur les pièces des quêtes finies (et de l'import de l'emploi du temps), une fois chacune.
- * Si le serveur n'a pas encore reçu les minutes (ligue synchronisée ~2 s après chaque mini-leçon),
- * on réessaie au prochain passage, au plus toutes les 20 secondes.
- */
-export async function claimQuestRewards(uid: string, progress: QuestProgress[], opts: { hasTimetable: boolean }): Promise<number> {
-  if (claiming || typeof window === 'undefined') return 0;
-  const today = localYmd();
-  const claimed = claimedQuestKeys(uid, today);
-  const due = progress.filter((p) => p.completed && !claimed.includes(p.subjectKey));
-  const importDue = opts.hasTimetable && !importQuestPaid(uid);
-  if (!due.length && !importDue) return 0;
-  if (due.length && !importDue && Date.now() - lastNotEnoughAt < 20_000) return 0;
-  claiming = true;
-  let paid = 0;
+let claimingImport = false;
+/** Demande au serveur les 20 pièces de l'import de l'emploi du temps (une seule fois dans la vie du compte). */
+export async function claimImportReward(uid: string): Promise<void> {
+  if (claimingImport || typeof window === 'undefined' || importQuestPaid(uid)) return;
+  claimingImport = true;
   try {
     const api = await import('../services/friendsApi');
-    const keys = [...claimed];
-    let gold: number | undefined;
-    for (const q of due) {
-      const r = await api.claimDailyQuest(q.subjectKey, q.targetMin);
-      if (typeof r.gold === 'number') gold = r.gold;
-      if (!r.error) { paid += r.rewardGold || 0; keys.push(q.subjectKey); }
-      else if (r.error === 'ALREADY_CLAIMED' || r.error === 'DAILY_LIMIT') keys.push(q.subjectKey);
-      else if (r.error === 'NOT_ENOUGH') lastNotEnoughAt = Date.now();
-    }
-    rememberClaimed(uid, keys, today);
-    if (importDue) {
-      const r = await api.claimImportQuest();
-      if (typeof r.gold === 'number') gold = r.gold;
-      if (!r.error) paid += r.rewardGold || 0;
-      if (!r.error || r.error === 'ALREADY_CLAIMED') writeJson(IMPORT_KEY(uid), true);
-    }
-    if (typeof gold === 'number') window.dispatchEvent(new CustomEvent(GOLD_EVENT, { detail: { gold } }));
-    if (paid) window.dispatchEvent(new Event(QUEST_EVENT));
+    const r = await api.claimImportQuest();
+    if (typeof r.gold === 'number') window.dispatchEvent(new CustomEvent(GOLD_EVENT, { detail: { gold: r.gold } }));
+    if (!r.error || r.error === 'ALREADY_CLAIMED') writeJson(IMPORT_KEY(uid), true);
+    if (!r.error) window.dispatchEvent(new Event(QUEST_EVENT));
   } catch {
     // hors ligne : on réessaiera
   } finally {
-    claiming = false;
+    claimingImport = false;
   }
-  return paid;
 }
 
 // ---------------------------------------------------------------------------
-// Coffre du jour (contenu tiré par le serveur), mémorisé pour l'afficher une fois ouvert
+// Coffres de quêtes (un par quête finie, contenu tiré par le serveur), mémorisés pour les afficher ouverts
 // ---------------------------------------------------------------------------
-export interface ChestResult { rarity: 'rare' | 'super_rare' | 'epique' | 'legendaire'; kind: 'gold' | 'energy' | 'skin'; gold?: number; energy?: number | 'full'; itemId?: string }
-const CHEST_KEY = (uid: string) => `konan_chest_v1_${uid}`;
+export type ChestRarity = 'rare' | 'super_rare' | 'epique' | 'legendaire';
+export const CHEST_RARITIES: ChestRarity[] = ['rare', 'super_rare', 'epique', 'legendaire'];
+export interface ChestResult { rarity: ChestRarity; kind: 'gold' | 'energy' | 'skin'; gold?: number; energy?: number | 'full'; itemId?: string }
+const CHESTS_KEY = (uid: string) => `konan_quest_chests_v1_${uid}`;
 
-export function openedChest(uid: string, today: string = localYmd()): ChestResult | null {
-  const saved = readJson<{ ymd: string; chest: ChestResult }>(CHEST_KEY(uid));
-  return saved && saved.ymd === today && saved.chest ? saved.chest : null;
+/** Coffres déjà ouverts aujourd'hui, par matière de quête. */
+export function openedQuestChests(uid: string, today: string = localYmd()): Record<string, ChestResult> {
+  const saved = readJson<{ ymd: string; chests: Record<string, ChestResult> }>(CHESTS_KEY(uid));
+  return saved && saved.ymd === today && saved.chests ? saved.chests : {};
 }
-export function rememberChest(uid: string, chest: ChestResult, today: string = localYmd()): void {
-  writeJson(CHEST_KEY(uid), { ymd: today, chest });
+export function rememberQuestChest(uid: string, subjectKey: string, chest: ChestResult, today: string = localYmd()): void {
+  writeJson(CHESTS_KEY(uid), { ymd: today, chests: { ...openedQuestChests(uid, today), [subjectKey]: chest } });
+}
+
+/**
+ * Les 3 touches du coffre (comme Brawl Stars) : il part toujours Rare et peut monter d'un ou plusieurs
+ * crans à chaque touche, jusqu'à la rareté tirée par le serveur. Renvoie la rareté après chaque touche
+ * (index 0 = avant la 1re touche). Aléatoire, seulement pour le spectacle : le résultat est déjà fixé.
+ */
+export function chestTapPath(final: ChestRarity, rand: () => number = Math.random): ChestRarity[] {
+  const goal = Math.max(0, CHEST_RARITIES.indexOf(final));
+  const taps = 3;
+  // Nombre de touches qui font monter le coffre (au moins 1 si la rareté monte), placées au hasard
+  const ups = goal === 0 ? 0 : 1 + Math.floor(rand() * Math.min(taps, goal));
+  const slots = [0, 1, 2].sort(() => rand() - 0.5).slice(0, ups).sort();
+  // Répartit les crans entre ces touches (chacune au moins 1)
+  const steps = slots.map(() => 1);
+  for (let left = goal - ups; left > 0; left--) steps[Math.floor(rand() * steps.length)]++;
+  const path: ChestRarity[] = [CHEST_RARITIES[0]];
+  let level = 0;
+  for (let t = 0; t < taps; t++) {
+    const i = slots.indexOf(t);
+    if (i >= 0) level += steps[i];
+    path.push(CHEST_RARITIES[level]);
+  }
+  return path;
 }
 
 /** Une quête a-t-elle avancé depuis le dernier écran « Quêtes du jour » ? */

@@ -252,15 +252,10 @@ export const questErrorMessage = (code?: string) =>
   QUEST_ERRORS[code || ''] || 'Impossible de joindre le serveur des quêtes pour le moment. Réessaie dans un instant.';
 
 // ---------------------------------------------------------------------------
-// Quêtes du jour (2026-12-08) : pièces versées par le serveur après vérification des minutes
+// Quêtes du jour (2026-12-08) : un coffre par quête finie, tiré par le serveur après vérification des minutes
 // ---------------------------------------------------------------------------
-export interface DailyClaimResult { gold?: number; rewardGold?: number; claimed?: string[]; error?: string; minutes?: number }
+export interface DailyClaimResult { gold?: number; rewardGold?: number; error?: string }
 
-/** Paie une quête « X min de <matière> ». Erreurs : NOT_ENOUGH (minutes pas encore reçues), ALREADY_CLAIMED, DAILY_LIMIT. */
-export async function claimDailyQuest(subjectKey: string, targetMin: number): Promise<DailyClaimResult> {
-  const r = await call<DailyClaimResult>({ action: 'daily_claim', subjectKey, targetMin });
-  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
-}
 /** Paie la quête « Importe ton emploi du temps » (une seule fois). */
 export async function claimImportQuest(): Promise<DailyClaimResult> {
   const r = await call<DailyClaimResult>({ action: 'daily_import_claim' });
@@ -273,17 +268,20 @@ export interface DailyChest {
   energy?: number | 'full';
   itemId?: string;
 }
-/** Ouvre le coffre du jour (tirage fait par le serveur). Erreur NOT_READY si les quêtes ne sont pas toutes payées. */
-export async function openDailyChest(questCount: number): Promise<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean; error?: string }> {
-  const r = await call<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean }>({ action: 'daily_chest', questCount });
+/**
+ * Ouvre le coffre d'une quête finie (minutes vérifiées et tirage faits par le serveur).
+ * Erreurs : NOT_ENOUGH (minutes pas encore reçues), DAILY_LIMIT, BAD_QUEST.
+ */
+export async function openQuestChest(subjectKey: string, targetMin: number): Promise<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean; error?: string }> {
+  const r = await call<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean }>({ action: 'daily_chest', subjectKey, targetMin });
   return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
 }
 
-/** Quêtes déjà payées aujourd'hui (par le serveur) et quête d'import. */
-export async function fetchDailyQuestState(): Promise<{ claimed: string[]; importClaimed: boolean; gold?: number } | null> {
-  const r = await call<{ claimed?: string[]; importClaimed?: boolean; gold?: number }>({ action: 'daily_state' });
+/** Coffres déjà ouverts aujourd'hui (par le serveur) et quête d'import. */
+export async function fetchDailyQuestState(): Promise<{ chests: Record<string, DailyChest>; importClaimed: boolean; gold?: number } | null> {
+  const r = await call<{ chests?: Record<string, DailyChest>; importClaimed?: boolean; gold?: number }>({ action: 'daily_state' });
   if (!r.ok || !r.data) return null;
-  return { claimed: Array.isArray(r.data.claimed) ? r.data.claimed : [], importClaimed: Boolean(r.data.importClaimed), gold: r.data.gold };
+  return { chests: r.data.chests && typeof r.data.chests === 'object' ? r.data.chests : {}, importClaimed: Boolean(r.data.importClaimed), gold: r.data.gold };
 }
 
 export async function fetchQuestState(): Promise<FriendApiResult<QuestState>> {
