@@ -251,6 +251,28 @@ export const QUEST_ERRORS: Record<string, string> = {
 export const questErrorMessage = (code?: string) =>
   QUEST_ERRORS[code || ''] || 'Impossible de joindre le serveur des quêtes pour le moment. Réessaie dans un instant.';
 
+// ---------------------------------------------------------------------------
+// Quêtes du jour (2026-12-08) : pièces versées par le serveur après vérification des minutes
+// ---------------------------------------------------------------------------
+export interface DailyClaimResult { gold?: number; rewardGold?: number; claimed?: string[]; error?: string; minutes?: number }
+
+/** Paie une quête « X min de <matière> ». Erreurs : NOT_ENOUGH (minutes pas encore reçues), ALREADY_CLAIMED, DAILY_LIMIT. */
+export async function claimDailyQuest(subjectKey: string, targetMin: number): Promise<DailyClaimResult> {
+  const r = await call<DailyClaimResult>({ action: 'daily_claim', subjectKey, targetMin });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+/** Paie la quête « Importe ton emploi du temps » (une seule fois). */
+export async function claimImportQuest(): Promise<DailyClaimResult> {
+  const r = await call<DailyClaimResult>({ action: 'daily_import_claim' });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+/** Quêtes déjà payées aujourd'hui (par le serveur) et quête d'import. */
+export async function fetchDailyQuestState(): Promise<{ claimed: string[]; importClaimed: boolean; gold?: number } | null> {
+  const r = await call<{ claimed?: string[]; importClaimed?: boolean; gold?: number }>({ action: 'daily_state' });
+  if (!r.ok || !r.data) return null;
+  return { claimed: Array.isArray(r.data.claimed) ? r.data.claimed : [], importClaimed: Boolean(r.data.importClaimed), gold: r.data.gold };
+}
+
 export async function fetchQuestState(): Promise<FriendApiResult<QuestState>> {
   const r = await call<Partial<QuestState>>({ action: 'quest_state' });
   if (!r.ok) return { ok: false, error: r.error || 'UNKNOWN' };

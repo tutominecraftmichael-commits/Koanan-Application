@@ -4,8 +4,11 @@ import type { ClassSlot, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
 import {
+  claimQuestRewards,
   getDailyQuests,
+  importQuestPaid,
   markQuestsSeen,
+  QUEST_EVENT,
   questProgress,
   readQuestsSeen,
   QUEST_REWARD_GOLD,
@@ -39,27 +42,43 @@ function useQuestProgress({ userId, grade, subjects, classSlots }: TimetableProp
   useEffect(() => {
     const refresh = () => setTick((n) => n + 1);
     window.addEventListener(CANDLE_EVENT, refresh);
+    window.addEventListener(QUEST_EVENT, refresh);
     document.addEventListener('visibilitychange', refresh);
-    const every = window.setInterval(refresh, 60_000); // passage à minuit, minutes comptées en fond
+    const every = window.setInterval(refresh, 30_000); // passage à minuit, pièces à réclamer de nouveau
     return () => {
       window.removeEventListener(CANDLE_EVENT, refresh);
+      window.removeEventListener(QUEST_EVENT, refresh);
       document.removeEventListener('visibilitychange', refresh);
       window.clearInterval(every);
     };
   }, []);
-  return useMemo(() => {
+  const progress = useMemo(() => {
     if (!cards) return null;
     const day = getDailyQuests(userId, cards, { subjects, classSlots, grade });
     return day ? questProgress(userId, day) : [];
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cards, userId, subjects, classSlots, grade, tick]);
+  // Quête finie : le serveur vérifie les minutes et verse les 20 pièces (une seule fois)
+  const hasTimetable = classSlots.length >= 3;
+  useEffect(() => {
+    if (progress && (progress.some((p) => p.completed) || hasTimetable)) void claimQuestRewards(userId, progress, { hasTimetable });
+  }, [progress, userId, hasTimetable]);
+  return progress;
 }
 
 /** Pièce + montant de la récompense d'une quête. */
 const Reward: React.FC<{ done: boolean; pop?: boolean }> = ({ done, pop }) => (
   done ? (
-    <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white ${pop ? 'konan-quest-pop' : ''}`} aria-label="Quête terminée">
-      <Check className="h-4 w-4" strokeWidth={3.5} />
+    <span className="relative shrink-0">
+      <span className={`flex h-8 w-8 items-center justify-center rounded-full bg-emerald-500 text-white ${pop ? 'konan-quest-pop' : ''}`} aria-label="Quête terminée">
+        <Check className="h-4 w-4" strokeWidth={3.5} />
+      </span>
+      {/* Quête finie sous les yeux de l'élève : « +20 » s'envole au-dessus de la coche */}
+      {pop && (
+        <span className="konan-quest-gain pointer-events-none absolute -top-5 right-0 flex items-center gap-0.5 whitespace-nowrap text-[13px] font-black text-amber-600 dark:text-amber-300" aria-hidden="true">
+          <GoldCoinIcon size={15} />+{QUEST_REWARD_GOLD}
+        </span>
+      )}
     </span>
   ) : (
     <span className="flex shrink-0 items-center gap-1 text-[12px] font-extrabold tabular-nums text-amber-700 dark:text-amber-300">
@@ -143,7 +162,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
   const quests = useQuestProgress(props);
   if (!quests || !quests.length) return null;
   const done = quests.filter((q) => q.completed).length;
-  const noTimetable = props.classSlots.length === 0;
+  const noTimetable = props.classSlots.length < 3 && !importQuestPaid(props.userId);
   return (
     <section className="mt-4 rounded-2xl border border-slate-200 bg-white px-4 pt-3.5 pb-3 dark:border-slate-800 dark:bg-slate-900" aria-label="Quêtes du jour">
       <div className="flex items-baseline justify-between">

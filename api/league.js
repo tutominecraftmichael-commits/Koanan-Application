@@ -284,6 +284,24 @@ export default async function handler(req, res) {
     }
   }
 
+  // Quêtes du jour (2026-12-08) : 20 pièces par quête, après vérification des minutes par le serveur
+  const DAILY_ACTIONS = ['daily_state', 'daily_claim', 'daily_import_claim'];
+  if (DAILY_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const { claimDailyQuest, claimImportQuest, dailyQuestState } = await import('./_dailyQuests.js');
+      let out;
+      if (body.action === 'daily_state') out = await dailyQuestState(db, uid);
+      else if (body.action === 'daily_import_claim') out = await claimImportQuest(db, uid);
+      else out = await claimDailyQuest(db, uid, { subjectKey: str(String(body.subjectKey || ''), 60), targetMin: body.targetMin });
+      if (out?.error) return send(res, out.error === 'BAD_QUEST' ? 400 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/daily]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
   // Course aux Questions (mini-jeu, 2026-12-03) : le serveur arbitre la course et verse les récompenses
   const DUEL_ACTIONS = ['duel_stats', 'duel_start', 'duel_finish', 'duel_search', 'duel_search_cancel', 'duel_live_state', 'duel_play', 'duel_react',
     'duel_invite', 'duel_invite_status', 'duel_invite_cancel', 'duel_invite_respond'];

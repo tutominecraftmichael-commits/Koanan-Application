@@ -216,7 +216,15 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       // Un événement d'un jour passé (hors ligne) ne remet pas à zéro les compteurs du jour en cours
       if (player.dayKey && day < player.dayKey) { seen.add(id); accepted.push(id); continue; }
       player.dayKey = day; player.dayLessons = 0; player.daySeries = 0; player.dayXp = 0; player.dayPoints = [];
+      player.daySubjSec = {};
     }
+    // Quêtes du jour : secondes de travail vérifiées par matière (une mini-leçon compte au plus 30 min)
+    const addSubjectTime = (key, sec, cap) => {
+      const map = player.daySubjSec && typeof player.daySubjSec === 'object' ? { ...player.daySubjSec } : {};
+      if (!(key in map) && Object.keys(map).length >= 30) return;
+      map[key] = Math.min(24 * 3600, (Number(map[key]) || 0) + Math.max(0, Math.min(cap, Math.round(sec))));
+      player.daySubjSec = map;
+    };
     const dayRoom = () => Math.max(0, MAX_DAY_LESSON_XP - (Number(player.dayXp) || 0));
 
     let xp = 0;
@@ -243,6 +251,7 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       if (!Number.isFinite(seconds) || seconds < total * MIN_SECONDS_PER_STEP || seconds > 6 * 60 * 60) { reject('durée impossible'); continue; }
       // La bougie s'allume d'abord : le multiplicateur compte la matière de cette mini-leçon
       lightCandle(player, subjectKey, at);
+      addSubjectTime(subjectKey, seconds, 30 * 60);
       const multiplier = Math.max(1, Math.min(3, (player.candleSubjects || []).length));
       const dayPoints = Array.isArray(player.dayPoints) ? player.dayPoints : [];
       const firstTimeToday = !dayPoints.includes(pointId);
@@ -271,6 +280,7 @@ export function applyXpEvents(player0, events, { nowMs, planTier, enforceEnergy 
       if (dayUnlocks >= MAX_UNLOCKS_PER_DAY) { reject('trop de tests dans la journée'); continue; }
       player.unlockDay = day;
       player.dayUnlocks = dayUnlocks + 1;
+      addSubjectTime(subjectKey, seconds, 20 * 60);
       const tag = `${subjectKey}|${chapterId}`;
       const unlocks = Array.isArray(player.unlocks) ? player.unlocks.filter((u) => u !== tag) : [];
       player.unlocks = [...unlocks, tag].slice(-300);

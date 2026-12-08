@@ -1,0 +1,88 @@
+/**
+ * Quêtes du jour (2026-12-08) : le serveur verse les pièces (20 par quête), après vérification.
+ *
+ * Le travail est vérifié avec les minutes que le serveur de la ligue a lui-même comptées : chaque
+ * mini-leçon validée ajoute sa durée à sa matière pour la journée (`daySubjSec`, api/_leagueRules.js).
+ * Une quête « X min de <matière> » n'est payée que si ces minutes y sont (avec 20 % de marge),
+ * au plus 3 quêtes par jour, une seule fois chacune. Quête « Importe ton emploi du temps » : une seule
+ * fois dans la vie du compte, si l'emploi du temps est bien enregistré sur la fiche de l'élève.
+ * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league).
+ */
+import { FieldValue } from 'firebase-admin/firestore';
+import { leagueCol } from './_leagueRules.js';
+import { INITIAL_GOLD } from './_quests.js';
+
+export const DAILY_QUEST_GOLD = 20;
+export const IMPORT_QUEST_GOLD = 20;
+export const MAX_DAILY_QUESTS = 3;
+/** Le serveur accepte la quête dès 80 % des minutes demandées (petits écarts de chrono entre appli et serveur). */
+const TOLERANCE = 0.8;
+
+const dayKeyOf = (ms) => new Date(ms).toISOString().slice(0, 10);
+
+function goldOf(snap) {
+  const g = snap.exists ? snap.data()?.gold : undefined;
+  return typeof g === 'number' && Number.isFinite(g) ? { gold: Math.max(0, Math.floor(g)), numeric: true } : { gold: INITIAL_GOLD, numeric: false };
+}
+
+/** Quêtes déjà payées aujourd'hui, et quête d'import déjà payée. */
+export async function dailyQuestState(db, uid, nowMs = Date.now()) {
+  const [pSnap, uSnap] = await Promise.all([leagueCol(db, 'league_players').doc(uid).get(), db.collection('users').doc(uid).get()]);
+  const p = pSnap.exists ? pSnap.data() : {};
+  const today = dayKeyOf(nowMs);
+  return {
+    day: today,
+    claimed: p.questDay === today && Array.isArray(p.questClaimed) ? p.questClaimed : [],
+    importClaimed: Boolean(uSnap.exists && uSnap.data()?.questImportClaimed),
+    gold: goldOf(uSnap).gold,
+  };
+}
+
+/**
+ * Paie une quête du jour.
+ * @returns {{ gold, rewardGold, claimed } | { error, ... }}
+ */
+export async function claimDailyQuest(db, uid, { subjectKey, targetMin }, nowMs = Date.now()) {
+  const key = String(subjectKey || '');
+  const target = Math.round(Number(targetMin));
+  if (!/^[a-z0-9_:\-]{2,60}$/i.test(key)) return { error: 'BAD_QUEST' };
+  if (!Number.isFinite(target) || target < 5 || target > 30) return { error: 'BAD_QUEST' };
+  const today = dayKeyOf(nowMs);
+  const playerRef = leagueCol(db, 'league_players').doc(uid);
+  const userRef = db.collection('users').doc(uid);
+
+  return db.runTransaction(async (tx) => {
+    const [pSnap, uSnap] = await Promise.all([tx.get(playerRef), tx.get(userRef)]);
+    const p = pSnap.exists ? pSnap.data() : {};
+    const { gold, numeric } = goldOf(uSnap);
+    const claimed = p.questDay === today && Array.isArray(p.questClaimed) ? p.questClaimed : [];
+    if (claimed.includes(key)) return { error: 'ALREADY_CLAIMED', gold, claimed };
+    if (claimed.length >= MAX_DAILY_QUESTS) return { error: 'DAILY_LIMIT', gold, claimed };
+    const seconds = p.dayKey === today && p.daySubjSec && typeof p.daySubjSec === 'object' ? Number(p.daySubjSec[key]) || 0 : 0;
+    if (seconds < target * 60 * TOLERANCE) return { error: 'NOT_ENOUGH', gold, claimed, minutes: Math.floor(seconds / 60) };
+    if (!pSnap.exists) return { error: 'NOT_ENOUGH', gold, claimed, minutes: 0 };
+
+    const nextClaimed = [...claimed, key];
+    tx.update(playerRef, { questDay: today, questClaimed: nextClaimed });
+    tx.set(userRef, numeric ? { gold: FieldValue.increment(DAILY_QUEST_GOLD) } : { gold: gold + DAILY_QUEST_GOLD }, { merge: true });
+    return { gold: gold + DAILY_QUEST_GOLD, rewardGold: DAILY_QUEST_GOLD, claimed: nextClaimed };
+  });
+}
+
+/** Paie la quête « Importe ton emploi du temps » (une seule fois). */
+export async function claimImportQuest(db, uid) {
+  const userRef = db.collection('users').doc(uid);
+  return db.runTransaction(async (tx) => {
+    const uSnap = await tx.get(userRef);
+    const { gold, numeric } = goldOf(uSnap);
+    const data = uSnap.exists ? uSnap.data() : {};
+    if (data.questImportClaimed) return { error: 'ALREADY_CLAIMED', gold };
+    const slots = Array.isArray(data.classSlots) ? data.classSlots : [];
+    if (slots.length < 3) return { error: 'NO_TIMETABLE', gold };
+    tx.set(userRef, {
+      questImportClaimed: true,
+      ...(numeric ? { gold: FieldValue.increment(IMPORT_QUEST_GOLD) } : { gold: gold + IMPORT_QUEST_GOLD }),
+    }, { merge: true });
+    return { gold: gold + IMPORT_QUEST_GOLD, rewardGold: IMPORT_QUEST_GOLD };
+  });
+}

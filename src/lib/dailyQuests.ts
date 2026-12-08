@@ -15,7 +15,10 @@ import type { CurriculumGradeLevel } from './curriculum/types';
 import type { SubjectCardModel } from './curriculum/mastery';
 import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
 import { localYmd } from './curriculum/reviewMemory';
-import { getMinutesBySubject, getSubjectMinutes } from './studyChrono';
+import { getMinutesBySubject } from './studyChrono';
+import { GOLD_EVENT, QUEST_EVENT, questSeconds } from './questTime';
+
+export { addQuestTime, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
 export const QUEST_COUNT = 3;
 export const QUEST_REWARD_GOLD = 20;
@@ -184,7 +187,7 @@ export function savedDailyQuests(uid: string, today: string = localYmd()): Quest
 /** Minutes faites aujourd'hui dans la matière de chaque quête. */
 export function questProgress(uid: string, day: QuestDay, today: string = localYmd()): QuestProgress[] {
   return day.quests.map((q) => {
-    const doneMin = Math.min(q.targetMin, getSubjectMinutes(uid, q.subjectKey, 1, today)[0]?.min || 0);
+    const doneMin = Math.min(q.targetMin, Math.floor(questSeconds(uid, q.subjectKey, today) / 60));
     return { ...q, doneMin, percent: Math.round((100 * doneMin) / q.targetMin), completed: doneMin >= q.targetMin };
   });
 }
@@ -196,6 +199,69 @@ export function readQuestsSeen(uid: string, today: string = localYmd()): Record<
 }
 export function markQuestsSeen(uid: string, progress: QuestProgress[], today: string = localYmd()): void {
   writeJson(SEEN_KEY(uid), { ymd: today, seen: Object.fromEntries(progress.map((p) => [p.id, p.doneMin])) });
+}
+
+// ---------------------------------------------------------------------------
+// Pièces : réclamées automatiquement au serveur dès qu'une quête est finie
+// ---------------------------------------------------------------------------
+const CLAIMED_KEY = (uid: string) => `konan_quests_claimed_v1_${uid}`;
+const IMPORT_KEY = (uid: string) => `konan_quest_import_paid_v1_${uid}`;
+
+export function claimedQuestKeys(uid: string, today: string = localYmd()): string[] {
+  const saved = readJson<{ ymd: string; keys: string[] }>(CLAIMED_KEY(uid));
+  return saved && saved.ymd === today && Array.isArray(saved.keys) ? saved.keys : [];
+}
+function rememberClaimed(uid: string, keys: string[], today: string): void {
+  writeJson(CLAIMED_KEY(uid), { ymd: today, keys: [...new Set(keys)] });
+}
+export function importQuestPaid(uid: string): boolean {
+  return readJson<boolean>(IMPORT_KEY(uid)) === true;
+}
+
+let claiming = false;
+let lastNotEnoughAt = 0;
+
+/**
+ * Demande au serveur les pièces des quêtes finies (et de l'import de l'emploi du temps), une fois chacune.
+ * Si le serveur n'a pas encore reçu les minutes (ligue synchronisée ~2 s après chaque mini-leçon),
+ * on réessaie au prochain passage, au plus toutes les 20 secondes.
+ */
+export async function claimQuestRewards(uid: string, progress: QuestProgress[], opts: { hasTimetable: boolean }): Promise<number> {
+  if (claiming || typeof window === 'undefined') return 0;
+  const today = localYmd();
+  const claimed = claimedQuestKeys(uid, today);
+  const due = progress.filter((p) => p.completed && !claimed.includes(p.subjectKey));
+  const importDue = opts.hasTimetable && !importQuestPaid(uid);
+  if (!due.length && !importDue) return 0;
+  if (due.length && !importDue && Date.now() - lastNotEnoughAt < 20_000) return 0;
+  claiming = true;
+  let paid = 0;
+  try {
+    const api = await import('../services/friendsApi');
+    const keys = [...claimed];
+    let gold: number | undefined;
+    for (const q of due) {
+      const r = await api.claimDailyQuest(q.subjectKey, q.targetMin);
+      if (typeof r.gold === 'number') gold = r.gold;
+      if (!r.error) { paid += r.rewardGold || 0; keys.push(q.subjectKey); }
+      else if (r.error === 'ALREADY_CLAIMED' || r.error === 'DAILY_LIMIT') keys.push(q.subjectKey);
+      else if (r.error === 'NOT_ENOUGH') lastNotEnoughAt = Date.now();
+    }
+    rememberClaimed(uid, keys, today);
+    if (importDue) {
+      const r = await api.claimImportQuest();
+      if (typeof r.gold === 'number') gold = r.gold;
+      if (!r.error) paid += r.rewardGold || 0;
+      if (!r.error || r.error === 'ALREADY_CLAIMED') writeJson(IMPORT_KEY(uid), true);
+    }
+    if (typeof gold === 'number') window.dispatchEvent(new CustomEvent(GOLD_EVENT, { detail: { gold } }));
+    if (paid) window.dispatchEvent(new Event(QUEST_EVENT));
+  } catch {
+    // hors ligne : on réessaiera
+  } finally {
+    claiming = false;
+  }
+  return paid;
 }
 
 /** Une quête a-t-elle avancé depuis le dernier écran « Quêtes du jour » ? */

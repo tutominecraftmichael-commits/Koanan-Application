@@ -2040,5 +2040,12 @@ select,
 /* Quêtes du jour : la coche ou le coffre apparaît en rebondissant */
 .konan-quest-pop { animation: konan-quest-pop 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
 @keyframes konan-quest-pop { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.konan-quest-gain { animation: konan-quest-gain 1.6s ease-out both; }
+@keyframes konan-quest-gain {
+  0% { transform: translateY(10px) scale(0.6); opacity: 0; }
+  20% { transform: translateY(0) scale(1.15); opacity: 1; }
+  70% { transform: translateY(-6px) scale(1); opacity: 1; }
+  100% { transform: translateY(-14px); opacity: 0; }
+}
 /* Volontairement joué même avec « réduire les animations » (Windows ou téléphone réglé ainsi) : c'est un
    moment court et important, comme chez Duolingo. Le fondateur ne voyait rien sur son PC à cause de ça. */

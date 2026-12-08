@@ -165,6 +165,7 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
+import { addQuestTime, GOLD_EVENT } from './lib/questTime';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
@@ -1047,6 +1048,16 @@ export function App() {
       setUserGold(state.gold);
     }
   }, [state.gold, questState]);
+
+  // Quêtes du jour : le serveur vient de verser des pièces → compteur à jour tout de suite
+  useEffect(() => {
+    const onGold = (e: Event) => {
+      const gold = (e as CustomEvent<{ gold?: number }>).detail?.gold;
+      if (typeof gold === 'number' && Number.isFinite(gold)) setUserGold(gold);
+    };
+    window.addEventListener(GOLD_EVENT, onGold);
+    return () => window.removeEventListener(GOLD_EVENT, onGold);
+  }, []);
 
   const reloadAvatar = useCallback(async () => {
     if (!subscriptionAccount || !auth?.currentUser) return;
@@ -3089,7 +3100,10 @@ export function App() {
             openKey={matiereOpenKey}
             onOpenKeyConsumed={() => setMatiereOpenKey(null)}
             onLaunchLesson={handleLaunchMapLesson}
-            onUnlockPassed={(info) => updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification)}
+            onUnlockPassed={(info) => {
+              addQuestTime(state.userAccount?.googleId || 'local_student', info.subjectKey, info.seconds, 20 * 60);
+              updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification);
+            }}
             onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
             onToast={(m) => showToast(m, 4000)}
           />
@@ -3323,6 +3337,8 @@ export function App() {
               const firstTimeToday = markPointDoneToday(uid, pointId);
               recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
               if (stats.total > 0) {
+                // Quêtes du jour : la durée de la mini-leçon compte pour sa matière (même chiffre que le serveur)
+                addQuestTime(uid, key, stats.seconds, 30 * 60);
                 updateGamification((prev) => awardMiniLesson(prev.gamification, {
                   subjectKey: key,
                   pointId,
