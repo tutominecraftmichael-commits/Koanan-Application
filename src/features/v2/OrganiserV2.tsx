@@ -4,7 +4,7 @@ import type { ClassSlot, StudyPreferences, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { getReviewMap, localYmd } from '../../lib/curriculum/reviewMemory';
-import { matchSubjectToStemCurriculum } from '../../lib/curriculum/curriculumMatcher';
+import { classDaysByCard } from '../../lib/dailyQuests';
 import { CANDLE_EVENT, getCandleHistory } from '../../lib/candle';
 import { HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework } from '../../lib/homework';
 import {
@@ -45,24 +45,6 @@ interface Props {
 }
 
 const RHYTHM_TEXT: Record<Rhythm, string> = { 15: '15 min par jour', 30: '30 min par jour', 60: '1 h par jour' };
-
-/** Jours de cours par carte de matière (Physique-Chimie au tableau = cartes Physique et Chimie). */
-function classDaysByCard(cards: SubjectCardModel[], subjects: Subject[], slots: ClassSlot[], grade: CurriculumGradeLevel | null): Record<string, number[]> {
-  const out: Record<string, number[]> = {};
-  const nameById = new Map(subjects.map((s) => [s.id, s.name]));
-  for (const slot of slots) {
-    const name = nameById.get(slot.subjectId);
-    if (!name) continue;
-    const match = matchSubjectToStemCurriculum(name, grade);
-    if (!match.isStemSubject || !match.stemSubjectId) continue;
-    for (const c of cards) {
-      if (c.subjectId !== match.stemSubjectId) continue;
-      const list = out[c.key] || (out[c.key] = []);
-      if (!list.includes(slot.dayOfWeek)) list.push(slot.dayOfWeek);
-    }
-  }
-  return out;
-}
 
 /**
  * KONAN V2 (lot E) — onglet EDT : « Organiser mes séances d'études », 100 % facultatif.

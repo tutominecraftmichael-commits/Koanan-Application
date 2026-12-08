@@ -12,6 +12,8 @@ import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { KoneNudgeBubble } from './KoneNudgeBubble';
+import { DailyQuestsCard } from './DailyQuests';
+import type { ClassSlot, Subject } from '../../types';
 import { closeKoneNudge, nudgeTargetPoint, pickKoneNudge, type KoneNudge } from '../../lib/koneNudge';
 
 interface Props {
@@ -21,6 +23,10 @@ interface Props {
   onLaunchLesson: (args: LaunchLessonArgs) => void;
   onOpenSubject: (key: string) => void;
   onToast?: (message: string) => void;
+  /** Quêtes du jour : matières et emploi du temps de l'élève. */
+  subjects?: Subject[];
+  classSlots?: ClassSlot[];
+  onImportSchedule?: () => void;
 }
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
@@ -41,7 +47,7 @@ function mascotLine(card: SubjectCardModel, candle: CandleSnapshot): string {
   return line;
 }
 
-export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLesson, onOpenSubject, onToast }) => {
+export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key, setKey] = useState<string | null>(() => readLastSubject());
   const [profOpen, setProfOpen] = useState(false);
@@ -214,6 +220,13 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
         >
           <Play className="h-4 w-4 fill-current" /> CONTINUER
         </button>
+      )}
+
+      {/* Quêtes du jour : 3 quêtes en minutes par matière, qui avancent toutes seules */}
+      {subjects && classSlots && (
+        <div className="pb-28">
+          <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} onImportSchedule={onImportSchedule} />
+        </div>
       )}
 
       {profOpen && (

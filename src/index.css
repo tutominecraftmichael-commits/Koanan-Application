@@ -2037,5 +2037,8 @@ select,
 .konan-celebration-wait .konan-line-grow,
 .konan-celebration-wait .konan-node-arrive,
 .konan-celebration-wait .konan-late-in { animation-play-state: paused; }
+/* Quêtes du jour : la coche ou le coffre apparaît en rebondissant */
+.konan-quest-pop { animation: konan-quest-pop 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+@keyframes konan-quest-pop { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 /* Volontairement joué même avec « réduire les animations » (Windows ou téléphone réglé ainsi) : c'est un
    moment court et important, comme chez Duolingo. Le fondateur ne voyait rien sur son PC à cause de ça. */

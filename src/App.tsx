@@ -161,6 +161,8 @@ const loadHomeV2 = () => import('./features/v2/HomeV2').then(m => m.HomeV2);
 const loadMatieresV2 = () => import('./features/v2/MatieresV2').then(m => m.MatieresV2);
 const HomeV2 = lazyView(loadHomeV2);
 const MatieresV2 = lazyView(loadMatieresV2);
+// Quêtes du jour : écran montré après une leçon quand une quête a avancé
+const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
@@ -179,6 +181,16 @@ export function App() {
   const setActiveView = useCallback((view: ActiveAppView) => {
     startTransition(() => setActiveViewState(view));
   }, []);
+  // Quêtes du jour : en sortant d'une leçon, l'écran « Quêtes du jour » montre les barres qui ont avancé
+  // (il se ferme tout seul si aucune quête n'a bougé)
+  const [questRecapOpen, setQuestRecapOpen] = useState(false);
+  const closeQuestRecap = useCallback(() => setQuestRecapOpen(false), []);
+  const prevViewRef = useRef<ActiveAppView>(activeView);
+  useEffect(() => {
+    const prev = prevViewRef.current;
+    prevViewRef.current = activeView;
+    if (prev === 'tutor' && activeView !== 'tutor') setQuestRecapOpen(true);
+  }, [activeView]);
   const [focusSession, setFocusSession] = useState<StudySession | null>(null);
   const [activeTutorSession, setActiveTutorSession] = useState<{
     subjectTitle: string;
@@ -3061,6 +3073,9 @@ export function App() {
             onLaunchLesson={handleLaunchMapLesson}
             onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
             onToast={(m) => showToast(m, 4000)}
+            subjects={state.subjects}
+            classSlots={state.classSlots}
+            onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
           />
         )}
 
@@ -3479,6 +3494,17 @@ export function App() {
           onOpen={tutorAvailable ? () => setTutorOpen({}) : undefined}
           onLightCandle={() => setActiveView('dashboard')}
         />
+      )}
+      {questRecapOpen && (
+        <Suspense fallback={null}>
+          <DailyQuestsRecap
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            subjects={state.subjects}
+            classSlots={state.classSlots}
+            onClose={closeQuestRecap}
+          />
+        </Suspense>
       )}
       {tutorOpen && tutorStatus && subscriptionAccount && (
         <Suspense fallback={null}>
