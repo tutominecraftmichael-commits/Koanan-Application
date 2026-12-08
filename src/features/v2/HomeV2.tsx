@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ChevronRight, MapPin, Play } from 'lucide-react';
+import { ChevronRight, MapPin } from 'lucide-react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
@@ -211,16 +211,6 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
           <MathRenderer text={mascotLine(card, candle)} />
         </p>
       </div>
-
-      {card.next && track.positioned && (
-        <button
-          type="button"
-          onClick={() => { click(); launch(card.next!.pointId, card.next!.volet); }}
-          className="mt-4 flex w-full items-center justify-center gap-2 rounded-2xl bg-blue-600 py-3.5 text-[14px] font-extrabold tracking-wide text-white shadow-[0_3px_0_0_#1E40AF] hover:bg-blue-700 active:translate-y-px cursor-pointer"
-        >
-          <Play className="h-4 w-4 fill-current" /> CONTINUER
-        </button>
-      )}
 
       {/* Quêtes du jour : 3 quêtes en minutes par matière, qui avancent toutes seules */}
       {subjects && classSlots && (

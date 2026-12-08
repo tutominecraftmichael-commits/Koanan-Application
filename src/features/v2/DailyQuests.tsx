@@ -172,7 +172,7 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; fromMin?: numbe
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
   }, [animate, start, quest.doneMin, quest.completed]);
-  const percent = Math.round((100 * shown) / quest.targetMin);
+  const percent = Math.min(100, Math.round((100 * shown) / quest.targetMin));
   const doneNow = animate ? popped || (quest.completed && start >= quest.targetMin) : quest.completed;
 
   return (
@@ -184,9 +184,12 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; fromMin?: numbe
         </p>
         <div className="mt-1.5 flex items-center gap-2">
           <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.targetMin} aria-valuenow={shown}>
-            <div className="h-full rounded-full" style={{ width: `${percent}%`, backgroundColor: quest.color }}>
-              <div className="mx-1.5 mt-[3px] h-[3px] rounded-full bg-white/35" />
-            </div>
+            {/* Remplissage à pleine hauteur (le reflet est posé par-dessus, sans marge qui décale la barre) */}
+            {shown > 0 && (
+              <div className="absolute inset-y-0 left-0 rounded-full" style={{ width: `max(${percent}%, 14px)`, backgroundColor: quest.color }}>
+                <div className="absolute inset-x-1.5 top-[3px] h-[3px] rounded-full bg-white/35" />
+              </div>
+            )}
           </div>
           <span className="min-w-[68px] shrink-0 whitespace-nowrap text-right text-[12px] font-bold tabular-nums text-slate-500 dark:text-slate-400">
             {shown} / {quest.targetMin} min
