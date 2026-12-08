@@ -266,6 +266,19 @@ export async function claimImportQuest(): Promise<DailyClaimResult> {
   const r = await call<DailyClaimResult>({ action: 'daily_import_claim' });
   return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
 }
+export interface DailyChest {
+  rarity: 'rare' | 'super_rare' | 'epique' | 'legendaire';
+  kind: 'gold' | 'energy' | 'skin';
+  gold?: number;
+  energy?: number | 'full';
+  itemId?: string;
+}
+/** Ouvre le coffre du jour (tirage fait par le serveur). Erreur NOT_READY si les quêtes ne sont pas toutes payées. */
+export async function openDailyChest(questCount: number): Promise<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean; error?: string }> {
+  const r = await call<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean }>({ action: 'daily_chest', questCount });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+
 /** Quêtes déjà payées aujourd'hui (par le serveur) et quête d'import. */
 export async function fetchDailyQuestState(): Promise<{ claimed: string[]; importClaimed: boolean; gold?: number } | null> {
   const r = await call<{ claimed?: string[]; importClaimed?: boolean; gold?: number }>({ action: 'daily_state' });

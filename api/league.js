@@ -285,15 +285,23 @@ export default async function handler(req, res) {
   }
 
   // Quêtes du jour (2026-12-08) : 20 pièces par quête, après vérification des minutes par le serveur
-  const DAILY_ACTIONS = ['daily_state', 'daily_claim', 'daily_import_claim'];
+  const DAILY_ACTIONS = ['daily_state', 'daily_claim', 'daily_import_claim', 'daily_chest'];
   if (DAILY_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
-      const { claimDailyQuest, claimImportQuest, dailyQuestState } = await import('./_dailyQuests.js');
+      const { claimDailyQuest, claimImportQuest, dailyQuestState, openDailyChest } = await import('./_dailyQuests.js');
       let out;
       if (body.action === 'daily_state') out = await dailyQuestState(db, uid);
       else if (body.action === 'daily_import_claim') out = await claimImportQuest(db, uid);
+      else if (body.action === 'daily_chest') {
+        // Énergie inutile aux élèves Pro / Plus (illimitée) : leur coffre donne des pièces à la place
+        const userSnap = await db.collection('users').doc(uid).get();
+        const tier = admin ? 'pro' : await serverPlanTier(db, uid, userSnap.exists ? userSnap.data() : {});
+        out = await openDailyChest(db, uid, { unlimitedEnergy: tier === 'pro' || tier === 'plus', questCount: body.questCount });
+      }
       else out = await claimDailyQuest(db, uid, { subjectKey: str(String(body.subjectKey || ''), 60), targetMin: body.targetMin });
+      // Coffre déjà ouvert (autre appareil) : on renvoie son contenu comme une réussite
+      if (out?.error === 'ALREADY_OPENED') return send(res, 200, { success: true, alreadyOpened: true, chest: out.chest, gold: out.gold });
       if (out?.error) return send(res, out.error === 'BAD_QUEST' ? 400 : 409, { success: false, ...out });
       return send(res, 200, { success: true, ...out });
     } catch (err) {

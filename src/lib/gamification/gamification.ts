@@ -98,6 +98,14 @@ export function energyNow(g0: GamificationState | undefined, now: Date = new Dat
   return { energy, nextUnitAt, fullAt: nextUnitAt + (ENERGY_MAX - energy - 1) * ENERGY_UNIT_MS };
 }
 
+/** Coffre des quêtes du jour : énergie offerte (+N ⚡ ou le plein), même calcul que le serveur. */
+export function grantEnergy(g0: GamificationState | undefined, amount: number | 'full', now: Date = new Date()): GamificationState {
+  const g = gamificationOf(g0);
+  const { energy } = energyNow(g, now);
+  const next = amount === 'full' ? ENERGY_MAX : Math.min(ENERGY_MAX, energy + Math.max(0, Math.round(amount)));
+  return { ...g, energy: next, energyAt: now.toISOString(), updatedAt: now.toISOString() };
+}
+
 /** Dépense l'énergie d'une série (au lancement). Null si pas assez d'énergie. */
 export function spendEnergy(g0: GamificationState | undefined, planTier: string | undefined, now: Date = new Date()): GamificationState | null {
   const g = gamificationOf(g0);

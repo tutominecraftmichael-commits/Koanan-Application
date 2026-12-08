@@ -8,6 +8,8 @@
 const TIME_KEY = (uid: string) => `konan_quest_time_v1_${uid}`;
 export const QUEST_EVENT = 'konan-quests-changed';
 export const GOLD_EVENT = 'konan-gold-changed';
+/** Coffre ouvert : detail = { chest } (énergie à ajouter dans l'appli, tenue à recharger). */
+export const CHEST_EVENT = 'konan-chest-opened';
 
 function localYmd(d: Date = new Date()): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;

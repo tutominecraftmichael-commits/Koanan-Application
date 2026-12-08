@@ -70,7 +70,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, grantEnergy, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -165,7 +165,7 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
-import { addQuestTime, GOLD_EVENT } from './lib/questTime';
+import { addQuestTime, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
@@ -1072,6 +1072,21 @@ export function App() {
       }
     }
   }, [subscriptionAccount]);
+
+  // Coffre du jour ouvert : énergie ajoutée tout de suite dans l'appli, tenue gagnée rechargée
+  useEffect(() => {
+    const onChest = (e: Event) => {
+      const chest = (e as CustomEvent<{ chest?: { kind?: string; energy?: number | 'full' } }>).detail?.chest;
+      if (chest?.kind === 'energy' && chest.energy !== undefined) {
+        updateGamification((prev) => grantEnergy(prev.gamification, chest.energy as number | 'full'));
+      } else if (chest?.kind === 'skin') {
+        void reloadAvatar();
+      }
+    };
+    window.addEventListener(CHEST_EVENT, onChest);
+    return () => window.removeEventListener(CHEST_EVENT, onChest);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [reloadAvatar]);
 
   const openAvatarEditor = useCallback((tab: EditorTab = 'skin') => {
     setAvatarEditorTab(tab);

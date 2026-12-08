@@ -18,7 +18,7 @@ import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
 import { GOLD_EVENT, QUEST_EVENT, questSeconds } from './questTime';
 
-export { addQuestTime, GOLD_EVENT, QUEST_EVENT } from './questTime';
+export { addQuestTime, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
 export const QUEST_COUNT = 3;
 export const QUEST_REWARD_GOLD = 20;
@@ -262,6 +262,20 @@ export async function claimQuestRewards(uid: string, progress: QuestProgress[], 
     claiming = false;
   }
   return paid;
+}
+
+// ---------------------------------------------------------------------------
+// Coffre du jour (contenu tiré par le serveur), mémorisé pour l'afficher une fois ouvert
+// ---------------------------------------------------------------------------
+export interface ChestResult { rarity: 'rare' | 'super_rare' | 'epique' | 'legendaire'; kind: 'gold' | 'energy' | 'skin'; gold?: number; energy?: number | 'full'; itemId?: string }
+const CHEST_KEY = (uid: string) => `konan_chest_v1_${uid}`;
+
+export function openedChest(uid: string, today: string = localYmd()): ChestResult | null {
+  const saved = readJson<{ ymd: string; chest: ChestResult }>(CHEST_KEY(uid));
+  return saved && saved.ymd === today && saved.chest ? saved.chest : null;
+}
+export function rememberChest(uid: string, chest: ChestResult, today: string = localYmd()): void {
+  writeJson(CHEST_KEY(uid), { ymd: today, chest });
 }
 
 /** Une quête a-t-elle avancé depuis le dernier écran « Quêtes du jour » ? */

@@ -4,11 +4,17 @@ import type { ClassSlot, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
 import {
+  CHEST_EVENT,
+  claimedQuestKeys,
   claimQuestRewards,
   getDailyQuests,
+  GOLD_EVENT,
   importQuestPaid,
   markQuestsSeen,
+  openedChest,
   QUEST_EVENT,
+  rememberChest,
+  type ChestResult,
   questProgress,
   readQuestsSeen,
   QUEST_REWARD_GOLD,
@@ -17,6 +23,7 @@ import {
 import { CANDLE_EVENT } from '../../lib/candle';
 import { soundFX } from '../../lib/audioEffects';
 import { GoldCoinIcon } from '../gamification/GoldCoin';
+import { ALL_AVATAR_ITEMS } from '../../lib/avatar/avatarCatalog';
 import { SubjectGlyph } from './SubjectGlyph';
 import { useSubjectCards } from './useSubjectCards';
 
@@ -133,35 +140,162 @@ const QuestRow: React.FC<{ quest: QuestProgress; fromMin?: number; animate?: boo
   );
 };
 
-/** Coffre du jour : s'ouvre quand les 3 quêtes sont finies (ouverture et contenu : étape 3). */
-const ChestRow: React.FC<{ done: number; total: number }> = ({ done, total }) => {
-  const open = total > 0 && done >= total;
+// ---------------------------------------------------------------------------
+// Coffre du jour (tirage par le serveur : Rare, Super Rare, Épique, Légendaire)
+// ---------------------------------------------------------------------------
+const RARITY: Record<ChestResult['rarity'], { label: string; color: string; glow: string; lid: string }> = {
+  rare: { label: 'Rare', color: '#2563EB', glow: 'rgba(37,99,235,0.35)', lid: '#60A5FA' },
+  super_rare: { label: 'Super Rare', color: '#7C3AED', glow: 'rgba(124,58,237,0.38)', lid: '#A78BFA' },
+  epique: { label: 'Épique', color: '#DB2777', glow: 'rgba(219,39,119,0.4)', lid: '#F472B6' },
+  legendaire: { label: 'Légendaire', color: '#D97706', glow: 'rgba(245,158,11,0.5)', lid: '#FCD34D' },
+};
+
+/** Coffre dessiné : fermé (cadenas si verrouillé) ou ouvert (couvercle levé), aux couleurs de la rareté. */
+const ChestIcon: React.FC<{ state: 'locked' | 'ready' | 'open'; size?: number; tint?: { color: string; lid: string } }> = ({ state, size = 34, tint }) => {
+  const body = state === 'locked' ? '#CBD5E1' : tint?.color || '#F59E0B';
+  const lid = state === 'locked' ? '#E2E8F0' : tint?.lid || '#FBBF24';
+  const band = state === 'locked' ? '#94A3B8' : '#78350F';
   return (
-    <div className={`mt-1 flex items-center gap-3 rounded-xl px-3 py-2.5 ${open ? 'bg-amber-50 dark:bg-amber-500/10' : 'bg-slate-50 dark:bg-slate-800/60'}`}>
-      <ChestIcon open={open} />
-      <p className="min-w-0 flex-1 text-[13px] font-bold text-slate-700 dark:text-slate-200">
-        {open ? 'Coffre gagné ! Il s’ouvrira bientôt.' : `Finis les ${total} quêtes pour gagner le coffre du jour`}
-      </p>
-      {!open && <span className="text-[12px] font-extrabold tabular-nums text-slate-500 dark:text-slate-400">{done}/{total}</span>}
-    </div>
+    <svg width={size} height={(size * 30) / 34} viewBox="0 0 34 30" aria-hidden="true" overflow="visible">
+      <rect x="3" y="12" width="28" height="16" rx="3" fill={body} />
+      <rect x="3" y="12" width="28" height="3" fill={band} opacity="0.55" />
+      <g style={state === 'open' ? { transform: 'translate(0px,-7px) rotate(-14deg)', transformOrigin: '3px 13px' } : undefined}>
+        <path d="M3 13c0-5 3-9 8-9h12c5 0 8 4 8 9v1H3z" fill={lid} />
+        <rect x="3" y="12" width="28" height="2.5" fill={band} opacity="0.55" />
+      </g>
+      <rect x="14" y="11" width="6" height="9" rx="1.5" fill={state === 'locked' ? '#F8FAFC' : '#FEF3C7'} stroke={band} strokeWidth="1.2" />
+      {state === 'locked' && <Lock x="13.5" y="12.5" width="7" height="7" color="#64748B" strokeWidth={3} />}
+    </svg>
   );
 };
 
-const ChestIcon: React.FC<{ open: boolean }> = ({ open }) => (
-  <svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true" className={open ? 'konan-quest-pop' : ''}>
-    <rect x="3" y="12" width="28" height="16" rx="3" fill={open ? '#F59E0B' : '#CBD5E1'} />
-    <path d="M3 13c0-5 3-9 8-9h12c5 0 8 4 8 9v1H3z" fill={open ? '#FBBF24' : '#E2E8F0'} />
-    <rect x="3" y="13" width="28" height="3" fill={open ? '#B45309' : '#94A3B8'} />
-    <rect x="14" y="11" width="6" height="9" rx="1.5" fill={open ? '#FEF3C7' : '#F8FAFC'} stroke={open ? '#B45309' : '#94A3B8'} strokeWidth="1.2" />
-    {!open && <Lock x="13.5" y="12.5" width="7" height="7" color="#64748B" strokeWidth={3} />}
-  </svg>
-);
+/** Ce que contient un coffre, en une ligne. */
+function chestLine(chest: ChestResult): string {
+  if (chest.kind === 'gold') return `+${chest.gold} pièces`;
+  if (chest.kind === 'energy') return chest.energy === 'full' ? 'Énergie pleine ⚡' : `+${chest.energy} ⚡ d’énergie`;
+  return `Tenue : ${ALL_AVATAR_ITEMS[chest.itemId || '']?.label || 'nouvelle tenue'}`;
+}
+
+/** Ligne du coffre sous les quêtes : verrouillé, prêt à ouvrir, ou déjà ouvert (avec son contenu). */
+const ChestRow: React.FC<{ userId: string; quests: QuestProgress[] }> = ({ userId, quests }) => {
+  const [opening, setOpening] = useState(false);
+  const [, setTick] = useState(0);
+  const total = quests.length;
+  const done = quests.filter((q) => q.completed).length;
+  const opened = openedChest(userId);
+  // Prêt seulement quand le serveur a payé toutes les quêtes (il refuse le coffre avant)
+  const paid = claimedQuestKeys(userId);
+  const allPaid = total > 0 && quests.every((q) => paid.includes(q.subjectKey));
+  const ready = done >= total && total > 0 && !opened;
+
+  if (opened) {
+    const r = RARITY[opened.rarity];
+    return (
+      <div className="mt-1 flex items-center gap-3 rounded-xl px-3 py-2.5" style={{ backgroundColor: `${r.color}14` }}>
+        <ChestIcon state="open" tint={r} />
+        <p className="min-w-0 flex-1 text-[13px] font-bold text-slate-700 dark:text-slate-200">
+          Coffre <span style={{ color: r.color }}>{r.label}</span> ouvert : {chestLine(opened)}
+        </p>
+      </div>
+    );
+  }
+  return (
+    <>
+      {ready ? (
+        <button
+          type="button"
+          disabled={!allPaid}
+          onClick={() => { play(() => soundFX.playClick()); setOpening(true); }}
+          className="mt-1 flex w-full items-center gap-3 rounded-xl bg-amber-400 px-3 py-2.5 text-left shadow-[0_3px_0_#B45309] active:translate-y-[2px] active:shadow-[0_1px_0_#B45309] disabled:opacity-70 cursor-pointer"
+        >
+          <span className="konan-chest-wiggle"><ChestIcon state="ready" /></span>
+          <span className="min-w-0 flex-1 text-[14px] font-black text-amber-950">
+            {allPaid ? 'Ouvre ton coffre du jour !' : 'Coffre gagné… vérification des pièces'}
+          </span>
+        </button>
+      ) : (
+        <div className="mt-1 flex items-center gap-3 rounded-xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800/60">
+          <ChestIcon state="locked" />
+          <p className="min-w-0 flex-1 text-[13px] font-bold text-slate-700 dark:text-slate-200">Finis les {total} quêtes pour gagner le coffre du jour</p>
+          <span className="text-[12px] font-extrabold tabular-nums text-slate-500 dark:text-slate-400">{done}/{total}</span>
+        </div>
+      )}
+      {opening && <ChestOpening userId={userId} questCount={total} onClose={() => { setOpening(false); setTick((n) => n + 1); }} />}
+    </>
+  );
+};
+
+/**
+ * Ouverture du coffre en plein écran : il tremble pendant que le serveur tire son contenu, puis s'ouvre
+ * dans un éclat de lumière à la couleur de la rareté et montre ce qu'il contient.
+ */
+export const ChestOpening: React.FC<{ userId: string; questCount: number; onClose: () => void; /** Aperçu sans serveur (tests visuels) */ preview?: ChestResult }> = ({ userId, questCount, onClose, preview }) => {
+  const [chest, setChest] = useState<ChestResult | null>(null);
+  const [error, setError] = useState('');
+  useEffect(() => {
+    let alive = true;
+    const started = Date.now();
+    (async () => {
+      const { openDailyChest } = await import('../../services/friendsApi');
+      const r = preview ? { chest: preview, alreadyOpened: true, gold: undefined } : await openDailyChest(questCount);
+      // Le coffre tremble au moins 1,6 s : le suspense fait partie du cadeau
+      await new Promise((ok) => setTimeout(ok, Math.max(0, 1600 - (Date.now() - started))));
+      if (!alive) return;
+      if (!r.chest) {
+        setError(r.error === 'NOT_READY' ? 'Tes pièces de quêtes sont encore en vérification. Réessaie dans un instant.' : 'Pas de connexion : ton coffre t’attend, réessaie tout à l’heure.');
+        return;
+      }
+      if (!preview) rememberChest(userId, r.chest);
+      setChest(r.chest);
+      if (typeof r.gold === 'number') window.dispatchEvent(new CustomEvent(GOLD_EVENT, { detail: { gold: r.gold } }));
+      if (!r.alreadyOpened) window.dispatchEvent(new CustomEvent(CHEST_EVENT, { detail: { chest: r.chest } }));
+      play(() => (r.chest!.rarity === 'epique' || r.chest!.rarity === 'legendaire' ? soundFX.playCelebrationFanfare() : soundFX.playSuccessChime()));
+    })();
+    return () => { alive = false; };
+  }, [userId, questCount, preview]);
+
+  const r = chest ? RARITY[chest.rarity] : null;
+  return (
+    <div className="fixed inset-0 z-[120] flex flex-col items-center justify-center bg-slate-950/90 px-6 text-center" role="dialog" aria-modal="true" aria-label="Coffre du jour">
+      <div className="relative flex h-56 w-56 items-center justify-center">
+        {r && <span className="konan-chest-rays absolute inset-0 rounded-full" style={{ background: `radial-gradient(circle, ${r.glow} 0%, transparent 68%)` }} aria-hidden="true" />}
+        <span className={chest ? 'konan-chest-burst' : error ? '' : 'konan-chest-shake'}>
+          <ChestIcon state={chest ? 'open' : 'ready'} size={130} tint={r || undefined} />
+        </span>
+      </div>
+      {!chest && !error && <p className="mt-2 text-[15px] font-bold text-white/80">Ouverture du coffre…</p>}
+      {error && (
+        <>
+          <p className="mt-2 max-w-xs text-[15px] font-bold text-white">{error}</p>
+          <button type="button" onClick={onClose} className="mt-6 rounded-2xl bg-white px-8 py-3 text-[14px] font-black uppercase text-slate-900 cursor-pointer">Fermer</button>
+        </>
+      )}
+      {chest && r && (
+        <div className="konan-late-in" style={{ animationDelay: '0.35s' }}>
+          <p className="text-[13px] font-black uppercase tracking-[0.2em]" style={{ color: r.lid }}>Coffre {r.label}</p>
+          <p className="mt-2 flex items-center justify-center gap-2 text-[26px] font-black text-white">
+            {chest.kind === 'gold' && <GoldCoinIcon size={30} />}
+            {chestLine(chest)}
+          </p>
+          {chest.kind === 'skin' && <p className="mt-1 text-[14px] font-semibold text-white/80">Elle t’attend dans « Crée ton personnage ».</p>}
+          <button
+            type="button"
+            onClick={() => { play(() => soundFX.playClick()); onClose(); }}
+            className="mt-7 w-64 rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer"
+            style={{ backgroundColor: r.color, boxShadow: `0 4px 0 ${r.color}99` }}
+          >
+            Super !
+          </button>
+        </div>
+      )}
+    </div>
+  );
+};
 
 /** Carte « Quêtes du jour » de l'accueil. */
 export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () => void }> = (props) => {
   const quests = useQuestProgress(props);
   if (!quests || !quests.length) return null;
-  const done = quests.filter((q) => q.completed).length;
   const noTimetable = props.classSlots.length < 3 && !importQuestPaid(props.userId);
   return (
     <section className="mt-4 rounded-2xl border border-slate-200 bg-white px-4 pt-3.5 pb-3 dark:border-slate-800 dark:bg-slate-900" aria-label="Quêtes du jour">
@@ -185,7 +319,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
           <span className="flex shrink-0 items-center gap-1 text-[12px] font-extrabold text-amber-700 dark:text-amber-300"><GoldCoinIcon size={18} />+{QUEST_REWARD_GOLD}</span>
         </button>
       )}
-      <ChestRow done={done} total={quests.length} />
+      <ChestRow userId={props.userId} quests={quests} />
     </section>
   );
 };
@@ -234,7 +368,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
           {quests.map((q) => <QuestRow key={q.id} quest={q} fromMin={seen[q.id] || 0} animate />)}
         </ul>
         <div className="mt-3">
-          <ChestRow done={done} total={quests.length} />
+          <ChestRow userId={props.userId} quests={quests} />
         </div>
         <p className="mt-4 text-center text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
           {QUEST_REWARD_GOLD} pièces par quête finie, et un coffre quand les {quests.length} sont faites.

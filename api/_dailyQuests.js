@@ -32,6 +32,7 @@ export async function dailyQuestState(db, uid, nowMs = Date.now()) {
   const today = dayKeyOf(nowMs);
   return {
     day: today,
+    chest: p.chestDay === today ? p.chestResult || null : null,
     claimed: p.questDay === today && Array.isArray(p.questClaimed) ? p.questClaimed : [],
     importClaimed: Boolean(uSnap.exists && uSnap.data()?.questImportClaimed),
     gold: goldOf(uSnap).gold,
@@ -66,6 +67,103 @@ export async function claimDailyQuest(db, uid, { subjectKey, targetMin }, nowMs 
     tx.update(playerRef, { questDay: today, questClaimed: nextClaimed });
     tx.set(userRef, numeric ? { gold: FieldValue.increment(DAILY_QUEST_GOLD) } : { gold: gold + DAILY_QUEST_GOLD }, { merge: true });
     return { gold: gold + DAILY_QUEST_GOLD, rewardGold: DAILY_QUEST_GOLD, claimed: nextClaimed };
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Coffre du jour : ouvert une fois par jour quand les quêtes du jour sont toutes payées
+// ---------------------------------------------------------------------------
+/**
+ * Tirage validé par le fondateur (2026-12-08). Tenues rares exprès : environ 1 fois tous les 1 à 2 mois,
+ * une Légendaire environ 1 fois par an pour un élève qui finit ses quêtes chaque jour.
+ * energyChance : part des coffres qui donnent de l'énergie au lieu des pièces (élèves Gratuit seulement).
+ */
+export const CHEST_TABLE = [
+  { rarity: 'rare', weight: 70, gold: 40, energy: 10, energyChance: 0.3 },
+  { rarity: 'super_rare', weight: 22, gold: 80, energy: 'full', energyChance: 0.3 },
+  { rarity: 'epique', weight: 7, gold: 150, skinChance: 0.25, skinMin: 1, skinMax: 150 },
+  { rarity: 'legendaire', weight: 1, gold: 300, skinChance: 0.3, skinMin: 900, skinMax: Infinity },
+];
+
+/** Rareté tirée au sort (rand dans [0, 1[). */
+export function rollRarity(rand) {
+  const total = CHEST_TABLE.reduce((s, r) => s + r.weight, 0);
+  let x = rand * total;
+  for (const row of CHEST_TABLE) {
+    if (x < row.weight) return row;
+    x -= row.weight;
+  }
+  return CHEST_TABLE[0];
+}
+
+/**
+ * Contenu du coffre : pièces, énergie ou tenue (jamais une tenue déjà possédée ni de l'autre genre).
+ * @param ctx { owned: string[], gender: 'male'|'female', unlimitedEnergy: boolean, energyFull: boolean,
+ *              prices: Record<string, number>, itemGender: Record<string, string> }
+ */
+export function chestContent(row, ctx, rand = Math.random) {
+  if (row.skinChance && rand() < row.skinChance) {
+    const owned = new Set(ctx.owned || []);
+    const pool = Object.entries(ctx.prices)
+      .filter(([id, price]) => price >= row.skinMin && price <= row.skinMax && !owned.has(id)
+        && (!ctx.itemGender[id] || ctx.itemGender[id] === ctx.gender))
+      .map(([id]) => id);
+    if (pool.length) return { rarity: row.rarity, kind: 'skin', itemId: pool[Math.floor(rand() * pool.length)] };
+  }
+  if (row.energy && !ctx.unlimitedEnergy && !ctx.energyFull && rand() < row.energyChance) {
+    return { rarity: row.rarity, kind: 'energy', energy: row.energy };
+  }
+  return { rarity: row.rarity, kind: 'gold', gold: row.gold };
+}
+
+/**
+ * Ouvre le coffre du jour (une seule fois par jour, quand les quêtes du jour sont toutes payées).
+ * Le tirage est fait ici, par le serveur : impossible de choisir son coffre depuis le téléphone.
+ */
+export async function openDailyChest(db, uid, { unlimitedEnergy = false, questCount = MAX_DAILY_QUESTS } = {}, nowMs = Date.now(), rand = Math.random) {
+  const { PREMIUM_ITEM_PRICES, ITEM_GENDER, normalizeUnlockedItems } = await import('./_avatar.js');
+  const { ENERGY_MAX, ENERGY_UNIT_MS } = await import('./_leagueRules.js');
+  const today = dayKeyOf(nowMs);
+  const needed = Math.max(2, Math.min(MAX_DAILY_QUESTS, Math.round(Number(questCount)) || MAX_DAILY_QUESTS));
+  const playerRef = leagueCol(db, 'league_players').doc(uid);
+  const userRef = db.collection('users').doc(uid);
+
+  return db.runTransaction(async (tx) => {
+    const [pSnap, uSnap] = await Promise.all([tx.get(playerRef), tx.get(userRef)]);
+    const p = pSnap.exists ? pSnap.data() : {};
+    const user = uSnap.exists ? uSnap.data() : {};
+    const { gold, numeric } = goldOf(uSnap);
+    if (p.chestDay === today && p.chestResult) return { error: 'ALREADY_OPENED', chest: p.chestResult, gold };
+    const claimed = p.questDay === today && Array.isArray(p.questClaimed) ? p.questClaimed : [];
+    if (!pSnap.exists || claimed.length < needed) return { error: 'NOT_READY', gold, claimed: claimed.length, needed };
+
+    const energyNow = !Number.isFinite(p.energy) || !p.energyAt
+      ? ENERGY_MAX
+      : Math.min(ENERGY_MAX, p.energy + Math.max(0, Math.floor((nowMs - p.energyAt) / ENERGY_UNIT_MS)));
+    const chest = chestContent(rollRarity(rand()), {
+      owned: normalizeUnlockedItems(user.unlockedItems),
+      gender: user.avatarConfig?.gender === 'female' ? 'female' : 'male',
+      unlimitedEnergy,
+      energyFull: energyNow >= ENERGY_MAX,
+      prices: PREMIUM_ITEM_PRICES,
+      itemGender: ITEM_GENDER,
+    }, rand);
+
+    const playerUpdate = { chestDay: today, chestResult: chest };
+    let nextGold = gold;
+    if (chest.kind === 'gold') {
+      nextGold = gold + chest.gold;
+      tx.set(userRef, numeric ? { gold: FieldValue.increment(chest.gold) } : { gold: nextGold }, { merge: true });
+    } else if (chest.kind === 'skin') {
+      tx.set(userRef, { unlockedItems: FieldValue.arrayUnion(chest.itemId) }, { merge: true });
+    } else {
+      // Énergie : même règle que l'appli (recharge 1 ⚡ toutes les 55 min à partir de maintenant)
+      playerUpdate.energy = chest.energy === 'full' ? ENERGY_MAX : Math.min(ENERGY_MAX, energyNow + chest.energy);
+      playerUpdate.energyAt = nowMs;
+      chest.energyAfter = playerUpdate.energy;
+    }
+    tx.update(playerRef, playerUpdate);
+    return { chest, gold: nextGold };
   });
 }
 
