@@ -14,28 +14,50 @@ interface Props {
 /** Durée totale de l'animation de fin de mini-leçon (saut + retournement + reflet + trait + battement). */
 const CELEBRATION_MS = 4200;
 
-/**
- * Le rond est-il vraiment sous les yeux de l'élève ? À l'écran, et pas caché par une page posée
- * par-dessus (écran de séance, chargement). Une petite bulle ou un bandeau ne compte pas.
- */
-function nodeIsVisible(el: HTMLElement): boolean {
-  if (document.visibilityState !== 'visible') return false;
-  const r = el.getBoundingClientRect();
-  const x = r.left + 24;
-  const y = r.top + 24;
-  if (x <= 0 || y <= 0 || x >= window.innerWidth || y >= window.innerHeight) return false;
+/** Marges réservées aux barres fixes (en-tête en haut, menu en bas). */
+const TOP_BAR = 64;
+const BOTTOM_BAR = 96;
+
+/** Grande couche fixe (≥ 60 % de l'écran) posée sur ce point et qui ne contient pas `el` : écran de séance, chargement… */
+function bigLayerAt(x: number, y: number, el: HTMLElement): boolean {
   const top = document.elementFromPoint(x, y);
-  if (!top) return false;
-  if (el.contains(top)) return true;
-  // Quelque chose est par-dessus : on ne bloque que si c'est une grande couche fixe (≥ 60 % de l'écran)
+  if (!top || el.contains(top)) return false;
   for (let n: HTMLElement | null = top as HTMLElement; n && n !== document.body; n = n.parentElement) {
+    if (n.contains(el)) return false; // la page qui porte le chemin
     const pos = getComputedStyle(n).position;
     if (pos === 'fixed' || pos === 'sticky') {
       const b = n.getBoundingClientRect();
-      return b.width * b.height < 0.6 * window.innerWidth * window.innerHeight;
+      return b.width * b.height >= 0.6 * window.innerWidth * window.innerHeight;
     }
   }
   return false;
+}
+
+/**
+ * Où en est le rond pour l'élève ?
+ * - hidden : appli en arrière-plan, ou page posée par-dessus le chemin (la séance n'est pas fermée) ;
+ * - off    : le chemin est affiché mais le rond est hors de l'écran (ou sous l'en-tête / le menu) ;
+ * - ok     : le rond est sous ses yeux.
+ */
+function nodeState(el: HTMLElement): 'hidden' | 'off' | 'ok' {
+  if (document.visibilityState !== 'visible' || !el.isConnected) return 'hidden';
+  if (bigLayerAt(window.innerWidth / 2, window.innerHeight / 2, el)) return 'hidden';
+  const r = el.getBoundingClientRect();
+  if (r.width === 0 && r.height === 0) return 'hidden'; // chemin replié ou page masquée
+  const x = r.left + 24;
+  const y = r.top + 24;
+  if (y - 30 < TOP_BAR || y + 30 > window.innerHeight - BOTTOM_BAR || x <= 0 || x >= window.innerWidth) return 'off';
+  const top = document.elementFromPoint(x, y);
+  return top && el.contains(top) ? 'ok' : 'off';
+}
+
+/** Défilement doux jusqu'à `el` (dans la page ou dans la zone qui défile autour du chemin). */
+function bringIntoView(el: HTMLElement): void {
+  try {
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } catch {
+    el.scrollIntoView();
+  }
 }
 
 /** Petit reflet en haut à gauche : la pastille faite a l'air propre, sans briller. */
@@ -61,22 +83,43 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
   // recharge à la fin ; sans cette attente, elle se jouait cachée derrière et l'élève ne voyait rien.
   const [playing, setPlaying] = useState(false);
   const nodeRef = useRef<HTMLLIElement | null>(null);
+  const nextRef = useRef<HTMLLIElement | null>(null);
   // Chemin déjà affiché quand la séance se termine : l'animation est prête dès que la mini-leçon passe « faite »
   useEffect(() => { if (!celebrating && justDone) setCelebrating(justDone); }, [celebrating, justDone]);
   useEffect(() => {
     if (!celebrating || playing) return;
     let seen = 0;
+    let shown = 0; // chemin affiché (séance fermée) depuis combien de coups
+    let scrolledAt = -1;
     const timer = window.setInterval(() => {
       const el = nodeRef.current;
-      seen = el && nodeIsVisible(el) ? seen + 1 : 0;
-      if (seen >= 3) setPlaying(true); // visible depuis ~3/4 de seconde : la page a fini de se charger
+      const state = el ? nodeState(el) : 'hidden';
+      if (state === 'hidden') { seen = 0; shown = 0; return; }
+      shown += 1;
+      if (state === 'ok') {
+        seen += 1;
+        if (seen >= 3) setPlaying(true); // sous ses yeux depuis ~3/4 de seconde : la page a fini de se charger
+        return;
+      }
+      seen = 0;
+      // Le rond est hors de l'écran : on fait défiler la page jusqu'à lui (fondateur : « bouge l'écran »)
+      if (el && shown >= 2 && scrolledAt < 0) { bringIntoView(el); scrolledAt = shown; }
+      // Défilement impossible (zone bloquée) : on joue quand même, plutôt que jamais
+      if (scrolledAt >= 0 && shown - scrolledAt >= 8) setPlaying(true);
     }, 250);
     return () => window.clearInterval(timer);
   }, [celebrating, playing]);
   useEffect(() => {
     if (!celebrating || !playing) return;
     const t = window.setTimeout(() => consumeLessonJustCompleted(celebrating), CELEBRATION_MS);
-    return () => window.clearTimeout(t);
+    // Le trait descend (vers 2,6 s) : l'écran suit jusqu'à la mini-leçon suivante si elle est cachée en bas
+    const follow = window.setTimeout(() => {
+      const next = nextRef.current;
+      if (!next) return;
+      const r = next.getBoundingClientRect();
+      if (r.top + 60 > window.innerHeight - BOTTOM_BAR || r.top < TOP_BAR) bringIntoView(next);
+    }, 2300);
+    return () => { window.clearTimeout(t); window.clearTimeout(follow); };
   }, [celebrating, playing]);
   const celebratedIdx = celebrating ? points.findIndex((p) => p.id === celebrating) : -1;
 
@@ -90,7 +133,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
         // La mini-leçon suivante n'apparaît qu'une fois le trait descendu
         const arrives = celebratedIdx >= 0 && i === celebratedIdx + 1;
         return (
-          <li key={p.id} ref={flips ? nodeRef : undefined} className="relative flex gap-3.5">
+          <li key={p.id} ref={flips ? nodeRef : arrives ? nextRef : undefined} className="relative flex gap-3.5">
             {/* Trait vertical vers la mini-leçon suivante (il descend après l'animation) */}
             {!isLast && (
               <span aria-hidden="true" className="absolute left-[23px] top-[50px] bottom-0 w-[2px] overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
