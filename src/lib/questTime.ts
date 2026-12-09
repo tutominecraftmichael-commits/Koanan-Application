@@ -1,11 +1,11 @@
 /**
- * Quêtes du jour : temps qui compte, et événements (fichier léger, chargé avec l'appli).
+ * Quêtes du jour : mini-leçons qui comptent, et événements (fichier léger, chargé avec l'appli).
  *
- * La durée des mini-leçons TERMINÉES (et des tests de déblocage réussis), par matière et par jour :
- * exactement ce que le serveur de la ligue reçoit et vérifie avant de verser les pièces. Ainsi une barre
- * pleine sur le téléphone = une quête que le serveur paie.
+ * Le nombre de mini-leçons TERMINÉES, par matière et par jour : exactement ce que le serveur de la ligue
+ * reçoit et vérifie avant d'ouvrir un coffre. Ainsi une barre pleine sur le téléphone = un coffre que le
+ * serveur accepte.
  */
-const TIME_KEY = (uid: string) => `konan_quest_time_v1_${uid}`;
+const COUNT_KEY = (uid: string) => `konan_quest_lessons_v1_${uid}`;
 export const QUEST_EVENT = 'konan-quests-changed';
 export const GOLD_EVENT = 'konan-gold-changed';
 /** Coffre ouvert : detail = { chest } (énergie à ajouter dans l'appli, tenue à recharger). */
@@ -15,31 +15,31 @@ function localYmd(d: Date = new Date()): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-function readTime(uid: string): { ymd: string; sec: Record<string, number> } | null {
+function readCounts(uid: string): { ymd: string; n: Record<string, number> } | null {
   try {
-    const p = JSON.parse(localStorage.getItem(TIME_KEY(uid)) || 'null');
-    return p && typeof p.ymd === 'string' && p.sec && typeof p.sec === 'object' ? p : null;
+    const p = JSON.parse(localStorage.getItem(COUNT_KEY(uid)) || 'null');
+    return p && typeof p.ymd === 'string' && p.n && typeof p.n === 'object' ? p : null;
   } catch {
     return null;
   }
 }
 
-/** Fin d'une mini-leçon (au plus 30 min comptées) ou d'un test réussi (au plus 20 min). */
-export function addQuestTime(uid: string, subjectKey: string, seconds: number, capSec: number, today: string = localYmd()): void {
-  if (!subjectKey || !Number.isFinite(seconds) || seconds <= 0) return;
-  const saved = readTime(uid);
-  const sec = saved && saved.ymd === today ? { ...saved.sec } : {};
-  sec[subjectKey] = (Number(sec[subjectKey]) || 0) + Math.min(capSec, Math.round(seconds));
+/** Une mini-leçon terminée dans une matière. */
+export function addQuestLesson(uid: string, subjectKey: string, today: string = localYmd()): void {
+  if (!subjectKey) return;
+  const saved = readCounts(uid);
+  const n = saved && saved.ymd === today ? { ...saved.n } : {};
+  n[subjectKey] = (Number(n[subjectKey]) || 0) + 1;
   try {
-    localStorage.setItem(TIME_KEY(uid), JSON.stringify({ ymd: today, sec }));
+    localStorage.setItem(COUNT_KEY(uid), JSON.stringify({ ymd: today, n }));
     window.dispatchEvent(new Event(QUEST_EVENT));
   } catch {
     // stockage plein ou pas de fenêtre
   }
 }
 
-/** Secondes comptées aujourd'hui dans une matière. */
-export function questSeconds(uid: string, subjectKey: string, today: string = localYmd()): number {
-  const saved = readTime(uid);
-  return saved && saved.ymd === today ? Number(saved.sec[subjectKey]) || 0 : 0;
+/** Mini-leçons terminées aujourd'hui dans une matière. */
+export function questLessons(uid: string, subjectKey: string, today: string = localYmd()): number {
+  const saved = readCounts(uid);
+  return saved && saved.ymd === today ? Number(saved.n[subjectKey]) || 0 : 0;
 }

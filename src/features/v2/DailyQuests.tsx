@@ -29,8 +29,8 @@ import { SubjectGlyph } from './SubjectGlyph';
 import { useSubjectCards } from './useSubjectCards';
 
 /**
- * Quêtes du jour (fondateur, 2026-12-08, comme Duolingo) : 3 quêtes « Fais X min de <matière> », une barre
- * par quête qui avance toute seule avec les minutes de travail réel, et un coffre à côté de chaque quête.
+ * Quêtes du jour (fondateur, 2026-12-08, comme Duolingo) : 3 quêtes « Fais N mini-leçons de <matière> », une barre
+ * par quête qui avance à chaque mini-leçon terminée, et un coffre à côté de chaque quête.
  * Quête finie : on touche le coffre 3 fois, il tourne et peut monter de rareté à chaque touche (comme
  * Brawl Stars), puis s'ouvre. Carte sur l'accueil, et écran « Quêtes du jour » après chaque leçon.
  */
@@ -152,38 +152,38 @@ const QuestChest: React.FC<{ userId: string; quest: QuestProgress; done: boolean
   );
 };
 
-/** Une quête : matière, barre, minutes et coffre. `fromMin` : minutes déjà montrées (la barre part de là). */
-const QuestRow: React.FC<{ userId: string; quest: QuestProgress; fromMin?: number; animate?: boolean }> = ({ userId, quest, fromMin, animate }) => {
-  const start = animate && fromMin !== undefined ? Math.min(fromMin, quest.doneMin) : quest.doneMin;
+/** Une quête : matière, barre, mini-leçons faites et coffre. `from` : nombre déjà montré (la barre part de là). */
+const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; animate?: boolean }> = ({ userId, quest, from, animate }) => {
+  const start = animate && from !== undefined ? Math.min(from, quest.done) : quest.done;
   const [shown, setShown] = useState(start);
   const [popped, setPopped] = useState(false);
   useEffect(() => {
-    if (!animate || start === quest.doneMin) { setShown(quest.doneMin); return; }
-    // La barre file de l'ancien au nouveau (1,2 s), les minutes comptent avec elle
+    if (!animate || start === quest.done) { setShown(quest.done); return; }
+    // La barre file de l'ancien au nouveau (1,2 s), le compteur avance avec elle
     const t0 = performance.now() + 450;
     let raf = 0;
     const step = (now: number) => {
       const k = Math.max(0, Math.min(1, (now - t0) / 1200));
       const eased = 1 - Math.pow(1 - k, 3);
-      setShown(Math.round(start + (quest.doneMin - start) * eased));
+      setShown(Math.round(start + (quest.done - start) * eased));
       if (k < 1) raf = requestAnimationFrame(step);
       else if (quest.completed) { setPopped(true); play(() => soundFX.playCheckmarkPop()); }
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [animate, start, quest.doneMin, quest.completed]);
-  const percent = Math.min(100, Math.round((100 * shown) / quest.targetMin));
-  const doneNow = animate ? popped || (quest.completed && start >= quest.targetMin) : quest.completed;
+  }, [animate, start, quest.done, quest.completed]);
+  const percent = Math.min(100, Math.round((100 * shown) / quest.target));
+  const doneNow = animate ? popped || (quest.completed && start >= quest.target) : quest.completed;
 
   return (
     <li className="flex items-center gap-3 py-3">
       <SubjectGlyph glyph={quest.glyph as Glyph} color={quest.color} size="md" />
       <div className="min-w-0 flex-1">
         <p className="text-[14.5px] font-extrabold leading-tight text-slate-900 dark:text-white">
-          Fais {quest.targetMin} min de {quest.title}
+          Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}
         </p>
         <div className="mt-1.5 flex items-center gap-2">
-          <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.targetMin} aria-valuenow={shown}>
+          <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.target} aria-valuenow={shown}>
             {/* Remplissage à pleine hauteur (le reflet est posé par-dessus, sans marge qui décale la barre) */}
             {shown > 0 && (
               <div className="absolute inset-y-0 left-0 rounded-full" style={{ width: `max(${percent}%, 14px)`, backgroundColor: quest.color }}>
@@ -191,8 +191,8 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; fromMin?: numbe
               </div>
             )}
           </div>
-          <span className="min-w-[68px] shrink-0 whitespace-nowrap text-right text-[12px] font-bold tabular-nums text-slate-500 dark:text-slate-400">
-            {shown} / {quest.targetMin} min
+          <span className="min-w-[36px] shrink-0 whitespace-nowrap text-right text-[13px] font-extrabold tabular-nums text-slate-500 dark:text-slate-400">
+            {shown} / {quest.target}
           </span>
         </div>
       </div>
@@ -210,7 +210,7 @@ const TAPS = 3;
  */
 export const ChestOpening: React.FC<{
   userId: string;
-  quest: Pick<QuestProgress, 'subjectKey' | 'targetMin'>;
+  quest: Pick<QuestProgress, 'subjectKey' | 'target'>;
   onClose: () => void;
   /** Aperçu sans serveur (tests visuels) ; `previewTaps` : nombre de touches déjà faites */
   preview?: ChestResult;
@@ -220,18 +220,18 @@ export const ChestOpening: React.FC<{
   const [path, setPath] = useState<ChestRarity[] | null>(null);
   const [taps, setTaps] = useState(previewTaps || 0);
   const [error, setError] = useState('');
-  const { subjectKey, targetMin } = quest;
+  const { subjectKey, target } = quest;
 
   useEffect(() => {
     let alive = true;
     (async () => {
       const r = preview
         ? { chest: preview, alreadyOpened: true, gold: undefined as number | undefined, error: undefined as string | undefined }
-        : await (await import('../../services/friendsApi')).openQuestChest(subjectKey, targetMin);
+        : await (await import('../../services/friendsApi')).openQuestChest(subjectKey, target);
       if (!alive) return;
       if (!r.chest) {
         setError(r.error === 'NOT_ENOUGH'
-          ? 'Tes minutes sont encore en vérification. Réessaie dans un instant.'
+          ? 'Ta dernière mini-leçon est encore en vérification. Réessaie dans un instant.'
           : r.error === 'DAILY_LIMIT' ? 'Tu as déjà ouvert tes 3 coffres aujourd’hui.' : 'Pas de connexion : ton coffre t’attend, réessaie tout à l’heure.');
         return;
       }
@@ -245,7 +245,7 @@ export const ChestOpening: React.FC<{
       setPath(chestTapPath(r.chest.rarity));
     })();
     return () => { alive = false; };
-  }, [userId, subjectKey, targetMin, preview]);
+  }, [userId, subjectKey, target, preview]);
 
   const opened = taps >= TAPS && !!chest;
   const current = path ? path[Math.min(taps, TAPS)] : 'rare';
@@ -379,7 +379,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
   const seenRef = useRef<Record<string, number> | null>(null);
   if (seenRef.current === null) seenRef.current = readQuestsSeen(props.userId);
   const seen = seenRef.current;
-  const advanced = quests ? quests.some((q) => q.doneMin > (seen[q.id] || 0)) : null;
+  const advanced = quests ? quests.some((q) => q.done > (seen[q.id] || 0)) : null;
   const closedRef = useRef(false);
 
   useEffect(() => {
@@ -387,8 +387,8 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
   }, [advanced, onClose]);
 
   const done = quests ? quests.filter((q) => q.completed).length : 0;
-  const allNew = quests ? done === quests.length && quests.some((q) => (seen[q.id] || 0) < q.targetMin) : false;
-  const newChest = quests ? quests.some((q) => q.completed && (seen[q.id] || 0) < q.targetMin) : false;
+  const allNew = quests ? done === quests.length && quests.some((q) => (seen[q.id] || 0) < q.target) : false;
+  const newChest = quests ? quests.some((q) => q.completed && (seen[q.id] || 0) < q.target) : false;
   useEffect(() => {
     if (!allNew) return;
     const t = window.setTimeout(() => play(() => soundFX.playSuccessChime()), 1800);
@@ -411,7 +411,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
           {allNew ? 'Bravo ! Toutes tes quêtes du jour sont finies.' : newChest ? 'Quête finie ! Ton coffre t’attend.' : 'Tes quêtes avancent. Continue comme ça !'}
         </p>
         <ul className="mt-5 divide-y divide-slate-100 rounded-2xl border border-slate-200 px-4 dark:divide-slate-800 dark:border-slate-800">
-          {quests.map((q) => <QuestRow key={q.id} userId={props.userId} quest={q} fromMin={seen[q.id] || 0} animate />)}
+          {quests.map((q) => <QuestRow key={q.id} userId={props.userId} quest={q} from={seen[q.id] || 0} animate />)}
         </ul>
         <p className="mt-4 text-center text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
           Chaque quête finie te donne un coffre. Touche-le 3 fois : il peut devenir Super Rare, Épique ou même Légendaire !

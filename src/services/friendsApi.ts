@@ -269,11 +269,11 @@ export interface DailyChest {
   itemId?: string;
 }
 /**
- * Ouvre le coffre d'une quête finie (minutes vérifiées et tirage faits par le serveur).
- * Erreurs : NOT_ENOUGH (minutes pas encore reçues), DAILY_LIMIT, BAD_QUEST.
+ * Ouvre le coffre d'une quête finie (mini-leçons vérifiées et tirage faits par le serveur).
+ * Erreurs : NOT_ENOUGH (mini-leçons pas encore reçues), DAILY_LIMIT, BAD_QUEST.
  */
-export async function openQuestChest(subjectKey: string, targetMin: number): Promise<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean; error?: string }> {
-  const r = await call<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean }>({ action: 'daily_chest', subjectKey, targetMin });
+export async function openQuestChest(subjectKey: string, target: number): Promise<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean; error?: string }> {
+  const r = await call<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean }>({ action: 'daily_chest', subjectKey, target });
   return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
 }
 

@@ -1,14 +1,15 @@
 /**
  * Quêtes du jour (fondateur, 2026-12-08, sur le modèle de Duolingo).
  *
- * - Chaque jour, 3 nouvelles quêtes « Fais X min de <matière> », 30 à 45 min en tout.
+ * - Chaque jour, 3 nouvelles quêtes « Fais N mini-leçons de <matière> » (2 ou 3 chacune ; 2026-12-09 :
+ *   le fondateur a remplacé les minutes, trop longues, par un nombre de mini-leçons).
  * - Avec un emploi du temps : les matières du prochain jour de classe (demain ; le vendredi et le samedi,
  *   celles du lundi), les moins travaillées d'abord. Sans emploi du temps : les matières les moins
  *   travaillées ces 14 derniers jours (l'élève ne choisit pas), plus une quête « Importe ton emploi du temps ».
- * - La progression est automatique : ce sont les minutes de travail réel par matière déjà comptées par
- *   le chrono des mini-leçons (studyChrono). L'élève n'a rien à lancer.
+ * - La progression est automatique : chaque mini-leçon terminée dans la matière compte (questTime).
+ *   L'élève n'a rien à lancer.
  * - Les quêtes du jour sont figées à leur premier calcul : elles ne changent pas dans la journée.
- * - Récompenses (20 pièces par quête, coffre quand les 3 sont finies) : données par le serveur (étape 2).
+ * - Récompense : un coffre par quête finie, tiré et donné par le serveur.
  */
 import type { ClassSlot, Subject } from '../types';
 import type { CurriculumGradeLevel } from './curriculum/types';
@@ -16,14 +17,14 @@ import type { SubjectCardModel } from './curriculum/mastery';
 import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
 import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
-import { GOLD_EVENT, QUEST_EVENT, questSeconds } from './questTime';
+import { GOLD_EVENT, QUEST_EVENT, questLessons } from './questTime';
 
-export { addQuestTime, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
+export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
 export const QUEST_COUNT = 3;
 export const IMPORT_QUEST_GOLD = 20;
-/** Minutes par quête selon le total du jour (30 à 45 min). */
-const SPLITS: number[][] = [[10, 10, 10], [15, 10, 10], [15, 15, 10], [15, 15, 15]];
+/** Mini-leçons par quête selon le jour (6 à 9 en tout). */
+const SPLITS: number[][] = [[2, 2, 2], [3, 2, 2], [3, 3, 2], [3, 3, 3]];
 
 export interface DailyQuest {
   id: string;
@@ -31,7 +32,8 @@ export interface DailyQuest {
   title: string;
   color: string;
   glyph: string;
-  targetMin: number;
+  /** Nombre de mini-leçons à faire. */
+  target: number;
   /** Pourquoi cette matière : cours au prochain jour de classe, ou matière délaissée. */
   reason: 'cours' | 'peu_travaille';
 }
@@ -44,7 +46,8 @@ export interface QuestDay {
 }
 
 export interface QuestProgress extends DailyQuest {
-  doneMin: number;
+  /** Mini-leçons faites aujourd'hui (plafonné à target). */
+  done: number;
   percent: number;
   completed: boolean;
 }
@@ -129,7 +132,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
       title: card.title,
       color: card.color,
       glyph: card.glyph,
-      targetMin: split[i],
+      target: split[i],
       reason,
     })),
   };
@@ -138,8 +141,8 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
 // ---------------------------------------------------------------------------
 // Quêtes figées pour la journée, et progression
 // ---------------------------------------------------------------------------
-const DAY_KEY = (uid: string) => `konan_quests_v1_${uid}`;
-const SEEN_KEY = (uid: string) => `konan_quests_seen_v1_${uid}`;
+const DAY_KEY = (uid: string) => `konan_quests_v2_${uid}`;
+const SEEN_KEY = (uid: string) => `konan_quests_seen_v2_${uid}`;
 
 function readJson<T>(key: string): T | null {
   try {
@@ -184,21 +187,21 @@ export function savedDailyQuests(uid: string, today: string = localYmd()): Quest
   return saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
 }
 
-/** Minutes faites aujourd'hui dans la matière de chaque quête. */
+/** Mini-leçons faites aujourd'hui dans la matière de chaque quête. */
 export function questProgress(uid: string, day: QuestDay, today: string = localYmd()): QuestProgress[] {
   return day.quests.map((q) => {
-    const doneMin = Math.min(q.targetMin, Math.floor(questSeconds(uid, q.subjectKey, today) / 60));
-    return { ...q, doneMin, percent: Math.round((100 * doneMin) / q.targetMin), completed: doneMin >= q.targetMin };
+    const done = Math.min(q.target, questLessons(uid, q.subjectKey, today));
+    return { ...q, done, percent: Math.round((100 * done) / q.target), completed: done >= q.target };
   });
 }
 
-/** Minutes déjà montrées à l'élève sur l'écran « Quêtes du jour » (pour animer de l'ancien au nouveau). */
+/** Mini-leçons déjà montrées à l'élève sur l'écran « Quêtes du jour » (pour animer de l'ancien au nouveau). */
 export function readQuestsSeen(uid: string, today: string = localYmd()): Record<string, number> {
   const saved = readJson<{ ymd: string; seen: Record<string, number> }>(SEEN_KEY(uid));
   return saved && saved.ymd === today && saved.seen ? saved.seen : {};
 }
 export function markQuestsSeen(uid: string, progress: QuestProgress[], today: string = localYmd()): void {
-  writeJson(SEEN_KEY(uid), { ymd: today, seen: Object.fromEntries(progress.map((p) => [p.id, p.doneMin])) });
+  writeJson(SEEN_KEY(uid), { ymd: today, seen: Object.fromEntries(progress.map((p) => [p.id, p.done])) });
 }
 
 // ---------------------------------------------------------------------------
@@ -274,5 +277,5 @@ export function questsAdvanced(uid: string, today: string = localYmd()): boolean
   const day = savedDailyQuests(uid, today);
   if (!day) return false;
   const seen = readQuestsSeen(uid, today);
-  return questProgress(uid, day, today).some((p) => p.doneMin > (seen[p.id] || 0));
+  return questProgress(uid, day, today).some((p) => p.done > (seen[p.id] || 0));
 }

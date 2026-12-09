@@ -1,9 +1,9 @@
 /**
  * Quêtes du jour (2026-12-08) : chaque quête finie donne un coffre, tiré par le serveur après vérification.
  *
- * Le travail est vérifié avec les minutes que le serveur de la ligue a lui-même comptées : chaque
- * mini-leçon validée ajoute sa durée à sa matière pour la journée (`daySubjSec`, api/_leagueRules.js).
- * Le coffre d'une quête « X min de <matière> » ne s'ouvre que si ces minutes y sont (avec 20 % de marge),
+ * Le travail est vérifié avec les mini-leçons que le serveur de la ligue a lui-même comptées : chaque
+ * mini-leçon validée compte pour sa matière dans la journée (`daySubjCount`, api/_leagueRules.js).
+ * Le coffre d'une quête « Fais N mini-leçons de <matière> » ne s'ouvre que si ces mini-leçons y sont,
  * au plus 3 coffres par jour, un seul par quête. Quête « Importe ton emploi du temps » : 20 pièces une seule
  * fois dans la vie du compte, si l'emploi du temps est bien enregistré sur la fiche de l'élève.
  * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league).
@@ -14,8 +14,6 @@ import { INITIAL_GOLD } from './_quests.js';
 
 export const IMPORT_QUEST_GOLD = 20;
 export const MAX_DAILY_QUESTS = 3;
-/** Le serveur accepte la quête dès 80 % des minutes demandées (petits écarts de chrono entre appli et serveur). */
-const TOLERANCE = 0.8;
 
 const dayKeyOf = (ms) => new Date(ms).toISOString().slice(0, 10);
 
@@ -90,15 +88,15 @@ export function chestContent(row, ctx, rand = Math.random) {
 }
 
 /**
- * Ouvre le coffre d'une quête finie : vérifie les minutes, tire le contenu, le donne. Une seule fois par quête.
+ * Ouvre le coffre d'une quête finie : vérifie les mini-leçons, tire le contenu, le donne. Une seule fois par quête.
  * Le tirage est fait ici, par le serveur : impossible de choisir son coffre depuis le téléphone.
  * @returns {{ chest, gold } | { error, ... }}  erreurs : BAD_QUEST, ALREADY_OPENED (avec chest), DAILY_LIMIT, NOT_ENOUGH
  */
-export async function openQuestChest(db, uid, { subjectKey, targetMin, unlimitedEnergy = false }, nowMs = Date.now(), rand = Math.random) {
+export async function openQuestChest(db, uid, { subjectKey, target: targetIn, unlimitedEnergy = false }, nowMs = Date.now(), rand = Math.random) {
   const key = String(subjectKey || '');
-  const target = Math.round(Number(targetMin));
+  const target = Math.round(Number(targetIn));
   if (!/^[a-z0-9_:\-]{2,60}$/i.test(key)) return { error: 'BAD_QUEST' };
-  if (!Number.isFinite(target) || target < 5 || target > 30) return { error: 'BAD_QUEST' };
+  if (!Number.isFinite(target) || target < 1 || target > 10) return { error: 'BAD_QUEST' };
   const { PREMIUM_ITEM_PRICES, ITEM_GENDER, normalizeUnlockedItems } = await import('./_avatar.js');
   const { ENERGY_MAX, ENERGY_UNIT_MS } = await import('./_leagueRules.js');
   const today = dayKeyOf(nowMs);
@@ -113,8 +111,8 @@ export async function openQuestChest(db, uid, { subjectKey, targetMin, unlimited
     const chests = chestsOf(p, today);
     if (chests[key]) return { error: 'ALREADY_OPENED', chest: chests[key], gold };
     if (Object.keys(chests).length >= MAX_DAILY_QUESTS) return { error: 'DAILY_LIMIT', gold };
-    const seconds = p.dayKey === today && p.daySubjSec && typeof p.daySubjSec === 'object' ? Number(p.daySubjSec[key]) || 0 : 0;
-    if (!pSnap.exists || seconds < target * 60 * TOLERANCE) return { error: 'NOT_ENOUGH', gold, minutes: Math.floor(seconds / 60) };
+    const lessons = p.dayKey === today && p.daySubjCount && typeof p.daySubjCount === 'object' ? Number(p.daySubjCount[key]) || 0 : 0;
+    if (!pSnap.exists || lessons < target) return { error: 'NOT_ENOUGH', gold, lessons };
 
     const energyNow = !Number.isFinite(p.energy) || !p.energyAt
       ? ENERGY_MAX

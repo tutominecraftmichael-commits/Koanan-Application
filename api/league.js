@@ -299,7 +299,7 @@ export default async function handler(req, res) {
         const tier = admin ? 'pro' : await serverPlanTier(db, uid, userSnap.exists ? userSnap.data() : {});
         out = await openQuestChest(db, uid, {
           subjectKey: str(String(body.subjectKey || ''), 60),
-          targetMin: body.targetMin,
+          target: body.target,
           unlimitedEnergy: tier === 'pro' || tier === 'plus',
         });
       }

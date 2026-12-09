@@ -290,6 +290,8 @@ export interface NavbarProps {
   /** Énergie ⚡ affichée en haut à droite (null : pas d'icône d'exercices pour cet élève) */
   energy?: { value: number; unlimited: boolean } | null;
   onOpenExercises?: () => void;
+  /** Sac à dos des matières, affiché à côté de l'avatar (KONAN V2, 2026-12-09) */
+  subjectBackpack?: React.ReactNode;
 }
 
 /** Icône KONAN (le cube) pour l'onglet Accueil de la barre du bas. */
@@ -348,6 +350,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   questNotices = [],
   incomingQuests = [],
   onRespondQuest,
+  subjectBackpack,
   onOpenQuest,
   onRefreshNotifications,
   onAcceptInvitation,
@@ -601,6 +604,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                 alt="Mon personnage"
               />
             </button>
+          )}
+
+          {/* Sac à dos des matières, juste à côté de l'avatar (téléphone) */}
+          {isAppView && userAccount?.isLoggedIn && subjectBackpack && (
+            <div className="lg:hidden mr-auto ml-1 flex items-center">{subjectBackpack}</div>
           )}
 
           {/* Logo & Brand (sur téléphone, remplacé par la photo de profil une fois dans l'appli) */}

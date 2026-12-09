@@ -136,7 +136,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
           <li key={p.id} ref={flips ? nodeRef : arrives ? nextRef : undefined} className="relative flex gap-3.5">
             {/* Trait vertical vers la mini-leçon suivante (il descend après l'animation) */}
             {!isLast && (
-              <span aria-hidden="true" className="absolute left-[23px] top-[50px] bottom-0 w-[2px] overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+              <span aria-hidden="true" className="absolute left-[23px] top-[46px] bottom-0 w-[2px] overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                 {lineDone && <span className={`absolute inset-0 rounded-full ${flips ? 'konan-line-grow' : ''}`} style={{ backgroundColor: color }} />}
               </span>
             )}
@@ -144,7 +144,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
               type="button"
               onClick={() => (reachable ? onOpen(p) : onLocked?.(p))}
               aria-label={`Mini-leçon ${i + 1} : ${p.title}${p.status === 'locked' ? ' (verrouillée)' : ''}`}
-              className="group relative z-[1] flex w-full items-center gap-3.5 pb-4 text-left cursor-pointer"
+              className="group relative z-[1] flex w-full items-start gap-3.5 pb-4 text-left cursor-pointer"
             >
               <span className={`relative shrink-0 ${arrives ? 'konan-node-arrive' : ''}`}>
                 {p.status === 'next' && (
@@ -188,7 +188,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
                 )}
               </span>
 
-              <span className="min-w-0 flex-1">
+              <span className="flex min-h-12 min-w-0 flex-1 flex-col justify-center">
                 <span className={`block text-[14px] leading-snug ${
                   p.status === 'locked' ? 'font-semibold text-slate-400 dark:text-slate-500' : p.status === 'next' ? 'font-extrabold text-slate-900 dark:text-white' : 'font-semibold text-slate-800 dark:text-slate-200'
                 }`}>
@@ -205,7 +205,7 @@ export const LessonPath: React.FC<Props> = ({ points, color, onOpen, onLocked })
               </span>
 
               {p.status === 'next' && (
-                <span className={`shrink-0 inline-flex items-center gap-1 rounded-xl px-3 py-2 text-[12px] font-extrabold text-white ${arrives ? 'konan-late-in' : ''}`} style={{ backgroundColor: color }}>
+                <span className={`shrink-0 self-center inline-flex items-center gap-1 rounded-xl px-3 py-2 text-[12px] font-extrabold text-white ${arrives ? 'konan-late-in' : ''}`} style={{ backgroundColor: color }}>
                   <Play className="h-3.5 w-3.5 fill-current" />
                   Commencer
                 </span>

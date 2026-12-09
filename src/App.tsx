@@ -158,6 +158,8 @@ const ExamQcmView = lazyView(() => import('./features/exam/ExamQcmView').then(m 
 const ExamSujetView = lazyView(() => import('./features/exam/ExamSujetView').then(m => m.ExamSujetView));
 // KONAN V2 : accueil (chemin du chapitre en cours) et section Matières (cartes + carte des chapitres)
 const loadHomeV2 = () => import('./features/v2/HomeV2').then(m => m.HomeV2);
+// Sac à dos des matières (en haut, à côté de l'avatar) : chargé à part, rien ne s'affiche avant
+const SubjectBackpack = React.lazy(() => import('./features/v2/SubjectBackpack').then(m => ({ default: m.SubjectBackpack })));
 const loadMatieresV2 = () => import('./features/v2/MatieresV2').then(m => m.MatieresV2);
 const HomeV2 = lazyView(loadHomeV2);
 const MatieresV2 = lazyView(loadMatieresV2);
@@ -165,7 +167,7 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
-import { addQuestTime, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
+import { addQuestLesson, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
@@ -2959,6 +2961,15 @@ export function App() {
             unlimited: hasUnlimitedEnergy(exercisePlan),
           } : null}
           onOpenExercises={() => setIsExerciseOpen(true)}
+          subjectBackpack={gradeHasGuidedCourses ? (
+            <Suspense fallback={null}>
+              <SubjectBackpack
+                userId={state.userAccount?.googleId || 'local_student'}
+                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                onPicked={() => { if (activeView !== 'dashboard') setActiveView('dashboard'); }}
+              />
+            </Suspense>
+          ) : null}
           totalStudySessions={state.studySessions?.length || 0}
           completedSessions={state.studySessions ? state.studySessions.filter(s => s.completed).length : 0}
           pendingInvitations={pendingInvitations}
@@ -3116,7 +3127,6 @@ export function App() {
             onOpenKeyConsumed={() => setMatiereOpenKey(null)}
             onLaunchLesson={handleLaunchMapLesson}
             onUnlockPassed={(info) => {
-              addQuestTime(state.userAccount?.googleId || 'local_student', info.subjectKey, info.seconds, 20 * 60);
               updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification);
             }}
             onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
@@ -3352,8 +3362,8 @@ export function App() {
               const firstTimeToday = markPointDoneToday(uid, pointId);
               recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
               if (stats.total > 0) {
-                // Quêtes du jour : la durée de la mini-leçon compte pour sa matière (même chiffre que le serveur)
-                addQuestTime(uid, key, stats.seconds, 30 * 60);
+                // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
+                if (stats.total >= 2) addQuestLesson(uid, key);
                 updateGamification((prev) => awardMiniLesson(prev.gamification, {
                   subjectKey: key,
                   pointId,

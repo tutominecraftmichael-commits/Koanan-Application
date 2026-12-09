@@ -13,6 +13,7 @@ import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { KoneNudgeBubble } from './KoneNudgeBubble';
 import { DailyQuestsCard } from './DailyQuests';
+import { SUBJECT_PICK_EVENT } from './SubjectBackpack';
 import type { ClassSlot, Subject } from '../../types';
 import { closeKoneNudge, nudgeTargetPoint, pickKoneNudge, type KoneNudge } from '../../lib/koneNudge';
 
@@ -63,6 +64,13 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
       document.removeEventListener('visibilitychange', update);
     };
   }, [userId]);
+
+  // Matière choisie dans le sac à dos (en haut de l'écran)
+  useEffect(() => {
+    const onPick = (e: Event) => setKey((e as CustomEvent<{ key: string }>).detail?.key || readLastSubject());
+    window.addEventListener(SUBJECT_PICK_EVENT, onPick);
+    return () => window.removeEventListener(SUBJECT_PICK_EVENT, onPick);
+  }, []);
 
   const card = useMemo(() => (cards ? pickCard(cards, key) : undefined), [cards, key]);
   const track = card ? card.tracks.find((t) => t.volet === card.next?.volet) || card.tracks.find((t) => !t.positioned) || card.tracks[0] : undefined;
@@ -118,10 +126,6 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
 
   return (
     <div className="mx-auto w-full max-w-xl">
-      {firstName && (
-        <p className="mb-3 px-1 text-[13px] font-semibold text-slate-500 dark:text-slate-400">Bonjour {firstName}</p>
-      )}
-
       {nudge && (
         <KoneNudgeBubble
           nudge={nudge}
@@ -129,32 +133,6 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
           onLaunch={nudgeLaunch}
           onLater={nudgeLater}
         />
-      )}
-
-      {/* Choix rapide de la matière */}
-      {cards.length > 1 && (
-        <div className="-mx-3 mb-3 flex gap-2 overflow-x-auto px-3 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="tablist" aria-label="Matières">
-          {cards.map((c) => {
-            const active = c.key === card.key;
-            return (
-              <button
-                key={c.key}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => { click(); setKey(c.key); rememberLastSubject(c.key); }}
-                className={`flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-[12.5px] font-bold transition-colors cursor-pointer ${
-                  active
-                    ? 'border-transparent bg-slate-900 text-white dark:bg-white dark:text-slate-900'
-                    : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
-                }`}
-              >
-                <span className="h-2 w-2 rounded-full" style={{ backgroundColor: c.color }} aria-hidden="true" />
-                {c.title}
-              </button>
-            );
-          })}
-        </div>
       )}
 
       {/* Carte de la matière (croquis : « MATHÉMATIQUES · Chapitre 1 ») */}
