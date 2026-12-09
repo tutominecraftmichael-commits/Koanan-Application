@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, Suspense } from 'react';
 import { createPortal } from 'react-dom';
 import { 
   Clock,
@@ -28,7 +28,7 @@ import {
   AnimatedSubjectsIcon,
   AnimatedScheduleIcon,
 } from '../common/AnimatedNavIcons';
-import { BarChart3, BookOpen, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, Trophy, UserRound, Zap } from 'lucide-react';
+import { BarChart3, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, Trophy, UserRound, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 
@@ -305,11 +305,11 @@ const KonanTabIcon: React.FC<{ isActive?: boolean; className?: string }> = ({ is
 );
 const lucideTab = (Icon: React.FC<{ className?: string; strokeWidth?: number }>) =>
   ({ className }: { isActive?: boolean; className?: string }) => <Icon className={className} strokeWidth={2.2} />;
-const SubjectsTabIcon = lucideTab(BookOpen);
 const LeagueTabIcon = lucideTab(Trophy);
 const ScheduleTabIcon = lucideTab(Clock);
 
 const SEEN_NOTIFICATIONS_KEY = 'konan_seen_notification_ids';
+// Fil de la communauté (onglet Notifications) : chargé seulement quand on l'ouvre ActivityFeed = React.lazy(() => import('../../features/v2/ActivityFeed').then((m) => ({ default: m.ActivityFeed })));
 
 export const Navbar: React.FC<NavbarProps> = ({
   activeView,
@@ -541,10 +541,10 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'schedule' as ActiveAppView, label: t('navSchedule', lang), component: AnimatedScheduleIcon, icon: AnimatedScheduleIcon },
   ];
 
-  // Barre du bas (téléphone), dans l'ordre du croquis V2 : Accueil, Matières, Ligue, EDT, « … »
+  // Barre du bas (téléphone) : Accueil, Ligue, EDT, Notifications, « … » (2026-12-09 : la cloche remplace
+  // « Matières », que le sac à dos à côté de l'avatar remplace)
   const mobileItems: Array<{ id: ActiveAppView; label: string; icon: React.FC<{ isActive?: boolean; className?: string }> }> = [
     { id: 'dashboard', label: 'Accueil', icon: KonanTabIcon },
-    { id: 'matieres', label: 'Matières', icon: SubjectsTabIcon },
     { id: 'league', label: 'Ligue', icon: LeagueTabIcon },
     { id: 'schedule', label: 'EDT', icon: ScheduleTabIcon },
   ];
@@ -745,7 +745,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       setIsBellRinging(true);
                       setTimeout(() => setIsBellRinging(false), 800);
                     }}
-                    className="group relative p-1.5 sm:p-2 rounded-xl border text-xs font-semibold transition-all cursor-pointer flex items-center justify-center bg-slate-100 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-slate-900/80 dark:text-slate-300 dark:border-slate-800 dark:hover:text-white dark:hover:border-slate-700 active:scale-95 shrink-0"
+                    className="group relative p-1.5 sm:p-2 rounded-xl border text-xs font-semibold transition-all cursor-pointer hidden sm:flex items-center justify-center bg-slate-100 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-slate-900/80 dark:text-slate-300 dark:border-slate-800 dark:hover:text-white dark:hover:border-slate-700 active:scale-95 shrink-0"
                     title={hasUnreadNotifications ? 'Nouvelles notifications non lues' : 'Notifications'}
                     aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
                   >
@@ -922,25 +922,17 @@ export const Navbar: React.FC<NavbarProps> = ({
 
                   {/* Mobile Portal Dropdown Menu for Notifications (Immune to header overflow & clipping) */}
                   {isNotificationsOpen && typeof document !== 'undefined' && createPortal(
-                    <div className="fixed inset-0 z-[99999] sm:hidden flex flex-col items-center justify-start pt-16 px-3">
-                      {/* Semi-transparent backdrop */}
-                      <div 
-                        className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-150"
-                        onClick={() => setIsNotificationsOpen(false)}
-                        aria-hidden="true"
-                      />
-                      
-                      {/* Centered Modal Card on Mobile */}
-                      <div 
-                        ref={mobileNotificationsMenuRef}
-                        className="relative w-full max-w-sm rounded-2xl bg-white border border-slate-200 shadow-2xl p-4 z-10 animate-in fade-in zoom-in-95 duration-150 space-y-3 dark:bg-slate-900 dark:border-slate-700/80"
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        <div className="flex items-center justify-between pb-2 border-b border-slate-200 dark:border-slate-800 text-xs">
-                          <span className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
-                            <Bell className="w-4 h-4 text-amber-500 dark:text-amber-400" />
-                            Notifications & Invitations
-                          </span>
+                    // Téléphone (2026-12-09) : onglet « Notifications » de la barre du bas, en page entière,
+                    // avec mes notifications puis le fil de la communauté (la barre du bas reste visible)
+                    <div
+                      ref={mobileNotificationsMenuRef}
+                      className="fixed inset-0 z-[45] sm:hidden overflow-y-auto bg-slate-50 dark:bg-slate-950 pt-safe pb-[calc(88px+env(safe-area-inset-bottom))] animate-in fade-in duration-150"
+                      role="dialog"
+                      aria-label="Notifications"
+                    >
+                      <div className="mx-auto w-full max-w-xl px-3.5 pt-4 space-y-3">
+                        <div className="flex items-center justify-between pb-1 text-xs">
+                          <h1 className="text-[22px] font-black tracking-tight text-slate-900 dark:text-white">Notifications</h1>
                           <div className="flex items-center gap-2">
                             {hasClearableFriendNotices && onClearFriendNotices && (
                               <button
@@ -967,13 +959,13 @@ export const Navbar: React.FC<NavbarProps> = ({
                           </div>
                         </div>
 
+                        <h2 className="text-[13px] font-black uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Pour toi</h2>
                         {activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
-                          <div className="py-6 text-center text-xs text-slate-500 dark:text-slate-400">
-                            <Bell className="w-7 h-7 mx-auto text-slate-400 dark:text-slate-600 mb-2 opacity-50" />
-                            <p>Aucune notification pour le moment.</p>
+                          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+                            Rien de nouveau pour toi : invitations, demandes d’amis et quêtes en duo arrivent ici.
                           </div>
                         ) : (
-                          <div className="space-y-2.5 max-h-[60vh] overflow-y-auto custom-scrollbar">
+                          <div className="space-y-2.5">
                             {/* Quêtes d'XP en duo : invitations, relances, réussites */}
                             {effectiveQuestNotices.map((n) => (
                               <QuestNoticeItem key={`mob-${n.id}`} notice={n} onRespond={onRespondQuest} onOpen={() => { setIsNotificationsOpen(false); onOpenQuest?.(); }} />
@@ -1100,6 +1092,13 @@ export const Navbar: React.FC<NavbarProps> = ({
                             })}
                           </div>
                         )}
+
+                        {/* Fil de la communauté : réussites du monde entier (chargé à part) */}
+                        <div className="pt-3">
+                          <Suspense fallback={null}>
+                            <ActivityFeed isLoggedIn={Boolean(userAccount?.isLoggedIn)} />
+                          </Suspense>
+                        </div>
                       </div>
                     </div>,
                     document.body
@@ -1252,7 +1251,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="grid grid-cols-5 items-center max-w-md mx-auto h-[68px]">
           {mobileItems.map((item) => {
             const Icon = item.icon;
-            const isActive = activeView === item.id;
+            const isActive = activeView === item.id && !isNotificationsOpen;
             const activeColor = item.id === 'league'
               ? 'text-amber-700 dark:text-[#F5C451]'
               : item.id === 'dashboard'
@@ -1280,6 +1279,29 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
             );
           })}
+          {/* Notifications : mes notifications + fil de la communauté (page entière) */}
+          <button
+            type="button"
+            onClick={() => {
+              soundFX.playCheckmarkPop();
+              if (!userAccount?.isLoggedIn && !isDemoMode) { onNavigate('auth'); return; }
+              setIsNotificationsOpen(true);
+              onRefreshNotifications?.();
+            }}
+            aria-current={isNotificationsOpen ? 'page' : undefined}
+            aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
+            className={`flex flex-col items-center justify-center gap-[3px] w-full h-full cursor-pointer transition-colors ${
+              isNotificationsOpen ? 'text-amber-600 dark:text-amber-300 font-extrabold' : 'text-slate-500 dark:text-[#8B96A8] font-bold hover:text-slate-800 dark:hover:text-slate-200'
+            }`}
+          >
+            <span className="relative">
+              <Bell className={`w-[22px] h-[22px] ${isBellRinging && !isNotificationsOpen ? 'animate-bell-ring text-amber-500' : ''}`} strokeWidth={2.2} />
+              {hasUnreadNotifications && !isNotificationsOpen && (
+                <span className="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-rose-500 ring-2 ring-white dark:ring-[#0D1322]" aria-hidden="true" />
+              )}
+            </span>
+            <span className="text-[10px] leading-none tracking-tight">Notifications</span>
+          </button>
           {/* « … » : tableau de bord, planning, stats, réglages des matières, boutique, profil */}
           <button
             type="button"

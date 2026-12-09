@@ -141,7 +141,7 @@ export async function openQuestChest(db, uid, { subjectKey, target: targetIn, un
       chest.energyAfter = playerUpdate.energy;
     }
     tx.update(playerRef, playerUpdate);
-    return { chest, gold: nextGold };
+    return { chest, gold: nextGold, openedToday: Object.keys(nextChests).length };
   });
 }
 

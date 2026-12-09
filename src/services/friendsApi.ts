@@ -284,6 +284,43 @@ export async function fetchDailyQuestState(): Promise<{ chests: Record<string, D
   return { chests: r.data.chests && typeof r.data.chests === 'object' ? r.data.chests : {}, importClaimed: Boolean(r.data.importClaimed), gold: r.data.gold };
 }
 
+// ---------------------------------------------------------------------------
+// Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime », commentaires entre amis
+// ---------------------------------------------------------------------------
+export interface FeedComment { name: string; text: string; at: number; mine: boolean }
+export interface FeedItem {
+  id: string;
+  name: string;
+  konanId: string;
+  avatarConfig: AvatarConfig | null;
+  kind: 'perfect' | 'streak' | 'lessons' | 'chest' | 'quests' | string;
+  text: string;
+  at: number;
+  likeCount: number;
+  liked: boolean;
+  comments: FeedComment[];
+  canComment: boolean;
+  relation: 'me' | 'friend' | 'league' | 'world';
+}
+
+export async function fetchFeed(): Promise<{ items: FeedItem[]; shareFeed: boolean } | null> {
+  const r = await call<{ items?: FeedItem[]; shareFeed?: boolean }>({ action: 'feed_list' });
+  if (!r.ok || !r.data) return null;
+  return { items: Array.isArray(r.data.items) ? r.data.items : [], shareFeed: r.data.shareFeed !== false };
+}
+export async function likeFeedItem(id: string, like: boolean): Promise<{ liked?: boolean; likeCount?: number; error?: string }> {
+  const r = await call<{ liked?: boolean; likeCount?: number }>({ action: 'feed_like', id, like });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+export async function commentFeedItem(id: string, text: string): Promise<{ comment?: FeedComment; error?: string }> {
+  const r = await call<{ comment?: FeedComment }>({ action: 'feed_comment', id, text });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+export async function setFeedSharing(share: boolean): Promise<boolean> {
+  const r = await call<{ shareFeed?: boolean }>({ action: 'feed_share', share });
+  return r.ok;
+}
+
 export async function fetchQuestState(): Promise<FriendApiResult<QuestState>> {
   const r = await call<Partial<QuestState>>({ action: 'quest_state' });
   if (!r.ok) return { ok: false, error: r.error || 'UNKNOWN' };

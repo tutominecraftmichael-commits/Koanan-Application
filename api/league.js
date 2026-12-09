@@ -18,6 +18,7 @@ import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { nextNameChangeAt } from './_nameRules.js';
 import { serverPlanTier } from './_subscriptionStore.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
+import { feedComment, feedEventsFromSync, feedLike, feedList, postFeedItems, setShareFeed } from './_feed.js';
 import { clearFriendNotices, friendsState, konanIdFromUid, normalizeKonanId, publicProfile, removeFriend, respondFriendRequest, savePrivacy, sendFriendRequest } from './_friends.js';
 import {
   cancelFriendQuest, claimQuestReward, ensureUserGold, getQuestState, nudgeQuestPartner, proposeFriendQuest, recordQuestXp, respondFriendQuest,
@@ -174,13 +175,19 @@ export async function syncPlayer(db, uid, body, user, nowMs = Date.now(), opts =
     tx.set(playerRef, next);
     // Quête en duo : tous les XP vérifiés (leçons et entraînement) comptent dans la quête active
     const validQuestXp = Math.max(0, Number(applied.xpGained) || 0);
-    return { next, accepted: applied.accepted, rejected: applied.rejected, validQuestXp };
+    return { next, prev, accepted: applied.accepted, rejected: applied.rejected, validQuestXp };
   });
 
   // Quête d'XP en duo : les XP vérifiés (leçons + entraînement) incrémentent la quête active de la semaine
   if (result.validQuestXp > 0) {
     await recordQuestXp(db, uid, result.validQuestXp, nowMs).catch((e) => console.warn('[quests/xp]', e?.message || e));
   }
+
+  // Fil de la communauté : réussites détectées ici (XP vérifiés), prénom + avatar seulement
+  try {
+    const feedItems = feedEventsFromSync(result.prev, result.next, body.events, result.accepted, nowMs);
+    if (feedItems.length) await postFeedItems(db, uid, feedItems, { name: result.next.displayName, konanId: result.next.konanId, avatarConfig: result.next.avatarConfig }, nowMs);
+  } catch (e) { console.warn('[feed]', e?.message || e); }
 
   // Place dans un groupe : toute classe admise dans la ligue
   let player = result.next;
@@ -302,6 +309,19 @@ export default async function handler(req, res) {
           target: body.target,
           unlimitedEnergy: tier === 'pro' || tier === 'plus',
         });
+        // Fil de la communauté : coffre Épique / Légendaire, et les 3 quêtes du jour finies
+        if (out?.chest && !out.error) {
+          const day = new Date().toISOString().slice(0, 10);
+          const items = [];
+          if (out.chest.rarity === 'legendaire' || out.chest.rarity === 'epique') {
+            items.push({ key: `chest_${str(String(body.subjectKey || ''), 60)}_${day}`, kind: 'chest', text: `a ouvert un coffre ${out.chest.rarity === 'legendaire' ? 'Légendaire' : 'Épique'}` });
+          }
+          if (out.openedToday >= 3) items.push({ key: `quests_${day}`, kind: 'quests', text: 'a fini ses 3 quêtes du jour' });
+          if (items.length) {
+            const lp = await leagueCol(db, 'league_players').doc(uid).get();
+            await postFeedItems(db, uid, items, { name: lp.get('displayName'), konanId: lp.get('konanId'), avatarConfig: lp.get('avatarConfig') }).catch(() => {});
+          }
+        }
       }
       // Coffre déjà ouvert (autre appareil) : on renvoie son contenu comme une réussite
       if (out?.error === 'ALREADY_OPENED') return send(res, 200, { success: true, alreadyOpened: true, chest: out.chest, gold: out.gold });
@@ -309,6 +329,28 @@ export default async function handler(req, res) {
       return send(res, 200, { success: true, ...out });
     } catch (err) {
       console.error('[league/daily]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
+  // Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime » pour tous, commentaires entre amis
+  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_comment', 'feed_share'];
+  if (FEED_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const id = str(String(body.id || ''), 140);
+      let out;
+      if (body.action === 'feed_list') out = await feedList(db, uid);
+      else if (body.action === 'feed_like') out = await feedLike(db, uid, id, body.like !== false);
+      else if (body.action === 'feed_share') out = await setShareFeed(db, uid, body.share === true);
+      else {
+        const lp = await leagueCol(db, 'league_players').doc(uid).get();
+        out = await feedComment(db, uid, id, body.text, { name: lp.exists ? lp.get('displayName') : '' });
+      }
+      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/feed]', err?.message || err);
       return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
     }
   }
