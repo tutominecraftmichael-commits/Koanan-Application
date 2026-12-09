@@ -153,7 +153,7 @@ const QuestChest: React.FC<{ userId: string; quest: QuestProgress; done: boolean
 };
 
 /** Une quête : matière, barre, mini-leçons faites et coffre. `from` : nombre déjà montré (la barre part de là). */
-const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; animate?: boolean }> = ({ userId, quest, from, animate }) => {
+const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; animate?: boolean; /** EDT : toucher la quête ouvre la matière */ onOpen?: (subjectKey: string) => void; showReason?: boolean }> = ({ userId, quest, from, animate, onOpen, showReason }) => {
   const start = animate && from !== undefined ? Math.min(from, quest.done) : quest.done;
   const [shown, setShown] = useState(start);
   const [popped, setPopped] = useState(false);
@@ -177,11 +177,22 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; 
 
   return (
     <li className="flex items-center gap-3 py-3">
-      <SubjectGlyph glyph={quest.glyph as Glyph} color={quest.color} size="md" />
+      {onOpen ? (
+        <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} aria-label={`Commencer ${quest.title}`} className="shrink-0 cursor-pointer">
+          <SubjectGlyph glyph={quest.glyph as Glyph} color={quest.color} size="md" />
+        </button>
+      ) : <SubjectGlyph glyph={quest.glyph as Glyph} color={quest.color} size="md" />}
       <div className="min-w-0 flex-1">
         <p className="text-[14.5px] font-extrabold leading-tight text-slate-900 dark:text-white">
-          Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}
+          {onOpen ? (
+            <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} className="text-left cursor-pointer hover:underline">
+              Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}
+            </button>
+          ) : <>Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}</>}
         </p>
+        {showReason && (
+          <p className="mt-0.5 text-[11.5px] font-bold text-slate-500 dark:text-slate-400">{quest.reason === 'cours' ? 'Tu as cours demain' : 'Matière peu travaillée'}{onOpen && !quest.completed && <> · <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} className="font-extrabold text-sky-700 dark:text-sky-300 cursor-pointer">Commencer ›</button></>}</p>
+        )}
         <div className="mt-1.5 flex items-center gap-2">
           <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.target} aria-valuenow={shown}>
             {/* Remplissage à pleine hauteur (le reflet est posé par-dessus, sans marge qui décale la barre) */}
@@ -335,6 +346,18 @@ export const ChestOpening: React.FC<{
         </div>
       )}
     </div>
+  );
+};
+
+/** Les quêtes du jour seules (EDT : « Ce soir, prépare demain »), chaque quête ouvre sa matière. */
+export const DailyQuestsList: React.FC<TimetableProps & { onOpenQuest?: (subjectKey: string) => void }> = ({ onOpenQuest, ...props }) => {
+  const quests = useQuestProgress(props);
+  if (!quests) return <div className="h-40 animate-pulse rounded-xl bg-slate-100 dark:bg-slate-800/60" aria-hidden="true" />;
+  if (!quests.length) return null;
+  return (
+    <ul className="divide-y divide-slate-100 dark:divide-slate-800">
+      {quests.map((q) => <QuestRow key={q.id} userId={props.userId} quest={q} onOpen={onOpenQuest} showReason />)}
+    </ul>
   );
 };
 

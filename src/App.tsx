@@ -169,6 +169,7 @@ const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
 import { addQuestLesson, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
+import { rememberLastSubject } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
@@ -3226,13 +3227,12 @@ export function App() {
             <TimetableV2
               userId={state.userAccount?.googleId || 'local_student'}
               grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-              preferences={state.preferences}
               subjects={state.subjects}
               classSlots={state.classSlots}
               isDemoMode={state.isDemoMode}
-              onUpdatePreferences={handleSetOrganizer}
               onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
-              onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+              // Une quête de l'EDT ouvre l'accueil sur sa matière (chapitre en cours + mini-leçons)
+              onOpenSubject={(key) => { rememberLastSubject(key); setActiveView('dashboard'); }}
               onSaveTimetable={handleSaveTimetable}
             />
           ) : (

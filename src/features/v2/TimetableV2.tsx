@@ -1,45 +1,29 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { Camera, ChevronRight, Plus, Settings2, Trash2, X } from 'lucide-react';
-import type { ClassSlot, DayOfWeek, StudyPreferences, Subject } from '../../types';
+import React, { useState } from 'react';
+import { Camera, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
+import type { ClassSlot, DayOfWeek, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import { getReviewMap, localYmd } from '../../lib/curriculum/reviewMemory';
-import { classDaysByCard } from '../../lib/dailyQuests';
-import { CANDLE_EVENT, getCandleHistory } from '../../lib/candle';
-import { HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework } from '../../lib/homework';
-import {
-  addDays,
-  buildWeekPlan,
-  clearFrozenPlan,
-  frozenTodayPlan,
-  lastWorkedFrom,
-  lessonsDoneTodayBySubject,
-  lessonsLabel,
-  MINUTES_PER_LESSON,
-  readOrganizer,
-  RHYTHMS,
-  weekdayOf,
-  type PlanItem,
-  type Rhythm,
-} from '../../lib/studyOrganizer';
-import { gridHours, hourLabel, overlaps, placeRevision, toHHMM, toMinutes, type Interval } from '../../lib/timetableLayout';
+import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
+import { localYmd } from '../../lib/curriculum/reviewMemory';
+import { addDays, weekdayOf } from '../../lib/studyOrganizer';
+import { overlaps, toHHMM, toMinutes } from '../../lib/timetableLayout';
 import { soundFX } from '../../lib/audioEffects';
 import { SubjectGlyph } from './SubjectGlyph';
-import { useSubjectCards } from './useSubjectCards';
+import { DailyQuestsList } from './DailyQuests';
 
 /**
- * Onglet EDT (refonte du 2026-12-09, « ça doit être professionnel ») : l'emploi du temps de l'école en grille
- * de la semaine, modifiable cours par cours, import par photo, et les révisions de KONAN posées dans les
- * heures libres. Sobre : pas de mascotte, pas de chrono, pas de gadgets.
+ * Onglet EDT (2026-12-09, 2e version : « ça ne doit pas ressembler à Google Calendar ») :
+ * - les 7 jours en pastilles, la journée choisie en grandes cartes de cours (lisibles sur téléphone) ;
+ * - « Ce soir, prépare demain » : les quêtes du jour (fusion révisions + quêtes, décidée le 2026-12-09),
+ *   qui disent exactement quoi travailler et pourquoi ; les autres jours, ce qu'il faudra préparer.
+ * Cours modifiables un par un, import par photo.
  */
 
 interface Props {
   userId: string;
   grade: CurriculumGradeLevel | null;
-  preferences: StudyPreferences;
   subjects: Subject[];
   classSlots: ClassSlot[];
   isDemoMode?: boolean;
-  onUpdatePreferences: (prefs: StudyPreferences) => void;
   onUploadSchedule: () => void;
   onOpenSubject: (key: string) => void;
   /** Enregistre l'emploi du temps modifié (et une matière ajoutée à la main). */
@@ -48,306 +32,190 @@ interface Props {
 
 const DAY_SHORT = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 const DAY_LONG = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
-const HOUR_PX = 46;
-const RHYTHM_TEXT: Record<Rhythm, string> = { 15: '15 min', 30: '30 min', 60: '1 h' };
 const NEW_SUBJECT_COLORS = ['#2563EB', '#7C3AED', '#0D9488', '#16A34A', '#DC2626', '#B45309', '#0284C7', '#4F46E5', '#DB2777', '#65A30D'];
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
-/** Nom court d'une matière dans une case de la grille (« Mathématiques » → « Maths »). */
-export function shortSubject(name: string): string {
-  const n = name.trim();
-  const k = n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-  if (/^math/.test(k)) return 'Maths';
-  if (/physique.*chimie|^pc$/.test(k)) return 'PC';
-  if (/histoire.*geo|^hg$/.test(k)) return 'HG';
-  if (/education physique|^eps$/.test(k)) return 'EPS';
-  if (/^philo/.test(k)) return 'Philo';
-  if (/sciences de la vie|^svt$/.test(k)) return 'SVT';
-  if (/^informatique/.test(k)) return 'Info';
-  if (/^francais/.test(k)) return 'Français';
-  if (/^anglais/.test(k)) return 'Anglais';
-  if (/^espagnol/.test(k)) return 'Espagnol';
-  if (/^allemand/.test(k)) return 'Allemand';
-  return n.length > 10 ? n.split(/[\s-]+/)[0].slice(0, 10) : n;
+/** Icône de matière d'après son nom (matières de l'emploi du temps de l'école). */
+function glyphFor(name: string): Glyph {
+  const k = name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  if (/math/.test(k)) return 'maths';
+  if (/chimie/.test(k) && !/physique/.test(k)) return 'chimie';
+  if (/physique|^pc$/.test(k)) return 'physique';
+  if (/svt|vie et de la terre|biolog/.test(k)) return 'svt';
+  if (/francais|lettre|litter/.test(k)) return 'francais';
+  if (/geograph/.test(k) && !/histoire/.test(k)) return 'geographie';
+  if (/histoire|^hg$/.test(k)) return 'histoire';
+  if (/philo/.test(k)) return 'philosophie';
+  return 'lmd';
 }
 
-interface Block extends Interval { day: number; kind: 'cours' | 'revision'; slot?: ClassSlot; color: string; title: string; detail?: string; ymd?: string }
+/** Jour de classe préparé le soir du jour `d` : le lendemain ; vendredi et samedi → lundi. */
+const preparedDay = (d: number) => (d === 4 || d === 5 ? 0 : (d + 1) % 7);
+/** « 8h », « 10h10 ». */
+const hh = (t: string) => { const m = toMinutes(t); return m === null ? t : `${Math.floor(m / 60)}h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`; };
 
-export const TimetableV2: React.FC<Props> = ({ userId, grade, preferences, subjects, classSlots, isDemoMode, onUpdatePreferences, onUploadSchedule, onOpenSubject, onSaveTimetable }) => {
-  const settings = readOrganizer(preferences);
-  const { cards } = useSubjectCards(userId, grade);
-  const [tick, setTick] = useState(0);
+export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable }) => {
   const today = localYmd();
   const todayIdx = weekdayOf(today);
   const weekStart = addDays(today, -todayIdx);
-  const [selectedDay, setSelectedDay] = useState<number>(todayIdx);
+  const [day, setDay] = useState<number>(todayIdx);
   const [editing, setEditing] = useState<ClassSlot | 'new' | null>(null);
-  const [rhythmOpen, setRhythmOpen] = useState(false);
   const canEdit = !isDemoMode && Boolean(onSaveTimetable);
-
-  useEffect(() => {
-    const refresh = () => setTick((n) => n + 1);
-    window.addEventListener(CANDLE_EVENT, refresh);
-    window.addEventListener(HOMEWORK_EVENT, refresh);
-    document.addEventListener('visibilitychange', refresh);
-    return () => {
-      window.removeEventListener(CANDLE_EVENT, refresh);
-      window.removeEventListener(HOMEWORK_EVENT, refresh);
-      document.removeEventListener('visibilitychange', refresh);
-    };
-  }, []);
-
-  const subjectById = useMemo(() => new Map(subjects.map((s) => [s.id, s])), [subjects]);
-
-  // Révisions de KONAN, jour par jour (aujourd'hui figé comme avant)
-  const planByDay = useMemo<Record<string, PlanItem[]>>(() => {
-    if (!settings || !cards || !cards.length) return {};
-    const reviews = Object.values(getReviewMap(userId));
-    const byKey = new Map(cards.map((c) => [c.key, c]));
-    const week = buildWeekPlan({
-      today,
-      rhythm: settings.rhythm,
-      subjects: cards.map((c) => ({ key: c.key, title: c.title, color: c.color, glyph: c.glyph })),
-      classDays: classDaysByCard(cards, subjects, classSlots, grade),
-      homework: listHomework(userId).map((h) => ({ subjectKey: h.subjectKey, date: h.date, label: HOMEWORK_KIND_LABEL[h.kind] })),
-      lastWorked: lastWorkedFrom(getCandleHistory(userId), today),
-      dueReviews: (key: string, ymd: string) => {
-        const c = byKey.get(key);
-        if (!c) return 0;
-        return reviews.filter((e) => e.subject === c.subjectId && e.grade === grade && c.volets.includes(e.subCategory)
-          && (ymd === today ? e.due <= ymd : e.due === ymd)).length;
-      },
-    });
-    const out: Record<string, PlanItem[]> = {};
-    week.forEach((d, i) => { out[d.ymd] = i === 0 ? frozenTodayPlan(userId, settings.rhythm, () => d.items, today) : d.items; });
-    return out;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [settings?.rhythm, cards, subjects, classSlots, grade, userId, tick, today]);
-
-  const done = useMemo(() => lessonsDoneTodayBySubject(userId), [userId, tick]);
-
-  // Blocs de la grille : cours de l'école, puis révisions placées dans les heures libres
-  const blocks = useMemo<Block[]>(() => {
-    const out: Block[] = [];
-    for (const slot of classSlots) {
-      const start = toMinutes(slot.startTime);
-      const end = toMinutes(slot.endTime);
-      if (start === null || end === null || end <= start) continue;
-      const subj = subjectById.get(slot.subjectId);
-      out.push({ day: slot.dayOfWeek, start, end, kind: 'cours', slot, color: subj?.color || '#64748B', title: shortSubject(subj?.name || 'Cours'), detail: slot.room || undefined });
-    }
-    for (let d = 0; d < 7; d++) {
-      const ymd = addDays(weekStart, d);
-      const items = planByDay[ymd];
-      if (!items || !items.length) continue;
-      const lessons = items.reduce((n, it) => n + it.lessons, 0);
-      const duration = Math.max(15, Math.ceil((lessons * MINUTES_PER_LESSON) / 5) * 5);
-      const busy = out.filter((b) => b.day === d && b.kind === 'cours');
-      const slot = placeRevision(busy, duration, { preferAfter: busy.length ? 16 * 60 : 17 * 60 });
-      if (slot) out.push({ ...slot, day: d, kind: 'revision', color: '#0284C7', title: 'Révision', detail: items.map((it) => it.title).join(', '), ymd });
-    }
-    return out;
-  }, [classSlots, subjectById, planByDay, weekStart]);
-
-  const { first, last } = gridHours(blocks);
-  const height = (last - first) * HOUR_PX;
-  const selectedYmd = addDays(weekStart, selectedDay);
-  const selectedItems = planByDay[selectedYmd] || [];
-  const weekLabel = (() => {
-    const a = new Date(`${weekStart}T12:00:00`);
-    const b = new Date(`${addDays(weekStart, 6)}T12:00:00`);
-    const month = (d: Date) => d.toLocaleDateString('fr-FR', { month: 'long' });
-    return a.getMonth() === b.getMonth() ? `Semaine du ${a.getDate()} au ${b.getDate()} ${month(b)}` : `Semaine du ${a.getDate()} ${month(a)} au ${b.getDate()} ${month(b)}`;
-  })();
-
-  const saveRhythm = (rhythm: Rhythm | null) => {
-    clearFrozenPlan(userId);
-    onUpdatePreferences({
-      ...preferences,
-      v2Organizer: rhythm ? { enabled: true, rhythm, updatedAt: new Date().toISOString() } : { enabled: false, rhythm: settings?.rhythm || 15, updatedAt: new Date().toISOString() },
-    });
-    setRhythmOpen(false);
-  };
+  const subjectById = new Map(subjects.map((s) => [s.id, s]));
+  const slotsOf = (d: number) => classSlots
+    .filter((c) => c.dayOfWeek === d)
+    .sort((a, b) => (toMinutes(a.startTime) ?? 0) - (toMinutes(b.startTime) ?? 0));
+  const daySlots = slotsOf(day);
+  const nextDay = preparedDay(day);
+  const nextSlots = slotsOf(nextDay);
+  const nextNames = [...new Set(nextSlots.map((c) => subjectById.get(c.subjectId)?.name).filter(Boolean))] as string[];
+  const dateOf = (d: number) => Number(addDays(weekStart, d).slice(8));
+  const isPast = day < todayIdx;
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-4 pb-28">
-      <header className="flex flex-wrap items-end justify-between gap-3 pt-1">
-        <div>
+    <div className="mx-auto w-full max-w-xl space-y-4 pb-28">
+      <header className="flex items-end justify-between gap-3 pt-1">
+        <div className="min-w-0">
           <h1 className="text-[24px] font-black tracking-tight text-slate-900 dark:text-white">Emploi du temps</h1>
-          <p className="text-[13.5px] font-semibold text-slate-500 dark:text-slate-400">{weekLabel} · {classSlots.length} cours</p>
+          <p className="text-[13.5px] font-semibold text-slate-500 dark:text-slate-400">{classSlots.length} cours par semaine</p>
         </div>
         {!isDemoMode && (
-          <div className="flex gap-2">
-            <button type="button" onClick={() => { click(); onUploadSchedule(); }} className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-2 text-[13px] font-bold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 cursor-pointer">
-              <Camera className="h-4 w-4" />Importer
-            </button>
-            {canEdit && (
-              <button type="button" onClick={() => { click(); setEditing('new'); }} className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3 py-2 text-[13px] font-bold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 cursor-pointer">
-                <Plus className="h-4 w-4" />Ajouter un cours
-              </button>
-            )}
-          </div>
+          <button type="button" onClick={() => { click(); onUploadSchedule(); }} className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-2 text-[13px] font-bold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+            <Camera className="h-4 w-4" />Importer une photo
+          </button>
         )}
       </header>
 
-      {/* Grille de la semaine */}
-      <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" aria-label="Grille de la semaine">
-        <div className="grid border-b border-slate-200 dark:border-slate-800" style={{ gridTemplateColumns: '34px repeat(7, minmax(0, 1fr))' }}>
-          <span />
-          {DAY_SHORT.map((d, i) => {
-            const date = Number(addDays(weekStart, i).slice(8));
-            const isToday = i === todayIdx;
-            const isSel = i === selectedDay;
-            return (
-              <button
-                key={d}
-                type="button"
-                onClick={() => { click(); setSelectedDay(i); }}
-                aria-pressed={isSel}
-                className={`flex flex-col items-center py-2 text-center cursor-pointer ${isSel ? 'bg-slate-100 dark:bg-slate-800' : ''}`}
-              >
-                <span className={`text-[11px] font-bold uppercase ${isToday ? 'text-sky-700 dark:text-sky-300' : 'text-slate-500 dark:text-slate-400'}`}>{d}</span>
-                <span className={`mt-0.5 flex h-6 w-6 items-center justify-center rounded-full text-[13px] font-black tabular-nums ${isToday ? 'bg-sky-600 text-white' : 'text-slate-800 dark:text-slate-100'}`}>{date}</span>
-              </button>
-            );
-          })}
-        </div>
-        <div className="relative grid" style={{ gridTemplateColumns: '34px repeat(7, minmax(0, 1fr))', height }}>
-          {/* Heures */}
-          <div className="relative">
-            {Array.from({ length: last - first }, (_, i) => (
-              <span key={i} className="absolute right-1 -translate-y-1/2 text-[10px] font-semibold tabular-nums text-slate-400 dark:text-slate-500" style={{ top: i * HOUR_PX }}>
-                {i === 0 ? '' : `${first + i}h`}
+      {/* Les 7 jours : une pastille par jour, un point par cours */}
+      <nav className="grid grid-cols-7 gap-1.5" aria-label="Jours de la semaine">
+        {DAY_SHORT.map((label, i) => {
+          const on = i === day;
+          const isToday = i === todayIdx;
+          const dots = slotsOf(i).slice(0, 4);
+          return (
+            <button
+              key={label}
+              type="button"
+              onClick={() => { click(); setDay(i); }}
+              aria-pressed={on}
+              aria-label={`${cap(DAY_LONG[i])} ${dateOf(i)}${isToday ? ' (aujourd’hui)' : ''}`}
+              className={`flex flex-col items-center rounded-2xl border-2 pb-1.5 pt-1.5 transition-colors cursor-pointer ${
+                on
+                  ? 'border-sky-600 bg-sky-600 text-white shadow-[0_3px_0_#075985]'
+                  : isToday
+                    ? 'border-sky-300 bg-white text-slate-900 dark:border-sky-500/50 dark:bg-slate-900 dark:text-white'
+                    : 'border-slate-200 bg-white text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100'
+              } ${i < todayIdx && !on ? 'opacity-60' : ''}`}
+            >
+              <span className={`text-[10.5px] font-extrabold uppercase ${on ? 'text-sky-100' : 'text-slate-500 dark:text-slate-400'}`}>{label}</span>
+              <span className="text-[17px] font-black tabular-nums leading-tight">{dateOf(i)}</span>
+              <span className="mt-0.5 flex h-1.5 gap-0.5" aria-hidden="true">
+                {dots.map((c) => <span key={c.id} className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: on ? '#fff' : subjectById.get(c.subjectId)?.color || '#94A3B8' }} />)}
               </span>
-            ))}
-          </div>
-          {Array.from({ length: 7 }, (_, d) => (
-            <div key={d} className={`relative border-l border-slate-100 dark:border-slate-800 ${d === selectedDay ? 'bg-slate-50/80 dark:bg-slate-800/30' : ''} ${d < todayIdx ? 'opacity-60' : ''}`}>
-              {Array.from({ length: last - first }, (_, i) => (
-                <span key={i} className="absolute inset-x-0 border-t border-slate-100 dark:border-slate-800" style={{ top: i * HOUR_PX }} aria-hidden="true" />
-              ))}
-              {blocks.filter((b) => b.day === d).map((b, i) => {
-                const top = ((b.start - first * 60) / 60) * HOUR_PX;
-                const h = Math.max(18, ((b.end - b.start) / 60) * HOUR_PX - 2);
-                const fullName = b.kind === 'cours' ? subjectById.get(b.slot?.subjectId || '')?.name || b.title : b.title;
-                const label = `${fullName}, ${DAY_LONG[d]} ${hourLabel(b.start)}–${hourLabel(b.end)}${b.detail ? `, ${b.detail}` : ''}`;
-                return b.kind === 'cours' ? (
-                  <button
-                    key={`c${i}`}
-                    type="button"
-                    onClick={() => { click(); setSelectedDay(d); if (canEdit && b.slot) setEditing(b.slot); }}
-                    aria-label={label}
-                    className="absolute inset-x-[2px] overflow-hidden rounded-md border-l-[3px] px-1 py-0.5 text-left cursor-pointer"
-                    style={{ top, height: h, borderColor: b.color, backgroundColor: `${b.color}24` }}
-                  >
-                    <span className="block truncate text-[10.5px] font-extrabold leading-tight text-slate-900 dark:text-white">{b.title}</span>
-                    {h > 32 && <span className="block truncate text-[9.5px] font-semibold tabular-nums leading-tight text-slate-600 dark:text-slate-300">{hourLabel(b.start)}</span>}
-                    {h > 50 && b.detail && <span className="block truncate text-[9.5px] font-medium leading-tight text-slate-500 dark:text-slate-400">{b.detail}</span>}
-                  </button>
-                ) : (
-                  <button
-                    key={`r${i}`}
-                    type="button"
-                    onClick={() => { click(); setSelectedDay(d); }}
-                    aria-label={`Révision KONAN, ${DAY_LONG[d]} ${hourLabel(b.start)}–${hourLabel(b.end)} : ${b.detail}`}
-                    className="absolute inset-x-[2px] overflow-hidden rounded-md border border-dashed border-sky-400 bg-sky-50 px-1 py-0.5 text-left dark:border-sky-500/60 dark:bg-sky-500/10 cursor-pointer"
-                    style={{ top, height: h }}
-                  >
-                    <span className="block truncate text-[10px] font-extrabold leading-tight text-sky-800 dark:text-sky-200">Révision</span>
-                    {h > 32 && <span className="block truncate text-[9.5px] font-semibold tabular-nums leading-tight text-sky-700/80 dark:text-sky-300/80">{hourLabel(b.start)}</span>}
-                  </button>
-                );
-              })}
-            </div>
-          ))}
-          {classSlots.length === 0 && (
-            <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-6">
-              <p className="pointer-events-auto max-w-xs rounded-xl border border-slate-200 bg-white/95 px-4 py-3 text-center text-[13px] font-semibold text-slate-600 shadow-sm dark:border-slate-700 dark:bg-slate-900/95 dark:text-slate-300">
-                Aucun cours enregistré. Importe une photo de ton emploi du temps{canEdit ? ' ou ajoute tes cours un par un' : ''}.
-              </p>
-            </div>
-          )}
-        </div>
-        <div className="flex flex-wrap items-center gap-4 border-t border-slate-200 px-3 py-2 text-[11.5px] font-semibold text-slate-500 dark:border-slate-800 dark:text-slate-400">
-          <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-3.5 rounded-sm border-l-[3px] border-slate-500 bg-slate-200 dark:bg-slate-700" />Cours</span>
-          <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-3.5 rounded-sm border border-dashed border-sky-400 bg-sky-50 dark:bg-sky-500/10" />Révision KONAN</span>
-          {canEdit && classSlots.length > 0 && <span className="ml-auto">Touche un cours pour le modifier</span>}
-        </div>
-      </section>
+            </button>
+          );
+        })}
+      </nav>
 
-      {/* Révisions du jour choisi */}
-      <section className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="text-[15px] font-black text-slate-900 dark:text-white">
-            Révisions · {selectedDay === todayIdx ? 'aujourd’hui' : DAY_LONG[selectedDay]}
+      {/* La journée choisie */}
+      <section aria-label={`Cours du ${DAY_LONG[day]}`}>
+        <div className="mb-2 flex items-center justify-between">
+          <h2 className="text-[16px] font-black text-slate-900 dark:text-white">
+            {day === todayIdx ? 'Aujourd’hui' : cap(DAY_LONG[day])} <span className="font-bold text-slate-500 dark:text-slate-400">· {daySlots.length ? `${daySlots.length} cours` : 'pas de cours'}</span>
           </h2>
-          {settings && (
-            <button type="button" onClick={() => { click(); setRhythmOpen((o) => !o); }} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[12.5px] font-bold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">
-              <Settings2 className="h-4 w-4" />{RHYTHM_TEXT[settings.rhythm]} / jour
+          {canEdit && (
+            <button type="button" onClick={() => { click(); setEditing('new'); }} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[13px] font-extrabold text-sky-700 hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-500/10 cursor-pointer">
+              <Plus className="h-4 w-4" />Ajouter
             </button>
           )}
         </div>
-
-        {!settings || rhythmOpen ? (
-          <div className="mt-3">
-            <p className="text-[13px] font-medium text-slate-600 dark:text-slate-300">
-              Combien de temps peux-tu réviser chaque jour ? KONAN place tes révisions dans tes heures libres, selon tes cours du lendemain, tes devoirs et la révision espacée.
-            </p>
-            <div className="mt-3 grid grid-cols-3 gap-2">
-              {RHYTHMS.map((r) => (
-                <button
-                  key={r}
-                  type="button"
-                  onClick={() => { click(); saveRhythm(r); }}
-                  aria-pressed={settings?.rhythm === r}
-                  className={`rounded-xl border-2 px-2 py-2.5 text-center cursor-pointer ${settings?.rhythm === r ? 'border-sky-600 bg-sky-50 dark:bg-sky-500/15' : 'border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800'}`}
-                >
-                  <span className="block text-[15px] font-black text-slate-900 dark:text-white">{RHYTHM_TEXT[r]}</span>
-                  <span className="block text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">par jour</span>
-                </button>
-              ))}
-            </div>
-            {settings && (
-              <button type="button" onClick={() => { click(); saveRhythm(null); }} className="mt-2 text-[12.5px] font-bold text-slate-500 hover:text-rose-600 dark:text-slate-400 cursor-pointer">
-                Ne plus planifier de révisions
-              </button>
-            )}
-          </div>
-        ) : selectedDay < todayIdx ? (
-          <p className="mt-2 text-[13px] font-medium text-slate-500 dark:text-slate-400">Jour passé.</p>
-        ) : selectedItems.length === 0 ? (
-          <p className="mt-2 text-[13px] font-medium text-slate-500 dark:text-slate-400">Pas de révision prévue ce jour-là.</p>
+        {daySlots.length === 0 ? (
+          <p className="rounded-2xl border border-dashed border-slate-300 px-4 py-5 text-center text-[13.5px] font-semibold text-slate-500 dark:border-slate-700 dark:text-slate-400">
+            {classSlots.length === 0
+              ? `Aucun cours enregistré. Importe une photo de ton emploi du temps${canEdit ? ' ou ajoute tes cours un par un' : ''}.`
+              : 'Pas de cours ce jour-là.'}
+          </p>
         ) : (
-          <ul className="mt-3 divide-y divide-slate-100 dark:divide-slate-800">
-            {selectedItems.map((it) => {
-              const n = selectedDay === todayIdx ? Math.min(it.lessons, done[it.key] || 0) : 0;
+          <ol className="space-y-2">
+            {daySlots.map((c) => {
+              const subj = subjectById.get(c.subjectId);
+              const color = subj?.color || '#64748B';
+              const name = subj?.name || 'Cours';
               return (
-                <li key={it.key}>
-                  <button type="button" onClick={() => { click(); onOpenSubject(it.key); }} className="flex w-full items-center gap-3 py-2.5 text-left cursor-pointer">
-                    <SubjectGlyph glyph={it.glyph as never} color={it.color} size="sm" />
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[14px] font-extrabold text-slate-900 dark:text-white">{it.title}</span>
-                      <span className="block truncate text-[12px] font-semibold text-slate-500 dark:text-slate-400">{lessonsLabel(it.lessons)} · {it.reasonText}</span>
+                <li key={c.id}>
+                  <button
+                    type="button"
+                    onClick={() => { if (canEdit) { click(); setEditing(c); } }}
+                    className={`flex w-full items-center gap-3 overflow-hidden rounded-2xl border border-slate-200 bg-white p-3 text-left dark:border-slate-800 dark:bg-slate-900 ${canEdit ? 'cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/60' : 'cursor-default'} ${isPast ? 'opacity-70' : ''}`}
+                    style={{ boxShadow: `inset 4px 0 0 ${color}` }}
+                  >
+                    <span className="w-[54px] shrink-0 pl-1.5 text-center">
+                      <span className="block text-[16px] font-black tabular-nums leading-tight text-slate-900 dark:text-white">{hh(c.startTime)}</span>
+                      <span className="block text-[12px] font-bold tabular-nums text-slate-500 dark:text-slate-400">{hh(c.endTime)}</span>
                     </span>
-                    {selectedDay === todayIdx && <span className="text-[12.5px] font-black tabular-nums text-slate-500 dark:text-slate-400">{n}/{it.lessons}</span>}
-                    <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" />
+                    <SubjectGlyph glyph={glyphFor(name)} color={color} size="md" />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-[15px] font-black text-slate-900 dark:text-white">{name}</span>
+                      {(c.room || c.professor) && (
+                        <span className="mt-0.5 flex flex-wrap items-center gap-x-3 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
+                          {c.room && <span className="inline-flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />{c.room}</span>}
+                          {c.professor && <span className="inline-flex items-center gap-1"><User className="h-3.5 w-3.5" />{c.professor}</span>}
+                        </span>
+                      )}
+                    </span>
                   </button>
                 </li>
               );
             })}
-          </ul>
+          </ol>
         )}
       </section>
+
+      {/* KONAN : ce qu'il faut travailler le soir pour le jour de classe suivant */}
+      {!isPast && (
+        <section className="overflow-hidden rounded-3xl border-2 border-sky-200 bg-gradient-to-b from-sky-50 to-white dark:border-sky-500/30 dark:from-sky-500/10 dark:to-slate-900" aria-label="Préparer le prochain jour de cours">
+          <div className="flex items-start gap-3 px-4 pt-4">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-sky-600 text-white"><Moon className="h-5 w-5" /></span>
+            <div className="min-w-0">
+              <h2 className="text-[16px] font-black text-slate-900 dark:text-white">
+                {day === todayIdx ? 'Ce soir, prépare ' : `${cap(DAY_LONG[day])} soir, prépare `}{nextDay === (day + 1) % 7 ? (day === todayIdx ? 'demain' : DAY_LONG[nextDay]) : DAY_LONG[nextDay]}
+              </h2>
+              <p className="text-[13px] font-semibold text-slate-600 dark:text-slate-300">
+                {nextSlots.length
+                  ? `${cap(DAY_LONG[nextDay])} : ${nextSlots.map((c) => `${subjectById.get(c.subjectId)?.name || 'Cours'} ${hh(c.startTime)}`).join(', ')}`
+                  : `Pas de cours ${DAY_LONG[nextDay]} : KONAN choisit les matières que tu travailles le moins.`}
+              </p>
+            </div>
+          </div>
+          <div className="px-4 pb-3 pt-1">
+            {day === todayIdx ? (
+              <DailyQuestsList userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} onOpenQuest={(key) => onOpenSubject(key)} />
+            ) : (
+              <p className="py-3 text-[13px] font-semibold text-slate-600 dark:text-slate-300">
+                {nextNames.length
+                  ? `Ce jour-là, tes quêtes porteront sur ${nextNames.slice(0, 3).join(', ')} : quelques mini-leçons, un coffre par quête.`
+                  : 'Ce jour-là, tes quêtes porteront sur les matières que tu travailles le moins.'}
+              </p>
+            )}
+          </div>
+          {day === todayIdx && (
+            <p className="border-t border-sky-100 px-4 py-2.5 text-[12px] font-semibold text-slate-500 dark:border-sky-500/20 dark:text-slate-400">
+              Ce sont tes quêtes du jour : chaque quête finie donne un coffre.
+            </p>
+          )}
+        </section>
+      )}
 
       {editing && canEdit && onSaveTimetable && (
         <SlotEditor
           slot={editing === 'new' ? null : editing}
-          defaultDay={selectedDay}
+          defaultDay={day}
           subjects={subjects}
           classSlots={classSlots}
           onClose={() => setEditing(null)}
-          onSave={(nextSubjects, nextSlots) => { onSaveTimetable(nextSubjects, nextSlots); setEditing(null); }}
+          onSave={(nextSubjects, nextSlotsList) => { onSaveTimetable(nextSubjects, nextSlotsList); setEditing(null); }}
         />
       )}
     </div>
@@ -499,3 +367,4 @@ const SlotEditor: React.FC<{
     </div>
   );
 };
+
