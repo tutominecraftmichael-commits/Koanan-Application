@@ -105,7 +105,8 @@ import { TutorFab } from './features/tutor/TutorFab';
 import { useCandle } from './features/v2/useCandle';
 import { CandleCelebration } from './features/v2/CandleCelebration';
 import { BreakSuggestion } from './features/v2/BreakSuggestion';
-import { OrganiserV2 } from './features/v2/OrganiserV2';
+// Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
+const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
 import { recordPlanLesson } from './lib/studyOrganizer';
 import { SeriesErrorBoundary } from './features/gamification/SeriesErrorBoundary';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
@@ -2310,6 +2311,25 @@ export function App() {
     setActiveView('dashboard');
   };
 
+  /** EDT (2026-12-09) : cours ajouté, modifié ou supprimé à la main dans la grille de la semaine. */
+  const handleSaveTimetable = (newSubjects: Subject[], newSlots: ClassSlot[]) => {
+    if (state.isDemoMode) return;
+    const updatedPlan = generateOptimizedStudyPlan(newSubjects, newSlots, state.preferences, effectivePlanTier);
+    setState(prev => {
+      const nextState: AppState = {
+        ...prev,
+        subjects: newSubjects,
+        classSlots: newSlots,
+        studySessions: mergePreservingCompletedSessions(prev.studySessions, updatedPlan),
+      };
+      if (prev.userAccount?.googleId && !prev.isDemoMode) {
+        saveUserState(prev.userAccount.googleId, nextState);
+      }
+      return nextState;
+    });
+    showToast('Emploi du temps enregistré.');
+  };
+
   const handleUpdateSubjects = (newSubjects: Subject[]) => {
     const validSubjectIds = new Set(newSubjects.map(s => s.id));
     const cleanedSlots = state.classSlots.filter(c => !c.subjectId || validSubjectIds.has(c.subjectId));
@@ -3203,7 +3223,7 @@ export function App() {
         {/* Schedule: STRICTLY PROTECTED */}
         {activeView === 'schedule' && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <OrganiserV2
+            <TimetableV2
               userId={state.userAccount?.googleId || 'local_student'}
               grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
               preferences={state.preferences}
@@ -3213,6 +3233,7 @@ export function App() {
               onUpdatePreferences={handleSetOrganizer}
               onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
               onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+              onSaveTimetable={handleSaveTimetable}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
