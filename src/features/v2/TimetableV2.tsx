@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { BookOpen, Camera, ChevronRight, ClipboardList, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
 import type { ClassSlot, DayOfWeek, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
@@ -323,7 +324,8 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
       )}
 
       {adding && typeof adding === 'object' && (
-        <div className="fixed inset-0 z-[60] overflow-y-auto bg-slate-50 dark:bg-slate-950" role="dialog" aria-modal="true" aria-label="Nouveau devoir">
+        <Layer>
+        <div className="fixed inset-0 z-[80] overflow-y-auto bg-slate-50 dark:bg-slate-950" role="dialog" aria-modal="true" aria-label="Nouveau devoir">
           <div className="mx-auto w-full max-w-xl px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(1rem,env(safe-area-inset-top))]">
             <HomeworkEditor
               card={adding.card}
@@ -339,6 +341,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             />
           </div>
         </div>
+        </Layer>
       )}
 
       {editing && canEdit && onSaveTimetable && (
@@ -355,9 +358,16 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
   );
 };
 
+/**
+ * Fenêtres posées directement sur la page (portail) : sur téléphone, dans la page de l'EDT, elles pouvaient
+ * rester invisibles (page blanche à la place du choix « Un cours / Un devoir », 2026-12-10).
+ */
+const Layer: React.FC<{ children: React.ReactNode }> = ({ children }) => (typeof document === 'undefined' ? <>{children}</> : createPortal(children, document.body));
+
 /** Petite feuille qui monte du bas (choix « Un cours / Un devoir », matière du devoir). */
 const BottomSheet: React.FC<{ title: string; onClose: () => void; children: React.ReactNode }> = ({ title, onClose, children }) => (
-  <div className="fixed inset-0 z-[60] flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={title}>
+  <Layer>
+  <div className="fixed inset-0 z-[80] flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={title}>
     <button type="button" aria-label="Fermer" onClick={onClose} className="absolute inset-0 bg-slate-900/50 cursor-default" />
     <div className="relative max-h-[85vh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl dark:bg-slate-900 sm:rounded-3xl">
       <div className="mb-3 flex items-center justify-between">
@@ -367,6 +377,7 @@ const BottomSheet: React.FC<{ title: string; onClose: () => void; children: Reac
       {children}
     </div>
   </div>
+  </Layer>
 );
 
 const SheetChoice: React.FC<{ icon: React.ReactNode; color: string; title: string; text: string; onClick: () => void }> = ({ icon, color, title, text, onClick }) => (
@@ -446,7 +457,8 @@ const SlotEditor: React.FC<{
   const labelCls = 'block text-[12px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400';
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={slot ? 'Modifier le cours' : 'Ajouter un cours'}>
+    <Layer>
+    <div className="fixed inset-0 z-[80] flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={slot ? 'Modifier le cours' : 'Ajouter un cours'}>
       <button type="button" aria-label="Fermer" onClick={onClose} className="absolute inset-0 bg-slate-900/50 cursor-default" />
       <div className="relative max-h-[92vh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl dark:bg-slate-900 sm:rounded-3xl">
         <div className="flex items-center justify-between">
@@ -523,6 +535,7 @@ const SlotEditor: React.FC<{
         </div>
       </div>
     </div>
+    </Layer>
   );
 };
 
