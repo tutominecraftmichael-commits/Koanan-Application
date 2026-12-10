@@ -17,11 +17,11 @@ const DIVISION_META: Record<number, {
   sparkColor: string;
   auraLevel: 'none' | 'soft' | 'strong' | 'intense' | 'iridescent';
 }> = {
-  1: { slug: 'bronze', src: '/league-badges/bronze.webp?v=2', tint: '#B45309', sparkColor: '#F59E0B', auraLevel: 'none' },
-  2: { slug: 'argent', src: '/league-badges/argent.webp?v=2', tint: '#94A3B8', sparkColor: '#E2E8F0', auraLevel: 'soft' },
-  3: { slug: 'gold', src: '/league-badges/gold.webp?v=2', tint: '#F5C451', sparkColor: '#FDE047', auraLevel: 'strong' },
-  4: { slug: 'diamant', src: '/league-badges/diamant.webp?v=2', tint: '#38BDF8', sparkColor: '#7DD3FC', auraLevel: 'intense' },
-  5: { slug: 'perle', src: '/league-badges/perle.webp?v=2', tint: '#F472B6', sparkColor: '#FBCFE8', auraLevel: 'iridescent' },
+  1: { slug: 'bronze', src: '/league-badges/bronze.webp?v=3', tint: '#B45309', sparkColor: '#F59E0B', auraLevel: 'none' },
+  2: { slug: 'argent', src: '/league-badges/argent.webp?v=3', tint: '#94A3B8', sparkColor: '#E2E8F0', auraLevel: 'soft' },
+  3: { slug: 'gold', src: '/league-badges/gold.webp?v=3', tint: '#F5C451', sparkColor: '#FDE047', auraLevel: 'strong' },
+  4: { slug: 'diamant', src: '/league-badges/diamant.webp?v=3', tint: '#38BDF8', sparkColor: '#7DD3FC', auraLevel: 'intense' },
+  5: { slug: 'perle', src: '/league-badges/perle.webp?v=3', tint: '#F472B6', sparkColor: '#FBCFE8', auraLevel: 'iridescent' },
 };
 const PROMOTE_COUNT = 15;
 const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
