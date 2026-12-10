@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { BookOpen, Camera, ChevronRight, ClipboardList, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
-import type { ClassSlot, DayOfWeek, Subject } from '../../types';
+import { BookOpen, Brain, Camera, ChevronRight, ClipboardList, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
+import type { ClassSlot, DayOfWeek, StudyPacing, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectCardModel, SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
@@ -36,7 +36,24 @@ interface Props {
   /** Page d'un devoir (quête du devoir, ou devoir touché dans la journée). */
   onOpenHomework?: (subjectKey: string, homeworkId: string) => void;
   onToast?: (message: string) => void;
+  /** Méthode de travail appliquée à chaque mini-leçon (Rappel actif, Pomodoro, Feynman…). */
+  pacing?: StudyPacing;
+  onChangePacing?: (pacing: StudyPacing) => void;
+  /** Feynman (expliquer à KONAN) : KONAN Pro / Plus. */
+  canExplain?: boolean;
+  onOpenPlans?: () => void;
 }
+
+/** Méthodes proposées dans l'EDT (2026-12-10) : une ligne, et une feuille pour choisir. */
+const METHODS: { id: StudyPacing; title: string; text: string; pro?: boolean }[] = [
+  { id: 'balanced', title: 'Classique', text: 'La leçon, les questions, et une pause proposée après 45 min de travail.' },
+  { id: 'active_recall', title: 'Rappel actif', text: 'Tu te testes de mémoire : une question avant la fiche, et un rappel à la fin de chaque mini-leçon.' },
+  { id: 'pomodoro', title: 'Pomodoro', text: '25 min de travail, puis une pause de 5 min. KONAN te prévient.' },
+  { id: 'feynman', title: 'Feynman', text: 'Après chaque mini-leçon, tu expliques la notion à KONAN avec tes mots (à l’oral ou par écrit).', pro: true },
+  { id: 'time_blocking', title: 'Time Blocking', text: 'De longs blocs : 75 min de travail sur une matière, puis 15 min de pause.' },
+  { id: 'two_minutes_rule', title: 'Règle des 2 minutes', text: 'La leçon démarre tout de suite. Après 2 minutes, KONAN te demande si tu continues.' },
+];
+const methodOf = (p?: StudyPacing) => METHODS.find((m) => m.id === p) || (p === 'active_recall_spaced' || p === 'spaced_repetition' ? METHODS[1] : METHODS[0]);
 
 /** Devoirs notés (tous), relus quand un devoir change. */
 function useHomeworkList(userId: string): HomeworkItem[] {
@@ -76,7 +93,9 @@ const preparedDay = (d: number) => (d === 4 || d === 5 ? 0 : (d + 1) % 7);
 /** « 8h », « 10h10 ». */
 const hh = (t: string) => { const m = toMinutes(t); return m === null ? t : `${Math.floor(m / 60)}h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`; };
 
-export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable, onOpenHomework, onToast }) => {
+export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable, onOpenHomework, onToast, pacing, onChangePacing, canExplain, onOpenPlans }) => {
+  const [choosingMethod, setChoosingMethod] = useState(false);
+  const method = methodOf(pacing);
   const today = localYmd();
   const todayIdx = weekdayOf(today);
   const weekStart = addDays(today, -todayIdx);
@@ -284,6 +303,60 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             </p>
           )}
         </section>
+      )}
+
+      {/* Méthode de travail : une seule ligne ; elle s'applique à chaque mini-leçon */}
+      {onChangePacing && (
+        <button
+          type="button"
+          onClick={() => { click(); setChoosingMethod(true); }}
+          className="flex w-full items-center gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-left hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800/60 cursor-pointer"
+        >
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-violet-100 text-violet-700 dark:bg-violet-500/15 dark:text-violet-300"><Brain className="h-5 w-5" /></span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-[12px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">Ma méthode de travail</span>
+            <span className="block truncate text-[15px] font-black text-slate-900 dark:text-white">{method.title}</span>
+          </span>
+          <span className="shrink-0 text-[13px] font-extrabold text-sky-700 dark:text-sky-300">Changer</span>
+        </button>
+      )}
+
+      {choosingMethod && onChangePacing && (
+        <BottomSheet title="Ma méthode de travail" onClose={() => setChoosingMethod(false)}>
+          <p className="-mt-1 mb-3 text-[13px] font-semibold text-slate-500 dark:text-slate-400">Elle s’applique à toutes tes mini-leçons.</p>
+          <div className="grid gap-2">
+            {METHODS.map((m) => {
+              const on = m.id === method.id;
+              const locked = m.pro && !canExplain;
+              return (
+                <button
+                  key={m.id}
+                  type="button"
+                  aria-pressed={on}
+                  onClick={() => {
+                    click();
+                    if (locked) { setChoosingMethod(false); onOpenPlans?.(); return; }
+                    onChangePacing(m.id);
+                    setChoosingMethod(false);
+                    onToast?.(`Méthode : ${m.title}. Elle s’applique à tes prochaines mini-leçons.`);
+                  }}
+                  className={`flex w-full items-start gap-3 rounded-2xl border-2 p-3 text-left cursor-pointer ${on ? 'border-violet-500 bg-violet-50 dark:bg-violet-500/10' : 'border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800'}`}
+                >
+                  <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${on ? 'border-violet-600 bg-violet-600 text-white' : 'border-slate-300 dark:border-slate-600'}`}>
+                    {on && <span className="h-2 w-2 rounded-full bg-white" />}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="flex items-center gap-2 text-[14.5px] font-black text-slate-900 dark:text-white">
+                      {m.title}
+                      {m.pro && <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10.5px] font-extrabold text-amber-800 dark:bg-amber-500/15 dark:text-amber-300">PRO</span>}
+                    </span>
+                    <span className="mt-0.5 block text-[12.5px] font-semibold leading-snug text-slate-600 dark:text-slate-300">{m.text}</span>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </BottomSheet>
       )}
 
       {adding === 'choice' && (

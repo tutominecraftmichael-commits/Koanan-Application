@@ -49,7 +49,8 @@ import type {
   Chronotype,
   AcademicGoal,
   PlusInvitationNotification,
-  PlanTier
+  PlanTier,
+  StudyPacing
 } from './types';
 import { generateId, isNonAcademicSubject } from './lib/utils';
 import { Sparkles, X, ShieldCheck, Maximize2 } from 'lucide-react';
@@ -174,6 +175,7 @@ import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
+import { setWorkRhythm } from './lib/studyChrono';
 import type { SubjectCardModel } from './lib/curriculum/mastery';
 
 export function App() {
@@ -372,6 +374,9 @@ export function App() {
     if (serverTier) return serverTier;
     return state.planTier || state.userAccount?.planTier || 'free';
   }, [serverTier, state.planTier, state.userAccount?.planTier]);
+
+  // Rythme des pauses (Pomodoro 25/5, Time Blocking 75/15, sinon 45/5) suivant la méthode choisie dans l'EDT
+  useEffect(() => { setWorkRhythm(state.preferences?.pacing); }, [state.preferences?.pacing]);
 
   // Unified display name
   const effectiveStudentName = (state.userAccount?.isLoggedIn && state.userAccount?.name)
@@ -2745,10 +2750,25 @@ export function App() {
       focusPointId: pointId,
       focusSubCategory: volet,
       subjectKey: card.key,
+      // Méthode choisie dans l'EDT (Rappel actif, Feynman, 2 minutes…) : elle s'applique à chaque mini-leçon
+      pacingMethod: state.preferences?.pacing,
       returnView: activeView === 'matieres' ? 'matieres' : 'dashboard',
     });
     setActiveView('tutor');
     soundFX.playCheckmarkPop();
+  };
+
+  /**
+   * Méthode de travail choisie dans l'EDT (2026-12-10) : enregistrée dans les préférences SANS recalculer de
+   * planning (la V2 n'en a pas : un planning ferait passer les rappels du mode libre aux séances).
+   */
+  const handleSetPacing = (pacing: StudyPacing) => {
+    setState((prev) => {
+      if (!prev.preferences || prev.preferences.pacing === pacing) return prev;
+      const nextState: AppState = { ...prev, preferences: { ...prev.preferences, pacing } };
+      if (prev.userAccount?.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, nextState);
+      return nextState;
+    });
   };
 
   /** Page d'un devoir (quête du devoir à l'accueil ou dans l'EDT, devoir touché dans l'EDT). */
@@ -3320,6 +3340,10 @@ export function App() {
               onSaveTimetable={handleSaveTimetable}
               onOpenHomework={openHomeworkPage}
               onToast={(m) => showToast(m, 5000)}
+              pacing={state.preferences?.pacing}
+              onChangePacing={state.isDemoMode ? undefined : handleSetPacing}
+              canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
+              onOpenPlans={() => setIsPlansOpen(true)}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
@@ -3633,7 +3657,7 @@ export function App() {
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
         <BreakSuggestion
           userId={state.userAccount?.googleId || 'local_student'}
-          suppressed={Boolean(activeTutorSession && ['pomodoro', 'time_blocking', 'deep_work'].includes(String(activeTutorSession.pacingMethod || '')))}
+          suppressed={Boolean(activeTutorSession && !activeTutorSession.focusPointId && ['pomodoro', 'time_blocking', 'deep_work'].includes(String(activeTutorSession.pacingMethod || '')))}
         />
       )}
 

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, Unlock } from 'lucide-react';
+import { ArrowLeft, BarChart3, Check, ChevronDown, ChevronRight, ClipboardList, Flag, Lock, MoreVertical, MapPin, RotateCcw, Unlock } from 'lucide-react';
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { soundFX } from '../../lib/audioEffects';
@@ -14,6 +14,8 @@ import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, requestOp
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
 import { classDaysByCard } from '../../lib/dailyQuests';
+import { buildErrorTraining, recordErrorTrainingAnswer, wrongEntries, type ErrorQuestion } from '../../lib/curriculum/errorTraining';
+import type { ReviewEntry } from '../../lib/curriculum/reviewMemory';
 import type { ClassSlot, Subject } from '../../types';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
@@ -77,6 +79,33 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const unlockDone = useRef(false);
   const afterUnlock = useRef<(() => void) | null>(null);
   const upcoming = useUpcomingHomework(userId);
+
+  // « Mes erreurs » : nombre de questions encore ratées, et l'entraînement en cours
+  const [errorTick, setErrorTick] = useState(0);
+  const [errorsBusy, setErrorsBusy] = useState(false);
+  const [errorRun, setErrorRun] = useState<ErrorQuestion[] | null>(null);
+  const subjectIds = useMemo(() => [...new Set((cards || []).map((c) => c.subjectId))], [cards]);
+  const errorCount = useMemo(
+    () => (grade && subjectIds.length ? wrongEntries(userId, grade, subjectIds).length : 0),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [userId, grade, subjectIds, errorTick],
+  );
+  const openErrors = async () => {
+    if (!grade || !cards || errorsBusy) return;
+    click();
+    setErrorsBusy(true);
+    const titleOf = (e: ReviewEntry) => (cards.find((c) => c.subjectId === e.subject && c.tracks.some((t) => t.volet === e.subCategory))
+      || cards.find((c) => c.subjectId === e.subject))?.title || '';
+    try {
+      const run = await buildErrorTraining(userId, grade, subjectIds, titleOf);
+      if (!run.length) onToast?.('Aucune erreur à revoir pour le moment. Bravo ! Fais des mini-leçons : tes erreurs arriveront ici.');
+      else setErrorRun(run);
+    } catch {
+      onToast?.('Connexion trop faible pour charger tes questions. Réessaie dans un instant.');
+    } finally {
+      setErrorsBusy(false);
+    }
+  };
 
   const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode, onPassed?: () => void) => {
     if (!grade) return;
@@ -162,9 +191,20 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
               <h1 className="text-[22px] font-extrabold tracking-tight text-slate-900 dark:text-white">Matières</h1>
               {classLabel && <p className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">{classLabel} · programme officiel</p>}
             </div>
-            <button type="button" onClick={() => { click(); setStats('all'); }} className="mt-1 inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-[12.5px] font-extrabold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">
-              <BarChart3 className="h-4 w-4" /> Statistiques
-            </button>
+            <div className="mt-1 flex shrink-0 items-center gap-2">
+              {/* « Mes erreurs » : 15 questions ratées au hasard, toutes matières (fondateur, 2026-12-10) */}
+              <button
+                type="button"
+                onClick={() => void openErrors()}
+                disabled={errorsBusy}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-[12.5px] font-extrabold text-rose-700 hover:bg-rose-100 disabled:opacity-60 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-200 dark:hover:bg-rose-500/20 cursor-pointer"
+              >
+                <RotateCcw className="h-4 w-4" /> Erreurs{errorCount > 0 && <span className="rounded-full bg-rose-600 px-1.5 text-[11px] tabular-nums text-white">{errorCount > 99 ? '99+' : errorCount}</span>}
+              </button>
+              <button type="button" onClick={() => { click(); setStats('all'); }} className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-[12.5px] font-extrabold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+                <BarChart3 className="h-4 w-4" /> Statistiques
+              </button>
+            </div>
           </header>
           <ul className="space-y-2.5">
             {cards.map((card) => (
@@ -238,6 +278,17 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             afterUnlock.current = null;
           }}
           onClose={() => { setUnlock(null); refresh(); }}
+        />
+      )}
+
+      {errorRun && (
+        <UnlockTestView
+          variant="errors"
+          color="#E11D48"
+          test={{ targetChapterId: '', targetNumber: 0, targetTitle: 'Mes erreurs', covered: [], questions: errorRun.map((q) => q.exercise), passMark: Math.ceil(errorRun.length * 0.6) }}
+          questionLabels={errorRun.map((q) => q.label)}
+          onAnswer={(i, correct, picked) => { const q = errorRun[i]; if (q) recordErrorTrainingAnswer(userId, q, correct, picked); }}
+          onClose={() => { setErrorRun(null); setErrorTick((n) => n + 1); refresh(); }}
         />
       )}
 

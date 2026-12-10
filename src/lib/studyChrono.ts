@@ -11,6 +11,28 @@
 import { localYmd } from './curriculum/reviewMemory';
 
 export const LONG_WORK_SEC = 45 * 60;
+/**
+ * Rythme de travail selon la méthode choisie dans l'EDT (2026-12-10) : Pomodoro = pause de 5 min toutes les
+ * 25 min ; Time Blocking = 15 min toutes les 75 min ; sinon 5 min après 45 min.
+ */
+let workSec = LONG_WORK_SEC;
+let pauseMinutes = 5;
+let rhythmMethod: 'pomodoro' | 'time_blocking' | null = null;
+export function setWorkRhythm(method: string | null | undefined): void {
+  const next = method === 'pomodoro' ? 'pomodoro' : method === 'time_blocking' || method === 'deep_work' ? 'time_blocking' : null;
+  if (next === rhythmMethod) return;
+  rhythmMethod = next;
+  workSec = next === 'pomodoro' ? 25 * 60 : next === 'time_blocking' ? 75 * 60 : LONG_WORK_SEC;
+  pauseMinutes = next === 'time_blocking' ? 15 : 5;
+  try {
+    const s = read();
+    s.nextNudge = Math.max(workSec, s.cont + 60);
+    write(s);
+  } catch { /* stockage indisponible */ }
+}
+export function workRhythm(): { workMinutes: number; pauseMinutes: number; method: 'pomodoro' | 'time_blocking' | null } {
+  return { workMinutes: Math.round(workSec / 60), pauseMinutes, method: rhythmMethod };
+}
 const SNOOZE_SEC = 20 * 60;
 const IDLE_MS = 2 * 60_000;
 const NATURAL_BREAK_MS = 5 * 60_000;
@@ -43,11 +65,11 @@ let listening = false;
 function read(): ChronoStore {
   try {
     const p = JSON.parse(localStorage.getItem(KEY(uid)) || 'null');
-    if (p && typeof p.days === 'object') return { days: p.days, subj: p.subj && typeof p.subj === 'object' ? p.subj : {}, cont: Number(p.cont) || 0, lastAt: Number(p.lastAt) || 0, nextNudge: Number(p.nextNudge) || LONG_WORK_SEC };
+    if (p && typeof p.days === 'object') return { days: p.days, subj: p.subj && typeof p.subj === 'object' ? p.subj : {}, cont: Number(p.cont) || 0, lastAt: Number(p.lastAt) || 0, nextNudge: Number(p.nextNudge) || workSec };
   } catch {
     // illisible
   }
-  return { days: {}, subj: {}, cont: 0, lastAt: 0, nextNudge: LONG_WORK_SEC };
+  return { days: {}, subj: {}, cont: 0, lastAt: 0, nextNudge: workSec };
 }
 function write(s: ChronoStore): void {
   const keys = Object.keys(s.days).sort();
@@ -58,7 +80,7 @@ function write(s: ChronoStore): void {
 }
 
 function emit(reason: BreakReason, minutes: number): void {
-  try { window.dispatchEvent(new CustomEvent(BREAK_EVENT, { detail: { reason, minutes } })); } catch { /* pas de fenêtre */ }
+  try { window.dispatchEvent(new CustomEvent(BREAK_EVENT, { detail: { reason, minutes, pause: pauseMinutes, method: rhythmMethod } })); } catch { /* pas de fenêtre */ }
 }
 
 const markInput = () => { lastInput = Date.now(); };
@@ -75,7 +97,7 @@ export function tickChrono(now = Date.now(), visible = true): void {
   const s = read();
   if (s.lastAt && now - s.lastAt > NATURAL_BREAK_MS) {
     s.cont = 0;
-    s.nextNudge = LONG_WORK_SEC;
+    s.nextNudge = workSec;
   }
   const step = s.lastAt && now - s.lastAt < TICK_MS * 2 ? Math.round((now - s.lastAt) / 1000) : TICK_MS / 1000;
   const day = localYmd(new Date(now));
@@ -148,7 +170,7 @@ export function takeStudyBreak(minutes = 5, now = Date.now()): void {
   pausedUntil = now + minutes * 60_000;
   const s = read();
   s.cont = 0;
-  s.nextNudge = LONG_WORK_SEC;
+  s.nextNudge = workSec;
   write(s);
 }
 export function endStudyBreak(): void {

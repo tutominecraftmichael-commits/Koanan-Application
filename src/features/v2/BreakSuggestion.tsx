@@ -21,7 +21,8 @@ interface Props {
  * « Je continue » la ferme (elle revient 20 min plus tard si l'élève travaille toujours).
  */
 export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false }) => {
-  const [nudge, setNudge] = useState<{ reason: BreakReason; minutes: number } | null>(null);
+  const [nudge, setNudge] = useState<{ reason: BreakReason; minutes: number; pause: number; method: string | null } | null>(null);
+  const [pauseLen, setPauseLen] = useState(PAUSE_SEC);
   const [pauseLeft, setPauseLeft] = useState<number | null>(null);
   const hideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -31,7 +32,12 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
     const onNudge = (e: Event) => {
       if (suppressed) return;
       const d = (e as CustomEvent).detail || {};
-      setNudge({ reason: d.reason === 'late_errors' ? 'late_errors' : 'long', minutes: Number(d.minutes) || 45 });
+      setNudge({
+        reason: d.reason === 'late_errors' ? 'late_errors' : 'long',
+        minutes: Number(d.minutes) || 45,
+        pause: Math.max(1, Math.min(30, Number(d.pause) || 5)),
+        method: typeof d.method === 'string' ? d.method : null,
+      });
       sfx(() => soundFX.playClick());
       if (hideTimer.current) clearTimeout(hideTimer.current);
       hideTimer.current = setTimeout(() => setNudge(null), AUTO_HIDE_MS);
@@ -54,9 +60,11 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
 
   const startPause = () => {
     if (hideTimer.current) clearTimeout(hideTimer.current);
+    const minutes = nudge?.reason === 'long' ? nudge.pause : 5;
     setNudge(null);
-    takeStudyBreak(5);
-    setPauseLeft(PAUSE_SEC);
+    takeStudyBreak(minutes);
+    setPauseLen(minutes * 60);
+    setPauseLeft(minutes * 60);
     sfx(() => soundFX.playClick());
   };
   const resume = () => {
@@ -69,9 +77,9 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
     const done = pauseLeft <= 0;
     const mm = Math.floor(Math.max(0, pauseLeft) / 60);
     const ss = String(Math.max(0, pauseLeft) % 60).padStart(2, '0');
-    const tip = TIPS[Math.floor((PAUSE_SEC - Math.max(0, pauseLeft)) / 20) % TIPS.length];
+    const tip = TIPS[Math.floor((pauseLen - Math.max(0, pauseLeft)) / 20) % TIPS.length];
     return createPortal(
-      <div className="fixed inset-0 z-[96] flex flex-col items-center justify-center gap-5 bg-gradient-to-b from-sky-50 to-white px-6 text-center dark:from-[#0B1120] dark:to-[#0F1B33]" role="dialog" aria-modal="true" aria-label="Pause de 5 minutes">
+      <div className="fixed inset-0 z-[96] flex flex-col items-center justify-center gap-5 bg-gradient-to-b from-sky-50 to-white px-6 text-center dark:from-[#0B1120] dark:to-[#0F1B33]" role="dialog" aria-modal="true" aria-label={`Pause de ${Math.round(pauseLen / 60)} minutes`}>
         <div className="relative flex items-center justify-center">
           <span className="konan-break-breath absolute h-48 w-48 rounded-full bg-sky-200/60 dark:bg-sky-500/15" aria-hidden="true" />
           <KonanMascot pose="pause" size={150} className="relative" />
@@ -102,7 +110,12 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
   if (!nudge || suppressed) return null;
   const text = nudge.reason === 'late_errors'
     ? 'Il se fait tard et les erreurs s’enchaînent : c’est souvent la fatigue. Une pause de 5 min ?'
-    : `Ça fait ${nudge.minutes} min que tu travailles sans t’arrêter. Une petite pause aide à retenir.`;
+    : nudge.method === 'pomodoro'
+      ? `Pomodoro : ${nudge.minutes} min de travail, bravo ! C’est l’heure de ta pause de ${nudge.pause} min.`
+      : nudge.method === 'time_blocking'
+        ? `Bloc de ${nudge.minutes} min terminé ! Prends ta pause de ${nudge.pause} min.`
+        : `Ça fait ${nudge.minutes} min que tu travailles sans t’arrêter. Une petite pause aide à retenir.`;
+  const pauseLabel = nudge.reason === 'long' ? nudge.pause : 5;
 
   return createPortal(
     <div className="pointer-events-none fixed inset-x-0 top-0 z-[95] flex justify-center px-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
@@ -112,7 +125,7 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
           <p className="text-[13.5px] font-bold leading-snug text-slate-800 dark:text-slate-100">{text}</p>
           <div className="mt-2 flex gap-2">
             <button type="button" onClick={startPause} className="rounded-xl bg-sky-500 px-3 py-1.5 text-[13px] font-black text-white shadow-[0_3px_0_#0369A1] hover:bg-sky-400 cursor-pointer active:translate-y-0.5">
-              Pause 5 min
+              Pause {pauseLabel} min
             </button>
             <button type="button" onClick={() => setNudge(null)} className="rounded-xl px-3 py-1.5 text-[13px] font-bold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">
               Je continue

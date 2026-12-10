@@ -391,8 +391,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const isActiveRecall = pacingMethod === 'active_recall_spaced' || pacingMethod === 'active_recall' || pacingMethod === 'spaced_repetition';
   // Pomodoro : la séance dure le temps prévu au planning (25 min de VRAI travail), puis 5 min de pause.
   // Time Blocking : même principe sur un long bloc d'une seule matière (75 min), puis 15 min de pause.
-  const isPomodoro = pacingMethod === 'pomodoro';
-  const isTimeBlocking = pacingMethod === 'time_blocking' || pacingMethod === 'deep_work';
+  // V2 (mini-leçon de la carte, focusPointId) : le rythme Pomodoro / Time Blocking est tenu par le chrono
+  // de l'appli sur PLUSIEURS mini-leçons (studyChrono.setWorkRhythm), pas par un minuteur dans la leçon
+  const isPomodoro = pacingMethod === 'pomodoro' && !focusPointId;
+  const isTimeBlocking = (pacingMethod === 'time_blocking' || pacingMethod === 'deep_work') && !focusPointId;
   // Pomodoro (2026-12-01) : une séance de 75 min = 25 travail + 5 pause + 25 + 5 + 15 (vraies pauses en cours de
   // séance) ; avant, 75 min d'affilée puis une seule pause à la fin.
   const pomo = isPomodoro ? pomodoroPlan(durationMinutes || 25) : null;
@@ -594,9 +596,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         if (bookmark) saveResumeBookmark(userId, stemSubjectId, gradeLevel, res.subCategory, null);
       }
       if (focused) {
-        // Mini-leçon choisie sur la carte : directement la leçon, la révision espacée reste dans l'EDT
+        // Mini-leçon choisie sur la carte : directement la leçon (pas de révision du jour mélangée au parcours)
         setWarmupItems([]);
         setWarmupIndex(0);
+        if (isTwoMinutes) {
+          // Méthode « 2 minutes » choisie dans l'EDT : on se lance tout de suite, sans écran d'accueil
+          kickDoneRef.current = false;
+          startLearningAt(0, res.payload.itemsToReview[0]?.point, false);
+          return;
+        }
         setPhase('intro');
         setExerciseIndex(0);
         setSelectedOptionIndex(null);
