@@ -1,19 +1,17 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { CheckCircle2, ChevronLeft, ChevronRight, Clock, Share2, Users, X } from 'lucide-react';
+import { CheckCircle2, ChevronLeft, ChevronRight, Clock, Share2, X } from 'lucide-react';
 import { CANDLE_EVENT, getBestStreak, getCandleSnapshot, litDays, type CandleSnapshot } from '../../lib/candle';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { soundFX } from '../../lib/audioEffects';
-import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
-import { CandleIcon } from './CandleIcon';
-import type { FriendCard } from '../../services/friendsApi';
 
 /**
  * Page « Série » (fondateur, 2026-12-10) : on touche la bougie en haut de l'écran.
  * - Personnelle : grande bougie de KONAN dessinée (cire qui coule, SANS animation), nombre de jours d'affilée,
  *   carte « allume ta bougie aujourd'hui », palier suivant, le mot de KONAN, calendrier du mois (jours allumés
  *   reliés en bandes bleues).
- * - Entre amis : les amis classés par série (envoyée par le serveur).
+ * - « Entre amis » : retiré pour l'instant (2026-12-10). Le serveur envoie toujours `streak` / `litToday`
+ *   dans les fiches d'amis (api/_friends.js) ; l'ancien onglet est dans l'historique git (8a9d13a).
  */
 
 const MILESTONES = [3, 7, 14, 30, 50, 100, 150, 200, 365];
@@ -182,59 +180,7 @@ const StreakCalendar: React.FC<{ lit: Set<string> }> = ({ lit }) => {
   );
 };
 
-/** Onglet « Entre amis » : séries des amis (et la mienne), de la plus longue à la plus courte. */
-const FriendsStreaks: React.FC<{ myStreak: number; myLit: boolean }> = ({ myStreak, myLit }) => {
-  const [friends, setFriends] = useState<FriendCard[] | null>(null);
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    let alive = true;
-    (async () => {
-      const api = await import('../../services/friendsApi');
-      const r = await api.fetchFriends();
-      if (!alive) return;
-      if (r.ok) setFriends(r.data.friends || []); else setFailed(true);
-    })();
-    return () => { alive = false; };
-  }, []);
-  if (failed) return <p className="px-2 py-10 text-center text-[14px] font-semibold text-slate-500 dark:text-slate-400">Pas de connexion : les séries de tes amis s’afficheront plus tard.</p>;
-  if (!friends) return <div className="mt-4 space-y-2">{[0, 1, 2].map((i) => <div key={i} className="h-16 animate-pulse rounded-2xl bg-slate-100 dark:bg-slate-800/60" />)}</div>;
-  const rows = [...friends.map((f) => ({ key: f.konanId, name: f.name, card: f, streak: f.streak || 0, lit: Boolean(f.litToday), me: false })),
-    { key: 'me', name: 'Moi', card: null as FriendCard | null, streak: myStreak, lit: myLit, me: true }]
-    .sort((a, b) => b.streak - a.streak);
-  return (
-    <div className="mt-4">
-      {friends.length === 0 && (
-        <div className="mb-4 flex items-center gap-3 rounded-2xl border-2 border-dashed border-sky-300 px-4 py-3 dark:border-sky-700">
-          <Users className="h-6 w-6 shrink-0 text-sky-600 dark:text-sky-300" />
-          <p className="text-[13.5px] font-semibold text-slate-600 dark:text-slate-300">Ajoute des amis pour comparer vos bougies : la plus longue série gagne !</p>
-        </div>
-      )}
-      <ol className="divide-y divide-slate-100 rounded-2xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
-        {rows.map((r, i) => (
-          <li key={r.key} className={`flex items-center gap-3 px-3 py-2.5 ${r.me ? 'bg-sky-50 dark:bg-sky-500/10' : ''}`}>
-            <span className="w-6 shrink-0 text-center text-[15px] font-black text-slate-500 dark:text-slate-400">{i + 1}</span>
-            {r.card ? (
-              <AnimatedAvatar config={r.card.avatarConfig || undefined} seed={r.card.konanId || r.name} size={40} alt={r.name} />
-            ) : (
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-600 text-[13px] font-black text-white">Moi</span>
-            )}
-            <span className="min-w-0 flex-1">
-              <span className="block truncate text-[15px] font-black text-slate-900 dark:text-white">{r.name}</span>
-              <span className="block text-[12px] font-bold text-slate-500 dark:text-slate-400">{r.lit ? 'Bougie allumée aujourd’hui' : 'Pas encore allumée aujourd’hui'}</span>
-            </span>
-            <span className={`flex items-center gap-1 text-[17px] font-black tabular-nums ${r.lit ? 'text-sky-600 dark:text-sky-300' : 'text-slate-400 dark:text-slate-500'}`}>
-              <CandleIcon level={r.lit ? 2 : 0} size={26} still />
-              {r.streak}
-            </span>
-          </li>
-        ))}
-      </ol>
-    </div>
-  );
-};
-
 export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLesson: () => void }> = ({ uid, onClose, onStartLesson }) => {
-  const [tab, setTab] = useState<'me' | 'friends'>('me');
   const [snap, setSnap] = useState<CandleSnapshot>(() => getCandleSnapshot(uid));
   useEffect(() => {
     const update = () => setSnap(getCandleSnapshot(uid));
@@ -267,21 +213,9 @@ export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLes
             <h1 className="text-[19px] font-black text-slate-900 dark:text-white">Série</h1>
             <button type="button" onClick={share} aria-label="Partager ma série" className="rounded-full p-2 text-slate-700 hover:bg-black/5 dark:text-slate-200 dark:hover:bg-white/10 cursor-pointer"><Share2 className="h-6 w-6" /></button>
           </header>
-          <nav className="grid grid-cols-2 border-b-2 border-slate-200 dark:border-slate-800">
-            {([['me', 'Personnelle'], ['friends', 'Entre amis']] as const).map(([k, label]) => (
-              <button
-                key={k}
-                type="button"
-                onClick={() => { click(); setTab(k); }}
-                aria-pressed={tab === k}
-                className={`-mb-[2px] border-b-4 py-3 text-[14.5px] font-black uppercase tracking-wide cursor-pointer ${tab === k ? 'border-sky-500 text-sky-600 dark:text-sky-300' : 'border-transparent text-slate-600 dark:text-slate-400'}`}
-              >
-                {label}
-              </button>
-            ))}
-          </nav>
-
-          {tab === 'me' && (
+          {/* Onglet « Entre amis » retiré pour l'instant (fondateur, 2026-12-10) */}
+          <div className="border-t-2 border-slate-200 dark:border-slate-800" />
+          {(
             <div className="px-4 pb-6 pt-4">
               <div className="flex items-center justify-between gap-2">
                 <div className="min-w-0">
@@ -321,8 +255,7 @@ export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLes
       </div>
 
       <div className="mx-auto max-w-xl px-4 pb-[max(2rem,env(safe-area-inset-bottom))]">
-        {tab === 'me' ? (
-          <>
+        <>
             {/* Palier suivant */}
             <section className="mt-6">
               <div className="flex items-baseline justify-between">
@@ -348,10 +281,7 @@ export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLes
 
             <h2 className="mb-3 mt-7 text-[22px] font-black text-slate-900 dark:text-white">Calendrier de série</h2>
             <StreakCalendar lit={lit} />
-          </>
-        ) : (
-          <FriendsStreaks myStreak={snap.streak} myLit={snap.litToday} />
-        )}
+        </>
       </div>
     </div>,
     document.body,
