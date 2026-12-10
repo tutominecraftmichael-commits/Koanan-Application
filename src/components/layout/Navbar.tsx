@@ -309,7 +309,8 @@ const LeagueTabIcon = lucideTab(Trophy);
 const ScheduleTabIcon = lucideTab(Clock);
 
 const SEEN_NOTIFICATIONS_KEY = 'konan_seen_notification_ids';
-// Fil de la communauté (onglet Notifications) : chargé seulement quand on l'ouvre ActivityFeed = React.lazy(() => import('../../features/v2/ActivityFeed').then((m) => ({ default: m.ActivityFeed })));
+// Fil de la communauté (onglet Notifications) : chargé seulement quand on l'ouvre
+const ActivityFeed = React.lazy(() => import('../../features/v2/ActivityFeed').then((m) => ({ default: m.ActivityFeed })));
 
 export const Navbar: React.FC<NavbarProps> = ({
   activeView,

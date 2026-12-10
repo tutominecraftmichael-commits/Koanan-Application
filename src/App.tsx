@@ -2392,15 +2392,6 @@ export function App() {
     showToast("Préférences d'étude enregistrées !");
   };
 
-  // KONAN V2 (lot E) : rythme de l'organisation facultative (enregistré avec le compte)
-  const handleSetOrganizer = (newPrefs: StudyPreferences) => {
-    setState(prev => {
-      const nextState: AppState = { ...prev, preferences: { ...prev.preferences, v2Organizer: newPrefs.v2Organizer } };
-      if (prev.userAccount?.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, nextState);
-      return nextState;
-    });
-    showToast(newPrefs.v2Organizer?.enabled ? 'C’est noté ! Voici ton plan du jour.' : 'Mode libre : travaille les matières que tu veux.', 3500);
-  };
   // En quittant l'onglet EDT, il se rouvrira sur « Mes séances »
   useEffect(() => {
     if (activeView !== 'schedule' && activeView !== 'upload-schedule') returnToEdtRef.current = false;
