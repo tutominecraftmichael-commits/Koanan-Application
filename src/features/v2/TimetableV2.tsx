@@ -1,14 +1,17 @@
-import React, { useState } from 'react';
-import { Camera, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { BookOpen, Camera, ChevronRight, ClipboardList, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
 import type { ClassSlot, DayOfWeek, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
+import type { SubjectCardModel, SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { addDays, weekdayOf } from '../../lib/studyOrganizer';
 import { overlaps, toHHMM, toMinutes } from '../../lib/timetableLayout';
+import { HOMEWORK_EVENT, HOMEWORK_QUEST_DAYS, homeworkTitle, listHomework, saveHomework, type HomeworkItem } from '../../lib/homework';
 import { soundFX } from '../../lib/audioEffects';
 import { SubjectGlyph } from './SubjectGlyph';
 import { DailyQuestsList } from './DailyQuests';
+import { HomeworkEditor } from './HomeworkView';
+import { useSubjectCards } from './useSubjectCards';
 
 /**
  * Onglet EDT (2026-12-09, 2e version : « ça ne doit pas ressembler à Google Calendar ») :
@@ -28,6 +31,21 @@ interface Props {
   onOpenSubject: (key: string) => void;
   /** Enregistre l'emploi du temps modifié (et une matière ajoutée à la main). */
   onSaveTimetable?: (subjects: Subject[], slots: ClassSlot[]) => void;
+  /** Page d'un devoir (quête du devoir, ou devoir touché dans la journée). */
+  onOpenHomework?: (subjectKey: string, homeworkId: string) => void;
+  onToast?: (message: string) => void;
+}
+
+/** Devoirs notés (tous), relus quand un devoir change. */
+function useHomeworkList(userId: string): HomeworkItem[] {
+  const [list, setList] = useState<HomeworkItem[]>(() => listHomework(userId));
+  useEffect(() => {
+    const update = () => setList(listHomework(userId));
+    update();
+    window.addEventListener(HOMEWORK_EVENT, update);
+    return () => window.removeEventListener(HOMEWORK_EVENT, update);
+  }, [userId]);
+  return list;
 }
 
 const DAY_SHORT = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
@@ -56,13 +74,23 @@ const preparedDay = (d: number) => (d === 4 || d === 5 ? 0 : (d + 1) % 7);
 /** « 8h », « 10h10 ». */
 const hh = (t: string) => { const m = toMinutes(t); return m === null ? t : `${Math.floor(m / 60)}h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`; };
 
-export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable }) => {
+export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable, onOpenHomework, onToast }) => {
   const today = localYmd();
   const todayIdx = weekdayOf(today);
   const weekStart = addDays(today, -todayIdx);
   const [day, setDay] = useState<number>(todayIdx);
   const [editing, setEditing] = useState<ClassSlot | 'new' | null>(null);
+  // « + » : choix « Un cours » / « Un devoir », puis la matière du devoir, puis le formulaire du devoir
+  const [adding, setAdding] = useState<null | 'choice' | 'subject' | { card: SubjectCardModel }>(null);
+  const { cards } = useSubjectCards(userId, grade);
+  const homework = useHomeworkList(userId);
   const canEdit = !isDemoMode && Boolean(onSaveTimetable);
+  const canAddHomework = !isDemoMode && Boolean(grade) && Boolean(onOpenHomework);
+  const cardOf = (key: string) => cards?.find((c) => c.key === key);
+  const homeworkOn = (ymd: string) => homework.filter((h) => h.date === ymd);
+  // Jour touché : sa date cette semaine (déjà passé → même jour la semaine prochaine)
+  const dayYmd = addDays(weekStart, day);
+  const proposedDate = dayYmd < today ? addDays(dayYmd, 7) : dayYmd;
   const subjectById = new Map(subjects.map((s) => [s.id, s]));
   const slotsOf = (d: number) => classSlots
     .filter((c) => c.dayOfWeek === d)
@@ -94,14 +122,15 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           const on = i === day;
           const isToday = i === todayIdx;
           const dots = slotsOf(i).slice(0, 4);
+          const hasHomework = homeworkOn(addDays(weekStart, i)).length > 0;
           return (
             <button
               key={label}
               type="button"
               onClick={() => { click(); setDay(i); }}
               aria-pressed={on}
-              aria-label={`${cap(DAY_LONG[i])} ${dateOf(i)}${isToday ? ' (aujourd’hui)' : ''}`}
-              className={`flex flex-col items-center rounded-2xl border-2 pb-1.5 pt-1.5 transition-colors cursor-pointer ${
+              aria-label={`${cap(DAY_LONG[i])} ${dateOf(i)}${isToday ? ' (aujourd’hui)' : ''}${hasHomework ? ', devoir' : ''}`}
+              className={`relative flex flex-col items-center rounded-2xl border-2 pb-1.5 pt-1.5 transition-colors cursor-pointer ${
                 on
                   ? 'border-sky-600 bg-sky-600 text-white shadow-[0_3px_0_#075985]'
                   : isToday
@@ -109,6 +138,8 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
                     : 'border-slate-200 bg-white text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100'
               } ${i < todayIdx && !on ? 'opacity-60' : ''}`}
             >
+              {/* Pastille orange : un devoir ce jour-là */}
+              {hasHomework && <span aria-hidden="true" className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-white bg-orange-500 dark:border-slate-950" />}
               <span className={`text-[10.5px] font-extrabold uppercase ${on ? 'text-sky-100' : 'text-slate-500 dark:text-slate-400'}`}>{label}</span>
               <span className="text-[17px] font-black tabular-nums leading-tight">{dateOf(i)}</span>
               <span className="mt-0.5 flex h-1.5 gap-0.5" aria-hidden="true">
@@ -125,12 +156,35 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           <h2 className="text-[16px] font-black text-slate-900 dark:text-white">
             {day === todayIdx ? 'Aujourd’hui' : cap(DAY_LONG[day])} <span className="font-bold text-slate-500 dark:text-slate-400">· {daySlots.length ? `${daySlots.length} cours` : 'pas de cours'}</span>
           </h2>
-          {canEdit && (
-            <button type="button" onClick={() => { click(); setEditing('new'); }} className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[13px] font-extrabold text-sky-700 hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-500/10 cursor-pointer">
+          {(canEdit || canAddHomework) && (
+            <button
+              type="button"
+              onClick={() => { click(); if (canEdit && canAddHomework) setAdding('choice'); else if (canEdit) setEditing('new'); else setAdding('subject'); }}
+              className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[13px] font-extrabold text-sky-700 hover:bg-sky-50 dark:text-sky-300 dark:hover:bg-sky-500/10 cursor-pointer"
+            >
               <Plus className="h-4 w-4" />Ajouter
             </button>
           )}
         </div>
+        {/* Devoirs de ce jour : en haut de la journée, une ligne chacun */}
+        {homeworkOn(dayYmd).map((h) => {
+          const card = cardOf(h.subjectKey);
+          return (
+            <button
+              key={h.id}
+              type="button"
+              onClick={() => { click(); onOpenHomework?.(h.subjectKey, h.id); }}
+              className="mb-2 flex w-full items-center gap-3 rounded-2xl border-2 border-orange-300 bg-orange-50 px-3 py-2.5 text-left dark:border-orange-500/40 dark:bg-orange-500/10 cursor-pointer"
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-500 text-white"><ClipboardList className="h-5 w-5" /></span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-[14.5px] font-black text-slate-900 dark:text-white">{homeworkTitle(h.kind, card?.title || h.subjectTitle || '')}</span>
+                <span className="block text-[12px] font-semibold text-slate-600 dark:text-slate-300">{h.chapterIds.length} chapitre{h.chapterIds.length > 1 ? 's' : ''} · ton plan de révision</span>
+              </span>
+              <ChevronRight className="h-[18px] w-[18px] shrink-0 text-orange-500" aria-hidden="true" />
+            </button>
+          );
+        })}
         {daySlots.length === 0 && day >= 5 ? (
           // Samedi, dimanche : pas de cours, mais jour de bosse (fondateur, 2026-12-10)
           <div className="flex items-center gap-3 rounded-2xl border-2 border-amber-300 bg-amber-50 px-4 py-3.5 dark:border-amber-500/40 dark:bg-amber-500/10">
@@ -200,7 +254,13 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           </div>
           <div className="px-4 pb-3 pt-1">
             {day === todayIdx ? (
-              <DailyQuestsList userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} onOpenQuest={(key) => onOpenSubject(key)} />
+              <DailyQuestsList
+                userId={userId}
+                grade={grade}
+                subjects={subjects}
+                classSlots={classSlots}
+                onOpenQuest={(q) => (q.homework && onOpenHomework ? onOpenHomework(q.subjectKey, q.homework.id) : onOpenSubject(q.subjectKey))}
+              />
             ) : (
               <p className="py-3 text-[13px] font-semibold text-slate-600 dark:text-slate-300">
                 {nextNames.length
@@ -217,6 +277,70 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
         </section>
       )}
 
+      {adding === 'choice' && (
+        <BottomSheet title={`Ajouter · ${cap(DAY_LONG[day])}`} onClose={() => setAdding(null)}>
+          <div className="grid gap-2">
+            <SheetChoice
+              icon={<BookOpen className="h-5 w-5" />}
+              color="#0284C7"
+              title="Un cours"
+              text="Un créneau de ton emploi du temps"
+              onClick={() => { click(); setAdding(null); setEditing('new'); }}
+            />
+            <SheetChoice
+              icon={<ClipboardList className="h-5 w-5" />}
+              color="#F97316"
+              title="Un devoir ou une interro"
+              text={`KONAN te prépare : une quête de révision ${HOMEWORK_QUEST_DAYS} jours avant`}
+              onClick={() => { click(); setAdding('subject'); }}
+            />
+          </div>
+        </BottomSheet>
+      )}
+
+      {adding === 'subject' && (
+        <BottomSheet title="Le devoir de quelle matière ?" onClose={() => setAdding(null)}>
+          {!cards ? (
+            <div className="h-32 animate-pulse rounded-xl bg-slate-100 dark:bg-slate-800/60" aria-hidden="true" />
+          ) : cards.length === 0 ? (
+            <p className="py-4 text-center text-[13.5px] font-semibold text-slate-500 dark:text-slate-400">Les cours de ta classe arrivent bientôt sur KONAN.</p>
+          ) : (
+            <div className="grid grid-cols-2 gap-2">
+              {cards.map((c) => (
+                <button
+                  key={c.key}
+                  type="button"
+                  onClick={() => { click(); setAdding({ card: c }); }}
+                  className="flex items-center gap-2.5 rounded-xl border border-slate-200 px-3 py-2.5 text-left hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 cursor-pointer"
+                >
+                  <SubjectGlyph glyph={c.glyph} color={c.color} size="sm" />
+                  <span className="min-w-0 truncate text-[14px] font-extrabold text-slate-900 dark:text-white">{c.title}</span>
+                </button>
+              ))}
+            </div>
+          )}
+        </BottomSheet>
+      )}
+
+      {adding && typeof adding === 'object' && (
+        <div className="fixed inset-0 z-[60] overflow-y-auto bg-slate-50 dark:bg-slate-950" role="dialog" aria-modal="true" aria-label="Nouveau devoir">
+          <div className="mx-auto w-full max-w-xl px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(1rem,env(safe-area-inset-top))]">
+            <HomeworkEditor
+              card={adding.card}
+              initialDate={proposedDate}
+              cancelLabel="Emploi du temps"
+              onCancel={() => { click(); setAdding(null); }}
+              onSave={(draft) => {
+                saveHomework(userId, { ...draft, subjectKey: adding.card.key, subjectTitle: adding.card.title });
+                try { soundFX.playCheckmarkPop(); } catch { /* son indisponible */ }
+                setAdding(null);
+                onToast?.(`Noté ! KONAN te prépare : une quête de révision ${HOMEWORK_QUEST_DAYS} jours avant.`);
+              }}
+            />
+          </div>
+        </div>
+      )}
+
       {editing && canEdit && onSaveTimetable && (
         <SlotEditor
           slot={editing === 'new' ? null : editing}
@@ -230,6 +354,31 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
     </div>
   );
 };
+
+/** Petite feuille qui monte du bas (choix « Un cours / Un devoir », matière du devoir). */
+const BottomSheet: React.FC<{ title: string; onClose: () => void; children: React.ReactNode }> = ({ title, onClose, children }) => (
+  <div className="fixed inset-0 z-[60] flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={title}>
+    <button type="button" aria-label="Fermer" onClick={onClose} className="absolute inset-0 bg-slate-900/50 cursor-default" />
+    <div className="relative max-h-[85vh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-2xl dark:bg-slate-900 sm:rounded-3xl">
+      <div className="mb-3 flex items-center justify-between">
+        <h2 className="text-[17px] font-black text-slate-900 dark:text-white">{title}</h2>
+        <button type="button" onClick={onClose} aria-label="Fermer" className="rounded-full p-1.5 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer"><X className="h-5 w-5" /></button>
+      </div>
+      {children}
+    </div>
+  </div>
+);
+
+const SheetChoice: React.FC<{ icon: React.ReactNode; color: string; title: string; text: string; onClick: () => void }> = ({ icon, color, title, text, onClick }) => (
+  <button type="button" onClick={onClick} className="flex w-full items-center gap-3 rounded-2xl border border-slate-200 p-3.5 text-left hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 cursor-pointer">
+    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl text-white" style={{ backgroundColor: color }}>{icon}</span>
+    <span className="min-w-0 flex-1">
+      <span className="block text-[15px] font-black text-slate-900 dark:text-white">{title}</span>
+      <span className="block text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">{text}</span>
+    </span>
+    <ChevronRight className="h-[18px] w-[18px] shrink-0 text-slate-400" aria-hidden="true" />
+  </button>
+);
 
 /** Fiche d'un cours : matière, jour, heures, salle, professeur. Ajout, modification, suppression. */
 const SlotEditor: React.FC<{

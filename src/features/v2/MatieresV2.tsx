@@ -10,7 +10,7 @@ import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { UnlockTestView } from './UnlockTestView';
 import { HomeworkView } from './HomeworkView';
-import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel } from '../../lib/homework';
+import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, requestOpenHomework, takeOpenHomework, whenLabel, type HomeworkItem, type MockMode } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
 
@@ -40,6 +40,8 @@ interface Props {
   onUnlockPassed?: (args: UnlockPassedArgs) => void;
   /** KONAN Plus : corriger la copie d'un devoir en photo. */
   onHomeworkPhoto?: () => void;
+  /** Devoir blanc : série de 30 questions ou sujet complet de 2 h. */
+  onHomeworkMock?: (args: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => void;
   onToast?: (message: string) => void;
   /** XP gagnés par matière (statistiques). */
   xpBySubject?: Record<string, number>;
@@ -47,25 +49,12 @@ interface Props {
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
 
-/** Mini-leçon lancée depuis le plan d'un devoir : on revient sur ce devoir après. */
-const RETURN_HW_KEY = 'konan_v2_return_homework';
-function readReturnHomework(cardKey: string): string | null {
-  try {
-    const raw = sessionStorage.getItem(RETURN_HW_KEY);
-    sessionStorage.removeItem(RETURN_HW_KEY);
-    const [key, id] = (raw || '').split('|');
-    return key === cardKey && id ? id : null;
-  } catch {
-    return null;
-  }
-}
-
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onToast, xpBySubject }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, onToast, xpBySubject }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   // Retour d'une mini-leçon lancée depuis « Mes devoirs » : on rouvre ce devoir, sinon la carte de la matière
   const [homework, setHomework] = useState<{ key: string; id: string | null } | null>(() => {
-    const id = openKey ? readReturnHomework(openKey) : null;
+    const id = openKey ? takeOpenHomework(openKey) : null;
     return openKey && id ? { key: openKey, id } : null;
   });
   const [selectedKey, setSelectedKey] = useState<string | null>(homework ? null : openKey || null);
@@ -74,7 +63,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const [stats, setStats] = useState<string | null>(null);
   const [profSheetKey, setProfSheetKey] = useState<string | null>(null);
   const [unlock, setUnlock] = useState<{ card: SubjectCardModel; volet: StemSubCategory; test: UnlockTest } | null>(null);
-  const [practice, setPractice] = useState<{ color: string; key: string; test: UnlockTest } | null>(null);
   const unlockDone = useRef(false);
   const afterUnlock = useRef<(() => void) | null>(null);
   const upcoming = useUpcomingHomework(userId);
@@ -131,12 +119,12 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           initialId={homework?.id}
           onBack={() => setHomework(null)}
           onLaunch={(volet, pointId, homeworkId) => {
-            try { sessionStorage.setItem(RETURN_HW_KEY, `${homeworkCard.key}|${homeworkId}`); } catch { /* sans effet */ }
+            requestOpenHomework(homeworkCard.key, homeworkId); // on revient sur ce devoir après la mini-leçon
             rememberLastSubject(homeworkCard.key);
             onLaunchLesson({ card: homeworkCard, volet, pointId });
           }}
           onUnlock={(volet, chapter, onPassed) => startUnlock(homeworkCard, volet, chapter, onPassed)}
-          onPractice={(test) => setPractice({ color: homeworkCard.color, key: homeworkCard.key, test })}
+          onMock={onHomeworkMock ? (hw, mode) => onHomeworkMock({ card: homeworkCard, hw, mode }) : undefined}
           onPhoto={onHomeworkPhoto}
           onToast={onToast}
         />
@@ -239,16 +227,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             afterUnlock.current = null;
           }}
           onClose={() => { setUnlock(null); refresh(); }}
-        />
-      )}
-
-      {practice && (
-        <UnlockTestView
-          variant="practice"
-          test={practice.test}
-          color={practice.color}
-          subjectKey={practice.key}
-          onClose={() => setPractice(null)}
         />
       )}
 

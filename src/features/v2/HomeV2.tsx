@@ -28,6 +28,8 @@ interface Props {
   subjects?: Subject[];
   classSlots?: ClassSlot[];
   onImportSchedule?: () => void;
+  /** Quête d'un devoir : ouvre la page du devoir. */
+  onOpenHomework?: (subjectKey: string, homeworkId: string) => void;
 }
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
@@ -48,7 +50,7 @@ function mascotLine(card: SubjectCardModel, candle: CandleSnapshot): string {
   return line;
 }
 
-export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule }) => {
+export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLesson, onOpenSubject, onToast, subjects, classSlots, onImportSchedule, onOpenHomework }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key, setKey] = useState<string | null>(() => readLastSubject());
   const [profOpen, setProfOpen] = useState(false);
@@ -197,7 +199,7 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
       {/* Quêtes du jour : 3 quêtes en minutes par matière, qui avancent toutes seules */}
       {subjects && classSlots && (
         <div className="pb-28">
-          <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} onImportSchedule={onImportSchedule} />
+          <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} />
         </div>
       )}
 

@@ -37,14 +37,33 @@ export function timeLeftLabel(endsAt: number, now = Date.now()): string {
 }
 
 /** Trophée illustré de division 100 % statique : reflet lumineux uniquement sur la surface du trophée (aucun saut, aucune aura externe). */
+/** Petites étoiles qui scintillent de temps en temps (Or, Diamant, Perle) : positions en % du trophée. */
+const TROPHY_STARS: { left: string; top: string; size: number; delay: string }[] = [
+  { left: '10%', top: '16%', size: 0.16, delay: '0s' },
+  { left: '80%', top: '8%', size: 0.12, delay: '1.7s' },
+  { left: '86%', top: '58%', size: 0.14, delay: '3.1s' },
+  { left: '4%', top: '64%', size: 0.11, delay: '4.4s' },
+];
+const STAR_DIVISIONS = new Set(['gold', 'diamant', 'perle']);
+
+const TrophyStar: React.FC<{ color: string }> = ({ color }) => (
+  <svg viewBox="0 0 24 24" className="h-full w-full" aria-hidden="true">
+    <path d="M12 0 C13 8 16 11 24 12 C16 13 13 16 12 24 C11 16 8 13 0 12 C8 11 11 8 12 0 Z" fill="#FFFFFF" />
+    <path d="M12 5 C12.6 9.6 14.4 11.4 19 12 C14.4 12.6 12.6 14.4 12 19 C11.4 14.4 9.6 12.6 5 12 C9.6 11.4 11.4 9.6 12 5 Z" fill={color} />
+  </svg>
+);
+
 const LeagueTrophyArt: React.FC<{
   division: number;
-  size: number;
+  /** px, ou une taille CSS (ex. clamp(...)) pour s'adapter aux petits écrans. */
+  size: number | string;
   active?: boolean;
-}> = ({ division, size, active = false }) => {
+  stars?: boolean;
+}> = ({ division, size, active = false, stars = false }) => {
   const meta = DIVISION_META[division] || DIVISION_META[1];
   const st = DIVISION_STYLES[division] || DIVISION_STYLES[1];
   const hasSheen = active && meta.slug !== 'bronze';
+  const hasStars = stars && STAR_DIVISIONS.has(meta.slug);
 
   return (
     <span
@@ -52,11 +71,21 @@ const LeagueTrophyArt: React.FC<{
       style={{ width: size, height: size }}
       aria-label={`Trophée Division ${st.name}`}
     >
+      {hasStars && TROPHY_STARS.map((s, i) => (
+        <span
+          key={i}
+          aria-hidden="true"
+          className="konan-trophy-star pointer-events-none absolute z-30"
+          style={{ left: s.left, top: s.top, width: `${s.size * 100}%`, height: `${s.size * 100}%`, animationDelay: s.delay }}
+        >
+          <TrophyStar color={meta.sparkColor} />
+        </span>
+      ))}
       <img
         src={meta.src}
         alt={`Division ${st.name}`}
-        width={size}
-        height={size}
+        width={typeof size === 'number' ? size : 104}
+        height={typeof size === 'number' ? size : 104}
         draggable={false}
         className={`relative z-10 w-full h-full object-contain ${active ? '' : 'opacity-85'}`}
       />
@@ -86,7 +115,7 @@ const LockedDivisionSquare: React.FC<{ division: number }> = ({ division }) => {
     <span
       title={`Division ${st.name} — à débloquer`}
       aria-label={`Division ${st.name} verrouillée`}
-      className="relative inline-flex items-center justify-center w-[58px] h-[58px] sm:w-[66px] sm:h-[66px] rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
+      className="relative inline-flex items-center justify-center w-[clamp(44px,13vw,58px)] h-[clamp(44px,13vw,58px)] sm:w-[66px] sm:h-[66px] rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
     >
       {/* Lueur de couleur abstraite fortement floutée (impossible de deviner la forme du trophée) */}
       <span
@@ -104,7 +133,7 @@ const LockedDivisionSquare: React.FC<{ division: number }> = ({ division }) => {
 };
 
 export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ division, size = 52 }) => (
-  <LeagueTrophyArt division={division} size={size} active />
+  <LeagueTrophyArt division={division} size={size} active stars={size >= 48} />
 );
 
 /**
@@ -324,20 +353,22 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
               - Divisions atteintes : trophée réel visible
               - Division actuelle : plus grande, animée, avec aura progressive (aucune pour Bronze)
               - Divisions supérieures non atteintes : floutées en carré (forme masquée jusqu'au déblocage) */}
-          <div className="px-3 sm:px-5 pt-4 pb-5 flex items-center justify-between sm:justify-around gap-1.5 sm:gap-3">
+          {/* Tailles adaptées à la largeur : sur un téléphone de 360 px, les 5 tiennent sans être coupés. */}
+          <div className="px-2 sm:px-5 pt-4 pb-5 flex items-center justify-around gap-1 sm:gap-3">
             {DIVISION_ORDER.map((d) => {
               const isCurrent = d === board.division;
               const isUnlocked = d <= board.division;
               return (
                 <div
                   key={d}
-                  className="flex flex-col items-center justify-center"
+                  className="flex min-w-0 flex-col items-center justify-center"
                 >
                   {isUnlocked ? (
                     <LeagueTrophyArt
                       division={d}
-                      size={isCurrent ? 104 : 64}
+                      size={isCurrent ? 'clamp(76px, 25vw, 104px)' : 'clamp(44px, 13vw, 64px)'}
                       active={isCurrent}
+                      stars={isCurrent}
                     />
                   ) : (
                     <LockedDivisionSquare division={d} />

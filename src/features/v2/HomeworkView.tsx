@@ -1,22 +1,25 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, CalendarDays, Camera, Check, ChevronRight, ClipboardList, Lock, Pencil, Play, Plus, Target, Trash2, Unlock } from 'lucide-react';
+import { ArrowLeft, CalendarDays, Camera, Check, ChevronRight, ClipboardList, FileText, ListChecks, Lock, Pencil, Play, Plus, Target, Trash2, Unlock } from 'lucide-react';
 import type { CurriculumGradeLevel, StemSubCategory } from '../../lib/curriculum/types';
 import type { ChapterNode, SubjectCardModel } from '../../lib/curriculum/mastery';
-import type { UnlockTest } from '../../lib/curriculum/unlockTest';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import {
-  buildHomeworkPractice,
   buildRevisionPlan,
   dateLabel,
   deleteHomework,
   HOMEWORK_EVENT,
   HOMEWORK_KIND_LABEL,
   listHomework,
+  mockDone,
   saveHomework,
+  suggestedMock,
   whenLabel,
   type HomeworkItem,
   type HomeworkKind,
+  type MockMode,
 } from '../../lib/homework';
+import { questProgress, savedDailyQuests } from '../../lib/dailyQuests';
+import { hasSujetTemplate } from '../../lib/exam/examPrepRules';
 import { MathRenderer } from '../../components/common/MathRenderer';
 import { soundFX } from '../../lib/audioEffects';
 import { MasteryBar, SubjectGlyph } from './SubjectGlyph';
@@ -33,7 +36,8 @@ interface Props {
   onLaunch: (volet: StemSubCategory, pointId: string, homeworkId: string) => void;
   /** Test de déblocage d'un chapitre ; `onPassed` : chapitre ouvert (à ajouter au devoir). */
   onUnlock: (volet: StemSubCategory, chapter: ChapterNode, onPassed: () => void) => void;
-  onPractice: (test: UnlockTest) => void;
+  /** Devoir blanc : série de 30 questions ou sujet complet de 2 h. */
+  onMock?: (hw: HomeworkItem, mode: MockMode) => void;
   /** KONAN Plus : corriger la copie du devoir en photo. */
   onPhoto?: () => void;
   onToast?: (message: string) => void;
@@ -42,7 +46,7 @@ interface Props {
 type Screen = { kind: 'list' } | { kind: 'edit'; id?: string } | { kind: 'detail'; id: string };
 
 /** « Mes devoirs » d'une matière : à part de la carte des chapitres (spéc. V2). */
-export const HomeworkView: React.FC<Props> = ({ userId, grade, card, initialId, onBack, onLaunch, onUnlock, onPractice, onPhoto, onToast }) => {
+export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, initialId, onBack, onLaunch, onUnlock, onMock, onPhoto, onToast }) => {
   const [items, setItems] = useState<HomeworkItem[]>(() => listHomework(userId, card.key));
   const [screen, setScreen] = useState<Screen>(() => (initialId && items.some((h) => h.id === initialId) ? { kind: 'detail', id: initialId } : { kind: 'list' }));
 
@@ -62,7 +66,7 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade, card, initialId, 
         initial={current}
         onCancel={() => { click(); setScreen(current ? { kind: 'detail', id: current.id } : { kind: 'list' }); }}
         onSave={(draft) => {
-          const saved = saveHomework(userId, { ...draft, id: current?.id, subjectKey: card.key });
+          const saved = saveHomework(userId, { ...draft, id: current?.id, subjectKey: card.key, subjectTitle: card.title });
           try { soundFX.playCheckmarkPop(); } catch { /* son indisponible */ }
           setScreen({ kind: 'detail', id: saved.id });
         }}
@@ -76,16 +80,14 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade, card, initialId, 
     return (
       <HomeworkDetail
         userId={userId}
-        grade={grade}
         card={card}
         hw={current}
         onBack={() => { click(); setScreen({ kind: 'list' }); }}
         onEdit={() => { click(); setScreen({ kind: 'edit', id: current.id }); }}
         onLaunch={(volet, pointId) => onLaunch(volet, pointId, current.id)}
         onUnlock={onUnlock}
-        onPractice={onPractice}
+        onMock={onMock ? (mode) => onMock(current, mode) : undefined}
         onPhoto={onPhoto}
-        onToast={onToast}
       />
     );
   }
@@ -158,30 +160,28 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade, card, initialId, 
 
 const HomeworkDetail: React.FC<{
   userId: string;
-  grade: CurriculumGradeLevel;
   card: SubjectCardModel;
   hw: HomeworkItem;
   onBack: () => void;
   onEdit: () => void;
   onLaunch: (volet: StemSubCategory, pointId: string) => void;
   onUnlock: Props['onUnlock'];
-  onPractice: (test: UnlockTest) => void;
+  onMock?: (mode: MockMode) => void;
   onPhoto?: () => void;
-  onToast?: (message: string) => void;
-}> = ({ userId, grade, card, hw, onBack, onEdit, onLaunch, onUnlock, onPractice, onPhoto, onToast }) => {
-  const plan = useMemo(() => buildRevisionPlan(userId, card, hw), [userId, card, hw]);
+}> = ({ userId, card, hw, onBack, onEdit, onLaunch, onUnlock, onMock, onPhoto }) => {
+  // La quête du jour de ce devoir (s'il y en a une) fixe le nombre de mini-leçons du jour : même chiffre partout
+  const quest = useMemo(() => {
+    const day = savedDailyQuests(userId);
+    return day ? questProgress(userId, day).find((q) => q.homework?.id === hw.id) || null : null;
+  }, [userId, hw]);
+  const plan = useMemo(() => buildRevisionPlan(userId, card, hw, localYmd(), quest?.target), [userId, card, hw, quest]);
   const past = plan.daysLeft < 0;
   const voletOf = (chapterId: string) => card.tracks.find((t) => t.chapters.some((c) => c.id === chapterId))?.volet;
-
-  const practice = () => {
-    click();
-    const test = buildHomeworkPractice(card, grade, hw);
-    if (!test) {
-      onToast?.('Pas encore assez de questions : fais d’abord quelques mini-leçons de ces chapitres.');
-      return;
-    }
-    onPractice(test);
-  };
+  const canSujet = hasSujetTemplate(card.subjectId);
+  const suggested = suggestedMock(plan.daysLeft, canSujet);
+  const doneMocks = mockDone(userId, hw.id);
+  const doneCount = quest ? quest.done : plan.doneToday;
+  const targetCount = quest ? quest.target : plan.targetToday;
 
   return (
     <div>
@@ -231,17 +231,21 @@ const HomeworkDetail: React.FC<{
         </h2>
         {past ? (
           <p className="mt-2 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">Ce devoir est passé. Bonne chance pour les résultats !</p>
-        ) : plan.allReady ? (
-          <p className="mt-2 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">Toutes les mini-leçons du devoir sont à 80 % ou plus. Vérifie-toi avec l’entraînement ci-dessous.</p>
-        ) : plan.today.length === 0 ? (
+        ) : plan.daysLeft === 0 ? (
+          <p className="mt-2 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">C’est aujourd’hui : relis tes notes, respire, tu es prêt. Bonne chance !</p>
+        ) : plan.today.length === 0 && doneCount === 0 && !plan.allReady ? (
+          <p className="mt-2 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">Aucune mini-leçon ouverte dans ces chapitres pour l’instant : débloque-les ou ajoute un chapitre déjà vu en classe.</p>
+        ) : (quest ? quest.completed : plan.today.length === 0 && !plan.allReady) ? (
           <p className="mt-2 flex items-start gap-2 text-[13.5px] leading-snug text-emerald-700 dark:text-emerald-300">
             <Check className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={3} />
-            Objectif du jour atteint ({plan.doneToday} mini-leçon{plan.doneToday > 1 ? 's' : ''}). Reviens demain pour la suite.
+            Objectif du jour atteint ({doneCount} mini-leçon{doneCount > 1 ? 's' : ''}). Reviens demain pour la suite.
           </p>
+        ) : !quest && plan.allReady ? (
+          <p className="mt-2 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">Toutes les mini-leçons du devoir sont à 80 % ou plus. Vérifie-toi avec un devoir blanc ci-dessous.</p>
         ) : (
           <>
             <p className="mt-1 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
-              {plan.targetToday} mini-leçon{plan.targetToday > 1 ? 's' : ''} aujourd’hui{plan.doneToday > 0 ? ` · ${plan.doneToday} faite${plan.doneToday > 1 ? 's' : ''}` : ''} — les plus fragiles d’abord
+              {quest ? 'Quête du jour : ' : ''}{targetCount} mini-leçon{targetCount > 1 ? 's' : ''}{doneCount > 0 ? ` · ${doneCount} faite${doneCount > 1 ? 's' : ''}` : ''} — les plus fragiles d’abord
             </p>
             <ul className="mt-3 space-y-2">
               {plan.today.map((x) => (
@@ -273,16 +277,40 @@ const HomeworkDetail: React.FC<{
         )}
       </section>
 
-      {/* Actions */}
+      {/* Devoir blanc : comme l'ancienne préparation (30 questions, ou sujet complet de 2 h certains jours) */}
+      {!past && plan.daysLeft >= 1 && onMock && (
+        <section className="mt-3 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" aria-label="Devoir blanc">
+          <h2 className="flex items-center gap-2 text-[15px] font-extrabold text-slate-900 dark:text-white">
+            <ClipboardList className="h-[18px] w-[18px]" style={{ color: card.color }} /> Devoir blanc
+          </h2>
+          <p className="mt-0.5 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">Sur les chapitres du devoir, sans regarder le cours.</p>
+          <div className={`mt-3 grid gap-2 ${canSujet ? 'grid-cols-2' : 'grid-cols-1'}`}>
+            <MockButton
+              icon={<ListChecks className="h-5 w-5" />}
+              title="30 questions"
+              hint="≈ 45 min"
+              color={card.color}
+              suggested={suggested === 'qcm30'}
+              done={doneMocks.includes('qcm30')}
+              onClick={() => { click(); onMock('qcm30'); }}
+            />
+            {canSujet && (
+              <MockButton
+                icon={<FileText className="h-5 w-5" />}
+                title="Sujet complet"
+                hint="2 h · noté sur 20"
+                color={card.color}
+                suggested={suggested === 'sujet2h'}
+                done={doneMocks.includes('sujet2h')}
+                onClick={() => { click(); onMock('sujet2h'); }}
+              />
+            )}
+          </div>
+        </section>
+      )}
+
+      {onPhoto && (
       <div className="mt-3 grid gap-2">
-        <button
-          type="button"
-          onClick={practice}
-          className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-[14px] font-extrabold text-white shadow-sm cursor-pointer"
-          style={{ backgroundColor: card.color }}
-        >
-          <ClipboardList className="h-5 w-5" /> M’entraîner : 10 questions
-        </button>
         {onPhoto && (
           <button
             type="button"
@@ -293,6 +321,7 @@ const HomeworkDetail: React.FC<{
           </button>
         )}
       </div>
+      )}
 
       {/* Chapitres du devoir */}
       <section className="mt-4">
@@ -319,17 +348,22 @@ const HomeworkDetail: React.FC<{
 
 const KINDS: HomeworkKind[] = ['devoir', 'interro', 'examen'];
 
-const HomeworkEditor: React.FC<{
+/** Ajout ou modification d'un devoir (aussi ouvert depuis l'EDT, sans test de déblocage : `onUnlock` absent). */
+export const HomeworkEditor: React.FC<{
   card: SubjectCardModel;
   initial?: HomeworkItem;
+  /** Date proposée (jour touché dans l'EDT). */
+  initialDate?: string;
+  /** Texte du bouton retour. */
+  cancelLabel?: string;
   onCancel: () => void;
   onSave: (draft: { kind: HomeworkKind; date: string; chapterIds: string[] }) => void;
   onDelete?: () => void;
-  onUnlock: Props['onUnlock'];
-}> = ({ card, initial, onCancel, onSave, onDelete, onUnlock }) => {
+  onUnlock?: Props['onUnlock'];
+}> = ({ card, initial, initialDate, cancelLabel, onCancel, onSave, onDelete, onUnlock }) => {
   const today = localYmd();
   const [kind, setKind] = useState<HomeworkKind>(initial?.kind || 'devoir');
-  const [date, setDate] = useState(initial?.date || '');
+  const [date, setDate] = useState(initial?.date || (initialDate && initialDate >= today ? initialDate : ''));
   const [selected, setSelected] = useState<string[]>(initial?.chapterIds || []);
   const [lockedAsk, setLockedAsk] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -347,7 +381,7 @@ const HomeworkEditor: React.FC<{
 
   return (
     <div>
-      <BackButton label="Annuler" onClick={onCancel} />
+      <BackButton label={cancelLabel || 'Annuler'} onClick={onCancel} />
       <h1 className="mb-4 px-1 text-[21px] font-extrabold tracking-tight text-slate-900 dark:text-white">
         {initial ? 'Modifier le devoir' : 'Nouveau devoir'} <span className="text-slate-400 dark:text-slate-500">· {card.title}</span>
       </h1>
@@ -421,9 +455,11 @@ const HomeworkEditor: React.FC<{
                       {lockedAsk === c.id && (
                         <div className="mx-1 mb-1 mt-1.5 rounded-xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800/60">
                           <p className="text-[12.5px] leading-snug text-slate-600 dark:text-slate-300">
-                            Ce chapitre est encore verrouillé sur KONAN. Réussis son test de déblocage (80 %) pour l’ajouter à ton devoir.
+                            {onUnlock
+                              ? 'Ce chapitre est encore verrouillé sur KONAN. Réussis son test de déblocage (80 %) pour l’ajouter à ton devoir.'
+                              : 'Ce chapitre est encore verrouillé sur KONAN. Débloque-le dans Matières (test à 80 %), puis ajoute-le à ton devoir.'}
                           </p>
-                          <button
+                          {onUnlock && <button
                             type="button"
                             onClick={() => {
                               click();
@@ -434,7 +470,7 @@ const HomeworkEditor: React.FC<{
                             style={{ backgroundColor: card.color }}
                           >
                             <Unlock className="h-4 w-4" /> Passer le test de déblocage
-                          </button>
+                          </button>}
                         </div>
                       )}
                     </li>
@@ -476,6 +512,26 @@ const HomeworkEditor: React.FC<{
 };
 
 // ---------- Petits éléments ----------
+
+const MockButton: React.FC<{ icon: React.ReactNode; title: string; hint: string; color: string; suggested: boolean; done: boolean; onClick: () => void }> = ({ icon, title, hint, color, suggested, done, onClick }) => (
+  <button
+    type="button"
+    onClick={onClick}
+    className="relative flex flex-col items-start gap-1 rounded-xl border-2 border-slate-200 px-3 py-3 text-left transition-colors hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800/60 cursor-pointer"
+    style={{ borderColor: suggested && !done ? color : undefined }}
+  >
+    <span className="flex w-full items-center justify-between gap-2" style={{ color }}>
+      {icon}
+      {done ? (
+        <span className="inline-flex items-center gap-0.5 rounded-md bg-emerald-50 px-1.5 py-0.5 text-[10.5px] font-extrabold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><Check className="h-3 w-3" strokeWidth={3} />Fait</span>
+      ) : suggested ? (
+        <span className="rounded-md px-1.5 py-0.5 text-[10.5px] font-extrabold text-white" style={{ backgroundColor: color }}>Conseillé</span>
+      ) : null}
+    </span>
+    <span className="text-[14px] font-extrabold text-slate-900 dark:text-white">{title}</span>
+    <span className="text-[12px] font-semibold text-slate-500 dark:text-slate-400">{hint}</span>
+  </button>
+);
 
 const BackButton: React.FC<{ label: string; onClick: () => void }> = ({ label, onClick }) => (
   <button type="button" onClick={onClick} className="mb-3 inline-flex items-center gap-1.5 rounded-lg px-1 py-1 text-[13px] font-bold text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer">

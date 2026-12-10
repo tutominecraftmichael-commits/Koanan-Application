@@ -202,9 +202,11 @@ export function nextWeekEnvelope(id, env, deviceData, nowMs) {
   const suffix = `_${env.date.replace(/-/g, '')}_${env.kind}`;
   if (!String(id).endsWith(suffix)) return null;
   const date = addDaysYmd(env.date, 7);
+  // Le devoir annoncé ne vaut que pour SA semaine : la copie de la semaine suivante est un rappel simple
+  const { devoir: _devoir, ...rest } = env;
   return {
     id: `${String(id).slice(0, -suffix.length)}_${date.replace(/-/g, '')}_${env.kind}`,
-    data: { ...env, date, sendAt: Number(env.sendAt) + 7 * DAY_MS, gen: gen + 1 },
+    data: { ...rest, date, sendAt: Number(env.sendAt) + 7 * DAY_MS, gen: gen + 1 },
   };
 }
 

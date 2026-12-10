@@ -24,6 +24,7 @@ import {
 } from '../../lib/dailyQuests';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { CANDLE_EVENT } from '../../lib/candle';
+import { HOMEWORK_EVENT, homeworkPhrase, whenLabel } from '../../lib/homework';
 import { soundFX } from '../../lib/audioEffects';
 import { GoldCoinIcon } from '../gamification/GoldCoin';
 import { ALL_AVATAR_ITEMS } from '../../lib/avatar/avatarCatalog';
@@ -54,11 +55,13 @@ function useQuestProgress({ userId, grade, subjects, classSlots }: TimetableProp
     const refresh = () => setTick((n) => n + 1);
     window.addEventListener(CANDLE_EVENT, refresh);
     window.addEventListener(QUEST_EVENT, refresh);
+    window.addEventListener(HOMEWORK_EVENT, refresh); // devoir noté : sa quête arrive tout de suite
     document.addEventListener('visibilitychange', refresh);
     const every = window.setInterval(refresh, 30_000); // passage à minuit
     return () => {
       window.removeEventListener(CANDLE_EVENT, refresh);
       window.removeEventListener(QUEST_EVENT, refresh);
+      window.removeEventListener(HOMEWORK_EVENT, refresh);
       document.removeEventListener('visibilitychange', refresh);
       window.clearInterval(every);
     };
@@ -228,7 +231,27 @@ const QuestChest: React.FC<{ userId: string; quest: QuestProgress; done: boolean
 };
 
 /** Une quête : matière, barre, mini-leçons faites et coffre. `from` : nombre déjà montré (la barre part de là). */
-const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; animate?: boolean; /** EDT : toucher la quête ouvre la matière */ onOpen?: (subjectKey: string) => void; showReason?: boolean }> = ({ userId, quest, from, animate, onOpen, showReason }) => {
+/** « Tu as cours demain », « Matière peu travaillée », « Devoir jeudi ». */
+function reasonText(quest: QuestProgress): string {
+  if (quest.reason === 'devoir' && quest.homework) {
+    const when = whenLabel(quest.homework.date);
+    const kind = quest.homework.kind === 'interro' ? 'Interro' : quest.homework.kind === 'examen' ? 'Examen' : 'Devoir';
+    return `${kind} ${when.toLowerCase()}`;
+  }
+  if (quest.reason === 'cours') return targetClassDay(localYmd()) === 0 && new Date().getDay() !== 0 ? 'Tu as cours lundi' : 'Tu as cours demain';
+  return 'Matière peu travaillée';
+}
+
+/** Titre de la quête : « Fais 5 mini-leçons de Maths » ou « Prépare ton devoir de Maths ». */
+function questTitle(quest: QuestProgress): string {
+  if (quest.reason === 'devoir' && quest.homework) {
+    const phrase = homeworkPhrase({ kind: quest.homework.kind }, quest.title);
+    return `Prépare ${phrase}`;
+  }
+  return `Fais ${quest.target} mini-leçon${quest.target > 1 ? 's' : ''} de ${quest.title}`;
+}
+
+const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; animate?: boolean; /** Toucher la quête ouvre la matière, ou la page du devoir */ onOpen?: (quest: QuestProgress) => void; showReason?: boolean }> = ({ userId, quest, from, animate, onOpen, showReason }) => {
   const start = animate && from !== undefined ? Math.min(from, quest.done) : quest.done;
   const [shown, setShown] = useState(start);
   const [popped, setPopped] = useState(false);
@@ -249,24 +272,28 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; 
   }, [animate, start, quest.done, quest.completed]);
   const percent = Math.min(100, Math.round((100 * shown) / quest.target));
   const doneNow = animate ? popped || (quest.completed && start >= quest.target) : quest.completed;
+  const isHomework = quest.reason === 'devoir' && Boolean(quest.homework);
+  const open = onOpen ? () => { play(() => soundFX.playClick()); onOpen(quest); } : undefined;
 
   return (
     <li className="flex items-center gap-3 py-3">
-      {onOpen ? (
-        <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} aria-label={`Commencer ${quest.title}`} className="shrink-0 cursor-pointer">
+      {open ? (
+        <button type="button" onClick={open} aria-label={`Commencer ${quest.title}`} className="shrink-0 cursor-pointer">
           <SubjectGlyph glyph={quest.glyph as Glyph} color={quest.color} size="md" />
         </button>
       ) : <SubjectGlyph glyph={quest.glyph as Glyph} color={quest.color} size="md" />}
       <div className="min-w-0 flex-1">
         <p className="text-[14.5px] font-extrabold leading-tight text-slate-900 dark:text-white">
-          {onOpen ? (
-            <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} className="text-left cursor-pointer hover:underline">
-              Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}
-            </button>
-          ) : <>Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}</>}
+          {open ? (
+            <button type="button" onClick={open} className="text-left cursor-pointer hover:underline">{questTitle(quest)}</button>
+          ) : questTitle(quest)}
         </p>
-        {showReason && (
-          <p className="mt-0.5 text-[11.5px] font-bold text-slate-500 dark:text-slate-400">{quest.reason === 'cours' ? (targetClassDay(localYmd()) === 0 && new Date().getDay() !== 0 ? 'Tu as cours lundi' : 'Tu as cours demain') : 'Matière peu travaillée'}{onOpen && !quest.completed && <> · <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} className="font-extrabold text-sky-700 dark:text-sky-300 cursor-pointer">Commencer ›</button></>}</p>
+        {/* Quête d'un devoir : sa date et ses mini-leçons toujours visibles (accueil compris) */}
+        {(showReason || isHomework) && (
+          <p className={`mt-0.5 text-[11.5px] font-bold ${isHomework ? 'text-orange-600 dark:text-orange-400' : 'text-slate-500 dark:text-slate-400'}`}>
+            {reasonText(quest)}{isHomework && ` · ${quest.target} mini-leçons`}
+            {open && !quest.completed && <> · <button type="button" onClick={open} className="font-extrabold text-sky-700 dark:text-sky-300 cursor-pointer">{isHomework ? 'Réviser' : 'Commencer'} ›</button></>}
+          </p>
         )}
         <div className="mt-1.5 flex items-center gap-2">
           <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.target} aria-valuenow={shown}>
@@ -495,7 +522,7 @@ export const ChestOpening: React.FC<{
 };
 
 /** Les quêtes du jour seules (EDT : « Ce soir, prépare demain »), chaque quête ouvre sa matière. */
-export const DailyQuestsList: React.FC<TimetableProps & { onOpenQuest?: (subjectKey: string) => void }> = ({ onOpenQuest, ...props }) => {
+export const DailyQuestsList: React.FC<TimetableProps & { onOpenQuest?: (quest: QuestProgress) => void }> = ({ onOpenQuest, ...props }) => {
   const quests = useQuestProgress(props);
   if (!quests) return <div className="h-40 animate-pulse rounded-xl bg-slate-100 dark:bg-slate-800/60" aria-hidden="true" />;
   if (!quests.length) return null;
@@ -507,9 +534,11 @@ export const DailyQuestsList: React.FC<TimetableProps & { onOpenQuest?: (subject
 };
 
 /** Carte « Quêtes du jour » de l'accueil. */
-export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () => void }> = (props) => {
+export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () => void; /** Quête d'un devoir : ouvre la page du devoir */ onOpenHomework?: (subjectKey: string, homeworkId: string) => void }> = (props) => {
   const quests = useQuestProgress(props);
   if (!quests || !quests.length) return null;
+  const { onOpenHomework } = props;
+  const openHomework = onOpenHomework ? (q: QuestProgress) => { if (q.homework) onOpenHomework(q.subjectKey, q.homework.id); } : undefined;
   const noTimetable = props.classSlots.length < 3 && !importQuestPaid(props.userId);
   return (
     <section className="mt-4 rounded-2xl border border-slate-200 bg-white px-4 pt-3.5 pb-3 dark:border-slate-800 dark:bg-slate-900" aria-label="Quêtes du jour">
@@ -518,7 +547,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
         <span className="text-[12px] font-bold text-slate-500 dark:text-slate-400">Un coffre par quête</span>
       </div>
       <ul className="divide-y divide-slate-100 dark:divide-slate-800">
-        {quests.map((q) => <QuestRow key={q.id} userId={props.userId} quest={q} />)}
+        {quests.map((q) => <QuestRow key={q.id} userId={props.userId} quest={q} onOpen={q.homework ? openHomework : undefined} />)}
       </ul>
       {noTimetable && props.onImportSchedule && (
         <button

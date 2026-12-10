@@ -1,19 +1,21 @@
 /**
- * KONAN V2 (lot D) — « Mes devoirs » : un espace à part de la carte des chapitres.
+ * « Mes devoirs » — UN SEUL système de devoirs (2026-12-10, fondateur : « un truc clean, pas encombrer »).
  *
- * L'élève ajoute la date d'un devoir et ses chapitres ; KONAN en tire un plan de révision ciblé
- * (les mini-leçons les plus faibles d'abord, réparties jusqu'à la veille) et un entraînement de 10 questions.
+ * - L'élève note un devoir dans l'EDT (bouton +) ou depuis la matière : type, date, chapitres.
+ * - Rien de nouveau à l'accueil : à partir de J-7, une des quêtes du jour DEVIENT la quête du devoir
+ *   (voir dailyQuests.ts) ; elle mène à la page du devoir (plan du jour + devoir blanc).
+ * - Devoir blanc dans la page du devoir : série de 30 questions ou sujet complet de 2 h (écrans existants).
+ * - Rappels par notification à J-3, J-2 et la veille (rappel du soir, voir pushQueueService).
+ * - L'ancienne date d'examen des « Réglages des matières » est retirée (featureFlags.LEGACY_EXAM_DATES_RETIRED).
  * Règle d'accès : un chapitre verrouillé ne peut pas être ajouté sans réussir son test de déblocage (≥ 80 %).
  *
  * Gardé sur le téléphone et copié dans le compte (api/learning-sync, champ `homework`).
  * Suppression = marque « deleted » (pour que l'autre téléphone l'efface aussi), purgée après 60 jours.
  */
-import type { CurriculumGradeLevel, InteractiveExercise, StemSubCategory } from './curriculum/types';
+import type { StemSubCategory } from './curriculum/types';
 import type { ChapterNode, PointNode, SubjectCardModel } from './curriculum/mastery';
 import { localYmd } from './curriculum/reviewMemory';
-import { getVoletChapters } from './curriculum/studentProgressService';
 import { notifyLearningChanged } from './curriculum/learningEvents';
-import { pickBalancedQuestions, pointQuestions, UNLOCK_MIN_QUESTIONS, UNLOCK_PASS_RATIO, type UnlockTest } from './curriculum/unlockTest';
 import { pointsDoneToday } from './candle';
 
 export type HomeworkKind = 'devoir' | 'interro' | 'examen';
@@ -26,6 +28,8 @@ export interface HomeworkItem {
   /** Jour du devoir, AAAA-MM-JJ (heure locale). */
   date: string;
   chapterIds: string[];
+  /** Nom de la matière (« Maths », « Histoire ») pour les quêtes et les rappels. */
+  subjectTitle?: string;
   createdAt: string;
   updatedAt: string;
   deleted?: boolean;
@@ -88,6 +92,7 @@ export function saveHomework(uid: string, item: Omit<HomeworkItem, 'id' | 'creat
     kind: item.kind,
     date: item.date,
     chapterIds: Array.from(new Set(item.chapterIds)).slice(0, 40),
+    ...(item.subjectTitle || map[id]?.subjectTitle ? { subjectTitle: String(item.subjectTitle || map[id]?.subjectTitle).slice(0, 40) } : {}),
     createdAt: map[id]?.createdAt || now,
     updatedAt: now,
   };
@@ -179,7 +184,11 @@ function chapterIndex(card: SubjectCardModel): Map<string, { volet: StemSubCateg
   return map;
 }
 
-export function buildRevisionPlan(uid: string, card: SubjectCardModel, hw: HomeworkItem, today = localYmd()): RevisionPlan {
+/**
+ * Plan de révision du devoir. `dailyTarget` : mini-leçons du jour imposées par la quête du devoir (4 à 7),
+ * pour que la page du devoir et la quête disent la même chose.
+ */
+export function buildRevisionPlan(uid: string, card: SubjectCardModel, hw: HomeworkItem, today = localYmd(), dailyTarget?: number): RevisionPlan {
   const index = chapterIndex(card);
   const entries = hw.chapterIds.map((id) => index.get(id)).filter((e): e is { volet: StemSubCategory; chapter: ChapterNode } => Boolean(e));
   const open = entries.filter((e) => e.chapter.status !== 'locked');
@@ -197,8 +206,14 @@ export function buildRevisionPlan(uid: string, card: SubjectCardModel, hw: Homew
   // Jours de révision : jusqu'à la veille (le jour même compte comme un jour si le devoir est aujourd'hui)
   const revisionDays = Math.max(1, daysLeft);
   const pending = weak.filter((x) => !doneIds.has(x.point.id));
-  const targetToday = daysLeft < 0 ? 0 : Math.min(MAX_PER_DAY, Math.max(1, Math.ceil((pending.length + doneToday) / revisionDays)));
-  const todayList = pending.slice(0, Math.max(0, targetToday - doneToday));
+  const targetToday = daysLeft < 0 ? 0
+    : dailyTarget && dailyTarget > 0 ? dailyTarget
+      : Math.min(MAX_PER_DAY, Math.max(1, Math.ceil((pending.length + doneToday) / revisionDays)));
+  // Avec la quête, des mini-leçons déjà à 80 % complètent la liste s'il ne reste plus assez de points faibles
+  const strong = reachable.filter((x) => !doneIds.has(x.point.id) && (x.point.score ?? 0) >= READY_SCORE)
+    .sort((a, b) => (a.point.score ?? 0) - (b.point.score ?? 0));
+  const candidates = dailyTarget ? [...pending, ...strong] : pending;
+  const todayList = candidates.slice(0, Math.max(0, targetToday - doneToday));
 
   return {
     daysLeft,
@@ -213,31 +228,107 @@ export function buildRevisionPlan(uid: string, card: SubjectCardModel, hw: Homew
   };
 }
 
-/** Entraînement du devoir : 10 questions sur les mini-leçons déjà ouvertes de ses chapitres. */
-export function buildHomeworkPractice(card: SubjectCardModel, grade: CurriculumGradeLevel, hw: HomeworkItem): UnlockTest | null {
-  const index = chapterIndex(card);
-  const piles: InteractiveExercise[][] = [];
-  const covered: { number: number; title: string }[] = [];
-  for (const id of hw.chapterIds) {
-    const e = index.get(id);
-    if (!e || e.chapter.status === 'locked') continue;
-    const full = getVoletChapters(card.subjectId, grade, e.volet).find((c) => c.id === id);
-    if (!full) continue;
-    covered.push({ number: e.chapter.number, title: e.chapter.title });
-    e.chapter.points.forEach((p, pi) => {
-      if (p.status === 'locked') return;
-      const qs = pointQuestions(full, pi);
-      if (qs.length) piles.push(qs);
-    });
+// ---------- Quête du devoir ----------
+
+/** La quête du devoir apparaît à partir de J-7 (et jusqu'à la veille). */
+export const HOMEWORK_QUEST_DAYS = 7;
+
+/** « Ton devoir de Maths », « Ton interro de SVT », « Ton examen d'Histoire ». */
+export function homeworkPhrase(hw: Pick<HomeworkItem, 'kind' | 'subjectTitle'>, title?: string): string {
+  const kind = hw.kind === 'interro' ? 'interro' : hw.kind === 'examen' ? 'examen' : 'devoir';
+  const subject = title || hw.subjectTitle || '';
+  if (!subject) return `ton ${kind}`;
+  return /^[aeiouyhéèêâî]/i.test(subject) ? `ton ${kind} d’${subject}` : `ton ${kind} de ${subject}`;
+}
+
+/** « Devoir de Maths », « Interrogation d’Histoire ». */
+export function homeworkTitle(kind: HomeworkKind, subject: string): string {
+  if (!subject) return HOMEWORK_KIND_LABEL[kind];
+  return `${HOMEWORK_KIND_LABEL[kind]} ${/^[aeiouyhéèêâî]/i.test(subject) ? 'd’' : 'de '}${subject}`;
+}
+
+/** Devoirs qui donnent une quête aujourd'hui (J-7 à J-1), le plus proche d'abord, un seul par matière. */
+export function questHomework(uid: string, today = localYmd()): HomeworkItem[] {
+  const seen = new Set<string>();
+  return listHomework(uid).filter((h) => {
+    const n = daysUntil(h.date, today);
+    if (n < 1 || n > HOMEWORK_QUEST_DAYS || seen.has(h.subjectKey)) return false;
+    seen.add(h.subjectKey);
+    return true;
+  });
+}
+
+/** Devoir à rappeler par notification ce jour-là (J-3, J-2, J-1), ou null. */
+export function homeworkToRemind(uid: string, ymd: string): { item: HomeworkItem; daysLeft: number } | null {
+  for (const h of listHomework(uid)) {
+    const n = daysUntil(h.date, ymd);
+    if (n >= 1 && n <= 3) return { item: h, daysLeft: n };
   }
-  const questions = pickBalancedQuestions(piles);
-  if (questions.length < UNLOCK_MIN_QUESTIONS) return null;
-  return {
-    targetChapterId: '',
-    targetNumber: 0,
-    targetTitle: HOMEWORK_KIND_LABEL[hw.kind],
-    covered: covered.sort((a, b) => a.number - b.number),
-    questions,
-    passMark: Math.ceil(questions.length * UNLOCK_PASS_RATIO),
-  };
+  return null;
+}
+
+// ---------- Devoir blanc ----------
+
+export type MockMode = 'qcm30' | 'sujet2h';
+
+/**
+ * Devoir blanc conseillé aujourd'hui, comme l'ancienne préparation : 2 jours de séries de 30 questions,
+ * puis 1 jour de sujet complet (J-5, J-2…), si la matière a un modèle de sujet.
+ */
+export function suggestedMock(daysLeft: number, canSujet: boolean): MockMode {
+  return canSujet && daysLeft >= 1 && daysLeft % 3 === 2 ? 'sujet2h' : 'qcm30';
+}
+
+const MOCK_KEY = (uid: string) => `konan_v2_homework_mock_${uid}`;
+
+/** Devoirs blancs faits (par devoir et par jour), pour afficher « fait aujourd'hui ». */
+export function mockDone(uid: string, hwId: string, ymd = localYmd()): MockMode[] {
+  try {
+    const all = JSON.parse(localStorage.getItem(MOCK_KEY(uid)) || '{}');
+    const list = all?.[`${hwId}|${ymd}`];
+    return Array.isArray(list) ? list.filter((m: unknown): m is MockMode => m === 'qcm30' || m === 'sujet2h') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function markMockDone(uid: string, hwId: string, mode: MockMode, ymd = localYmd()): void {
+  try {
+    const all = JSON.parse(localStorage.getItem(MOCK_KEY(uid)) || '{}') || {};
+    const key = `${hwId}|${ymd}`;
+    all[key] = [...new Set([...(Array.isArray(all[key]) ? all[key] : []), mode])];
+    // On ne garde que les 30 derniers jours
+    const limit = addDays(ymd, -30);
+    for (const k of Object.keys(all)) if ((k.split('|')[1] || '') < limit) delete all[k];
+    localStorage.setItem(MOCK_KEY(uid), JSON.stringify(all));
+    window.dispatchEvent(new CustomEvent(HOMEWORK_EVENT));
+  } catch {
+    // stockage indisponible : sans effet
+  }
+}
+
+/** Identifiant de « séance » d'un devoir blanc : la reprise marche dans la journée, un nouveau sujet le lendemain. */
+export function mockSessionId(hwId: string, mode: MockMode, ymd = localYmd()): string {
+  return `hw-${hwId}-${mode}-${ymd}`.replace(/[^\w-]/g, '').slice(0, 80);
+}
+
+// ---------- Ouvrir la page d'un devoir depuis un autre onglet ----------
+
+const OPEN_HW_KEY = 'konan_v2_return_homework';
+
+/** Demande à « Matières » d'ouvrir ce devoir à son prochain affichage. */
+export function requestOpenHomework(subjectKey: string, hwId: string): void {
+  try { sessionStorage.setItem(OPEN_HW_KEY, `${subjectKey}|${hwId}`); } catch { /* sans effet */ }
+}
+
+/** Devoir à ouvrir (lu une seule fois). */
+export function takeOpenHomework(subjectKey: string): string | null {
+  try {
+    const raw = sessionStorage.getItem(OPEN_HW_KEY);
+    sessionStorage.removeItem(OPEN_HW_KEY);
+    const [key, id] = (raw || '').split('|');
+    return key === subjectKey && id ? id : null;
+  } catch {
+    return null;
+  }
 }

@@ -11,6 +11,14 @@ import { isExamPrepGrade } from './exam/examPrepRules';
 
 export const EXAM_PREP_PAUSED = false;
 
+/**
+ * 2026-12-10 (fondateur : « un truc clean ») : les devoirs se notent dans « Mes devoirs » (EDT ou matière),
+ * avec une quête de révision et un devoir blanc. L'ancienne date d'examen des « Réglages des matières »
+ * (séances de préparation dans un planning que la V2 n'affiche plus) est retirée : plus de saisie, et le
+ * planificateur ne crée plus ces séances.
+ */
+export const LEGACY_EXAM_DATES_RETIRED = true;
+
 export const EXAM_PREP_PAUSED_TITLE = 'Préparation aux devoirs et examens';
 export const EXAM_PREP_PAUSED_MESSAGE = 'Disponible en Seconde, Première, Terminale et Licence 1 (ENTD & SRIT). Les autres filières arrivent bientôt.';
 

@@ -94,7 +94,14 @@ export function cleanEnvelope(data, uid, nowMs = Date.now()) {
   if (!KINDS.has(data.kind) || !SITUATIONS.has(data.situation)) return null;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(data.date || ''))) return null;
   const hhmm = (v) => (typeof v === 'string' && /^\d{1,2}:\d{2}$/.test(v) ? v : null);
+  // Rappel du soir à J-3, J-2, J-1 d'un devoir de « Mes devoirs » (2026-12-10)
+  const d = data.devoir;
+  const devoir = data.kind === 'rappel' && d && typeof d === 'object' && ['devoir', 'interro', 'examen'].includes(d.type)
+    && Number.isInteger(Number(d.dansJours)) && Number(d.dansJours) >= 1 && Number(d.dansJours) <= 3
+    ? { matiere: str(d.matiere, 40), type: d.type, dansJours: Number(d.dansJours) }
+    : null;
   return {
+    ...(devoir ? { devoir } : {}),
     userId: uid,
     v: Number(data.v) === 3 ? 3 : 2,
     kind: data.kind,

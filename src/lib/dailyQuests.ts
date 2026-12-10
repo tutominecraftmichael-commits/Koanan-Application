@@ -18,6 +18,7 @@ import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
 import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
 import { GOLD_EVENT, QUEST_EVENT, questLessons } from './questTime';
+import { buildRevisionPlan, questHomework, type HomeworkKind } from './homework';
 
 export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
@@ -50,8 +51,10 @@ export interface DailyQuest {
   glyph: string;
   /** Nombre de mini-leçons à faire. */
   target: number;
-  /** Pourquoi cette matière : cours au prochain jour de classe, ou matière délaissée. */
-  reason: 'cours' | 'peu_travaille';
+  /** Pourquoi cette matière : devoir dans 7 jours au plus, cours au prochain jour de classe, ou matière délaissée. */
+  reason: 'devoir' | 'cours' | 'peu_travaille';
+  /** Quête d'un devoir (« Mes devoirs ») : elle mène à la page du devoir. */
+  homework?: { id: string; kind: HomeworkKind; date: string };
 }
 
 export interface QuestDay {
@@ -113,9 +116,25 @@ export interface QuestInput {
   minutes14: Record<string, number>;
   /** Graine (identifiant de l'élève) : deux élèves n'ont pas le même tirage à égalité. */
   seed: string;
+  /** Devoirs de J-7 à J-1 (le plus proche d'abord), avec la préparation des chapitres du devoir en %. */
+  homework?: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number }[];
 }
 
-/** Les 3 quêtes du jour (calcul pur, testé à part). */
+/** Quête d'un devoir : 4 à 7 mini-leçons selon la préparation de SES chapitres. */
+function homeworkQuest(card: QuestInput['cards'][number], hw: NonNullable<QuestInput['homework']>[number], today: string): DailyQuest {
+  return {
+    id: `${today}:${card.key}`,
+    subjectKey: card.key,
+    title: card.title,
+    color: card.color,
+    glyph: card.glyph,
+    target: questTarget(hw.readiness),
+    reason: 'devoir',
+    homework: { id: hw.id, kind: hw.kind, date: hw.date },
+  };
+}
+
+/** Les quêtes du jour (calcul pur, testé à part). */
 export function buildDailyQuests(input: QuestInput): QuestDay {
   const { today, classDays, seed } = input;
   const count = isWeekend(today) ? WEEKEND_QUEST_COUNT : QUEST_COUNT;
@@ -126,23 +145,43 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   const leastWorked = (minutes: Record<string, number>) => (a: { key: string }, b: { key: string }) =>
     (minutes[a.key] || 0) - (minutes[b.key] || 0) || tie(a.key) - tie(b.key);
 
+  // Devoirs proches d'abord : ils PRENNENT la place de quêtes de révision (il reste toujours au moins une révision)
+  const hwQuests: DailyQuest[] = [];
+  for (const hw of input.homework || []) {
+    if (hwQuests.length >= count - 1) break;
+    const card = input.cards.find((c) => c.key === hw.subjectKey);
+    if (card && !hwQuests.some((q) => q.subjectKey === card.key)) hwQuests.push(homeworkQuest(card, hw, today));
+  }
+
   const hasTimetable = Object.keys(classDays).length > 0;
   const chosen: { card: (typeof pool)[number]; reason: DailyQuest['reason'] }[] = [];
+  const revisionCount = count - hwQuests.length;
+  const taken = (key: string) => hwQuests.some((q) => q.subjectKey === key) || chosen.some((c) => c.card.key === key);
   if (hasTimetable) {
     const day = targetClassDay(today);
     for (const card of pool.filter((c) => classDays[c.key]?.includes(day)).sort(leastWorked(input.minutes7))) {
-      if (chosen.length < count) chosen.push({ card, reason: 'cours' });
+      if (chosen.length < revisionCount && !taken(card.key)) chosen.push({ card, reason: 'cours' });
     }
   }
   for (const card of [...pool].sort(leastWorked(input.minutes14))) {
-    if (chosen.length >= count) break;
-    if (!chosen.some((c) => c.card.key === card.key)) chosen.push({ card, reason: 'peu_travaille' });
+    if (chosen.length >= revisionCount) break;
+    if (!taken(card.key)) chosen.push({ card, reason: 'peu_travaille' });
+  }
+
+  // Une quête de révision dont la matière a aussi un devoir proche devient la quête de ce devoir
+  const hwOf = (key: string) => (input.homework || []).find((h) => h.subjectKey === key);
+  for (let i = 0; i < chosen.length; i++) {
+    const hw = hwOf(chosen[i].card.key);
+    if (hw) {
+      hwQuests.push(homeworkQuest(chosen[i].card, hw, today));
+      chosen.splice(i--, 1);
+    }
   }
 
   return {
     ymd: today,
     fromTimetable: hasTimetable,
-    quests: chosen.map(({ card, reason }) => ({
+    quests: [...hwQuests, ...chosen.map(({ card, reason }) => ({
       id: `${today}:${card.key}`,
       subjectKey: card.key,
       title: card.title,
@@ -150,7 +189,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
       glyph: card.glyph,
       target: questTarget(card.percent),
       reason,
-    })),
+    }))],
   };
 }
 
@@ -183,8 +222,14 @@ export function getDailyQuests(
   timetable: { subjects: Subject[]; classSlots: ClassSlot[]; grade: CurriculumGradeLevel | null },
   today: string = localYmd(),
 ): QuestDay | null {
+  const homework = homeworkInput(uid, cards, today);
   const saved = readJson<QuestDay>(DAY_KEY(uid));
-  if (saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length) return saved;
+  if (saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length) {
+    // Devoir noté dans la journée : sa quête remplace tout de suite une quête de révision pas encore commencée
+    const updated = withNewHomework(uid, saved, cards, homework, today);
+    if (updated !== saved) writeJson(DAY_KEY(uid), updated);
+    return updated;
+  }
   if (!cards.length) return null;
   const day = buildDailyQuests({
     today,
@@ -193,9 +238,58 @@ export function getDailyQuests(
     minutes7: getMinutesBySubject(uid, 7, today),
     minutes14: getMinutesBySubject(uid, 14, today),
     seed: uid,
+    homework,
   });
   if (day.quests.length) writeJson(DAY_KEY(uid), day);
   return day;
+}
+
+/** Devoirs de J-7 à J-1 avec la préparation de leurs chapitres (pour la taille de la quête). */
+function homeworkInput(uid: string, cards: SubjectCardModel[], today: string): NonNullable<QuestInput['homework']> {
+  try {
+    return questHomework(uid, today).flatMap((h) => {
+      const card = cards.find((c) => c.key === h.subjectKey);
+      if (!card) return [];
+      return [{ id: h.id, subjectKey: h.subjectKey, kind: h.kind, date: h.date, readiness: buildRevisionPlan(uid, card, h, today).readiness }];
+    });
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Quêtes déjà figées aujourd'hui + devoir noté depuis : la quête de la même matière devient celle du devoir
+ * (même progression) ; sinon la dernière quête de révision encore à 0 (coffre pas ouvert) est remplacée.
+ * Il reste toujours au moins une quête de révision.
+ */
+function withNewHomework(uid: string, day: QuestDay, cards: SubjectCardModel[], homework: NonNullable<QuestInput['homework']>, today: string): QuestDay {
+  let quests = day.quests;
+  let changed = false;
+  const chests = openedQuestChests(uid, today);
+  for (const hw of homework) {
+    if (quests.some((q) => q.homework?.id === hw.id)) continue;
+    const card = cards.find((c) => c.key === hw.subjectKey);
+    if (!card) continue;
+    const revisions = quests.filter((q) => q.reason !== 'devoir');
+    const sameSubject = quests.findIndex((q) => q.subjectKey === card.key);
+    if (sameSubject >= 0) {
+      if (quests[sameSubject].reason === 'devoir') continue; // un autre devoir de la matière a déjà sa quête
+      quests = quests.map((q, i) => (i === sameSubject ? { ...q, reason: 'devoir', homework: { id: hw.id, kind: hw.kind, date: hw.date } } : q));
+      changed = true;
+      continue;
+    }
+    if (revisions.length <= 1) continue;
+    let replace = -1;
+    for (let i = quests.length - 1; i >= 0; i--) {
+      const q = quests[i];
+      if (q.reason !== 'devoir' && !chests[q.subjectKey] && questLessons(uid, q.subjectKey, today) === 0) { replace = i; break; }
+    }
+    if (replace < 0) continue;
+    const next = homeworkQuest(card, hw, today);
+    quests = [...quests.filter((_, i) => i !== replace), next].sort((a, b) => (a.reason === 'devoir' ? 0 : 1) - (b.reason === 'devoir' ? 0 : 1));
+    changed = true;
+  }
+  return changed ? { ...day, quests } : day;
 }
 
 /** Quêtes du jour déjà calculées (sans les cartes des matières), ou null. */

@@ -2164,6 +2164,23 @@ select,
   48%, 100% { transform: translateX(160%) skewX(-24deg); opacity: 0; }
 }
 
+/* Étoiles des trophées Or / Diamant / Perle : apparaissent brièvement, de temps en temps. */
+@keyframes konan-trophy-star-twinkle {
+  0%, 100% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(0deg); }
+  4% { opacity: 1; transform: translate(-50%, -50%) scale(1.1) rotate(45deg); }
+  9% { opacity: 0.9; transform: translate(-50%, -50%) scale(0.85) rotate(80deg); }
+  14% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(110deg); }
+}
+.konan-trophy-star {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0);
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.9));
+  animation: konan-trophy-star-twinkle 6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .konan-trophy-star { animation: none; }
+}
+
 .konan-trophy-sheen-mask {
   -webkit-mask-size: contain;
   mask-size: contain;

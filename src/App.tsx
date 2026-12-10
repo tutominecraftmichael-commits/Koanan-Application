@@ -171,7 +171,10 @@ import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './l
 import { addQuestLesson, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
-import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
+import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
+import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
+import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
+import type { SubjectCardModel } from './lib/curriculum/mastery';
 
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
@@ -222,6 +225,8 @@ export function App() {
     subjectName: string;
     stemSubjectId: StemSubjectId;
     gradeLevel: CurriculumGradeLevel;
+    /** Devoir blanc lancé depuis la page d'un devoir : on y revient après. */
+    homework?: { subjectKey: string; id: string };
   } | null>(null);
   const [isPresetModalOpen, setIsPresetModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -853,10 +858,13 @@ export function App() {
       const retry = setInterval(register, 2 * 60 * 1000);
       const onVisible = () => { if (document.visibilityState === 'visible') register(); };
       document.addEventListener('visibilitychange', onVisible);
+      // Devoir noté ou modifié : le rappel du soir (J-3 à J-1) en parle
+      window.addEventListener('konan-homework-changed', register);
       return () => {
         clearTimeout(timer);
         clearInterval(retry);
         document.removeEventListener('visibilitychange', onVisible);
+        window.removeEventListener('konan-homework-changed', register);
       };
     }
   }, [
@@ -2743,6 +2751,76 @@ export function App() {
     soundFX.playCheckmarkPop();
   };
 
+  /** Page d'un devoir (quête du devoir à l'accueil ou dans l'EDT, devoir touché dans l'EDT). */
+  const openHomeworkPage = (subjectKey: string, homeworkId: string) => {
+    requestOpenHomework(subjectKey, homeworkId);
+    setMatiereOpenKey(subjectKey);
+    setActiveView('matieres');
+  };
+
+  /**
+   * Devoir blanc d'un devoir de « Mes devoirs » : série de 30 questions ou sujet complet de 2 h (écrans de
+   * l'ancienne préparation). Mêmes règles d'accès : préparation = KONAN Pro/Plus ; en Terminale, les séries
+   * de 30 questions (0 coût IA) sont gratuites.
+   */
+  const handleLaunchHomeworkMock = ({ card, hw, mode }: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => {
+    const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
+    if (!grade) {
+      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil.', 6000);
+      return;
+    }
+    const isPaidPlan = effectivePlanTier === 'pro' || effectivePlanTier === 'plus';
+    if (!isPaidPlan && !(isTerminaleExamGrade(grade) && mode === 'qcm30')) {
+      showToast(mode === 'sujet2h'
+        ? 'Le sujet complet de 2 h, corrigé par KONAN, fait partie de KONAN Pro.'
+        : 'Le devoir blanc fait partie de KONAN Pro.', 5500);
+      setIsPlansOpen(true);
+      return;
+    }
+    const today = localYmdOf(new Date());
+    const label = homeworkTitle(hw.kind, card.title);
+    const session = {
+      id: mockSessionId(hw.id, mode, today),
+      subjectId: card.key,
+      title: label,
+      description: '',
+      date: today,
+      dayOfWeek: (new Date().getDay() + 6) % 7,
+      startTime: '',
+      endTime: '',
+      durationMinutes: EXAM_PREP_DURATIONS[mode],
+      type: 'exam_simulation',
+      completed: false,
+      isExamPrep: true,
+      examPrepMode: mode,
+      examChapterIds: hw.chapterIds,
+      examDaysRemaining: Math.max(0, daysUntil(hw.date)),
+      examType: 'devoir',
+    } as unknown as StudySession;
+    setActiveExamSession({
+      mode,
+      session,
+      subjectName: card.title,
+      stemSubjectId: card.subjectId,
+      gradeLevel: grade,
+      homework: { subjectKey: card.key, id: hw.id },
+    });
+    setActiveView('exam');
+    soundFX.playCheckmarkPop();
+  };
+
+  /** Fin (ou sortie) d'un devoir blanc : retour sur la page du devoir. */
+  const finishHomeworkMock = (exam: NonNullable<typeof activeExamSession>, completed: boolean) => {
+    if (!exam.homework) return false;
+    if (completed) {
+      markMockDone(state.userAccount?.googleId || 'local_student', exam.homework.id, exam.mode);
+      showToast(exam.mode === 'qcm30' ? 'Devoir blanc terminé. Revois tes erreurs : KONAN te les reposera.' : 'Devoir blanc corrigé. Bravo pour l’effort !', 5000);
+    }
+    setActiveExamSession(null);
+    openHomeworkPage(exam.homework.subjectKey, exam.homework.id);
+    return true;
+  };
+
   const handleCompleteTutorSession = (studySessionId?: string, durationSec?: number, mistakes?: number, noXp?: boolean) => {
     if (studySessionId) {
       handleToggleSessionComplete(studySessionId, true, mistakes, noXp);
@@ -3136,6 +3214,7 @@ export function App() {
             subjects={state.subjects}
             classSlots={state.classSlots}
             onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
+            onOpenHomework={openHomeworkPage}
           />
         )}
 
@@ -3153,6 +3232,7 @@ export function App() {
               updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification);
             }}
             onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
+            onHomeworkMock={handleLaunchHomeworkMock}
             onToast={(m) => showToast(m, 4000)}
           />
         )}
@@ -3236,6 +3316,8 @@ export function App() {
               // Une quête de l'EDT ouvre l'accueil sur sa matière (chapitre en cours + mini-leçons)
               onOpenSubject={(key) => { rememberLastSubject(key); setActiveView('dashboard'); }}
               onSaveTimetable={handleSaveTimetable}
+              onOpenHomework={openHomeworkPage}
+              onToast={(m) => showToast(m, 5000)}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
@@ -3413,10 +3495,12 @@ export function App() {
               stemSubjectId={activeExamSession.stemSubjectId}
               gradeLevel={activeExamSession.gradeLevel}
               onExit={() => {
+                if (finishHomeworkMock(activeExamSession, false)) return;
                 setActiveExamSession(null);
                 setActiveView('dashboard');
               }}
               onComplete={(sessionId, durationSec, mistakes) => {
+                if (finishHomeworkMock(activeExamSession, true)) return;
                 setActiveExamSession(null);
                 handleCompleteTutorSession(sessionId, durationSec, mistakes);
               }}
@@ -3430,10 +3514,12 @@ export function App() {
               stemSubjectId={activeExamSession.stemSubjectId}
               gradeLevel={activeExamSession.gradeLevel}
               onExit={() => {
+                if (finishHomeworkMock(activeExamSession, false)) return;
                 setActiveExamSession(null);
                 setActiveView('dashboard');
               }}
               onComplete={(sessionId: string, opts?: { noXp?: boolean }) => {
+                if (finishHomeworkMock(activeExamSession, true)) return;
                 setActiveExamSession(null);
                 handleCompleteTutorSession(sessionId, undefined, undefined, opts?.noXp);
               }}
