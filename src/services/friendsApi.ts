@@ -291,6 +291,12 @@ export async function fetchDailyQuestState(): Promise<{ chests: Record<string, D
 // Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime », commentaires entre amis
 // ---------------------------------------------------------------------------
 export interface FeedComment { name: string; text: string; at: number; mine: boolean }
+export type FeedReaction = 'bravo' | 'clap' | 'fire' | 'strong' | 'wow';
+/** Réagir (ou retirer sa réaction avec null). */
+export async function reactFeedItem(id: string, reaction: FeedReaction | null): Promise<{ reactions?: Record<string, number>; myReaction?: FeedReaction | null; error?: string }> {
+  const r = await call<{ reactions?: Record<string, number>; myReaction?: FeedReaction | null }>({ action: 'feed_react', id, reaction });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
 export interface FeedItem {
   id: string;
   name: string;
@@ -301,6 +307,9 @@ export interface FeedItem {
   at: number;
   likeCount: number;
   liked: boolean;
+  /** Réactions au choix : nombre par sorte (« bravo », « clap », « fire », « strong », « wow »). */
+  reactions?: Record<string, number>;
+  myReaction?: FeedReaction | null;
   comments: FeedComment[];
   canComment: boolean;
   relation: 'me' | 'friend' | 'league' | 'world';

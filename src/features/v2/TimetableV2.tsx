@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { BookOpen, Camera, ChevronRight, ClipboardList, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
 import type { ClassSlot, DayOfWeek, Subject } from '../../types';
@@ -11,6 +11,7 @@ import { HOMEWORK_EVENT, HOMEWORK_QUEST_DAYS, homeworkTitle, listHomework, saveH
 import { soundFX } from '../../lib/audioEffects';
 import { SubjectGlyph } from './SubjectGlyph';
 import { DailyQuestsList } from './DailyQuests';
+import { classDaysByCard } from '../../lib/dailyQuests';
 import { HomeworkEditor } from './HomeworkView';
 import { useSubjectCards } from './useSubjectCards';
 
@@ -88,6 +89,13 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
   const canEdit = !isDemoMode && Boolean(onSaveTimetable);
   const canAddHomework = !isDemoMode && Boolean(grade) && Boolean(onOpenHomework);
   const cardOf = (key: string) => cards?.find((c) => c.key === key);
+  // Devoir : seulement une matière de l'emploi du temps (fondateur, 2026-12-10) ; sans EDT : toutes
+  const pickCards = useMemo(() => {
+    if (!cards) return null;
+    const days = classDaysByCard(cards, subjects, classSlots, grade);
+    const inEdt = cards.filter((c) => days[c.key]?.length);
+    return inEdt.length ? inEdt : cards;
+  }, [cards, subjects, classSlots, grade]);
   const homeworkOn = (ymd: string) => homework.filter((h) => h.date === ymd);
   // Jour touché : sa date cette semaine (déjà passé → même jour la semaine prochaine)
   const dayYmd = addDays(weekStart, day);
@@ -301,13 +309,13 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
 
       {adding === 'subject' && (
         <BottomSheet title="Le devoir de quelle matière ?" onClose={() => setAdding(null)}>
-          {!cards ? (
+          {!pickCards ? (
             <div className="h-32 animate-pulse rounded-xl bg-slate-100 dark:bg-slate-800/60" aria-hidden="true" />
-          ) : cards.length === 0 ? (
+          ) : pickCards.length === 0 ? (
             <p className="py-4 text-center text-[13.5px] font-semibold text-slate-500 dark:text-slate-400">Les cours de ta classe arrivent bientôt sur KONAN.</p>
           ) : (
             <div className="grid grid-cols-2 gap-2">
-              {cards.map((c) => (
+              {pickCards.map((c) => (
                 <button
                   key={c.key}
                   type="button"

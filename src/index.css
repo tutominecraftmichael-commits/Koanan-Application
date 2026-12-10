@@ -2164,6 +2164,15 @@ select,
   48%, 100% { transform: translateX(160%) skewX(-24deg); opacity: 0; }
 }
 
+/* Rangée de réactions du fil (🎉 👏 🔥 💪 🤩) : petit saut à l'ouverture */
+@keyframes konan-react-pop {
+  0% { opacity: 0; transform: translateY(6px) scale(0.92); }
+  70% { opacity: 1; transform: translateY(-2px) scale(1.02); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.konan-react-pop { animation: konan-react-pop 0.22s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .konan-react-pop { animation: none; } }
+
 /* Étoiles des trophées Or / Diamant / Perle : apparaissent brièvement, de temps en temps. */
 @keyframes konan-trophy-star-twinkle {
   0%, 100% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(0deg); }

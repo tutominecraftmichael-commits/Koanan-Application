@@ -18,7 +18,7 @@ import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { nextNameChangeAt } from './_nameRules.js';
 import { serverPlanTier } from './_subscriptionStore.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
-import { feedComment, feedEventsFromSync, feedLike, feedList, postFeedItems, setShareFeed } from './_feed.js';
+import { feedComment, feedEventsFromSync, feedLike, feedList, feedReact, postFeedItems, setShareFeed } from './_feed.js';
 import { clearFriendNotices, friendsState, konanIdFromUid, normalizeKonanId, publicProfile, removeFriend, respondFriendRequest, savePrivacy, sendFriendRequest } from './_friends.js';
 import {
   cancelFriendQuest, claimQuestReward, ensureUserGold, getQuestState, nudgeQuestPartner, proposeFriendQuest, recordQuestXp, respondFriendQuest,
@@ -309,14 +309,14 @@ export default async function handler(req, res) {
           target: body.target,
           unlimitedEnergy: tier === 'pro' || tier === 'plus',
         });
-        // Fil de la communauté : coffre Épique / Légendaire, et les 3 quêtes du jour finies
+        // Fil de la communauté : seulement un coffre Légendaire (rare) ; plus les coffres Épiques ni les quêtes
+        // du jour (fondateur, 2026-12-10 : publier rarement, comme Duolingo)
         if (out?.chest && !out.error) {
           const day = new Date().toISOString().slice(0, 10);
           const items = [];
-          if (out.chest.rarity === 'legendaire' || out.chest.rarity === 'epique') {
-            items.push({ key: `chest_${str(String(body.subjectKey || ''), 60)}_${day}`, kind: 'chest', text: `a ouvert un coffre ${out.chest.rarity === 'legendaire' ? 'Légendaire' : 'Épique'}` });
+          if (out.chest.rarity === 'legendaire') {
+            items.push({ key: `chest_${str(String(body.subjectKey || ''), 60)}_${day}`, kind: 'chest', text: 'a ouvert un coffre Légendaire' });
           }
-          if (out.openedToday >= 3) items.push({ key: `quests_${day}`, kind: 'quests', text: 'a fini ses 3 quêtes du jour' });
           if (items.length) {
             const lp = await leagueCol(db, 'league_players').doc(uid).get();
             await postFeedItems(db, uid, items, { name: lp.get('displayName'), konanId: lp.get('konanId'), avatarConfig: lp.get('avatarConfig') }).catch(() => {});
@@ -334,7 +334,7 @@ export default async function handler(req, res) {
   }
 
   // Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime » pour tous, commentaires entre amis
-  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_comment', 'feed_share'];
+  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_react', 'feed_comment', 'feed_share'];
   if (FEED_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -342,6 +342,7 @@ export default async function handler(req, res) {
       let out;
       if (body.action === 'feed_list') out = await feedList(db, uid);
       else if (body.action === 'feed_like') out = await feedLike(db, uid, id, body.like !== false);
+      else if (body.action === 'feed_react') out = await feedReact(db, uid, id, body.reaction ?? null);
       else if (body.action === 'feed_share') out = await setShareFeed(db, uid, body.share === true);
       else {
         const lp = await leagueCol(db, 'league_players').doc(uid).get();

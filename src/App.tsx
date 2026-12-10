@@ -3233,6 +3233,8 @@ export function App() {
             }}
             onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
             onHomeworkMock={handleLaunchHomeworkMock}
+            subjects={state.subjects}
+            classSlots={state.classSlots}
             onToast={(m) => showToast(m, 4000)}
           />
         )}

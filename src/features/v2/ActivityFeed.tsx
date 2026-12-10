@@ -1,10 +1,10 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { BookOpenCheck, Gift, Heart, MessageCircle, Send, Sparkles, Trophy, Users } from 'lucide-react';
+import { BookOpenCheck, Gift, MessageCircle, Send, Sparkles, Trophy, Users } from 'lucide-react';
 import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
 import { CandleIcon } from './CandleIcon';
 import { formatNotificationTime } from '../../lib/utils';
 import { soundFX } from '../../lib/audioEffects';
-import type { FeedItem } from '../../services/friendsApi';
+import type { FeedItem, FeedReaction } from '../../services/friendsApi';
 
 /**
  * Fil de la communauté (fondateur, 2026-12-09, comme Duolingo) : les réussites des élèves du monde entier.
@@ -22,6 +22,15 @@ const KIND_STYLE: Record<string, { icon: React.ReactNode; tint: string }> = {
   quests: { icon: <Trophy className="h-3.5 w-3.5" />, tint: '#D97706' },
 };
 
+/** Réactions au choix (fondateur, 2026-12-10, comme Duolingo). */
+const REACTIONS: { id: FeedReaction; emoji: string; label: string }[] = [
+  { id: 'bravo', emoji: '🎉', label: 'Bravo' },
+  { id: 'clap', emoji: '👏', label: 'Applaudir' },
+  { id: 'fire', emoji: '🔥', label: 'En feu' },
+  { id: 'strong', emoji: '💪', label: 'Costaud' },
+  { id: 'wow', emoji: '🤩', label: 'Waouh' },
+];
+
 const RELATION_LABEL: Record<FeedItem['relation'], string | null> = { me: 'Toi', friend: 'Ami', league: 'Ta ligue', world: null };
 
 const FeedCard: React.FC<{ item: FeedItem; onChange: (next: FeedItem) => void }> = ({ item, onChange }) => {
@@ -32,16 +41,27 @@ const FeedCard: React.FC<{ item: FeedItem; onChange: (next: FeedItem) => void }>
   const style = KIND_STYLE[item.kind] || KIND_STYLE.perfect;
   const relation = RELATION_LABEL[item.relation];
 
-  const toggleLike = async () => {
+  const [picking, setPicking] = useState(false);
+  const counts = item.reactions || (item.likeCount > 0 ? { bravo: item.likeCount } : {});
+  const mine = item.myReaction ?? (item.liked ? 'bravo' : null);
+  const total = Object.values(counts).reduce((s, n) => s + (Number(n) || 0), 0);
+
+  /** Choisir une réaction (toucher la même la retire). Affichée tout de suite ; remise comme avant sans connexion. */
+  const react = async (r: FeedReaction) => {
     if (item.relation === 'me' || busy) return;
-    click();
-    const like = !item.liked;
-    onChange({ ...item, liked: like, likeCount: Math.max(0, item.likeCount + (like ? 1 : -1)) });
+    const next = mine === r ? null : r;
+    const nextCounts = { ...counts };
+    if (mine) nextCounts[mine] = Math.max(0, (nextCounts[mine] || 0) - 1);
+    if (next) nextCounts[next] = (nextCounts[next] || 0) + 1;
+    try { if (next) soundFX.playCheckmarkPop(); else soundFX.playClick(); } catch { /* son indisponible */ }
+    setPicking(false);
+    onChange({ ...item, reactions: nextCounts, myReaction: next, liked: false });
     setBusy(true);
-    const { likeFeedItem } = await import('../../services/friendsApi');
-    const r = await likeFeedItem(item.id, like);
+    const { reactFeedItem } = await import('../../services/friendsApi');
+    const res = await reactFeedItem(item.id, next);
     setBusy(false);
-    if (r.error) onChange(item); // pas de connexion : on remet comme avant
+    if (res.error) onChange(item);
+    else if (res.reactions) onChange({ ...item, reactions: res.reactions, myReaction: res.myReaction ?? null, liked: false });
   };
 
   const send = async () => {
@@ -83,22 +103,60 @@ const FeedCard: React.FC<{ item: FeedItem; onChange: (next: FeedItem) => void }>
         </div>
       </div>
 
+      {/* Réactions reçues : les emojis et leur nombre */}
+      {total > 0 && (
+        <div className="mt-2.5 flex flex-wrap items-center gap-1.5" aria-label={`${total} réaction${total > 1 ? 's' : ''}`}>
+          {REACTIONS.filter((r) => (counts[r.id] || 0) > 0).map((r) => (
+            <span
+              key={r.id}
+              className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[12.5px] font-extrabold tabular-nums ${
+                mine === r.id ? 'border-sky-300 bg-sky-50 text-sky-700 dark:border-sky-500/40 dark:bg-sky-500/15 dark:text-sky-200' : 'border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
+              }`}
+            >
+              <span aria-hidden="true">{r.emoji}</span>{counts[r.id]}
+            </span>
+          ))}
+        </div>
+      )}
+
+      {/* Choix de la réaction : une rangée d'emojis qui s'ouvre au-dessus des boutons */}
+      {picking && item.relation !== 'me' && (
+        <div className="konan-react-pop mt-2.5 flex items-center justify-between gap-1 rounded-2xl border border-slate-200 bg-white px-2 py-1.5 shadow-lg dark:border-slate-700 dark:bg-slate-800" role="group" aria-label="Choisir une réaction">
+          {REACTIONS.map((r) => (
+            <button
+              key={r.id}
+              type="button"
+              onClick={() => void react(r.id)}
+              aria-label={r.label}
+              aria-pressed={mine === r.id}
+              className={`flex h-11 w-11 items-center justify-center rounded-xl text-[26px] transition-transform active:scale-125 cursor-pointer ${mine === r.id ? 'bg-sky-100 dark:bg-sky-500/20' : 'hover:bg-slate-100 dark:hover:bg-slate-700'}`}
+            >
+              <span aria-hidden="true">{r.emoji}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
       <div className="mt-3 flex items-center gap-2">
-        <button
-          type="button"
-          onClick={toggleLike}
-          disabled={item.relation === 'me'}
-          aria-pressed={item.liked}
-          className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[12.5px] font-extrabold transition-colors cursor-pointer disabled:cursor-default ${
-            item.liked
-              ? 'border-rose-200 bg-rose-50 text-rose-600 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-300'
-              : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
-          }`}
-        >
-          <Heart className={`h-4 w-4 ${item.liked ? 'fill-current' : ''}`} />
-          {item.relation === 'me' ? 'Félicitations' : item.liked ? 'Félicité' : 'Féliciter'}
-          {item.likeCount > 0 && <span className="tabular-nums">· {item.likeCount}</span>}
-        </button>
+        {item.relation === 'me' ? (
+          <span className="inline-flex items-center gap-1.5 rounded-xl bg-slate-50 px-3 py-1.5 text-[12.5px] font-extrabold text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+            {total > 0 ? `${total} élève${total > 1 ? 's' : ''} t’${total > 1 ? 'ont' : 'a'} félicité` : 'Ta réussite est partagée'}
+          </span>
+        ) : (
+          <button
+            type="button"
+            onClick={() => { click(); setPicking((p) => !p); }}
+            aria-expanded={picking}
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[12.5px] font-extrabold transition-colors cursor-pointer ${
+              mine
+                ? 'border-sky-300 bg-sky-50 text-sky-700 dark:border-sky-500/40 dark:bg-sky-500/15 dark:text-sky-200'
+                : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
+            }`}
+          >
+            <span className="text-[15px] leading-none" aria-hidden="true">{mine ? REACTIONS.find((r) => r.id === mine)?.emoji : '🎉'}</span>
+            {mine ? 'Tu as réagi' : 'Féliciter'}
+          </button>
+        )}
         {item.canComment && (
           <button
             type="button"
@@ -139,11 +197,10 @@ const FeedCard: React.FC<{ item: FeedItem; onChange: (next: FeedItem) => void }>
   );
 };
 
-/** Le fil, avec ses filtres et le réglage « Montrer mes réussites ». */
+/** Le fil, avec ses filtres. Toutes les réussites sont partagées (plus de réglage, fondateur 2026-12-10). */
 export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serveur (tests visuels) */ preview?: FeedItem[] }> = ({ isLoggedIn, preview }) => {
   const [items, setItems] = useState<FeedItem[] | null>(preview || null);
   const [failed, setFailed] = useState(false);
-  const [share, setShare] = useState(true);
   const [filter, setFilter] = useState<Filter>('all');
 
   const load = useCallback(async () => {
@@ -154,19 +211,9 @@ export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serv
     if (!r) { setFailed(true); setItems((prev) => prev || []); return; }
     setFailed(false);
     setItems(r.items);
-    setShare(r.shareFeed);
   }, [isLoggedIn, preview]);
 
   useEffect(() => { void load(); }, [load]);
-
-  const toggleShare = async () => {
-    click();
-    const next = !share;
-    setShare(next);
-    const { setFeedSharing } = await import('../../services/friendsApi');
-    if (!(await setFeedSharing(next))) setShare(!next);
-    else void load();
-  };
 
   const shown = (items || []).filter((it) => filter === 'all' || (filter === 'friends' ? it.relation === 'friend' || it.relation === 'me' : it.relation === 'league' || it.relation === 'me'));
   const replace = (next: FeedItem) => setItems((list) => (list || []).map((x) => (x.id === next.id ? next : x)));
@@ -203,7 +250,7 @@ export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serv
         <p className="mt-4 rounded-2xl border border-dashed border-slate-300 px-4 py-6 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-700 dark:text-slate-400">
           {failed ? 'Pas de connexion : le fil de la communauté s’affichera dès que tu seras en ligne.'
             : filter === 'friends' ? 'Aucune réussite de tes amis pour le moment. Ajoute des amis depuis ton profil !'
-              : 'Aucune réussite pour le moment. Fais une mini-leçon sans faute pour apparaître ici !'}
+              : 'Aucune réussite pour le moment. Garde ta bougie allumée 7 jours d’affilée pour apparaître ici !'}
         </p>
       ) : (
         <ul className="mt-3 space-y-2.5">
@@ -211,18 +258,6 @@ export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serv
         </ul>
       )}
 
-      {isLoggedIn && (
-        <label className="mt-4 flex cursor-pointer items-center gap-3 rounded-2xl bg-slate-50 px-3.5 py-3 dark:bg-slate-800/60">
-          <span className="min-w-0 flex-1">
-            <span className="block text-[13px] font-extrabold text-slate-800 dark:text-slate-100">Montrer mes réussites</span>
-            <span className="block text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">Seuls ton prénom et ton avatar apparaissent, jamais ton école ni ta ville.</span>
-          </span>
-          <input type="checkbox" checked={share} onChange={toggleShare} className="peer sr-only" />
-          <span className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${share ? 'bg-emerald-500' : 'bg-slate-300 dark:bg-slate-600'}`} aria-hidden="true">
-            <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform ${share ? 'translate-x-[22px]' : 'translate-x-0.5'}`} />
-          </span>
-        </label>
-      )}
     </section>
   );
 };
