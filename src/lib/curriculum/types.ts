@@ -875,7 +875,12 @@ export const STEM_SUBJECTS: Record<StemSubjectId, StemSubjectMeta> = {
 // ============================================================================
 
 /** 'match' = « Relier » : l'élève relie chaque élément de gauche à sa paire de droite (voir `pairs`). */
-export type ExerciseType = 'mcq' | 'true_false' | 'formula_blank' | 'numeric_input' | 'match';
+/**
+ * 'fill_words' (2026-12-10, fondateur) : phrase à compléter — le prompt contient « ___ » une seule fois, les
+ * options sont les mots proposés (étiquettes à toucher), correctAnswerIndex le bon mot.
+ * 'true_false' : options ['Vrai', 'Faux'] (jamais mélangées), deux gros boutons.
+ */
+export type ExerciseType = 'mcq' | 'true_false' | 'formula_blank' | 'numeric_input' | 'match' | 'fill_words';
 
 /** Une paire à relier (exercice 'match') : `left` va avec `right`. Les deux colonnes sont mélangées à l'affichage. */
 export interface MatchPair {
