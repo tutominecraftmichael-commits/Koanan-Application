@@ -169,7 +169,7 @@ const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
 import { addQuestLesson, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
-import { rememberLastSubject } from './features/v2/useSubjectCards';
+import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
 
@@ -2727,6 +2727,8 @@ export function App() {
       showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil pour ouvrir tes cours.', 6000);
       return;
     }
+    // L'accueil restera sur ce volet (Géométrie, Histoire…) après la leçon
+    rememberLastVolet(card.key, volet);
     setActiveTutorSession({
       subjectTitle: card.tutorTitle,
       stemSubjectId: card.subjectId,

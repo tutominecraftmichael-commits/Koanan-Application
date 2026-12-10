@@ -12,6 +12,23 @@ export function readLastSubject(): string | null {
   try { return localStorage.getItem(LAST_SUBJECT_KEY); } catch { return null; }
 }
 
+/**
+ * Volet en cours par matière (Algèbre / Géométrie, Histoire / Géographie…). Fondateur, 2026-12-10 : quand l'élève
+ * fait de la Géométrie, on le laisse se concentrer dessus ; l'accueil ne bascule plus sur l'autre volet
+ * dès qu'il finit une mini-leçon.
+ */
+const LAST_VOLET_KEY = 'konan_v2_last_volet';
+export function rememberLastVolet(subjectKey: string, volet: string): void {
+  try {
+    const map = JSON.parse(localStorage.getItem(LAST_VOLET_KEY) || '{}') || {};
+    map[subjectKey] = volet;
+    localStorage.setItem(LAST_VOLET_KEY, JSON.stringify(map));
+  } catch { /* stockage indisponible */ }
+}
+export function readLastVolet(subjectKey: string): string | null {
+  try { return (JSON.parse(localStorage.getItem(LAST_VOLET_KEY) || '{}') || {})[subjectKey] || null; } catch { return null; }
+}
+
 /*
  * Vitesse (fondateur, 2026-12-10 : « l'accueil et les autres sections durent à charger ») :
  * avant, CHAQUE composant qui affichait les matières (accueil, sac à dos, quêtes, EDT) attendait jusqu'à 3,5 s

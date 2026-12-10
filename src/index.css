@@ -2056,6 +2056,29 @@ select,
   45% { transform: rotate(6deg) scale(1.05); }
   70% { transform: rotate(-4deg) scale(1.04); }
 }
+/* Passage au chapitre suivant : tampon vert sur le livre fini, il glisse à gauche, le chemin se trace,
+   le nouveau livre arrive en rebondissant, puis le texte et le bouton */
+.konan-chap-stamp { animation: konan-chap-stamp 0.4s cubic-bezier(0.3, 1.8, 0.5, 1) 0.35s both; }
+@keyframes konan-chap-stamp { from { transform: scale(0) rotate(-40deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }
+.konan-chap-out { animation: konan-chap-out 1.3s cubic-bezier(0.5, 0, 0.3, 1) both; }
+/* Le livre fini apparaît au centre (décalé de 99 px vers la droite), reçoit son tampon, puis glisse à sa place */
+@keyframes konan-chap-out {
+  0% { transform: translateX(99px) scale(0.6); opacity: 0; }
+  20% { transform: translateX(99px) scale(1.08); opacity: 1; }
+  30%, 62% { transform: translateX(99px) scale(1); opacity: 1; }
+  100% { transform: translateX(0) scale(0.9); opacity: 0.85; }
+}
+.konan-chap-solo { animation: konan-chap-solo 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+@keyframes konan-chap-solo { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.konan-chap-path { animation: konan-late-in 0.4s ease-out 1s both; }
+.konan-chap-in { animation: konan-chap-in 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) 1.25s both; }
+@keyframes konan-chap-in { from { transform: translateX(90px) scale(0.5) rotate(12deg); opacity: 0; } to { transform: translateX(0) scale(1) rotate(0); opacity: 1; } }
+.konan-chap-text { animation: konan-late-in 0.45s ease-out 1.6s both; }
+.konan-chap-btn { animation: konan-late-in 0.4s ease-out 1.9s both; }
+@media (prefers-reduced-motion: reduce) {
+  .konan-chap-stamp, .konan-chap-out, .konan-chap-solo, .konan-chap-in, .konan-chap-text, .konan-chap-btn { animation: none; }
+  .konan-chap-path { animation: none; }
+}
 /* Coffre plein écran : il respire en attendant la 1re touche */
 .konan-chest-idle { display: inline-block; animation: konan-chest-idle 1.6s ease-in-out infinite; transform-origin: 50% 100%; }
 @keyframes konan-chest-idle {

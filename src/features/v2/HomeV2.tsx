@@ -10,7 +10,7 @@ import { AnimatedPercent, MasteryBar, SubjectGlyph } from './SubjectGlyph';
 import { LessonPath } from './LessonPath';
 import { TeacherPositionSheet } from './TeacherPositionSheet';
 import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
-import { readLastSubject, rememberLastSubject, useSubjectCards } from './useSubjectCards';
+import { readLastSubject, readLastVolet, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { KoneNudgeBubble } from './KoneNudgeBubble';
 import { DailyQuestsCard } from './DailyQuests';
 import { SUBJECT_PICK_EVENT } from './SubjectBackpack';
@@ -73,7 +73,11 @@ export const HomeV2: React.FC<Props> = ({ userId, grade, studentName, onLaunchLe
   }, []);
 
   const card = useMemo(() => (cards ? pickCard(cards, key) : undefined), [cards, key]);
-  const track = card ? card.tracks.find((t) => t.volet === card.next?.volet) || card.tracks.find((t) => !t.positioned) || card.tracks[0] : undefined;
+  // Volet sur lequel l'élève travaille (s'il lui reste des leçons), sinon le moins avancé
+  const lastVolet = card ? readLastVolet(card.key) : null;
+  const track = card
+    ? card.tracks.find((t) => t.volet === lastVolet && t.next) || card.tracks.find((t) => t.volet === card.next?.volet) || card.tracks.find((t) => !t.positioned) || card.tracks[0]
+    : undefined;
   const chapter = track ? track.chapters.find((c) => c.status === 'current') || track.chapters.find((c) => c.status === 'open') || track.chapters[track.chapters.length - 1] : undefined;
   const firstName = (studentName || '').trim().split(/\s+/)[0];
 
