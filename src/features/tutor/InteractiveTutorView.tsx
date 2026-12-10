@@ -447,6 +447,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [isAnswerCorrect, setIsAnswerCorrect] = useState<boolean>(false);
   /** Exercice « Relier » : nombre de liaisons fausses avant d'avoir tout relié. */
   const [matchMistakes, setMatchMistakes] = useState<number>(0);
+  /**
+   * Compteur de tentatives : change à chaque « Continuer ». Au rattrapage, la même question « Relier » peut revenir
+   * juste après une erreur (seule question restante) : sans ce compteur l'exercice n'était pas remis à zéro
+   * (toutes les paires restaient reliées, plus rien à toucher) et l'élève restait bloqué.
+   */
+  const [attemptNonce, setAttemptNonce] = useState<number>(0);
   // Affichage de la justification à la demande (bouton "Pourquoi ?") sur bonne réponse
   const [, setShowExplanation] = useState<boolean>(false);
 
@@ -885,6 +891,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     setIsAnswerChecked(false);
     setIsAnswerCorrect(false);
     setMatchMistakes(0);
+    setAttemptNonce(n => n + 1);
     setShowExplanation(false);
 
     if (phase === 'warmup') {
@@ -2491,7 +2498,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Exercice « Relier » : deux colonnes, un trait se dessine pour chaque bonne paire */}
             {isMatchExercise && (
               <MatchPairsExercise
-                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${recallIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}`}
+                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${recallIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}-${attemptNonce}`}
                 pairs={activeExercise.pairs!}
                 seed={activeExercise.id}
                 locked={isAnswerChecked}

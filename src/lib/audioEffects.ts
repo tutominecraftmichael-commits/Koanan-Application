@@ -179,7 +179,7 @@ class SoundFX {
   }
 
   /** Chaîne de sortie commune : filtre doux + compresseur, pour un son propre et sans saturation. */
-  private outputChain(ctx: AudioContext, cutoff: number, volume: number): AudioNode {
+  private outputChain(ctx: AudioContext, cutoff: number, volume: number, lifeMs = 1500): AudioNode {
     const lowpass = ctx.createBiquadFilter();
     lowpass.type = 'lowpass';
     lowpass.frequency.value = cutoff;
@@ -191,8 +191,130 @@ class SoundFX {
     lowpass.connect(comp);
     comp.connect(master);
     master.connect(ctx.destination);
-    window.setTimeout(() => { try { lowpass.disconnect(); comp.disconnect(); master.disconnect(); } catch { /* déjà déconnecté */ } }, 1500);
+    window.setTimeout(() => { try { lowpass.disconnect(); comp.disconnect(); master.disconnect(); } catch { /* déjà déconnecté */ } }, lifeMs);
     return lowpass;
+  }
+
+  /** Bruit blanc filtré (claquement, souffle) : `freq` = centre du filtre, `sweepTo` = glissement du filtre. */
+  private noiseBurst(ctx: AudioContext, dest: AudioNode, o: { start: number; dur: number; gain: number; freq: number; q?: number; sweepTo?: number }) {
+    const len = Math.max(1, Math.floor(ctx.sampleRate * o.dur));
+    const buffer = ctx.createBuffer(1, len, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+    const src = ctx.createBufferSource();
+    src.buffer = buffer;
+    const filter = ctx.createBiquadFilter();
+    filter.type = 'bandpass';
+    filter.Q.value = o.q ?? 1.2;
+    filter.frequency.setValueAtTime(o.freq, o.start);
+    if (o.sweepTo) filter.frequency.exponentialRampToValueAtTime(o.sweepTo, o.start + o.dur);
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, o.start);
+    g.gain.linearRampToValueAtTime(o.gain, o.start + 0.006);
+    g.gain.exponentialRampToValueAtTime(0.0001, o.start + o.dur);
+    src.connect(filter);
+    filter.connect(g);
+    g.connect(dest);
+    src.onended = () => { try { src.disconnect(); filter.disconnect(); g.disconnect(); } catch { /* déjà déconnecté */ } };
+    src.start(o.start);
+    src.stop(o.start + o.dur + 0.02);
+  }
+
+  /** Grosse note grave qui tombe (« boum » du coffre qui retombe). */
+  private thump(ctx: AudioContext, dest: AudioNode, start: number, from: number, to: number, gain: number) {
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(from, start);
+    osc.frequency.exponentialRampToValueAtTime(to, start + 0.16);
+    g.gain.setValueAtTime(0.0001, start);
+    g.gain.linearRampToValueAtTime(gain, start + 0.005);
+    g.gain.exponentialRampToValueAtTime(0.0001, start + 0.22);
+    osc.connect(g);
+    g.connect(dest);
+    osc.onended = () => { try { osc.disconnect(); g.disconnect(); } catch { /* déjà déconnecté */ } };
+    osc.start(start);
+    osc.stop(start + 0.25);
+  }
+
+  /**
+   * Coffre touché (1re, 2e, 3e touche) : petit « whoosh » quand il saute, puis « boum-clac » en bois quand il
+   * retombe. Un peu plus aigu à chaque touche, pour faire monter la tension.
+   */
+  public playChestTap(tap: number) {
+    if (this.isMuted) return;
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      this.safelyResume(ctx);
+      const out = this.outputChain(ctx, 6000, 1);
+      const now = ctx.currentTime + 0.01;
+      const k = 1 + Math.max(0, tap - 1) * 0.18;
+      this.noiseBurst(ctx, out, { start: now, dur: 0.18, gain: 0.12, freq: 500 * k, sweepTo: 2600 * k, q: 0.8 }); // whoosh qui monte
+      const land = now + 0.24;
+      this.thump(ctx, out, land, 190 * k, 62, 0.55); // boum
+      this.noiseBurst(ctx, out, { start: land, dur: 0.07, gain: 0.32, freq: 1800 * k, q: 2.2 }); // clac du bois
+      this.bellTone(ctx, out, { freq: 523.25 * k, start: land + 0.01, dur: 0.14, gain: 0.05, type: 'triangle' }); // ferrures
+    } catch {
+      // Safe fail
+    }
+  }
+
+  /**
+   * Le coffre monte de rareté : glissando scintillant qui monte + accord brillant, plus haut et plus riche
+   * à chaque niveau (1 = Super Rare, 2 = Épique, 3 = Légendaire).
+   */
+  public playChestUpgrade(level: number) {
+    if (this.isMuted) return;
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      this.safelyResume(ctx);
+      const out = this.outputChain(ctx, 9000, 0.95, 2200);
+      const now = ctx.currentTime + 0.01;
+      const lv = Math.min(3, Math.max(1, level));
+      this.noiseBurst(ctx, out, { start: now, dur: 0.35, gain: 0.08, freq: 1200, sweepTo: 7000, q: 3 }); // shhhing
+      const chords: Record<number, number[]> = {
+        1: [659.25, 830.61, 987.77], // Mi majeur
+        2: [783.99, 987.77, 1174.66, 1567.98], // Sol majeur
+        3: [1046.5, 1318.51, 1567.98, 2093.0, 2637.02], // Do majeur, très haut
+      };
+      chords[lv].forEach((f, i) => {
+        this.bellTone(ctx, out, { freq: f, start: now + 0.06 + i * 0.055, dur: 0.6 + lv * 0.15, gain: 0.13, partials: [1, 0.3, 0.1] });
+      });
+    } catch {
+      // Safe fail
+    }
+  }
+
+  /**
+   * Ouverture du coffre : grincement + « pop » du couvercle, puis fanfare d'autant plus grande que le coffre
+   * est rare (0 = Rare … 3 = Légendaire).
+   */
+  public playChestOpen(rarity: number) {
+    if (this.isMuted) return;
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      this.safelyResume(ctx);
+      const out = this.outputChain(ctx, 9000, 0.95, 3200);
+      const now = ctx.currentTime + 0.01;
+      const r = Math.min(3, Math.max(0, rarity));
+      this.noiseBurst(ctx, out, { start: now, dur: 0.22, gain: 0.1, freq: 700, sweepTo: 300, q: 6 }); // grincement
+      this.thump(ctx, out, now + 0.18, 240, 80, 0.45); // pop du couvercle
+      this.noiseBurst(ctx, out, { start: now + 0.18, dur: 0.6, gain: 0.07, freq: 3000, sweepTo: 9000, q: 1.5 }); // éclat de lumière
+      const base = [523.25, 659.25, 783.99, 1046.5, 1318.51, 1567.98, 2093.0];
+      const count = 3 + r; // 3 notes (Rare) → 6 notes (Légendaire)
+      base.slice(0, count).forEach((f, i) => {
+        this.bellTone(ctx, out, { freq: f, start: now + 0.24 + i * 0.07, dur: 0.9 + r * 0.25, gain: 0.14, partials: [1, 0.32, 0.12] });
+      });
+      if (r >= 2) {
+        // Épique / Légendaire : accord final tenu
+        [1046.5, 1318.51, 1567.98].forEach((f) => this.bellTone(ctx, out, { freq: f, start: now + 0.24 + count * 0.07 + 0.08, dur: 1.6, gain: 0.1, partials: [1, 0.25] }));
+      }
+    } catch {
+      // Safe fail
+    }
   }
 
   /**

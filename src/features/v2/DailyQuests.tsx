@@ -78,27 +78,100 @@ function useQuestProgress({ userId, grade, subjects, classSlots }: TimetableProp
 // ---------------------------------------------------------------------------
 // Coffres (un par quête, contenu tiré par le serveur : Rare, Super Rare, Épique, Légendaire)
 // ---------------------------------------------------------------------------
-const RARITY: Record<ChestRarity, { label: string; color: string; glow: string; lid: string }> = {
-  rare: { label: 'Rare', color: '#2563EB', glow: 'rgba(37,99,235,0.35)', lid: '#60A5FA' },
-  super_rare: { label: 'Super Rare', color: '#7C3AED', glow: 'rgba(124,58,237,0.38)', lid: '#A78BFA' },
-  epique: { label: 'Épique', color: '#DB2777', glow: 'rgba(219,39,119,0.4)', lid: '#F472B6' },
-  legendaire: { label: 'Légendaire', color: '#D97706', glow: 'rgba(245,158,11,0.5)', lid: '#FCD34D' },
-};
+/** Couleurs d'un coffre : caisse, couvercle, ferrures (bandes, serrure), pierre de la serrure, contour. */
+interface ChestLook { body: string; bodyDark: string; lid: string; lidDark: string; trim: string; trimDark: string; gem: string; outline: string }
 
-/** Coffre dessiné : fermé (gris si la quête n'est pas finie) ou ouvert (couvercle levé), aux couleurs de la rareté. */
-const ChestIcon: React.FC<{ state: 'locked' | 'ready' | 'open'; size?: number; tint?: { color: string; lid: string } }> = ({ state, size = 34, tint }) => {
-  const body = state === 'locked' ? '#CBD5E1' : tint?.color || '#F59E0B';
-  const lid = state === 'locked' ? '#E2E8F0' : tint?.lid || '#FBBF24';
-  const band = state === 'locked' ? '#94A3B8' : '#78350F';
+const RARITY: Record<ChestRarity, { label: string; color: string; glow: string; light: string; look: ChestLook }> = {
+  rare: {
+    label: 'Rare', color: '#2563EB', glow: 'rgba(59,130,246,0.55)', light: '#93C5FD',
+    look: { body: '#3B82F6', bodyDark: '#1D4ED8', lid: '#60A5FA', lidDark: '#2563EB', trim: '#F1F5F9', trimDark: '#94A3B8', gem: '#22D3EE', outline: '#172554' },
+  },
+  super_rare: {
+    label: 'Super Rare', color: '#7C3AED', glow: 'rgba(139,92,246,0.6)', light: '#C4B5FD',
+    look: { body: '#8B5CF6', bodyDark: '#5B21B6', lid: '#A78BFA', lidDark: '#6D28D9', trim: '#FDE68A', trimDark: '#C08A1E', gem: '#F0ABFC', outline: '#2E1065' },
+  },
+  epique: {
+    label: 'Épique', color: '#DB2777', glow: 'rgba(236,72,153,0.6)', light: '#F9A8D4',
+    look: { body: '#EC4899', bodyDark: '#9D174D', lid: '#F472B6', lidDark: '#BE185D', trim: '#FDE68A', trimDark: '#C08A1E', gem: '#A78BFA', outline: '#4A0420' },
+  },
+  legendaire: {
+    label: 'Légendaire', color: '#D97706', glow: 'rgba(251,191,36,0.7)', light: '#FDE68A',
+    look: { body: '#F59E0B', bodyDark: '#B45309', lid: '#FCD34D', lidDark: '#D97706', trim: '#FFFBEB', trimDark: '#E3B341', gem: '#EF4444', outline: '#5B2A06' },
+  },
+};
+/** Coffre en bois à ferrures dorées (quête finie, pas encore ouvert) et coffre gris (quête pas finie). */
+const WOOD_LOOK: ChestLook = { body: '#C67A3C', bodyDark: '#8A4A1C', lid: '#DD9450', lidDark: '#A2582A', trim: '#FCD34D', trimDark: '#B7791F', gem: '#38BDF8', outline: '#3F1F0A' };
+const LOCKED_LOOK: ChestLook = { body: '#CBD5E1', bodyDark: '#94A3B8', lid: '#E2E8F0', lidDark: '#A9B6C7', trim: '#F1F5F9', trimDark: '#A3AEBD', gem: '#CBD5E1', outline: '#64748B' };
+const RANK: Record<ChestRarity, number> = { rare: 0, super_rare: 1, epique: 2, legendaire: 3 };
+
+/**
+ * Coffre dessiné, façon dessin animé : caisse et couvercle bombé à gros contour, deux bandes de métal rivetées,
+ * serrure avec une pierre précieuse, reflet de lumière. Ouvert : le couvercle saute en arrière et une lumière
+ * sort de la caisse. `lidClassName` anime le couvercle (ouverture en plein écran).
+ */
+export const ChestIcon: React.FC<{ state: 'locked' | 'ready' | 'open'; size?: number; look?: ChestLook; lidClassName?: string }> = ({ state, size = 34, look, lidClassName }) => {
+  const c = state === 'locked' ? LOCKED_LOOK : look || WOOD_LOOK;
+  const id = React.useId().replace(/:/g, '');
+  const lidPath = 'M12 58 V44 C12 25 32 15 60 15 C88 15 108 25 108 44 V58 Z';
+  const open = state === 'open';
   return (
-    <svg width={size} height={(size * 30) / 34} viewBox="0 0 34 30" aria-hidden="true" overflow="visible">
-      <rect x="3" y="12" width="28" height="16" rx="3" fill={body} />
-      <rect x="3" y="12" width="28" height="3" fill={band} opacity="0.55" />
-      <g style={state === 'open' ? { transform: 'translate(0px,-7px) rotate(-14deg)', transformOrigin: '3px 13px' } : undefined}>
-        <path d="M3 13c0-5 3-9 8-9h12c5 0 8 4 8 9v1H3z" fill={lid} />
-        <rect x="3" y="12" width="28" height="2.5" fill={band} opacity="0.55" />
+    <svg width={size} height={(size * 112) / 120} viewBox="0 0 120 112" aria-hidden="true" overflow="visible">
+      <defs>
+        <linearGradient id={`b${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c.body} /><stop offset="1" stopColor={c.bodyDark} /></linearGradient>
+        <linearGradient id={`l${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c.lid} /><stop offset="1" stopColor={c.lidDark} /></linearGradient>
+        <linearGradient id={`t${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c.trim} /><stop offset="1" stopColor={c.trimDark} /></linearGradient>
+        <radialGradient id={`g${id}`} cx="0.5" cy="0.7" r="0.6"><stop offset="0" stopColor="#FFFFFF" /><stop offset="0.45" stopColor={c.trim} stopOpacity="0.9" /><stop offset="1" stopColor={c.trim} stopOpacity="0" /></radialGradient>
+        <clipPath id={`cb${id}`}><rect x="14" y="56" width="92" height="44" rx="7" /></clipPath>
+        <clipPath id={`cl${id}`}><path d={lidPath} /></clipPath>
+      </defs>
+      {/* Ombre au sol */}
+      <ellipse cx="60" cy="105" rx="46" ry="6" fill="#000" opacity="0.22" />
+      {/* Ouvert : intérieur sombre et lumière qui jaillit */}
+      {open && (
+        <>
+          <ellipse cx="60" cy="30" rx="58" ry="40" fill={`url(#g${id})`} opacity="0.95" />
+          <rect x="16" y="49" width="88" height="14" rx="5" fill={c.outline} />
+        </>
+      )}
+      {/* Caisse */}
+      <rect x="14" y="56" width="92" height="44" rx="7" fill={`url(#b${id})`} />
+      <g clipPath={`url(#cb${id})`}>
+        <path d="M14 71 H106 M14 86 H106" stroke={c.bodyDark} strokeWidth="2.5" opacity="0.55" />
+        <rect x="14" y="92" width="92" height="8" fill={c.outline} opacity="0.18" />
+        <rect x="26" y="52" width="12" height="50" fill={`url(#t${id})`} />
+        <rect x="82" y="52" width="12" height="50" fill={`url(#t${id})`} />
+        <path d="M26 52 V102 M38 52 V102 M82 52 V102 M94 52 V102" stroke={c.outline} strokeWidth="1.5" opacity="0.35" />
+        {[64, 93].map((y) => (
+          <g key={y} fill={c.trimDark}>
+            <circle cx="32" cy={y} r="2.2" />
+            <circle cx="88" cy={y} r="2.2" />
+          </g>
+        ))}
       </g>
-      <rect x="14" y="11" width="6" height="9" rx="1.5" fill={state === 'locked' ? '#F8FAFC' : '#FEF3C7'} stroke={band} strokeWidth="1.2" />
+      <rect x="14" y="56" width="92" height="44" rx="7" fill="none" stroke={c.outline} strokeWidth="3.5" />
+      {open && <rect x="51" y="58" width="18" height="11" rx="3" fill={`url(#t${id})`} stroke={c.outline} strokeWidth="2.5" />}
+      {/* Couvercle (+ serrure, qui part avec lui) */}
+      <g transform={open ? 'translate(-3 -30) rotate(-9 12 58)' : undefined}>
+        <g className={lidClassName}>
+          <path d={lidPath} fill={`url(#l${id})`} />
+          <g clipPath={`url(#cl${id})`}>
+            <rect x="26" y="10" width="12" height="50" fill={`url(#t${id})`} />
+            <rect x="82" y="10" width="12" height="50" fill={`url(#t${id})`} />
+            <path d="M26 10 V60 M38 10 V60 M82 10 V60 M94 10 V60" stroke={c.outline} strokeWidth="1.5" opacity="0.35" />
+            <path d="M22 36 C26 26 38 21 52 20" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" fill="none" opacity="0.4" />
+          </g>
+          <path d={lidPath} fill="none" stroke={c.outline} strokeWidth="3.5" strokeLinejoin="round" />
+          <rect x="10" y="51" width="100" height="10" rx="5" fill={`url(#t${id})`} stroke={c.outline} strokeWidth="3" />
+          {!open && (
+            <g>
+              <rect x="46" y="46" width="28" height="32" rx="8" fill={`url(#t${id})`} stroke={c.outline} strokeWidth="3" />
+              <path d="M60 50 L68 59 L60 68 L52 59 Z" fill={c.gem} stroke={c.outline} strokeWidth="2" strokeLinejoin="round" />
+              <path d="M56.5 57 L60 53 L62.5 55.5" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" fill="none" opacity="0.85" />
+              <path d="M60 71 v4" stroke={c.outline} strokeWidth="3" strokeLinecap="round" />
+            </g>
+          )}
+        </g>
+      </g>
     </svg>
   );
 };
@@ -123,7 +196,7 @@ const QuestChest: React.FC<{ userId: string; quest: QuestProgress; done: boolean
     const r = RARITY[opened.rarity];
     return (
       <span className="flex w-12 shrink-0 flex-col items-center" title={`Coffre ${r.label} : ${chestLine(opened)}`}>
-        <ChestIcon state="open" size={30} tint={r} />
+        <ChestIcon state="open" size={34} look={r.look} />
         <span className="mt-0.5 whitespace-nowrap text-[10px] font-black" style={{ color: r.color }}>{opened.kind === 'gold' ? `+${opened.gold}` : opened.kind === 'energy' ? '⚡' : 'Tenue'}</span>
         {overlay}
       </span>
@@ -132,7 +205,7 @@ const QuestChest: React.FC<{ userId: string; quest: QuestProgress; done: boolean
   if (!done) {
     return (
       <span className="flex w-12 shrink-0 justify-center opacity-90" aria-label="Coffre à gagner">
-        <ChestIcon state="locked" size={32} />
+        <ChestIcon state="locked" size={36} />
       </span>
     );
   }
@@ -144,7 +217,7 @@ const QuestChest: React.FC<{ userId: string; quest: QuestProgress; done: boolean
         className={`flex w-12 shrink-0 flex-col items-center cursor-pointer ${pop ? 'konan-quest-pop' : ''}`}
         aria-label="Ouvrir le coffre de la quête"
       >
-        <span className="konan-chest-wiggle"><ChestIcon state="ready" size={34} /></span>
+        <span className="konan-chest-wiggle"><ChestIcon state="ready" size={40} /></span>
         <span className="mt-0.5 whitespace-nowrap text-[10px] font-black uppercase text-amber-700 dark:text-amber-300">Ouvrir</span>
       </button>
       {overlay}
@@ -215,9 +288,10 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; 
 const TAPS = 3;
 
 /**
- * Ouverture d'un coffre en plein écran (comme Brawl Stars) : le serveur tire le contenu, puis l'élève
- * touche le coffre 3 fois. À chaque touche il saute et tourne, et peut monter de rareté (Rare → Super Rare
- * → Épique → Légendaire). Après la 3e touche il s'ouvre et montre ce qu'il contient.
+ * Ouverture d'un coffre en plein écran (comme Brawl Stars) : l'élève touche le coffre 3 fois TOUT DE SUITE
+ * (le serveur tire le contenu en arrière-plan). À chaque touche il saute avec un « boum » ; quand il monte de
+ * rareté (Rare → Super Rare → Épique → Légendaire) : éclair, étincelles et son qui monte. Après la 3e touche,
+ * le couvercle saute, la lumière jaillit et la récompense apparaît.
  */
 export const ChestOpening: React.FC<{
   userId: string;
@@ -229,10 +303,20 @@ export const ChestOpening: React.FC<{
 }> = ({ userId, quest, onClose, preview, previewTaps }) => {
   const [chest, setChest] = useState<ChestResult | null>(null);
   const [path, setPath] = useState<ChestRarity[] | null>(null);
-  const [taps, setTaps] = useState(previewTaps || 0);
+  const [taps, setTaps] = useState(previewTaps || 0); // touches faites
+  const [landed, setLanded] = useState(previewTaps || 0); // touches dont le saut est retombé
+  const [shown, setShown] = useState(0); // touche dont la rareté est affichée
+  const [burst, setBurst] = useState(0); // éclair + étincelles à chaque montée de rareté
+  const [revealed, setRevealed] = useState(false);
   const [error, setError] = useState('');
+  const landedRef = useRef(landed);
+  landedRef.current = landed;
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => timers.current.forEach((t) => window.clearTimeout(t)), []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
   const { subjectKey, target } = quest;
 
+  // Le serveur tire le contenu EN ARRIÈRE-PLAN : l'élève peut toucher le coffre tout de suite
   useEffect(() => {
     let alive = true;
     (async () => {
@@ -253,27 +337,47 @@ export const ChestOpening: React.FC<{
         if (!r.alreadyOpened) window.dispatchEvent(new CustomEvent(CHEST_EVENT, { detail: { chest: r.chest } }));
       }
       setChest(r.chest);
-      setPath(chestTapPath(r.chest.rarity));
+      // Touches déjà faites avant la réponse : elles sont restées « Rare », la suite monte jusqu'au vrai coffre
+      const k = landedRef.current;
+      const full = chestTapPath(r.chest.rarity);
+      setPath(k >= TAPS ? ['rare', 'rare', 'rare', r.chest.rarity] : full.map((x, i) => (i <= k ? 'rare' : x)));
     })();
     return () => { alive = false; };
   }, [userId, subjectKey, target, preview]);
 
-  const opened = taps >= TAPS && !!chest;
-  const current = path ? path[Math.min(taps, TAPS)] : 'rare';
-  const upgraded = taps > 0 && !!path && path[taps] !== path[taps - 1];
-  const r = RARITY[current];
-
+  // Le coffre retombe : on montre sa (nouvelle) rareté ; à la 3e touche, il s'ouvre
   useEffect(() => {
-    if (!opened || !chest) return;
-    play(() => (chest.rarity === 'epique' || chest.rarity === 'legendaire' ? soundFX.playCelebrationFanfare() : soundFX.playSuccessChime()));
-  }, [opened, chest]);
+    if (!path || landed <= shown || revealed) return;
+    const prev = path[shown];
+    const now = path[landed];
+    setShown(landed);
+    const up = RANK[now] > RANK[prev];
+    if (up) {
+      setBurst((b) => b + 1);
+      play(() => soundFX.playChestUpgrade(RANK[now]));
+      try { navigator.vibrate?.([30, 40, 60]); } catch { /* pas de vibreur */ }
+    }
+    if (landed >= TAPS) {
+      later(() => {
+        setRevealed(true);
+        play(() => soundFX.playChestOpen(RANK[now]));
+        try { navigator.vibrate?.(80); } catch { /* pas de vibreur */ }
+      }, up ? 700 : 260);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [path, landed]);
+
+  const current: ChestRarity = path ? path[Math.min(shown, TAPS)] : 'rare';
+  const r = RARITY[current];
+  const waiting = taps >= TAPS && !revealed && !error; // 3 touches faites, réponse du serveur pas encore là
 
   const tap = () => {
-    if (!path || opened) return;
+    if (taps >= TAPS || revealed || error) return;
     const next = taps + 1;
     setTaps(next);
-    const up = path[next] !== path[next - 1];
-    play(() => (next >= TAPS ? soundFX.playCorrect() : up ? soundFX.playCorrectCombo(next + 1) : soundFX.playClick()));
+    play(() => soundFX.playChestTap(next));
+    try { navigator.vibrate?.(25); } catch { /* pas de vibreur */ }
+    later(() => setLanded(next), 300); // le coffre retombe au milieu du saut
   };
 
   const close = () => {
@@ -282,42 +386,81 @@ export const ChestOpening: React.FC<{
     onClose();
   };
 
+  const sparks = useMemo(() => Array.from({ length: 16 }, (_, i) => {
+    const a = (i / 16) * Math.PI * 2 + (i % 2 ? 0.2 : 0);
+    const d = 110 + (i % 3) * 30;
+    return { dx: Math.round(Math.cos(a) * d), dy: Math.round(Math.sin(a) * d), s: 6 + (i % 3) * 3, delay: (i % 4) * 0.03 };
+  }), []);
+
   return (
-    <div className="fixed inset-0 z-[120] flex select-none flex-col items-center justify-center bg-slate-950/90 px-6 text-center" role="dialog" aria-modal="true" aria-label="Coffre de quête">
-      {/* Rareté actuelle : change de couleur et rebondit quand le coffre monte */}
+    <div
+      className="fixed inset-0 z-[120] flex select-none flex-col items-center justify-center overflow-hidden px-6 text-center"
+      style={{ background: `radial-gradient(circle at 50% 42%, ${r.color}55 0%, #0B1020 58%)`, transition: 'background 0.4s' }}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Coffre de quête"
+    >
+      {/* Éclair blanc quand le coffre monte de rareté */}
+      {burst > 0 && <span key={`f${burst}`} className="konan-chest-flash pointer-events-none absolute inset-0 bg-white" aria-hidden="true" />}
+
+      {/* Rareté actuelle : grosse étiquette qui rebondit à chaque montée */}
       {!error && (
-        <p key={`r${current}`} className="konan-rarity-pop text-[15px] font-black uppercase tracking-[0.2em]" style={{ color: path ? r.lid : '#94A3B8' }}>
-          {path ? `Coffre ${r.label}` : 'Coffre'}
-        </p>
+        <div key={`r${current}`} className="konan-rarity-pop mb-2 rounded-full px-5 py-1.5 text-[16px] font-black uppercase tracking-[0.16em] text-white shadow-lg" style={{ backgroundColor: r.color, boxShadow: `0 4px 0 ${r.look.outline}` }}>
+          Coffre {r.label}
+        </div>
       )}
+
       <button
         type="button"
         onClick={tap}
-        disabled={!path || opened}
-        className="relative mt-3 flex h-56 w-56 items-center justify-center rounded-full outline-none cursor-pointer disabled:cursor-default"
-        aria-label={opened ? 'Coffre ouvert' : `Toucher le coffre (${TAPS - taps} fois)`}
+        disabled={taps >= TAPS || revealed || !!error}
+        className="relative flex h-72 w-72 items-center justify-center rounded-full outline-none cursor-pointer disabled:cursor-default touch-manipulation"
+        aria-label={revealed ? 'Coffre ouvert' : `Toucher le coffre (encore ${TAPS - taps} fois)`}
       >
-        {path && (
-          <span
-            key={`g${current}`}
-            className={`absolute inset-0 rounded-full ${opened ? 'konan-chest-rays' : ''}`}
-            style={{ background: `radial-gradient(circle, ${r.glow} 0%, transparent 68%)`, transition: 'background 0.3s' }}
-            aria-hidden="true"
-          />
+        {/* Rayons de lumière qui tournent derrière le coffre (forts à l'ouverture) */}
+        <span
+          className={`konan-chest-spin pointer-events-none absolute -inset-16 rounded-full ${revealed ? 'opacity-100' : 'opacity-40'}`}
+          style={{
+            background: `repeating-conic-gradient(from 0deg, ${r.light}66 0deg 9deg, transparent 9deg 24deg)`,
+            WebkitMaskImage: 'radial-gradient(circle, #000 20%, transparent 68%)',
+            maskImage: 'radial-gradient(circle, #000 20%, transparent 68%)',
+            transition: 'opacity 0.4s',
+          }}
+          aria-hidden="true"
+        />
+        <span className="pointer-events-none absolute inset-6 rounded-full" style={{ background: `radial-gradient(circle, ${r.glow} 0%, transparent 70%)` }} aria-hidden="true" />
+        {/* Anneau + étincelles : montée de rareté et ouverture */}
+        {burst > 0 && <span key={`u${burst}`} className="konan-chest-ring pointer-events-none absolute inset-10 rounded-full border-[7px]" style={{ borderColor: r.light }} aria-hidden="true" />}
+        {(burst > 0 || revealed) && (
+          <span key={`s${burst}-${revealed ? 1 : 0}`} className="pointer-events-none absolute left-1/2 top-1/2" aria-hidden="true">
+            {sparks.map((p, i) => (
+              <span
+                key={i}
+                className="konan-chest-spark absolute rounded-full"
+                style={{
+                  width: p.s, height: p.s, marginLeft: -p.s / 2, marginTop: -p.s / 2,
+                  backgroundColor: [r.light, r.look.trim, r.look.gem, '#FFFFFF'][i % 4],
+                  animationDelay: `${p.delay}s`,
+                  ['--dx' as string]: `${p.dx}px`, ['--dy' as string]: `${p.dy}px`,
+                } as React.CSSProperties}
+              />
+            ))}
+          </span>
         )}
-        {upgraded && !opened && <span key={`u${taps}`} className="konan-chest-ring absolute inset-6 rounded-full border-[6px]" style={{ borderColor: r.lid }} aria-hidden="true" />}
-        <span key={`t${taps}`} className={opened ? 'konan-chest-burst' : taps > 0 ? 'konan-chest-tap' : path ? 'konan-chest-wiggle' : error ? '' : 'konan-chest-shake'}>
-          <ChestIcon state={opened ? 'open' : 'ready'} size={130} tint={path ? r : undefined} />
+        <span
+          key={revealed ? 'open' : `t${taps}`}
+          className={`relative z-10 ${revealed ? 'konan-chest-open' : waiting ? 'konan-chest-shake' : taps > 0 ? 'konan-chest-hop' : 'konan-chest-idle'}`}
+        >
+          <ChestIcon state={revealed ? 'open' : 'ready'} size={170} look={r.look} lidClassName={revealed ? 'konan-lid-pop' : undefined} />
         </span>
       </button>
 
-      {!path && !error && <p className="mt-2 text-[15px] font-bold text-white/80">Préparation du coffre…</p>}
-      {path && !opened && (
-        <div className="mt-2">
-          <p className="text-[17px] font-black text-white">Touche le coffre !</p>
-          <div className="mt-3 flex justify-center gap-2" aria-hidden="true">
+      {!revealed && !error && (
+        <div className="mt-1 h-16">
+          <p className="konan-tap-hint text-[19px] font-black text-white">{waiting ? 'Ouverture…' : taps === 0 ? 'Touche le coffre !' : 'Encore !'}</p>
+          <div className="mt-3 flex justify-center gap-2.5" aria-hidden="true">
             {Array.from({ length: TAPS }, (_, i) => (
-              <span key={i} className="h-3 w-3 rounded-full transition-colors" style={{ backgroundColor: i < taps ? r.lid : 'rgba(255,255,255,0.25)' }} />
+              <span key={i} className={`h-3.5 w-3.5 rounded-full transition-all ${i < taps ? 'scale-110' : ''}`} style={{ backgroundColor: i < taps ? r.light : 'rgba(255,255,255,0.22)' }} />
             ))}
           </div>
         </div>
@@ -328,18 +471,18 @@ export const ChestOpening: React.FC<{
           <button type="button" onClick={onClose} className="mt-6 rounded-2xl bg-white px-8 py-3 text-[14px] font-black uppercase text-slate-900 cursor-pointer">Fermer</button>
         </>
       )}
-      {opened && chest && (
-        <div className="konan-late-in" style={{ animationDelay: '0.35s' }}>
-          <p className="mt-1 flex items-center justify-center gap-2 text-[26px] font-black text-white">
-            {chest.kind === 'gold' && <GoldCoinIcon size={30} />}
-            {chestLine(chest)}
-          </p>
-          {chest.kind === 'skin' && <p className="mt-1 text-[14px] font-semibold text-white/80">Elle t’attend dans « Crée ton personnage ».</p>}
+      {revealed && chest && (
+        <div className="konan-reward-pop -mt-2">
+          <div className="mx-auto inline-flex items-center gap-2.5 rounded-2xl bg-white/10 px-5 py-3 ring-2 ring-white/20 backdrop-blur-sm">
+            {chest.kind === 'gold' && <GoldCoinIcon size={36} />}
+            <span className="text-[26px] font-black text-white">{chestLine(chest)}</span>
+          </div>
+          {chest.kind === 'skin' && <p className="mt-2 text-[14px] font-semibold text-white/80">Elle t’attend dans « Crée ton personnage ».</p>}
           <button
             type="button"
             onClick={close}
-            className="mt-7 w-64 rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer"
-            style={{ backgroundColor: r.color, boxShadow: `0 4px 0 ${r.color}99` }}
+            className="mt-7 block w-64 mx-auto rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer active:translate-y-[3px]"
+            style={{ backgroundColor: r.color, boxShadow: `0 4px 0 ${r.look.outline}` }}
           >
             Super !
           </button>
@@ -404,6 +547,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
   const seen = seenRef.current;
   const advanced = quests ? quests.some((q) => q.done > (seen[q.id] || 0)) : null;
   const closedRef = useRef(false);
+  const [openingKey, setOpeningKey] = useState<string | null>(null);
 
   useEffect(() => {
     if (advanced === false && !closedRef.current) { closedRef.current = true; onClose(); }
@@ -419,6 +563,11 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
   }, [allNew]);
 
   if (!quests || !advanced) return null;
+
+  // Coffres gagnés pas encore ouverts : le bouton du bas les ouvre un par un avant de proposer « Continuer »
+  const opened = openedQuestChests(props.userId);
+  const pending = quests.filter((q) => q.completed && !opened[q.subjectKey]);
+  const toOpen = quests.find((q) => q.subjectKey === openingKey);
 
   const close = () => {
     play(() => soundFX.playClick());
@@ -441,14 +590,30 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
         </p>
       </div>
       <div className="mx-auto w-full max-w-xl px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3">
-        <button
-          type="button"
-          onClick={close}
-          className="w-full rounded-2xl bg-sky-500 py-3.5 text-[15px] font-black uppercase tracking-wide text-white shadow-[0_4px_0_#0369a1] active:translate-y-[3px] active:shadow-[0_1px_0_#0369a1] cursor-pointer"
-        >
-          Continuer
-        </button>
+        {pending.length > 0 ? (
+          <button
+            type="button"
+            onClick={() => { play(() => soundFX.playClick()); setOpeningKey(pending[0].subjectKey); }}
+            className="konan-open-cta w-full rounded-2xl bg-amber-400 py-3.5 text-[15px] font-black uppercase tracking-wide text-amber-950 shadow-[0_4px_0_#b45309] active:translate-y-[3px] active:shadow-[0_1px_0_#b45309] cursor-pointer"
+          >
+            {pending.length > 1 ? `Ouvrir les coffres (${pending.length})` : 'Ouvrir le coffre'}
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={close}
+            className="w-full rounded-2xl bg-sky-500 py-3.5 text-[15px] font-black uppercase tracking-wide text-white shadow-[0_4px_0_#0369a1] active:translate-y-[3px] active:shadow-[0_1px_0_#0369a1] cursor-pointer"
+          >
+            Continuer
+          </button>
+        )}
+        {pending.length > 0 && (
+          <button type="button" onClick={close} className="mt-2 w-full py-2 text-[13px] font-extrabold uppercase tracking-wide text-slate-500 dark:text-slate-400 cursor-pointer">
+            Plus tard
+          </button>
+        )}
       </div>
+      {toOpen && <ChestOpening userId={props.userId} quest={toOpen} onClose={() => setOpeningKey(null)} />}
     </div>
   );
 };
