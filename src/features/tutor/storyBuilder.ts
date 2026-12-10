@@ -135,6 +135,6 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
     title: point.title,
     era: chapterTitle,
     beats,
-    konanPrompt: `Tu as écouté l’histoire sur « ${point.title} ». Passe maintenant aux questions pour vérifier ce que tu as retenu !`,
+    konanPrompt: `Tu as lu l’histoire sur « ${point.title} ». Passe maintenant aux questions pour vérifier ce que tu as retenu !`,
   };
 }

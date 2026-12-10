@@ -43,7 +43,10 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
     typeof window !== 'undefined' &&
     'speechSynthesis' in window &&
     typeof SpeechSynthesisUtterance !== 'undefined';
-  const canPlayAnyVoice = typeof Audio !== 'undefined' || speechSupported;
+  // 2026-12-10 (fondateur) : la voix mettait trop de temps à arriver → plus de lecture vocale, l'élève LIT le
+  // récit scène par scène (le code de la voix reste ici, coupé, si on veut la remettre un jour)
+  const VOICE_ENABLED = false;
+  const canPlayAnyVoice = VOICE_ENABLED && (typeof Audio !== 'undefined' || speechSupported);
   const playRunRef = useRef(0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioCacheRef = useRef<Map<string, string>>(new Map());
@@ -256,7 +259,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
       <div className="px-4 py-2.5 border-b border-slate-200/80 dark:border-white/10 flex flex-wrap items-center justify-between gap-2 bg-white/80 dark:bg-slate-950/50">
         <div className="min-w-0">
           <div className="text-[11px] font-black uppercase tracking-wider text-amber-700 dark:text-amber-300">
-            Récit oral {story.era ? `· ${story.era}` : ''}
+            {canPlayAnyVoice ? 'Récit oral' : 'Récit'} {story.era ? `· ${story.era}` : ''}
           </div>
           <div className="text-sm font-bold text-slate-900 dark:text-white truncate">{story.title}</div>
         </div>
@@ -301,7 +304,7 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
               <div className="min-w-0 space-y-1">
                 <div className="inline-flex items-center gap-1.5 text-[10.5px] font-black uppercase tracking-wider text-amber-300">
                   <BookOpen className="w-3.5 h-3.5" />
-                  <span>Histoire racontée par KONAN</span>
+                  <span>L’histoire de KONAN</span>
                 </div>
                 <div className="text-xs sm:text-sm font-bold text-slate-100 leading-snug">
                   {currentBeat.caption}
@@ -353,19 +356,21 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
                   </button>
                 )}
 
-                <button
-                  type="button"
-                  onClick={() => {
-                    stopVoice();
-                    setBeatIndex(0);
-                    if (canPlayAnyVoice) speakFrom(0);
-                  }}
-                  title="Recommencer depuis la scène 1"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
-                >
-                  <RotateCcw className="w-3.5 h-3.5" />
-                  <span>Rejouer</span>
-                </button>
+                {canPlayAnyVoice && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      stopVoice();
+                      setBeatIndex(0);
+                      speakFrom(0);
+                    }}
+                    title="Recommencer depuis la scène 1"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    <span>Rejouer</span>
+                  </button>
+                )}
               </div>
 
               <div className="flex items-center gap-1.5">
@@ -406,15 +411,11 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
             </div>
 
             <div className="rounded-xl bg-white dark:bg-slate-950/60 border border-slate-200/80 dark:border-white/10 p-3 space-y-1">
-              <div className="text-xs font-extrabold text-slate-900 dark:text-white">{currentBeat.heading}</div>
-              <p className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-200">
+              <div className="text-sm font-extrabold text-slate-900 dark:text-white">{currentBeat.heading}</div>
+              {/* Récit à LIRE (plus de voix) : texte assez grand pour un téléphone */}
+              <p key={currentBeat.id} className="text-[15px] leading-relaxed text-slate-800 dark:text-slate-100 konan-scene-enter">
                 {currentBeat.narration}
               </p>
-              {!canPlayAnyVoice && (
-                <p className="text-xs text-slate-500 dark:text-slate-400 pt-1">
-                  Lecture vocale indisponible sur ce navigateur — fais défiler les scènes avec les flèches.
-                </p>
-              )}
             </div>
 
             {(isLastBeat || heardCompleted) && (
@@ -429,7 +430,18 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
             )}
           </div>
 
-          {onFinishStory && (
+          {/* Sans voix : « Suivant » fait avancer le récit, puis on passe aux questions à la dernière scène */}
+          {!canPlayAnyVoice && !isLastBeat && (
+            <button
+              type="button"
+              onClick={() => { try { soundFX.playClick(); } catch { /* noop */ } goToBeat(beatIndex + 1); }}
+              className="w-full py-3.5 px-5 rounded-2xl font-black text-sm tracking-wide uppercase flex items-center justify-center gap-2 transition cursor-pointer bg-sky-600 hover:bg-sky-700 text-white shadow-[0_3px_0_#075985]"
+            >
+              <span>Suivant</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          )}
+          {onFinishStory && (canPlayAnyVoice || isLastBeat) && (
             <button
               type="button"
               onClick={() => {

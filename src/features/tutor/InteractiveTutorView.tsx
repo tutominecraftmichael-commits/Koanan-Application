@@ -2240,7 +2240,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <OralStoryCard
           key={`story-${currentPoint.id}`}
           story={storySpec}
-          finishLabel="J'ai écouté l'histoire · Passer aux questions"
+          finishLabel="J'ai lu l'histoire · Passer aux questions"
           onFinishStory={() => {
             markStoryHeard(userId, currentPoint.id);
             setPhase('learning');
