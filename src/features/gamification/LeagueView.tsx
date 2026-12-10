@@ -17,11 +17,11 @@ const DIVISION_META: Record<number, {
   sparkColor: string;
   auraLevel: 'none' | 'soft' | 'strong' | 'intense' | 'iridescent';
 }> = {
-  1: { slug: 'bronze', src: '/league-badges/bronze.webp', tint: '#B45309', sparkColor: '#F59E0B', auraLevel: 'none' },
-  2: { slug: 'argent', src: '/league-badges/argent.webp', tint: '#94A3B8', sparkColor: '#E2E8F0', auraLevel: 'soft' },
-  3: { slug: 'gold', src: '/league-badges/gold.webp', tint: '#F5C451', sparkColor: '#FDE047', auraLevel: 'strong' },
-  4: { slug: 'diamant', src: '/league-badges/diamant.webp', tint: '#38BDF8', sparkColor: '#7DD3FC', auraLevel: 'intense' },
-  5: { slug: 'perle', src: '/league-badges/perle.webp', tint: '#F472B6', sparkColor: '#FBCFE8', auraLevel: 'iridescent' },
+  1: { slug: 'bronze', src: '/league-badges/bronze.webp?v=2', tint: '#B45309', sparkColor: '#F59E0B', auraLevel: 'none' },
+  2: { slug: 'argent', src: '/league-badges/argent.webp?v=2', tint: '#94A3B8', sparkColor: '#E2E8F0', auraLevel: 'soft' },
+  3: { slug: 'gold', src: '/league-badges/gold.webp?v=2', tint: '#F5C451', sparkColor: '#FDE047', auraLevel: 'strong' },
+  4: { slug: 'diamant', src: '/league-badges/diamant.webp?v=2', tint: '#38BDF8', sparkColor: '#7DD3FC', auraLevel: 'intense' },
+  5: { slug: 'perle', src: '/league-badges/perle.webp?v=2', tint: '#F472B6', sparkColor: '#FBCFE8', auraLevel: 'iridescent' },
 };
 const PROMOTE_COUNT = 15;
 const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
@@ -86,7 +86,7 @@ const LockedDivisionSquare: React.FC<{ division: number }> = ({ division }) => {
     <span
       title={`Division ${st.name} — à débloquer`}
       aria-label={`Division ${st.name} verrouillée`}
-      className="relative inline-flex items-center justify-center w-[48px] h-[48px] sm:w-[54px] sm:h-[54px] rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
+      className="relative inline-flex items-center justify-center w-[58px] h-[58px] sm:w-[66px] sm:h-[66px] rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
     >
       {/* Lueur de couleur abstraite fortement floutée (impossible de deviner la forme du trophée) */}
       <span
@@ -103,7 +103,7 @@ const LockedDivisionSquare: React.FC<{ division: number }> = ({ division }) => {
   );
 };
 
-export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ division, size = 44 }) => (
+export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ division, size = 52 }) => (
   <LeagueTrophyArt division={division} size={size} active />
 );
 
@@ -336,7 +336,7 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
                   {isUnlocked ? (
                     <LeagueTrophyArt
                       division={d}
-                      size={isCurrent ? 84 : 52}
+                      size={isCurrent ? 104 : 64}
                       active={isCurrent}
                     />
                   ) : (
