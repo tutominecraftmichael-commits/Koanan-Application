@@ -132,7 +132,7 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, ini
                       </span>
                     </span>
                     <span className="mt-0.5 block truncate text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
-                      {h.chapterIds.length} chapitre{h.chapterIds.length > 1 ? 's' : ''} · prêt à {plan.readiness} %
+                      {h.chapterIds.length} chapitre{h.chapterIds.length > 1 ? 's' : ''} · maîtrise {plan.readiness} %
                     </span>
                     <MasteryBar percent={plan.readiness} color={card.color} className="mt-2" />
                   </span>
@@ -199,11 +199,26 @@ const HomeworkDetail: React.FC<{
             <Pencil className="h-[18px] w-[18px]" />
           </button>
         </div>
-        <div className="mt-4 flex items-end justify-between">
-          <p className="text-[12px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Prêt pour le devoir</p>
-          <p className="text-[24px] font-black leading-none tabular-nums text-slate-900 dark:text-white">{plan.readiness}<span className="text-[15px]"> %</span></p>
+        {/* Ce % vient des mini-leçons déjà faites dans ces chapitres (fondateur : « 45 % alors que je n'ai rien fait ») */}
+        <div className="mt-4 flex items-end justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-[12px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Maîtrise des chapitres</p>
+            <p className="text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">d’après tes mini-leçons déjà faites</p>
+          </div>
+          <p className="shrink-0 text-[24px] font-black leading-none tabular-nums text-slate-900 dark:text-white">{plan.readiness}<span className="text-[15px]"> %</span></p>
         </div>
         <MasteryBar percent={plan.readiness} color={card.color} className="mt-2" />
+        {/* UN gros bouton clair pour commencer à réviser (la 1re mini-leçon du jour) */}
+        {!past && plan.daysLeft >= 1 && plan.today.length > 0 && (
+          <button
+            type="button"
+            onClick={() => { click(); onLaunch(plan.today[0].volet, plan.today[0].point.id); }}
+            className="mt-4 flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer"
+            style={{ backgroundColor: card.color, boxShadow: `0 4px 0 ${card.color}99` }}
+          >
+            <Play className="h-5 w-5 fill-current" /> {doneCount > 0 ? 'Continuer la révision' : 'Commencer la révision'}
+          </button>
+        )}
       </section>
 
       {plan.lockedChapters.length > 0 && (
@@ -309,7 +324,8 @@ const HomeworkDetail: React.FC<{
         </section>
       )}
 
-      {onPhoto && (
+      {/* La copie n'existe qu'après le devoir : le bouton n'apparaît qu'à partir du jour J */}
+      {onPhoto && plan.daysLeft <= 0 && (
       <div className="mt-3 grid gap-2">
         {onPhoto && (
           <button
@@ -317,7 +333,7 @@ const HomeworkDetail: React.FC<{
             onClick={() => { click(); onPhoto(); }}
             className="flex w-full items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white py-3 text-[13.5px] font-extrabold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 cursor-pointer"
           >
-            <Camera className="h-[18px] w-[18px]" /> Corriger ma copie en photo
+            <Camera className="h-[18px] w-[18px]" /> Ta copie est rendue ? Corrige-la en photo
           </button>
         )}
       </div>
