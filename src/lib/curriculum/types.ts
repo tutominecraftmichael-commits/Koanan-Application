@@ -1089,6 +1089,8 @@ export interface OralStoryBeat {
   /** Illustration dédiée de qualité studio (sans texte dans l'image). */
   imageSrc?: string;
   imageAlt?: string;
+  /** Sans image : la scène dessinée ou le schéma de l'étape, montré pendant le récit (2026-12-10). */
+  visualSchema?: PointVisualSchema;
   /** Fichier audio dédié optionnel (prioritaire sur la synthèse serveur/navigateur). */
   audioSrc?: string;
 }

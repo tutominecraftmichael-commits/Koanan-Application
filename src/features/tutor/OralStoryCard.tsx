@@ -4,6 +4,7 @@ import type { OralStorySpec } from '../../lib/curriculum/types';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
 import { speakTutor } from '../../services/tutorApi';
+import { VisualSchemaRenderer } from '../../components/common/MathRenderer';
 
 interface OralStoryCardProps {
   story: OralStorySpec;
@@ -294,6 +295,11 @@ export const OralStoryCard: React.FC<OralStoryCardProps> = ({
                 </span>
               )}
             </div>
+          </div>
+        ) : currentBeat.visualSchema ? (
+          // Scène dessinée / schéma de l'étape, montré pendant la lecture
+          <div key={currentBeat.id} className="bg-white dark:bg-slate-950/60 border-b border-slate-200/80 dark:border-white/10 p-2 konan-scene-enter">
+            <VisualSchemaRenderer schema={currentBeat.visualSchema} />
           </div>
         ) : (
           <div className="px-4 py-4 bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 text-white flex items-center justify-between gap-3 konan-scene-enter">

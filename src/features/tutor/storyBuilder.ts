@@ -98,6 +98,8 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
         step.exercise?.courseVisualSchema?.imageAlt ||
         exImg?.alt ||
         pointImg?.alt;
+      // Pas d'image IA : la scène dessinée ou le schéma de l'étape (sinon ils n'apparaissaient qu'aux questions)
+      const schema = !img ? (step.visualSchema || step.exercise?.courseVisualSchema || point.visualSchema) : undefined;
       beats.push({
         id: `${point.id}_beat_${idx + 1}`,
         sceneKey: sceneKeys[idx % sceneKeys.length],
@@ -106,6 +108,7 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
         caption: step.stepTitle || point.title,
         imageSrc: img,
         imageAlt: alt,
+        ...(schema ? { visualSchema: schema } : {}),
       });
     });
   }
@@ -127,6 +130,7 @@ export function getOralStoryForPoint(point: CurriculumPoint, chapterTitle?: stri
         caption: point.title,
         imageSrc: pointImg?.src,
         imageAlt: pointImg?.alt,
+        ...(!pointImg && point.visualSchema ? { visualSchema: point.visualSchema } : {}),
       });
     });
   }
