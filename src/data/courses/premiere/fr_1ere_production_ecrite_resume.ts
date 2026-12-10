@@ -1531,7 +1531,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q1",
             "type": "mcq",
-            "prompt": "Le sujet de production écrite de la leçon comporte :",
+            "prompt": "Sujet de production écrite : « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard par rapport aux autres continents, notamment l’Europe, c’est bien dans celui du football ». Étayez cette assertion d’Alphonse Boolamou de Ligouri. De quoi ce sujet est-il composé ?",
             "options": [
               "Une question et sa réponse",
               "L’opinion de l’auteur dans une phrase affirmative, et la consigne",
@@ -1705,7 +1705,7 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q1",
           "type": "mcq",
-          "prompt": "Le sujet de production écrite de la leçon comporte :",
+          "prompt": "Sujet de production écrite : « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard par rapport aux autres continents, notamment l’Europe, c’est bien dans celui du football ». Étayez cette assertion d’Alphonse Boolamou de Ligouri. De quoi ce sujet est-il composé ?",
           "options": [
             "Une question et sa réponse",
             "L’opinion de l’auteur dans une phrase affirmative, et la consigne",

@@ -45,7 +45,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q1",
             "type": "mcq",
-            "prompt": "Le roman est défini dans la leçon comme :",
+            "prompt": "Comment définit-on le roman, en tant que genre littéraire ?",
             "options": [
               "Un genre théâtral en vers",
               "Un genre d’imagination en prose présentant des faits, des êtres, des lieux et des temps",
@@ -177,7 +177,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q1",
           "type": "mcq",
-          "prompt": "Le roman est défini dans la leçon comme :",
+          "prompt": "Comment définit-on le roman, en tant que genre littéraire ?",
           "options": [
             "Un genre théâtral en vers",
             "Un genre d’imagination en prose présentant des faits, des êtres, des lieux et des temps",
@@ -585,7 +585,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q3",
             "type": "mcq",
-            "prompt": "Le temps romanesque est caractérisé dans la leçon comme :",
+            "prompt": "Comment caractérise-t-on le temps romanesque, que le romancier peut compresser ou dilater ?",
             "options": [
               "Fixe et mesuré au chronomètre",
               "Malléable, réversible, raccourci",
@@ -701,7 +701,7 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q3",
           "type": "mcq",
-          "prompt": "Le temps romanesque est caractérisé dans la leçon comme :",
+          "prompt": "Comment caractérise-t-on le temps romanesque, que le romancier peut compresser ou dilater ?",
           "options": [
             "Fixe et mesuré au chronomètre",
             "Malléable, réversible, raccourci",

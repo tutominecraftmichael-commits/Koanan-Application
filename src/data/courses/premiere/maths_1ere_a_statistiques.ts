@@ -160,7 +160,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q6",
             "type": "mcq",
-            "prompt": "Quel est l'effectif total de la série de l'exemple, d'effectifs $12$, $28$, $32$, $24$ et $8$ ?",
+            "prompt": "Une série statistique est regroupée en cinq classes d'effectifs $12$, $28$, $32$, $24$ et $8$. Quel est l'effectif total $N$ de la série ?",
             "options": [
               "$96$",
               "$100$",
@@ -273,7 +273,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q6",
           "type": "mcq",
-          "prompt": "Quel est l'effectif total de la série de l'exemple, d'effectifs $12$, $28$, $32$, $24$ et $8$ ?",
+          "prompt": "Une série statistique est regroupée en cinq classes d'effectifs $12$, $28$, $32$, $24$ et $8$. Quel est l'effectif total $N$ de la série ?",
           "options": [
             "$96$",
             "$100$",
@@ -344,7 +344,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q1",
             "type": "mcq",
-            "prompt": "Quelle est la classe modale de la série de l'exemple, dont la plus grande densité vaut $24$ ?",
+            "prompt": "Une série est regroupée en classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$ et $[14 ; 21[$, de densités respectives $3$, environ $9{,}33$, $6{,}4$, $24$ et environ $1{,}14$. Quelle est la classe modale ?",
             "options": [
               "$[1 ; 5[$",
               "$[13 ; 14[$",
@@ -497,7 +497,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q1",
           "type": "mcq",
-          "prompt": "Quelle est la classe modale de la série de l'exemple, dont la plus grande densité vaut $24$ ?",
+          "prompt": "Une série est regroupée en classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$ et $[14 ; 21[$, de densités respectives $3$, environ $9{,}33$, $6{,}4$, $24$ et environ $1{,}14$. Quelle est la classe modale ?",
           "options": [
             "$[1 ; 5[$",
             "$[13 ; 14[$",
@@ -675,7 +675,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q3",
             "type": "mcq",
-            "prompt": "À quelle classe la médiane de la série de l'exemple appartient-elle ?",
+            "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$ et $104$. À quelle classe la médiane appartient-elle ?",
             "options": [
               "$[5 ; 8[$",
               "$[8 ; 13[$",
@@ -696,7 +696,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q4",
             "type": "mcq",
-            "prompt": "Que vaut la médiane de la série de l'exemple par interpolation linéaire ?",
+            "prompt": "Une série a pour effectif total $104$. Sa médiane est dans la classe $[8 ; 13[$, où les effectifs cumulés passent de $40$ à $72$. Par interpolation linéaire, $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$. Que vaut la médiane ?",
             "options": [
               "$9$ exactement, sans calcul",
               "Environ $10{,}5$",
@@ -717,7 +717,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q5",
             "type": "mcq",
-            "prompt": "Quelle valeur approchée de la médiane lit-on graphiquement dans l'exemple de la leçon ?",
+            "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Sur le polygone des effectifs cumulés croissants, quelle valeur approchée de la médiane lit-on (abscisse du point d'ordonnée $52$) ?",
             "options": [
               "Environ $6{,}5$",
               "Environ $13$",
@@ -738,7 +738,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q6",
             "type": "mcq",
-            "prompt": "La médiane et la moyenne de la série de l'exemple sont-elles la même caractéristique ?",
+            "prompt": "Une série statistique a une médiane d'environ $9{,}87$ (calculée par interpolation) et une moyenne d'environ $9{,}79$. La médiane et la moyenne sont-elles la même caractéristique ?",
             "options": [
               "Non, la médiane partage les effectifs et la moyenne pondère les centres",
               "Oui, ce sont deux noms du même nombre",
@@ -812,7 +812,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q3",
           "type": "mcq",
-          "prompt": "À quelle classe la médiane de la série de l'exemple appartient-elle ?",
+          "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$ et $104$. À quelle classe la médiane appartient-elle ?",
           "options": [
             "$[5 ; 8[$",
             "$[8 ; 13[$",
@@ -825,7 +825,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q4",
           "type": "mcq",
-          "prompt": "Que vaut la médiane de la série de l'exemple par interpolation linéaire ?",
+          "prompt": "Une série a pour effectif total $104$. Sa médiane est dans la classe $[8 ; 13[$, où les effectifs cumulés passent de $40$ à $72$. Par interpolation linéaire, $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$. Que vaut la médiane ?",
           "options": [
             "$9$ exactement, sans calcul",
             "Environ $10{,}5$",
@@ -838,7 +838,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q5",
           "type": "mcq",
-          "prompt": "Quelle valeur approchée de la médiane lit-on graphiquement dans l'exemple de la leçon ?",
+          "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Sur le polygone des effectifs cumulés croissants, quelle valeur approchée de la médiane lit-on (abscisse du point d'ordonnée $52$) ?",
           "options": [
             "Environ $6{,}5$",
             "Environ $13$",
@@ -851,7 +851,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q6",
           "type": "mcq",
-          "prompt": "La médiane et la moyenne de la série de l'exemple sont-elles la même caractéristique ?",
+          "prompt": "Une série statistique a une médiane d'environ $9{,}87$ (calculée par interpolation) et une moyenne d'environ $9{,}79$. La médiane et la moyenne sont-elles la même caractéristique ?",
           "options": [
             "Non, la médiane partage les effectifs et la moyenne pondère les centres",
             "Oui, ce sont deux noms du même nombre",
@@ -958,7 +958,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q3",
             "type": "mcq",
-            "prompt": "Que vaut le premier quartile de la série de l'exemple par interpolation linéaire ?",
+            "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Le rang $26$ tombe dans la classe $[5 ; 8[$. Que vaut le premier quartile $Q_1$ par interpolation linéaire ?",
             "options": [
               "$6{,}5$",
               "$5$",
@@ -979,7 +979,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q4",
             "type": "mcq",
-            "prompt": "Que vaut le troisième quartile de la série de l'exemple par interpolation linéaire ?",
+            "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Le rang $78$ tombe dans la classe $[13 ; 14[$. Que vaut le troisième quartile $Q_3$ par interpolation linéaire ?",
             "options": [
               "$13$",
               "$14$",
@@ -1000,7 +1000,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q5",
             "type": "mcq",
-            "prompt": "Quelles valeurs approchées des quartiles lit-on graphiquement dans l'exemple ?",
+            "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Sur le polygone des effectifs cumulés croissants, on lit les quartiles aux ordonnées $26$ et $78$. Quelles valeurs approchées lit-on ?",
             "options": [
               "$Q_1$ environ $5$ et $Q_3$ environ $14$",
               "$Q_1$ environ $7$ et $Q_3$ environ $13$",
@@ -1008,7 +1008,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
               "$Q_1$ environ $26$ et $Q_3$ environ $78$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La lecture graphique de la leçon donne environ $7$ pour $Q_1$ et environ $13$ pour $Q_3$."
+            "explanation": "$Q_1$ (rang $26$) tombe dans $[5 ; 8[$ : environ $6{,}5 \\approx 7$. $Q_3$ (rang $78$) tombe dans $[13 ; 14[$ : environ $13{,}25 \\approx 13$."
           }
         },
         {
@@ -1095,7 +1095,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q3",
           "type": "mcq",
-          "prompt": "Que vaut le premier quartile de la série de l'exemple par interpolation linéaire ?",
+          "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Le rang $26$ tombe dans la classe $[5 ; 8[$. Que vaut le premier quartile $Q_1$ par interpolation linéaire ?",
           "options": [
             "$6{,}5$",
             "$5$",
@@ -1108,7 +1108,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q4",
           "type": "mcq",
-          "prompt": "Que vaut le troisième quartile de la série de l'exemple par interpolation linéaire ?",
+          "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Le rang $78$ tombe dans la classe $[13 ; 14[$. Que vaut le troisième quartile $Q_3$ par interpolation linéaire ?",
           "options": [
             "$13$",
             "$14$",
@@ -1121,7 +1121,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q5",
           "type": "mcq",
-          "prompt": "Quelles valeurs approchées des quartiles lit-on graphiquement dans l'exemple ?",
+          "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$. Sur le polygone des effectifs cumulés croissants, on lit les quartiles aux ordonnées $26$ et $78$. Quelles valeurs approchées lit-on ?",
           "options": [
             "$Q_1$ environ $5$ et $Q_3$ environ $14$",
             "$Q_1$ environ $7$ et $Q_3$ environ $13$",
@@ -1129,7 +1129,7 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
             "$Q_1$ environ $26$ et $Q_3$ environ $78$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La lecture graphique de la leçon donne environ $7$ pour $Q_1$ et environ $13$ pour $Q_3$."
+          "explanation": "$Q_1$ (rang $26$) tombe dans $[5 ; 8[$ : environ $6{,}5 \\approx 7$. $Q_3$ (rang $78$) tombe dans $[13 ; 14[$ : environ $13{,}25 \\approx 13$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q6",

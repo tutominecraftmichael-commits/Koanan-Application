@@ -1,0 +1,187 @@
+/**
+ * Fil de la communauté (fondateur, 2026-12-09, comme Duolingo) : les réussites des élèves du monde entier,
+ * dans la cloche. Tout le monde peut féliciter (« J'aime ») ; on ne commente que les réussites de ses amis.
+ *
+ * Protection des élèves (souvent mineurs) : seulement le PRÉNOM et l'avatar, jamais l'école, la ville ni la
+ * classe ; réglage « Ne pas montrer mes réussites » (fiche d'amitié : shareFeed === false) qui efface aussi
+ * celles déjà publiées. Les réussites sont détectées par le serveur (XP vérifiés), jamais déclarées par l'appli.
+ * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league).
+ */
+import { FieldValue } from 'firebase-admin/firestore';
+import { leagueCol } from './_leagueRules.js';
+
+const feedCol = (db) => leagueCol(db, 'feed');
+const friendsCol = (db) => leagueCol(db, 'friendships');
+
+export const STREAK_MILESTONES = [3, 7, 14, 30, 50, 100, 150, 200, 365];
+export const DAY_LESSON_MILESTONES = [5, 10, 20];
+const FEED_PAGE = 50;
+const MAX_LIKES = 500;
+const MAX_COMMENTS = 30;
+const COMMENT_MAX_LEN = 140;
+
+const SUBJECT_LABELS = {
+  maths: 'Maths',
+  'physique_chimie:physique': 'Physique',
+  'physique_chimie:chimie': 'Chimie',
+  physique_chimie: 'Physique-Chimie',
+  svt: 'SVT',
+  francais: 'Français',
+  'histoire_geo:histoire': 'Histoire',
+  'histoire_geo:geographie': 'Géographie',
+  histoire_geo: 'Histoire-Géo',
+  philosophie: 'Philosophie',
+};
+const subjectLabel = (key) => SUBJECT_LABELS[String(key || '')] || null;
+const dayKeyOf = (ms) => new Date(ms).toISOString().slice(0, 10);
+
+/** Prénom seul (protection des élèves) : premier mot du nom public. */
+export function firstNameOf(name) {
+  const first = String(name || '').trim().split(/\s+/)[0] || '';
+  return first && first !== 'Élève' ? first.slice(0, 24) : 'Un élève';
+}
+
+/**
+ * Réussites à publier après une synchronisation de la ligue (fonction pure, testée à part).
+ * @param prev fiche de ligue avant, next après ; events = événements envoyés ; accepted = ids acceptés.
+ * @returns {{ key: string, kind: string, text: string, subjectKey?: string }[]}
+ */
+export function feedEventsFromSync(prev, next, events, accepted, nowMs = Date.now()) {
+  const out = [];
+  const ok = new Set(accepted || []);
+  const day = next?.dayKey || dayKeyOf(nowMs);
+  // Mini-leçon sans faute (une par jour au plus)
+  const perfect = (Array.isArray(events) ? events : []).find((e) => e && ok.has(String(e.id || '').slice(0, 120)) && e.kind === 'minilesson'
+    && Math.round(Number(e.total)) >= 3 && Math.round(Number(e.firstTry)) === Math.round(Number(e.total)));
+  if (perfect) {
+    const label = subjectLabel(perfect.subjectKey);
+    out.push({ key: `perfect_${day}`, kind: 'perfect', subjectKey: String(perfect.subjectKey || '').slice(0, 60), text: label ? `a réussi une mini-leçon de ${label} sans faute` : 'a réussi une mini-leçon sans faute' });
+  }
+  // Série de jours (bougie allumée chaque jour)
+  const before = prev?.streakDay === next?.streakDay ? Number(prev?.streak) || 0 : (Number(next?.streak) || 0) - 1;
+  const after = Number(next?.streak) || 0;
+  for (const m of STREAK_MILESTONES) {
+    if (before < m && after >= m) out.push({ key: `streak_${m}_${next.streakDay}`, kind: 'streak', text: `a allumé sa bougie ${m} jours d’affilée` });
+  }
+  // Mini-leçons dans la journée
+  const count = (p) => (p?.dayKey === day && p?.daySubjCount ? Object.values(p.daySubjCount).reduce((s, n) => s + (Number(n) || 0), 0) : 0);
+  const lessonsBefore = count(prev);
+  const lessonsAfter = count(next);
+  for (const m of DAY_LESSON_MILESTONES) {
+    if (lessonsBefore < m && lessonsAfter >= m) out.push({ key: `lessons_${m}_${day}`, kind: 'lessons', text: `a fait ${m} mini-leçons aujourd’hui` });
+  }
+  return out;
+}
+
+/** Publie des réussites (si l'élève n'a pas caché les siennes). Une réussite = un document (clé fixe : pas de doublon). */
+export async function postFeedItems(db, uid, items, { name, konanId, avatarConfig } = {}, nowMs = Date.now()) {
+  if (!items?.length) return 0;
+  const fr = await friendsCol(db).doc(uid).get();
+  if (fr.exists && fr.data()?.shareFeed === false) return 0;
+  let posted = 0;
+  for (const it of items) {
+    const ref = feedCol(db).doc(`${uid}_${it.key}`.slice(0, 140));
+    try {
+      await ref.create({
+        uid,
+        konanId: String(konanId || ''),
+        name: firstNameOf(name),
+        avatarConfig: avatarConfig || null,
+        kind: it.kind,
+        text: String(it.text || '').slice(0, 120),
+        subjectKey: it.subjectKey || null,
+        at: nowMs,
+        likes: [],
+        likeCount: 0,
+        comments: [],
+      });
+      posted += 1;
+    } catch {
+      // déjà publiée (même clé) : rien à faire
+    }
+  }
+  return posted;
+}
+
+/** Le fil : réussites récentes du monde entier ; mes amis et mon groupe de ligue sont signalés. */
+export async function feedList(db, uid) {
+  const [snap, frSnap, meSnap] = await Promise.all([
+    feedCol(db).orderBy('at', 'desc').limit(FEED_PAGE).get(),
+    friendsCol(db).doc(uid).get(),
+    leagueCol(db, 'league_players').doc(uid).get(),
+  ]);
+  const friends = new Set(frSnap.exists && Array.isArray(frSnap.data()?.friends) ? frSnap.data().friends : []);
+  let groupMates = new Set();
+  const groupId = meSnap.exists ? meSnap.data()?.groupId : null;
+  if (groupId) {
+    const g = await leagueCol(db, 'league_groups').doc(groupId).get().catch(() => null);
+    groupMates = new Set(g?.exists ? g.get('members') || [] : []);
+  }
+  const items = snap.docs.map((d) => {
+    const x = d.data();
+    const mine = x.uid === uid;
+    const friend = friends.has(x.uid);
+    return {
+      id: d.id,
+      name: x.name || 'Un élève',
+      konanId: x.konanId || '',
+      avatarConfig: x.avatarConfig || null,
+      kind: x.kind,
+      text: x.text,
+      at: x.at,
+      likeCount: Number(x.likeCount) || 0,
+      liked: Array.isArray(x.likes) && x.likes.includes(uid),
+      // Commentaires visibles et possibles seulement entre amis (et sur ses propres réussites)
+      comments: mine || friend ? (Array.isArray(x.comments) ? x.comments : []).map((c) => ({ name: c.name, text: c.text, at: c.at, mine: c.uid === uid })) : [],
+      canComment: mine || friend,
+      relation: mine ? 'me' : friend ? 'friend' : groupMates.has(x.uid) ? 'league' : 'world',
+    };
+  });
+  return { items, shareFeed: !(frSnap.exists && frSnap.data()?.shareFeed === false) };
+}
+
+/** « J'aime » (ou ne plus aimer) une réussite. */
+export async function feedLike(db, uid, id, like) {
+  const ref = feedCol(db).doc(String(id || '').slice(0, 140));
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    const likes = Array.isArray(snap.data().likes) ? snap.data().likes : [];
+    const has = likes.includes(uid);
+    if (like && !has && likes.length < MAX_LIKES) tx.update(ref, { likes: FieldValue.arrayUnion(uid), likeCount: FieldValue.increment(1) });
+    else if (!like && has) tx.update(ref, { likes: FieldValue.arrayRemove(uid), likeCount: FieldValue.increment(-1) });
+    const likeCount = (Number(snap.data().likeCount) || 0) + (like && !has ? 1 : !like && has ? -1 : 0);
+    return { liked: like, likeCount: Math.max(0, likeCount) };
+  });
+}
+
+/** Commentaire : seulement sur la réussite d'un ami (ou la sienne). Texte court, sans lien ni numéro. */
+export async function feedComment(db, uid, id, rawText, { name } = {}, nowMs = Date.now()) {
+  const text = String(rawText || '').replace(/\s+/g, ' ').trim().slice(0, COMMENT_MAX_LEN);
+  if (text.length < 1) return { error: 'EMPTY' };
+  if (/(https?:\/\/|www\.|\.com\b|@)/i.test(text) || /\d[\d\s.-]{7,}\d/.test(text)) return { error: 'NOT_ALLOWED' };
+  const ref = feedCol(db).doc(String(id || '').slice(0, 140));
+  const fr = await friendsCol(db).doc(uid).get();
+  const friends = new Set(fr.exists && Array.isArray(fr.data()?.friends) ? fr.data().friends : []);
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    const owner = snap.data().uid;
+    if (owner !== uid && !friends.has(owner)) return { error: 'FRIENDS_ONLY' };
+    const comments = Array.isArray(snap.data().comments) ? snap.data().comments : [];
+    if (comments.length >= MAX_COMMENTS) return { error: 'TOO_MANY' };
+    const comment = { uid, name: firstNameOf(name), text, at: nowMs };
+    tx.update(ref, { comments: [...comments, comment] });
+    return { comment: { name: comment.name, text, at: nowMs, mine: true } };
+  });
+}
+
+/** Réglage « Montrer mes réussites » ; le couper efface aussi celles déjà publiées. */
+export async function setShareFeed(db, uid, share) {
+  await friendsCol(db).doc(uid).set({ shareFeed: share === true }, { merge: true });
+  if (share !== true) {
+    const mine = await feedCol(db).where('uid', '==', uid).limit(300).get();
+    await Promise.all(mine.docs.map((d) => d.ref.delete().catch(() => {})));
+  }
+  return { shareFeed: share === true };
+}

@@ -3452,10 +3452,10 @@ export const chimie2deCClassificationPeriodiqueChapter: CurriculumChapter = {
         },
       ],
       keyRule:
-        "Règle d'or : Pour situer un élément dans le tableau, écris d'abord sa formule électronique. Le nombre de couches donne la période (ligne) et le nombre d'électrons sur la dernière couche donne la colonne (groupe).",
+        "Règle d'or : Pour situer un élément dans le tableau périodique, écris d'abord sa formule électronique. Le nombre de couches donne la période (ligne) et le nombre d'électrons sur la dernière couche donne la colonne (groupe).",
       workedExample: {
         title: "Situation d'évaluation officielle : Localiser le Soufre S (Z = 16) et le Chlore Cl (Z = 17)",
-        statement: "Écrire la formule électronique du soufre (Z = 16) et du chlore (Z = 17), puis déterminer leur ligne et leur colonne dans le tableau simplifié.",
+        statement: "Écrire la formule électronique du soufre (Z = 16) et du chlore (Z = 17), puis déterminer leur ligne et leur colonne dans le tableau périodique simplifié.",
         methodSteps: [
           "Étape 1 : Pour le soufre S (Z = 16) : répartition des 16 électrons -> K² L⁸ M⁶.",
           "Étape 2 : Couche de valence M (3ème couche occupée) -> 3ème ligne. Il y a 6 électrons externes -> 6ème colonne.",
@@ -3494,7 +3494,7 @@ export const chimie2deCClassificationPeriodiqueChapter: CurriculumChapter = {
         {
           id: 'seconde_c_chimie_ch3_p1_ex3',
           type: 'mcq',
-          prompt: "L'atome de magnésium possède Z = 12. Sa formule électronique est K²L⁸M². Quelle est sa position dans le tableau ?",
+          prompt: "L'atome de magnésium possède Z = 12. Sa formule électronique est K²L⁸M². Quelle est sa position dans le tableau périodique ?",
           options: [
             "3ème ligne et 2ème colonne",
             "2ème ligne et 3ème colonne",

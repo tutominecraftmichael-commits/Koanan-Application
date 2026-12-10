@@ -1272,7 +1272,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
               "Les vaisseaux sous-cutanés"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le schéma de la leçon montre le feed-back des glucocorticoïdes vers le complexe hypothalamo-hypophysaire."
+            "explanation": "Les glucocorticoïdes exercent un rétrocontrôle (feed-back) sur le complexe hypothalamo-hypophysaire."
           }
         },
         {
@@ -1393,7 +1393,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
             "Les vaisseaux sous-cutanés"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le schéma de la leçon montre le feed-back des glucocorticoïdes vers le complexe hypothalamo-hypophysaire."
+          "explanation": "Les glucocorticoïdes exercent un rétrocontrôle (feed-back) sur le complexe hypothalamo-hypophysaire."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q6",
@@ -1464,7 +1464,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q1",
             "type": "mcq",
-            "prompt": "Le stress est défini dans la leçon comme :",
+            "prompt": "En physiologie, comment définit-on le stress ?",
             "options": [
               "Une simple manifestation visible",
               "Une réaction biologique adaptative de l'organisme aux agents agresseurs physiques ou psychiques",
@@ -1548,7 +1548,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q5",
             "type": "mcq",
-            "prompt": "Selon la conclusion de la leçon, l'organisme contrôle les réactions émotionnelles par :",
+            "prompt": "Lors d'une agression, le système nerveux et le système hormonal mettent en place des mécanismes de régulation. Comment l'organisme contrôle-t-il les réactions émotionnelles ?",
             "options": [
               "Le système nerveux seul",
               "Le système hormonal seul",
@@ -1617,7 +1617,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q1",
           "type": "mcq",
-          "prompt": "Le stress est défini dans la leçon comme :",
+          "prompt": "En physiologie, comment définit-on le stress ?",
           "options": [
             "Une simple manifestation visible",
             "Une réaction biologique adaptative de l'organisme aux agents agresseurs physiques ou psychiques",
@@ -1669,7 +1669,7 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q5",
           "type": "mcq",
-          "prompt": "Selon la conclusion de la leçon, l'organisme contrôle les réactions émotionnelles par :",
+          "prompt": "Lors d'une agression, le système nerveux et le système hormonal mettent en place des mécanismes de régulation. Comment l'organisme contrôle-t-il les réactions émotionnelles ?",
           "options": [
             "Le système nerveux seul",
             "Le système hormonal seul",

@@ -371,7 +371,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q3",
             "type": "mcq",
-            "prompt": "Améliorer les conditions de vie du monde rural est associé, dans la leçon, à :",
+            "prompt": "Dans la politique ivoirienne d’aménagement du territoire, à quel autre objectif social est associée l’amélioration des conditions de vie du monde rural ?",
             "options": [
               "La création de complexes sucriers",
               "La réalisation de l'unité nationale autour des intérêts nationaux",
@@ -508,7 +508,7 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q3",
           "type": "mcq",
-          "prompt": "Améliorer les conditions de vie du monde rural est associé, dans la leçon, à :",
+          "prompt": "Dans la politique ivoirienne d’aménagement du territoire, à quel autre objectif social est associée l’amélioration des conditions de vie du monde rural ?",
           "options": [
             "La création de complexes sucriers",
             "La réalisation de l'unité nationale autour des intérêts nationaux",

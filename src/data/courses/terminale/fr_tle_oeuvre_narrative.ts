@@ -331,7 +331,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q1",
             "type": "mcq",
-            "prompt": "Selon le contexte de la leçon, le néocolonialisme est :",
+            "prompt": "Dans Les soleils des indépendances d'Ahmadou Kourouma, qu'est-ce que le néocolonialisme ?",
             "options": [
               "Une vie de plénitude et de liberté",
               "La nouvelle forme de colonisation que le roman dénonce",
@@ -484,7 +484,7 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q1",
           "type": "mcq",
-          "prompt": "Selon le contexte de la leçon, le néocolonialisme est :",
+          "prompt": "Dans Les soleils des indépendances d'Ahmadou Kourouma, qu'est-ce que le néocolonialisme ?",
           "options": [
             "Une vie de plénitude et de liberté",
             "La nouvelle forme de colonisation que le roman dénonce",

@@ -386,7 +386,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q3",
             "type": "mcq",
-            "prompt": "Dans cette réaction, le réducteur est :",
+            "prompt": "On chauffe un mélange d'oxyde de cuivre II et de carbone, deux solides : il se forme du cuivre et du dioxyde de carbone. Dans cette réaction, quel est le réducteur ?",
             "options": [
               "Le carbone",
               "L'oxyde de cuivre II",
@@ -428,7 +428,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q5",
             "type": "mcq",
-            "prompt": "L'espèce qui subit l'oxydation dans cette réaction est :",
+            "prompt": "On chauffe un mélange d'oxyde de cuivre II et de carbone : il se forme du cuivre et du dioxyde de carbone, qui trouble l'eau de chaux. Quelle espèce subit l'oxydation ?",
             "options": [
               "Le cuivre formé",
               "L'oxyde de cuivre II",
@@ -449,7 +449,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q6",
             "type": "mcq",
-            "prompt": "Cette réaction est classée par voie sèche parce que :",
+            "prompt": "On chauffe ensemble de l'oxyde de cuivre II solide et du carbone solide : il se forme du cuivre et du dioxyde de carbone. Pourquoi dit-on que cette oxydoréduction se fait par voie sèche ?",
             "options": [
               "Elle produit de l'eau",
               "Elle se fait en solution",
@@ -523,7 +523,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q3",
           "type": "mcq",
-          "prompt": "Dans cette réaction, le réducteur est :",
+          "prompt": "On chauffe un mélange d'oxyde de cuivre II et de carbone, deux solides : il se forme du cuivre et du dioxyde de carbone. Dans cette réaction, quel est le réducteur ?",
           "options": [
             "Le carbone",
             "L'oxyde de cuivre II",
@@ -549,7 +549,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q5",
           "type": "mcq",
-          "prompt": "L'espèce qui subit l'oxydation dans cette réaction est :",
+          "prompt": "On chauffe un mélange d'oxyde de cuivre II et de carbone : il se forme du cuivre et du dioxyde de carbone, qui trouble l'eau de chaux. Quelle espèce subit l'oxydation ?",
           "options": [
             "Le cuivre formé",
             "L'oxyde de cuivre II",
@@ -562,7 +562,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q6",
           "type": "mcq",
-          "prompt": "Cette réaction est classée par voie sèche parce que :",
+          "prompt": "On chauffe ensemble de l'oxyde de cuivre II solide et du carbone solide : il se forme du cuivre et du dioxyde de carbone. Pourquoi dit-on que cette oxydoréduction se fait par voie sèche ?",
           "options": [
             "Elle produit de l'eau",
             "Elle se fait en solution",
@@ -1042,7 +1042,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q6",
             "type": "mcq",
-            "prompt": "Sauf exceptions de la leçon, les nombres d'oxydation de l'oxygène et de l'hydrogène sont :",
+            "prompt": "Hors corps purs simples comme $O_2$ et $H_2$, quels sont en général les nombres d'oxydation de l'oxygène et de l'hydrogène dans un composé ?",
             "options": [
               "-II et +I",
               "+I et -II",
@@ -1155,7 +1155,7 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q6",
           "type": "mcq",
-          "prompt": "Sauf exceptions de la leçon, les nombres d'oxydation de l'oxygène et de l'hydrogène sont :",
+          "prompt": "Hors corps purs simples comme $O_2$ et $H_2$, quels sont en général les nombres d'oxydation de l'oxygène et de l'hydrogène dans un composé ?",
           "options": [
             "-II et +I",
             "+I et -II",

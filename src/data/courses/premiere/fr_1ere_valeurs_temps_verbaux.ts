@@ -793,7 +793,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q1",
             "type": "mcq",
-            "prompt": "Le passé simple est défini dans la leçon comme :",
+            "prompt": "Dans un récit au passé, comment définit-on le passé simple ?",
             "options": [
               "Le temps de référence du discours",
               "Le temps de base du récit, pour une action brève et achevée",
@@ -925,7 +925,7 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q1",
           "type": "mcq",
-          "prompt": "Le passé simple est défini dans la leçon comme :",
+          "prompt": "Dans un récit au passé, comment définit-on le passé simple ?",
           "options": [
             "Le temps de référence du discours",
             "Le temps de base du récit, pour une action brève et achevée",

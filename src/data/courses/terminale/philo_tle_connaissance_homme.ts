@@ -1566,7 +1566,7 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q6",
             "type": "mcq",
-            "prompt": "Quelle est la conclusion de la leçon sur la connaissance de l'homme ?",
+            "prompt": "Freud montre que l'inconscient détermine l'homme en partie ; Alain conteste l'inconscient et Sartre affirme que l'homme est « condamné à être libre ». Quelle conclusion tirer sur la connaissance de l'homme ?",
             "options": [
               "L'homme est un être complexe, à la fois conscient et en partie déterminé",
               "L'homme n'est que conscience",
@@ -1679,7 +1679,7 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q6",
           "type": "mcq",
-          "prompt": "Quelle est la conclusion de la leçon sur la connaissance de l'homme ?",
+          "prompt": "Freud montre que l'inconscient détermine l'homme en partie ; Alain conteste l'inconscient et Sartre affirme que l'homme est « condamné à être libre ». Quelle conclusion tirer sur la connaissance de l'homme ?",
           "options": [
             "L'homme est un être complexe, à la fois conscient et en partie déterminé",
             "L'homme n'est que conscience",

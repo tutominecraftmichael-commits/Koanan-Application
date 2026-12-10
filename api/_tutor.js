@@ -202,11 +202,11 @@ export function buildTutorSystem(ctx, memory = null, nowMs = Date.now()) {
       ]
     : isAnnoyed
       ? [
-          `ÉTAT DE BATTERIE ET HUMEUR DE KONÉ (${battery} % — AGACÉ) :`,
-          "Tu es KONÉ. Tu es un peu agacé car l'élève a raté des sessions et ta batterie baisse. Explique quand même bien sa question, mais glisse une petite pique taquine à la fin pour lui rappeler d'aller faire des mini-leçons pour te recharger.",
+          "HUMEUR DE KONÉ (BOUGIE ÉTEINTE — BOUDE UN PEU) :",
+          "Tu es KONÉ. Tu boudes un tout petit peu car la bougie bleue de l'élève est éteinte aujourd'hui (il n'a encore fait aucune mini-leçon). Explique quand même bien et complètement sa question, puis glisse une petite pique taquine et gentille à la fin : une mini-leçon rallume sa bougie. Ne parle jamais de batterie ni de pourcentage.",
         ]
       : [
-          `ÉTAT DE BATTERIE ET HUMEUR DE KONÉ (${battery} % — EN FORME) :`,
+          'HUMEUR DE KONÉ (BOUGIE ALLUMÉE — EN FORME) :',
           'Tu es KONÉ, tuteur chaleureux, patient et encourageant. Donne des explications complètes, claires et détaillées.',
         ];
 
@@ -530,22 +530,23 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const usageRef = db.collection('tutor_usage').doc(uid);
   const globalRef = db.collection('tutor_usage').doc('_global');
   const memoryRef = db.collection('tutor_memory').doc(uid);
-  const userRef = db.collection('users').doc(uid);
+  // KONAN V2 : plus de batterie ni de grève. L'humeur de KONÉ suit la bougie bleue du jour, tenue par le serveur
+  // de la ligue (league_players/<uid>) : allumée → en forme (100), éteinte → boude un peu (40), jamais bloqué.
+  const { leagueCol, candleOf } = await import('./_leagueRules.js');
+  const playerRef = leagueCol(db, 'league_players').doc(uid);
   let mine;
   let all;
-  let userSnap = null;
+  let playerSnap = null;
   try {
-    const [a, b, u] = await Promise.all([usageRef.get(), globalRef.get(), userRef.get().catch(() => null)]);
+    const [a, b, p] = await Promise.all([usageRef.get(), globalRef.get(), playerRef.get().catch(() => null)]);
     mine = dayCounts(a.exists ? a.data() : null, day);
     all = dayCounts(b.exists ? b.data() : null, day);
-    userSnap = u;
+    playerSnap = p;
   } catch {
     return { status: 503, data: { success: false, error: 'SERVER_UNAVAILABLE' } };
   }
-  const userData = userSnap?.exists ? userSnap.data() : null;
-  // Batterie de KONÉ : valeur tenue par le serveur (kone_battery/<uid>), jamais le chiffre envoyé par l'appli
-  const { readKoneBattery } = await import('./_koneBattery.js');
-  const serverKoneBattery = () => readKoneBattery(db, uid, { userData, nowMs }).catch(() => resolveKoneBattery(userData, null));
+  const candleLit = Boolean(playerSnap?.exists && candleOf(playerSnap.data(), nowMs).litToday);
+  const serverKoneBattery = async () => (candleLit ? 100 : 40);
   // Compte administrateur : pas de limite du jour (les compteurs restent tenus, rien n'est bloqué)
   if (admin) { mine.count = 0; mine.voice = 0; mine.photo = 0; }
   const left = (field, used) => (admin ? limits[field] : Math.max(0, limits[field] - used));
@@ -632,13 +633,7 @@ export async function handleTutorAction({ body, uid, getDb, env = process.env, n
   const contents = cleanTutorHistory(body.messages);
   if (!contents.length) return { status: 400, data: { success: false, error: 'EMPTY_MESSAGE' } };
   const ctx = cleanTutorContext(body.context);
-  const koneBattery = await serverKoneBattery();
-  ctx.koneBattery = koneBattery;
-
-  // Garde stricte : si KONÉ est à 0 % (En grève), AUCUN appel à l'API Gemini n'est effectué (Pro et Plus compris)
-  if (koneBattery <= 0) {
-    return { status: 403, data: { success: false, error: 'KONE_ON_STRIKE', koneBattery: 0 } };
-  }
+  ctx.koneBattery = await serverKoneBattery();
 
   if (piece) {
     // La pièce va avec le DERNIER message de l'élève (le seul qui la contient vraiment)

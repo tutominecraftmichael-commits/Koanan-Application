@@ -22,13 +22,13 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01",
       "order": 1,
       "title": "L'albinisme : un caractère récessif porté par un autosome",
-      "summary": "Démontrer, à partir du pedigree, que l'allèle de l'albinisme est récessif et autosomique.",
-      "conceptExplanation": "L'albinisme est un défaut de pigmentation dû à l'absence de synthèse de la mélanine par l'organisme. Le caractère se présente sous deux phénotypes : normal et albinos.\nDans le pedigree, les parents II1 et II2, normaux, ont donné naissance à des enfants albinos (III2, III3 et III5) : les parents possèdent donc l'allèle de l'anomalie sous une forme masquée, ils sont hétérozygotes. L'allèle albinos est donc récessif et l'allèle normal dominant. Choix des symboles : albinos a, normal A, couple d'allèles A/a.\nL'hypothèse d'un allèle porté par le chromosome sexuel X est réfutée : un tel couple ne peut donner de fille albinos, or la fille III3 est albinos. L'allèle de l'albinisme est donc porté par un autosome.\nLes parents II1 et II2 ont pour génotype A/a ; les enfants albinos III2, III3 et III5 ont pour génotype a/a.",
+      "summary": "Démontrer, à partir d'une famille où deux parents normaux ont des enfants albinos des deux sexes, que l'allèle de l'albinisme est récessif et autosomique.",
+      "conceptExplanation": "L'albinisme est un défaut de pigmentation dû à l'absence de synthèse de la mélanine par l'organisme. Le caractère se présente sous deux phénotypes : normal et albinos.\nDans la famille étudiée, les parents II1 et II2, normaux, ont donné naissance à des enfants albinos (III2, III3 et III5) : les parents possèdent donc l'allèle de l'anomalie sous une forme masquée, ils sont hétérozygotes. L'allèle albinos est donc récessif et l'allèle normal dominant. Choix des symboles : albinos a, normal A, couple d'allèles A/a.\nL'hypothèse d'un allèle porté par le chromosome sexuel X est réfutée : un tel couple ne peut donner de fille albinos, or la fille III3 est albinos. L'allèle de l'albinisme est donc porté par un autosome.\nLes parents II1 et II2 ont pour génotype A/a ; les enfants albinos III2, III3 et III5 ont pour génotype a/a.",
       "keyRule": "Deux parents normaux donnant un enfant atteint prouvent la récessivité ; une fille atteinte issue de ce couple exclut le chromosome X : l'allèle est autosomique récessif.",
       "formulas": [],
       "workedExample": {
         "title": "Prouver que l'albinisme n'est pas lié au chromosome X",
-        "statement": "Dans le pedigree de l'albinisme, la fille III3 est albinos alors que ses parents II1 et II2 sont normaux. Montre que l'allèle responsable n'est pas porté par le chromosome X.",
+        "statement": "Dans une famille touchée par l'albinisme, la fille III3 est albinos alors que ses parents II1 et II2 sont normaux. Montre que l'allèle responsable n'est pas porté par le chromosome X.",
         "methodSteps": [
           "Supposons l'allèle porté par X et récessif : la mère II1, normale mais mère d'enfants albinos, serait hétérozygote, et le père II2 serait porteur de l'allèle normal sur son X.",
           "L'échiquier de croisement donne alors : toutes les filles normales, une moitié des garçons normale et l'autre moitié albinos.",
@@ -64,11 +64,11 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "stepTitle": "Deux parents normaux, des enfants albinos",
           "stepTheme": "Deux parents normaux, des enfants albinos",
           "stepBadge": "Deux parents normaux, des enfants albinos",
-          "paragraphText": "Dans le pedigree, les parents II1 et II2 sont normaux et ont donné naissance à des enfants albinos : III2, III3 et III5.\nL'anomalie affecte aussi bien les garçons que les filles.",
+          "paragraphText": "Dans la famille étudiée, les parents II1 et II2 sont normaux et ont donné naissance à des enfants albinos : III2, III3 et III5.\nL'anomalie affecte aussi bien les garçons que les filles.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q2",
             "type": "mcq",
-            "prompt": "Dans le pedigree de l'albinisme, les parents II1 et II2 sont :",
+            "prompt": "Dans une famille, II1 et II2 n'ont aucun signe d'albinisme, mais trois de leurs enfants (III2, III3 et III5) sont albinos. Comment décrire les parents II1 et II2 ?",
             "options": [
               "Tous deux albinos",
               "Normaux, avec des enfants albinos",
@@ -131,7 +131,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q5",
             "type": "mcq",
-            "prompt": "L'élément du pedigree qui exclut le chromosome X pour l'albinisme est :",
+            "prompt": "Dans une famille, les parents II1 et II2 sont normaux ; parmi leurs enfants albinos (III2, III3 et III5) se trouve une fille, III3. Quel élément exclut un allèle de l'albinisme porté par le chromosome X ?",
             "options": [
               "La présence de garçons albinos",
               "La présence d'une fille albinos, III3, issue de parents normaux",
@@ -213,7 +213,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q2",
           "type": "mcq",
-          "prompt": "Dans le pedigree de l'albinisme, les parents II1 et II2 sont :",
+          "prompt": "Dans une famille, II1 et II2 n'ont aucun signe d'albinisme, mais trois de leurs enfants (III2, III3 et III5) sont albinos. Comment décrire les parents II1 et II2 ?",
           "options": [
             "Tous deux albinos",
             "Normaux, avec des enfants albinos",
@@ -252,7 +252,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q5",
           "type": "mcq",
-          "prompt": "L'élément du pedigree qui exclut le chromosome X pour l'albinisme est :",
+          "prompt": "Dans une famille, les parents II1 et II2 sont normaux ; parmi leurs enfants albinos (III2, III3 et III5) se trouve une fille, III3. Quel élément exclut un allèle de l'albinisme porté par le chromosome X ?",
           "options": [
             "La présence de garçons albinos",
             "La présence d'une fille albinos, III3, issue de parents normaux",
@@ -306,12 +306,12 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "order": 2,
       "title": "La brachydactylie : un caractère dominant porté par un autosome",
       "summary": "Démontrer que l'allèle de la brachydactylie est dominant et autosomique.",
-      "conceptExplanation": "La brachydactylie est une anomalie caractérisée par l'apparition de doigts ou d'orteils courts. Le caractère se présente sous deux phénotypes : normal et atteint.\nDans l'arbre généalogique étudié, les enfants atteints de la brachydactylie ont au moins l'un de leurs parents atteint, et l'anomalie est présente dans toutes les générations.\nCela montre que l'allèle responsable de l'anomalie est dominant et l'allèle normal récessif. Choix des symboles : normal n, atteint N, couple d'allèles N/n.\nL'hypothèse du chromosome X est réfutée : sous cette hypothèse, le couple I1-I2, formé d'un père atteint et d'une mère normale, ne pourrait donner que des filles atteintes et des garçons normaux ; or leur fils II3 est atteint. L'allèle est donc porté par un autosome.\nUne anomalie analogue se transmet de la même façon : la présence de six orteils à chaque pied, observée de génération en génération dans certaines familles.",
+      "conceptExplanation": "La brachydactylie est une anomalie caractérisée par l'apparition de doigts ou d'orteils courts. Le caractère se présente sous deux phénotypes : normal et atteint.\nDans la famille étudiée, les enfants atteints de la brachydactylie ont au moins l'un de leurs parents atteint, et l'anomalie est présente dans toutes les générations.\nCela montre que l'allèle responsable de l'anomalie est dominant et l'allèle normal récessif. Choix des symboles : normal n, atteint N, couple d'allèles N/n.\nL'hypothèse du chromosome X est réfutée : sous cette hypothèse, le couple I1-I2, formé d'un père atteint et d'une mère normale, ne pourrait donner que des filles atteintes et des garçons normaux ; or leur fils II3 est atteint. L'allèle est donc porté par un autosome.\nUne anomalie analogue se transmet de la même façon : la présence de six orteils à chaque pied, observée de génération en génération dans certaines familles.",
       "keyRule": "Un enfant atteint a toujours au moins un parent atteint et l'anomalie paraît à chaque génération : l'allèle est dominant ; un garçon atteint né d'un couple qui l'exclurait sur X prouve l'autosome.",
       "formulas": [],
       "workedExample": {
         "title": "Prouver que la brachydactylie n'est pas liée au chromosome X",
-        "statement": "Dans le pedigree de la brachydactylie, le garçon II3 est atteint et appartient au couple I1-I2. Montre que l'allèle responsable n'est pas porté par le chromosome X.",
+        "statement": "Dans une famille touchée par la brachydactylie, le garçon II3 est atteint et appartient au couple I1-I2. Montre que l'allèle responsable n'est pas porté par le chromosome X.",
         "methodSteps": [
           "Supposons l'allèle dominant porté par le chromosome X pour le couple I1-I2.",
           "L'échiquier donne alors : toutes les filles atteintes de l'anomalie et tous les garçons normaux.",
@@ -344,14 +344,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "stepNumber": 2,
           "stepKind": "propriete",
-          "stepTitle": "Les indices de dominance dans le pedigree",
-          "stepTheme": "Les indices de dominance dans le pedigree",
-          "stepBadge": "Les indices de dominance dans le pedigree",
-          "paragraphText": "Deux indices sont relevés dans l'analyse : les enfants atteints ont au moins l'un de leurs parents atteint.\nDe plus, l'anomalie est présente dans toutes les générations du pedigree.",
+          "stepTitle": "Les indices de dominance dans la famille",
+          "stepTheme": "Les indices de dominance dans la famille",
+          "stepBadge": "Les indices de dominance dans la famille",
+          "paragraphText": "Deux indices sont relevés dans l'analyse : les enfants atteints ont au moins l'un de leurs parents atteint.\nDe plus, l'anomalie est présente dans toutes les générations de la famille.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q2",
             "type": "mcq",
-            "prompt": "Quel indice du pedigree suggère que l'allèle de la brachydactylie est dominant ?",
+            "prompt": "Dans un arbre généalogique, quel indice suggère que l'allèle d'une anomalie comme la brachydactylie est dominant ?",
             "options": [
               "L'anomalie saute plusieurs générations",
               "Les enfants atteints ont au moins un parent atteint et l'anomalie est présente dans toutes les générations",
@@ -372,7 +372,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q3",
             "type": "mcq",
-            "prompt": "Pour la brachydactylie, le couple d'allèles choisi dans la leçon est :",
+            "prompt": "La brachydactylie (doigts courts) est due à un allèle dominant. On note n l'allèle normal. Quel est le couple d'allèles ?",
             "options": [
               "A/a",
               "N/n",
@@ -496,7 +496,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q2",
           "type": "mcq",
-          "prompt": "Quel indice du pedigree suggère que l'allèle de la brachydactylie est dominant ?",
+          "prompt": "Dans un arbre généalogique, quel indice suggère que l'allèle d'une anomalie comme la brachydactylie est dominant ?",
           "options": [
             "L'anomalie saute plusieurs générations",
             "Les enfants atteints ont au moins un parent atteint et l'anomalie est présente dans toutes les générations",
@@ -509,7 +509,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q3",
           "type": "mcq",
-          "prompt": "Pour la brachydactylie, le couple d'allèles choisi dans la leçon est :",
+          "prompt": "La brachydactylie (doigts courts) est due à un allèle dominant. On note n l'allèle normal. Quel est le couple d'allèles ?",
           "options": [
             "A/a",
             "N/n",
@@ -872,7 +872,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "order": 4,
       "title": "Le daltonisme : un caractère récessif lié au chromosome X",
       "summary": "Démontrer que l'allèle du daltonisme est récessif et porté par l'hétérochromosome X.",
-      "conceptExplanation": "Le daltonisme est une anomalie caractérisée par la confusion des couleurs rouge et verte. Le caractère se présente sous deux phénotypes : normal et daltonien.\nDans le pedigree, les parents 1 et 2, normaux, ont donné naissance à un enfant daltonien (5) : les deux parents possèdent l'allèle de l'anomalie sous une forme masquée, ils sont hétérozygotes. L'allèle du daltonisme est récessif et l'allèle normal dominant. Choix des symboles : daltonien d, normal D, couple d'allèles D/d.\nLorsqu'une femme est affectée, elle transmet l'anomalie à tous ses fils.\nSous l'hypothèse d'un allèle porté par le chromosome sexuel X, l'échiquier du couple donne des résultats qui concordent avec le pedigree : l'allèle du daltonisme est donc porté par le chromosome sexuel X, il est lié au sexe.",
+      "conceptExplanation": "Le daltonisme est une anomalie caractérisée par la confusion des couleurs rouge et verte. Le caractère se présente sous deux phénotypes : normal et daltonien.\nDans la famille étudiée, les parents 1 et 2, normaux, ont donné naissance à un enfant daltonien (5) : les deux parents possèdent l'allèle de l'anomalie sous une forme masquée, ils sont hétérozygotes. L'allèle du daltonisme est récessif et l'allèle normal dominant. Choix des symboles : daltonien d, normal D, couple d'allèles D/d.\nLorsqu'une femme est affectée, elle transmet l'anomalie à tous ses fils.\nSous l'hypothèse d'un allèle porté par le chromosome sexuel X, l'échiquier du couple donne des résultats qui concordent avec le pedigree : l'allèle du daltonisme est donc porté par le chromosome sexuel X, il est lié au sexe.",
       "keyRule": "Parents normaux et enfant atteint : allèle récessif ; transmission d'une femme atteinte à tous ses fils et échiquier concordant : allèle porté par le chromosome X.",
       "formulas": [],
       "workedExample": {
@@ -934,11 +934,11 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "stepTitle": "La transmission par une femme affectée",
           "stepTheme": "La transmission par une femme affectée",
           "stepBadge": "La transmission par une femme affectée",
-          "paragraphText": "L'analyse du pedigree relève un fait caractéristique : lorsqu'une femme est affectée, elle transmet l'anomalie à tous ses fils.\nC'est un indice fort d'une transmission liée au chromosome X, car le fils reçoit son chromosome X de sa mère.",
+          "paragraphText": "L'analyse de la famille étudiée relève un fait caractéristique : lorsqu'une femme est affectée, elle transmet l'anomalie à tous ses fils.\nC'est un indice fort d'une transmission liée au chromosome X, car le fils reçoit son chromosome X de sa mère.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q3",
             "type": "mcq",
-            "prompt": "Lorsqu'une femme est daltonienne, selon l'analyse du pedigree :",
+            "prompt": "Pour une anomalie récessive liée au chromosome X comme le daltonisme, une femme daltonienne :",
             "options": [
               "Elle ne transmet jamais l'anomalie",
               "Elle transmet l'anomalie à tous ses fils",
@@ -980,7 +980,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q5",
             "type": "mcq",
-            "prompt": "La conclusion générale de la leçon affirme qu'un caractère héréditaire peut se transmettre chez l'Homme :",
+            "prompt": "Chez l'Homme, l'albinisme et la brachydactylie se transmettent par un autosome, alors que le daltonisme est lié au chromosome X. Quelle conclusion générale en tirer ?",
             "options": [
               "Uniquement par un autosome",
               "Uniquement par un hétérochromosome",
@@ -1075,7 +1075,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q3",
           "type": "mcq",
-          "prompt": "Lorsqu'une femme est daltonienne, selon l'analyse du pedigree :",
+          "prompt": "Pour une anomalie récessive liée au chromosome X comme le daltonisme, une femme daltonienne :",
           "options": [
             "Elle ne transmet jamais l'anomalie",
             "Elle transmet l'anomalie à tous ses fils",
@@ -1101,7 +1101,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q5",
           "type": "mcq",
-          "prompt": "La conclusion générale de la leçon affirme qu'un caractère héréditaire peut se transmettre chez l'Homme :",
+          "prompt": "Chez l'Homme, l'albinisme et la brachydactylie se transmettent par un autosome, alors que le daltonisme est lié au chromosome X. Quelle conclusion générale en tirer ?",
           "options": [
             "Uniquement par un autosome",
             "Uniquement par un hétérochromosome",
@@ -1179,7 +1179,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q1",
             "type": "mcq",
-            "prompt": "Dans la démarche de la leçon, un pedigree sert à :",
+            "prompt": "En génétique humaine, à quoi sert un pedigree ?",
             "options": [
               "Mesurer la charge virale d'un patient",
               "Représenter la transmission d'un caractère dans une famille sur plusieurs générations",
@@ -1200,7 +1200,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q2",
             "type": "mcq",
-            "prompt": "Quel est l'ordre de la démarche d'analyse d'un pedigree dans la leçon ?",
+            "prompt": "Pour étudier la transmission d'une anomalie dans une famille, dans quel ordre analyse-t-on un pedigree ?",
             "options": [
               "Génotypes, puis symboles, puis pedigree",
               "Présentation, résultats, analyse, interprétation, conclusion",
@@ -1256,9 +1256,9 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "Vrai ou faux sur les pedigrees",
-          "stepTheme": "Vrai ou faux sur les pedigrees",
-          "stepBadge": "Vrai ou faux sur les pedigrees",
+          "stepTitle": "Vrai ou faux sur les arbres généalogiques",
+          "stepTheme": "Vrai ou faux sur les arbres généalogiques",
+          "stepBadge": "Vrai ou faux sur les arbres généalogiques",
           "paragraphText": "Piège : face à des affirmations sur un pedigree (« l'allèle est récessif », « dominant », « autosomal », « lié au sexe »), chaque affirmation doit être jugée séparément.\nUn allèle ne peut pas être à la fois dominant et récessif, mais il peut être, par exemple, récessif et autosomal : il faut appliquer les deux critères dans l'ordre.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q5",
@@ -1332,7 +1332,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q1",
           "type": "mcq",
-          "prompt": "Dans la démarche de la leçon, un pedigree sert à :",
+          "prompt": "En génétique humaine, à quoi sert un pedigree ?",
           "options": [
             "Mesurer la charge virale d'un patient",
             "Représenter la transmission d'un caractère dans une famille sur plusieurs générations",
@@ -1345,7 +1345,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q2",
           "type": "mcq",
-          "prompt": "Quel est l'ordre de la démarche d'analyse d'un pedigree dans la leçon ?",
+          "prompt": "Pour étudier la transmission d'une anomalie dans une famille, dans quel ordre analyse-t-on un pedigree ?",
           "options": [
             "Génotypes, puis symboles, puis pedigree",
             "Présentation, résultats, analyse, interprétation, conclusion",
@@ -1438,12 +1438,12 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "order": 6,
       "title": "Méthode : localiser le chromosome et écrire les génotypes",
       "summary": "Tester l'hypothèse du chromosome X par l'échiquier et écrire les génotypes des individus d'un pedigree.",
-      "conceptExplanation": "Pour localiser l'allèle, la leçon suppose qu'il est porté par le chromosome sexuel X, construit l'interprétation chromosomique et l'échiquier de croisement d'un couple bien choisi, puis compare le bilan au pedigree.\nSi le bilan contredit le pedigree, l'allèle est sur un autosome : c'est le cas de l'albinisme, à cause de la fille atteinte III3, et de la brachydactylie, à cause du garçon atteint II3. Si le bilan concorde, l'allèle est lié au sexe : c'est le cas du daltonisme.\nUne fois le mode de transmission établi, on écrit les génotypes : les individus au phénotype récessif sont homozygotes récessifs (a/a pour les albinos), les parents normaux d'enfants atteints sont hétérozygotes (A/a), et certains génotypes restent doubles, comme III1 et III4 pour l'albinisme, A/a ou A/A.\nPour les groupes sanguins, les génotypes se déduisent des enfants : un parent A ou B ayant un enfant O est A/O ou B/O, l'enfant AB est A/B et l'enfant O est O/O.",
-      "keyRule": "On teste le chromosome X par un échiquier : bilan contredit égale autosome, bilan concordant égale lié au sexe ; les génotypes se lisent ensuite sur le pedigree.",
+      "conceptExplanation": "Pour localiser l'allèle, la leçon suppose qu'il est porté par le chromosome sexuel X, construit l'interprétation chromosomique et l'échiquier de croisement d'un couple bien choisi, puis compare le bilan aux enfants réellement observés.\nSi le bilan contredit les observations, l'allèle est sur un autosome : c'est le cas de l'albinisme, à cause de la fille atteinte III3, et de la brachydactylie, à cause du garçon atteint II3. Si le bilan concorde, l'allèle est lié au sexe : c'est le cas du daltonisme.\nUne fois le mode de transmission établi, on écrit les génotypes : les individus au phénotype récessif sont homozygotes récessifs (a/a pour les albinos), les parents normaux d'enfants atteints sont hétérozygotes (A/a), et certains génotypes restent doubles, comme III1 et III4 pour l'albinisme, A/a ou A/A.\nPour les groupes sanguins, les génotypes se déduisent des enfants : un parent A ou B ayant un enfant O est A/O ou B/O, l'enfant AB est A/B et l'enfant O est O/O.",
+      "keyRule": "On teste le chromosome X par un échiquier : bilan contredit égale autosome, bilan concordant égale lié au sexe ; les génotypes se déduisent ensuite des phénotypes observés.",
       "formulas": [],
       "workedExample": {
         "title": "Écrire les génotypes dans le cas de l'albinisme",
-        "statement": "Dans le pedigree de l'albinisme, écris les génotypes des parents II1 et II2, des enfants albinos et des enfants normaux III1 et III4.",
+        "statement": "Dans la famille touchée par l'albinisme (parents normaux II1 et II2 ; enfants albinos III2, III3 et III5 ; enfants normaux III1 et III4), écris les génotypes des parents II1 et II2, des enfants albinos et des enfants normaux III1 et III4.",
         "methodSteps": [
           "Les parents II1 et II2, normaux mais parents d'enfants albinos, sont hétérozygotes : A/a.",
           "Les enfants albinos III2, III3 et III5, au phénotype récessif, sont homozygotes : a/a.",
@@ -1470,15 +1470,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
               "Classer les follicules ovariens"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans chaque cas, l'échiquier fournit le bilan des descendants attendus, comparé ensuite au pedigree réel."
+            "explanation": "Dans chaque cas, l'échiquier fournit le bilan des descendants attendus, comparé ensuite aux enfants réellement observés."
           }
         },
         {
           "stepNumber": 2,
           "stepKind": "propriete",
-          "stepTitle": "Comparer le bilan au pedigree",
-          "stepTheme": "Comparer le bilan au pedigree",
-          "stepBadge": "Comparer le bilan au pedigree",
+          "stepTitle": "Comparer le bilan aux enfants observés",
+          "stepTheme": "Comparer le bilan aux enfants observés",
+          "stepBadge": "Comparer le bilan aux enfants observés",
           "paragraphText": "Le bilan de l'échiquier est la prévision de l'hypothèse ; le pedigree est la réalité observée.\nS'ils se contredisent sur un individu précis, l'hypothèse du chromosome X tombe et l'allèle est autosomique.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q2",
@@ -1521,7 +1521,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "stepTitle": "Génotypes certains et génotypes doubles",
           "stepTheme": "Génotypes certains et génotypes doubles",
           "stepBadge": "Génotypes certains et génotypes doubles",
-          "paragraphText": "Certains génotypes sont certains : tout individu au phénotype récessif est homozygote récessif.\nD'autres restent doubles : les garçons normaux III1 et III4 du pedigree de l'albinisme peuvent être A/a ou A/A, et la leçon les écrit avec les deux possibilités.",
+          "paragraphText": "Certains génotypes sont certains : tout individu au phénotype récessif est homozygote récessif.\nD'autres restent doubles : les garçons normaux III1 et III4 de la famille touchée par l'albinisme peuvent être A/a ou A/A, et la leçon les écrit avec les deux possibilités.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q4",
             "type": "mcq",
@@ -1623,7 +1623,7 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
             "Classer les follicules ovariens"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans chaque cas, l'échiquier fournit le bilan des descendants attendus, comparé ensuite au pedigree réel."
+          "explanation": "Dans chaque cas, l'échiquier fournit le bilan des descendants attendus, comparé ensuite aux enfants réellement observés."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q2",

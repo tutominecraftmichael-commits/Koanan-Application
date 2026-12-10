@@ -411,7 +411,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q5",
             "type": "mcq",
-            "prompt": "Le caractère « large et court » décrit, dans le tableau :",
+            "prompt": "Quand on compare l'Homme et le chimpanzé, le caractère « large et court » décrit :",
             "options": [
               "Le bassin de l'Homme",
               "Le bassin du chimpanzé",
@@ -532,7 +532,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q5",
           "type": "mcq",
-          "prompt": "Le caractère « large et court » décrit, dans le tableau :",
+          "prompt": "Quand on compare l'Homme et le chimpanzé, le caractère « large et court » décrit :",
           "options": [
             "Le bassin de l'Homme",
             "Le bassin du chimpanzé",
@@ -660,7 +660,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
               "Un membre mince et long"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le trait donné dans le tableau pour le membre inférieur du chimpanzé."
+            "explanation": "Chez le chimpanzé, le pouce du membre inférieur est opposé aux autres doigts ; chez l'Homme, tous les orteils sont parallèles."
           }
         },
         {
@@ -702,7 +702,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
               "Uniquement le porc"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans le tableau, au membre inférieur, le pouce opposé est le trait du chimpanzé ; l'Homme y a tous les orteils parallèles."
+            "explanation": "Au membre inférieur, le pouce opposé est le trait du chimpanzé ; l'Homme y a tous les orteils parallèles."
           }
         },
         {
@@ -711,7 +711,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "stepTitle": "Le membre inférieur mince et long",
           "stepTheme": "Le membre inférieur mince et long",
           "stepBadge": "Le membre inférieur mince et long",
-          "paragraphText": "Mince et long : c'est la description du membre inférieur de l'Homme dans le tableau.\nElle s'oppose au membre inférieur large et court du chimpanzé.",
+          "paragraphText": "Mince et long : c'est la description du membre inférieur de l'Homme.\nElle s'oppose au membre inférieur large et court du chimpanzé.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q6",
             "type": "mcq",
@@ -797,7 +797,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "Un membre mince et long"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le trait donné dans le tableau pour le membre inférieur du chimpanzé."
+          "explanation": "Chez le chimpanzé, le pouce du membre inférieur est opposé aux autres doigts ; chez l'Homme, tous les orteils sont parallèles."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q4",
@@ -823,7 +823,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
             "Uniquement le porc"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans le tableau, au membre inférieur, le pouce opposé est le trait du chimpanzé ; l'Homme y a tous les orteils parallèles."
+          "explanation": "Au membre inférieur, le pouce opposé est le trait du chimpanzé ; l'Homme y a tous les orteils parallèles."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q6",
@@ -1283,7 +1283,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q6",
             "type": "mcq",
-            "prompt": "Selon l'interprétation de la leçon pour Darwin :",
+            "prompt": "Pour Darwin, les êtres vivants se reproduisent en surnombre, mais seuls les plus aptes survivent : c'est la sélection naturelle. Qu'en résulte-t-il ?",
             "options": [
               "Les plus faibles vivent toujours",
               "Les plus faibles meurent et les plus forts vivent",
@@ -1396,7 +1396,7 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q6",
           "type": "mcq",
-          "prompt": "Selon l'interprétation de la leçon pour Darwin :",
+          "prompt": "Pour Darwin, les êtres vivants se reproduisent en surnombre, mais seuls les plus aptes survivent : c'est la sélection naturelle. Qu'en résulte-t-il ?",
           "options": [
             "Les plus faibles vivent toujours",
             "Les plus faibles meurent et les plus forts vivent",

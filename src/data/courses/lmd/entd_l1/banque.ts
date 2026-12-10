@@ -2205,7 +2205,7 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               '• **Exemple chiffré** : une entité B accorde un prêt de **10 000 000 FCFA** à une entreprise E et conserve **1 000 000 FCFA** en réserves (Total Actif = **11 000 000 FCFA**).\n' +
               '• **Ressources au Passif (0 dépôt)** : apport des actionnaires = 800 000 FCFA ; emprunt auprès des autres banques = 7 000 000 FCFA ; emprunt obligataire = 1 200 000 FCFA ; soit 9 000 000 FCFA.\n' +
               '• **Équilibrage** : pour atteindre 11 000 000 FCFA au Passif, il manque 2 000 000 FCFA (par ex. refinancement complémentaire BCEAO ou dépôt à terme initial).\n' +
-              'Exemple : ce schéma montre que les ressources non-dépôts (fonds propres + dettes interbancaires/obligataires) jouent un rôle crucial en banque de financement.',
+              'Exemple : ce bilan montre que les ressources non-dépôts (fonds propres + dettes interbancaires/obligataires) jouent un rôle crucial en banque de financement.',
             exercise: {
               id: 'lmd_entd_l1_banque_ch3_p2_q5',
               type: 'mcq',

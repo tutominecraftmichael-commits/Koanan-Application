@@ -1239,6 +1239,11 @@ export interface SubCategoryStudentProgress {
   correctExercisesCount: number;
   lastSessionAt?: string;
   /**
+   * KONAN V2 : score réel (0-100, étapes réussies du premier coup) de la dernière fois où l'élève
+   * a fini chaque mini-leçon.
+   */
+  pointScores?: Record<string, number>;
+  /**
    * Marque-page : séance arrêtée au milieu d'une mini-leçon (fin du temps Pomodoro).
    * La prochaine séance de CE volet reprend à cette étape exacte.
    */

@@ -63,7 +63,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q2",
             "type": "mcq",
-            "prompt": "Sur les images, les séismes provoquent :",
+            "prompt": "Lors d'un séisme violent, on observe :",
             "options": [
               "La croissance des forêts",
               "L’augmentation des récoltes",
@@ -208,7 +208,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q2",
           "type": "mcq",
-          "prompt": "Sur les images, les séismes provoquent :",
+          "prompt": "Lors d'un séisme violent, on observe :",
           "options": [
             "La croissance des forêts",
             "L’augmentation des récoltes",
@@ -872,7 +872,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Annoter la structure jusqu’au manteau",
-        "statement": "Sur le schéma de structure, identifie la croûte, le manteau et la première discontinuité.",
+        "statement": "Dans la structure interne du globe, de la surface vers la profondeur, nomme la croûte, le manteau et la première discontinuité qui les sépare.",
         "methodSteps": [
           "La croûte est la couche superficielle, continentale et océanique.",
           "La discontinuité de Mohorovicic la sépare du manteau.",
@@ -1272,14 +1272,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "exemple",
-          "stepTitle": "Le schéma complet de la structure",
-          "stepTheme": "Le schéma complet de la structure",
-          "stepBadge": "Le schéma complet de la structure",
-          "paragraphText": "Exemple d’annotation du schéma : croûte continentale, croûte océanique, manteau, noyau externe, noyau interne ou graine, noyau.\nLes discontinuités sont Mohorovicic, Gutenberg et Lehmann.",
+          "stepTitle": "La structure complète, de la surface au centre",
+          "stepTheme": "La structure complète, de la surface au centre",
+          "stepBadge": "La structure complète, de la surface au centre",
+          "paragraphText": "De la surface vers le centre, le globe comprend : la croûte (continentale sous les continents, océanique sous les océans), le manteau, puis le noyau, formé du noyau externe liquide et du noyau interne solide, appelé graine.\nTrois discontinuités séparent ces couches : Mohorovicic entre la croûte et le manteau, Gutenberg entre le manteau et le noyau (2900 km), Lehmann entre le noyau externe et la graine (5100 km).",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q6",
             "type": "mcq",
-            "prompt": "Sur le schéma de la structure interne du globe, la graine correspond au :",
+            "prompt": "Dans la structure interne du globe, la graine correspond au :",
             "options": [
               "Noyau interne",
               "Discontinuité de Gutenberg",
@@ -1392,7 +1392,7 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q6",
           "type": "mcq",
-          "prompt": "Sur le schéma de la structure interne du globe, la graine correspond au :",
+          "prompt": "Dans la structure interne du globe, la graine correspond au :",
           "options": [
             "Noyau interne",
             "Discontinuité de Gutenberg",

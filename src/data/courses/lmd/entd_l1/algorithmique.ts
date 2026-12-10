@@ -1263,7 +1263,7 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p2_q6',
               type: 'mcq',
-              prompt: 'Selon la grille Mobile Money ci-dessus (`m <= 0` invalide, `m <= 5000 → 100`, `m <= 50000 → 500`, sinon `1%` de `m`), quels sont les frais pour un transfert de `45 000 FCFA` ?',
+              prompt: 'Une grille Mobile Money fixe les frais d’un transfert `m` : `m <= 0` invalide, `m <= 5000 → 100`, `m <= 50000 → 500`, sinon `1%` de `m`. Quels sont les frais pour un transfert de `45 000 FCFA` ?',
               options: [
                 '100 FCFA',
                 '450 FCFA',

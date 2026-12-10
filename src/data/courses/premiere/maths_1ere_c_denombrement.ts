@@ -88,7 +88,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p01_q3",
             "type": "mcq",
-            "prompt": "L'intersection des ensembles $A = \\{3 ; h ; * ; 5\\}$ et $B = \\{8 ; * ; 1\\}$ de la leçon est :",
+            "prompt": "Quelle est l'intersection des ensembles $A = \\{3 ; h ; * ; 5\\}$ et $B = \\{8 ; * ; 1\\}$ ?",
             "options": [
               "$\\{3 ; 5\\}$",
               "$\\{*\\}$",
@@ -225,7 +225,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p01_q3",
           "type": "mcq",
-          "prompt": "L'intersection des ensembles $A = \\{3 ; h ; * ; 5\\}$ et $B = \\{8 ; * ; 1\\}$ de la leçon est :",
+          "prompt": "Quelle est l'intersection des ensembles $A = \\{3 ; h ; * ; 5\\}$ et $B = \\{8 ; * ; 1\\}$ ?",
           "options": [
             "$\\{3 ; 5\\}$",
             "$\\{*\\}$",
@@ -333,7 +333,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p02_q1",
             "type": "mcq",
-            "prompt": "Le complémentaire de $A = \\{0 ; 2 ; 4 ; 6 ; 8\\}$ dans l'ensemble des chiffres de la leçon est :",
+            "prompt": "Soit $E = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9\\}$ l'ensemble des chiffres et $A = \\{0 ; 2 ; 4 ; 6 ; 8\\}$. Quel est le complémentaire de $A$ dans $E$ ?",
             "options": [
               "$\\{0 ; 2 ; 4 ; 6 ; 8\\}$",
               "$\\{1 ; 3 ; 5 ; 7 ; 9\\}$",
@@ -486,7 +486,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p02_q1",
           "type": "mcq",
-          "prompt": "Le complémentaire de $A = \\{0 ; 2 ; 4 ; 6 ; 8\\}$ dans l'ensemble des chiffres de la leçon est :",
+          "prompt": "Soit $E = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9\\}$ l'ensemble des chiffres et $A = \\{0 ; 2 ; 4 ; 6 ; 8\\}$. Quel est le complémentaire de $A$ dans $E$ ?",
           "options": [
             "$\\{0 ; 2 ; 4 ; 6 ; 8\\}$",
             "$\\{1 ; 3 ; 5 ; 7 ; 9\\}$",
@@ -1310,7 +1310,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l04_denombrement_p05_q6",
             "type": "mcq",
-            "prompt": "Laquelle de ces listes n'est pas un arrangement de l'ensemble $E$ de la leçon ?",
+            "prompt": "Soit $E = \\{1 ; 4 ; 9 ; a ; b ; c\\}$. Laquelle de ces listes n'est pas un arrangement d'éléments de $E$ ?",
             "options": [
               "$(1 ; a ; 4 ; 9)$",
               "$(b ; c ; 9 ; 1)$",
@@ -1423,7 +1423,7 @@ export const MATHS_1ERE_C_L04_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l04_denombrement_p05_q6",
           "type": "mcq",
-          "prompt": "Laquelle de ces listes n'est pas un arrangement de l'ensemble $E$ de la leçon ?",
+          "prompt": "Soit $E = \\{1 ; 4 ; 9 ; a ; b ; c\\}$. Laquelle de ces listes n'est pas un arrangement d'éléments de $E$ ?",
           "options": [
             "$(1 ; a ; 4 ; 9)$",
             "$(b ; c ; 9 ; 1)$",

@@ -14,15 +14,24 @@ export const SITUATIONS = Object.freeze({
   AVANT: '5_MIN_AVANT',
   RETARD: 'RETARD_15_MIN',
   MANQUEE: 'SEANCE_MANQUEE',
+  RAPPEL: 'RAPPEL_JOUR',
 });
 
-/** Les 4 alertes possibles d'une séance, dans l'ordre de la journée. */
+/**
+ * Les 4 alertes possibles d'une séance, dans l'ordre de la journée, plus le rappel du jour : envoyé les
+ * jours SANS séance à heure fixe (mode libre), à 18 h puis à l'heure où l'élève travaille d'habitude,
+ * seulement s'il n'a encore rien fait ce jour-là (bougie éteinte).
+ */
 export const ALERT_KINDS = Object.freeze({
   avant: { situation: '5_MIN_AVANT', label: '5 minutes avant' },
   retard: { situation: 'RETARD_15_MIN', label: '15 minutes de retard' },
   manquee: { situation: 'SEANCE_MANQUEE', label: 'séance manquée' },
   rattrapage: { situation: '5_MIN_AVANT', label: '5 minutes avant le rattrapage' },
+  rappel: { situation: 'RAPPEL_JOUR', label: 'rappel du jour (mode libre)' },
 });
+
+/** Identifiant de « séance » des rappels du mode libre (aucune séance réelle derrière). */
+export const FREE_REMINDER_ID = 'rappel-libre';
 
 // La préparation aux devoirs et examens est en pause (src/lib/featureFlags.ts, EXAM_PREP_PAUSED) :
 // tant qu'elle l'est, KONAN ne parle pas des dates de devoirs. Passer à true quand elle revient.
@@ -108,7 +117,9 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
   const subjects = Array.isArray(u.subjects) ? u.subjects : [];
   const today = ymdIn(now, tz);
   const subject = subjects.find((s) => s && s.id === a.subjectId);
-  const matiere = String(a.subjectName || subject?.name || 'ta révision').trim();
+  // Rappel du soir d'un devoir de « Mes devoirs » (J-3 à J-1) : la matière du devoir
+  const devoir = a.devoir && typeof a.devoir === 'object' && a.devoir.matiere ? a.devoir : null;
+  const matiere = String(devoir?.matiere || a.subjectName || subject?.name || 'ta révision').trim();
 
   // Historique des 3 derniers jours
   const last3 = [today, shiftYmd(today, -1), shiftYmd(today, -2)];
@@ -146,7 +157,9 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
 
   // Urgence : devoir ou examen proche dans cette matière
   let urgence = null;
-  if (EXAM_URGENCY_ENABLED && subject?.examDate) {
+  if (devoir && Number(devoir.dansJours) >= 1) {
+    urgence = { type: ['devoir', 'interro', 'examen'].includes(devoir.type) ? devoir.type : 'devoir', dansJours: Number(devoir.dansJours) };
+  } else if (EXAM_URGENCY_ENABLED && subject?.examDate) {
     const dansJours = Math.round(
       (new Date(`${subject.examDate}T12:00:00Z`).getTime() - new Date(`${today}T12:00:00Z`).getTime()) / DAY_MS,
     );
@@ -262,6 +275,34 @@ const BANK = {
       'Aujourd’hui {matiere} t’a échappé. Demain est un nouveau jour, et je serai là dès le début.',
     ],
   },
+  // Mode libre : pas de matière ni d'heure imposées, juste « viens faire au moins une mini-leçon »
+  rappel: {
+    titles: [
+      'C’est KONAN 👋', '{prenom}, tu viens ?', 'Ta bougie est éteinte', 'Petit rappel du jour',
+      'Je t’attends…', 'Toujours rien aujourd’hui ?', 'Une mini-leçon ?',
+    ],
+    bodies: [
+      'Tu n’as encore rien révisé aujourd’hui. Une seule mini-leçon et ta bougie s’allume, c’est rapide.',
+      '{prenom}, ta bougie est encore éteinte. Choisis la matière que tu veux, je t’attends.',
+      'Les bonnes notes ne tombent pas du ciel. Juste une mini-leçon aujourd’hui, on y va ?',
+      'Range les réseaux 5 minutes : une mini-leçon et la journée n’est pas perdue.',
+      'Je ne te vois pas aujourd’hui… Tu m’as oublié ? Une mini-leçon suffit.',
+      'Tu es libre de choisir la matière, mais pas de m’oublier. Viens faire une mini-leçon.',
+      '{prenom}, ton futur toi compte sur toi : une mini-leçon maintenant, et c’est réglé.',
+    ],
+  },
+  // Rappel du soir à J-3, J-2, J-1 d'un devoir de « Mes devoirs » ({quand} = « demain », « dans 3 jours »)
+  rappelDevoir: {
+    titles: [
+      '{Type} de {matiere} {quand} !', '{prenom}, ton {type} approche', 'On prépare ton {type} ?', 'C’est KONAN 👋',
+    ],
+    bodies: [
+      'Ton {type} de {matiere}, c’est {quand}. Ta quête du jour t’attend : on révise ensemble ce soir ?',
+      '{prenom}, {quand} c’est ton {type} de {matiere}. Quelques mini-leçons maintenant et tu y vas tranquille.',
+      'Les bonnes notes se préparent la veille, pas le matin même. {Matiere} ce soir, on y va ?',
+      'Ton {type} de {matiere} arrive {quand}. Ouvre KONAN : tes mini-leçons du devoir sont prêtes.',
+    ],
+  },
 };
 
 /**
@@ -284,6 +325,7 @@ function pickFresh(list, seed, render, recent) {
 export function kindFromContext(ctx) {
   if (ctx.situation === SITUATIONS.RETARD) return 'retard';
   if (ctx.situation === SITUATIONS.MANQUEE) return 'manquee';
+  if (ctx.situation === SITUATIONS.RAPPEL) return 'rappel';
   return ctx.estRattrapage ? 'rattrapage' : 'avant';
 }
 
@@ -294,7 +336,9 @@ export function kindFromContext(ctx) {
  */
 export function fallbackMessage(ctx, seed = '', recent = []) {
   const kind = kindFromContext(ctx);
-  const set = BANK[kind];
+  // Rappel du soir avec un devoir proche : phrases qui parlent du devoir
+  const homeworkReminder = kind === 'rappel' && ctx.urgence;
+  const set = homeworkReminder ? BANK.rappelDevoir : BANK[kind];
   const key = `${seed}|${ctx.matiere}|${kind}`;
   // Sans prénom connu, on écarte les phrases qui commencent par lui
   const usable = (list) => (ctx.prenom ? list : list.filter((t) => !t.includes('{prenom}')));
@@ -302,18 +346,25 @@ export function fallbackMessage(ctx, seed = '', recent = []) {
   if (kind === 'retard' && ctx.rattrapageA) bodies = set.withCatchup;
   if (kind === 'manquee' && !ctx.rattrapageA) bodies = set.noSlot;
 
-  const render = (t) => capitalize(fill(t, ctx));
+  const quand = ctx.urgence ? (ctx.urgence.dansJours === 0 ? 'aujourd’hui' : ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`) : '';
+  const type = ctx.urgence?.type || 'devoir';
+  const fillDevoir = (t) => t
+    .replace(/\{Type\}/g, capitalize(type))
+    .replace(/\{type\}/g, type)
+    .replace(/\{Matiere\}/g, capitalize(ctx.matiere))
+    .replace(/\{quand\}/g, quand);
+  const render = (t) => capitalize(fill(fillDevoir(t), ctx));
   const title = pickFresh(usable(set.titles), key + 't', render, recent) || 'C’est KONAN 👋';
   let body = pickFresh(usable(bodies), key + 'b', render, recent);
 
   // Petites touches de « conscience », seulement si le message reste court
   const extras = [];
-  if (ctx.urgence) {
+  if (ctx.urgence && !homeworkReminder) {
     const quand = ctx.urgence.dansJours === 0 ? 'aujourd’hui' : ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`;
     extras.push(`Ton ${ctx.urgence.type} de ${ctx.matiere}, c’est ${quand}.`);
   }
   if ((kind === 'avant' || kind === 'retard') && ctx.historique?.rateeHier) extras.push('Hier aussi, tu m’as laissé tomber. Je l’ai vu.');
-  if (kind === 'avant' && (ctx.historique?.serie || 0) >= 3) extras.push(`${ctx.historique.serie} jours d’affilée : ne casse pas la série !`);
+  if ((kind === 'avant' || kind === 'rappel') && (ctx.historique?.serie || 0) >= 3) extras.push(`${ctx.historique.serie} jours d’affilée : ne casse pas la série !`);
   for (const extra of extras) {
     if (body.length + extra.length + 1 <= 180) body = `${body} ${extra}`;
   }
@@ -353,10 +404,19 @@ export function buildKonanPrompt(ctx, { angle = '', recent = [] } = {}) {
     SEANCE_MANQUEE: ctx.rattrapageA
       ? `L’élève vient de manquer toute la séance d’AUJOURD’HUI (prévue à ${frenchTime(ctx.heureSeance)}). Elle est replacée aujourd’hui à ${frenchTime(ctx.rattrapageA)} : dis-le clairement et rassure-le.`
       : `L’élève vient de manquer toute la séance d’AUJOURD’HUI (prévue à ${frenchTime(ctx.heureSeance)}) et il n’y a plus de créneau libre aujourd’hui : rassure-le pour demain.`,
+    RAPPEL_JOUR: 'L’élève est en mode libre (aucune séance à heure fixe) et n’a encore fait AUCUNE mini-leçon aujourd’hui : sa bougie du jour est éteinte. Donne-lui envie d’ouvrir KONAN maintenant pour faire au moins une mini-leçon, dans la matière de son choix.',
   };
+  const isReminder = ctx.situation === SITUATIONS.RAPPEL;
+  // Rappel du soir avec un devoir proche (« Mes devoirs ») : KONAN pousse à réviser CETTE matière ce soir
+  const homeworkReminder = isReminder && ctx.urgence && ctx.matiere;
+  const quand = ctx.urgence ? (ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`) : '';
   return [
     `Situation : ${situations[ctx.situation] || situations['5_MIN_AVANT']}`,
-    `La séance porte UNIQUEMENT sur « ${ctx.matiere} » : ne cite aucune autre matière.`,
+    homeworkReminder
+      ? `L’élève a un ${ctx.urgence.type} de « ${ctx.matiere} » ${quand}. Pousse-le à réviser « ${ctx.matiere} » ce soir (ses mini-leçons du devoir l’attendent dans KONAN). Ne cite aucune autre matière, ni aucune heure.`
+      : isReminder
+        ? 'Aucune matière n’est imposée : ne cite AUCUNE matière, ni aucune heure.'
+        : `La séance porte UNIQUEMENT sur « ${ctx.matiere} » : ne cite aucune autre matière.`,
     'Rappel : « historique.rateeHier » parle de la veille ; la séance de la situation est celle d’aujourd’hui.',
     `Contexte de l’élève (JSON) : ${JSON.stringify(ctx)}`,
     angle ? `Angle à utiliser pour CE message : ${angle}.` : '',

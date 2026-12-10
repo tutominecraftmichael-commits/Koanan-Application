@@ -423,7 +423,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q5",
             "type": "mcq",
-            "prompt": "Pour cette suite, le terme $V_2$ vaut :",
+            "prompt": "La suite $(V_n)$ est définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$. Que vaut $V_2$ ?",
             "options": [
               "$14$",
               "$11$",
@@ -544,7 +544,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q5",
           "type": "mcq",
-          "prompt": "Pour cette suite, le terme $V_2$ vaut :",
+          "prompt": "La suite $(V_n)$ est définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$. Que vaut $V_2$ ?",
           "options": [
             "$14$",
             "$11$",
@@ -1317,7 +1317,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q6",
             "type": "mcq",
-            "prompt": "Dans cet exemple de la leçon, la somme des termes d’indices $3$ à $77$ vaut :",
+            "prompt": "Une suite arithmétique $(U_n)$ a pour raison $9$ et $U_3 = 25$. Que vaut la somme des termes d’indices $3$ à $77$ ?",
             "options": [
               "$25\\ 100$",
               "$28\\ 600$",
@@ -1430,7 +1430,7 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q6",
           "type": "mcq",
-          "prompt": "Dans cet exemple de la leçon, la somme des termes d’indices $3$ à $77$ vaut :",
+          "prompt": "Une suite arithmétique $(U_n)$ a pour raison $9$ et $U_3 = 25$. Que vaut la somme des termes d’indices $3$ à $77$ ?",
           "options": [
             "$25\\ 100$",
             "$28\\ 600$",

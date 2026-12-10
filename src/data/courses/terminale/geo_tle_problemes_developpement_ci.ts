@@ -153,7 +153,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q6",
             "type": "mcq",
-            "prompt": "Une forte baisse du cours du cacao entraîne…",
+            "prompt": "La Côte d'Ivoire exporte l'essentiel de son cacao sans le transformer. Quelle est la conséquence d'une forte baisse du prix mondial du cacao ?",
             "options": [
               "une hausse des recettes de l'État",
               "une augmentation des salaires des planteurs",
@@ -287,7 +287,7 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q6",
           "type": "mcq",
-          "prompt": "Une forte baisse du cours du cacao entraîne…",
+          "prompt": "La Côte d'Ivoire exporte l'essentiel de son cacao sans le transformer. Quelle est la conséquence d'une forte baisse du prix mondial du cacao ?",
           "options": [
             "une hausse des recettes de l'État",
             "une augmentation des salaires des planteurs",

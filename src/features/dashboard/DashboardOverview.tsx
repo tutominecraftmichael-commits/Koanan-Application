@@ -169,10 +169,9 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
     .map(s => ({ ...s, daysRemaining: getDaysRemaining(s.examDate) }))
     .sort((a, b) => (a.daysRemaining || 999) - (b.daysRemaining || 999));
 
-  // Charte Excellence : « Lundi 16 novembre » et « Bonjour » / « Bonsoir » selon l'heure
+  // Charte Excellence : « Lundi 16 novembre » (plus de « Bonjour <prénom> », demande du 2026-12-09)
   const nowForGreeting = new Date();
   const todayLongLabel = nowForGreeting.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
-  const greetingWord = nowForGreeting.getHours() >= 18 ? 'Bonsoir' : 'Bonjour';
 
   return (
     <div className="space-y-5 sm:space-y-7 animate-in fade-in duration-300">
@@ -189,15 +188,6 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
                 </Badge>
               )}
             </div>
-            <h1 className="text-[28px] sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
-              {greetingWord}, <span className={
-                planTier === 'plus'
-                  ? 'plus-multicolor-shimmer-text font-black'
-                  : planTier === 'pro'
-                  ? 'gold-shimmer-text font-black'
-                  : ''
-              }>{studentName}</span>.
-            </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed">
               {isCycleCompletedToday ? (
                 <span><strong className="text-emerald-700 dark:text-emerald-300 font-semibold">Programme 100 % validé !</strong> Repos bien mérité, on reprend demain.</span>

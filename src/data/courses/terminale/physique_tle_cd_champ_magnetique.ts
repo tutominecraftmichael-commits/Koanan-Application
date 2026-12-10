@@ -898,7 +898,7 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       ],
       "workedExample": {
         "title": "Nommer les faces d'un solénoïde",
-        "statement": "Sur le schéma d'un solénoïde parcouru par un courant, comment identifier la face nord et la face sud ?",
+        "statement": "Pour un solénoïde parcouru par un courant, comment identifier la face nord et la face sud ?",
         "methodSteps": [
           "On représente d'abord les lignes de champ à l'intérieur du solénoïde, parallèles à son axe.",
           "On oriente ces lignes avec la règle du bonhomme d'Ampère, selon le sens du courant.",

@@ -742,7 +742,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q6",
             "type": "mcq",
-            "prompt": "Dans l'exemple du livre, les aires $a_n$ des triangles construits par une similitude de rapport $\\frac{\\sqrt{2}}{2}$ vérifient :",
+            "prompt": "On construit des triangles rectangles isocèles $IA_nA_{n+1}$ : chacun est l'image du précédent par une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$, et le premier a pour aire $a_0 = 16$. Quelle expression donne l'aire $a_n$ ?",
             "options": [
               "$a_n = \\frac{16}{2^n}$",
               "$a_n = 16 \\times 2^n$",
@@ -855,7 +855,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q6",
           "type": "mcq",
-          "prompt": "Dans l'exemple du livre, les aires $a_n$ des triangles construits par une similitude de rapport $\\frac{\\sqrt{2}}{2}$ vérifient :",
+          "prompt": "On construit des triangles rectangles isocèles $IA_nA_{n+1}$ : chacun est l'image du précédent par une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$, et le premier a pour aire $a_0 = 16$. Quelle expression donne l'aire $a_n$ ?",
           "options": [
             "$a_n = \\frac{16}{2^n}$",
             "$a_n = 16 \\times 2^n$",
@@ -1289,7 +1289,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q4",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, la similitude directe $s$ de centre $A$ qui envoie $B$ sur $C$ et $O$ sur $D$ vérifie :",
+            "prompt": "$ABCD$ et $DCEF$ sont deux carrés directs et $O$ est le centre de $ABCD$. La similitude directe $s$ de centre $A$ envoie $B$ sur $C$ et $O$ sur $D$. Que vaut $s(C)$ ?",
             "options": [
               "$s(C) = E$",
               "$s(C) = F$",
@@ -1418,7 +1418,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q4",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, la similitude directe $s$ de centre $A$ qui envoie $B$ sur $C$ et $O$ sur $D$ vérifie :",
+          "prompt": "$ABCD$ et $DCEF$ sont deux carrés directs et $O$ est le centre de $ABCD$. La similitude directe $s$ de centre $A$ envoie $B$ sur $C$ et $O$ sur $D$. Que vaut $s(C)$ ?",
           "options": [
             "$s(C) = E$",
             "$s(C) = F$",
@@ -1515,7 +1515,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q1",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, comment prouve-t-on que $IJAK$ est un parallélogramme ?",
+            "prompt": "$IBC$, $JAC$ et $KBA$ sont des triangles directs rectangles isocèles en $I$, $J$ et $K$. La similitude $s_1$ de centre $A$ transforme $C$ en $J$ ; la similitude $s_2$ de centre $B$ transforme $A$ en $K$ et $C$ en $I$ (toutes deux d'angle $\\frac{\\pi}{4}$ et de rapport $\\frac{\\sqrt{2}}{2}$). Comment prouve-t-on que $IJAK$ est un parallélogramme ?",
             "options": [
               "En montrant que $s = s_1 \\circ s_2^{-1}$ est une translation",
               "En montrant que $s_1$ et $s_2$ ont le même centre",
@@ -1536,7 +1536,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q2",
             "type": "mcq",
-            "prompt": "Dans la construction de la leçon, comment trouve-t-on le point $C$ ?",
+            "prompt": "On veut construire un triangle $ABC$ rectangle en $B$ avec $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\frac{\\pi}{3}$, $B$ sur une droite $(D_2)$ et $C$ sur une droite $(D_1)$. On utilise la similitude $s$ de centre $A$, de rapport $2$ et d'angle $\\frac{\\pi}{3}$, et on note $(D_2')$ l'image de $(D_2)$ par $s$. Comment trouve-t-on le point $C$ ?",
             "options": [
               "Comme l'intersection de $(D_1)$ et de $(D_2')$, image de $(D_2)$ par $s$",
               "Comme le milieu de $[AB]$",
@@ -1668,7 +1668,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q1",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, comment prouve-t-on que $IJAK$ est un parallélogramme ?",
+          "prompt": "$IBC$, $JAC$ et $KBA$ sont des triangles directs rectangles isocèles en $I$, $J$ et $K$. La similitude $s_1$ de centre $A$ transforme $C$ en $J$ ; la similitude $s_2$ de centre $B$ transforme $A$ en $K$ et $C$ en $I$ (toutes deux d'angle $\\frac{\\pi}{4}$ et de rapport $\\frac{\\sqrt{2}}{2}$). Comment prouve-t-on que $IJAK$ est un parallélogramme ?",
           "options": [
             "En montrant que $s = s_1 \\circ s_2^{-1}$ est une translation",
             "En montrant que $s_1$ et $s_2$ ont le même centre",
@@ -1681,7 +1681,7 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q2",
           "type": "mcq",
-          "prompt": "Dans la construction de la leçon, comment trouve-t-on le point $C$ ?",
+          "prompt": "On veut construire un triangle $ABC$ rectangle en $B$ avec $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\frac{\\pi}{3}$, $B$ sur une droite $(D_2)$ et $C$ sur une droite $(D_1)$. On utilise la similitude $s$ de centre $A$, de rapport $2$ et d'angle $\\frac{\\pi}{3}$, et on note $(D_2')$ l'image de $(D_2)$ par $s$. Comment trouve-t-on le point $C$ ?",
           "options": [
             "Comme l'intersection de $(D_1)$ et de $(D_2')$, image de $(D_2)$ par $s$",
             "Comme le milieu de $[AB]$",

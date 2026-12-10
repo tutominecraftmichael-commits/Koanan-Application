@@ -583,9 +583,9 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "stepNumber": 3,
           "stepKind": "exemple",
-          "stepTitle": "L’exemple graphique de la leçon",
-          "stepTheme": "L’exemple graphique de la leçon",
-          "stepBadge": "L’exemple graphique de la leçon",
+          "stepTitle": "Un exemple de résolution graphique",
+          "stepTheme": "Un exemple de résolution graphique",
+          "stepBadge": "Un exemple de résolution graphique",
           "paragraphText": "• Exemple de la leçon : pour le système formé de $x + 2y - 5 = 0$ et de $x - y + 1 = 0$, on trace les deux droites dans un repère orthonormé.\nLes droites sont sécantes en $A$ et $A$ a pour coordonnées $(1 ; 2)$ : la solution du système est le couple $(1 ; 2)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q3",
@@ -880,7 +880,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q6",
             "type": "mcq",
-            "prompt": "Dans le triplet solution $(-8 ; -4 ; 2)$ du système triangulaire de la leçon, la valeur de $z$ est :",
+            "prompt": "On résout le système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$. Quelle est la valeur de $z$ ?",
             "options": [
               "$-8$",
               "$-4$",
@@ -961,7 +961,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q6",
           "type": "mcq",
-          "prompt": "Dans le triplet solution $(-8 ; -4 ; 2)$ du système triangulaire de la leçon, la valeur de $z$ est :",
+          "prompt": "On résout le système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$. Quelle est la valeur de $z$ ?",
           "options": [
             "$-8$",
             "$-4$",
@@ -1024,7 +1024,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q2",
             "type": "mcq",
-            "prompt": "Après substitution de $x = 2y + 3z - 9$ dans le système de la leçon, la deuxième équation devient :",
+            "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. Que devient la deuxième équation ?",
             "options": [
               "$9y + 3z = 18$",
               "$3y + 5z = 18$",
@@ -1108,7 +1108,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q6",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, après avoir trouvé $y = 1$ et $z = 3$, comment obtient-on $x$ ?",
+            "prompt": "Pour résoudre le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on a posé $x = 2y + 3z - 9$, puis trouvé $y = 1$ et $z = 3$. Comment obtient-on $x$ ?",
             "options": [
               "En résolvant une nouvelle équation graphique",
               "En reportant $y$ et $z$ dans l’expression $x = 2y + 3z - 9$",
@@ -1137,7 +1137,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q2",
           "type": "mcq",
-          "prompt": "Après substitution de $x = 2y + 3z - 9$ dans le système de la leçon, la deuxième équation devient :",
+          "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. Que devient la deuxième équation ?",
           "options": [
             "$9y + 3z = 18$",
             "$3y + 5z = 18$",
@@ -1189,7 +1189,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q6",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, après avoir trouvé $y = 1$ et $z = 3$, comment obtient-on $x$ ?",
+          "prompt": "Pour résoudre le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on a posé $x = 2y + 3z - 9$, puis trouvé $y = 1$ et $z = 3$. Comment obtient-on $x$ ?",
           "options": [
             "En résolvant une nouvelle équation graphique",
             "En reportant $y$ et $z$ dans l’expression $x = 2y + 3z - 9$",
@@ -1251,7 +1251,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q2",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, la combinaison $L_2 - 5L_1$ donne l’équation :",
+            "prompt": "Dans le système formé de $x - 5y - 7z = 3$ ($L_1$), $5x + 3y + z = 3$ ($L_2$) et $3x + y - 2z = -1$ ($L_3$), quelle équation donne la combinaison $L_2 - 5L_1$ ?",
             "options": [
               "$28y + 36z = -12$",
               "$14y + 18z = -6$",
@@ -1293,7 +1293,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q4",
             "type": "mcq",
-            "prompt": "La deuxième élimination de l’exemple de la leçon donne l’équation :",
+            "prompt": "Par la méthode du pivot de Gauss, on arrive aux équations $14y + 18z = -6$ et $16y + 19z = -10$. On calcule $14$ fois la deuxième moins $16$ fois la première. Quelle équation obtient-on ?",
             "options": [
               "$22z = 44$",
               "$-22z = -44$",
@@ -1314,7 +1314,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q5",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, après la triangularisation, on obtient successivement :",
+            "prompt": "Un système triangulaire contient les équations $14y + 18z = -6$ et $-22z = -44$. Quelles valeurs obtient-on successivement en remontant ?",
             "options": [
               "$z = -2$ puis $y = 3$",
               "$z = 2$ puis $y = -3$",
@@ -1385,7 +1385,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q2",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, la combinaison $L_2 - 5L_1$ donne l’équation :",
+          "prompt": "Dans le système formé de $x - 5y - 7z = 3$ ($L_1$), $5x + 3y + z = 3$ ($L_2$) et $3x + y - 2z = -1$ ($L_3$), quelle équation donne la combinaison $L_2 - 5L_1$ ?",
           "options": [
             "$28y + 36z = -12$",
             "$14y + 18z = -6$",
@@ -1411,7 +1411,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q4",
           "type": "mcq",
-          "prompt": "La deuxième élimination de l’exemple de la leçon donne l’équation :",
+          "prompt": "Par la méthode du pivot de Gauss, on arrive aux équations $14y + 18z = -6$ et $16y + 19z = -10$. On calcule $14$ fois la deuxième moins $16$ fois la première. Quelle équation obtient-on ?",
           "options": [
             "$22z = 44$",
             "$-22z = -44$",
@@ -1424,7 +1424,7 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q5",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, après la triangularisation, on obtient successivement :",
+          "prompt": "Un système triangulaire contient les équations $14y + 18z = -6$ et $-22z = -44$. Quelles valeurs obtient-on successivement en remontant ?",
           "options": [
             "$z = -2$ puis $y = 3$",
             "$z = 2$ puis $y = -3$",
@@ -1491,15 +1491,15 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q1",
             "type": "mcq",
-            "prompt": "Dans la mise en équation de la situation complexe de la leçon, l’inconnue $z$ représente :",
+            "prompt": "Un fermier élève $x$ canards, $y$ lapins et $z$ dromadaires. Il compte $46$ têtes en tout. Quelle équation traduit ce comptage ?",
             "options": [
-              "Le nombre de canards",
-              "Le nombre de lapins",
-              "Le nombre de dromadaires",
-              "Le nombre de pattes"
+              "$2x + 4y + z = 46$",
+              "$y + z = 46$",
+              "$x + y + z = 46$",
+              "$x + 2y + z = 46$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La mise en équation pose $x$ pour les canards, $y$ pour les lapins et $z$ pour les dromadaires."
+            "explanation": "Chaque animal a une seule tête : le nombre de têtes est $x + y + z$, d'où $x + y + z = 46$."
           }
         },
         {
@@ -1633,15 +1633,15 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q1",
           "type": "mcq",
-          "prompt": "Dans la mise en équation de la situation complexe de la leçon, l’inconnue $z$ représente :",
+          "prompt": "Un fermier élève $x$ canards, $y$ lapins et $z$ dromadaires. Il compte $46$ têtes en tout. Quelle équation traduit ce comptage ?",
           "options": [
-            "Le nombre de canards",
-            "Le nombre de lapins",
-            "Le nombre de dromadaires",
-            "Le nombre de pattes"
+            "$2x + 4y + z = 46$",
+            "$y + z = 46$",
+            "$x + y + z = 46$",
+            "$x + 2y + z = 46$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La mise en équation pose $x$ pour les canards, $y$ pour les lapins et $z$ pour les dromadaires."
+          "explanation": "Chaque animal a une seule tête : le nombre de têtes est $x + y + z$, d'où $x + y + z = 46$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q2",

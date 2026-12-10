@@ -110,7 +110,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q4",
             "type": "mcq",
-            "prompt": "Dans le tableau de la leçon, la population mondiale atteint 5 milliards en :",
+            "prompt": "La population mondiale vaut, en milliards d'habitants : 1 en 1815, 1,6 en 1900, 2 en 1927, 3 en 1960, 4 en 1974, 5 en 1987, 7 en 2012 et 7,6 en 2017. En quelle année atteint-elle 5 milliards ?",
             "options": [
               "1900",
               "1960",
@@ -239,7 +239,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q4",
           "type": "mcq",
-          "prompt": "Dans le tableau de la leçon, la population mondiale atteint 5 milliards en :",
+          "prompt": "La population mondiale vaut, en milliards d'habitants : 1 en 1815, 1,6 en 1900, 2 en 1927, 3 en 1960, 4 en 1974, 5 en 1987, 7 en 2012 et 7,6 en 2017. En quelle année atteint-elle 5 milliards ?",
           "options": [
             "1900",
             "1960",
@@ -436,7 +436,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q6",
             "type": "mcq",
-            "prompt": "Quel ordre respecte la présentation de la leçon ?",
+            "prompt": "Pour expliquer la croissance démographique lente des pays développés, quel ordre logique des raisons faut-il suivre ?",
             "options": [
               "Transition achevée, puis explosion démographique",
               "Mariages précoces, puis contraceptifs",
@@ -549,7 +549,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q6",
           "type": "mcq",
-          "prompt": "Quel ordre respecte la présentation de la leçon ?",
+          "prompt": "Pour expliquer la croissance démographique lente des pays développés, quel ordre logique des raisons faut-il suivre ?",
           "options": [
             "Transition achevée, puis explosion démographique",
             "Mariages précoces, puis contraceptifs",
@@ -1488,7 +1488,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q2",
             "type": "mcq",
-            "prompt": "Laquelle de ces infrastructures est citée dans la parenthèse de la leçon ?",
+            "prompt": "Dans les pays en développement, la croissance démographique accélérée crée une insuffisance des infrastructures socio-économiques de base. Laquelle de ces infrastructures en fait partie ?",
             "options": [
               "Les aéroports",
               "L'eau et l'électricité",
@@ -1633,7 +1633,7 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q2",
           "type": "mcq",
-          "prompt": "Laquelle de ces infrastructures est citée dans la parenthèse de la leçon ?",
+          "prompt": "Dans les pays en développement, la croissance démographique accélérée crée une insuffisance des infrastructures socio-économiques de base. Laquelle de ces infrastructures en fait partie ?",
           "options": [
             "Les aéroports",
             "L'eau et l'électricité",

@@ -52,7 +52,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Un type d'ARN"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultats de l'observation du schéma des acteurs."
+            "explanation": "L'ADN est formé de deux brins complémentaires (bicaténaire) et se trouve dans le noyau."
           }
         },
         {
@@ -205,7 +205,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Un type d'ARN"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultats de l'observation du schéma des acteurs."
+          "explanation": "L'ADN est formé de deux brins complémentaires (bicaténaire) et se trouve dans le noyau."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q2",
@@ -434,7 +434,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
             "type": "mcq",
-            "prompt": "Selon l'analyse de la leçon, un seul codon peut correspondre à :",
+            "prompt": "Le code génétique compte $64$ codons pour une vingtaine d'acides aminés. Lequel de ces acides aminés ne correspond qu'à un seul codon ?",
             "options": [
               "La leucine",
               "La glutamine",
@@ -547,7 +547,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
           "type": "mcq",
-          "prompt": "Selon l'analyse de la leçon, un seul codon peut correspondre à :",
+          "prompt": "Le code génétique compte $64$ codons pour une vingtaine d'acides aminés. Lequel de ces acides aminés ne correspond qu'à un seul codon ?",
           "options": [
             "La leucine",
             "La glutamine",
@@ -996,7 +996,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "stepTitle": "L'ARNm sort du noyau",
           "stepTheme": "L'ARNm sort du noyau",
           "stepBadge": "L'ARNm sort du noyau",
-          "paragraphText": "Les résultats du schéma des étapes montrent la sortie de l'ARNm du noyau après sa synthèse.\nLa synthèse de la protéine se fait ensuite dans le cytoplasme, au niveau du ribosome.",
+          "paragraphText": "Après sa synthèse dans le noyau, on observe la sortie de l'ARNm du noyau après sa synthèse.\nLa synthèse de la protéine se fait ensuite dans le cytoplasme, au niveau du ribosome.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q6",
             "type": "mcq",
@@ -1008,7 +1008,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
               "Est détruit par les codons stop"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultats de l'observation du schéma des étapes de la biosynthèse."
+            "explanation": "Synthétisé dans le noyau, l'ARNm en sort pour rejoindre les ribosomes du cytoplasme."
           }
         },
         {
@@ -1121,7 +1121,7 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
             "Est détruit par les codons stop"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultats de l'observation du schéma des étapes de la biosynthèse."
+          "explanation": "Synthétisé dans le noyau, l'ARNm en sort pour rejoindre les ribosomes du cytoplasme."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_relier",

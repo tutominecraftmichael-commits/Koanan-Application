@@ -20,7 +20,7 @@ import { Lock,
 } from 'lucide-react';
 import { ProFeatureModal } from '../../components/common/ProFeatureModal';
 import { ExamPrepPausedNotice } from '../../components/common/ExamPrepPausedNotice';
-import { isExamPrepOpenFor } from '../../lib/featureFlags';
+import { isExamPrepOpenFor, LEGACY_EXAM_DATES_RETIRED } from '../../lib/featureFlags';
 import { isTerminaleExamGrade } from '../../lib/exam/examPrepRules';
 import { ExamChapterPicker } from '../exam/ExamChapterPicker';
 import { matchSubjectToStemCurriculum, tryResolveGradeLevel } from '../../lib/curriculum/curriculumMatcher';
@@ -93,7 +93,8 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
   // seuls les sujets complets 2 h avec correction IA restent réservés à KONAN Pro/Plus.
   const isFreeTerminaleExam = isTerminaleExamGrade(gradeLevel);
   const examLockedByPlan = examOpenForGrade && !isFreeTerminaleExam && planTier !== 'pro' && planTier !== 'plus';
-  const EXAM_PREP_PAUSED = !examOpenForGrade || examLockedByPlan;
+  // 2026-12-10 : les devoirs se notent dans « Mes devoirs » (EDT ou matière) ; plus de date d'examen ici
+  const EXAM_PREP_PAUSED = LEGACY_EXAM_DATES_RETIRED || !examOpenForGrade || examLockedByPlan;
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isProModalOpen, setIsProModalOpen] = useState(false);
   const [editingSubjectId, setEditingSubjectId] = useState<string | null>(null);
@@ -422,7 +423,7 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
                     </span>
                   </div>
 
-                  {EXAM_PREP_PAUSED ? (
+                  {LEGACY_EXAM_DATES_RETIRED ? null : EXAM_PREP_PAUSED ? (
                     examLockedByPlan ? <ProExamLock compact /> : <ExamPrepPausedNotice compact />
                   ) : subject.examDate ? (
                     <div
@@ -605,7 +606,11 @@ export const SubjectManager: React.FC<SubjectManagerProps> = ({
           </div>
 
           {/* Pendant la pause, la date déjà enregistrée est conservée telle quelle (non modifiable) */}
-          {EXAM_PREP_PAUSED && (examLockedByPlan
+          {LEGACY_EXAM_DATES_RETIRED ? (
+            <p className="rounded-xl border border-orange-200 bg-orange-50 px-3 py-2.5 text-xs font-semibold text-orange-800 dark:border-orange-500/30 dark:bg-orange-500/10 dark:text-orange-200">
+              Un devoir ou une interro ? Note-le dans l’onglet EDT (bouton « + Ajouter ») : KONAN te prépare avec une quête de révision et un devoir blanc.
+            </p>
+          ) : EXAM_PREP_PAUSED && (examLockedByPlan
             ? <ProExamLock onUpgrade={onUpgradeToPro ? () => { setIsModalOpen(false); onUpgradeToPro(); } : undefined} />
             : <ExamPrepPausedNotice />)}
 

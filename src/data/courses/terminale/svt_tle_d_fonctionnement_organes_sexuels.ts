@@ -713,7 +713,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
               "Réduit l’activité ovarienne"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "D’après le tableau des résultats, la section de ces vaisseaux entraîne une réduction de l’activité ovarienne."
+            "explanation": "Dans l’expérience, la section de ces vaisseaux entraîne une réduction de l’activité ovarienne."
           }
         },
         {
@@ -863,7 +863,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
             "Réduit l’activité ovarienne"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "D’après le tableau des résultats, la section de ces vaisseaux entraîne une réduction de l’activité ovarienne."
+          "explanation": "Dans l’expérience, la section de ces vaisseaux entraîne une réduction de l’activité ovarienne."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q5",
@@ -1061,11 +1061,11 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "stepTitle": "Identifier les hormones de la régulation",
           "stepTheme": "Identifier les hormones de la régulation",
           "stepBadge": "Identifier les hormones de la régulation",
-          "paragraphText": "Dans le schéma de la régulation du cycle, cinq substances interviennent : l’hypothalamus agit sur l’hypophyse, l’hypophyse sur l’ovaire, et l’ovaire en retour sur le complexe hypothalamo-hypophysaire.\nLa substance 1 (hypothalamus) est la GnRH, la 2 et la 3 (hypophyse) sont la LH et la FSH, la 4 et la 5 (ovaire) sont l’œstradiol et la progestérone.",
+          "paragraphText": "Dans la régulation du cycle, cinq substances interviennent : l’hypothalamus agit sur l’hypophyse, l’hypophyse sur l’ovaire, et l’ovaire en retour sur le complexe hypothalamo-hypophysaire.\nLa substance 1 (hypothalamus) est la GnRH, la 2 et la 3 (hypophyse) sont la LH et la FSH, la 4 et la 5 (ovaire) sont l’œstradiol et la progestérone.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q6",
             "type": "mcq",
-            "prompt": "Dans le schéma de la régulation du cycle sexuel, la substance 1 est sécrétée par l’hypothalamus et agit sur l’hypophyse. Il s’agit de :",
+            "prompt": "Dans la régulation du cycle sexuel, la substance 1 est sécrétée par l’hypothalamus et agit sur l’hypophyse. Il s’agit de :",
             "options": [
               "La LH",
               "La GnRH (gonadolibérine)",
@@ -1178,7 +1178,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q6",
           "type": "mcq",
-          "prompt": "Dans le schéma de la régulation du cycle sexuel, la substance 1 est sécrétée par l’hypothalamus et agit sur l’hypophyse. Il s’agit de :",
+          "prompt": "Dans la régulation du cycle sexuel, la substance 1 est sécrétée par l’hypothalamus et agit sur l’hypophyse. Il s’agit de :",
           "options": [
             "La LH",
             "La GnRH (gonadolibérine)",
@@ -1688,7 +1688,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q7",
             "type": "mcq",
-            "prompt": "Parmi les avantages cités dans la leçon figure :",
+            "prompt": "Parmi ces propositions, laquelle est un avantage des pilules contraceptives ?",
             "options": [
               "L’augmentation des grossesses rapprochées",
               "La suppression définitive des règles",
@@ -1814,7 +1814,7 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q7",
           "type": "mcq",
-          "prompt": "Parmi les avantages cités dans la leçon figure :",
+          "prompt": "Parmi ces propositions, laquelle est un avantage des pilules contraceptives ?",
           "options": [
             "L’augmentation des grossesses rapprochées",
             "La suppression définitive des règles",

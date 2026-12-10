@@ -321,7 +321,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "stepTitle": "L’événement, partie de l’univers",
           "stepTheme": "L’événement, partie de l’univers",
           "stepBadge": "L’événement, partie de l’univers",
-          "paragraphText": "• Définition : $U$ étant l’univers d’une expérience aléatoire, un événement de $U$ est toute partie de $U$.\nDans le tableau récapitulatif, $A \\subset U$ se lit « $A$ est un événement ».",
+          "paragraphText": "• Définition : $U$ étant l’univers d’une expérience aléatoire, un événement de $U$ est toute partie de $U$.\nEn langage probabiliste, $A \\subset U$ se lit « $A$ est un événement ».",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p02_q1",
             "type": "mcq",
@@ -1572,7 +1572,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q5",
             "type": "mcq",
-            "prompt": "Dans la loterie de la leçon, la probabilité de gagner vaut :",
+            "prompt": "Une roue de loterie est partagée en huit secteurs équiprobables : $4$ blancs font perdre, $3$ noirs et $1$ rouge font gagner. Quelle est la probabilité de gagner ?",
             "options": [
               "$\\frac{3}{8}$",
               "$\\frac{1}{2}$",
@@ -1693,7 +1693,7 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q5",
           "type": "mcq",
-          "prompt": "Dans la loterie de la leçon, la probabilité de gagner vaut :",
+          "prompt": "Une roue de loterie est partagée en huit secteurs équiprobables : $4$ blancs font perdre, $3$ noirs et $1$ rouge font gagner. Quelle est la probabilité de gagner ?",
           "options": [
             "$\\frac{3}{8}$",
             "$\\frac{1}{2}$",

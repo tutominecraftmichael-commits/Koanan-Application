@@ -125,6 +125,18 @@ export function MatchPairsExercise({ pairs, seed, locked = false, onMistake, onC
     return () => window.clearTimeout(t);
   }, [matched.length, pairs.length, locked]);
 
+  // Filet de sécurité : déverrouillé après avoir été terminé (même question qui revient) → on repart de zéro,
+  // sinon toutes les paires resteraient reliées et l'élève serait bloqué.
+  useEffect(() => {
+    if (locked || !doneRef.current) return;
+    doneRef.current = false;
+    setMatched([]);
+    setMistakes(0);
+    setWrong(null);
+    setPickLeft(null);
+    setPickRight(null);
+  }, [locked]);
+
   const tap = (side: 'l' | 'r', pair: number) => {
     if (locked || matched.includes(pair) || wrong) return;
     try { soundFX.playClick(); } catch { /* idem */ }

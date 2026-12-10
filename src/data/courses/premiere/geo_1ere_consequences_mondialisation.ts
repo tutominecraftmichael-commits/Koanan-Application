@@ -371,7 +371,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q3",
             "type": "mcq",
-            "prompt": "Les recettes annuelles du tourisme sont évaluées dans la leçon à :",
+            "prompt": "En 2005, on compte 800 millions d’arrivées de touristes dans le monde. À combien s’élèvent les recettes annuelles du tourisme mondial ?",
             "options": [
               "500 milliards de dollars",
               "200 millions de dollars",
@@ -508,7 +508,7 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q3",
           "type": "mcq",
-          "prompt": "Les recettes annuelles du tourisme sont évaluées dans la leçon à :",
+          "prompt": "En 2005, on compte 800 millions d’arrivées de touristes dans le monde. À combien s’élèvent les recettes annuelles du tourisme mondial ?",
           "options": [
             "500 milliards de dollars",
             "200 millions de dollars",

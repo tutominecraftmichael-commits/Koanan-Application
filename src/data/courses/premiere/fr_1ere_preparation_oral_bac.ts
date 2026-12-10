@@ -88,7 +88,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q3",
             "type": "mcq",
-            "prompt": "Parmi ces habiletés, laquelle appartient à la liste de la leçon ?",
+            "prompt": "À l’épreuve orale de français du baccalauréat, laquelle de ces habiletés est évaluée ?",
             "options": [
               "Dessiner le portrait de l’auteur",
               "Formuler une hypothèse de lecture et la vérifier",
@@ -204,7 +204,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q3",
           "type": "mcq",
-          "prompt": "Parmi ces habiletés, laquelle appartient à la liste de la leçon ?",
+          "prompt": "À l’épreuve orale de français du baccalauréat, laquelle de ces habiletés est évaluée ?",
           "options": [
             "Dessiner le portrait de l’auteur",
             "Formuler une hypothèse de lecture et la vérifier",
@@ -814,7 +814,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q2",
             "type": "mcq",
-            "prompt": "Dans la leçon, la tonalité correspond à :",
+            "prompt": "Pour formuler l’hypothèse générale d’un texte à l’oral, à quoi correspond la tonalité ?",
             "options": [
               "La longueur du texte",
               "L’impression générale qui se dégage du texte",
@@ -835,7 +835,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q3",
             "type": "mcq",
-            "prompt": "Quelle phrase suit le modèle d’hypothèse de la leçon ?",
+            "prompt": "L’hypothèse générale d’un texte nomme son type, qualifie sa tonalité puis annonce son thème avec « portant sur ». Pour la scène « Le procès » du Mariage de Figaro (un dialogue ironique sur une parodie de procès), quelle phrase suit ce modèle ?",
             "options": [
               "Ce texte parle d’un procès intéressant",
               "Dialogue ironique (comique) portant sur une parodie de procès",
@@ -938,7 +938,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q2",
           "type": "mcq",
-          "prompt": "Dans la leçon, la tonalité correspond à :",
+          "prompt": "Pour formuler l’hypothèse générale d’un texte à l’oral, à quoi correspond la tonalité ?",
           "options": [
             "La longueur du texte",
             "L’impression générale qui se dégage du texte",
@@ -951,7 +951,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q3",
           "type": "mcq",
-          "prompt": "Quelle phrase suit le modèle d’hypothèse de la leçon ?",
+          "prompt": "L’hypothèse générale d’un texte nomme son type, qualifie sa tonalité puis annonce son thème avec « portant sur ». Pour la scène « Le procès » du Mariage de Figaro (un dialogue ironique sur une parodie de procès), quelle phrase suit ce modèle ?",
           "options": [
             "Ce texte parle d’un procès intéressant",
             "Dialogue ironique (comique) portant sur une parodie de procès",
@@ -1023,7 +1023,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Vérifier l’axe 2 de « Le procès »",
-        "statement": "Axe 2 : une parodie de procès. À partir du tableau de la leçon, montre comment l’axe est vérifié.",
+        "statement": "Axe 2 : une parodie de procès. À partir des relevés du texte, montre comment l’axe est vérifié.",
         "methodSteps": [
           "Entrée : les types de phrase — les nombreuses phrases interrogatives du comte juge.",
           "Analyse : elles témoignent de sa méconnaissance du dossier et de son incompétence à résoudre le problème.",
@@ -1085,7 +1085,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q3",
             "type": "mcq",
-            "prompt": "Dans le tableau, l’interprétation sert à :",
+            "prompt": "Dans le tableau d’analyse d’un texte (relevé, analyse, interprétation), l’interprétation sert à :",
             "options": [
               "Recopier le relevé sans commentaire",
               "Dégager l’effet de sens du relevé analysé",
@@ -1201,7 +1201,7 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q3",
           "type": "mcq",
-          "prompt": "Dans le tableau, l’interprétation sert à :",
+          "prompt": "Dans le tableau d’analyse d’un texte (relevé, analyse, interprétation), l’interprétation sert à :",
           "options": [
             "Recopier le relevé sans commentaire",
             "Dégager l’effet de sens du relevé analysé",

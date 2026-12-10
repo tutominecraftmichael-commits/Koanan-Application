@@ -151,6 +151,21 @@ export function classifyAiError(e) {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /**
+ * JSON de l'IA. Gemini écrit souvent le LaTeX sans doubler les barres (« \vec », « \frac ») : JSON invalide.
+ * En cas d'échec seulement, on double toute barre qui n'ouvre pas un vrai échappement : \" \\ \/ \uXXXX,
+ * et \n \r \t quand ils ne sont pas suivis d'une minuscule (\neq, \right, \times restent du LaTeX).
+ */
+export function parseAiJson(text) {
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    const repaired = text.replace(/\\(?:(\\|"|\/|u[0-9a-fA-F]{4}|[nrt](?![a-z]))|(.))/gs, (m, keep, bad) => (keep !== undefined ? m : `\\\\${bad}`));
+    if (repaired === text) throw e;
+    return JSON.parse(repaired);
+  }
+}
+
+/**
  * Demande une réponse JSON à Gemini et la valide avec `clean`. Pour ne pas laisser l'élève sur une erreur :
  * modèle principal, puis nouvel essai après une courte pause si la panne est passagère ou la réponse
  * inutilisable, puis modèle de secours (même chose). On ne lance un essai que s'il a le temps de finir
@@ -194,7 +209,7 @@ export async function askGeminiJson(apiKey, parts, clean, temperature = 0.4, pri
           },
         });
         const text = String(response.text || '').trim().replace(/^```json\s*|```$/g, '');
-        const value = clean(JSON.parse(text));
+        const value = clean(parseAiJson(text));
         if (value) return value;
         lastErr = new Error('BAD_AI_ANSWER');
       } catch (e) {

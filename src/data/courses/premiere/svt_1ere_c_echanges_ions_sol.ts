@@ -23,7 +23,7 @@ export const SVT_1ERE_C_L03_ECHANGES_IONS_SOL: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Les éléments constitutifs du complexe",
-        "statement": "D’après le schéma de formation, quels éléments constituent le complexe argilo-humique ?",
+        "statement": "Quels éléments constituent le complexe argilo-humique ?",
         "methodSteps": [
           "On repère la micelle d’argile et la micelle d’humus.",
           "On repère aussi l’eau et les ions positifs ou cations.",

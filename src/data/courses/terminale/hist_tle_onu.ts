@@ -1165,7 +1165,7 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
       "formulas": [],
       "workedExample": {
         "title": "Classer les succès et les échecs de l'ONU",
-        "statement": "Classe dans le tableau les succès et échecs suivants de l'ONU : 1. Persistance de la pauvreté dans le monde. 2. Diffusion du droit international humanitaire (DIH). 3. Octroi de subventions aux pays touchés par la pandémie de Covid-19. 4. Persistance de la faim dans le monde. 5. Soutien aux réfugiés dans le monde. 6. Appui aux cantines scolaires (PAM) en Côte d'Ivoire. 7. Utilisation abusive du droit de véto.",
+        "statement": "Classe parmi les succès ou parmi les échecs de l'ONU les éléments suivants : 1. Persistance de la pauvreté dans le monde. 2. Diffusion du droit international humanitaire (DIH). 3. Octroi de subventions aux pays touchés par la pandémie de Covid-19. 4. Persistance de la faim dans le monde. 5. Soutien aux réfugiés dans le monde. 6. Appui aux cantines scolaires (PAM) en Côte d'Ivoire. 7. Utilisation abusive du droit de véto.",
         "methodSteps": [
           "Succès : 2. Diffusion du droit international humanitaire (DIH) — une avancée du droit.",
           "Succès : 3. Octroi de subventions aux pays touchés par la pandémie de Covid-19 — une aide concrète.",

@@ -46,7 +46,24 @@ export function gamificationOf(g?: Partial<GamificationState> | null): Gamificat
     energyAt: g.energyAt,
     seriesChain: g.seriesChain && Number.isFinite(g.seriesChain.count) ? g.seriesChain : undefined,
     pendingEvents: Array.isArray(g.pendingEvents) ? g.pendingEvents.filter((e) => e && e.id && Number.isFinite(e.at)) : [],
+    xpBySubject: cleanXpBySubject(g.xpBySubject),
   };
+}
+
+function cleanXpBySubject(raw: unknown): Record<string, number> | undefined {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const out: Record<string, number> = {};
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    const n = Number(v);
+    if (k && Number.isFinite(n) && n > 0) out[k] = Math.round(n);
+  }
+  return out;
+}
+
+/** KONAN V2 : ajoute des XP au total d'une matière (statistiques de la matière). */
+export function addSubjectXp(map: Record<string, number> | undefined, subjectKey: string, gained: number): Record<string, number> | undefined {
+  if (!subjectKey || !(gained > 0)) return map;
+  return { ...(map || {}), [subjectKey]: (map?.[subjectKey] || 0) + Math.round(gained) };
 }
 
 // ---------------------------------------------------------------------------
@@ -79,6 +96,14 @@ export function energyNow(g0: GamificationState | undefined, now: Date = new Dat
   if (energy >= ENERGY_MAX) return { energy, nextUnitAt: null, fullAt: null };
   const nextUnitAt = at + (units + 1) * ENERGY_UNIT_MS;
   return { energy, nextUnitAt, fullAt: nextUnitAt + (ENERGY_MAX - energy - 1) * ENERGY_UNIT_MS };
+}
+
+/** Coffre des quêtes du jour : énergie offerte (+N ⚡ ou le plein), même calcul que le serveur. */
+export function grantEnergy(g0: GamificationState | undefined, amount: number | 'full', now: Date = new Date()): GamificationState {
+  const g = gamificationOf(g0);
+  const { energy } = energyNow(g, now);
+  const next = amount === 'full' ? ENERGY_MAX : Math.min(ENERGY_MAX, energy + Math.max(0, Math.round(amount)));
+  return { ...g, energy: next, energyAt: now.toISOString(), updatedAt: now.toISOString() };
 }
 
 /** Dépense l'énergie d'une série (au lancement). Null si pas assez d'énergie. */
@@ -192,6 +217,90 @@ export function finishSeries(
     },
     gained,
     base,
+  };
+}
+
+/** KONAN V2 : XP d'une mini-leçon (mêmes valeurs que api/_leagueRules.js). */
+export const MINI_LESSON_XP_MIN = 4;
+export const MINI_LESSON_XP_MAX = 12;
+export function miniLessonBaseXp(firstTry: number, total: number): number {
+  if (!total) return MINI_LESSON_XP_MIN;
+  return MINI_LESSON_XP_MIN + Math.round(((MINI_LESSON_XP_MAX - MINI_LESSON_XP_MIN) * Math.max(0, Math.min(total, firstTry))) / total);
+}
+
+/**
+ * Mini-leçon validée : envoyée au serveur, qui allume la bougie et compte les XP (×1, ×2 ou ×3 selon le
+ * nombre de matières différentes du jour). Ici : estimation affichée tout de suite (le serveur fait foi).
+ * `inSession` : mini-leçon d'une séance du planning (XP déjà donnés par la séance) → bougie seulement.
+ */
+export function awardMiniLesson(
+  g0: GamificationState | undefined,
+  info: { subjectKey: string; pointId: string; total: number; firstTry: number; seconds: number; inSession: boolean; multiplier: number; firstTimeToday: boolean },
+  now: Date = new Date(),
+): { gamification: GamificationState; gained: number } {
+  const g = gamificationOf(g0);
+  const mult = Math.max(1, Math.min(3, Math.round(info.multiplier) || 1));
+  const gained = info.inSession || !info.firstTimeToday ? 0 : miniLessonBaseXp(info.firstTry, info.total) * mult;
+  const leagueEvent: LeagueEvent = {
+    id: `M_${now.getTime().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+    kind: 'minilesson',
+    amount: gained,
+    at: now.getTime(),
+    subjectKey: info.subjectKey,
+    pointId: info.pointId,
+    total: info.total,
+    firstTry: info.firstTry,
+    seconds: Math.max(0, Math.round(info.seconds)),
+    inSession: info.inSession,
+  };
+  const history = gained > 0
+    ? pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: gained, reason: `Mini-leçon (${info.firstTry}/${info.total})${mult > 1 ? ` · bougie ×${mult}` : ''}` }])
+    : g.history;
+  return {
+    gamification: {
+      ...g,
+      xp: g.xp + gained,
+      history,
+      pendingEvents: withPending(g, [leagueEvent]),
+      xpBySubject: addSubjectXp(g.xpBySubject, info.subjectKey, gained),
+      updatedAt: now.toISOString(),
+    },
+    gained,
+  };
+}
+
+/**
+ * KONAN V2 : test de déblocage réussi (≥ 80 %). 1 XP par bonne réponse ; le serveur revérifie
+ * le score, la durée et enregistre le chapitre débloqué.
+ */
+export function awardUnlockTest(
+  g0: GamificationState | undefined,
+  info: { subjectKey: string; chapterId: string; total: number; correct: number; seconds: number },
+  now: Date = new Date(),
+): { gamification: GamificationState; gained: number } {
+  const g = gamificationOf(g0);
+  const gained = Math.max(0, Math.round(info.correct));
+  const leagueEvent: LeagueEvent = {
+    id: `U_${now.getTime().toString(36)}_${Math.random().toString(36).slice(2, 8)}`,
+    kind: 'unlock',
+    amount: gained,
+    at: now.getTime(),
+    subjectKey: info.subjectKey,
+    chapterId: info.chapterId,
+    total: info.total,
+    correct: info.correct,
+    seconds: Math.max(0, Math.round(info.seconds)),
+  };
+  return {
+    gamification: {
+      ...g,
+      xp: g.xp + gained,
+      history: pushEvents(g.history, [{ at: now.toISOString(), kind: 'xp', amount: gained, reason: `Test de déblocage réussi (${info.correct}/${info.total})` }]),
+      pendingEvents: withPending(g, [leagueEvent]),
+      xpBySubject: addSubjectXp(g.xpBySubject, info.subjectKey, gained),
+      updatedAt: now.toISOString(),
+    },
+    gained,
   };
 }
 
@@ -318,5 +427,14 @@ export function mergeGamification(local?: Partial<GamificationState> | null, clo
     seriesChain: time(a.seriesChain?.lastEndAt) >= time(b.seriesChain?.lastEndAt) ? a.seriesChain : b.seriesChain,
     // Gains pas encore confirmés par la ligue : réunis (le serveur ignore ceux qu'il a déjà comptés)
     pendingEvents: withPending(a, b.pendingEvents || []),
+    // XP par matière : le plus grand total de chaque matière (comme le total d'XP)
+    xpBySubject: mergeMax(a.xpBySubject, b.xpBySubject),
   };
+}
+
+function mergeMax(a?: Record<string, number>, b?: Record<string, number>): Record<string, number> | undefined {
+  if (!a && !b) return undefined;
+  const out: Record<string, number> = { ...(b || {}) };
+  for (const [k, v] of Object.entries(a || {})) out[k] = Math.max(v, out[k] || 0);
+  return out;
 }

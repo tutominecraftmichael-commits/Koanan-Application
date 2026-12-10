@@ -697,7 +697,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_q5",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, le verbe qui porte un jugement de valeur est :",
+            "prompt": "Dans un texte sur la guerre, Jean Cazeneuve écrit : « Joseph de Maistre va jusqu'à la glorifier ». Quel verbe porte un jugement de valeur sur la guerre ?",
             "options": [
               "Prétendre",
               "Glorifier",
@@ -818,7 +818,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p03_q5",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, le verbe qui porte un jugement de valeur est :",
+          "prompt": "Dans un texte sur la guerre, Jean Cazeneuve écrit : « Joseph de Maistre va jusqu'à la glorifier ». Quel verbe porte un jugement de valeur sur la guerre ?",
           "options": [
             "Prétendre",
             "Glorifier",
@@ -959,7 +959,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_q4",
             "type": "mcq",
-            "prompt": "Le sentiment attribué à Jean Cazeneuve dans la leçon est :",
+            "prompt": "Dans un texte sur la guerre, Jean Cazeneuve rapporte que « Joseph de Maistre va jusqu'à la glorifier » et parle des « théories bellicistes », alors que lui-même désapprouve la guerre. Quel sentiment éprouve-t-il face aux théories favorables à la guerre ?",
             "options": [
               "L'admiration",
               "La joie",
@@ -1001,12 +1001,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_q6",
             "type": "mcq",
-            "prompt": "La phrase « Joseph de Maistre va jusqu'à la glorifier » est citée dans la leçon :",
+            "prompt": "Dans un texte de Jean Cazeneuve sur la guerre, de quels indices de l'énonciation relève la phrase « Joseph de Maistre va jusqu'à la glorifier » ?",
             "options": [
-              "Uniquement pour les indicateurs de temps",
-              "Pour le vocabulaire évaluatif et pour le vocabulaire affectif",
-              "Uniquement pour les modalisateurs",
-              "Pour les types de phrases"
+              "Uniquement des indicateurs de temps",
+              "Du vocabulaire évaluatif et du vocabulaire affectif",
+              "Uniquement des modalisateurs",
+              "Des types de phrases"
             ],
             "correctAnswerIndex": 1,
             "explanation": "La leçon utilise cet exemple deux fois : verbe évaluatif « glorifier », puis exemple de lexique affectif."
@@ -1088,7 +1088,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_q4",
           "type": "mcq",
-          "prompt": "Le sentiment attribué à Jean Cazeneuve dans la leçon est :",
+          "prompt": "Dans un texte sur la guerre, Jean Cazeneuve rapporte que « Joseph de Maistre va jusqu'à la glorifier » et parle des « théories bellicistes », alors que lui-même désapprouve la guerre. Quel sentiment éprouve-t-il face aux théories favorables à la guerre ?",
           "options": [
             "L'admiration",
             "La joie",
@@ -1114,12 +1114,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_q6",
           "type": "mcq",
-          "prompt": "La phrase « Joseph de Maistre va jusqu'à la glorifier » est citée dans la leçon :",
+          "prompt": "Dans un texte de Jean Cazeneuve sur la guerre, de quels indices de l'énonciation relève la phrase « Joseph de Maistre va jusqu'à la glorifier » ?",
           "options": [
-            "Uniquement pour les indicateurs de temps",
-            "Pour le vocabulaire évaluatif et pour le vocabulaire affectif",
-            "Uniquement pour les modalisateurs",
-            "Pour les types de phrases"
+            "Uniquement des indicateurs de temps",
+            "Du vocabulaire évaluatif et du vocabulaire affectif",
+            "Uniquement des modalisateurs",
+            "Des types de phrases"
           ],
           "correctAnswerIndex": 1,
           "explanation": "La leçon utilise cet exemple deux fois : verbe évaluatif « glorifier », puis exemple de lexique affectif."
@@ -1201,7 +1201,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q2",
             "type": "mcq",
-            "prompt": "« Pouvoir » et « devoir » sont classés dans la leçon parmi :",
+            "prompt": "Dans l'analyse de l'énonciation, comment classe-t-on les verbes « pouvoir » et « devoir » (par exemple « peut avoir », « peut faire ») ?",
             "options": [
               "Les indices de personne",
               "Les auxiliaires modaux",
@@ -1346,7 +1346,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q2",
           "type": "mcq",
-          "prompt": "« Pouvoir » et « devoir » sont classés dans la leçon parmi :",
+          "prompt": "Dans l'analyse de l'énonciation, comment classe-t-on les verbes « pouvoir » et « devoir » (par exemple « peut avoir », « peut faire ») ?",
           "options": [
             "Les indices de personne",
             "Les auxiliaires modaux",
@@ -1465,7 +1465,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q1",
             "type": "mcq",
-            "prompt": "Les activités d'évaluation de la leçon demandent :",
+            "prompt": "Pour analyser l'énonciation d'un texte, que faut-il faire ?",
             "options": [
               "De résumer le texte en cinq lignes",
               "D'identifier les indices de l'énonciation et de dégager leur valeur d'emploi",
@@ -1618,7 +1618,7 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q1",
           "type": "mcq",
-          "prompt": "Les activités d'évaluation de la leçon demandent :",
+          "prompt": "Pour analyser l'énonciation d'un texte, que faut-il faire ?",
           "options": [
             "De résumer le texte en cinq lignes",
             "D'identifier les indices de l'énonciation et de dégager leur valeur d'emploi",

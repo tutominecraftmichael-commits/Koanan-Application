@@ -352,7 +352,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{7\\pi}{12}$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "La somme a pour mesure $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$ (tableau de la leçon)."
+            "explanation": "La somme a pour mesure $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$."
           }
         },
         {
@@ -373,7 +373,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
               "$\\frac{\\pi}{3}$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La différence a pour mesure $\\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{\\pi}{12}$ (tableau de la leçon)."
+            "explanation": "La différence a pour mesure $\\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{\\pi}{12}$."
           }
         },
         {
@@ -526,7 +526,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{7\\pi}{12}$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "La somme a pour mesure $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$ (tableau de la leçon)."
+          "explanation": "La somme a pour mesure $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q2",
@@ -539,7 +539,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
             "$\\frac{\\pi}{3}$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La différence a pour mesure $\\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{\\pi}{12}$ (tableau de la leçon)."
+          "explanation": "La différence a pour mesure $\\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{\\pi}{12}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q3",
@@ -1034,7 +1034,7 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "stepTitle": "La tangente d’un angle orienté",
           "stepTheme": "La tangente d’un angle orienté",
           "stepBadge": "La tangente d’un angle orienté",
-          "paragraphText": "• Définition : soit un angle orienté non droit de mesure $\\alpha$, avec $\\alpha \\neq \\frac{\\pi}{2} + 2k\\pi$.\nSa tangente est le nombre réel $\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$.\nSur la figure de la leçon, si $(T)$ est la tangente au cercle en $I$, alors $\\tan\\alpha$ se lit comme la longueur $IT$ sur cette droite.",
+          "paragraphText": "• Définition : soit un angle orienté non droit de mesure $\\alpha$, avec $\\alpha \\neq \\frac{\\pi}{2} + 2k\\pi$.\nSa tangente est le nombre réel $\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$.\nSur le cercle trigonométrique, si $(T)$ est la tangente au cercle en $I$, alors $\\tan\\alpha$ se lit comme la longueur $IT$ sur cette droite.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q3",
             "type": "mcq",

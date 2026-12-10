@@ -1110,7 +1110,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
               "Aucun gamète nouveau"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le schéma de la leçon montre la production de gamètes recombinés en plus des gamètes parentaux."
+            "explanation": "Le crossing-over (brassage intrachromosomique) produit des gamètes recombinés en plus des gamètes parentaux."
           }
         },
         {
@@ -1218,7 +1218,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "Aucun gamète nouveau"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le schéma de la leçon montre la production de gamètes recombinés en plus des gamètes parentaux."
+          "explanation": "Le crossing-over (brassage intrachromosomique) produit des gamètes recombinés en plus des gamètes parentaux."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p05_q5",
@@ -1347,11 +1347,11 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "stepTitle": "Klinefelter, triplo-X et Turner",
           "stepTheme": "Klinefelter, triplo-X et Turner",
           "stepBadge": "Klinefelter, triplo-X et Turner",
-          "paragraphText": "Le tableau de la leçon cite le syndrome de Klinefelter chez des mâles stériles aux testicules réduits et sans spermatogonies, le triplo-X chez des femelles fertiles et le syndrome de Turner.\nCe sont des aberrations portant sur les chromosomes sexuels.",
+          "paragraphText": "On connaît le syndrome de Klinefelter chez des mâles stériles aux testicules réduits et sans spermatogonies, le triplo-X chez des femelles fertiles et le syndrome de Turner.\nCe sont des aberrations portant sur les chromosomes sexuels.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p06_q4",
             "type": "mcq",
-            "prompt": "Le syndrome de Klinefelter, dans le tableau de la leçon, concerne :",
+            "prompt": "Parmi les aberrations portant sur les chromosomes sexuels, qui le syndrome de Klinefelter concerne-t-il ?",
             "options": [
               "Des femelles fertiles",
               "Des mâles stériles, aux testicules réduits et sans spermatogonies",
@@ -1359,7 +1359,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
               "Uniquement les autosomes"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau de la leçon décrit des mâles stériles pour le syndrome de Klinefelter."
+            "explanation": "Le syndrome de Klinefelter (XXY) donne des mâles stériles, aux testicules réduits."
           }
         },
         {
@@ -1459,7 +1459,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q4",
           "type": "mcq",
-          "prompt": "Le syndrome de Klinefelter, dans le tableau de la leçon, concerne :",
+          "prompt": "Parmi les aberrations portant sur les chromosomes sexuels, qui le syndrome de Klinefelter concerne-t-il ?",
           "options": [
             "Des femelles fertiles",
             "Des mâles stériles, aux testicules réduits et sans spermatogonies",
@@ -1467,7 +1467,7 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
             "Uniquement les autosomes"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau de la leçon décrit des mâles stériles pour le syndrome de Klinefelter."
+          "explanation": "Le syndrome de Klinefelter (XXY) donne des mâles stériles, aux testicules réduits."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q5",

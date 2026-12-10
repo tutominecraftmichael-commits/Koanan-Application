@@ -474,7 +474,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "stepTitle": "Situer une ville dans son climat",
           "stepTheme": "Situer une ville dans son climat",
           "stepBadge": "Situer une ville dans son climat",
-          "paragraphText": "Pour trouver le climat d'une ville, repère d'abord sa position sur la carte.\n• Sud ou ouest montagneux (Abidjan, San-Pédro, Man, Danané) : climat subéquatorial.\n• Centre (Bouaké, Yamoussoukro) : climat baouléen.\n• Nord (Korhogo, Odienné) : climat soudanais.",
+          "paragraphText": "Pour trouver le climat d'une ville, repère d'abord sa position dans le pays (sud, centre ou nord).\n• Sud ou ouest montagneux (Abidjan, San-Pédro, Man, Danané) : climat subéquatorial.\n• Centre (Bouaké, Yamoussoukro) : climat baouléen.\n• Nord (Korhogo, Odienné) : climat soudanais.",
           "konanTip": "Danané et Man sont à l'ouest, mais dans les montagnes très arrosées : climat subéquatorial.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q6",
@@ -1440,7 +1440,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q2",
             "type": "mcq",
-            "prompt": "D'après la carte des densités de 2014, quel district est le plus densément peuplé ?",
+            "prompt": "Au recensement de 2014, quel district de Côte d'Ivoire est le plus densément peuplé ?",
             "options": [
               "Le district d'Abidjan",
               "Le district des Savanes",
@@ -1630,7 +1630,7 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q2",
           "type": "mcq",
-          "prompt": "D'après la carte des densités de 2014, quel district est le plus densément peuplé ?",
+          "prompt": "Au recensement de 2014, quel district de Côte d'Ivoire est le plus densément peuplé ?",
           "options": [
             "Le district d'Abidjan",
             "Le district des Savanes",

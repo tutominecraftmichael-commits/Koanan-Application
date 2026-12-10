@@ -151,7 +151,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q6",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, le capitaliste engage son argent dans une affaire pour :",
+            "prompt": "Dans le système capitaliste, pourquoi le capitaliste engage-t-il son argent dans une affaire ?",
             "options": [
               "Perdre son capital",
               "Rechercher le bénéfice, c'est-à-dire le profit",
@@ -264,7 +264,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q6",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, le capitaliste engage son argent dans une affaire pour :",
+          "prompt": "Dans le système capitaliste, pourquoi le capitaliste engage-t-il son argent dans une affaire ?",
           "options": [
             "Perdre son capital",
             "Rechercher le bénéfice, c'est-à-dire le profit",
@@ -612,7 +612,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q1",
             "type": "mcq",
-            "prompt": "La monnaie est définie dans la leçon comme :",
+            "prompt": "En histoire économique, comment définit-on la monnaie ?",
             "options": [
               "Un impôt payé par les entreprises",
               "Un moyen de paiement qui favorise les échanges",
@@ -765,7 +765,7 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q1",
           "type": "mcq",
-          "prompt": "La monnaie est définie dans la leçon comme :",
+          "prompt": "En histoire économique, comment définit-on la monnaie ?",
           "options": [
             "Un impôt payé par les entreprises",
             "Un moyen de paiement qui favorise les échanges",

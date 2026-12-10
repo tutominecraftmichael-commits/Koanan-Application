@@ -23,12 +23,12 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "order": 1,
       "title": "La structure particulière du VIH",
       "summary": "Décrire l'organisation du virus du SIDA : capside, ARN, transcriptase inverse et enveloppe.",
-      "conceptExplanation": "Sur le schéma de la structure du VIH, on observe des protéines d'enveloppe, des protéines internes, une enveloppe lipidique, une capside protéique, deux brins d'ARN et deux transcriptases reverses.\nLe VIH est constitué d'une capside protéique, ou cœur, qui contient deux molécules d'ARN associées chacune à une transcriptase inverse, ou réverse, ou encore rétrotranscriptase.\nLa capside est entourée d'une couche de protéines appelée protéines internes et d'une enveloppe externe lipidique hérissée de protéines d'enveloppe, Gp120 et Gp41.\nC'est cette organisation, avec des protéines spécifiques sur sa membrane, qui rend la structure du VIH particulière.",
+      "conceptExplanation": "Le VIH comporte des protéines d'enveloppe, des protéines internes, une enveloppe lipidique, une capside protéique, deux brins d'ARN et deux transcriptases reverses.\nLe VIH est constitué d'une capside protéique, ou cœur, qui contient deux molécules d'ARN associées chacune à une transcriptase inverse, ou réverse, ou encore rétrotranscriptase.\nLa capside est entourée d'une couche de protéines appelée protéines internes et d'une enveloppe externe lipidique hérissée de protéines d'enveloppe, Gp120 et Gp41.\nC'est cette organisation, avec des protéines spécifiques sur sa membrane, qui rend la structure du VIH particulière.",
       "keyRule": "Le VIH se reconnaît à sa capside protéique contenant deux brins d'ARN et la transcriptase inverse, sous une enveloppe lipidique portant Gp120 et Gp41.",
       "formulas": [],
       "workedExample": {
         "title": "Lire le schéma de la structure du VIH",
-        "statement": "À partir du schéma de la structure du VIH fourni dans la leçon, décris l'organisation du virus, de l'intérieur vers l'extérieur.",
+        "statement": "Décris l'organisation du virus, de l'intérieur vers l'extérieur.",
         "methodSteps": [
           "Au centre, la capside protéique contient deux molécules d'ARN, chacune associée à une transcriptase inverse.",
           "Autour de la capside se trouve une couche de protéines internes.",
@@ -55,7 +55,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "Un noyau entouré d'une membrane"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D'après l'analyse du schéma, la capside contient deux molécules d'ARN, chacune associée à une transcriptase inverse (ou réverse)."
+            "explanation": "La capside contient deux molécules d'ARN, chacune associée à une transcriptase inverse (ou réverse)."
           }
         },
         {
@@ -97,7 +97,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
               "L'intégrase et la transcriptase"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L'enveloppe externe lipidique porte les protéines d'enveloppe Gp120 et Gp41, citées dans l'analyse du schéma."
+            "explanation": "L'enveloppe externe lipidique porte les protéines d'enveloppe Gp120 et Gp41."
           }
         },
         {
@@ -152,7 +152,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p01_q6",
             "type": "mcq",
-            "prompt": "Selon la conclusion de la leçon, la structure du VIH est particulière à cause :",
+            "prompt": "Le VIH, virus du SIDA, a une structure particulière. À quoi est due cette particularité ?",
             "options": [
               "De sa très grande taille",
               "De protéines spécifiques sur sa membrane",
@@ -208,7 +208,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "Un noyau entouré d'une membrane"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D'après l'analyse du schéma, la capside contient deux molécules d'ARN, chacune associée à une transcriptase inverse (ou réverse)."
+          "explanation": "La capside contient deux molécules d'ARN, chacune associée à une transcriptase inverse (ou réverse)."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q2",
@@ -234,7 +234,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
             "L'intégrase et la transcriptase"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L'enveloppe externe lipidique porte les protéines d'enveloppe Gp120 et Gp41, citées dans l'analyse du schéma."
+          "explanation": "L'enveloppe externe lipidique porte les protéines d'enveloppe Gp120 et Gp41."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q4",
@@ -265,7 +265,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q6",
           "type": "mcq",
-          "prompt": "Selon la conclusion de la leçon, la structure du VIH est particulière à cause :",
+          "prompt": "Le VIH, virus du SIDA, a une structure particulière. À quoi est due cette particularité ?",
           "options": [
             "De sa très grande taille",
             "De protéines spécifiques sur sa membrane",
@@ -1003,7 +1003,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p04_q6",
             "type": "mcq",
-            "prompt": "En phase III, selon les courbes de la leçon :",
+            "prompt": "Chez un patient infecté, on suit de la contamination à la mort la quantité de VIH, de LT4 et d'anticorps anti-VIH. Comment évoluent-elles en phase III (SIDA déclaré, au-delà de 56 mois) ?",
             "options": [
               "Le VIH diminue et les LT4 augmentent",
               "Le VIH et les LT4 augmentent ensemble",
@@ -1116,7 +1116,7 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q6",
           "type": "mcq",
-          "prompt": "En phase III, selon les courbes de la leçon :",
+          "prompt": "Chez un patient infecté, on suit de la contamination à la mort la quantité de VIH, de LT4 et d'anticorps anti-VIH. Comment évoluent-elles en phase III (SIDA déclaré, au-delà de 56 mois) ?",
           "options": [
             "Le VIH diminue et les LT4 augmentent",
             "Le VIH et les LT4 augmentent ensemble",

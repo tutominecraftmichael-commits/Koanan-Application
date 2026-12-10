@@ -24,7 +24,6 @@ import {
 
 import { generateOptimizedStudyPlan, mergePreservingCompletedSessions, synchronizeSessionsWithExamCountdowns, setPlannerWorkload, replanFromToday, sanitizePollutedScheduleState, PLANNER_VERSION } from './services/plannerAlgorithm';
 import { transitionUserState } from './services/tierTransitionService';
-import { harmonizeAndDeduplicateSlots } from './services/pdfParserService';
 import {
   onFirebaseAuthStateChange,
   signOutReal,
@@ -71,7 +70,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, grantEnergy, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -92,10 +91,7 @@ import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, s
 import { studyGoalInfo } from './lib/studyGoals';
 import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
 import {
-  getServerKoneBattery,
   getTutorStatus,
-  rechargeKoneOnServer,
-  reportKoneMissedSessions,
   type TutorContext,
   type TutorStatus,
 } from './services/tutorApi';
@@ -106,12 +102,12 @@ import { getDisplayAvatar } from './lib/avatar';
 import { XpBurst } from './features/gamification/XpBurst';
 import { ExerciseFab } from './features/gamification/ExerciseFab';
 import { TutorFab } from './features/tutor/TutorFab';
-import {
-  clampKoneBattery,
-  KONE_BATTERY_DEFAULT,
-  rechargeKoneBattery,
-  settleKoneBatteryForMissedSessions,
-} from './lib/gamification/koneBattery';
+import { useCandle } from './features/v2/useCandle';
+import { CandleCelebration } from './features/v2/CandleCelebration';
+import { BreakSuggestion } from './features/v2/BreakSuggestion';
+// Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
+const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
+import { recordPlanLesson } from './lib/studyOrganizer';
 import { SeriesErrorBoundary } from './features/gamification/SeriesErrorBoundary';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
@@ -136,10 +132,9 @@ import { isLocalAdminEnvironment } from './lib/adminAccess';
 
 const loadAuthPage = () => import('./features/auth/AuthPage').then(m => m.AuthPage);
 const loadPdfUploadView = () => import('./features/schedule/PdfUploadView').then(m => m.PdfUploadView);
-const loadScheduleManager = () => import('./features/schedule/ScheduleManager').then(m => m.ScheduleManager);
 const loadSubjectManager = () => import('./features/subjects/SubjectManager').then(m => m.SubjectManager);
 const loadPlannerView = () => import('./features/planner/PlannerView').then(m => m.PlannerView);
-const loadAnalyticsDashboard = () => import('./features/analytics/AnalyticsDashboard').then(m => m.AnalyticsDashboard);
+const loadStatsPageV2 = () => import('./features/v2/StudyStats').then(m => m.StatsPageV2);
 const loadFocusMode = () => import('./features/focus/FocusMode').then(m => m.FocusMode);
 const loadMiniGamesHubView = () => import('./features/gamification/MiniGamesHubView').then((m) => m.MiniGamesHubView);
 const MiniGamesHubView = lazyView(loadMiniGamesHubView);
@@ -152,10 +147,9 @@ const HomeworkPhotoView = lazyView(() => import('./features/plus/HomeworkPhotoVi
 const StudyGoalSheet = lazyView(() => import('./features/plus/StudyGoalSheet').then((m) => m.StudyGoalSheet));
 const AuthPage = lazyView(loadAuthPage);
 const PdfUploadView = lazyView(loadPdfUploadView);
-const ScheduleManager = lazyView(loadScheduleManager);
 const SubjectManager = lazyView(loadSubjectManager);
 const PlannerView = lazyView(loadPlannerView);
-const AnalyticsDashboard = lazyView(loadAnalyticsDashboard);
+const StatsPageV2 = lazyView(loadStatsPageV2);
 const FocusMode = lazyView(loadFocusMode);
 const PresetModal = lazyView(() => import('./features/onboarding/PresetModal').then(m => m.PresetModal));
 const ProWizardView = lazyView(() => import('./features/pro/ProWizardView').then(m => m.ProWizardView));
@@ -163,8 +157,24 @@ const AdminDashboard = lazyView(() => import('./features/admin/AdminDashboard').
 const InteractiveTutorView = lazyView(() => import('./features/tutor/InteractiveTutorView').then(m => m.InteractiveTutorView));
 const ExamQcmView = lazyView(() => import('./features/exam/ExamQcmView').then(m => m.ExamQcmView));
 const ExamSujetView = lazyView(() => import('./features/exam/ExamSujetView').then(m => m.ExamSujetView));
-import type { StemSubjectId, CurriculumGradeLevel } from './lib/curriculum/types';
-import { formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
+// KONAN V2 : accueil (chemin du chapitre en cours) et section Matières (cartes + carte des chapitres)
+const loadHomeV2 = () => import('./features/v2/HomeV2').then(m => m.HomeV2);
+// Sac à dos des matières (en haut, à côté de l'avatar) : chargé à part, rien ne s'affiche avant
+const SubjectBackpack = React.lazy(() => import('./features/v2/SubjectBackpack').then(m => ({ default: m.SubjectBackpack })));
+const loadMatieresV2 = () => import('./features/v2/MatieresV2').then(m => m.MatieresV2);
+const HomeV2 = lazyView(loadHomeV2);
+const MatieresV2 = lazyView(loadMatieresV2);
+// Quêtes du jour : écran montré après une leçon quand une quête a avancé
+const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
+import type { LaunchLessonArgs } from './features/v2/MatieresV2';
+import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
+import { addQuestLesson, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
+import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
+import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
+import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
+import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
+import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
+import type { SubjectCardModel } from './lib/curriculum/mastery';
 
 export function App() {
   const [state, setState] = useState<AppState>(() => loadAppState());
@@ -179,6 +189,16 @@ export function App() {
   const setActiveView = useCallback((view: ActiveAppView) => {
     startTransition(() => setActiveViewState(view));
   }, []);
+  // Quêtes du jour : en sortant d'une leçon, l'écran « Quêtes du jour » montre les barres qui ont avancé
+  // (il se ferme tout seul si aucune quête n'a bougé)
+  const [questRecapOpen, setQuestRecapOpen] = useState(false);
+  const closeQuestRecap = useCallback(() => setQuestRecapOpen(false), []);
+  const prevViewRef = useRef<ActiveAppView>(activeView);
+  useEffect(() => {
+    const prev = prevViewRef.current;
+    prevViewRef.current = activeView;
+    if (prev === 'tutor' && activeView !== 'tutor') setQuestRecapOpen(true);
+  }, [activeView]);
   const [focusSession, setFocusSession] = useState<StudySession | null>(null);
   const [activeTutorSession, setActiveTutorSession] = useState<{
     subjectTitle: string;
@@ -187,7 +207,17 @@ export function App() {
     studySessionId?: string;
     durationMinutes?: number;
     pacingMethod?: string;
+    /** KONAN V2 : une mini-leçon choisie sur la carte de la matière */
+    focusPointId?: string;
+    focusSubCategory?: StemSubCategory;
+    /** Carte de matière (ex. « physique_chimie:chimie ») : allume la bougie de cette matière */
+    subjectKey?: string;
+    returnView?: ActiveAppView;
   } | null>(null);
+  // Matière à ouvrir dans la section Matières (depuis l'accueil V2)
+  const [matiereOpenKey, setMatiereOpenKey] = useState<string | null>(null);
+  // Onglet EDT (lot E) : grille de l'emploi du temps ouverte depuis « Mes séances » ; retour après l'envoi de l'EDT
+  const returnToEdtRef = useRef(false);
   // Séance de préparation au devoir : 30 questions ou sujet complet de 2 h
   const [activeExamSession, setActiveExamSession] = useState<{
     mode: 'qcm30' | 'sujet2h';
@@ -195,6 +225,8 @@ export function App() {
     subjectName: string;
     stemSubjectId: StemSubjectId;
     gradeLevel: CurriculumGradeLevel;
+    /** Devoir blanc lancé depuis la page d'un devoir : on y revient après. */
+    homework?: { subjectKey: string; id: string };
   } | null>(null);
   const [isPresetModalOpen, setIsPresetModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -684,10 +716,6 @@ export function App() {
     return () => clearTimeout(timer);
   }, [state]);
 
-  // Batterie KONÉ : séances ratées repérées ici, à signaler au serveur (qui tient la valeur de référence).
-  // Rempli dans la mise à jour d'état ci-dessous, envoyé par un effet plus bas (jamais d'appel réseau dans setState).
-  const pendingKoneMissedRef = useRef<Set<string>>(new Set());
-
   // Dynamic Real-Time Adaptability: Detect missed sessions of today and reschedule for evening catch-up
   useEffect(() => {
     // Never run catch-up checks if user is logged out or guest
@@ -698,23 +726,7 @@ export function App() {
       setState(prev => {
         // Strict guard: Never trigger reorganization toasts when user is logged out
         if (!prev.userAccount?.isLoggedIn && !prev.isDemoMode) return prev;
-        if (!prev.studySessions || prev.studySessions.length === 0) {
-          // Garantir que le champ koneBattery (défaut 100) est toujours initialisé sur tous les profils
-          if (typeof prev.koneBattery !== 'number') {
-            const nowIso = new Date().toISOString();
-            const initialized: AppState = {
-              ...prev,
-              koneBattery: KONE_BATTERY_DEFAULT,
-              koneBatteryUpdatedAt: nowIso,
-              ...(prev.userAccount ? { userAccount: { ...prev.userAccount, koneBattery: KONE_BATTERY_DEFAULT, koneBatteryUpdatedAt: nowIso } } : {}),
-            };
-            if (prev.userAccount?.googleId && !prev.isDemoMode) {
-              saveUserState(prev.userAccount.googleId, initialized);
-            }
-            return initialized;
-          }
-          return prev;
-        }
+        if (!prev.studySessions || prev.studySessions.length === 0) return prev;
 
         // RÈGLE STRICTE : Purger immédiatement les matières et sessions non académiques parasites (EPS, Sport, devoirs, etc.)
         const hasInvalidSubject = prev.subjects.some(s => isNonAcademicSubject(s.name));
@@ -773,46 +785,14 @@ export function App() {
             || s.examPrepMode !== baseSessions[idx]?.examPrepMode || s.title !== baseSessions[idx]?.title
         );
 
-        // Batterie KONÉ : on attend l'arrivée du cloud (si connecté) avant de compter une séance ratée,
-        // pour ne jamais pénaliser à tort une séance déjà faite sur un autre téléphone/ordinateur.
-        const canSettleBattery = !needsCloud || cloudReadyRef.current || cloudGaveUp;
-        const batterySettlement = canSettleBattery
-          ? settleKoneBatteryForMissedSessions(
-              prev,
-              finalSessions,
-              validSubjects,
-              prev.currentWeekMonday,
-              new Date(),
-            )
-          : null;
-        if (batterySettlement && batterySettlement.newlyMissedCount > 0 && !prev.isDemoMode) {
-          const known = new Set(prev.konePenalizedKeys || []);
-          for (const key of batterySettlement.konePenalizedKeys) {
-            if (!known.has(key)) pendingKoneMissedRef.current.add(key);
-          }
-        }
-
-        if (rescheduledCount > 0 || restoredCount > 0 || hasSessionDurationChange || hasInvalidSubject || hasInvalidSession || hasInvalidSlots || batterySettlement?.changed) {
-          // Mise à jour silencieuse de l'emploi du temps et de la batterie KONÉ
+        // KONAN V2 : plus de batterie KONÉ (ni séance ratée qui la vide) — la bougie bleue la remplace.
+        if (rescheduledCount > 0 || restoredCount > 0 || hasSessionDurationChange || hasInvalidSubject || hasInvalidSession || hasInvalidSlots) {
+          // Mise à jour silencieuse de l'emploi du temps
           const nextState: AppState = {
             ...prev,
             subjects: validSubjects,
             classSlots: cleanedSlots,
             studySessions: finalSessions,
-            ...(batterySettlement ? {
-              koneBattery: batterySettlement.koneBattery,
-              koneBatteryUpdatedAt: batterySettlement.koneBatteryUpdatedAt,
-              konePenalizedKeys: batterySettlement.konePenalizedKeys,
-              koneBaselineDate: batterySettlement.koneBaselineDate,
-              koneBaselineAt: batterySettlement.koneBaselineAt,
-              ...(prev.userAccount ? {
-                userAccount: {
-                  ...prev.userAccount,
-                  koneBattery: batterySettlement.koneBattery,
-                  koneBatteryUpdatedAt: batterySettlement.koneBatteryUpdatedAt,
-                },
-              } : {}),
-            } : {}),
           };
 
           if (prev.userAccount?.googleId && !prev.isDemoMode) {
@@ -878,10 +858,13 @@ export function App() {
       const retry = setInterval(register, 2 * 60 * 1000);
       const onVisible = () => { if (document.visibilityState === 'visible') register(); };
       document.addEventListener('visibilitychange', onVisible);
+      // Devoir noté ou modifié : le rappel du soir (J-3 à J-1) en parle
+      window.addEventListener('konan-homework-changed', register);
       return () => {
         clearTimeout(timer);
         clearInterval(retry);
         document.removeEventListener('visibilitychange', onVisible);
+        window.removeEventListener('konan-homework-changed', register);
       };
     }
   }, [
@@ -938,92 +921,17 @@ export function App() {
     updateGamification((prev) => spendEnergy(prev.gamification, exercisePlan));
     return true;
   };
-  // Message « +25 % » : préparé dans la mise à jour d'état, affiché une fois l'état réellement appliqué
-  // (une variable locale lue juste après setState restait souvent vide : React applique la mise à jour plus tard).
-  const pendingBatteryToastRef = useRef<string | null>(null);
-  useEffect(() => {
-    const msg = pendingBatteryToastRef.current;
-    if (!msg) return;
-    pendingBatteryToastRef.current = null;
-    showToast(msg, 4500);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.koneBattery, state.koneBatteryUpdatedAt]);
-  const handleRechargeKoneBattery = useCallback((activityLabel: string) => {
-    setState((prev) => {
-      const before = clampKoneBattery(prev.koneBattery, KONE_BATTERY_DEFAULT);
-      const after = rechargeKoneBattery(before, 1);
-      if (after === before && typeof prev.koneBattery === 'number') return prev;
-      const nowIso = new Date().toISOString();
-      if (after > before) {
-        pendingBatteryToastRef.current = `Batterie de KONÉ : ${after} % (+${after - before} % grâce à ta ${activityLabel}) !`;
-      }
-      const next: AppState = {
-        ...prev,
-        koneBattery: after,
-        koneBatteryUpdatedAt: nowIso,
-        ...(prev.userAccount ? {
-          userAccount: {
-            ...prev.userAccount,
-            koneBattery: after,
-            koneBatteryUpdatedAt: nowIso,
-          },
-        } : {}),
-      };
-      if (next.userAccount?.googleId && !next.isDemoMode) {
-        saveUserState(next.userAccount.googleId, next);
-      } else if (next.isDemoMode) {
-        saveDemoState(next);
-      }
-      return next;
-    });
-    // La valeur de référence est tenue par le serveur : il applique (ou refuse) la recharge, l'appli s'aligne
-    rechargeKoneOnServer().then((value) => { if (value !== null) adoptServerKoneBattery(value); });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  // Aligne l'affichage sur la batterie tenue par le serveur (seule valeur qui débloque ou bloque KONÉ)
-  const adoptServerKoneBattery = useCallback((value: number) => {
-    setState((prev) => {
-      if (prev.isDemoMode) return prev;
-      const v = clampKoneBattery(value, KONE_BATTERY_DEFAULT);
-      if (typeof prev.koneBattery === 'number' && clampKoneBattery(prev.koneBattery) === v) return prev;
-      const nowIso = new Date().toISOString();
-      const next: AppState = {
-        ...prev,
-        koneBattery: v,
-        koneBatteryUpdatedAt: nowIso,
-        ...(prev.userAccount ? { userAccount: { ...prev.userAccount, koneBattery: v, koneBatteryUpdatedAt: nowIso } } : {}),
-      };
-      if (next.userAccount?.googleId) saveUserState(next.userAccount.googleId, next);
-      return next;
-    });
-  }, []);
-
-  // Séances ratées repérées par le planning : signalées au serveur (chacune n'y est comptée qu'une fois)
-  useEffect(() => {
-    const keys = Array.from(pendingKoneMissedRef.current);
-    if (!keys.length) return;
-    pendingKoneMissedRef.current.clear();
-    reportKoneMissedSessions(keys).then((value) => {
-      if (value !== null) adoptServerKoneBattery(value);
-      else keys.forEach((k) => pendingKoneMissedRef.current.add(k)); // serveur injoignable : renvoyées au prochain passage
-    });
-  }, [state.konePenalizedKeys, adoptServerKoneBattery]);
-
   const handleFinishSeries =(mistakes: number, startedAt: Date, total: number): number => {
     const now = new Date();
     const preview = finishSeries(state.gamification, mistakes, startedAt, now, total);
     updateGamification((prev) => finishSeries(prev.gamification, mistakes, startedAt, now, total).gamification);
-    // +25 % de batterie KONÉ pour chaque mini-jeu / série d'exercices terminée
-    handleRechargeKoneBattery('série de mini-jeu');
     return preview.gained;
   };
   // Course aux Questions : le serveur a arbitré la partie et versé lui-même pièces et XP (ligue) ;
-  // l'appli met seulement à jour l'affichage (pièces, total d'XP) et la batterie de KONÉ.
+  // l'appli met seulement à jour l'affichage (pièces, total d'XP).
   const handleCourseFinished = (r: { won: boolean; xp: number; coins: number; gold: number | null }) => {
     if (typeof r.gold === 'number') setUserGold(r.gold);
     if (r.xp > 0) updateGamification((prev) => addServerXp(prev.gamification, r.xp, 'Course aux Questions gagnée'));
-    handleRechargeKoneBattery('partie de Course aux Questions');
   };
   const handleLoseSeries = useCallback((reason: string) => {
     updateGamification((prev) => loseSeries(prev.gamification, reason));
@@ -1039,6 +947,9 @@ export function App() {
   });
   const gamificationRef = useRef(state.gamification);
   gamificationRef.current = state.gamification;
+  const candleUidRef = useRef('local_student');
+  candleUidRef.current = state.userAccount?.googleId || 'local_student';
+  const candle = useCandle(state.userAccount?.googleId || 'local_student');
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
   // Cours guidés et entraînement : Seconde à Terminale ; ligue : ces classes plus LMD et BTS (au chronomètre)
@@ -1062,6 +973,8 @@ export function App() {
       setLeagueError(r.success ? '' : String(r.error || ''));
       if (!r.success) return;
       if (r.board) setLeagueBoard(r.board);
+      // Bougie et série comptées par le serveur (KONAN V2)
+      if (r.board?.candle) adoptServerCandle(candleUidRef.current, r.board.candle);
       if (typeof r.gold === 'number') setUserGold(r.gold);
       // Gains refusés par le serveur : avant, ils disparaissaient sans un mot (« mes XP ne comptent pas »)
       const refused = r.rejected || [];
@@ -1083,7 +996,8 @@ export function App() {
   useEffect(() => {
     if (!gamificationEnabled) return;
     const first = setTimeout(syncLeague, pendingCount ? 1500 : 3000);
-    const every = setInterval(syncLeague, 2 * 60 * 1000);
+    // Seulement appli visible : la ligue montre « en ligne » (point vert) à partir de ces synchronisations
+    const every = setInterval(() => { if (document.visibilityState === 'visible') syncLeague(); }, 2 * 60 * 1000);
     const onVisible = () => { if (document.visibilityState === 'visible') syncLeague(); };
     document.addEventListener('visibilitychange', onVisible);
     return () => {
@@ -1116,13 +1030,6 @@ export function App() {
     getTutorStatus().then((s) => { if (alive) setTutorStatus(s); });
     return () => { alive = false; };
   }, [subscriptionAccount, subscriptionTierKey]);
-  // Batterie de KONÉ : à la connexion, l'appli reprend la valeur tenue par le serveur (Gratuit, Pro et Plus)
-  useEffect(() => {
-    if (!subscriptionAccount) return;
-    let alive = true;
-    getServerKoneBattery().then((value) => { if (alive && value !== null) adoptServerKoneBattery(value); });
-    return () => { alive = false; };
-  }, [subscriptionAccount, adoptServerKoneBattery]);
   // Réservé aux abonnés KONAN Pro (rappel du fondateur, 2026-11-23) : un élève Gratuit ne voit ni la peluche,
   // ni les boutons « Je ne comprends pas » (le serveur refuse aussi tout élève sans abonnement payé).
   const tutorAvailable = Boolean(tutorStatus?.enabled && tutorStatus.paid);
@@ -1154,6 +1061,16 @@ export function App() {
     }
   }, [state.gold, questState]);
 
+  // Quêtes du jour : le serveur vient de verser des pièces → compteur à jour tout de suite
+  useEffect(() => {
+    const onGold = (e: Event) => {
+      const gold = (e as CustomEvent<{ gold?: number }>).detail?.gold;
+      if (typeof gold === 'number' && Number.isFinite(gold)) setUserGold(gold);
+    };
+    window.addEventListener(GOLD_EVENT, onGold);
+    return () => window.removeEventListener(GOLD_EVENT, onGold);
+  }, []);
+
   const reloadAvatar = useCallback(async () => {
     if (!subscriptionAccount || !auth?.currentUser) return;
     const r = await fetchAvatarState();
@@ -1167,6 +1084,21 @@ export function App() {
       }
     }
   }, [subscriptionAccount]);
+
+  // Coffre du jour ouvert : énergie ajoutée tout de suite dans l'appli, tenue gagnée rechargée
+  useEffect(() => {
+    const onChest = (e: Event) => {
+      const chest = (e as CustomEvent<{ chest?: { kind?: string; energy?: number | 'full' } }>).detail?.chest;
+      if (chest?.kind === 'energy' && chest.energy !== undefined) {
+        updateGamification((prev) => grantEnergy(prev.gamification, chest.energy as number | 'full'));
+      } else if (chest?.kind === 'skin') {
+        void reloadAvatar();
+      }
+    };
+    window.addEventListener(CHEST_EVENT, onChest);
+    return () => window.removeEventListener(CHEST_EVENT, onChest);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [reloadAvatar]);
 
   const openAvatarEditor = useCallback((tab: EditorTab = 'skin') => {
     setAvatarEditorTab(tab);
@@ -1434,8 +1366,17 @@ export function App() {
   // pour qu'elles s'ouvrent instantanément. Seuls les cours guidés (trop lourds) attendent la séance.
   useEffect(() => {
     prefetchViews([
-      loadAuthPage, loadPlannerView, loadScheduleManager,
-      loadSubjectManager, loadFocusMode, loadAnalyticsDashboard, loadPdfUploadView,
+      loadAuthPage, loadPlannerView,
+      loadSubjectManager, loadFocusMode, loadStatsPageV2, loadPdfUploadView,
+      loadHomeV2, loadMatieresV2,
+      // 2026-12-10 (« les sections durent à charger ») : onglets de la barre du bas et la leçon elle-même
+      () => import('./features/v2/TimetableV2'),
+      () => import('./features/v2/DailyQuests'),
+      () => import('./features/v2/SubjectBackpack'),
+      () => import('./features/v2/ActivityFeed'),
+      () => import('./features/v2/StreakPage'),
+      () => import('./features/tutor/InteractiveTutorView'),
+      () => import('./lib/curriculum/mastery'),
     ]);
   }, []);
 
@@ -1705,7 +1646,8 @@ export function App() {
       const rawPendingOnboarding = sessionStorage.getItem('konan_pending_onboarding_payload');
       if (rawPendingOnboarding) {
         const parsedOnboarding = JSON.parse(rawPendingOnboarding);
-        if (parsedOnboarding && Array.isArray(parsedOnboarding.subjects) && parsedOnboarding.subjects.length > 0) {
+        // KONAN V2 : inscription sans emploi du temps (la classe suffit ; BTS peut n'avoir aucune matière à cours)
+        if (parsedOnboarding && Array.isArray(parsedOnboarding.subjects) && (parsedOnboarding.subjects.length > 0 || parsedOnboarding.preferences?.gradeLevel)) {
           userState.subjects = parsedOnboarding.subjects;
           userState.classSlots = parsedOnboarding.classSlots || [];
           userState.studySessions = parsedOnboarding.studySessions || [];
@@ -1754,7 +1696,7 @@ export function App() {
     userState.isDemoMode = false;
 
     // Sauvegarder immédiatement l'état local pour que tout rafraîchissement conserve l'emploi du temps extrait
-    if (userState.completedOnboarding && userState.subjects.length > 0) {
+    if (userState.completedOnboarding && (userState.subjects.length > 0 || onboardingPlanTier)) {
       await saveUserState(profile.googleId, userState);
     }
 
@@ -1823,7 +1765,9 @@ export function App() {
           setIsSubscriptionOpen(true);
           return;
         }
-        setActiveView('pro-wizard');
+        // KONAN V2 : plus de guide « EDT Pro », retour à l'accueil
+        showToast(planId === 'plus' ? 'Tu es déjà sur KONAN Plus.' : 'Tu es déjà sur KONAN Pro.');
+        setActiveView('dashboard');
         return;
       }
       // Paiement ouvert dans l'appli mais réponse du serveur pas encore là (ou KONAN_PAYMENTS pas encore
@@ -1842,7 +1786,7 @@ export function App() {
           planTier: planId,
         } : undefined,
       }));
-      setActiveView('pro-wizard');
+      setActiveView('dashboard');
       return;
     }
 
@@ -2330,6 +2274,8 @@ export function App() {
           academicLevel: effectiveAcademicLevel,
           gradeLevel: effectiveGradeLevel,
           country: effectiveCountry,
+          // Un nouvel emploi du temps ne change pas le rythme choisi dans « Mes séances »
+          v2Organizer: payload.preferences.v2Organizer || prev.preferences?.v2Organizer,
         },
         studySessions: sanitizedSessions,
         logs: [],
@@ -2369,8 +2315,36 @@ export function App() {
       return;
     }
 
-    showToast('Emploi du temps synchronisé & planning d’étude optimisé généré !');
+    // Envoyé depuis « Mes séances » (onglet EDT) : on y revient, le plan tient compte des cours
+    if (returnToEdtRef.current) {
+      returnToEdtRef.current = false;
+      showToast(cleanPayload.classSlots.length > 0 ? 'Emploi du temps enregistré : ton plan tient compte de tes cours.' : 'Aucun cours trouvé dans ce document.');
+      setActiveView('schedule');
+      return;
+    }
+    showToast(cleanPayload.classSlots.length > 0
+      ? 'Emploi du temps synchronisé & planning d’étude optimisé généré !'
+      : 'Bienvenue sur KONAN ! Choisis une matière et commence ta première mini-leçon.');
     setActiveView('dashboard');
+  };
+
+  /** EDT (2026-12-09) : cours ajouté, modifié ou supprimé à la main dans la grille de la semaine. */
+  const handleSaveTimetable = (newSubjects: Subject[], newSlots: ClassSlot[]) => {
+    if (state.isDemoMode) return;
+    const updatedPlan = generateOptimizedStudyPlan(newSubjects, newSlots, state.preferences, effectivePlanTier);
+    setState(prev => {
+      const nextState: AppState = {
+        ...prev,
+        subjects: newSubjects,
+        classSlots: newSlots,
+        studySessions: mergePreservingCompletedSessions(prev.studySessions, updatedPlan),
+      };
+      if (prev.userAccount?.googleId && !prev.isDemoMode) {
+        saveUserState(prev.userAccount.googleId, nextState);
+      }
+      return nextState;
+    });
+    showToast('Emploi du temps enregistré.');
   };
 
   const handleUpdateSubjects = (newSubjects: Subject[]) => {
@@ -2392,24 +2366,6 @@ export function App() {
       return nextState;
     });
     showToast('Matières mises à jour et planning recalculé !');
-  };
-
-  const handleUpdateClassSlots = (newSlots: ClassSlot[]) => {
-    const harmonized = harmonizeAndDeduplicateSlots(newSlots);
-    const updatedPlan = generateOptimizedStudyPlan(state.subjects, harmonized, state.preferences, effectivePlanTier);
-    setState(prev => {
-      const mergedSessions = mergePreservingCompletedSessions(prev.studySessions, updatedPlan);
-      const nextState: AppState = {
-        ...prev,
-        classSlots: harmonized,
-        studySessions: mergedSessions,
-      };
-      if (prev.userAccount?.googleId && !prev.isDemoMode) {
-        saveUserState(prev.userAccount.googleId, nextState);
-      }
-      return nextState;
-    });
-    showToast("Emploi du temps mis à jour avec succès !");
   };
 
   /**
@@ -2451,6 +2407,11 @@ export function App() {
     });
     showToast("Préférences d'étude enregistrées !");
   };
+
+  // En quittant l'onglet EDT, il se rouvrira sur « Mes séances »
+  useEffect(() => {
+    if (activeView !== 'schedule' && activeView !== 'upload-schedule') returnToEdtRef.current = false;
+  }, [activeView]);
 
   const handleUpdateProfile = (updated: {
     name: string;
@@ -2767,6 +2728,99 @@ export function App() {
    * Callback de complétion du Tuteur Interactif Duolingo / Séries de préparation examen :
    * Valide la séance, incrémente les statistiques et affiche la célébration avec le temps exact réalisé.
    */
+  /** KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. */
+  const handleLaunchMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
+    const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
+    if (!grade) {
+      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil pour ouvrir tes cours.', 6000);
+      return;
+    }
+    // L'accueil restera sur ce volet (Géométrie, Histoire…) après la leçon
+    rememberLastVolet(card.key, volet);
+    setActiveTutorSession({
+      subjectTitle: card.tutorTitle,
+      stemSubjectId: card.subjectId,
+      gradeLevel: grade,
+      durationMinutes: 25,
+      focusPointId: pointId,
+      focusSubCategory: volet,
+      subjectKey: card.key,
+      returnView: activeView === 'matieres' ? 'matieres' : 'dashboard',
+    });
+    setActiveView('tutor');
+    soundFX.playCheckmarkPop();
+  };
+
+  /** Page d'un devoir (quête du devoir à l'accueil ou dans l'EDT, devoir touché dans l'EDT). */
+  const openHomeworkPage = (subjectKey: string, homeworkId: string) => {
+    requestOpenHomework(subjectKey, homeworkId);
+    setMatiereOpenKey(subjectKey);
+    setActiveView('matieres');
+  };
+
+  /**
+   * Devoir blanc d'un devoir de « Mes devoirs » : série de 30 questions ou sujet complet de 2 h (écrans de
+   * l'ancienne préparation). Mêmes règles d'accès : préparation = KONAN Pro/Plus ; en Terminale, les séries
+   * de 30 questions (0 coût IA) sont gratuites.
+   */
+  const handleLaunchHomeworkMock = ({ card, hw, mode }: { card: SubjectCardModel; hw: HomeworkItem; mode: MockMode }) => {
+    const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
+    if (!grade) {
+      showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil.', 6000);
+      return;
+    }
+    const isPaidPlan = effectivePlanTier === 'pro' || effectivePlanTier === 'plus';
+    if (!isPaidPlan && !(isTerminaleExamGrade(grade) && mode === 'qcm30')) {
+      showToast(mode === 'sujet2h'
+        ? 'Le sujet complet de 2 h, corrigé par KONAN, fait partie de KONAN Pro.'
+        : 'Le devoir blanc fait partie de KONAN Pro.', 5500);
+      setIsPlansOpen(true);
+      return;
+    }
+    const today = localYmdOf(new Date());
+    const label = homeworkTitle(hw.kind, card.title);
+    const session = {
+      id: mockSessionId(hw.id, mode, today),
+      subjectId: card.key,
+      title: label,
+      description: '',
+      date: today,
+      dayOfWeek: (new Date().getDay() + 6) % 7,
+      startTime: '',
+      endTime: '',
+      durationMinutes: EXAM_PREP_DURATIONS[mode],
+      type: 'exam_simulation',
+      completed: false,
+      isExamPrep: true,
+      examPrepMode: mode,
+      examChapterIds: hw.chapterIds,
+      examDaysRemaining: Math.max(0, daysUntil(hw.date)),
+      examType: 'devoir',
+    } as unknown as StudySession;
+    setActiveExamSession({
+      mode,
+      session,
+      subjectName: card.title,
+      stemSubjectId: card.subjectId,
+      gradeLevel: grade,
+      homework: { subjectKey: card.key, id: hw.id },
+    });
+    setActiveView('exam');
+    soundFX.playCheckmarkPop();
+  };
+
+  /** Fin (ou sortie) d'un devoir blanc : retour sur la page du devoir. */
+  const finishHomeworkMock = (exam: NonNullable<typeof activeExamSession>, completed: boolean) => {
+    if (!exam.homework) return false;
+    if (completed) {
+      markMockDone(state.userAccount?.googleId || 'local_student', exam.homework.id, exam.mode);
+      showToast(exam.mode === 'qcm30' ? 'Devoir blanc terminé. Revois tes erreurs : KONAN te les reposera.' : 'Devoir blanc corrigé. Bravo pour l’effort !', 5000);
+    }
+    setActiveExamSession(null);
+    openHomeworkPage(exam.homework.subjectKey, exam.homework.id);
+    return true;
+  };
+
   const handleCompleteTutorSession = (studySessionId?: string, durationSec?: number, mistakes?: number, noXp?: boolean) => {
     if (studySessionId) {
       handleToggleSessionComplete(studySessionId, true, mistakes, noXp);
@@ -2835,9 +2889,6 @@ export function App() {
 
     setFocusSession(null);
     setActiveView('dashboard');
-    if (!gradeHasGuidedCourses) {
-      handleRechargeKoneBattery('séance de révision');
-    }
   };
 
   const handleContinueNewCycle = () => {
@@ -3010,6 +3061,16 @@ export function App() {
             unlimited: hasUnlimitedEnergy(exercisePlan),
           } : null}
           onOpenExercises={() => setIsExerciseOpen(true)}
+          leagueDivision={leagueBoard?.division ?? null}
+          subjectBackpack={gradeHasGuidedCourses ? (
+            <Suspense fallback={null}>
+              <SubjectBackpack
+                userId={state.userAccount?.googleId || 'local_student'}
+                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+                onPicked={() => { if (activeView !== 'dashboard') setActiveView('dashboard'); }}
+              />
+            </Suspense>
+          ) : null}
           totalStudySessions={state.studySessions?.length || 0}
           completedSessions={state.studySessions ? state.studySessions.filter(s => s.completed).length : 0}
           pendingInvitations={pendingInvitations}
@@ -3098,7 +3159,7 @@ export function App() {
               initialAcademicLevel={state.userAccount?.academicLevel || state.academicLevel}
               initialGradeLevel={(state.userAccount?.gradeLevel || state.preferences?.gradeLevel) as any}
               onApplyExtractedSchedule={handleApplyExtractedSchedule}
-              onCancel={() => setActiveView('dashboard')}
+              onCancel={() => setActiveView(returnToEdtRef.current ? 'schedule' : 'dashboard')}
               onViewPricing={handleViewPricing}
               onUpgradeToPro={() => handleSelectPlan('pro')}
             />
@@ -3141,8 +3202,43 @@ export function App() {
           )
         )}
 
-        {/* Dashboard: STRICTLY PROTECTED */}
-        {activeView === 'dashboard' && (
+        {/* KONAN V2 : Accueil = chapitre en cours + chemin des mini-leçons + KONAN */}
+        {activeView === 'dashboard' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+          <HomeV2
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            studentName={effectiveStudentName}
+            onLaunchLesson={handleLaunchMapLesson}
+            onOpenSubject={(key) => { setMatiereOpenKey(key); setActiveView('matieres'); }}
+            onToast={(m) => showToast(m, 4000)}
+            subjects={state.subjects}
+            classSlots={state.classSlots}
+            onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
+            onOpenHomework={openHomeworkPage}
+          />
+        )}
+
+        {/* KONAN V2 : Matières (cartes, maîtrise en %, chapitres et mini-leçons) */}
+        {activeView === 'matieres' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+          <MatieresV2
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            classLabel={effectiveClassLabel}
+            xpBySubject={state.gamification?.xpBySubject}
+            openKey={matiereOpenKey}
+            onOpenKeyConsumed={() => setMatiereOpenKey(null)}
+            onLaunchLesson={handleLaunchMapLesson}
+            onUnlockPassed={(info) => {
+              updateGamification((prev) => awardUnlockTest(prev.gamification, info).gamification);
+            }}
+            onHomeworkPhoto={plusAccess && subscriptionAccount ? () => setActiveView('devoir-photo') : undefined}
+            onHomeworkMock={handleLaunchHomeworkMock}
+            onToast={(m) => showToast(m, 4000)}
+          />
+        )}
+
+        {/* Ancien tableau de bord (séances du jour, devoirs, Plus…), rangé dans « … » */}
+        {(activeView === 'overview' || (activeView === 'dashboard' && !(state.userAccount?.isLoggedIn || state.isDemoMode))) && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
             <>
             {state.userAccount?.isLoggedIn && !state.isDemoMode && (
@@ -3210,25 +3306,18 @@ export function App() {
         {/* Schedule: STRICTLY PROTECTED */}
         {activeView === 'schedule' && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <ScheduleManager
-              studentName={effectiveStudentName}
-              academicLevel={effectiveClassLabel}
+            <TimetableV2
+              userId={state.userAccount?.googleId || 'local_student'}
+              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
               subjects={state.subjects}
               classSlots={state.classSlots}
-              studySessions={state.studySessions}
-              preferences={state.preferences}
               isDemoMode={state.isDemoMode}
-              planTier={effectivePlanTier}
-              onUpdateClassSlots={handleUpdateClassSlots}
-              onUpdateSubjects={handleUpdateSubjects}
-              onUpdatePreferences={handleUpdatePreferences}
-              onTriggerPlanner={() => setActiveView('planner')}
-              onNavigate={handleNavigate}
-              onViewPricing={handleViewPricing}
-              onUpgradeToPro={() => handleSelectPlan('pro')}
-              onOpenPresetModal={() => {
-                if (state.isDemoMode) setIsPresetModalOpen(true);
-              }}
+              onUploadSchedule={() => { returnToEdtRef.current = true; handleNavigate('upload-schedule'); }}
+              // Une quête de l'EDT ouvre l'accueil sur sa matière (chapitre en cours + mini-leçons)
+              onOpenSubject={(key) => { rememberLastSubject(key); setActiveView('dashboard'); }}
+              onSaveTimetable={handleSaveTimetable}
+              onOpenHomework={openHomeworkPage}
+              onToast={(m) => showToast(m, 5000)}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
@@ -3344,18 +3433,54 @@ export function App() {
             studySessionId={activeTutorSession.studySessionId}
             durationMinutes={activeTutorSession.durationMinutes}
             pacingMethod={activeTutorSession.pacingMethod}
+            focusPointId={activeTutorSession.focusPointId}
+            focusSubCategory={activeTutorSession.focusSubCategory}
             onExit={() => {
+              const back = activeTutorSession.returnView || 'dashboard';
+              if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
               setActiveTutorSession(null);
-              setActiveView('dashboard');
+              setActiveView(back);
             }}
             onSessionCompleted={(sessionId, stats) => {
+              if (activeTutorSession.focusPointId) {
+                // Mini-leçon de la carte : retour là où l'élève était (accueil ou carte de la matière)
+                const back = activeTutorSession.returnView || 'dashboard';
+                if (back === 'matieres' && activeTutorSession.subjectKey) setMatiereOpenKey(activeTutorSession.subjectKey);
+                setActiveTutorSession(null);
+                setActiveView(back);
+                return;
+              }
               handleCompleteTutorSession(sessionId, undefined, stats?.mistakes);
             }}
             // KONAN Pro : « Explique à KONAN » (Feynman) après chaque mini-leçon ; il faut un compte connecté (serveur)
             canExplain={(effectivePlanTier === 'pro' || effectivePlanTier === 'plus') && Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
             // « Je ne comprends pas » dans la leçon : KONAN part de cette notion et de ce que dit le cours
             onNotUnderstood={tutorAvailable ? (context) => setTutorOpen({ context }) : undefined}
-            onMiniLessonCompleted={() => handleRechargeKoneBattery('mini-leçon')}
+            onMiniLessonCompleted={(pointId, stats) => {
+              // Bougie bleue : une matière de plus aujourd'hui (Physique et Chimie comptent séparément),
+              // puis XP de la mini-leçon × la bougie, recomptés par le serveur de la ligue
+              const id = activeTutorSession.stemSubjectId;
+              const key = activeTutorSession.subjectKey
+                || (id === 'physique_chimie' || id === 'histoire_geo' ? `${id}:${stats.subCategory}` : id);
+              const uid = state.userAccount?.googleId || 'local_student';
+              const { after } = recordCandleActivity(uid, key);
+              const firstTimeToday = markPointDoneToday(uid, pointId);
+              recordPlanLesson(uid, key, pointId); // objectif du jour de « Mes séances »
+              if (stats.total > 0) {
+                // Quêtes du jour : la mini-leçon compte pour sa matière (le serveur n'en valide qu'à partir de 2 étapes)
+                if (stats.total >= 2) addQuestLesson(uid, key);
+                updateGamification((prev) => awardMiniLesson(prev.gamification, {
+                  subjectKey: key,
+                  pointId,
+                  total: stats.total,
+                  firstTry: stats.firstTry,
+                  seconds: stats.seconds,
+                  inSession: !activeTutorSession.focusPointId,
+                  multiplier: Math.max(1, after),
+                  firstTimeToday,
+                }).gamification);
+              }
+            }}
             onOpenMiniGames={() => setIsExerciseOpen(true)}
           />
         )}
@@ -3370,10 +3495,12 @@ export function App() {
               stemSubjectId={activeExamSession.stemSubjectId}
               gradeLevel={activeExamSession.gradeLevel}
               onExit={() => {
+                if (finishHomeworkMock(activeExamSession, false)) return;
                 setActiveExamSession(null);
                 setActiveView('dashboard');
               }}
               onComplete={(sessionId, durationSec, mistakes) => {
+                if (finishHomeworkMock(activeExamSession, true)) return;
                 setActiveExamSession(null);
                 handleCompleteTutorSession(sessionId, durationSec, mistakes);
               }}
@@ -3387,10 +3514,12 @@ export function App() {
               stemSubjectId={activeExamSession.stemSubjectId}
               gradeLevel={activeExamSession.gradeLevel}
               onExit={() => {
+                if (finishHomeworkMock(activeExamSession, false)) return;
                 setActiveExamSession(null);
                 setActiveView('dashboard');
               }}
               onComplete={(sessionId: string, opts?: { noXp?: boolean }) => {
+                if (finishHomeworkMock(activeExamSession, true)) return;
                 setActiveExamSession(null);
                 handleCompleteTutorSession(sessionId, undefined, undefined, opts?.noXp);
               }}
@@ -3444,12 +3573,10 @@ export function App() {
         {/* Analytics: STRICTLY PROTECTED */}
         {activeView === 'analytics' && (
           (state.userAccount?.isLoggedIn || state.isDemoMode) ? (
-            <AnalyticsDashboard
-              subjects={state.subjects}
-              studySessions={state.studySessions}
-              logs={state.logs}
-              preferences={state.preferences}
-              weeklySummaries={state.weeklySummaries}
+            <StatsPageV2
+              userId={state.userAccount?.googleId || 'local_student'}
+              grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+              xpBySubject={state.gamification?.xpBySubject}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
@@ -3498,28 +3625,36 @@ export function App() {
         </button>
       )}
 
-      {/* Peluche KONÉ + dessin de batterie juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
-      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
+      {/* KONAN V2 : animation centrée quand la bougie bleue change d'état */}
+      <CandleCelebration />
+      {/* Lot E : suggestion de pause après 45 min de travail continu (ou erreurs en série tard le soir) */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
+        <BreakSuggestion
+          userId={state.userAccount?.googleId || 'local_student'}
+          suppressed={Boolean(activeTutorSession && ['pomodoro', 'time_blocking', 'deep_work'].includes(String(activeTutorSession.pacingMethod || '')))}
+        />
+      )}
+
+      {/* Peluche KONÉ + bougie du jour juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'matieres', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <TutorFab
-          battery={clampKoneBattery(state.koneBattery, KONE_BATTERY_DEFAULT)}
+          candleLevel={candle.level}
           canChat={tutorAvailable}
           studentName={effectiveStudentName}
           onOpen={tutorAvailable ? () => setTutorOpen({}) : undefined}
-          onRecharge={() => {
-            if (gamificationEnabled && gradeHasGuidedCourses && (hasUnlimitedEnergy(exercisePlan) || energyNow(state.gamification).energy > 0)) {
-              setIsExerciseOpen(true);
-              return;
-            }
-            const todayIdx = (new Date().getDay() + 6) % 7;
-            const nextToday = state.studySessions.find((s) => !s.completed && s.dayOfWeek === todayIdx);
-            if (nextToday) {
-              void handleStartFocusSession(nextToday);
-              return;
-            }
-            setActiveView('planner');
-            showToast('Lance une mini-leçon ou un mini-jeu pour recharger la batterie de KONÉ (+25 %) !', 4500);
-          }}
+          onLightCandle={() => setActiveView('dashboard')}
         />
+      )}
+      {questRecapOpen && (
+        <Suspense fallback={null}>
+          <DailyQuestsRecap
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            subjects={state.subjects}
+            classSlots={state.classSlots}
+            onClose={closeQuestRecap}
+          />
+        </Suspense>
       )}
       {tutorOpen && tutorStatus && subscriptionAccount && (
         <Suspense fallback={null}>
@@ -3533,28 +3668,7 @@ export function App() {
             limit={tutorStatus.limit}
             voiceRemaining={tutorStatus.voiceRemaining}
             goalLabel={studyGoalInfo(studyGoal)?.short}
-            koneBattery={clampKoneBattery(state.koneBattery, KONE_BATTERY_DEFAULT)}
-            koneBatteryUpdatedAt={state.koneBatteryUpdatedAt}
-            onServerStrike={() => adoptServerKoneBattery(0)}
-            onCalmKone={() => {
-              setTutorOpen(null);
-              if (activeView === 'tutor') {
-                showToast('Termine cette mini-leçon pour calmer KONÉ (+25 % de batterie) !', 4500);
-                return;
-              }
-              if (gamificationEnabled && gradeHasGuidedCourses && (hasUnlimitedEnergy(exercisePlan) || energyNow(state.gamification).energy > 0)) {
-                setIsExerciseOpen(true);
-                return;
-              }
-              const todayIdx = (new Date().getDay() + 6) % 7;
-              const nextToday = state.studySessions.find((s) => !s.completed && s.dayOfWeek === todayIdx);
-              if (nextToday) {
-                void handleStartFocusSession(nextToday);
-                return;
-              }
-              setActiveView('planner');
-              showToast('Lance une mini-leçon ou une séance pour calmer KONÉ (+25 %) !', 4500);
-            }}
+            candleLevel={candle.level}
             onRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, remaining: n } : s))}
             onVoiceRemainingChange={(n) => setTutorStatus((s) => (s ? { ...s, voiceRemaining: n } : s))}
             plus={tutorStatus.plus}
@@ -3820,7 +3934,7 @@ export function App() {
                 });
                 setIsSubscriptionOpen(false);
                 showToast(info.status.provisional ? 'Bienvenue dans KONAN Pro ! Ton paiement sera vérifié.' : 'Paiement confirmé : bienvenue dans KONAN Pro !');
-                setActiveView('pro-wizard');
+                setActiveView('dashboard');
               }
             }}
           />

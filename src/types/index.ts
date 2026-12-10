@@ -87,6 +87,8 @@ export interface StudyPreferences {
   /** Pays de l'élève (code « CI », « GH »…, voir lib/country). Absent = ancien compte = Côte d'Ivoire. */
   country?: string;
   targetDailyStudyMinutes: number;
+  /** KONAN V2 (lot E) : organisation facultative des séances (rythme par jour). Absent = mode libre. */
+  v2Organizer?: { enabled: boolean; rhythm: 15 | 30 | 60; updatedAt: string };
   chronotype: Chronotype;
   pacing: StudyPacing;
   combinedPacings?: StudyPacing[]; // Option KONAN PRO : jusqu'à 3 méthodes combinées simultanément
@@ -273,12 +275,14 @@ export interface GamificationState {
   seriesChain?: { count: number; lastEndAt: string };
   /** Gains d'XP pas encore confirmés par le serveur de la ligue (envoyés dès que possible) */
   pendingEvents?: LeagueEvent[];
+  /** KONAN V2 : XP gagnés par matière (clé de carte : « maths », « physique_chimie:chimie »…), pour les statistiques */
+  xpBySubject?: Record<string, number>;
 }
 
 /** Gain d'XP envoyé au serveur de la ligue, qui le vérifie et le recompte. */
 export interface LeagueEvent {
   id: string;
-  kind: 'lesson' | 'series';
+  kind: 'lesson' | 'series' | 'minilesson' | 'unlock';
   amount: number;
   at: number; // ms
   durationMinutes?: number;
@@ -286,6 +290,15 @@ export interface LeagueEvent {
   questions?: number;
   mistakes?: number;
   seconds?: number;
+  /** KONAN V2 (mini-leçon) : matière de la bougie, mini-leçon, score réel, faite dans une séance du planning */
+  subjectKey?: string;
+  pointId?: string;
+  total?: number;
+  firstTry?: number;
+  inSession?: boolean;
+  /** KONAN V2 (test de déblocage) : chapitre ouvert et bonnes réponses sur `total` */
+  chapterId?: string;
+  correct?: number;
 }
 
 export interface UserStreak {
@@ -306,8 +319,12 @@ export type ActiveAppView =
   | 'plan-objectif'
   | 'auth'
   | 'upload-schedule'
-  | 'dashboard' 
-  | 'schedule' 
+  | 'dashboard'
+  /** KONAN V2 : cartes des matières + carte des chapitres (maîtrise en %) */
+  | 'matieres'
+  /** Ancien tableau de bord (planning du jour, devoirs, Plus…), rangé dans « … » */
+  | 'overview'
+  | 'schedule'
   | 'subjects' 
   | 'planner' 
   | 'analytics'

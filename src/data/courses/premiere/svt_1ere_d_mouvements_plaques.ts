@@ -18,7 +18,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "order": 1,
       "title": "Zones sismiques et volcaniques et notion de plaque lithosphérique",
       "summary": "Identifier les plaques à partir de la répartition des séismes et des volcans et définir la plaque lithosphérique.",
-      "conceptExplanation": "On observe sur la carte du monde que les volcans se trouvent au niveau des bordures de l’océan Pacifique, dans la zone axiale des océans Atlantique et Indien, au sud de l’Europe, autour de l’Arabie saoudite, dans la corne de l’Afrique et au niveau des bordures des îles situées près des côtes sud de l’Asie.\nLes séismes se trouvent dans les zones axiales des océans Atlantique et Indien, en bordure de la côte ouest de l’Amérique, au sud de l’Europe, autour de l’Arabie saoudite, dans la corne de l’Afrique et au niveau des îles situées près des côtes sud de l’Asie.\nLes séismes et les volcans sont donc localisés dans les mêmes zones : la zone circum-pacifique, la zone des dorsales océaniques et la zone allant des Açores à la fosse de Java en passant par la Méditerranée.\nCette répartition indique que la lithosphère est constituée de zones instables à fortes activités sismiques et volcaniques, qui subdivisent la lithosphère en de vastes zones stables appelées plaques lithosphériques.\nUne plaque lithosphérique est une vaste surface rigide, stable et mobile de la lithosphère délimitée par une zone active et instable.",
+      "conceptExplanation": "À l’échelle du monde, les volcans se trouvent au niveau des bordures de l’océan Pacifique, dans la zone axiale des océans Atlantique et Indien, au sud de l’Europe, autour de l’Arabie saoudite, dans la corne de l’Afrique et au niveau des bordures des îles situées près des côtes sud de l’Asie.\nLes séismes se trouvent dans les zones axiales des océans Atlantique et Indien, en bordure de la côte ouest de l’Amérique, au sud de l’Europe, autour de l’Arabie saoudite, dans la corne de l’Afrique et au niveau des îles situées près des côtes sud de l’Asie.\nLes séismes et les volcans sont donc localisés dans les mêmes zones : la zone circum-pacifique, la zone des dorsales océaniques et la zone allant des Açores à la fosse de Java en passant par la Méditerranée.\nCette répartition indique que la lithosphère est constituée de zones instables à fortes activités sismiques et volcaniques, qui subdivisent la lithosphère en de vastes zones stables appelées plaques lithosphériques.\nUne plaque lithosphérique est une vaste surface rigide, stable et mobile de la lithosphère délimitée par une zone active et instable.",
       "keyRule": "Séismes et volcans se concentrent dans les mêmes zones instables, qui délimitent les plaques lithosphériques.",
       "formulas": [],
       "workedExample": {
@@ -105,7 +105,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q4",
             "type": "mcq",
-            "prompt": "Parmi les plaques suivantes, laquelle est une plaque mineure citée dans la leçon ?",
+            "prompt": "Parmi ces plaques lithosphériques, laquelle est une plaque mineure ?",
             "options": [
               "La plaque africaine",
               "La plaque pacifique",
@@ -234,7 +234,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q4",
           "type": "mcq",
-          "prompt": "Parmi les plaques suivantes, laquelle est une plaque mineure citée dans la leçon ?",
+          "prompt": "Parmi ces plaques lithosphériques, laquelle est une plaque mineure ?",
           "options": [
             "La plaque africaine",
             "La plaque pacifique",
@@ -431,7 +431,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q6",
             "type": "mcq",
-            "prompt": "La tectonique des plaques est définie dans la leçon comme :",
+            "prompt": "L’accrétion à la dorsale entraîne l’expansion des fonds océaniques. Comment définit-on la tectonique des plaques ?",
             "options": [
               "La formation des sédiments océaniques",
               "L’ensemble des volcans du globe",
@@ -544,7 +544,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q6",
           "type": "mcq",
-          "prompt": "La tectonique des plaques est définie dans la leçon comme :",
+          "prompt": "L’accrétion à la dorsale entraîne l’expansion des fonds océaniques. Comment définit-on la tectonique des plaques ?",
           "options": [
             "La formation des sédiments océaniques",
             "L’ensemble des volcans du globe",
@@ -610,7 +610,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q1",
             "type": "mcq",
-            "prompt": "Dans l’expérience de la leçon, les grains de riz se déplacent :",
+            "prompt": "On verse une poignée de riz dans un ballon à fond plat contenant de l’eau, puis on porte l’eau à ébullition. Comment se déplacent les grains de riz ?",
             "options": [
               "Du fond vers la surface en suivant un trajet circulaire",
               "Sans aucun mouvement",
@@ -694,7 +694,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q5",
             "type": "mcq",
-            "prompt": "Selon la conclusion générale de la leçon, le moteur de la tectonique des plaques est :",
+            "prompt": "La dorsale océanique est le siège de la tectonique des plaques. Quel en est le moteur ?",
             "options": [
               "La dorsale océanique",
               "Les séismes",
@@ -763,7 +763,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q1",
           "type": "mcq",
-          "prompt": "Dans l’expérience de la leçon, les grains de riz se déplacent :",
+          "prompt": "On verse une poignée de riz dans un ballon à fond plat contenant de l’eau, puis on porte l’eau à ébullition. Comment se déplacent les grains de riz ?",
           "options": [
             "Du fond vers la surface en suivant un trajet circulaire",
             "Sans aucun mouvement",
@@ -815,7 +815,7 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q5",
           "type": "mcq",
-          "prompt": "Selon la conclusion générale de la leçon, le moteur de la tectonique des plaques est :",
+          "prompt": "La dorsale océanique est le siège de la tectonique des plaques. Quel en est le moteur ?",
           "options": [
             "La dorsale océanique",
             "Les séismes",

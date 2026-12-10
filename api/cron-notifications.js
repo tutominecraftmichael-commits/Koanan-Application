@@ -14,7 +14,7 @@
  * 4. Chaque enveloppe traitée est supprimée. Une enveloppe en retard de plus de 20 minutes est jetée sans envoi.
  *
  * Accès : secret CRON_SECRET, dans l'en-tête « X-Cron-Secret », « Authorization: Bearer … » ou « ?key=… ».
- * Outils (même secret) : ?diagnostic=1 (état de la configuration), ?test=<email>&situation=avant|retard|manquee|rattrapage
+ * Outils (même secret) : ?diagnostic=1 (état de la configuration), ?test=<email>&situation=avant|retard|manquee|rattrapage|rappel
  * (envoie une vraie notification à cet élève), &dry=1 (écrit le message sans l'envoyer).
  */
 
@@ -28,6 +28,7 @@ import {
 import { generateKonanMessage, mapWithLimit } from './_konanAI.js';
 import { activeGoalOf, savedGoalOf } from './_studyGoal.js';
 import { rolloverLeague } from './_leagueRollover.js';
+import { leagueCol, candleOf } from './_leagueRules.js';
 
 // Clé PUBLIQUE utilisée par l'application pour abonner les téléphones (src/services/webPushService.ts).
 // Le serveur doit signer avec la clé privée qui lui correspond, sinon les services push refusent l'envoi.
@@ -201,9 +202,11 @@ export function nextWeekEnvelope(id, env, deviceData, nowMs) {
   const suffix = `_${env.date.replace(/-/g, '')}_${env.kind}`;
   if (!String(id).endsWith(suffix)) return null;
   const date = addDaysYmd(env.date, 7);
+  // Le devoir annoncé ne vaut que pour SA semaine : la copie de la semaine suivante est un rappel simple
+  const { devoir: _devoir, ...rest } = env;
   return {
     id: `${String(id).slice(0, -suffix.length)}_${date.replace(/-/g, '')}_${env.kind}`,
-    data: { ...env, date, sendAt: Number(env.sendAt) + 7 * DAY_MS, gen: gen + 1 },
+    data: { ...rest, date, sendAt: Number(env.sendAt) + 7 * DAY_MS, gen: gen + 1 },
   };
 }
 
@@ -501,6 +504,17 @@ export default async function handler(req, res) {
       .filter((e) => e.data?.type !== 'device_sub' && !e.id.startsWith('device_'));
 
     const people = await loadUsers(db, envelopes.map((e) => e.data.userId));
+    // Rappel du mode libre : seulement si l'élève n'a encore fait aucune mini-leçon aujourd'hui (bougie éteinte)
+    const reminderUids = [...new Set(envelopes.filter((e) => e.data?.kind === 'rappel').map((e) => e.data.userId).filter(Boolean))];
+    const studiedToday = new Set();
+    if (reminderUids.length) {
+      try {
+        const snaps = await db.getAll(...reminderUids.map((id) => leagueCol(db, 'league_players').doc(id)));
+        snaps.forEach((s, i) => { if (s.exists && candleOf(s.data(), nowMs).litToday) studiedToday.add(reminderUids[i]); });
+      } catch {
+        // ligue illisible : on envoie le rappel (au pire l'élève a déjà travaillé)
+      }
+    }
     const stats = { found: envelopes.length, sent: 0, delivered: 0, ai: 0, fallback: 0, skipped: {}, errors: [] };
     const skip = (reason) => { stats.skipped[reason] = (stats.skipped[reason] || 0) + 1; };
     const sentByUser = new Map(); // messages envoyés pendant ce passage, par élève
@@ -514,6 +528,7 @@ export default async function handler(req, res) {
       if (!subs.length) return skip('aucun appareil abonné');
       const check = checkEnvelope(env, person.user);
       if (!check.ok) return skip(check.reason);
+      if (env.kind === 'rappel' && studiedToday.has(env.userId)) return skip('déjà travaillé aujourd’hui');
 
       const already = sentByUser.get(env.userId) || [];
       const recent = [...already.flatMap((m) => [m.body, m.title]), ...recentOf(person.device)];

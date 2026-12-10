@@ -148,7 +148,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q6",
             "type": "mcq",
-            "prompt": "Les symboles choisis dans la leçon sont :",
+            "prompt": "Chez le pois, l’aspect lisse domine l’aspect ridé et la couleur jaune domine la couleur verte. On note l’aspect avec la lettre R et la couleur avec la lettre V. Quels symboles choisit-on ?",
             "options": [
               "Les dominants reçoivent la minuscule et les récessifs la majuscule",
               "Lisse reçoit R, ridé reçoit r ; jaune reçoit V, vert reçoit v",
@@ -282,7 +282,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q6",
           "type": "mcq",
-          "prompt": "Les symboles choisis dans la leçon sont :",
+          "prompt": "Chez le pois, l’aspect lisse domine l’aspect ridé et la couleur jaune domine la couleur verte. On note l’aspect avec la lettre R et la couleur avec la lettre V. Quels symboles choisit-on ?",
           "options": [
             "Les dominants reçoivent la minuscule et les récessifs la majuscule",
             "Lisse reçoit R, ridé reçoit r ; jaune reçoit V, vert reçoit v",
@@ -1874,7 +1874,7 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "stepTitle": "Pas de crossing-over chez le mâle drosophile",
           "stepTheme": "Pas de crossing-over chez le mâle drosophile",
           "stepBadge": "Pas de crossing-over chez le mâle drosophile",
-          "paragraphText": "La leçon le signale dans le schéma du croisement : il n’y a pas de crossing-over chez le mâle de la drosophile.\nLe mâle F1 ne produit donc que des gamètes parentaux, à 50 pour cent chacun.",
+          "paragraphText": "À retenir : il n’y a pas de crossing-over chez le mâle de la drosophile.\nLe mâle F1 ne produit donc que des gamètes parentaux, à 50 pour cent chacun.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q4",
             "type": "mcq",

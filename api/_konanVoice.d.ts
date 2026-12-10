@@ -1,5 +1,5 @@
-export type KonanSituation = '5_MIN_AVANT' | 'RETARD_15_MIN' | 'SEANCE_MANQUEE';
-export type KonanAlertKind = 'avant' | 'retard' | 'manquee' | 'rattrapage';
+export type KonanSituation = '5_MIN_AVANT' | 'RETARD_15_MIN' | 'SEANCE_MANQUEE' | 'RAPPEL_JOUR';
+export type KonanAlertKind = 'avant' | 'retard' | 'manquee' | 'rattrapage' | 'rappel';
 
 export interface KonanAlert {
   kind?: KonanAlertKind;
@@ -36,8 +36,9 @@ export interface KonanStudentContext {
   objectif?: string;
 }
 
-export const SITUATIONS: { AVANT: '5_MIN_AVANT'; RETARD: 'RETARD_15_MIN'; MANQUEE: 'SEANCE_MANQUEE' };
+export const SITUATIONS: { AVANT: '5_MIN_AVANT'; RETARD: 'RETARD_15_MIN'; MANQUEE: 'SEANCE_MANQUEE'; RAPPEL: 'RAPPEL_JOUR' };
 export const ALERT_KINDS: Record<KonanAlertKind, { situation: KonanSituation; label: string }>;
+export const FREE_REMINDER_ID: string;
 export const EXAM_URGENCY_ENABLED: boolean;
 export const DEFAULT_TIMEZONE: string;
 export const KONAN_SYSTEM_INSTRUCTION: string;

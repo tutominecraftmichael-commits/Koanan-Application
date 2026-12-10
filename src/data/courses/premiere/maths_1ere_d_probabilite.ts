@@ -162,6 +162,38 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "C’est la définition même : résultats possibles connus, résultat effectif inconnu."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier expériences aléatoires et univers",
+          "stepTheme": "Retenir : relier expériences aléatoires et univers",
+          "stepBadge": "Retenir : relier expériences aléatoires et univers",
+          "paragraphText": "Dans une expérience aléatoire, on connaît tous les résultats possibles, pas celui qui va sortir.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l05_probabilite_p01_relier",
+            "type": "match",
+            "prompt": "Expériences aléatoires : lancer d'un dé cubique, lancer de pièces de monnaie : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Expérience aléatoire",
+                "right": "Résultats possibles connus, résultat imprévisible"
+              },
+              {
+                "left": "Éventualité",
+                "right": "Un résultat possible"
+              },
+              {
+                "left": "Univers du lancer d'un dé",
+                "right": "$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$"
+              },
+              {
+                "left": "Univers du lancer de deux pièces",
+                "right": "$4$ couples formés de $P$ et $F$"
+              }
+            ],
+            "explanation": "Chaque résultat possible est une éventualité ; l'ensemble des éventualités est l'univers $U$. Pour deux pièces : $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "C’est la définition même : résultats possibles connus, résultat effectif inconnu."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l05_probabilite_p01_relier",
+          "type": "match",
+          "prompt": "Expériences aléatoires : lancer d'un dé cubique, lancer de pièces de monnaie : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Expérience aléatoire",
+              "right": "Résultats possibles connus, résultat imprévisible"
+            },
+            {
+              "left": "Éventualité",
+              "right": "Un résultat possible"
+            },
+            {
+              "left": "Univers du lancer d'un dé",
+              "right": "$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$"
+            },
+            {
+              "left": "Univers du lancer de deux pièces",
+              "right": "$4$ couples formés de $P$ et $F$"
+            }
+          ],
+          "explanation": "Chaque résultat possible est une éventualité ; l'ensemble des éventualités est l'univers $U$. Pour deux pièces : $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$."
         }
       ]
     },
@@ -398,6 +454,38 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "L’événement $A$ est formé des couples $(P, P)$ et $(P, F)$ : deux éventualités."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier types d'événements",
+          "stepTheme": "Retenir : relier types d'événements",
+          "stepBadge": "Retenir : relier types d'événements",
+          "paragraphText": "Un événement est une partie de l'univers ; sa taille décide de son type.\nAvant de continuer, vérifie que tu sais relier chaque événement à son type, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l05_probabilite_p02_relier",
+            "type": "match",
+            "prompt": "Événements d'un univers $U$ (dé numéroté de $1$ à $6$, lancer de deux pièces) : relie chaque événement à son type ou à son écriture.",
+            "pairs": [
+              {
+                "left": "Événement",
+                "right": "Partie de l'univers"
+              },
+              {
+                "left": "Événement élémentaire",
+                "right": "Un singleton"
+              },
+              {
+                "left": "Obtenir $7$ avec le dé",
+                "right": "Événement impossible"
+              },
+              {
+                "left": "Pile au premier lancer de deux pièces",
+                "right": "$\\{(P, P) ; (P, F)\\}$"
+              }
+            ],
+            "explanation": "Singleton : événement élémentaire ; ensemble vide : impossible ; $U$ tout entier : certain. « Pile au premier lancer » contient deux éventualités, ce n'est donc pas un événement élémentaire."
+          }
         }
       ],
       "exercises": [
@@ -478,6 +566,30 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "L’événement $A$ est formé des couples $(P, P)$ et $(P, F)$ : deux éventualités."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l05_probabilite_p02_relier",
+          "type": "match",
+          "prompt": "Événements d'un univers $U$ (dé numéroté de $1$ à $6$, lancer de deux pièces) : relie chaque événement à son type ou à son écriture.",
+          "pairs": [
+            {
+              "left": "Événement",
+              "right": "Partie de l'univers"
+            },
+            {
+              "left": "Événement élémentaire",
+              "right": "Un singleton"
+            },
+            {
+              "left": "Obtenir $7$ avec le dé",
+              "right": "Événement impossible"
+            },
+            {
+              "left": "Pile au premier lancer de deux pièces",
+              "right": "$\\{(P, P) ; (P, F)\\}$"
+            }
+          ],
+          "explanation": "Singleton : événement élémentaire ; ensemble vide : impossible ; $U$ tout entier : certain. « Pile au premier lancer » contient deux éventualités, ce n'est donc pas un événement élémentaire."
         }
       ]
     },
@@ -638,6 +750,38 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "L’intersection ne contient que les éventualités communes aux deux événements."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier opérations sur les événements",
+          "stepTheme": "Retenir : relier opérations sur les événements",
+          "stepBadge": "Retenir : relier opérations sur les événements",
+          "paragraphText": "« Et » donne l'intersection, « ou » donne la réunion.\nAvant de continuer, vérifie que tu sais relier chaque événement à son écriture, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l05_probabilite_p03_relier",
+            "type": "match",
+            "prompt": "Événements $A$ et $B$ d'un univers $U$, exemple des deux pièces avec $A = \\{(P, P) ; (P, F)\\}$ et $B = \\{(F, P) ; (P, P)\\}$ : relie chaque événement à son écriture.",
+            "pairs": [
+              {
+                "left": "« $A$ et $B$ »",
+                "right": "$A \\cap B$"
+              },
+              {
+                "left": "« $A$ ou $B$ »",
+                "right": "$A \\cup B$"
+              },
+              {
+                "left": "$A \\cap B = \\emptyset$",
+                "right": "Événements incompatibles"
+              },
+              {
+                "left": "Intersection des deux événements de l'exemple",
+                "right": "$\\{(P, P)\\}$"
+              }
+            ],
+            "explanation": "« Et » exige les deux à la fois : intersection. « Ou » se contente de l'un : réunion. Une intersection vide signifie des événements incompatibles. Ici, $(P, P)$ est le seul couple commun."
+          }
         }
       ],
       "exercises": [
@@ -718,6 +862,30 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "L’intersection ne contient que les éventualités communes aux deux événements."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l05_probabilite_p03_relier",
+          "type": "match",
+          "prompt": "Événements $A$ et $B$ d'un univers $U$, exemple des deux pièces avec $A = \\{(P, P) ; (P, F)\\}$ et $B = \\{(F, P) ; (P, P)\\}$ : relie chaque événement à son écriture.",
+          "pairs": [
+            {
+              "left": "« $A$ et $B$ »",
+              "right": "$A \\cap B$"
+            },
+            {
+              "left": "« $A$ ou $B$ »",
+              "right": "$A \\cup B$"
+            },
+            {
+              "left": "$A \\cap B = \\emptyset$",
+              "right": "Événements incompatibles"
+            },
+            {
+              "left": "Intersection des deux événements de l'exemple",
+              "right": "$\\{(P, P)\\}$"
+            }
+          ],
+          "explanation": "« Et » exige les deux à la fois : intersection. « Ou » se contente de l'un : réunion. Une intersection vide signifie des événements incompatibles. Ici, $(P, P)$ est le seul couple commun."
         }
       ]
     },
@@ -874,6 +1042,38 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "Faux : la formule générale retranche la probabilité de $A \\cap B$ ; la simple somme ne vaut que pour des événements incompatibles."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier probabilités et propriétés",
+          "stepTheme": "Retenir : relier probabilités et propriétés",
+          "stepBadge": "Retenir : relier probabilités et propriétés",
+          "paragraphText": "Toute probabilité vaut $1$ sur l'univers et $0$ sur l'ensemble vide.\nAvant de continuer, vérifie que tu sais relier chaque élément à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l05_probabilite_p04_relier",
+            "type": "match",
+            "prompt": "Probabilité $P$ sur un univers $U$, et dé truqué dont les faces $2$, $4$, $6$ ont pour probabilités $\\frac{3}{16}$, $\\frac{2}{16}$, $\\frac{2}{16}$ : relie chaque élément à sa valeur.",
+            "pairs": [
+              {
+                "left": "$P(U)$",
+                "right": "$1$"
+              },
+              {
+                "left": "$P(\\emptyset)$",
+                "right": "$0$"
+              },
+              {
+                "left": "$P(A) = 0{,}33$, $P(B) = 0{,}15$, $P(A \\cap B) = 0{,}09$",
+                "right": "$P(A \\cup B) = 0{,}39$"
+              },
+              {
+                "left": "Nombre pair avec le dé truqué",
+                "right": "$\\frac{7}{16}$"
+              }
+            ],
+            "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$. La probabilité d'un événement est la somme de celles de ses éventualités : $\\frac{3 + 2 + 2}{16} = \\frac{7}{16}$."
+          }
         }
       ],
       "exercises": [
@@ -954,6 +1154,30 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "Faux : la formule générale retranche la probabilité de $A \\cap B$ ; la simple somme ne vaut que pour des événements incompatibles."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l05_probabilite_p04_relier",
+          "type": "match",
+          "prompt": "Probabilité $P$ sur un univers $U$, et dé truqué dont les faces $2$, $4$, $6$ ont pour probabilités $\\frac{3}{16}$, $\\frac{2}{16}$, $\\frac{2}{16}$ : relie chaque élément à sa valeur.",
+          "pairs": [
+            {
+              "left": "$P(U)$",
+              "right": "$1$"
+            },
+            {
+              "left": "$P(\\emptyset)$",
+              "right": "$0$"
+            },
+            {
+              "left": "$P(A) = 0{,}33$, $P(B) = 0{,}15$, $P(A \\cap B) = 0{,}09$",
+              "right": "$P(A \\cup B) = 0{,}39$"
+            },
+            {
+              "left": "Nombre pair avec le dé truqué",
+              "right": "$\\frac{7}{16}$"
+            }
+          ],
+          "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$. La probabilité d'un événement est la somme de celles de ses éventualités : $\\frac{3 + 2 + 2}{16} = \\frac{7}{16}$."
         }
       ]
     },
@@ -1112,6 +1336,38 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Truqué signifie précisément que les probabilités des faces sont différentes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier équiprobabilité et calculs",
+          "stepTheme": "Retenir : relier équiprobabilité et calculs",
+          "stepBadge": "Retenir : relier équiprobabilité et calculs",
+          "paragraphText": "En équiprobabilité : cas favorables divisés par cas possibles.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l05_probabilite_p05_relier",
+            "type": "match",
+            "prompt": "Équiprobabilité sur un univers $U$ à $n$ éventualités, dé équilibré à $6$ faces : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Événement élémentaire, $Card(U) = n$",
+                "right": "Probabilité $\\frac{1}{n}$"
+              },
+              {
+                "left": "$P(A)$ en équiprobabilité",
+                "right": "$\\frac{Card(A)}{Card(U)}$"
+              },
+              {
+                "left": "Multiple de $3$ au dé équilibré",
+                "right": "$\\frac{2}{6} = \\frac{1}{3}$"
+              },
+              {
+                "left": "Dé truqué",
+                "right": "Pas d'équiprobabilité"
+              }
+            ],
+            "explanation": "Les mots « équilibré », « parfait », « indiscernable au toucher » signalent l'équiprobabilité. Les multiples de $3$ sont $3$ et $6$ : $\\frac{2}{6}$. Un dé truqué donne des probabilités différentes aux faces."
+          }
         }
       ],
       "exercises": [
@@ -1192,6 +1448,30 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Truqué signifie précisément que les probabilités des faces sont différentes."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l05_probabilite_p05_relier",
+          "type": "match",
+          "prompt": "Équiprobabilité sur un univers $U$ à $n$ éventualités, dé équilibré à $6$ faces : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Événement élémentaire, $Card(U) = n$",
+              "right": "Probabilité $\\frac{1}{n}$"
+            },
+            {
+              "left": "$P(A)$ en équiprobabilité",
+              "right": "$\\frac{Card(A)}{Card(U)}$"
+            },
+            {
+              "left": "Multiple de $3$ au dé équilibré",
+              "right": "$\\frac{2}{6} = \\frac{1}{3}$"
+            },
+            {
+              "left": "Dé truqué",
+              "right": "Pas d'équiprobabilité"
+            }
+          ],
+          "explanation": "Les mots « équilibré », « parfait », « indiscernable au toucher » signalent l'équiprobabilité. Les multiples de $3$ sont $3$ et $6$ : $\\frac{2}{6}$. Un dé truqué donne des probabilités différentes aux faces."
         }
       ]
     },
@@ -1349,6 +1629,38 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
             "correctAnswerIndex": 0,
             "explanation": "Le quotient de $28$ par $210$ se simplifie en deux quinzièmes."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier situations et probabilités",
+          "stepTheme": "Retenir : relier situations et probabilités",
+          "stepBadge": "Retenir : relier situations et probabilités",
+          "paragraphText": "On compte les cas favorables et les cas possibles, parfois avec les combinaisons.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa probabilité ou à son nombre, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l05_probabilite_p06_relier",
+            "type": "match",
+            "prompt": "Équiprobabilité : roue à $8$ secteurs dont $4$ blancs perdants, deux lancers d'un dé équilibré, délégation de $4$ membres parmi les $10$ d'une coopérative : relie chaque situation à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Tomber sur un secteur blanc",
+                "right": "$\\frac{4}{8} = 0{,}5$"
+              },
+              {
+                "left": "Deux nombres supérieurs ou égaux à $4$",
+                "right": "$\\frac{9}{36} = \\frac{1}{4}$"
+              },
+              {
+                "left": "Nombre de délégations possibles",
+                "right": "$C_{10}^4 = 210$"
+              },
+              {
+                "left": "Le couple Zamblé dans la délégation",
+                "right": "$\\frac{28}{210} = \\frac{2}{15}$"
+              }
+            ],
+            "explanation": "Perdre : $4$ cas sur $8$. Deux lancers : $3 \\times 3 = 9$ couples favorables sur $36$. Si le couple Zamblé est choisi, il reste $2$ membres à prendre parmi $8$ : $C_8^2 = 28$ délégations sur $210$."
+          }
         }
       ],
       "exercises": [
@@ -1429,6 +1741,30 @@ export const MATHS_1ERE_D_L05_PROBABILITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le quotient de $28$ par $210$ se simplifie en deux quinzièmes."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l05_probabilite_p06_relier",
+          "type": "match",
+          "prompt": "Équiprobabilité : roue à $8$ secteurs dont $4$ blancs perdants, deux lancers d'un dé équilibré, délégation de $4$ membres parmi les $10$ d'une coopérative : relie chaque situation à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Tomber sur un secteur blanc",
+              "right": "$\\frac{4}{8} = 0{,}5$"
+            },
+            {
+              "left": "Deux nombres supérieurs ou égaux à $4$",
+              "right": "$\\frac{9}{36} = \\frac{1}{4}$"
+            },
+            {
+              "left": "Nombre de délégations possibles",
+              "right": "$C_{10}^4 = 210$"
+            },
+            {
+              "left": "Le couple Zamblé dans la délégation",
+              "right": "$\\frac{28}{210} = \\frac{2}{15}$"
+            }
+          ],
+          "explanation": "Perdre : $4$ cas sur $8$. Deux lancers : $3 \\times 3 = 9$ couples favorables sur $36$. Si le couple Zamblé est choisi, il reste $2$ membres à prendre parmi $8$ : $C_8^2 = 28$ délégations sur $210$."
         }
       ]
     }

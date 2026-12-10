@@ -66,12 +66,115 @@ const KonanIdChip: React.FC<{ id: string }> = ({ id }) => {
   );
 };
 
-const Stat: React.FC<{ value: string; label: string; valueClassName?: string }> = ({ value, label, valueClassName = 'text-slate-900 dark:text-white' }) => (
-  <div className="flex-1 min-w-0 px-2 py-2.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] text-center">
-    <p className={`m-0 text-[16px] sm:text-[17px] font-extrabold tabular-nums whitespace-nowrap ${valueClassName}`}>{value}</p>
-    <p className="m-0 mt-0.5 text-[11px] text-slate-600 dark:text-slate-400 whitespace-nowrap">{label}</p>
+/** Bouton carré à côté de « Ajouter des amis » : copie mon ID KONAN pour le donner à un camarade. */
+const KonanIdCopySquare: React.FC<{ id: string }> = ({ id }) => {
+  const [copied, setCopied] = useState(false);
+  return (
+    <button
+      type="button"
+      onClick={() => { navigator.clipboard?.writeText(id).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500); }).catch(() => {}); }}
+      aria-label={`Copier mon ID ${id}`}
+      title="Copier mon ID"
+      className={`${raisedButton} h-12 w-12 shrink-0`}
+    >
+      {copied ? <Check className="h-5 w-5 text-emerald-500" /> : <Copy className="h-5 w-5" />}
+    </button>
+  );
+};
+
+/** Un chiffre du profil (comme Duolingo : gros chiffre, petit mot gris dessous, sans cadre). */
+const DuoStat: React.FC<{ value: string; label: string }> = ({ value, label }) => (
+  <div className="min-w-0 flex-1">
+    <p className="m-0 truncate text-[19px] font-black tabular-nums text-slate-800 dark:text-white">{value}</p>
+    <p className="m-0 text-[13px] font-semibold text-slate-500 dark:text-slate-400">{label}</p>
   </div>
 );
+
+/** Bouton blanc en relief (Duolingo) : bordure grise et ombre du bas qui s'enfonce au toucher. */
+const raisedButton = 'inline-flex items-center justify-center gap-2 rounded-2xl border-2 border-b-4 border-slate-200 bg-white font-black uppercase tracking-wide text-sky-500 transition-transform active:translate-y-[2px] active:border-b-2 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-sky-400 dark:hover:bg-slate-800 cursor-pointer disabled:opacity-50';
+
+/**
+ * En-tête de profil façon Duolingo (2026-12-07) : bandeau coloré avec le personnage en grand (buste rond),
+ * croix pour fermer, roue des réglages pour son propre profil ; puis ID et classe, et les chiffres
+ * Classe · Amis · XP.
+ */
+const ProfileHero: React.FC<{
+  name: string;
+  tier?: string;
+  limited?: boolean;
+  avatarConfig?: AvatarConfig | null;
+  seed: string;
+  konanId: string;
+  classLabel?: string;
+  online?: boolean;
+  stats?: Array<{ value: string; label: string }>;
+  onClose: () => void;
+  closeIcon?: 'x' | 'back';
+  onSettings?: () => void;
+  onAvatar?: () => void;
+  showCustomizeBadge?: boolean;
+}> = ({ name, tier, limited, avatarConfig, seed, konanId, classLabel, online, stats, onClose, closeIcon = 'x', onSettings, onAvatar, showCustomizeBadge }) => {
+  const [copied, setCopied] = useState(false);
+  return (
+    <>
+      <div className="relative bg-gradient-to-b from-sky-500 to-sky-600 px-4 pb-6 pt-[max(0.75rem,env(safe-area-inset-top))] dark:from-sky-700 dark:to-sky-800">
+        <div className="flex items-center justify-between">
+          <button type="button" onClick={onClose} aria-label={closeIcon === 'x' ? 'Fermer' : 'Retour'} className="flex h-10 w-10 items-center justify-center rounded-xl text-white hover:bg-white/15 cursor-pointer">
+            {closeIcon === 'x' ? <X className="h-6 w-6" strokeWidth={2.5} /> : <ArrowLeft className="h-6 w-6" strokeWidth={2.5} />}
+          </button>
+          <span className={`min-w-0 truncate px-2 text-[19px] font-black ${limited || !tier || tier === 'free' ? 'text-white' : nameTone(tier)}`}>{name}</span>
+          {onSettings ? (
+            <button type="button" onClick={onSettings} aria-label="Paramètres" className="flex h-10 w-10 items-center justify-center rounded-xl text-white hover:bg-white/15 cursor-pointer">
+              <Settings className="h-6 w-6" strokeWidth={2.2} />
+            </button>
+          ) : <span className="w-10" />}
+        </div>
+        <div className="mt-3 flex justify-center">
+          <button
+            type="button"
+            onClick={onAvatar}
+            disabled={!onAvatar}
+            aria-label={onAvatar ? 'Personnaliser mon personnage' : `Personnage de ${name}`}
+            className="relative rounded-full transition-transform enabled:hover:scale-[1.02] enabled:active:scale-95 disabled:cursor-default cursor-pointer"
+          >
+            <Avatar name={name} avatarConfig={avatarConfig} seed={seed} size={150} ring="ring-4 ring-white/70 shadow-xl" showCustomizeBadge={showCustomizeBadge} />
+            {online && <span aria-label="En ligne" title="En ligne" className="absolute bottom-3 right-3 h-6 w-6 rounded-full border-4 border-white bg-emerald-500" />}
+          </button>
+        </div>
+      </div>
+      <div className="px-5 pt-5">
+        <button
+          type="button"
+          onClick={() => { navigator.clipboard?.writeText(konanId).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500); }).catch(() => {}); }}
+          aria-label={`Copier l'ID ${konanId}`}
+          className="inline-flex items-center gap-1.5 text-[14px] font-extrabold uppercase tracking-[0.08em] text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 cursor-pointer"
+        >
+          <span className="font-mono">{konanId}</span>{classLabel ? <span>· {classLabel}</span> : null}
+          {copied ? <Check className="h-4 w-4 text-emerald-500" /> : <Copy className="h-3.5 w-3.5 opacity-60" />}
+        </button>
+        {stats && (
+          <div className="mt-4 flex gap-4">
+            {stats.map((s) => <DuoStat key={s.label} value={s.value} label={s.label} />)}
+          </div>
+        )}
+      </div>
+    </>
+  );
+};
+
+/** Les 3 chiffres du profil choisis par le fondateur : Classe · Amis · XP. */
+const profileStats = (classLabel: string | undefined, friendsCount: number | undefined, totalXp: number | undefined) => [
+  { value: shortClass(classLabel), label: 'Classe' },
+  { value: fr(friendsCount), label: friendsCount === 1 ? 'Ami' : 'Amis' },
+  { value: fr(totalXp), label: 'XP' },
+];
+
+/** « Première C » → « 1re C », « Terminale D » → « Tle D », « Seconde A » → « 2de A » (le chiffre doit tenir). */
+function shortClass(label?: string): string {
+  const s = String(label || '').trim();
+  if (!s) return '—';
+  return s.replace(/^Première\b/i, '1re').replace(/^Terminale\b/i, 'Tle').replace(/^Seconde\b/i, '2de').replace(/\s*—\s*Licence\s*(\d)\s*\(L\d\)/i, ' L$1');
+}
 
 /** Bouton d'action d'une fiche (ajouter, accepter, refuser, retirer…) avec mise à jour immédiate au clic. */
 const RelationActions: React.FC<{ card: FriendCard; onChanged: () => void; compact?: boolean }> = ({ card, onChanged, compact = false }) => {
@@ -108,8 +211,8 @@ const RelationActions: React.FC<{ card: FriendCard; onChanged: () => void; compa
     <div className="space-y-1.5">
       <div className="flex flex-wrap gap-2">
         {relation === 'none' && card.canRequest !== false && (
-          <button type="button" disabled={busy} onClick={() => run(() => sendFriendRequest(card.konanId), 'Demande d’ami envoyée ! Il/elle la verra dans sa cloche.', 'outgoing')} className={`${btn} bg-sky-500 hover:bg-sky-400 text-white dark:bg-sky-400 dark:hover:bg-sky-300 dark:text-slate-950 shadow-sm`}>
-            <UserPlus className="w-4 h-4" /> {compact ? 'Demander en ami' : 'Envoyer une demande d’ami'}
+          <button type="button" disabled={busy} onClick={() => run(() => sendFriendRequest(card.konanId), 'Demande d’ami envoyée ! Il/elle la verra dans sa cloche.', 'outgoing')} className={compact ? `${btn} bg-sky-500 hover:bg-sky-400 text-white dark:bg-sky-400 dark:hover:bg-sky-300 dark:text-slate-950 shadow-sm` : `${raisedButton} h-12 w-full text-[15px]`}>
+            <UserPlus className={compact ? 'w-4 h-4' : 'w-5 h-5'} /> {compact ? 'Demander en ami' : 'Ajouter en ami'}
           </button>
         )}
         {relation === 'none' && card.canRequest === false && (
@@ -166,35 +269,38 @@ export const PublicProfileSheet: React.FC<{ konanId: string; onClose: () => void
     return () => { alive = false; };
   }, [konanId]);
   return (
-    <div className="fixed inset-0 z-[105] flex items-end sm:items-center justify-center bg-slate-950/65 backdrop-blur-sm p-0 sm:p-4" onClick={onClose}>
-      <div role="dialog" aria-modal="true" aria-label="Profil de l’élève" className="relative w-full sm:max-w-sm rounded-t-3xl sm:rounded-3xl bg-slate-50 dark:bg-[#0F1626] border border-slate-200 dark:border-white/10 px-5 pt-5 pb-7 space-y-4 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-        <button
-          type="button"
-          onClick={onClose}
-          aria-label="Fermer"
-          className="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-200/80 hover:bg-slate-300/80 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] text-slate-700 dark:text-slate-200 flex items-center justify-center cursor-pointer transition-colors"
-        >
-          <X className="w-4 h-4" />
-        </button>
+    <div role="dialog" aria-modal="true" aria-label="Profil de l’élève" className="fixed inset-0 z-[105] overflow-y-auto bg-white dark:bg-[#0B1120]">
+      <div className="mx-auto max-w-xl pb-16">
         {!card ? (
-          <p className="text-center text-sm text-slate-600 dark:text-slate-300 py-8">{error || 'Je charge le profil…'}</p>
+          <>
+            <div className="flex px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
+              <button type="button" onClick={onClose} aria-label="Fermer" className="flex h-10 w-10 items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
+                <X className="h-6 w-6" strokeWidth={2.5} />
+              </button>
+            </div>
+            <p className="py-16 text-center text-sm text-slate-600 dark:text-slate-300">{error || 'Je charge le profil…'}</p>
+          </>
         ) : (
           <>
-            <div className="flex flex-col items-center gap-2 text-center pt-1">
-              <Avatar name={card.name} avatarConfig={card.avatarConfig} seed={card.konanId || card.name} size={84} ring="ring-4 ring-sky-400/40" />
-              <h2 className={`m-0 text-[22px] font-extrabold leading-tight break-words max-w-full ${nameTone(card.tier, card.limited)}`}>{card.name}</h2>
-              <KonanIdChip id={card.konanId} />
+            <ProfileHero
+              name={card.name}
+              tier={card.tier}
+              limited={card.limited}
+              avatarConfig={card.avatarConfig}
+              seed={card.konanId || card.name}
+              konanId={card.konanId}
+              classLabel={card.classLabel}
+              online={card.online}
+              stats={card.limited ? undefined : profileStats(card.classLabel, card.friendsCount, card.totalXp)}
+              onClose={onClose}
+            />
+            <div className="space-y-4 px-5 pt-5">
+              {card.limited && <p className="m-0 text-sm text-slate-600 dark:text-slate-300">Ce profil est réservé à ses amis.</p>}
+              {!card.limited && card.tier && card.tier !== 'free' && (
+                <p className="m-0 text-[13px] font-bold text-slate-500 dark:text-slate-400">Abonnement <span className={tierTone(card.tier)}>{tierLabel(card.tier)}</span></p>
+              )}
+              {card.relation !== 'self' && <RelationActions card={card} onChanged={() => { load(); onChanged?.(); }} />}
             </div>
-            {card.limited ? (
-              <p className="text-center text-sm text-slate-600 dark:text-slate-300 py-2">Ce profil est réservé à ses amis.</p>
-            ) : (
-              <div className="flex gap-2">
-                <Stat value={fr(card.totalXp)} label="XP au total" />
-                <Stat value={fr(card.friendsCount)} label={card.friendsCount === 1 ? 'ami' : 'amis'} />
-                <Stat value={tierLabel(card.tier)} label="abonnement" valueClassName={tierTone(card.tier)} />
-              </div>
-            )}
-            {card.relation !== 'self' && <RelationActions card={card} onChanged={() => { load(); onChanged?.(); }} />}
           </>
         )}
       </div>
@@ -396,55 +502,62 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
   };
 
   return (
-    <div className="fixed inset-0 z-[80] bg-slate-50 dark:bg-[#0A0F1C] overflow-y-auto">
-      <div className="max-w-xl mx-auto px-4 pt-4 pb-24 space-y-5">
-        {/* Barre du haut */}
-        <div className="flex items-center justify-between">
-          <button type="button" onClick={() => (screen === 'menu' ? onClose() : setScreen('menu'))} aria-label="Retour" className="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 flex items-center justify-center cursor-pointer">
-            <ArrowLeft className="w-5 h-5 text-slate-700 dark:text-slate-200" />
-          </button>
-          <span className="text-[15px] font-extrabold text-slate-900 dark:text-white">{screen === 'menu' ? 'Mon profil' : screen === 'friends' ? 'Mes amis' : 'Confidentialité'}</span>
-          <span className="w-10" />
+    <div className={`fixed inset-0 z-[80] overflow-y-auto ${screen === 'menu' ? 'bg-white dark:bg-[#0B1120]' : 'bg-slate-50 dark:bg-[#0A0F1C]'}`}>
+      {/* Mon profil, comme Duolingo : bandeau avec mon personnage, ID et classe, Classe · Amis · XP */}
+      {screen === 'menu' && (
+        <div className="mx-auto max-w-xl">
+          <ProfileHero
+            name={name}
+            tier={planTier}
+            avatarConfig={avatarConfig}
+            seed={konanId || name}
+            konanId={konanId}
+            classLabel={classLabel}
+            stats={profileStats(classLabel, friendsCount, totalXp)}
+            onClose={onClose}
+            onSettings={onOpenSettings}
+            onAvatar={onOpenAvatarEditor ? () => onOpenAvatarEditor('skin') : undefined}
+            showCustomizeBadge={!hasCustomizedAvatar}
+          />
         </div>
+      )}
+      <div className={`max-w-xl mx-auto px-4 pb-24 space-y-5 ${screen === 'menu' ? 'pt-5' : 'pt-4'}`}>
+        {/* Barre du haut (écrans Amis et Confidentialité) */}
+        {screen !== 'menu' && (
+          <div className="flex items-center justify-between">
+            <button type="button" onClick={() => setScreen('menu')} aria-label="Retour" className="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 flex items-center justify-center cursor-pointer">
+              <ArrowLeft className="w-5 h-5 text-slate-700 dark:text-slate-200" />
+            </button>
+            <span className="text-[15px] font-extrabold text-slate-900 dark:text-white">{screen === 'friends' ? 'Mes amis' : 'Confidentialité'}</span>
+            <span className="w-10" />
+          </div>
+        )}
 
         {screen === 'menu' && (
           <>
-            <div className="flex flex-col items-center gap-2.5 text-center">
-              <button
-                type="button"
-                onClick={() => onOpenAvatarEditor?.('skin')}
-                disabled={!onOpenAvatarEditor}
-                aria-label="Personnaliser mon personnage"
-                className="relative rounded-full cursor-pointer disabled:cursor-default focus:outline-none transition-transform hover:scale-[1.03] active:scale-95"
-              >
-                <Avatar
-                  name={name}
-                  avatarConfig={avatarConfig}
-                  seed={konanId || name}
-                  size={104}
-                  ring="ring-4 ring-sky-400/45 shadow-xl shadow-sky-500/15"
-                  showCustomizeBadge={!hasCustomizedAvatar}
-                />
+            <div className="flex gap-3 px-1">
+              <button type="button" onClick={() => setScreen('friends')} className={`${raisedButton} h-12 flex-1 text-[15px]`}>
+                <UserPlus className="h-5 w-5" /> Ajouter des amis
+                {incomingCount > 0 && <span className="rounded-full bg-rose-500 px-2 py-0.5 text-[11px] font-black text-white">{incomingCount}</span>}
               </button>
-              {onOpenAvatarEditor && (
+              <KonanIdCopySquare id={konanId} />
+            </div>
+            {onOpenAvatarEditor && (
+              <div className="relative overflow-hidden rounded-3xl bg-sky-500 p-5 text-white dark:bg-sky-600">
+                <Palette aria-hidden="true" className="absolute -right-3 -top-3 h-24 w-24 rotate-12 text-white/15" />
+                <p className="relative m-0 max-w-[16rem] text-[20px] font-black leading-snug">
+                  {hasCustomizedAvatar ? 'Change de tenue quand tu veux !' : 'Crée ton personnage !'}
+                </p>
+                <p className="relative m-0 mt-1 text-[13.5px] font-semibold text-white/90">Coiffure, tenue, accessoires : il apparaît dans la ligue.</p>
                 <button
                   type="button"
                   onClick={() => onOpenAvatarEditor('skin')}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white text-xs sm:text-sm font-black shadow-md shadow-sky-500/25 cursor-pointer transition-all active:scale-95"
+                  className="relative mt-4 h-12 w-full rounded-2xl border-b-4 border-sky-200 bg-white text-[15px] font-black uppercase tracking-wide text-sky-600 transition-transform active:translate-y-[2px] active:border-b-2 cursor-pointer"
                 >
-                  <Palette className="w-4 h-4" />
-                  <span>{hasCustomizedAvatar ? 'Personnaliser mon personnage' : 'Créer mon personnage'}</span>
+                  C’est parti
                 </button>
-              )}
-              <h1 className={`m-0 text-[24px] font-extrabold leading-tight ${nameTone(planTier)}`}>{name}</h1>
-              {classLabel && <p className="m-0 text-[13px] text-slate-600 dark:text-slate-400">{classLabel}</p>}
-              <KonanIdChip id={konanId} />
-            </div>
-            <div className="flex gap-2">
-              <Stat value={fr(totalXp)} label="XP au total" />
-              <Stat value={fr(friendsCount)} label={friendsCount === 1 ? 'ami' : 'amis'} />
-              <Stat value={tierLabel(planTier)} label="abonnement" valueClassName={tierTone(planTier)} />
-            </div>
+              </div>
+            )}
             <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] divide-y divide-slate-100 dark:divide-white/[0.06] overflow-hidden">
               <MenuItem
                 icon={isLight ? <Moon className="w-[18px] h-[18px]" /> : <Sun className="w-[18px] h-[18px]" />}
@@ -473,12 +586,6 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                   onClick={() => (onOpenAvatarEditor ? onOpenAvatarEditor('outfit') : onOpenShop?.())}
                 />
               )}
-              <MenuItem
-                icon={<UserPlus className="w-[18px] h-[18px]" />}
-                label="Ajouter des amis"
-                detail={incomingCount ? <span className="px-2 py-0.5 rounded-full bg-rose-500 text-white text-[11px] font-black">{incomingCount}</span> : <span className="text-xs font-mono font-bold text-slate-500 dark:text-slate-400">{konanId}</span>}
-                onClick={() => setScreen('friends')}
-              />
               <MenuItem
                 icon={<Users className="w-[18px] h-[18px]" />}
                 label="Mes amis"

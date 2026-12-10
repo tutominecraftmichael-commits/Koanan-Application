@@ -8,7 +8,7 @@ import type {
 } from '../types';
 import { parseTimeToMinutes, minutesToTimeString, generateId, getDaysRemaining, getDaysRemainingFrom, isNonAcademicSubject, stripWeekAnnotations, normalizeSubjectKey } from '../lib/utils';
 import { getPacingStrategy } from '../lib/pacingStrategies';
-import { isExamPrepOpenFor, withoutPausedExamPrep } from '../lib/featureFlags';
+import { isExamPrepOpenFor, LEGACY_EXAM_DATES_RETIRED, withoutPausedExamPrep } from '../lib/featureFlags';
 import { EXAM_PREP_DURATIONS, EXAM_PREP_HORIZON_DAYS, examPrepModeFor, examPrepSessionText, isTerminaleExamGrade } from '../lib/exam/examPrepRules';
 import { validateBackendPermissions } from '../lib/subscriptionGuard';
 import { goalPlanningFactor } from '../lib/goalPlanning';
@@ -247,7 +247,7 @@ export function generateOptimizedStudyPlan(
 
   const resolvedTier: PlanTier = (userContext?.planTier || (userContext as any)?.tier) ?? 'free';
   // Fonction devoirs/examens : ouverte à Pro/Plus, et ouverte en Gratuit pour la Terminale (séries 30 QCM à 0 coût IA)
-  const isExamFeatureAllowed = (resolvedTier === 'pro' || resolvedTier === 'plus' || isTerminaleExamGrade(examGrade)) && isExamPrepOpenFor(examGrade, preferences.country);
+  const isExamFeatureAllowed = (resolvedTier === 'pro' || resolvedTier === 'plus' || isTerminaleExamGrade(examGrade)) && isExamPrepOpenFor(examGrade, preferences.country) && !LEGACY_EXAM_DATES_RETIRED;
 
   let effectivePreferences = preferences;
   if (userContext) {
@@ -1116,7 +1116,7 @@ export function synchronizeSessionsWithExamCountdowns(
 ): StudySession[] {
   if (!sessions || sessions.length === 0) return [];
   // Préparation aux devoirs ouverte seulement pour certaines classes, et seulement en Côte d'Ivoire
-  if (!isExamPrepOpenFor(rawGrade, country)) return sessions;
+  if (LEGACY_EXAM_DATES_RETIRED || !isExamPrepOpenFor(rawGrade, country)) return sessions;
   const subjectsMap = new Map(subjects.map(s => [s.id, s]));
 
   const referenceDate = new Date();

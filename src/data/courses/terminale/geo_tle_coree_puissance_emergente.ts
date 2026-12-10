@@ -111,7 +111,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q4",
             "type": "mcq",
-            "prompt": "Parmi les habiletés de la leçon, laquelle est demandée à l'élève ?",
+            "prompt": "Pour étudier la Corée du Sud comme puissance économique émergente, quelles données l'élève doit-il recueillir ?",
             "options": [
               "Recueillir des données économiques sur la Corée du Sud",
               "Recueillir des données sur le climat de la Corée du Sud",
@@ -241,7 +241,7 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q4",
           "type": "mcq",
-          "prompt": "Parmi les habiletés de la leçon, laquelle est demandée à l'élève ?",
+          "prompt": "Pour étudier la Corée du Sud comme puissance économique émergente, quelles données l'élève doit-il recueillir ?",
           "options": [
             "Recueillir des données économiques sur la Corée du Sud",
             "Recueillir des données sur le climat de la Corée du Sud",

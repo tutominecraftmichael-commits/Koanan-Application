@@ -1173,7 +1173,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q1",
             "type": "mcq",
-            "prompt": "Le sol A de la leçon se caractérise par :",
+            "prompt": "Un sol A est bien aéré, modérément humide, de pH convenable aux cultures et riche en matières organiques. Quelles autres caractéristiques le décrivent ?",
             "options": [
               "Une texture équilibrée et une structure organisée grumeleuse",
               "Une structure non organisée et compacte",
@@ -1194,7 +1194,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q2",
             "type": "mcq",
-            "prompt": "Le sol B de la leçon est :",
+            "prompt": "Un sol B a une texture déséquilibrée, une structure compacte, une faible aération, et il est pauvre en ions échangeables et en matières organiques. De quel sol s’agit-il ?",
             "options": [
               "Un sol fertile à forte production",
               "Un sol riche en ions échangeables",
@@ -1326,7 +1326,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q1",
           "type": "mcq",
-          "prompt": "Le sol A de la leçon se caractérise par :",
+          "prompt": "Un sol A est bien aéré, modérément humide, de pH convenable aux cultures et riche en matières organiques. Quelles autres caractéristiques le décrivent ?",
           "options": [
             "Une texture équilibrée et une structure organisée grumeleuse",
             "Une structure non organisée et compacte",
@@ -1339,7 +1339,7 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q2",
           "type": "mcq",
-          "prompt": "Le sol B de la leçon est :",
+          "prompt": "Un sol B a une texture déséquilibrée, une structure compacte, une faible aération, et il est pauvre en ions échangeables et en matières organiques. De quel sol s’agit-il ?",
           "options": [
             "Un sol fertile à forte production",
             "Un sol riche en ions échangeables",

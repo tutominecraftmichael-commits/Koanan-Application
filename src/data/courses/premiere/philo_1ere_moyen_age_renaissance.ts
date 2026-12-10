@@ -109,7 +109,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q4",
             "type": "mcq",
-            "prompt": "La partie Moyen Âge de la leçon étudie principalement :",
+            "prompt": "Au Moyen Âge (avec Saint Augustin), quel rapport la philosophie étudie-t-elle principalement ?",
             "options": [
               "Les rapports entre la philosophie et la religion",
               "Les rapports entre la philosophie et la politique",
@@ -130,7 +130,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q5",
             "type": "mcq",
-            "prompt": "La partie Renaissance de la leçon étudie principalement :",
+            "prompt": "À la Renaissance (avec Machiavel et Le Prince), quel rapport la philosophie étudie-t-elle principalement ?",
             "options": [
               "Les rapports entre la philosophie et la religion",
               "La suspension du jugement",
@@ -151,7 +151,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q6",
             "type": "mcq",
-            "prompt": "Quel appariement est correct selon le plan de la leçon ?",
+            "prompt": "Pour la période du Moyen Âge et de la Renaissance, quel appariement entre période, rapport étudié et auteur est correct ?",
             "options": [
               "Moyen Âge et politique avec Machiavel",
               "Moyen Âge et religion avec Saint Augustin",
@@ -238,7 +238,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q4",
           "type": "mcq",
-          "prompt": "La partie Moyen Âge de la leçon étudie principalement :",
+          "prompt": "Au Moyen Âge (avec Saint Augustin), quel rapport la philosophie étudie-t-elle principalement ?",
           "options": [
             "Les rapports entre la philosophie et la religion",
             "Les rapports entre la philosophie et la politique",
@@ -251,7 +251,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q5",
           "type": "mcq",
-          "prompt": "La partie Renaissance de la leçon étudie principalement :",
+          "prompt": "À la Renaissance (avec Machiavel et Le Prince), quel rapport la philosophie étudie-t-elle principalement ?",
           "options": [
             "Les rapports entre la philosophie et la religion",
             "La suspension du jugement",
@@ -264,7 +264,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q6",
           "type": "mcq",
-          "prompt": "Quel appariement est correct selon le plan de la leçon ?",
+          "prompt": "Pour la période du Moyen Âge et de la Renaissance, quel appariement entre période, rapport étudié et auteur est correct ?",
           "options": [
             "Moyen Âge et politique avec Machiavel",
             "Moyen Âge et religion avec Saint Augustin",
@@ -329,7 +329,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q1",
             "type": "mcq",
-            "prompt": "Saint Augustin est présenté dans la leçon comme :",
+            "prompt": "Saint Augustin (354-430), auteur des Confessions et de La Cité de Dieu, est présenté comme :",
             "options": [
               "Le fondateur du stoïcisme",
               "Un sophiste contemporain de Socrate",
@@ -413,7 +413,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q5",
             "type": "mcq",
-            "prompt": "La charité est définie dans la leçon comme :",
+            "prompt": "Chez Saint Augustin, comment définit-on la charité ?",
             "options": [
               "La glorification de soi",
               "Le désir de dominer les autres",
@@ -482,7 +482,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q1",
           "type": "mcq",
-          "prompt": "Saint Augustin est présenté dans la leçon comme :",
+          "prompt": "Saint Augustin (354-430), auteur des Confessions et de La Cité de Dieu, est présenté comme :",
           "options": [
             "Le fondateur du stoïcisme",
             "Un sophiste contemporain de Socrate",
@@ -534,7 +534,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q5",
           "type": "mcq",
-          "prompt": "La charité est définie dans la leçon comme :",
+          "prompt": "Chez Saint Augustin, comment définit-on la charité ?",
           "options": [
             "La glorification de soi",
             "Le désir de dominer les autres",
@@ -1201,7 +1201,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q2",
             "type": "mcq",
-            "prompt": "La philosophie doit, selon la conclusion de la leçon :",
+            "prompt": "À la Renaissance, selon la complémentarité entre philosophie et politique, que doit faire la philosophie ?",
             "options": [
               "Rester sans rapport avec le pouvoir",
               "Contribuer efficacement à la gestion du pouvoir politique",
@@ -1264,7 +1264,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q5",
             "type": "mcq",
-            "prompt": "Dans le découpage de la leçon, Machiavel relève :",
+            "prompt": "Dans l’histoire de la philosophie, à quelle période et à quel rapport rattache-t-on Machiavel, auteur du Prince ?",
             "options": [
               "Du Moyen Âge de Saint Augustin",
               "De l'Antiquité de Platon",
@@ -1285,7 +1285,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q6",
             "type": "mcq",
-            "prompt": "Les deux complémentarités de la leçon sont :",
+            "prompt": "Du Moyen Âge à la Renaissance, quelles sont les deux complémentarités successives étudiées par la philosophie ?",
             "options": [
               "Philosophie et religion, puis philosophie et politique",
               "Raison et sensation, puis induction et démonstration",
@@ -1346,7 +1346,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q2",
           "type": "mcq",
-          "prompt": "La philosophie doit, selon la conclusion de la leçon :",
+          "prompt": "À la Renaissance, selon la complémentarité entre philosophie et politique, que doit faire la philosophie ?",
           "options": [
             "Rester sans rapport avec le pouvoir",
             "Contribuer efficacement à la gestion du pouvoir politique",
@@ -1385,7 +1385,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q5",
           "type": "mcq",
-          "prompt": "Dans le découpage de la leçon, Machiavel relève :",
+          "prompt": "Dans l’histoire de la philosophie, à quelle période et à quel rapport rattache-t-on Machiavel, auteur du Prince ?",
           "options": [
             "Du Moyen Âge de Saint Augustin",
             "De l'Antiquité de Platon",
@@ -1398,7 +1398,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q6",
           "type": "mcq",
-          "prompt": "Les deux complémentarités de la leçon sont :",
+          "prompt": "Du Moyen Âge à la Renaissance, quelles sont les deux complémentarités successives étudiées par la philosophie ?",
           "options": [
             "Philosophie et religion, puis philosophie et politique",
             "Raison et sensation, puis induction et démonstration",

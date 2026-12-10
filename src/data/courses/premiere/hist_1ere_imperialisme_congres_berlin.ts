@@ -414,7 +414,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q5",
             "type": "mcq",
-            "prompt": "Apporter la lumière du Christ aux populations relève, dans le classement de la leçon, des causes :",
+            "prompt": "Parmi les causes de l’impérialisme européen en Afrique, de quel type relève le fait d’« apporter la lumière du Christ » aux populations ?",
             "options": [
               "Économiques",
               "Politiques et stratégiques",
@@ -535,7 +535,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q5",
           "type": "mcq",
-          "prompt": "Apporter la lumière du Christ aux populations relève, dans le classement de la leçon, des causes :",
+          "prompt": "Parmi les causes de l’impérialisme européen en Afrique, de quel type relève le fait d’« apporter la lumière du Christ » aux populations ?",
           "options": [
             "Économiques",
             "Politiques et stratégiques",
@@ -1241,7 +1241,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q4",
             "type": "mcq",
-            "prompt": "Selon la conclusion de la leçon, le partage de l'Afrique va entraîner :",
+            "prompt": "Le Congrès de Berlin (1884-1885) a favorisé le partage et l’occupation effective de l’Afrique, en remettant en cause des valeurs africaines. Qu’a entraîné ce partage ?",
             "options": [
               "L'adhésion immédiate des peuples africains",
               "Des résistances à la colonisation partout en Afrique",
@@ -1370,7 +1370,7 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q4",
           "type": "mcq",
-          "prompt": "Selon la conclusion de la leçon, le partage de l'Afrique va entraîner :",
+          "prompt": "Le Congrès de Berlin (1884-1885) a favorisé le partage et l’occupation effective de l’Afrique, en remettant en cause des valeurs africaines. Qu’a entraîné ce partage ?",
           "options": [
             "L'adhésion immédiate des peuples africains",
             "Des résistances à la colonisation partout en Afrique",

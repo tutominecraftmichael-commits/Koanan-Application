@@ -994,7 +994,7 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p04_q4",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, la symétrie glissée $f$ d'axe $(IJ)$ et de vecteur $\\overrightarrow{BK}$ vérifie :",
+            "prompt": "Soit $ABC$ un triangle équilatéral, $I$, $J$ et $K$ les milieux respectifs de $[BC]$, $[AC]$ et $[AB]$, et $D$ le symétrique de $B$ par rapport à $(AC)$. Soit $f$ la symétrie glissée d'axe $(IJ)$ et de vecteur $\\overrightarrow{BK}$. Quelles sont les images de $A$ et de $B$ par $f$ ?",
             "options": [
               "$f(A) = B$ et $f(B) = A$",
               "$f(A) = D$ et $f(B) = C$",
@@ -1123,7 +1123,7 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p04_q4",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, la symétrie glissée $f$ d'axe $(IJ)$ et de vecteur $\\overrightarrow{BK}$ vérifie :",
+          "prompt": "Soit $ABC$ un triangle équilatéral, $I$, $J$ et $K$ les milieux respectifs de $[BC]$, $[AC]$ et $[AB]$, et $D$ le symétrique de $B$ par rapport à $(AC)$. Soit $f$ la symétrie glissée d'axe $(IJ)$ et de vecteur $\\overrightarrow{BK}$. Quelles sont les images de $A$ et de $B$ par $f$ ?",
           "options": [
             "$f(A) = B$ et $f(B) = A$",
             "$f(A) = D$ et $f(B) = C$",
@@ -1580,7 +1580,7 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p06_q4",
             "type": "mcq",
-            "prompt": "Dans l'exemple de la leçon, l'application $f$ qui envoie $B$ sur $O$ et $K$ sur $I$ est :",
+            "prompt": "Soit $ABC$ un triangle rectangle en $B$ avec $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\frac{\\pi}{3}$, $O$ le milieu de $[AC]$, $I$ le milieu de $[OA]$ et $K$ le milieu de $[AB]$. L'antidéplacement $f$ envoie $B$ sur $O$ et $K$ sur $I$, et les segments $[BO]$ et $[KI]$ ont la même médiatrice. Quelle est la nature de $f$ ?",
             "options": [
               "Une translation",
               "Une rotation",
@@ -1710,7 +1710,7 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q4",
           "type": "mcq",
-          "prompt": "Dans l'exemple de la leçon, l'application $f$ qui envoie $B$ sur $O$ et $K$ sur $I$ est :",
+          "prompt": "Soit $ABC$ un triangle rectangle en $B$ avec $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\frac{\\pi}{3}$, $O$ le milieu de $[AC]$, $I$ le milieu de $[OA]$ et $K$ le milieu de $[AB]$. L'antidéplacement $f$ envoie $B$ sur $O$ et $K$ sur $I$, et les segments $[BO]$ et $[KI]$ ont la même médiatrice. Quelle est la nature de $f$ ?",
           "options": [
             "Une translation",
             "Une rotation",

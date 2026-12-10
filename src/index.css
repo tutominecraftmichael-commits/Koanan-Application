@@ -1857,3 +1857,360 @@ select,
     animation: none !important;
   }
 }
+
+/* KONAN V2 : bougie bleue (flamme qui vacille, fumée de la bougie éteinte) */
+@keyframes konan-candle-flicker {
+  0%, 100% { transform: scale(1, 1) rotate(0deg); }
+  30% { transform: scale(0.96, 1.05) rotate(-2deg); }
+  60% { transform: scale(1.03, 0.97) rotate(1.5deg); }
+}
+@keyframes konan-candle-smoke {
+  0% { opacity: 0; transform: translateY(2px); }
+  40% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateY(-3px); }
+}
+@keyframes konan-candle-halo {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+.konan-candle-flame { animation: konan-candle-flicker 1.6s ease-in-out infinite; }
+.konan-candle-smoke { animation: konan-candle-smoke 2.4s ease-out infinite; }
+.konan-candle-halo { animation: konan-candle-halo 2s ease-in-out infinite; }
+/* Grande flamme : étincelles qui montent */
+@keyframes konan-candle-spark {
+  0% { opacity: 0; transform: translateY(3px) scale(0.6); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-6px) scale(1); }
+}
+.konan-candle-spark { animation: konan-candle-spark 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.konan-candle-spark--b { animation-delay: 0.6s; }
+.konan-candle-spark--c { animation-delay: 1.2s; }
+
+/* Changement d'état de la bougie : animation centrée (3,5 s, jamais coupée par un toucher) */
+.konan-cc { animation: konan-cc-fade 3.5s linear both; }
+@keyframes konan-cc-fade {
+  0% { opacity: 0; }
+  7% { opacity: 1; }
+  86% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.konan-cc-backdrop { background: radial-gradient(circle at 50% 42%, rgba(15, 40, 90, 0.92) 0%, rgba(2, 6, 23, 0.94) 70%); backdrop-filter: blur(3px); }
+.konan-cc-light { opacity: 0; transition: opacity 0.6s ease-out; background: radial-gradient(circle at 50% 38%, rgba(56, 189, 248, 0.38) 0%, rgba(56, 189, 248, 0) 45%); }
+.konan-cc-light--on { opacity: 1; }
+.konan-cc-light--on[data-level='3'] { background: radial-gradient(circle at 50% 38%, rgba(56, 189, 248, 0.55) 0%, rgba(56, 189, 248, 0) 58%); }
+
+/* La bougie monte doucement puis se pose */
+.konan-cc-candle { animation: konan-cc-rise 0.7s cubic-bezier(0.2, 0.85, 0.25, 1.15) both; }
+@keyframes konan-cc-rise {
+  0% { opacity: 0; transform: translateY(46px) scale(0.7); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+/* Allumage : petit sursaut de la bougie */
+.konan-cc-ignite { animation: konan-cc-ignite 0.55s cubic-bezier(0.3, 1.6, 0.4, 1) both; }
+@keyframes konan-cc-ignite {
+  0% { transform: scale(1); filter: brightness(1); }
+  35% { transform: scale(1.1); filter: brightness(1.35) drop-shadow(0 0 24px rgba(56, 189, 248, 0.9)); }
+  100% { transform: scale(1); filter: brightness(1) drop-shadow(0 0 14px rgba(56, 189, 248, 0.55)); }
+}
+/* Éclat en anneau */
+.konan-cc-burst { border: 3px solid rgba(186, 230, 253, 0.9); box-shadow: 0 0 24px rgba(56, 189, 248, 0.8); animation: konan-cc-burst 0.9s ease-out both; }
+.konan-cc-burst--late { animation-delay: 0.18s; border-width: 2px; }
+@keyframes konan-cc-burst {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(0.2); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(2.6); }
+}
+/* Étincelles projetées tout autour de la flamme */
+.konan-cc-spark { left: -3px; top: -3px; background: #e0f2fe; box-shadow: 0 0 8px 2px rgba(56, 189, 248, 0.9); animation: konan-cc-spark 1s cubic-bezier(0.15, 0.7, 0.3, 1) both; }
+@keyframes konan-cc-spark {
+  0% { opacity: 0; transform: rotate(var(--a)) translateY(0) scale(1.2); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(var(--a)) translateY(calc(-1 * var(--d))) scale(0.3); }
+}
+/* Rayons de lumière qui tournent lentement */
+.konan-cc-rays {
+  background: repeating-conic-gradient(from 0deg at 50% 40%, rgba(125, 211, 252, 0.16) 0deg 9deg, rgba(125, 211, 252, 0) 9deg 24deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 62%);
+  mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 62%);
+  animation: konan-cc-rays-in 0.8s ease-out both, konan-cc-spin 14s linear infinite;
+}
+.konan-cc-rays[data-level='1'] { opacity: 0.6; }
+@keyframes konan-cc-rays-in { from { opacity: 0; } }
+@keyframes konan-cc-spin { to { transform: rotate(360deg); } }
+/* Texte qui arrive */
+.konan-cc-text { opacity: 0; transform: translateY(14px); }
+.konan-cc-text--in { animation: konan-cc-text 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) both; }
+@keyframes konan-cc-text {
+  0% { opacity: 0; transform: translateY(14px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.konan-cc-mult { animation: konan-cc-mult 0.5s 0.25s cubic-bezier(0.3, 1.7, 0.4, 1) both; }
+@keyframes konan-cc-mult {
+  0% { opacity: 0; transform: scale(0.4); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .konan-candle-flame, .konan-candle-smoke, .konan-candle-halo, .konan-candle-spark,
+  .konan-cc-candle, .konan-cc-ignite, .konan-cc-burst, .konan-cc-spark, .konan-cc-rays, .konan-cc-mult { animation: none; }
+  .konan-cc-burst, .konan-cc-spark { display: none; }
+}
+
+/* KONAN V2 (lot E) — suggestion de pause et écran de pause */
+.konan-break-nudge { animation: konan-break-in 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.1) both; }
+@keyframes konan-break-in {
+  from { opacity: 0; transform: translateY(-24px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+.konan-break-breath { animation: konan-break-breath 8s ease-in-out infinite; }
+@keyframes konan-break-breath {
+  0%, 100% { transform: scale(0.82); opacity: 0.55; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+/* Lot F : bulle de KONÉ (matière délaissée) */
+.konan-kone-nudge { animation: konan-kone-in 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
+@keyframes konan-kone-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .konan-break-nudge, .konan-break-breath, .konan-kone-nudge { animation: none; }
+}
+
+/* =========================================================================
+   Fin de mini-leçon (2026-12-07, comme Duolingo) : le rond saute, se retourne, retombe à la couleur
+   de la matière avec la coche ; reflet discret ; le trait descend ; la suivante apparaît et bat.
+   ========================================================================= */
+/* Retournement en 2D (le rond s'aplatit puis s'ouvre sur l'autre face) : marche sur tous les téléphones,
+   contrairement au vrai 3D (backface-visibility) qui laissait parfois la coche visible dès le départ. */
+.konan-node-flip { animation: konan-node-flip 1.4s cubic-bezier(0.3, 0.7, 0.4, 1) 0.5s both; }
+@keyframes konan-node-flip {
+  0% { transform: translateY(0) scale(1, 1); }
+  22% { transform: translateY(-30px) scale(1.12, 1.12); }
+  38% { transform: translateY(-34px) scale(0.04, 1.12); }
+  56% { transform: translateY(-26px) scale(1.12, 1.12); }
+  76% { transform: translateY(0) scale(1.18, 0.84); }
+  88% { transform: translateY(-5px) scale(0.96, 1.04); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+.konan-node-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+}
+/* Recto (rond vide) jusqu'au milieu du retournement, puis verso (couleur + coche) */
+.konan-node-front { animation: konan-face-out 1.4s linear 0.5s both; }
+.konan-node-back { overflow: hidden; animation: konan-face-in 1.4s linear 0.5s both; }
+@keyframes konan-face-out { 0%, 37.9% { opacity: 1; } 38%, 100% { opacity: 0; } }
+@keyframes konan-face-in { 0%, 37.9% { opacity: 0; } 38%, 100% { opacity: 1; } }
+/* Reflet discret qui traverse la pastille une fois retombée */
+.konan-node-back::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 45%;
+  background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.7) 50%, transparent 100%);
+  transform: translateX(-160%) skewX(-15deg);
+  animation: konan-node-shine 0.9s ease-out 2s both;
+  pointer-events: none;
+}
+@keyframes konan-node-shine {
+  from { transform: translateX(-160%) skewX(-15deg); }
+  to { transform: translateX(330%) skewX(-15deg); }
+}
+.konan-line-grow { transform-origin: top; animation: konan-line-grow 0.8s ease-in-out 2.6s both; }
+@keyframes konan-line-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.konan-node-arrive { animation: konan-node-arrive 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) 3.3s both; }
+@keyframes konan-node-arrive { from { transform: scale(0.6); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
+.konan-late-in { animation: konan-late-in 0.4s ease-out 3.5s both; }
+@keyframes konan-late-in { from { opacity: 0; } to { opacity: 1; } }
+/* En attente tant que le rond n'est pas visible (écran de séance par-dessus, page qui se charge) :
+   tout reste figé sur l'état de départ, puis l'animation part quand l'élève peut la voir. */
+.konan-celebration-wait .konan-node-flip,
+.konan-celebration-wait .konan-node-front,
+.konan-celebration-wait .konan-node-back,
+.konan-celebration-wait .konan-node-back::after,
+.konan-celebration-wait .konan-line-grow,
+.konan-celebration-wait .konan-node-arrive,
+.konan-celebration-wait .konan-late-in { animation-play-state: paused; }
+/* Quêtes du jour : la coche ou le coffre apparaît en rebondissant */
+.konan-quest-pop { animation: konan-quest-pop 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+@keyframes konan-quest-pop { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+/* Coffre du jour : il se dandine quand il est prêt, tremble pendant le tirage, s'ouvre dans un éclat */
+.konan-chest-wiggle { display: inline-block; animation: konan-chest-wiggle 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes konan-chest-wiggle {
+  0%, 60%, 100% { transform: rotate(0); }
+  66% { transform: rotate(-9deg); }
+  74% { transform: rotate(8deg); }
+  82% { transform: rotate(-5deg); }
+  90% { transform: rotate(3deg); }
+}
+.konan-chest-shake { display: inline-block; animation: konan-chest-shake 0.5s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes konan-chest-shake {
+  0%, 100% { transform: rotate(0) scale(1); }
+  20% { transform: rotate(-7deg) scale(1.03); }
+  45% { transform: rotate(6deg) scale(1.05); }
+  70% { transform: rotate(-4deg) scale(1.04); }
+}
+/* Passage au chapitre suivant : tampon vert sur le livre fini, il glisse à gauche, le chemin se trace,
+   le nouveau livre arrive en rebondissant, puis le texte et le bouton */
+.konan-chap-stamp { animation: konan-chap-stamp 0.4s cubic-bezier(0.3, 1.8, 0.5, 1) 0.35s both; }
+@keyframes konan-chap-stamp { from { transform: scale(0) rotate(-40deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }
+.konan-chap-out { animation: konan-chap-out 1.3s cubic-bezier(0.5, 0, 0.3, 1) both; }
+/* Le livre fini apparaît au centre (décalé de 99 px vers la droite), reçoit son tampon, puis glisse à sa place */
+@keyframes konan-chap-out {
+  0% { transform: translateX(99px) scale(0.6); opacity: 0; }
+  20% { transform: translateX(99px) scale(1.08); opacity: 1; }
+  30%, 62% { transform: translateX(99px) scale(1); opacity: 1; }
+  100% { transform: translateX(0) scale(0.9); opacity: 0.85; }
+}
+.konan-chap-solo { animation: konan-chap-solo 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+@keyframes konan-chap-solo { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.konan-chap-path { animation: konan-late-in 0.4s ease-out 1s both; }
+.konan-chap-in { animation: konan-chap-in 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) 1.25s both; }
+@keyframes konan-chap-in { from { transform: translateX(90px) scale(0.5) rotate(12deg); opacity: 0; } to { transform: translateX(0) scale(1) rotate(0); opacity: 1; } }
+.konan-chap-text { animation: konan-late-in 0.45s ease-out 1.6s both; }
+.konan-chap-btn { animation: konan-late-in 0.4s ease-out 1.9s both; }
+@media (prefers-reduced-motion: reduce) {
+  .konan-chap-stamp, .konan-chap-out, .konan-chap-solo, .konan-chap-in, .konan-chap-text, .konan-chap-btn { animation: none; }
+  .konan-chap-path { animation: none; }
+}
+/* Coffre plein écran : il respire en attendant la 1re touche */
+.konan-chest-idle { display: inline-block; animation: konan-chest-idle 1.6s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes konan-chest-idle {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-6px) scale(1.02, 0.98); }
+  78% { transform: translateY(0) rotate(-3deg); }
+  86% { transform: translateY(0) rotate(3deg); }
+}
+/* Chaque touche : il s'écrase, saute haut, retombe en s'écrasant puis rebondit (pas de demi-tour) */
+.konan-chest-hop { display: inline-block; animation: konan-chest-hop 0.62s cubic-bezier(0.25, 0.8, 0.4, 1) both; transform-origin: 50% 100%; }
+@keyframes konan-chest-hop {
+  0% { transform: translateY(0) scale(1, 1) rotate(0); }
+  12% { transform: translateY(4px) scale(1.16, 0.8) rotate(0); }
+  38% { transform: translateY(-78px) scale(0.92, 1.1) rotate(-6deg); }
+  52% { transform: translateY(-84px) scale(1, 1) rotate(5deg); }
+  70% { transform: translateY(0) scale(1.18, 0.78) rotate(0); }
+  84% { transform: translateY(-10px) scale(0.97, 1.04); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+/* Ouverture : le coffre s'écrase puis grossit, le couvercle saute en arrière */
+.konan-chest-open { display: inline-block; animation: konan-chest-open 0.55s cubic-bezier(0.3, 1.6, 0.5, 1) both; transform-origin: 50% 100%; }
+@keyframes konan-chest-open {
+  0% { transform: scale(1.15, 0.8); }
+  55% { transform: scale(0.95, 1.12) translateY(-10px); }
+  100% { transform: scale(1, 1); }
+}
+.konan-lid-pop { transform-box: fill-box; transform-origin: 0% 100%; animation: konan-lid-pop 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) both; }
+@keyframes konan-lid-pop {
+  0% { transform: translate(3px, 30px) rotate(9deg); }
+  55% { transform: translate(-2px, -10px) rotate(-7deg); }
+  100% { transform: translate(0, 0) rotate(0); }
+}
+/* Montée de rareté : éclair blanc, étincelles qui partent dans tous les sens */
+.konan-chest-flash { animation: konan-chest-flash 0.45s ease-out both; }
+@keyframes konan-chest-flash { 0% { opacity: 0; } 15% { opacity: 0.75; } 100% { opacity: 0; } }
+.konan-chest-spark { animation: konan-chest-spark 0.85s cubic-bezier(0.2, 0.7, 0.4, 1) both; }
+@keyframes konan-chest-spark {
+  0% { transform: translate(0, 0) scale(0.4); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) scale(1); opacity: 0; }
+}
+.konan-chest-spin { animation: konan-chest-spin 9s linear infinite; }
+@keyframes konan-chest-spin { to { transform: rotate(360deg); } }
+/* La récompense sort du coffre */
+.konan-reward-pop { animation: konan-reward-pop 0.55s cubic-bezier(0.3, 1.6, 0.5, 1) 0.25s both; }
+@keyframes konan-reward-pop { from { transform: translateY(30px) scale(0.4); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }
+.konan-tap-hint { animation: konan-tap-hint 1.1s ease-in-out infinite; }
+@keyframes konan-tap-hint { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+/* Bouton « Ouvrir le coffre » qui appelle */
+.konan-open-cta { animation: konan-open-cta 1.4s ease-in-out infinite; }
+@keyframes konan-open-cta { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) {
+  .konan-chest-idle, .konan-chest-hop, .konan-chest-open, .konan-lid-pop, .konan-chest-spark, .konan-chest-spin, .konan-tap-hint, .konan-open-cta { animation: none; }
+}
+/* Sac à dos des matières : le panneau descend du haut de l'écran */
+.konan-backpack-drop { animation: konan-backpack-drop 0.28s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+@keyframes konan-backpack-drop { from { transform: translateY(-24px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+/* Le coffre monte de rareté : un anneau de sa nouvelle couleur s'élargit, le nom de la rareté rebondit */
+.konan-chest-ring { animation: konan-chest-ring 0.7s ease-out both; }
+@keyframes konan-chest-ring { from { transform: scale(0.3); opacity: 0.95; } to { transform: scale(1.6); opacity: 0; } }
+.konan-rarity-pop { display: inline-block; animation: konan-rarity-pop 0.5s cubic-bezier(0.3, 1.8, 0.5, 1) both; }
+@keyframes konan-rarity-pop { from { transform: scale(0.4); } to { transform: scale(1); } }
+.konan-quest-gain { animation: konan-quest-gain 1.6s ease-out both; }
+@keyframes konan-quest-gain {
+  0% { transform: translateY(10px) scale(0.6); opacity: 0; }
+  20% { transform: translateY(0) scale(1.15); opacity: 1; }
+  70% { transform: translateY(-6px) scale(1); opacity: 1; }
+  100% { transform: translateY(-14px); opacity: 0; }
+}
+/* Volontairement joué même avec « réduire les animations » (Windows ou téléphone réglé ainsi) : c'est un
+   moment court et important, comme chez Duolingo. Le fondateur ne voyait rien sur son PC à cause de ça. */
+
+/* ---------------------------------------------------------------------------
+   Ligue Hebdomadaire — Trophées STATIQUES avec reflet de lumière interne
+   Le trophée ne bouge jamais (aucun saut, aucune aura externe).
+   Seul un reflet lumineux glisse sur la surface du trophée (masqué à sa forme) :
+   Bronze : aucun | Argent : très léger | Gold : doré | Diamant : cristallin | Perle : nacré
+   --------------------------------------------------------------------------- */
+@keyframes konan-trophy-sheen-sweep {
+  0% { transform: translateX(-140%) skewX(-24deg); opacity: 0; }
+  12% { opacity: 1; }
+  42% { transform: translateX(160%) skewX(-24deg); opacity: 1; }
+  48%, 100% { transform: translateX(160%) skewX(-24deg); opacity: 0; }
+}
+
+/* Étoiles des trophées Or / Diamant / Perle : apparaissent brièvement, de temps en temps. */
+@keyframes konan-trophy-star-twinkle {
+  0%, 100% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(0deg); }
+  4% { opacity: 1; transform: translate(-50%, -50%) scale(1.1) rotate(45deg); }
+  9% { opacity: 0.9; transform: translate(-50%, -50%) scale(0.85) rotate(80deg); }
+  14% { opacity: 0; transform: translate(-50%, -50%) scale(0) rotate(110deg); }
+}
+.konan-trophy-star {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0);
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.9));
+  animation: konan-trophy-star-twinkle 6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .konan-trophy-star { animation: none; }
+}
+
+.konan-trophy-sheen-mask {
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.konan-trophy-sheen-bar {
+  position: absolute;
+  inset: -15% 0;
+  width: 58%;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.konan-trophy-sheen-argent {
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.38) 50%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 4.4s ease-in-out infinite;
+}
+.konan-trophy-sheen-gold {
+  background: linear-gradient(90deg, transparent 0%, rgba(254, 240, 138, 0.72) 48%, rgba(255, 255, 255, 0.85) 54%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 3.3s ease-in-out infinite;
+}
+.konan-trophy-sheen-diamant {
+  background: linear-gradient(90deg, transparent 0%, rgba(125, 211, 252, 0.78) 44%, rgba(255, 255, 255, 0.95) 54%, rgba(186, 230, 253, 0.7) 64%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 2.8s ease-in-out infinite;
+}
+.konan-trophy-sheen-perle {
+  background: linear-gradient(90deg, transparent 0%, rgba(249, 168, 212, 0.72) 42%, rgba(255, 255, 255, 0.92) 54%, rgba(253, 230, 138, 0.72) 66%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 2.8s ease-in-out infinite;
+}

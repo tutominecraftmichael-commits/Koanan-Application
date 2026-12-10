@@ -294,7 +294,7 @@ export async function isUserKonanPro(db, uid, userDoc, admin = false) {
 }
 
 /** Normalise la liste des items débloqués en migrant les anciens IDs de lunettes. */
-function normalizeUnlockedItems(rawList) {
+export function normalizeUnlockedItems(rawList) {
   if (!Array.isArray(rawList)) return [];
   const out = new Set();
   for (const id of rawList) {

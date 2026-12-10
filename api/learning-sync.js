@@ -4,8 +4,8 @@
  * révisions espacées. L'élève retrouve tout sur un autre téléphone ou après une réinstallation.
  *
  * Endpoint : POST /api/learning-sync   (en-tête Authorization: Bearer <jeton Firebase de l'élève>)
- *   { action: 'get' }                              → { progress, reviews, updatedAt }
- *   { action: 'put', progress, reviews }           → enregistre (textes JSON, taille bornée)
+ *   { action: 'get' }                              → { progress, reviews, homework, updatedAt }
+ *   { action: 'put', progress, reviews, homework } → enregistre (textes JSON, taille bornée)
  * Écrit par le serveur seulement (document learning/<uid>), chaque élève ne touche qu'au sien.
  */
 import { loadLocalEnvIfPresent } from './_env.js';
@@ -102,15 +102,18 @@ export default async function handler(req, res) {
     if (body.action === 'get') {
       const snap = await ref.get();
       const data = snap.exists ? snap.data() : {};
-      return send(res, 200, { success: true, progress: data.progress || null, reviews: data.reviews || null, updatedAt: data.updatedAt || null });
+      return send(res, 200, { success: true, progress: data.progress || null, reviews: data.reviews || null, homework: data.homework || null, updatedAt: data.updatedAt || null });
     }
     if (body.action === 'put') {
       const progress = cleanJsonObjectText(body.progress);
       const reviews = cleanJsonObjectText(body.reviews);
-      if (progress === null && reviews === null) return send(res, 400, { success: false, error: 'BAD_DATA' });
+      // KONAN V2 : « Mes devoirs » (dates et chapitres choisis par l'élève)
+      const homework = cleanJsonObjectText(body.homework);
+      if (progress === null && reviews === null && homework === null) return send(res, 400, { success: false, error: 'BAD_DATA' });
       const update = { userId: uid, updatedAt: new Date().toISOString() };
       if (progress !== null) update.progress = progress;
       if (reviews !== null) update.reviews = reviews;
+      if (homework !== null) update.homework = homework;
       await ref.set(update, { merge: true });
       return send(res, 200, { success: true });
     }

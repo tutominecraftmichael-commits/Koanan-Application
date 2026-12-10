@@ -141,7 +141,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p01_q5",
             "type": "mcq",
-            "prompt": "Dans cette réaction, l'oxydant est :",
+            "prompt": "En milieu acide, les ions fer II $Fe^{2+}$ sont oxydés en ions $Fe^{3+}$ par les ions permanganate $MnO_4^-$, qui sont réduits en ions $Mn^{2+}$. Dans cette réaction, quel est l'oxydant ?",
             "options": [
               "$MnO_4^-$",
               "$Fe^{2+}$",
@@ -262,7 +262,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q5",
           "type": "mcq",
-          "prompt": "Dans cette réaction, l'oxydant est :",
+          "prompt": "En milieu acide, les ions fer II $Fe^{2+}$ sont oxydés en ions $Fe^{3+}$ par les ions permanganate $MnO_4^-$, qui sont réduits en ions $Mn^{2+}$. Dans cette réaction, quel est l'oxydant ?",
           "options": [
             "$MnO_4^-$",
             "$Fe^{2+}$",
@@ -437,7 +437,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p02_q5",
             "type": "mcq",
-            "prompt": "La réduction du dichromate écrite dans la leçon se déroule :",
+            "prompt": "La réduction des ions dichromate en ions chrome s'écrit $Cr_2O_7^{2-} + 14H^+ + 6e^- \\rightarrow 2Cr^{3+} + 7H_2O$ (principe de l'alcooltest). Dans quel milieu se déroule-t-elle ?",
             "options": [
               "En milieu basique",
               "En milieu acide",
@@ -558,7 +558,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q5",
           "type": "mcq",
-          "prompt": "La réduction du dichromate écrite dans la leçon se déroule :",
+          "prompt": "La réduction des ions dichromate en ions chrome s'écrit $Cr_2O_7^{2-} + 14H^+ + 6e^- \\rightarrow 2Cr^{3+} + 7H_2O$ (principe de l'alcooltest). Dans quel milieu se déroule-t-elle ?",
           "options": [
             "En milieu basique",
             "En milieu acide",
@@ -662,7 +662,7 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "stepTitle": "La règle du gamma",
           "stepTheme": "La règle du gamma",
           "stepBadge": "La règle du gamma",
-          "paragraphText": "Si le potentiel du premier couple dépasse celui du second, l'oxydant du premier couple oxyde le réducteur du second.\nSur le schéma en gamma, on relie l'oxydant le plus fort au réducteur le plus fort.",
+          "paragraphText": "Si le potentiel du premier couple dépasse celui du second, l'oxydant du premier couple oxyde le réducteur du second.\nAvec la règle du gamma (couples rangés par potentiel croissant), on relie l'oxydant le plus fort au réducteur le plus fort.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p03_q2",
             "type": "mcq",

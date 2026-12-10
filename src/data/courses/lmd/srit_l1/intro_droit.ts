@@ -1930,7 +1930,7 @@ export const INTRO_DROIT_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_droit_c3_p3_ex6',
               type: 'mcq',
               prompt:
-                'Un étudiant (non-commerçant) achète un serveur informatique auprès d’une société commerciale (acte mixte). En cas de litige sur ce contrat, comment s’appliquent les règles de preuve selon la partie contre laquelle la preuve est rapportée ?',
+                'Un étudiant (non-commerçant) achète un serveur informatique auprès d’une société commerciale (acte mixte). En cas de litige sur cet achat, comment s’appliquent les règles de preuve selon la partie contre laquelle la preuve est rapportée ?',
               options: [
                 'L’étudiant non-commerçant peut prouver contre la société commerciale par tous moyens (liberté de la preuve commerciale), tandis que la société commerciale qui veut prouver contre l’étudiant doit respecter les règles du droit civil (preuve par écrit)',
                 'La société commerciale peut prouver contre l’étudiant par simple rumeur orale, tandis que l’étudiant doit obligatoirement produire un acte authentique notarié',

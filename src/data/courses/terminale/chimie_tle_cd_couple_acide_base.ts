@@ -68,7 +68,7 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "stepTitle": "Une base capte un proton",
           "stepTheme": "Une base capte un proton",
           "stepBadge": "Une base capte un proton",
-          "paragraphText": "• Base (selon Brönsted) : espèce chimique capable de capter un ou plusieurs protons H⁺.\nDans le schéma AH ⇌ A⁻ + H⁺, le sens (2) correspond à la base A⁻ qui capte le proton.",
+          "paragraphText": "• Base (selon Brönsted) : espèce chimique capable de capter un ou plusieurs protons H⁺.\nDans l'équilibre AH ⇌ A⁻ + H⁺, le sens (2) correspond à la base A⁻ qui capte le proton.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p01_q2",
             "type": "mcq",
@@ -455,7 +455,7 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p02_q6",
             "type": "mcq",
-            "prompt": "Le Ka du couple NH₄⁺/NH₃ à 25 °C vaut, d'après le tableau :",
+            "prompt": "À 25 °C, le couple NH₄⁺/NH₃ a un pKa de 9,2. Son Ka (Ka = 10^(−pKa)) vaut :",
             "options": [
               "1,8 × 10⁻⁴",
               "6,3 × 10⁻¹⁰",
@@ -568,7 +568,7 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p02_q6",
           "type": "mcq",
-          "prompt": "Le Ka du couple NH₄⁺/NH₃ à 25 °C vaut, d'après le tableau :",
+          "prompt": "À 25 °C, le couple NH₄⁺/NH₃ a un pKa de 9,2. Son Ka (Ka = 10^(−pKa)) vaut :",
           "options": [
             "1,8 × 10⁻⁴",
             "6,3 × 10⁻¹⁰",
@@ -977,7 +977,7 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
               "Le pH vaut forcément 7"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Le logarithme du rapport vaut zéro, donc [B] = [A] : c'est le cas « aucune espèce ne domine » du schéma."
+            "explanation": "Le logarithme du rapport vaut zéro, donc [B] = [A] : aucune des deux espèces ne prédomine."
           }
         },
         {
@@ -1114,7 +1114,7 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
             "Le pH vaut forcément 7"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Le logarithme du rapport vaut zéro, donc [B] = [A] : c'est le cas « aucune espèce ne domine » du schéma."
+          "explanation": "Le logarithme du rapport vaut zéro, donc [B] = [A] : aucune des deux espèces ne prédomine."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_q4",

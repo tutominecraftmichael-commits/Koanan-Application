@@ -162,6 +162,38 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 1,
             "explanation": "C’est la remarque admise dans la leçon : la limite en un point, si elle existe, est unique."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites en un point et valeurs",
+          "stepTheme": "Retenir : relier limites en un point et valeurs",
+          "stepBadge": "Retenir : relier limites en un point et valeurs",
+          "paragraphText": "Quand $x$ se rapproche de $a$, on regarde de quoi se rapprochent les valeurs $f(x)$.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l04_limites_continuite_p01_relier",
+            "type": "match",
+            "prompt": "Limites en un point des fonctions $x \\mapsto x^2$ et $x \\mapsto 2x - 1$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to 2} x^2$",
+                "right": "$4$"
+              },
+              {
+                "left": "$\\lim_{x \\to 5} (2x - 1)$",
+                "right": "$9$"
+              },
+              {
+                "left": "$8$ ou $5$ pour $2x - 1$ en $5$",
+                "right": "Valeurs plausibles mais fausses"
+              },
+              {
+                "left": "Limite d'une fonction en $a$, si elle existe",
+                "right": "Unique"
+              }
+            ],
+            "explanation": "Plus $x$ est proche de $2$, plus $x^2$ est proche de $4$. Pour $2x - 1$ en $5$ : $2 \\times 5 - 1 = 9$, pas $8$ ni $5$. Une fonction ne peut pas tendre vers deux valeurs différentes au même point."
+          }
         }
       ],
       "exercises": [
@@ -242,6 +274,30 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "C’est la remarque admise dans la leçon : la limite en un point, si elle existe, est unique."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l04_limites_continuite_p01_relier",
+          "type": "match",
+          "prompt": "Limites en un point des fonctions $x \\mapsto x^2$ et $x \\mapsto 2x - 1$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to 2} x^2$",
+              "right": "$4$"
+            },
+            {
+              "left": "$\\lim_{x \\to 5} (2x - 1)$",
+              "right": "$9$"
+            },
+            {
+              "left": "$8$ ou $5$ pour $2x - 1$ en $5$",
+              "right": "Valeurs plausibles mais fausses"
+            },
+            {
+              "left": "Limite d'une fonction en $a$, si elle existe",
+              "right": "Unique"
+            }
+          ],
+          "explanation": "Plus $x$ est proche de $2$, plus $x^2$ est proche de $4$. Pour $2x - 1$ en $5$ : $2 \\times 5 - 1 = 9$, pas $8$ ni $5$. Une fonction ne peut pas tendre vers deux valeurs différentes au même point."
         }
       ]
     },
@@ -322,7 +378,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q3",
             "type": "mcq",
-            "prompt": "Pourquoi cette fonction n’est-elle pas continue en $0$ ?",
+            "prompt": "Une fonction $f$ est définie sur $\\mathbb{R}^*$ (tous les réels sauf $0$). Pourquoi $f$ n’est-elle pas continue en $0$ ?",
             "options": [
               "Parce que sa limite en $0$ vaut $2$",
               "Parce que $0$ est trop petit",
@@ -395,6 +451,38 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "En $1$, c’est la première expression qui s’applique : $f(1) = 1^2 = 1$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier continuité en un point et exemples",
+          "stepTheme": "Retenir : relier continuité en un point et exemples",
+          "stepBadge": "Retenir : relier continuité en un point et exemples",
+          "paragraphText": "Pour être continue en $a$, une fonction doit d'abord y être définie.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_relier",
+            "type": "match",
+            "prompt": "Continuité d'une fonction $f$ en un point $a$, avec la fonction inverse et une fonction définie par morceaux : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$f$ continue en $a$",
+                "right": "$\\lim_{x \\to a} f(x) = f(a)$"
+              },
+              {
+                "left": "$x \\mapsto \\frac{1}{x}$ en $0$",
+                "right": "Non définie en $0$, donc pas continue"
+              },
+              {
+                "left": "Courbe sans rupture au point d'abscisse $a$",
+                "right": "Lecture graphique de la continuité"
+              },
+              {
+                "left": "$x^2$ si $x \\leq 1$, $x + 2$ si $x > 1$",
+                "right": "$f(1) = 1$ mais $3$ juste à droite"
+              }
+            ],
+            "explanation": "$f$ est continue en $a$ si elle y est définie et si sa limite en $a$ vaut $f(a)$. La fonction inverse n'a pas d'image en $0$. La fonction par morceaux vaut $1$ en $1$ alors que $x + 2$ donnerait $3$ : sa courbe est morcelée en $1$."
+          }
         }
       ],
       "exercises": [
@@ -427,7 +515,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_q3",
           "type": "mcq",
-          "prompt": "Pourquoi cette fonction n’est-elle pas continue en $0$ ?",
+          "prompt": "Une fonction $f$ est définie sur $\\mathbb{R}^*$ (tous les réels sauf $0$). Pourquoi $f$ n’est-elle pas continue en $0$ ?",
           "options": [
             "Parce que sa limite en $0$ vaut $2$",
             "Parce que $0$ est trop petit",
@@ -475,6 +563,30 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "En $1$, c’est la première expression qui s’applique : $f(1) = 1^2 = 1$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l04_limites_continuite_p02_relier",
+          "type": "match",
+          "prompt": "Continuité d'une fonction $f$ en un point $a$, avec la fonction inverse et une fonction définie par morceaux : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$f$ continue en $a$",
+              "right": "$\\lim_{x \\to a} f(x) = f(a)$"
+            },
+            {
+              "left": "$x \\mapsto \\frac{1}{x}$ en $0$",
+              "right": "Non définie en $0$, donc pas continue"
+            },
+            {
+              "left": "Courbe sans rupture au point d'abscisse $a$",
+              "right": "Lecture graphique de la continuité"
+            },
+            {
+              "left": "$x^2$ si $x \\leq 1$, $x + 2$ si $x > 1$",
+              "right": "$f(1) = 1$ mais $3$ juste à droite"
+            }
+          ],
+          "explanation": "$f$ est continue en $a$ si elle y est définie et si sa limite en $a$ vaut $f(a)$. La fonction inverse n'a pas d'image en $0$. La fonction par morceaux vaut $1$ en $1$ alors que $x + 2$ donnerait $3$ : sa courbe est morcelée en $1$."
         }
       ]
     },
@@ -633,6 +745,38 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "Sans la condition $g(a) \\neq 0$, la propriété 2 ne s’applique pas au quotient."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier fonctions élémentaires et limites par substitution",
+          "stepTheme": "Retenir : relier fonctions élémentaires et limites par substitution",
+          "stepBadge": "Retenir : relier fonctions élémentaires et limites par substitution",
+          "paragraphText": "Une fonction élémentaire est continue sur son ensemble de définition : sa limite y est son image.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l04_limites_continuite_p03_relier",
+            "type": "match",
+            "prompt": "Fonctions élémentaires continues sur leur ensemble de définition, et opérations sur des fonctions $f$ et $g$ continues en $a$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "$\\lim_{x \\to 49} \\sqrt{x}$",
+                "right": "$7$"
+              },
+              {
+                "left": "$\\lim_{x \\to -1{,}8} |x|$",
+                "right": "$1{,}8$"
+              },
+              {
+                "left": "$\\lim_{x \\to 3} \\frac{1}{x}$",
+                "right": "$\\frac{1}{3}$"
+              },
+              {
+                "left": "$\\frac{f}{g}$ quand $g(a) = 0$",
+                "right": "Pas de conclusion de continuité"
+              }
+            ],
+            "explanation": "Par substitution : $\\sqrt{49} = 7$, $|-1{,}8| = 1{,}8$, $\\frac{1}{3}$. Sommes, produits, multiples et valeurs absolues de fonctions continues sont continus ; le quotient exige $g(a) \\neq 0$."
+          }
         }
       ],
       "exercises": [
@@ -713,6 +857,30 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "Sans la condition $g(a) \\neq 0$, la propriété 2 ne s’applique pas au quotient."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l04_limites_continuite_p03_relier",
+          "type": "match",
+          "prompt": "Fonctions élémentaires continues sur leur ensemble de définition, et opérations sur des fonctions $f$ et $g$ continues en $a$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "$\\lim_{x \\to 49} \\sqrt{x}$",
+              "right": "$7$"
+            },
+            {
+              "left": "$\\lim_{x \\to -1{,}8} |x|$",
+              "right": "$1{,}8$"
+            },
+            {
+              "left": "$\\lim_{x \\to 3} \\frac{1}{x}$",
+              "right": "$\\frac{1}{3}$"
+            },
+            {
+              "left": "$\\frac{f}{g}$ quand $g(a) = 0$",
+              "right": "Pas de conclusion de continuité"
+            }
+          ],
+          "explanation": "Par substitution : $\\sqrt{49} = 7$, $|-1{,}8| = 1{,}8$, $\\frac{1}{3}$. Sommes, produits, multiples et valeurs absolues de fonctions continues sont continus ; le quotient exige $g(a) \\neq 0$."
         }
       ]
     },
@@ -858,7 +1026,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q6",
             "type": "mcq",
-            "prompt": "Pour calculer la limite de cette fonction à droite en $3$, quelle expression utilise-t-on ?",
+            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Pour calculer sa limite à droite en $3$, quelle expression utilise-t-on ?",
             "options": [
               "$x^2$",
               "$2x + 1$",
@@ -867,6 +1035,38 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             ],
             "correctAnswerIndex": 1,
             "explanation": "À droite de $3$, c’est-à-dire pour $x > 3$, la fonction est définie par $2x + 1$."
+          }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites à gauche et à droite",
+          "stepTheme": "Retenir : relier limites à gauche et à droite",
+          "stepBadge": "Retenir : relier limites à gauche et à droite",
+          "paragraphText": "À gauche, des $x$ plus petits que $a$ ; à droite, des $x$ plus grands : on prend l'expression du bon côté.\nAvant de continuer, vérifie que tu sais relier chaque élément à ce qui lui correspond, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_relier",
+            "type": "match",
+            "prompt": "Fonction $f$ définie par $f(x) = x^2$ à gauche de $3$ et $f(x) = 2x + 1$ à droite de $3$ : relie chaque élément à ce qui lui correspond.",
+            "pairs": [
+              {
+                "left": "Limite à gauche en $a$",
+                "right": "Condition $x < a$ sous la limite"
+              },
+              {
+                "left": "Limite à droite en $a$",
+                "right": "Condition $x > a$ sous la limite"
+              },
+              {
+                "left": "Limite à gauche en $3$",
+                "right": "$3^2 = 9$"
+              },
+              {
+                "left": "Limite à droite en $3$",
+                "right": "$2 \\times 3 + 1 = 7$"
+              }
+            ],
+            "explanation": "Le signe sous la limite indique le côté d'approche. À gauche de $3$, on utilise $x^2$, d'où $9$ ; à droite, $2x + 1$, d'où $7$."
           }
         }
       ],
@@ -939,7 +1139,7 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q6",
           "type": "mcq",
-          "prompt": "Pour calculer la limite de cette fonction à droite en $3$, quelle expression utilise-t-on ?",
+          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Pour calculer sa limite à droite en $3$, quelle expression utilise-t-on ?",
           "options": [
             "$x^2$",
             "$2x + 1$",
@@ -948,6 +1148,30 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 1,
           "explanation": "À droite de $3$, c’est-à-dire pour $x > 3$, la fonction est définie par $2x + 1$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_relier",
+          "type": "match",
+          "prompt": "Fonction $f$ définie par $f(x) = x^2$ à gauche de $3$ et $f(x) = 2x + 1$ à droite de $3$ : relie chaque élément à ce qui lui correspond.",
+          "pairs": [
+            {
+              "left": "Limite à gauche en $a$",
+              "right": "Condition $x < a$ sous la limite"
+            },
+            {
+              "left": "Limite à droite en $a$",
+              "right": "Condition $x > a$ sous la limite"
+            },
+            {
+              "left": "Limite à gauche en $3$",
+              "right": "$3^2 = 9$"
+            },
+            {
+              "left": "Limite à droite en $3$",
+              "right": "$2 \\times 3 + 1 = 7$"
+            }
+          ],
+          "explanation": "Le signe sous la limite indique le côté d'approche. À gauche de $3$, on utilise $x^2$, d'où $9$ ; à droite, $2x + 1$, d'où $7$."
         }
       ]
     },
@@ -1099,6 +1323,38 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 2,
             "explanation": "À gauche, on utilise $3x - 1$ : $3 \\times 1 - 1 = 2$, différent de la limite à droite qui vaut $0$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier limites latérales et existence d'une limite",
+          "stepTheme": "Retenir : relier limites latérales et existence d'une limite",
+          "stepBadge": "Retenir : relier limites latérales et existence d'une limite",
+          "paragraphText": "On compare les deux limites latérales entre elles, puis à $f(a)$ si $f$ est définie en $a$.\nAvant de continuer, vérifie que tu sais relier chaque situation à sa conclusion, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_relier",
+            "type": "match",
+            "prompt": "Limites latérales d'une fonction $f$ en un point, avec ou sans image en ce point : relie chaque situation à sa conclusion.",
+            "pairs": [
+              {
+                "left": "$f$ non définie en $4$, limites latérales $-2$",
+                "right": "Limite $-2$ en $4$"
+              },
+              {
+                "left": "Limites latérales $7$ et $7$, mais $f(1) = 3$",
+                "right": "Pas de limite : $7 \\neq f(1)$"
+              },
+              {
+                "left": "Limites latérales $2$ et $0$ en $1$",
+                "right": "Pas de limite : $2 \\neq 0$"
+              },
+              {
+                "left": "Continuité par les limites latérales",
+                "right": "Les deux égales à $f(a)$"
+              }
+            ],
+            "explanation": "Sans image en $a$, il suffit que les limites latérales soient égales. Avec une image, elles doivent aussi égaler $f(a)$ : ici $7 \\neq 3$. Pour $3x - 1$ à gauche de $1$ et $\\frac{x - 1}{x + 1}$ à droite : $2$ et $0$, pas de limite."
+          }
         }
       ],
       "exercises": [
@@ -1179,6 +1435,30 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 2,
           "explanation": "À gauche, on utilise $3x - 1$ : $3 \\times 1 - 1 = 2$, différent de la limite à droite qui vaut $0$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l04_limites_continuite_p05_relier",
+          "type": "match",
+          "prompt": "Limites latérales d'une fonction $f$ en un point, avec ou sans image en ce point : relie chaque situation à sa conclusion.",
+          "pairs": [
+            {
+              "left": "$f$ non définie en $4$, limites latérales $-2$",
+              "right": "Limite $-2$ en $4$"
+            },
+            {
+              "left": "Limites latérales $7$ et $7$, mais $f(1) = 3$",
+              "right": "Pas de limite : $7 \\neq f(1)$"
+            },
+            {
+              "left": "Limites latérales $2$ et $0$ en $1$",
+              "right": "Pas de limite : $2 \\neq 0$"
+            },
+            {
+              "left": "Continuité par les limites latérales",
+              "right": "Les deux égales à $f(a)$"
+            }
+          ],
+          "explanation": "Sans image en $a$, il suffit que les limites latérales soient égales. Avec une image, elles doivent aussi égaler $f(a)$ : ici $7 \\neq 3$. Pour $3x - 1$ à gauche de $1$ et $\\frac{x - 1}{x + 1}$ à droite : $2$ et $0$, pas de limite."
         }
       ]
     },
@@ -1340,6 +1620,38 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
             "correctAnswerIndex": 3,
             "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
           }
+        },
+        {
+          "stepNumber": 7,
+          "stepKind": "methode",
+          "stepTitle": "Retenir : relier calculs de limites et résultats",
+          "stepTheme": "Retenir : relier calculs de limites et résultats",
+          "stepBadge": "Retenir : relier calculs de limites et résultats",
+          "paragraphText": "D'abord la substitution ; si elle bloque, on factorise et on simplifie.\nAvant de continuer, vérifie que tu sais relier chaque limite à sa valeur, de tête.",
+          "exercise": {
+            "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_relier",
+            "type": "match",
+            "prompt": "Calculs de limites par opérations, substitution et factorisation : relie chaque limite à sa valeur.",
+            "pairs": [
+              {
+                "left": "$\\frac{f}{g}$ en $3$, avec $f \\to -5$ et $g \\to 2$",
+                "right": "$-\\frac{5}{2}$"
+              },
+              {
+                "left": "$\\frac{x^2 - 2x + 3}{x - 2}$ en $-5$",
+                "right": "$-\\frac{38}{7}$"
+              },
+              {
+                "left": "$\\frac{\\sin x}{\\cos x}$ en $-\\frac{\\pi}{6}$",
+                "right": "$-\\frac{1}{\\sqrt{3}}$"
+              },
+              {
+                "left": "$\\frac{x^2 - 4}{x + 2}$ en $-2$",
+                "right": "$-4$"
+              }
+            ],
+            "explanation": "Quotient des limites : $\\frac{-5}{2}$. Substitution : $\\frac{25 + 10 + 3}{-7} = -\\frac{38}{7}$ et $\\frac{-1/2}{\\sqrt{3}/2} = -\\frac{1}{\\sqrt{3}}$. En $-2$ : $\\frac{(x - 2)(x + 2)}{x + 2} = x - 2$, qui tend vers $-4$."
+          }
         }
       ],
       "exercises": [
@@ -1420,6 +1732,30 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           ],
           "correctAnswerIndex": 3,
           "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
+        },
+        {
+          "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_relier",
+          "type": "match",
+          "prompt": "Calculs de limites par opérations, substitution et factorisation : relie chaque limite à sa valeur.",
+          "pairs": [
+            {
+              "left": "$\\frac{f}{g}$ en $3$, avec $f \\to -5$ et $g \\to 2$",
+              "right": "$-\\frac{5}{2}$"
+            },
+            {
+              "left": "$\\frac{x^2 - 2x + 3}{x - 2}$ en $-5$",
+              "right": "$-\\frac{38}{7}$"
+            },
+            {
+              "left": "$\\frac{\\sin x}{\\cos x}$ en $-\\frac{\\pi}{6}$",
+              "right": "$-\\frac{1}{\\sqrt{3}}$"
+            },
+            {
+              "left": "$\\frac{x^2 - 4}{x + 2}$ en $-2$",
+              "right": "$-4$"
+            }
+          ],
+          "explanation": "Quotient des limites : $\\frac{-5}{2}$. Substitution : $\\frac{25 + 10 + 3}{-7} = -\\frac{38}{7}$ et $\\frac{-1/2}{\\sqrt{3}/2} = -\\frac{1}{\\sqrt{3}}$. En $-2$ : $\\frac{(x - 2)(x + 2)}{x + 2} = x - 2$, qui tend vers $-4$."
         }
       ]
     }

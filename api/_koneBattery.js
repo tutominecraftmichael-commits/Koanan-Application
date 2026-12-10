@@ -12,6 +12,8 @@
  */
 
 export const KONE_BATTERY_COLLECTION = 'kone_battery';
+/** KONAN V2 : batterie retirée (bougie bleue à la place). Le code ci-dessous reste pour l'historique et les tests. */
+export const KONE_BATTERY_RETIRED = true;
 export const KONE_MISS_PENALTY = 30;
 export const KONE_RECHARGE = 25;
 export const KONE_RECHARGE_MIN_GAP_MS = 60 * 1000;
@@ -160,6 +162,18 @@ export async function readKoneBattery(db, uid, { userData, nowMs = Date.now() } 
  * @returns {Promise<{ status: number, data: object }>}
  */
 export async function handleKoneBatteryAction({ body, uid, getDb, nowMs = Date.now() }) {
+  // KONAN V2 (2026-12-06) : la batterie est remplacée par la bougie bleue, KONÉ n'est plus jamais en grève.
+  // Les anciennes versions de l'appli encore installées reçoivent « 100 % » sans rien écrire.
+  if (KONE_BATTERY_RETIRED) {
+    const action = body?.action;
+    if (action !== 'kone_status' && action !== 'kone_drain' && action !== 'kone_recharge') {
+      return { status: 400, data: { success: false, error: 'BAD_ACTION' } };
+    }
+    return {
+      status: 200,
+      data: { success: true, koneBattery: 100, ...(action === 'kone_recharge' ? { recharged: true } : action === 'kone_drain' ? { applied: 0 } : {}) },
+    };
+  }
   let db;
   try {
     db = await getDb();

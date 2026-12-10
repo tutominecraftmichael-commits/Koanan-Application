@@ -679,7 +679,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p03_q4",
             "type": "mcq",
-            "prompt": "Dans l’exemple de La Fontaine, le rejet met en évidence :",
+            "prompt": "Dans les vers de Jean de La Fontaine « Même il m’est arrivé quelquefois de manger / Le berger. », que met en évidence le rejet de « Le berger » ?",
             "options": [
               "Le mot « berger » seul, sans lien avec le vers précédent",
               "Le verbe « manger », mis en relief par le rejet de son complément",
@@ -808,7 +808,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p03_q4",
           "type": "mcq",
-          "prompt": "Dans l’exemple de La Fontaine, le rejet met en évidence :",
+          "prompt": "Dans les vers de Jean de La Fontaine « Même il m’est arrivé quelquefois de manger / Le berger. », que met en évidence le rejet de « Le berger » ?",
           "options": [
             "Le mot « berger » seul, sans lien avec le vers précédent",
             "Le verbe « manger », mis en relief par le rejet de son complément",
@@ -942,7 +942,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p04_q3",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, l’assonance en « i » révèle :",
+            "prompt": "Dans le vers « Tout m’afflige et me nuit, et conspire à me nuire », que révèle l’assonance en « i » ?",
             "options": [
               "La joie",
               "Le bruit du souffle",
@@ -1079,7 +1079,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p04_q3",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, l’assonance en « i » révèle :",
+          "prompt": "Dans le vers « Tout m’afflige et me nuit, et conspire à me nuire », que révèle l’assonance en « i » ?",
           "options": [
             "La joie",
             "Le bruit du souffle",
@@ -1268,7 +1268,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q5",
             "type": "mcq",
-            "prompt": "L’exemple des rimes embrassées est tiré, dans la leçon, de :",
+            "prompt": "Les rimes embrassées (A B B A) sont illustrées par un poème où « avide » et « vide » encadrent « loi » et « souviens-toi ». De quel poème s’agit-il ?",
             "options": [
               "Le Cid de Corneille",
               "« Les Nuits » de Musset",
@@ -1282,9 +1282,9 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "stepNumber": 6,
           "stepKind": "piege",
-          "stepTitle": "Lire le schéma dans le désordre",
-          "stepTheme": "Lire le schéma dans le désordre",
-          "stepBadge": "Lire le schéma dans le désordre",
+          "stepTitle": "Lire le schéma de rimes dans le désordre",
+          "stepTheme": "Lire le schéma de rimes dans le désordre",
+          "stepBadge": "Lire le schéma de rimes dans le désordre",
           "paragraphText": "Piège : nommer la disposition sans écrire le schéma lettre par lettre, dans l’ordre des vers.\nÉcris d’abord A pour la première sonorité, B pour la nouvelle sonorité, puis suis l’ordre réel : AA BB, ABAB ou ABBA décident du nom.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q6",
@@ -1389,7 +1389,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p05_q5",
           "type": "mcq",
-          "prompt": "L’exemple des rimes embrassées est tiré, dans la leçon, de :",
+          "prompt": "Les rimes embrassées (A B B A) sont illustrées par un poème où « avide » et « vide » encadrent « loi » et « souviens-toi ». De quel poème s’agit-il ?",
           "options": [
             "Le Cid de Corneille",
             "« Les Nuits » de Musset",
@@ -1489,7 +1489,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p06_q2",
             "type": "mcq",
-            "prompt": "Dans l’exemple des « trompettes », la pause se place :",
+            "prompt": "Dans la phrase « Les trompet/tes, les fifres/, les hautbois/, les tambours/, les canons… », où se place chaque pause (ou coupe) ?",
             "options": [
               "Avant chaque groupe de mots",
               "Au milieu d’un mot au hasard",
@@ -1634,7 +1634,7 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p06_q2",
           "type": "mcq",
-          "prompt": "Dans l’exemple des « trompettes », la pause se place :",
+          "prompt": "Dans la phrase « Les trompet/tes, les fifres/, les hautbois/, les tambours/, les canons… », où se place chaque pause (ou coupe) ?",
           "options": [
             "Avant chaque groupe de mots",
             "Au milieu d’un mot au hasard",

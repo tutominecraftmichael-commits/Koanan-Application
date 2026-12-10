@@ -604,7 +604,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "La constance du taux d’ATP",
           "stepTheme": "La constance du taux d’ATP",
           "stepBadge": "La constance du taux d’ATP",
-          "paragraphText": "Le taux d’ATP reste constant pendant la contraction parce que l’ATP utilisé est régénéré.\nDans le tableau, l’ATP vaut la même quantité au repos et en activité.",
+          "paragraphText": "Le taux d’ATP reste constant pendant la contraction parce que l’ATP utilisé est régénéré.\nLes mesures donnent la même quantité d’ATP au repos et en activité.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q1",
             "type": "mcq",
@@ -671,7 +671,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q4",
             "type": "mcq",
-            "prompt": "Dans le tableau, le constituant qui baisse est :",
+            "prompt": "On mesure les constituants d’un muscle avant et après un effort. Le constituant dont la quantité baisse est :",
             "options": [
               "L’oxygène utilisé",
               "Le glucose utilisé",
@@ -800,7 +800,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
         {
           "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p03_q4",
           "type": "mcq",
-          "prompt": "Dans le tableau, le constituant qui baisse est :",
+          "prompt": "On mesure les constituants d’un muscle avant et après un effort. Le constituant dont la quantité baisse est :",
           "options": [
             "L’oxygène utilisé",
             "Le glucose utilisé",
@@ -1254,7 +1254,7 @@ export const SVT_TLE_C_L04_UTILISATION_ENERGIE_CELLULE_MUSCULAIRE: CurriculumCha
           "stepTitle": "Le chiffre de la glycolyse dans la source",
           "stepTheme": "Le chiffre de la glycolyse dans la source",
           "stepBadge": "Le chiffre de la glycolyse dans la source",
-          "paragraphText": "Piège relevé dans la source : le schéma des voies lentes écrit glucose donnant deux acides pyruviques plus 8 ATP, alors que la fermentation lactique est ensuite chiffrée à 2 ATP.\nIl faut reproduire ces valeurs en les distinguant : 8 ATP annoncés pour l’étape écrite dans le schéma, 2 ATP pour la fermentation lactique.",
+          "paragraphText": "Piège relevé dans la source : le schéma des voies lentes écrit glucose donnant deux acides pyruviques plus 8 ATP, alors que la fermentation lactique est ensuite chiffrée à 2 ATP.\nIl faut reproduire ces valeurs en les distinguant : 8 ATP annoncés pour l’étape écrite dans le bilan des voies lentes, 2 ATP pour la fermentation lactique.",
           "exercise": {
             "id": "terminale_c_svt_l04_utilisation_energie_cellule_musculaire_p05_q5",
             "type": "mcq",

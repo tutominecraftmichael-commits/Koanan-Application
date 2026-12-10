@@ -23,7 +23,9 @@ import {
   Globe,
   Mic,
   HelpCircle,
-  Gamepad2
+  Gamepad2,
+  Volume2,
+  X
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
 import type {
@@ -41,6 +43,7 @@ import type {
 } from '../../lib/curriculum/types';
 import { STEM_SUBJECTS } from '../../lib/curriculum/types';
 import {
+  buildFocusedPointPayload,
   buildTutorSessionPayload,
   initializeSubCategoryPosition,
   recordCompletedTutorSession,
@@ -51,12 +54,14 @@ import {
   getActiveSubCategoryForSession,
   defaultSubCategoryFor,
   saveResumeBookmark,
-  readResumeBookmark
+  readResumeBookmark,
+  getVoletChapters
 } from '../../lib/curriculum/studentProgressService';
 import type { ResumeBookmark, OralStorySpec, InteractiveLabSpec } from '../../lib/curriculum/types';
 import { isLyceeGrade } from '../../lib/curriculum/types';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
+import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
@@ -64,6 +69,7 @@ import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
 import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
+import { reportStudyAnswer, startStudyActivity, subjectCardKey } from '../../lib/studyChrono';
 import { KonanCube } from '../../components/common/KonanCube';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
@@ -73,6 +79,7 @@ import { FeynmanChallenge } from './FeynmanChallenge';
 import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCloudSync';
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
 import { MatchPairsExercise } from './MatchPairsExercise';
+import { ChapterTransitionScreen } from './ChapterTransitionScreen';
 
 export interface InteractiveTutorViewProps {
   userId: string;
@@ -90,10 +97,13 @@ export interface InteractiveTutorViewProps {
   canExplain?: boolean;
   /** Mode « Je ne comprends pas » (KONAN Pro) : ouvre la discussion avec KONAN sur l'étape affichée. */
   onNotUnderstood?: (context: TutorContext) => void;
-  /** Appelé dès qu'une mini-leçon (point du cours) est validée : recharge la batterie de KONÉ (+25 %). */
-  onMiniLessonCompleted?: (pointId: string) => void;
+  /** Appelé dès qu'une mini-leçon est validée : score réel et durée (bougie bleue + XP, vérifiés par le serveur). */
+  onMiniLessonCompleted?: (pointId: string, stats: { firstTry: number; total: number; seconds: number; subCategory: StemSubCategory }) => void;
   /** Ouvre les mini-jeux (XP à gogo, Course aux Questions) sans modifier le planning du lendemain. */
   onOpenMiniGames?: () => void;
+  /** KONAN V2 : mini-leçon choisie sur la carte de la matière (séance d'une seule mini-leçon, sans échauffement). */
+  focusPointId?: string;
+  focusSubCategory?: StemSubCategory;
 }
 
 /** Questions « à revoir aujourd'hui » (révision espacée), posées au début de la séance. */
@@ -110,9 +120,11 @@ type LessonPhase =
   | 'warmup' // Révision du jour : questions dues (révision espacée), de mémoire, avant la leçon
   | 'recall' // Rappel actif : 3 questions de la mini-leçon, de mémoire, fiche cachée
   | 'intro' // Écran d'introduction animé de la mini-leçon (Présentation, Enjeu Bac/BEPC, Objectifs)
+  | 'story' // Histoire-Géo (toutes classes) : récit oral d'abord, puis questions seules sans paragraphes
   | 'learning' // Défilement continu : Cours progressif + Test de compréhension immédiat
   | 'catchup' // Boucle de rattrapage (Rappel du cours ciblé + Question manquée) pour atteindre 100%
   | 'point_celebration' // Validation d'une mini-leçon
+  | 'chapter_transition' // Chapitre fini : animation « on passe au chapitre suivant » (après la validation de la mini-leçon)
   | 'session_celebration'; // Victoire globale de la séance d'EDT
 
 interface ProgressiveCourseSlice {
@@ -369,7 +381,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   onNotUnderstood,
   onMiniLessonCompleted,
   onOpenMiniGames,
+  focusPointId,
+  focusSubCategory,
 }) => {
+  const isHistoireGeo = stemSubjectId === 'histoire_geo';
   // Feynman à la demande (Pro) : mini-leçons déjà expliquées à KONAN pendant cette séance
   const [explainedPointIds, setExplainedPointIds] = useState<Set<string>>(() => new Set());
   // Rappel actif : se tester de mémoire (question avant la fiche, rappel en fin de mini-leçon)
@@ -395,6 +410,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     const computed = getActiveSubCategoryForSession(userId, stemSubjectId, gradeLevel);
     return computed || defaultSubCategoryFor(stemSubjectId);
   });
+  // KONAN V2 : chrono discret du travail réel (statistiques par matière + suggestion de pause), jamais affiché ici
+  useEffect(
+    () => startStudyActivity('tutor', userId, subjectCardKey(stemSubjectId, activeSubCategory)),
+    [userId, stemSubjectId, activeSubCategory],
+  );
 
   // Aucun cours authentique publié pour cette classe et cette matière
   const [noContentAvailable, setNoContentAvailable] = useState<boolean>(false);
@@ -430,6 +450,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [isAnswerCorrect, setIsAnswerCorrect] = useState<boolean>(false);
   /** Exercice « Relier » : nombre de liaisons fausses avant d'avoir tout relié. */
   const [matchMistakes, setMatchMistakes] = useState<number>(0);
+  /**
+   * Compteur de tentatives : change à chaque « Continuer ». Au rattrapage, la même question « Relier » peut revenir
+   * juste après une erreur (seule question restante) : sans ce compteur l'exercice n'était pas remis à zéro
+   * (toutes les paires restaient reliées, plus rien à toucher) et l'élève restait bloqué.
+   */
+  const [attemptNonce, setAttemptNonce] = useState<number>(0);
   // Affichage de la justification à la demande (bouton "Pourquoi ?") sur bonne réponse
   const [, setShowExplanation] = useState<boolean>(false);
 
@@ -486,6 +512,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const [kickSeconds, setKickSeconds] = useState<number>(0);
   const [showKickPrompt, setShowKickPrompt] = useState<boolean>(false);
   const kickDoneRef = useRef<boolean>(false);
+  // Croix « quitter » : KONAN triste demande confirmation avant d'abandonner la mini-leçon
+  const [showQuitConfirm, setShowQuitConfirm] = useState<boolean>(false);
+  // Début de la mini-leçon en cours (durée envoyée au serveur avec le score)
+  const pointStartedAtRef = useRef<number>(Date.now());
 
   /**
    * Prépare la révision du jour : les questions dues dans ce volet (3 pour 25 min, 4 pour 45 min, 5 au-delà),
@@ -514,7 +544,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   // Charger ou recharger le payload de session avec la sous-catégorie active
   const refreshSessionPayload = (subCatToUse?: StemSubCategory) => {
-    const res = buildTutorSessionPayload(
+    const focused = focusPointId && focusSubCategory
+      ? buildFocusedPointPayload(userId, stemSubjectId, subjectTitle, gradeLevel, focusSubCategory, focusPointId, durationMinutes)
+      : null;
+    const res = focused || buildTutorSessionPayload(
       userId,
       stemSubjectId,
       subjectTitle,
@@ -560,11 +593,27 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         resumeRef.current = null;
         if (bookmark) saveResumeBookmark(userId, stemSubjectId, gradeLevel, res.subCategory, null);
       }
+      if (focused) {
+        // Mini-leçon choisie sur la carte : directement la leçon, la révision espacée reste dans l'EDT
+        setWarmupItems([]);
+        setWarmupIndex(0);
+        setPhase('intro');
+        setExerciseIndex(0);
+        setSelectedOptionIndex(null);
+        setIsAnswerChecked(false);
+        setIsAnswerCorrect(false);
+        setShowExplanation(false);
+        setMissedIndices([]);
+        setMasteredIndices([]);
+        setCatchupQueue([]);
+        setCurrentCatchupQueueIndex(0);
+        return;
+      }
       if (isTwoMinutes) {
         // Règle des 2 minutes : on se lance tout de suite dans la leçon (la révision du jour attendra)
         setWarmupItems([]);
         kickDoneRef.current = false;
-        startLearningAt(0, res.payload.itemsToReview[0]?.point);
+        startLearningAt(0, res.payload.itemsToReview[0]?.point, Boolean(res.payload.itemsToReview[0]?.isReview));
         return;
       }
       // Révision espacée : les questions dues passent en premier, puis la leçon du jour
@@ -588,7 +637,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    * Lance les étapes d'une mini-leçon. Si un marque-page existe pour ce point (séance précédente coupée
    * par la fin du temps), on reprend à l'étape exacte, avec les étapes déjà réussies conservées.
    */
-  const startLearningAt = (fallbackIndex: number, point?: CurriculumPoint) => {
+  const startLearningAt = (fallbackIndex: number, point?: CurriculumPoint, isReviewItem = false) => {
     setTimerStarted(true);
     setSelectedOptionIndex(null);
     setIsAnswerChecked(false);
@@ -608,11 +657,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           return;
         }
       }
+      if (isHistoireGeo && !isReviewItem && bm.exerciseIndex === 0 && !hasHeardStory(userId, point.id)) {
+        setExerciseIndex(0);
+        setPhase('story');
+        return;
+      }
       setExerciseIndex(Math.min(bm.exerciseIndex, Math.max(0, total - 1)));
       setPhase('learning');
       return;
     }
     setExerciseIndex(fallbackIndex);
+    if (isHistoireGeo && point && !isReviewItem && !hasHeardStory(userId, point.id)) {
+      setPhase('story');
+      return;
+    }
     setPhase('learning');
   };
 
@@ -675,6 +733,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     return [];
   }, [currentPoint]);
 
+  // Chronomètre discret de la mini-leçon : repart à chaque nouvelle mini-leçon
+  useEffect(() => { pointStartedAtRef.current = Date.now(); }, [currentPoint?.id]);
+
   const warmupItem: WarmupItem | undefined = phase === 'warmup' ? warmupItems[warmupIndex] : undefined;
 
   // Index effectif de l'étape en cours
@@ -723,7 +784,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
    */
   const retrievalMode = phase === 'warmup' || phase === 'recall'
     || (isActiveRecall && (phase === 'catchup' || Boolean(currentItem?.isReview)));
-  const showCourseCard = !retrievalMode || (isAnswerChecked && !isAnswerCorrect);
+  // Histoire-Géo (toutes classes) : fini les paragraphes de cours classiques ; l'histoire est racontée avant, puis questions seules.
+  const showCourseCard = isHistoireGeo ? false : (!retrievalMode || (isAnswerChecked && !isAnswerCorrect));
 
   // KONAN réagit au comportement de l'élève pendant les questions
   const questionPhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup' || phase === 'recall';
@@ -778,6 +840,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     setCorrectStreak(nextStreak);
     setTotalExercisesAnswered(prev => prev + 1);
     coach.answered(isCorrect);
+    reportStudyAnswer(isCorrect);
 
     // Révision espacée : KONAN retient le résultat pour faire revenir la question au bon moment
     // (premier essai seulement : une réussite après correction ne prouve pas qu'on sait)
@@ -831,6 +894,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     setIsAnswerChecked(false);
     setIsAnswerCorrect(false);
     setMatchMistakes(0);
+    setAttemptNonce(n => n + 1);
     setShowExplanation(false);
 
     if (phase === 'warmup') {
@@ -923,8 +987,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       // Score réel de la mini-leçon : étapes réussies du premier coup (les ratées restent comptées comme ratées,
       // même après le rattrapage)
       const total = pointExercises.length;
+      let scorePercent: number | undefined;
+      const firstTry = Math.max(0, total - new Set(missedIndices).size);
       if (total > 0) {
-        const firstTry = Math.max(0, total - new Set(missedIndices).size);
+        scorePercent = (100 * firstTry) / total;
         setPointScores(prev => ({ ...prev, [currentItem.point.id]: { firstTry, total } }));
       }
       recordCompletedTutorSession(
@@ -934,10 +1000,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         activeSubCategory,
         [currentItem],
         totalExercisesAnswered - recordedCountsRef.current.answered,
-        totalFirstTryCorrect - recordedCountsRef.current.correct
+        totalFirstTryCorrect - recordedCountsRef.current.correct,
+        scorePercent
       );
       recordedCountsRef.current = { answered: totalExercisesAnswered, correct: totalFirstTryCorrect };
-      onMiniLessonCompleted?.(currentItem.point.id);
+      onMiniLessonCompleted?.(currentItem.point.id, {
+        firstTry,
+        total,
+        seconds: Math.round((Date.now() - pointStartedAtRef.current) / 1000),
+        subCategory: activeSubCategory,
+      });
     }
   };
 
@@ -945,10 +1017,32 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // RÈGLE STRICTE : Dès que l'élève a réalisé les mini-leçons prévues pour la durée de la séance
   // (25-35 min : 3 ; 36-60 min : 4 à 5 ; plus de 60 min : 6 à 7, voir getSessionMiniLessonQuota),
   // la session est validée et c'est terminé. On ne le pousse jamais à continuer.
+  const [chapterTransition, setChapterTransition] = useState<{ doneTitle: string; doneNumber: number; nextTitle: string | null; nextNumber: number | null; voletName: string } | null>(null);
+
   const handleContinueToNextLesson = () => {
     try {
       soundFX.playClick();
     } catch {}
+    // Fondateur, 2026-12-10 : d'abord la mini-leçon validée, PUIS, si le chapitre est fini, l'animation
+    // « on passe au chapitre suivant »
+    if (phase === 'point_celebration' && currentItem?.isLastPointOfChapter && !currentItem.isReview) {
+      let chapters: { id: string; title: string }[] = [];
+      try { chapters = getVoletChapters(stemSubjectId, gradeLevel, activeSubCategory); } catch { /* cours pas chargés */ }
+      const idx = chapters.findIndex((c) => c.id === currentItem.chapterId);
+      const nextItem = items[activeItemIndex + 1];
+      const nextFromSession = nextItem && nextItem.chapterId !== currentItem.chapterId ? nextItem : null;
+      const nextIdx = nextFromSession ? chapters.findIndex((c) => c.id === nextFromSession.chapterId) : idx >= 0 ? idx + 1 : -1;
+      const nextTitle = nextFromSession?.chapterTitle || (nextIdx >= 0 ? chapters[nextIdx]?.title : undefined) || null;
+      setChapterTransition({
+        doneTitle: currentItem.chapterTitle,
+        doneNumber: idx >= 0 ? idx + 1 : currentItem.chapterOrder,
+        nextTitle,
+        nextNumber: nextTitle ? (nextIdx >= 0 ? nextIdx + 1 : (nextFromSession?.chapterOrder ?? null)) : null,
+        voletName: subCategoryLabel,
+      });
+      setPhase('chapter_transition');
+      return;
+    }
     if (activeItemIndex < items.length - 1) {
       setActiveItemIndex(prev => prev + 1);
       setPhase('intro');
@@ -1040,7 +1134,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   // POMODORO : chrono de VRAI travail, fin de séance, pause
   // =========================================================================
-  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'point_celebration' || phase === 'feynman';
+  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
   const { isIdle: coachIdle } = coach;
   useEffect(() => {
     if (!workLimitSec || !timedPhase || !timerStarted || overtime || shortBreakEndsAt !== null) return;
@@ -1215,6 +1309,47 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         >
           {shortBreakLeftSec > 0 ? 'Pause en cours…' : 'Reprendre la leçon'}
         </button>
+      </div>
+    </div>
+  ) : null;
+
+  /** Croix en haut à gauche : quitter la mini-leçon (avec confirmation). */
+  const quitButton = (
+    <button
+      type="button"
+      onClick={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(true); }}
+      aria-label="Quitter la mini-leçon"
+      className="shrink-0 -ml-1 p-1.5 rounded-xl text-slate-500 hover:text-slate-800 hover:bg-slate-100 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800 cursor-pointer"
+    >
+      <X className="w-6 h-6" strokeWidth={2.6} />
+    </button>
+  );
+
+  /** « Tu veux vraiment abandonner ? » : KONAN triste, ABANDONNER en rouge. La place dans la leçon est gardée. */
+  const quitConfirm = showQuitConfirm ? (
+    <div className="fixed inset-0 z-[60] flex items-end sm:items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true" aria-labelledby="quit-title">
+      <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 text-center space-y-4 shadow-2xl animate-in slide-in-from-bottom-6 duration-300">
+        <div className="flex justify-center"><KonanMascot pose="sad" size={120} /></div>
+        <div className="space-y-1">
+          <h3 id="quit-title" className="text-lg font-black text-slate-900 dark:text-white">Tu veux vraiment abandonner ?</h3>
+          <p className="text-sm text-slate-600 dark:text-slate-300">Tu es en plein dans ta mini-leçon. Si tu pars, tu reprendras à cette question la prochaine fois.</p>
+        </div>
+        <div className="grid gap-2">
+          <button
+            type="button"
+            onClick={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(false); }}
+            className="w-full py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#1E40AF] active:translate-y-1 cursor-pointer"
+          >
+            Continuer la leçon
+          </button>
+          <button
+            type="button"
+            onClick={() => { setShowQuitConfirm(false); onExit(); }}
+            className="w-full py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#991B1B] active:translate-y-1 cursor-pointer"
+          >
+            Abandonner
+          </button>
+        </div>
       </div>
     </div>
   ) : null;
@@ -1638,7 +1773,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   }`}
                 >
                   <span className="text-xs sm:text-sm font-bold break-words min-w-0">
-                    {ch.title.startsWith('Leçon') ? ch.title : `Ch. ${ch.order} — ${ch.title}`}
+                    <MathRenderer text={ch.title.startsWith('Leçon') ? ch.title : `Ch. ${ch.order} — ${ch.title}`} />
                   </span>
                   <span className="text-[11px] font-mono text-slate-400 shrink-0 font-semibold">{ch.officialVolumeHours || 10}h</span>
                 </button>
@@ -1919,6 +2054,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
     return (
       <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-6 text-center animate-in zoom-in-95 duration-300">
+        {quitConfirm}
+        <div className="flex justify-start -mt-2 -mb-4">{quitButton}</div>
         {/* Top bar avec alternance */}
         <div className="flex flex-col items-center gap-2 pb-3 border-b border-slate-200/80 dark:border-slate-800">
           <div className="flex items-center gap-2">
@@ -2027,7 +2164,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               afterShine(() => {
                 // Time Blocking : mode concentration, l'écran entier est consacré à la matière
                 if (isTimeBlocking && activeItemIndex === 0) enterFocusMode();
-                startLearningAt(0, currentPoint);
+                startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
               })();
             }}
             className="w-full sm:w-auto px-8 py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide uppercase active:translate-y-1 transition-all cursor-pointer flex items-center justify-center gap-3 mx-auto relative overflow-hidden konan-btn-shine konan-btn"
@@ -2066,15 +2203,56 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const sessionLessonTotal = Math.max(1, sessionPayload?.itemsToReview.length || 1);
   const sessionLessonNumber = Math.min(activeItemIndex + 1, sessionLessonTotal);
 
+  if (phase === 'story') {
+    const storySpec = getOralStoryForPoint(currentPoint, currentItem.chapterTitle);
+    return (
+      <div className="max-w-3xl mx-auto py-4 sm:py-6 px-3 sm:px-6 space-y-4">
+        <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
+        {kickPrompt}
+        {pomodoroBreakOverlay}
+        {quitConfirm}
+        <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100 dark:border-slate-800/60">
+          <div className="flex items-center gap-2 min-w-0">
+            {quitButton}
+            <span
+              className="w-2.5 h-2.5 rounded-full shrink-0"
+              style={{ backgroundColor: subjectMeta.color }}
+            />
+            <span className="text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-300 break-words min-w-0">
+              {subjectTitle} • {subCategoryLabel} • Ch. {currentItem.chapterOrder} • {chapterPositionLabel(currentItem)}
+            </span>
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            {pomodoroPill}
+            <span className="px-2.5 py-1 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 text-xs font-black tabular-nums whitespace-nowrap">
+              Leçon {sessionLessonNumber}/{sessionLessonTotal}
+            </span>
+          </div>
+        </div>
+        <OralStoryCard
+          key={`story-${currentPoint.id}`}
+          story={storySpec}
+          finishLabel="J'ai écouté l'histoire · Passer aux questions"
+          onFinishStory={() => {
+            markStoryHeard(userId, currentPoint.id);
+            setPhase('learning');
+          }}
+        />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-3xl mx-auto py-4 sm:py-6 px-3 sm:px-6 space-y-4">
       {/* KONAN réagit (inactivité, réponses au hasard, série de bonnes réponses…) */}
       <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
       {kickPrompt}
       {pomodoroBreakOverlay}
+      {quitConfirm}
       {/* 1. BARRE DE PROGRESSION STYLE DUOLINGO (TOP) : toute la largeur, bien visible sur téléphone */}
       <div className="space-y-2 w-full pb-1">
         <div className="flex items-center gap-2.5 w-full">
+          {quitButton}
           {/* Barre de progression continue Style Duolingo (dynamique selon le combo) */}
           <div className="flex-1 min-w-0 h-4 sm:h-5 bg-slate-200 dark:bg-slate-900 rounded-full overflow-hidden border border-slate-300 dark:border-slate-800/80 p-0.5 shadow-inner">
             <div
@@ -2179,6 +2357,23 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </div>
           )}
 
+          {/* Histoire-Géo : bouton discret pour réécouter l'histoire à tout moment (zéro paragraphe de cours classique) */}
+          {isHistoireGeo && (phase === 'learning' || phase === 'catchup') && (
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  try { soundFX.playClick(); } catch {}
+                  setPhase('story');
+                }}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-300/80 dark:border-amber-400/35 bg-amber-50/90 dark:bg-amber-950/30 text-amber-900 dark:text-amber-200 text-xs font-extrabold hover:bg-amber-100 dark:hover:bg-amber-950/50 cursor-pointer"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                <span>Réécouter l’histoire</span>
+              </button>
+            </div>
+          )}
+
           {/* PARTIE 1 : LA CARTE DE COURS PROGRESSIVE (1 POINT À LA FOIS OU ÉNONCÉ D'EXERCICE) */}
           {showCourseCard && (
           <div className={`p-4 sm:p-6 rounded-2xl border-2 space-y-4 shadow-sm ${
@@ -2223,11 +2418,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Support Visuel / Schéma si présent */}
             {activeCourseSlice.visualSchema && (
               <VisualSchemaRenderer schema={activeCourseSlice.visualSchema} />
-            )}
-
-            {/* Récit oral illustré (Histoire-Géo, lycée uniquement) si présent */}
-            {isLyceeGrade(gradeLevel) && activeCourseSlice.oralStory && (
-              <OralStoryCard key={`story-${activeStepIndex}-${activeCourseSlice.oralStory.title}`} story={activeCourseSlice.oralStory} />
             )}
 
             {/* Expérience de laboratoire interactive (Physique-Chimie, lycée uniquement) si présente */}
@@ -2333,7 +2523,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Exercice « Relier » : deux colonnes, un trait se dessine pour chaque bonne paire */}
             {isMatchExercise && (
               <MatchPairsExercise
-                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${recallIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}`}
+                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${recallIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}-${attemptNonce}`}
                 pairs={activeExercise.pairs!}
                 seed={activeExercise.id}
                 locked={isAnswerChecked}
@@ -2483,6 +2673,42 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {/* =================================================================== */}
       {/* CÉLÉBRATION D'UNE MINI-LEÇON VALIDÉE                                */}
       {/* =================================================================== */}
+      {phase === 'chapter_transition' && chapterTransition && (() => {
+        const t = chapterTransition;
+        const isLastOfSession = activeItemIndex >= items.length - 1;
+        const goOn = () => {
+          setChapterTransition(null);
+          // Même suite qu'avant (mini-leçon suivante ou fin de séance), sans repasser par l'animation
+          try { soundFX.playClick(); } catch {}
+          if (activeItemIndex < items.length - 1) {
+            setActiveItemIndex(prev => prev + 1);
+            setPhase('intro');
+            setExerciseIndex(0);
+            setSelectedOptionIndex(null);
+            setIsAnswerChecked(false);
+            setIsAnswerCorrect(false);
+            setShowExplanation(false);
+            setMissedIndices([]);
+            setMasteredIndices([]);
+            setCatchupQueue([]);
+            setCurrentCatchupQueueIndex(0);
+          } else {
+            handleSessionCelebration();
+          }
+        };
+        return (
+          <ChapterTransitionScreen
+            doneTitle={t.doneTitle}
+            doneNumber={t.doneNumber}
+            nextTitle={t.nextTitle}
+            nextNumber={t.nextNumber}
+            voletName={t.voletName}
+            buttonLabel={isLastOfSession ? 'Terminer la séance' : `Commencer le chapitre ${t.nextNumber ?? ''}`.trim()}
+            onContinue={goOn}
+          />
+        );
+      })()}
+
       {phase === 'point_celebration' && currentItem && (() => {
         // Charte Excellence : « vivant dans la victoire » — mascotte qui saute, confettis, chiffres honnêtes
         const missedCount = new Set(missedIndices).size;
@@ -2502,7 +2728,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
             <div className="relative space-y-4">
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-300 text-[11px] font-extrabold uppercase tracking-[0.16em]">
-                {currentItem.isLastPointOfChapter ? 'Chapitre terminé' : 'Leçon validée'} · {activeItemIndex + 1}/{items.length} de la séance
+                Mini-leçon validée · {activeItemIndex + 1}/{items.length} de la séance
               </span>
 
               <div className="flex justify-center -mb-1">
@@ -2511,11 +2737,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
               <div className="space-y-1.5">
                 <h2 className="text-2xl sm:text-[28px] font-extrabold tracking-tight leading-tight text-slate-900 dark:text-white">
-                  {currentPoint?.title}{currentItem.isLastPointOfChapter ? ' : chapitre maîtrisé !' : ', c’est acquis !'}
+                  {currentPoint?.title}, c’est acquis !
                 </h2>
                 <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md mx-auto">
                   {currentItem.isLastPointOfChapter
-                    ? `Tu as validé les ${currentItem.totalPointsInChapter} mini-leçons du chapitre « ${currentItem.chapterTitle} ».`
+                    ? `C’était la dernière mini-leçon du chapitre « ${currentItem.chapterTitle} ».`
                     : `Plus que ${remainingInChapter} mini-leçon${remainingInChapter > 1 ? 's' : ''} pour finir le chapitre « ${currentItem.chapterTitle} ».`}
                 </p>
               </div>
@@ -2566,10 +2792,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   className="relative overflow-hidden konan-btn-shine konan-btn w-full h-14 text-[15px] cursor-pointer"
                 >
                   <span className="flex items-center gap-2">
-                    {!isLastOfSession
-                      ? `Mini-leçon suivante`
-                      : `Terminer la séance (${items.length} mini-leçon${items.length > 1 ? 's' : ''})`}
-                    {!isLastOfSession && <ArrowRight className="w-4 h-4 stroke-[2.5]" />}
+                    {currentItem.isLastPointOfChapter && !currentItem.isReview
+                      ? 'Continuer'
+                      : !isLastOfSession
+                        ? `Mini-leçon suivante`
+                        : `Terminer la séance (${items.length} mini-leçon${items.length > 1 ? 's' : ''})`}
+                    {(!isLastOfSession || (currentItem.isLastPointOfChapter && !currentItem.isReview)) && <ArrowRight className="w-4 h-4 stroke-[2.5]" />}
                   </span>
                 </button>
                 {/* Compteur de la SÉANCE, séparé du compteur du chapitre (pastille du haut) */}

@@ -101,11 +101,11 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
           "stepTitle": "Identifier les parties sur un schéma",
           "stepTheme": "Identifier les parties sur un schéma",
           "stepBadge": "Identifier les parties sur un schéma",
-          "paragraphText": "Méthode : sur le schéma d’un neurone, on repère le péricaryon, les dendrites, l’axone entouré éventuellement de gaine de myéline et de cellules de Schwann, les nœuds de Ranvier, puis l’arborisation terminale.\nCette lecture ordonnée évite de confondre nerf et neurone.",
+          "paragraphText": "Méthode : sur un schéma de neurone, on repère le péricaryon, les dendrites, l’axone entouré éventuellement de gaine de myéline et de cellules de Schwann, les nœuds de Ranvier, puis l’arborisation terminale.\nCette lecture ordonnée évite de confondre nerf et neurone.",
           "exercise": {
             "id": "terminale_c_svt_l01_communication_nerveuse_p01_q4",
             "type": "mcq",
-            "prompt": "Sur la figure du neurone, la gaine de myéline entoure :",
+            "prompt": "Dans un neurone, la gaine de myéline entoure :",
             "options": [
               "Le péricaryon",
               "Le noyau",
@@ -113,7 +113,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
               "L’arborisation terminale seule"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "L’annotation de la figure place la gaine de myéline et les cellules de Schwann le long de l’axone."
+            "explanation": "La gaine de myéline et les cellules de Schwann s’enroulent le long de l’axone."
           }
         },
         {
@@ -234,7 +234,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p01_q4",
           "type": "mcq",
-          "prompt": "Sur la figure du neurone, la gaine de myéline entoure :",
+          "prompt": "Dans un neurone, la gaine de myéline entoure :",
           "options": [
             "Le péricaryon",
             "Le noyau",
@@ -242,7 +242,7 @@ export const SVT_TLE_C_L01_COMMUNICATION_NERVEUSE: CurriculumChapter = {
             "L’arborisation terminale seule"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "L’annotation de la figure place la gaine de myéline et les cellules de Schwann le long de l’axone."
+          "explanation": "La gaine de myéline et les cellules de Schwann s’enroulent le long de l’axone."
         },
         {
           "id": "terminale_c_svt_l01_communication_nerveuse_p01_q5",

@@ -110,7 +110,7 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q4",
             "type": "mcq",
-            "prompt": "Quelle est la thèse d'Épictète dans ce texte ?",
+            "prompt": "Dans Maximes et Pensées, Épictète critique le philosophe « malpropre, négligé » qui débite de belles maximes. Quelle est la thèse d'Épictète ?",
             "options": [
               "Le philosophe doit négliger son corps",
               "Le philosophe et son disciple doivent prendre soin de leur corps et de leur âme",
@@ -239,7 +239,7 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q4",
           "type": "mcq",
-          "prompt": "Quelle est la thèse d'Épictète dans ce texte ?",
+          "prompt": "Dans Maximes et Pensées, Épictète critique le philosophe « malpropre, négligé » qui débite de belles maximes. Quelle est la thèse d'Épictète ?",
           "options": [
             "Le philosophe doit négliger son corps",
             "Le philosophe et son disciple doivent prendre soin de leur corps et de leur âme",

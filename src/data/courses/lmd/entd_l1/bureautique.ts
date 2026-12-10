@@ -597,7 +597,7 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             stepTheme: 'Références',
             stepTitle: 'Automatiser les légendes et la table des illustrations',
             paragraphText:
-              'Numéroter « Figure 1 », « Figure 2 » à la main devient un cauchemar dès qu’on insère une nouvelle image au chapitre 1.\n• **Légende automatique** : clic droit sur l’image ou le tableau > « Insérer une légende » (étiquette `Figure` sous les images, `Tableau` au-dessus des tableaux).\n• **Table des illustrations** : générée en un clic depuis « Références > Insérer une table des illustrations ».\n• **Renvoi croisé (`Références > Renvoi`)** : permet d’écrire « voir Figure 2 » avec un numéro qui se met à jour tout seul si Figure 2 devient Figure 3.',
+              'Numéroter « Figure 1 », « Figure 2 » à la main devient un cauchemar dès qu’on insère une nouvelle image au chapitre 1.\n• **Légende automatique** : clic droit sur l’image ou le tableau > « Insérer une légende » (étiquette `Figure` sous les images, `Tableau` au-dessus des tableaux).\n• **Table des illustrations** : générée en un clic depuis « Références > Insérer une table des illustrations ».\n• **Renvoi croisé (`Références > Renvoi`)** : permet d’écrire « voir Figure 2 » avec un numéro qui se met à jour tout seul si la Figure 2 devient la Figure 3.',
             keyRule:
               'Par convention éditoriale, les légendes des Figures se placent SOUS l’image et celles des Tableaux AU-DESSUS du tableau.',
             konanTip:
@@ -2248,7 +2248,7 @@ export const BUREAUTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
         workedExample: {
           title: 'Gérer une séance de questions-réponses fluide devant un jury',
           statement:
-            'À la fin de votre présentation de 12 diapositives, un membre du jury vous interroge sur le graphique financier de la diapositive 6, puis engage un débat ouvert de 2 minutes sans lien avec les slides.',
+            'À la fin de votre présentation de 12 diapositives, un membre du jury vous interroge sur un graphique financier de la diapositive 6, puis engage un débat ouvert de 2 minutes sans lien avec les slides.',
           methodSteps: [
             'Pour revenir instantanément sur la slide 6 sans faire défiler 6 écrans en arrière, taper `6` puis `Entrée` sur le clavier.',
             'Répondre en pointant le chiffre clé (avec le pointeur laser virtuel `Ctrl + L` ou `Ctrl + Clic`).',

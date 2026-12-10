@@ -435,7 +435,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q6",
             "type": "mcq",
-            "prompt": "La révolution des transports citée dans la leçon comprend :",
+            "prompt": "Au XIXe siècle, en quoi consiste la révolution des transports ?",
             "options": [
               "L'ouverture des canaux de Suez et de Panama",
               "La seule invention du vaccin",
@@ -548,7 +548,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q6",
           "type": "mcq",
-          "prompt": "La révolution des transports citée dans la leçon comprend :",
+          "prompt": "Au XIXe siècle, en quoi consiste la révolution des transports ?",
           "options": [
             "L'ouverture des canaux de Suez et de Panama",
             "La seule invention du vaccin",
@@ -589,12 +589,12 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "order": 3,
       "title": "La première révolution industrielle",
       "summary": "Caractériser la première révolution : née en Angleterre, fondée sur le charbon, la machine à vapeur et le textile.",
-      "conceptExplanation": "La première révolution industrielle est née en Angleterre dans le dernier tiers du XVIIIe siècle. Son essor a été rapide avec l'invention de la machine à vapeur par James Watt en 1769, qui fonctionne avec la houille, ou charbon de terre, comme source d'énergie.\nLe travail artisanal est remplacé par les machines. Les premières innovations ont lieu dans l'artisanat et surtout dans le textile et la mécanique : la machine à filer de Richard Arkwright et la machine à tisser de Cartwright révolutionnent le métier à tisser.\nLe tableau de la leçon précise : période de 1780 à 1810, pays initiateur le Royaume-Uni, énergie dominante le charbon et la machine à vapeur, activités dominantes le textile, la fonte et le développement du chemin de fer. La population active voit diminuer le secteur primaire et augmenter le secteur secondaire. Sur le plan social : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires.",
+      "conceptExplanation": "La première révolution industrielle est née en Angleterre dans le dernier tiers du XVIIIe siècle. Son essor a été rapide avec l'invention de la machine à vapeur par James Watt en 1769, qui fonctionne avec la houille, ou charbon de terre, comme source d'énergie.\nLe travail artisanal est remplacé par les machines. Les premières innovations ont lieu dans l'artisanat et surtout dans le textile et la mécanique : la machine à filer de Richard Arkwright et la machine à tisser de Cartwright révolutionnent le métier à tisser.\nRetenons : période de 1780 à 1810, pays initiateur le Royaume-Uni, énergie dominante le charbon et la machine à vapeur, activités dominantes le textile, la fonte et le développement du chemin de fer. La population active voit diminuer le secteur primaire et augmenter le secteur secondaire. Sur le plan social : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires.",
       "keyRule": "Première révolution : Angleterre, dernier tiers du XVIIIe siècle, charbon et vapeur, textile d'abord.",
       "formulas": [],
       "workedExample": {
         "title": "Lire le tableau de la première révolution",
-        "statement": "À partir du tableau de la leçon, retrouve le pays initiateur, l'énergie dominante et les activités dominantes de la première révolution industrielle.",
+        "statement": "Retrouve le pays initiateur, l'énergie dominante et les activités dominantes de la première révolution industrielle.",
         "methodSteps": [
           "Pays initiateur : le Royaume-Uni.",
           "Énergie dominante : le charbon et la machine à vapeur.",
@@ -672,11 +672,11 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "stepTitle": "Lire les traits sociaux du tableau",
           "stepTheme": "Lire les traits sociaux du tableau",
           "stepBadge": "Lire les traits sociaux du tableau",
-          "paragraphText": "Le tableau de la leçon décrit les aspects sociaux de la première révolution.\nOn y lit : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires ; la population active diminue dans le secteur primaire et augmente dans le secteur secondaire.",
+          "paragraphText": "Les aspects sociaux de la première révolution sont nombreux.\nOn retient : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires ; la population active diminue dans le secteur primaire et augmente dans le secteur secondaire.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q4",
             "type": "mcq",
-            "prompt": "D'après le tableau de la leçon, la première révolution entraîne :",
+            "prompt": "Sur le plan social, qu’entraîne la première révolution industrielle (Royaume-Uni, 1780-1810) ?",
             "options": [
               "Une baisse de la population urbaine",
               "Un retour massif à l'artisanat",
@@ -805,7 +805,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q4",
           "type": "mcq",
-          "prompt": "D'après le tableau de la leçon, la première révolution entraîne :",
+          "prompt": "Sur le plan social, qu’entraîne la première révolution industrielle (Royaume-Uni, 1780-1810) ?",
           "options": [
             "Une baisse de la population urbaine",
             "Un retour massif à l'artisanat",
@@ -872,12 +872,12 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "order": 4,
       "title": "La deuxième révolution industrielle",
       "summary": "Caractériser la seconde révolution : nouvelles énergies, nombreuses innovations et extension au monde.",
-      "conceptExplanation": "La deuxième révolution industrielle débute dans la seconde moitié du XIXe siècle en Amérique du Nord et en Allemagne. Elle va ensuite s'étendre à toute l'Europe et au Japon. Elle est marquée par l'utilisation de nouvelles sources d'énergie comme le pétrole, l'électricité et le moteur à explosion. Cette nouvelle révolution est une révolution technique, marquée par l'invention de plusieurs machines et diverses découvertes dans de nombreux domaines.\nLe tableau de la leçon précise : pays initiateurs les États-Unis, sur la côte Est, et l'Allemagne, en Rhénanie ; énergie dominante le début du pétrole et l'électricité ; activités dominantes de nombreuses innovations techniques et scientifiques, la sidérurgie avec l'acier, l'automobile, les constructions navales, les industries chimiques et les agro-industries. La structure économique connaît une forte capitalisation, une concentration financière et industrielle et un travail mécanisé. Sur le plan social : prédominance de la population urbaine, essor des classes moyennes et hausse du niveau de vie.",
+      "conceptExplanation": "La deuxième révolution industrielle débute dans la seconde moitié du XIXe siècle en Amérique du Nord et en Allemagne. Elle va ensuite s'étendre à toute l'Europe et au Japon. Elle est marquée par l'utilisation de nouvelles sources d'énergie comme le pétrole, l'électricité et le moteur à explosion. Cette nouvelle révolution est une révolution technique, marquée par l'invention de plusieurs machines et diverses découvertes dans de nombreux domaines.\nRetenons : pays initiateurs les États-Unis, sur la côte Est, et l'Allemagne, en Rhénanie ; énergie dominante le début du pétrole et l'électricité ; activités dominantes de nombreuses innovations techniques et scientifiques, la sidérurgie avec l'acier, l'automobile, les constructions navales, les industries chimiques et les agro-industries. La structure économique connaît une forte capitalisation, une concentration financière et industrielle et un travail mécanisé. Sur le plan social : prédominance de la population urbaine, essor des classes moyennes et hausse du niveau de vie.",
       "keyRule": "Deuxième révolution : seconde moitié du XIXe siècle, Amérique du Nord et Allemagne, pétrole, électricité et moteur à explosion.",
       "formulas": [],
       "workedExample": {
         "title": "Comparer les deux révolutions à partir des tableaux",
-        "statement": "Compare les énergies dominantes des deux révolutions d'après les tableaux de la leçon.",
+        "statement": "Compare les énergies dominantes des deux révolutions industrielles : le charbon et la machine à vapeur pour la première, le pétrole et l'électricité pour la seconde.",
         "methodSteps": [
           "Première révolution : charbon et machine à vapeur.",
           "Deuxième révolution : début du pétrole et électricité, avec le moteur à explosion.",
@@ -934,7 +934,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "stepTitle": "La sidérurgie et l'automobile",
           "stepTheme": "La sidérurgie et l'automobile",
           "stepBadge": "La sidérurgie et l'automobile",
-          "paragraphText": "Exemple d'activités dominantes de la seconde révolution, d'après le tableau : la sidérurgie avec l'acier et l'automobile.\nS'y ajoutent les constructions navales, les industries chimiques et les agro-industries.",
+          "paragraphText": "Exemple d'activités dominantes de la seconde révolution : la sidérurgie avec l'acier et l'automobile.\nS'y ajoutent les constructions navales, les industries chimiques et les agro-industries.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q3",
             "type": "mcq",
@@ -946,7 +946,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
               "Le commerce des esclaves"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau de la leçon cite la sidérurgie, l'automobile, les constructions navales, les industries chimiques et les agro-industries."
+            "explanation": "Les activités dominantes sont la sidérurgie, l'automobile, les constructions navales, les industries chimiques et les agro-industries."
           }
         },
         {
@@ -1001,7 +1001,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q6",
             "type": "mcq",
-            "prompt": "D'après le tableau, la deuxième révolution s'accompagne :",
+            "prompt": "La deuxième révolution industrielle s'accompagne :",
             "options": [
               "D'une faible capitalisation",
               "D'une baisse du niveau de vie",
@@ -1083,7 +1083,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
             "Le commerce des esclaves"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau de la leçon cite la sidérurgie, l'automobile, les constructions navales, les industries chimiques et les agro-industries."
+          "explanation": "Les activités dominantes sont la sidérurgie, l'automobile, les constructions navales, les industries chimiques et les agro-industries."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q4",
@@ -1114,7 +1114,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q6",
           "type": "mcq",
-          "prompt": "D'après le tableau, la deuxième révolution s'accompagne :",
+          "prompt": "La deuxième révolution industrielle s'accompagne :",
           "options": [
             "D'une faible capitalisation",
             "D'une baisse du niveau de vie",
@@ -1546,7 +1546,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q5",
             "type": "mcq",
-            "prompt": "Selon les exercices de la leçon, la croissance démographique est :",
+            "prompt": "Quel lien y a-t-il entre la croissance démographique du XIXe siècle et les révolutions industrielles ?",
             "options": [
               "Sans lien avec les révolutions industrielles",
               "Uniquement une cause externe",
@@ -1667,7 +1667,7 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q5",
           "type": "mcq",
-          "prompt": "Selon les exercices de la leçon, la croissance démographique est :",
+          "prompt": "Quel lien y a-t-il entre la croissance démographique du XIXe siècle et les révolutions industrielles ?",
           "options": [
             "Sans lien avec les révolutions industrielles",
             "Uniquement une cause externe",

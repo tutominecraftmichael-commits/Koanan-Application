@@ -437,7 +437,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q6",
             "type": "mcq",
-            "prompt": "Quel point la correction de la leçon utilise-t-elle pour situer les solutions de $x + y < 3$ ?",
+            "prompt": "On résout graphiquement l'inéquation $x + y < 3$ en testant un point qui n'est pas sur la droite d'équation $x + y = 3$. Quel point est le plus simple à tester, et où se trouve-t-il ?",
             "options": [
               "Le point $(3 ; 3)$",
               "Le point $(0 ; 0)$, contenu dans le demi-plan solution",
@@ -550,7 +550,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q6",
           "type": "mcq",
-          "prompt": "Quel point la correction de la leçon utilise-t-elle pour situer les solutions de $x + y < 3$ ?",
+          "prompt": "On résout graphiquement l'inéquation $x + y < 3$ en testant un point qui n'est pas sur la droite d'équation $x + y = 3$. Quel point est le plus simple à tester, et où se trouve-t-il ?",
           "options": [
             "Le point $(3 ; 3)$",
             "Le point $(0 ; 0)$, contenu dans le demi-plan solution",
@@ -1286,7 +1286,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q6",
             "type": "mcq",
-            "prompt": "Quelle quantité de tissu le couple $(5 ; 4)$ utilise-t-il dans la situation complexe ?",
+            "prompt": "Un père dispose de $10$ mètres de tissu ; une chemise nécessite $1$ mètre et un pantalon $1{,}2$ mètre. Pour limiter les déchets, il retient $5$ chemises et $4$ pantalons, soit le couple $(5 ; 4)$. Quelle quantité de tissu utilise-t-il ?",
             "options": [
               "$10$ mètres exactement",
               "$8{,}8$ mètres",
@@ -1399,7 +1399,7 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q6",
           "type": "mcq",
-          "prompt": "Quelle quantité de tissu le couple $(5 ; 4)$ utilise-t-il dans la situation complexe ?",
+          "prompt": "Un père dispose de $10$ mètres de tissu ; une chemise nécessite $1$ mètre et un pantalon $1{,}2$ mètre. Pour limiter les déchets, il retient $5$ chemises et $4$ pantalons, soit le couple $(5 ; 4)$. Quelle quantité de tissu utilise-t-il ?",
           "options": [
             "$10$ mètres exactement",
             "$8{,}8$ mètres",

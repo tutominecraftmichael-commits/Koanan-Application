@@ -338,7 +338,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q1",
             "type": "mcq",
-            "prompt": "Selon la propriété de la leçon, combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
+            "prompt": "Soit $f$ une fonction admettant des primitives sur un intervalle $I$, $x_0$ un élément de $I$ et $y_0$ un réel. Combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
             "options": [
               "Une seule",
               "Aucune",
@@ -491,7 +491,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q1",
           "type": "mcq",
-          "prompt": "Selon la propriété de la leçon, combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
+          "prompt": "Soit $f$ une fonction admettant des primitives sur un intervalle $I$, $x_0$ un élément de $I$ et $y_0$ un réel. Combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
           "options": [
             "Une seule",
             "Aucune",
@@ -634,7 +634,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "stepTitle": "La primitive d'une fonction constante",
           "stepTheme": "La primitive d'une fonction constante",
           "stepBadge": "La primitive d'une fonction constante",
-          "paragraphText": "• D'après le tableau de la leçon, la fonction constante $x \\mapsto a$ (avec $a \\in \\mathbb{R}$) a pour primitives $x \\mapsto ax + c$ sur $\\mathbb{R}$.\nEn dérivant $ax + c$, on retrouve bien la constante $a$.",
+          "paragraphText": "• La fonction constante $x \\mapsto a$ (avec $a \\in \\mathbb{R}$) a pour primitives $x \\mapsto ax + c$ sur $\\mathbb{R}$.\nEn dérivant $ax + c$, on retrouve bien la constante $a$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q1",
             "type": "mcq",
@@ -718,7 +718,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "stepTitle": "Le cas exclu $r = -1$",
           "stepTheme": "Le cas exclu $r = -1$",
           "stepBadge": "Le cas exclu $r = -1$",
-          "paragraphText": "Piège : la formule $\\frac{x^{r+1}}{r+1}$ exige $r \\neq -1$, car pour $r = -1$ le dénominateur $r + 1$ vaudrait $0$.\nLe tableau de la leçon exclut donc $r = -1$, de même qu'il exclut $n = 1$ pour la formule en $\\frac{1}{x^n}$.",
+          "paragraphText": "Piège : la formule $\\frac{x^{r+1}}{r+1}$ exige $r \\neq -1$, car pour $r = -1$ le dénominateur $r + 1$ vaudrait $0$.\nOn exclut donc $r = -1$, de même qu'on exclut $n = 1$ pour la formule en $\\frac{1}{x^n}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q5",
             "type": "mcq",
@@ -2106,7 +2106,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
               "La pente de la courbe"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la propriété d'interprétation graphique de la leçon, valable parce que $f$ est positive sur $[a ; b]$."
+            "explanation": "L'intégrale est alors l'aire sous la courbe : cette propriété vaut parce que $f$ est positive sur $[a ; b]$."
           }
         },
         {
@@ -2280,7 +2280,7 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
             "La pente de la courbe"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la propriété d'interprétation graphique de la leçon, valable parce que $f$ est positive sur $[a ; b]$."
+          "explanation": "L'intégrale est alors l'aire sous la courbe : cette propriété vaut parce que $f$ est positive sur $[a ; b]$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q2",

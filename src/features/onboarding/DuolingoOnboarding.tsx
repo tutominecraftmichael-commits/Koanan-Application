@@ -90,8 +90,43 @@ import type {
   ExtractedSubjectCandidate,
   ExtractedClassCandidate
 } from '../../types';
-import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
-import { GRADE_LEVELS } from '../../lib/curriculum/types';
+import type { CurriculumGradeLevel, StemSubjectId } from '../../lib/curriculum/types';
+import { GRADE_LEVELS, STEM_SUBJECTS } from '../../lib/curriculum/types';
+import { getLmdAllowedSubjects } from '../../lib/curriculum/lmdTracks';
+
+/**
+ * KONAN V2 : matières de la classe, sans emploi du temps (programme officiel).
+ * Série A : pas de Physique-Chimie ; Seconde : pas de Philosophie ; hors Côte d'Ivoire : pas d'Histoire-Géographie.
+ */
+function buildSubjectsForClass(grade: CurriculumGradeLevel, studyType: string | null, country: string): Subject[] {
+  let ids: StemSubjectId[];
+  if (studyType === 'lmd' || isLmdTrackGrade(grade)) {
+    ids = getLmdAllowedSubjects(grade) || [];
+  } else if (studyType === 'bts') {
+    ids = [];
+  } else {
+    const g = String(grade);
+    const serieA = /_a\d?$/.test(g);
+    ids = ['maths', 'francais'];
+    if (!serieA) ids.push('physique_chimie');
+    ids.push('svt');
+    if (followsIvorianProgram(country)) ids.push('histoire_geo');
+    if (!g.startsWith('seconde') && g !== '3eme') ids.push('philosophie');
+  }
+  return ids.map((id, i) => {
+    const meta = STEM_SUBJECTS[id];
+    const isMain = id === 'maths' || (id === 'physique_chimie' && !String(grade).includes('_a'));
+    return {
+      id: `class-${id}`,
+      name: meta?.name || id,
+      code: (meta?.name || id).slice(0, 4).toUpperCase(),
+      color: meta?.color || ['#2563EB', '#7C3AED', '#16A34A', '#DC2626', '#B45309', '#4F46E5'][i % 6],
+      coefficient: isMain ? 4 : 2,
+      difficulty: 3,
+      targetGrade: 14,
+    };
+  });
+}
 import type { StructuredTimetableResult } from '../../services/geminiExtractionService';
 import { ExtractionReviewBar } from '../schedule/ExtractionReviewBar';
 
@@ -128,12 +163,12 @@ type OnboardingStepId =
 
 type StudySystemChoice = 'lmd' | 'bts' | 'lycee';
 
+// KONAN V2 : entrée libre, la classe est la seule question (l'emploi du temps devient facultatif, onglet EDT).
+// Les étapes 'upload' et 'customize' restent dans le code mais ne sont plus sur le parcours.
 const STEP_ORDER: OnboardingStepId[] = [
   'welcome',
   'study_type',
-  'upload',
   'grade_level',
-  'customize',
   'account_setup',
   'pricing_models',
 ];
@@ -693,9 +728,25 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
     setStep('grade_level');
   };
 
-  const handleProceedFromGradeLevelToCustomize = () => {
-    soundFX.playCheckmarkPop();
-    setStep('customize');
+  /**
+   * KONAN V2 : la classe suffit. Les matières viennent du programme de la classe, sans emploi du temps
+   * ni planning imposé (l'emploi du temps se règle plus tard, s'il le veut, dans l'onglet EDT).
+   */
+  const handleProceedWithoutTimetable = () => {
+    const subjects = buildSubjectsForClass(selectedGradeLevel, studyType, country);
+    setGeneratedSubjects(subjects);
+    setGeneratedSlots([]);
+    setGeneratedSessions([]);
+    setGeneratedPrefs(null);
+    try {
+      sessionStorage.setItem('konan_onboarding_in_progress', 'true');
+    } catch {
+      // Ignore sessionStorage error
+    }
+    setAuthError(null);
+    setAccountExistsRedirect(false);
+    soundFX.playSuccessChime();
+    setStep('account_setup');
   };
 
   // Mise à jour des matières à l'étape 4
@@ -1031,7 +1082,8 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
     }
     onComplete({
       ...payload,
-      launchProWizard: planId === 'pro',
+      // KONAN V2 : plus de guide « EDT Pro » (l'emploi du temps est facultatif, onglet EDT)
+      launchProWizard: false,
       openSubscription: wantsPaidPro,
     });
   };
@@ -1707,7 +1759,7 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
           {!showExistingLogin && step === 'study_type' && (
             <div className="space-y-4">
               <div>
-                <span className="konan-kicker">Étape 1 sur 4</span>
+                <span className="konan-kicker">Étape 1 sur 2</span>
                 <h2 className="mt-1 text-xl sm:text-2xl font-black tracking-tight text-slate-900 dark:text-white">
                   Quel est ton système d'études ?
                 </h2>
@@ -2062,7 +2114,7 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
           {!showExistingLogin && step === 'grade_level' && (
             <div className="space-y-5">
               <div>
-                <span className="konan-kicker">Étape 3 sur 4</span>
+                <span className="konan-kicker">Étape 2 sur 2</span>
                 <h2 className="mt-1 text-xl sm:text-2xl font-black tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
                   <GraduationCap className="w-6 h-6 text-sky-700 shrink-0 dark:text-sky-300" />
                   <span>
@@ -2789,7 +2841,7 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
                 disabled={!studyType}
                 onClick={() => {
                   soundFX.playCheckmarkPop();
-                  setStep('upload');
+                  setStep('grade_level');
                 }}
                 className="w-full py-3.5 px-6 rounded-2xl font-extrabold text-sm tracking-wide bg-sky-400 hover:bg-sky-300 text-slate-950 shadow-[0_4px_0_0_#0369A1] active:translate-y-0.5 transition-all cursor-pointer flex items-center justify-center gap-2"
               >
@@ -2820,10 +2872,11 @@ export const DuolingoOnboarding: React.FC<DuolingoOnboardingProps> = ({
             {step === 'grade_level' && (
               <button
                 type="button"
-                onClick={handleProceedFromGradeLevelToCustomize}
-                className="w-full py-3.5 px-6 rounded-2xl font-extrabold text-sm tracking-wide bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 shadow-[0_4px_0_0_#065f46] active:translate-y-0.5 transition-all cursor-pointer flex items-center justify-center gap-2"
+                disabled={!selectedGradeLevel || (studyType === 'lmd' && !isLmdTrackGrade(selectedGradeLevel)) || (studyType === 'bts' && !customFiliere.trim())}
+                onClick={handleProceedWithoutTimetable}
+                className="w-full py-3.5 px-6 rounded-2xl font-extrabold text-sm tracking-wide bg-sky-400 hover:bg-sky-300 disabled:bg-slate-300 disabled:text-slate-500 disabled:shadow-none disabled:cursor-not-allowed dark:disabled:bg-slate-800 text-slate-950 shadow-[0_4px_0_0_#0369A1] active:translate-y-0.5 transition-all cursor-pointer flex items-center justify-center gap-2"
               >
-                <span>CONTINUER VERS LES MATIÈRES & COEFFICIENTS</span>
+                <span>CONTINUER</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             )}

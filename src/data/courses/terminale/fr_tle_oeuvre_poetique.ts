@@ -1486,7 +1486,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q2",
             "type": "mcq",
-            "prompt": "Le Dandysme est défini dans la leçon comme :",
+            "prompt": "Au XIXe siècle, à l'époque des Fleurs du mal de Baudelaire, comment définit-on le Dandysme ?",
             "options": [
               "Un genre dramatique du XXe siècle",
               "Un culte de soi prônant l'extravagance",
@@ -1631,7 +1631,7 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q2",
           "type": "mcq",
-          "prompt": "Le Dandysme est défini dans la leçon comme :",
+          "prompt": "Au XIXe siècle, à l'époque des Fleurs du mal de Baudelaire, comment définit-on le Dandysme ?",
           "options": [
             "Un genre dramatique du XXe siècle",
             "Un culte de soi prônant l'extravagance",

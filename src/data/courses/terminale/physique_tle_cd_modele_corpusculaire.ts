@@ -1484,7 +1484,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "stepTitle": "Identifier l'atome X : le sodium",
           "stepTheme": "Identifier l'atome X : le sodium",
           "stepBadge": "Identifier l'atome X : le sodium",
-          "paragraphText": "L'énergie d'ionisation se lit sur le diagramme : c'est l'écart entre le fondamental (−5,14 eV) et l'état ionisé (0).\nComparée aux valeurs de référence (hydrogène 13,6 eV, lithium 5,39 eV, sodium 5,14 eV), elle désigne le sodium.",
+          "paragraphText": "L'énergie d'ionisation est l'écart entre le fondamental (−5,14 eV) et l'état ionisé (0).\nComparée aux valeurs de référence (hydrogène 13,6 eV, lithium 5,39 eV, sodium 5,14 eV), elle désigne le sodium.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q1",
             "type": "mcq",
@@ -1505,7 +1505,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "stepTitle": "La raie jaune de 589 nm : un écart de 2,11 eV",
           "stepTheme": "La raie jaune de 589 nm : un écart de 2,11 eV",
           "stepBadge": "La raie jaune de 589 nm : un écart de 2,11 eV",
-          "paragraphText": "L'énergie du photon de la raie jaune vaut 3,37 × 10⁻¹⁹ J, soit 2,11 eV.\nSur le diagramme du sodium, c'est exactement l'écart entre le fondamental −5,14 eV et le niveau −3,03 eV.",
+          "paragraphText": "L'énergie du photon de la raie jaune vaut 3,37 × 10⁻¹⁹ J, soit 2,11 eV.\nParmi les niveaux d'énergie du sodium, c'est exactement l'écart entre le fondamental −5,14 eV et le niveau −3,03 eV.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q2",
             "type": "mcq",
@@ -1526,7 +1526,7 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "stepTitle": "Un photon de 3 eV : rien ne se passe",
           "stepTheme": "Un photon de 3 eV : rien ne se passe",
           "stepBadge": "Un photon de 3 eV : rien ne se passe",
-          "paragraphText": "Absorber 3 eV porterait l'atome X à −2,14 eV, qui ne figure pas sur le diagramme.\nFaute de niveau correspondant, le photon n'est pas absorbé : l'atome ne sera pas excité et reste à l'état fondamental.",
+          "paragraphText": "Absorber 3 eV porterait l'atome X à −2,14 eV, qui ne correspond à aucun niveau d'énergie de cet atome.\nFaute de niveau correspondant, le photon n'est pas absorbé : l'atome ne sera pas excité et reste à l'état fondamental.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q3",
             "type": "mcq",

@@ -63,9 +63,13 @@ const SUBJECT: Record<string, string> = {
   maths: 'Mathématiques', physique_chimie: 'Physique-Chimie', svt: 'SVT (biologie, géologie)', francais: 'Français',
   histoire_geo: 'Histoire-Géographie', philosophie: 'Philosophie',
 };
-const STYLE = 'Style: bright, warm, soft 3D animated-film illustration (like a modern animated movie), clean and simple background, '
+const STORYBOOK_STYLE = 'Style: clean modern graphic-novel / warm educational storybook illustration, crisp clean ink outlines, '
+  + 'warm natural lighting, expressive faces, accurate hands/feet/anatomy, crisp foreground-background separation, landscape 4:3 composition. '
+  + 'ABSOLUTELY NO text, letters, words, numbers, formulas, labels, captions, signs or logos anywhere in the image.';
+const DEFAULT_STYLE = 'Style: bright, warm, soft 3D animated-film illustration (like a modern animated movie), clean and simple background, '
   + 'strong clear shapes that read well on a small phone screen, landscape 4:3 composition. '
   + 'ABSOLUTELY NO text, letters, words, numbers, formulas, labels, captions, signs or logos anywhere in the image.';
+const STYLE = args.style === '3d' ? DEFAULT_STYLE : STORYBOOK_STYLE;
 
 const BRIEF_RULES = [
   "Tu es le directeur artistique de KONAN, une application d'étude pour lycéens d'Afrique francophone.",
@@ -74,8 +78,8 @@ const BRIEF_RULES = [
   "Interdit : une image qui aurait besoin de texte, d'étiquettes, de chiffres ou de formules pour être comprise (un schéma annoté) → dans ce cas useful = false.",
   "La scène doit être EXACTE scientifiquement et fidèle au cours (aucun contresens).",
   "Personnes : élèves et habitants d'Afrique de l'Ouest, tenue scolaire ou de tous les jours, respectueux. Aucun drapeau, aucun nom de pays, aucune marque.",
-  "KONAN = la mascotte : une peluche bleue toute douce avec un K brodé sur le ventre (image de référence fournie au dessinateur). Mets-le (konan = true) quand il peut naturellement guider, montrer ou observer ; environ une image sur deux.",
-  'Réponds UNIQUEMENT en JSON : {"useful":true,"title":"titre court en français (40 car. max)","caption":"une phrase en français (140 car. max) qui dit ce que montre l\'image et le lien avec la notion","alt":"description de l\'image pour un élève malvoyant (150 car. max)","konan":true,"prompt":"description précise de l\'image EN ANGLAIS pour le dessinateur : scène, personnages, objets, action, cadrage"}',
+  "KONAN = la mascotte : une peluche bleue toute douce avec un K brodé sur le ventre (image de référence fournie au dessinateur). Mets-le (konan = true) quand il peut naturellement guider, montrer ou observer ; environ une image sur deux. EXCEPTION : en Histoire-Géographie, mets TOUJOURS useful = true et konan = false (scène historique ou géographique authentique de style roman graphique/conte illustré, personnages expressifs en tenue d'époque ou locale, anatomie soignée, zéro texte/chiffre/drapeau).",
+  'Réponds UNIQUEMENT en JSON : {"useful":true,"title":"titre court en français (40 car. max)","caption":"une phrase en français (140 car. max) qui dit ce que montre l\'image et le lien avec la notion","alt":"description de l\'image pour un élève malvoyant (150 car. max)","konan":false,"prompt":"description précise de l\'image EN ANGLAIS pour le dessinateur : scène, personnages, objets, action, cadrage"}',
 ].join('\n');
 
 async function withRetry<T>(label: string, fn: () => Promise<T>): Promise<T | null> {
@@ -164,11 +168,18 @@ for (const raw of getAuthoredChaptersRaw() as any[]) {
     if (n >= PER_CHAPTER) break;
     n++;
     if (done.has(`${ch.id}/${point.id}`) && args.redo !== 'true') { console.log(` · ${point.title} : déjà illustrée`); continue; }
+    const hasStudioStory = point.structuredSteps?.some((s: any) => s.oralStory?.beats?.some((bt: any) => Boolean(bt.imageSrc)));
+    if (hasStudioStory && args.redo !== 'true') { console.log(` · ${point.title} : récit studio déjà illustré`); continue; }
     const steps = point.structuredSteps?.length ? point.structuredSteps : (point.exercises || []).map((e: any) => ({ exercise: e, paragraphText: point.conceptExplanation, stepTitle: point.title }));
-    const step = steps.find((s: any) => !(s.visualSchema || s.exercise?.courseVisualSchema || s.exercise?.visualSchema));
+    const isHg = ch.subjectId === 'histoire_geo';
+    const step = isHg
+      ? steps.find((s: any) => s.exercise?.id && s.exercise?.type !== 'match' && !(s.visualSchema?.imageSrc || s.exercise?.courseVisualSchema?.imageSrc))
+        || steps.find((s: any) => s.exercise?.id && !(s.visualSchema?.imageSrc || s.exercise?.courseVisualSchema?.imageSrc))
+      : steps.find((s: any) => !(s.visualSchema || s.exercise?.courseVisualSchema || s.exercise?.visualSchema));
     if (!step?.exercise?.id) { console.log(` · ${point.title} : toutes les étapes ont déjà une figure`); continue; }
 
     const b = await withRetry('commande', () => brief(ch, point, step));
+    if (b && isHg) b.konan = false;
     if (!b?.useful || !b?.prompt) { console.log(` · ${point.title} : pas d'image utile (${b ? 'jugé inutile' : 'erreur'})`); continue; }
     let accepted: Buffer | null = null;
     let lastWhy = '';

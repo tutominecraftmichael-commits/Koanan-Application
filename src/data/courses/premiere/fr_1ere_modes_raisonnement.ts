@@ -379,7 +379,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q5",
             "type": "mcq",
-            "prompt": "Le texte d’Ionesco cité dans la leçon illustre l’induction car :",
+            "prompt": "Ionesco observe des gens qui courent affairés dans les rues, les yeux fixés à terre, puis conclut que, dans toutes les grandes villes du monde, l’homme moderne, universel, est l’homme pressé. Pourquoi ce raisonnement est-il une induction ?",
             "options": [
               "Il part d’une loi générale sur l’homme",
               "Il observe des passants particuliers puis conclut sur l’homme moderne en général",
@@ -479,7 +479,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q5",
           "type": "mcq",
-          "prompt": "Le texte d’Ionesco cité dans la leçon illustre l’induction car :",
+          "prompt": "Ionesco observe des gens qui courent affairés dans les rues, les yeux fixés à terre, puis conclut que, dans toutes les grandes villes du monde, l’homme moderne, universel, est l’homme pressé. Pourquoi ce raisonnement est-il une induction ?",
           "options": [
             "Il part d’une loi générale sur l’homme",
             "Il observe des passants particuliers puis conclut sur l’homme moderne en général",
@@ -565,7 +565,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q2",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, le mot qui introduit la conclusion déduite est :",
+            "prompt": "Dans le raisonnement « Tout ce qui vit est appelé à mourir ; or l’être humain vit ; donc il est appelé à mourir », quel mot introduit la conclusion déduite ?",
             "options": [
               "Cependant",
               "Donc",
@@ -689,7 +689,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q2",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, le mot qui introduit la conclusion déduite est :",
+          "prompt": "Dans le raisonnement « Tout ce qui vit est appelé à mourir ; or l’être humain vit ; donc il est appelé à mourir », quel mot introduit la conclusion déduite ?",
           "options": [
             "Cependant",
             "Donc",
@@ -814,7 +814,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q2",
             "type": "mcq",
-            "prompt": "Dans l’exemple du lion, la comparaison est possible parce que :",
+            "prompt": "Dans le raisonnement par analogie « Le lion, comme tous les félins, est un carnivore », pourquoi la comparaison est-elle possible ?",
             "options": [
               "Le lion ressemble aux félins, dont il fait partie",
               "Le lion est un animal domestique",
@@ -938,7 +938,7 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q2",
           "type": "mcq",
-          "prompt": "Dans l’exemple du lion, la comparaison est possible parce que :",
+          "prompt": "Dans le raisonnement par analogie « Le lion, comme tous les félins, est un carnivore », pourquoi la comparaison est-elle possible ?",
           "options": [
             "Le lion ressemble aux félins, dont il fait partie",
             "Le lion est un animal domestique",

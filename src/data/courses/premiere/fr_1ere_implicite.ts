@@ -130,7 +130,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p01_q5",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, « mon enfant » exprime implicitement :",
+            "prompt": "Dans l’énoncé « Merci mon enfant ! », qu’exprime implicitement l’expression « mon enfant » ?",
             "options": [
               "Une simple appartenance administrative",
               "L’amour, l’attachement et la fierté",
@@ -230,7 +230,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p01_q5",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, « mon enfant » exprime implicitement :",
+          "prompt": "Dans l’énoncé « Merci mon enfant ! », qu’exprime implicitement l’expression « mon enfant » ?",
           "options": [
             "Une simple appartenance administrative",
             "L’amour, l’attachement et la fierté",
@@ -337,7 +337,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p02_q3",
             "type": "mcq",
-            "prompt": "Le signal de l’implicite lexical dans l’exemple est :",
+            "prompt": "Dans la phrase « Cet enfant de mon ami est un véritable fils pour moi », quel indice signale un implicite lexical sur le mot « fils » ?",
             "options": [
               "La présence du mot ami",
               "Le fait que l’enfant d’un ami ne peut pas être le fils au sens apparent",
@@ -379,7 +379,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p02_q5",
             "type": "mcq",
-            "prompt": "Dans l’exemple, l’enfant est qualifié implicitement de :",
+            "prompt": "Dans la phrase « Cet enfant de mon ami est un véritable fils pour moi », comment l’enfant est-il qualifié implicitement ?",
             "options": [
               "Distrait et bruyant",
               "Aimable, plein d’amour filial, gentil, serviable",
@@ -453,7 +453,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p02_q3",
           "type": "mcq",
-          "prompt": "Le signal de l’implicite lexical dans l’exemple est :",
+          "prompt": "Dans la phrase « Cet enfant de mon ami est un véritable fils pour moi », quel indice signale un implicite lexical sur le mot « fils » ?",
           "options": [
             "La présence du mot ami",
             "Le fait que l’enfant d’un ami ne peut pas être le fils au sens apparent",
@@ -479,7 +479,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p02_q5",
           "type": "mcq",
-          "prompt": "Dans l’exemple, l’enfant est qualifié implicitement de :",
+          "prompt": "Dans la phrase « Cet enfant de mon ami est un véritable fils pour moi », comment l’enfant est-il qualifié implicitement ?",
           "options": [
             "Distrait et bruyant",
             "Aimable, plein d’amour filial, gentil, serviable",
@@ -565,7 +565,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q2",
             "type": "mcq",
-            "prompt": "Dans l’exemple de Hugo, le passage du sens explicite au sens implicite est :",
+            "prompt": "Dans le vers de Victor Hugo « Dans ce bagne terrestre où ne s’ouvre aucune aile », comment le mot « aile » passe-t-il du sens explicite au sens implicite ?",
             "options": [
               "De l’aile organe du vol à l’aile symbole de la liberté et de l’élévation",
               "De l’aile à l’oiseau domestique",
@@ -579,9 +579,9 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "stepNumber": 3,
           "stepKind": "methode",
-          "stepTitle": "Lire la figure dans son contexte",
-          "stepTheme": "Lire la figure dans son contexte",
-          "stepBadge": "Lire la figure dans son contexte",
+          "stepTitle": "Lire la figure de style dans son contexte",
+          "stepTheme": "Lire la figure de style dans son contexte",
+          "stepBadge": "Lire la figure de style dans son contexte",
           "paragraphText": "Méthode : identifier la figure, puis interroger le contexte qui l’entoure.\nIci, le « bagne terrestre » — lieu clos et pénible — rend sensible l’absence d’aile, donc l’absence de liberté.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q3",
@@ -600,9 +600,9 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "stepNumber": 4,
           "stepKind": "piege",
-          "stepTitle": "Lire la figure au premier degré",
-          "stepTheme": "Lire la figure au premier degré",
-          "stepBadge": "Lire la figure au premier degré",
+          "stepTitle": "Lire la figure de style au premier degré",
+          "stepTheme": "Lire la figure de style au premier degré",
+          "stepBadge": "Lire la figure de style au premier degré",
           "paragraphText": "Piège : ne retenir que le sens explicite de l’expression figurée.\nDire que le vers parle seulement d’oiseaux sans ailes ferait perdre tout le sens implicite du texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q4",
@@ -689,7 +689,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_q2",
           "type": "mcq",
-          "prompt": "Dans l’exemple de Hugo, le passage du sens explicite au sens implicite est :",
+          "prompt": "Dans le vers de Victor Hugo « Dans ce bagne terrestre où ne s’ouvre aucune aile », comment le mot « aile » passe-t-il du sens explicite au sens implicite ?",
           "options": [
             "De l’aile organe du vol à l’aile symbole de la liberté et de l’élévation",
             "De l’aile à l’oiseau domestique",
@@ -835,7 +835,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p04_q3",
             "type": "mcq",
-            "prompt": "La comparaison des deux phrases de la leçon fait apparaître :",
+            "prompt": "Compare « J’ai rencontré cette femme hier » et « Cette femme, je l’ai rencontrée hier ». Que fait apparaître cette comparaison ?",
             "options": [
               "Deux temps différents",
               "La différence d’accord du participe passé selon la place du complément d’objet direct",
@@ -951,7 +951,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p04_q3",
           "type": "mcq",
-          "prompt": "La comparaison des deux phrases de la leçon fait apparaître :",
+          "prompt": "Compare « J’ai rencontré cette femme hier » et « Cette femme, je l’ai rencontrée hier ». Que fait apparaître cette comparaison ?",
           "options": [
             "Deux temps différents",
             "La différence d’accord du participe passé selon la place du complément d’objet direct",
@@ -1312,7 +1312,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p06_q2",
             "type": "mcq",
-            "prompt": "Dans l’exemple de la leçon, « à présent » présuppose que la classe :",
+            "prompt": "Dans l’énoncé « Cette classe est calme à présent », que présuppose l’expression « à présent » au sujet de la classe ?",
             "options": [
               "A toujours été calme",
               "Bavardait avant et a arrêté de bavarder",
@@ -1436,7 +1436,7 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p06_q2",
           "type": "mcq",
-          "prompt": "Dans l’exemple de la leçon, « à présent » présuppose que la classe :",
+          "prompt": "Dans l’énoncé « Cette classe est calme à présent », que présuppose l’expression « à présent » au sujet de la classe ?",
           "options": [
             "A toujours été calme",
             "Bavardait avant et a arrêté de bavarder",

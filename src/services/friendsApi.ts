@@ -10,6 +10,10 @@ export interface FriendCard {
   name: string;
   avatar?: string;
   avatarConfig?: AvatarConfig | null;
+  /** Classe (« Première C »), visible de tous comme dans la ligue */
+  classLabel?: string;
+  /** Appli ouverte il y a moins de 5 minutes */
+  online?: boolean;
   relation: 'self' | 'friend' | 'outgoing' | 'incoming' | 'none';
   /** Profil réservé aux amis : seuls le nom, la photo et l'ID sont visibles */
   limited?: boolean;
@@ -17,6 +21,9 @@ export interface FriendCard {
   friendsCount?: number;
   tier?: 'free' | 'pro' | 'plus';
   division?: string | null;
+  /** Série de la bougie (jours d'affilée) et bougie allumée aujourd'hui */
+  streak?: number;
+  litToday?: boolean;
   canRequest?: boolean;
   at?: number;
 }
@@ -246,6 +253,76 @@ export const QUEST_ERRORS: Record<string, string> = {
 
 export const questErrorMessage = (code?: string) =>
   QUEST_ERRORS[code || ''] || 'Impossible de joindre le serveur des quêtes pour le moment. Réessaie dans un instant.';
+
+// ---------------------------------------------------------------------------
+// Quêtes du jour (2026-12-08) : un coffre par quête finie, tiré par le serveur après vérification des minutes
+// ---------------------------------------------------------------------------
+export interface DailyClaimResult { gold?: number; rewardGold?: number; error?: string }
+
+/** Paie la quête « Importe ton emploi du temps » (une seule fois). */
+export async function claimImportQuest(): Promise<DailyClaimResult> {
+  const r = await call<DailyClaimResult>({ action: 'daily_import_claim' });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+export interface DailyChest {
+  rarity: 'rare' | 'super_rare' | 'epique' | 'legendaire';
+  kind: 'gold' | 'energy' | 'skin';
+  gold?: number;
+  energy?: number | 'full';
+  itemId?: string;
+}
+/**
+ * Ouvre le coffre d'une quête finie (mini-leçons vérifiées et tirage faits par le serveur).
+ * Erreurs : NOT_ENOUGH (mini-leçons pas encore reçues), DAILY_LIMIT, BAD_QUEST.
+ */
+export async function openQuestChest(subjectKey: string, target: number): Promise<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean; error?: string }> {
+  const r = await call<{ chest?: DailyChest; gold?: number; alreadyOpened?: boolean }>({ action: 'daily_chest', subjectKey, target });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+
+/** Coffres déjà ouverts aujourd'hui (par le serveur) et quête d'import. */
+export async function fetchDailyQuestState(): Promise<{ chests: Record<string, DailyChest>; importClaimed: boolean; gold?: number } | null> {
+  const r = await call<{ chests?: Record<string, DailyChest>; importClaimed?: boolean; gold?: number }>({ action: 'daily_state' });
+  if (!r.ok || !r.data) return null;
+  return { chests: r.data.chests && typeof r.data.chests === 'object' ? r.data.chests : {}, importClaimed: Boolean(r.data.importClaimed), gold: r.data.gold };
+}
+
+// ---------------------------------------------------------------------------
+// Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime », commentaires entre amis
+// ---------------------------------------------------------------------------
+export interface FeedComment { name: string; text: string; at: number; mine: boolean }
+export interface FeedItem {
+  id: string;
+  name: string;
+  konanId: string;
+  avatarConfig: AvatarConfig | null;
+  kind: 'perfect' | 'streak' | 'lessons' | 'chest' | 'quests' | string;
+  text: string;
+  at: number;
+  likeCount: number;
+  liked: boolean;
+  comments: FeedComment[];
+  canComment: boolean;
+  relation: 'me' | 'friend' | 'league' | 'world';
+}
+
+export async function fetchFeed(): Promise<{ items: FeedItem[]; shareFeed: boolean } | null> {
+  const r = await call<{ items?: FeedItem[]; shareFeed?: boolean }>({ action: 'feed_list' });
+  if (!r.ok || !r.data) return null;
+  return { items: Array.isArray(r.data.items) ? r.data.items : [], shareFeed: r.data.shareFeed !== false };
+}
+export async function likeFeedItem(id: string, like: boolean): Promise<{ liked?: boolean; likeCount?: number; error?: string }> {
+  const r = await call<{ liked?: boolean; likeCount?: number }>({ action: 'feed_like', id, like });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+export async function commentFeedItem(id: string, text: string): Promise<{ comment?: FeedComment; error?: string }> {
+  const r = await call<{ comment?: FeedComment }>({ action: 'feed_comment', id, text });
+  return r.ok ? r.data || {} : { error: r.error || 'UNKNOWN' };
+}
+export async function setFeedSharing(share: boolean): Promise<boolean> {
+  const r = await call<{ shareFeed?: boolean }>({ action: 'feed_share', share });
+  return r.ok;
+}
 
 export async function fetchQuestState(): Promise<FriendApiResult<QuestState>> {
   const r = await call<Partial<QuestState>>({ action: 'quest_state' });

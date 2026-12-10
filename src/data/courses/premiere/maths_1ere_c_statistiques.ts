@@ -117,7 +117,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "stepTitle": "Les densités des coopératives de cacao",
           "stepTheme": "Les densités des coopératives de cacao",
           "stepBadge": "Les densités des coopératives de cacao",
-          "paragraphText": "• Exemple de la leçon : pour les coopératives de planteurs de cacao, la première classe a un effectif de $13$ et une amplitude de $30$.\nSa densité vaut donc environ $0{,}43$, comme indiqué dans le tableau de la leçon.",
+          "paragraphText": "• Exemple de la leçon : pour les coopératives de planteurs de cacao, la première classe a un effectif de $13$ et une amplitude de $30$.\nSa densité vaut donc environ $0{,}43$ ($13 \\div 30 \\approx 0{,}43$).",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p01_q4",
             "type": "mcq",
@@ -1063,7 +1063,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_relier",
             "type": "match",
-            "prompt": "Histogramme d'une série en classes : relie chaque élément du dessin à ce qui lui correspond.",
+            "prompt": "Histogramme d'une série en classes : relie chaque élément à ce qui lui correspond.",
             "pairs": [
               {
                 "left": "Aire d'un rectangle",
@@ -1168,7 +1168,7 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_relier",
           "type": "match",
-          "prompt": "Histogramme d'une série en classes : relie chaque élément du dessin à ce qui lui correspond.",
+          "prompt": "Histogramme d'une série en classes : relie chaque élément à ce qui lui correspond.",
           "pairs": [
             {
               "left": "Aire d'un rectangle",

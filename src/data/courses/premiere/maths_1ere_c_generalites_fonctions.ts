@@ -110,7 +110,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q4",
             "type": "mcq",
-            "prompt": "Pour démontrer qu'une application est injective par la méthode de la leçon, on montre que l'équation $f(x) = b$ admet :",
+            "prompt": "Pour démontrer qu’une application $f$ de $E$ dans $F$ est injective, on peut montrer que, pour tout $b$ de $F$, l’équation $f(x) = b$ admet :",
             "options": [
               "Au moins une solution",
               "Au plus une solution",
@@ -239,7 +239,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q4",
           "type": "mcq",
-          "prompt": "Pour démontrer qu'une application est injective par la méthode de la leçon, on montre que l'équation $f(x) = b$ admet :",
+          "prompt": "Pour démontrer qu’une application $f$ de $E$ dans $F$ est injective, on peut montrer que, pour tout $b$ de $F$, l’équation $f(x) = b$ admet :",
           "options": [
             "Au moins une solution",
             "Au plus une solution",
@@ -950,7 +950,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "stepTitle": "L'ensemble de définition d'une somme",
           "stepTheme": "L'ensemble de définition d'une somme",
           "stepBadge": "L'ensemble de définition d'une somme",
-          "paragraphText": "• Définition du tableau de la leçon : la somme $f + g$ est définie sur l'intersection des ensembles de définition de $f$ et de $g$.\nIl en va de même pour le produit $fg$.",
+          "paragraphText": "• Définition : la somme $f + g$ est définie sur l'intersection des ensembles de définition de $f$ et de $g$.\nIl en va de même pour le produit $fg$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q3",
             "type": "mcq",
@@ -996,7 +996,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q5",
             "type": "mcq",
-            "prompt": "Après simplification, le produit $fg$ de l'exemple est défini sur :",
+            "prompt": "On considère $f(x) = \\frac{x + 1}{x - 1}$ et $g(x) = x - 1$. Le produit $fg$ se simplifie en $x + 1$. Sur quel ensemble le produit $fg$ est-il défini ?",
             "options": [
               "$\\mathbb{R}$ entier",
               "$\\mathbb{R} \\setminus \\{0\\}$",
@@ -1117,7 +1117,7 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q5",
           "type": "mcq",
-          "prompt": "Après simplification, le produit $fg$ de l'exemple est défini sur :",
+          "prompt": "On considère $f(x) = \\frac{x + 1}{x - 1}$ et $g(x) = x - 1$. Le produit $fg$ se simplifie en $x + 1$. Sur quel ensemble le produit $fg$ est-il défini ?",
           "options": [
             "$\\mathbb{R}$ entier",
             "$\\mathbb{R} \\setminus \\{0\\}$",

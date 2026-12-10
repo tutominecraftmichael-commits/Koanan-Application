@@ -949,7 +949,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Une somme avec une limite infinie",
           "stepTheme": "Une somme avec une limite infinie",
           "stepBadge": "Une somme avec une limite infinie",
-          "paragraphText": "• Exemple : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$ et $\\lim_{x \\to 0, x > 0} x = 0$.\nD’après le tableau de la somme, la somme tend vers $+\\infty$ : l’infini l’emporte sur la limite finie.",
+          "paragraphText": "• Exemple : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$ et $\\lim_{x \\to 0, x > 0} x = 0$.\nPar la règle des sommes de limites, la somme tend vers $+\\infty$ : l’infini l’emporte sur la limite finie.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q2",
             "type": "mcq",
@@ -961,7 +961,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
               "$-\\infty$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une limite $+\\infty$ plus une limite finie donne $+\\infty$, d’après le tableau de la somme."
+            "explanation": "Une limite $+\\infty$ plus une limite finie donne $+\\infty$."
           }
         },
         {
@@ -1106,7 +1106,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "$-\\infty$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une limite $+\\infty$ plus une limite finie donne $+\\infty$, d’après le tableau de la somme."
+          "explanation": "Une limite $+\\infty$ plus une limite finie donne $+\\infty$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q3",
@@ -1318,7 +1318,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
               "$+\\infty$"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Fini divisé par infini donne $0$, d’après le tableau du quotient."
+            "explanation": "Fini divisé par infini donne $0$."
           }
         },
         {
@@ -1327,7 +1327,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "stepTitle": "Les formes indéterminées du quotient",
           "stepTheme": "Les formes indéterminées du quotient",
           "stepBadge": "Les formes indéterminées du quotient",
-          "paragraphText": "• Piège : les cas zéro sur zéro et infini sur infini donnent un résultat pas immédiat dans le tableau du quotient.\nIl faut alors transformer l’écriture, par exemple en factorisant ou en simplifiant, avant de conclure.",
+          "paragraphText": "• Piège : les cas zéro sur zéro et infini sur infini sont des formes indéterminées : le résultat n’est pas immédiat.\nIl faut alors transformer l’écriture, par exemple en factorisant ou en simplifiant, avant de conclure.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q6",
             "type": "mcq",
@@ -1339,7 +1339,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
               "$f$ tend vers $+\\infty$ et $g$ vers $-6$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Zéro sur zéro figure dans le tableau comme « résultat pas immédiat » ; les trois autres cas se concluent directement."
+            "explanation": "Zéro sur zéro est une forme indéterminée (« résultat pas immédiat ») ; les trois autres cas se concluent directement."
           }
         },
         {
@@ -1439,7 +1439,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "$+\\infty$"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Fini divisé par infini donne $0$, d’après le tableau du quotient."
+          "explanation": "Fini divisé par infini donne $0$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q6",
@@ -1452,7 +1452,7 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
             "$f$ tend vers $+\\infty$ et $g$ vers $-6$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Zéro sur zéro figure dans le tableau comme « résultat pas immédiat » ; les trois autres cas se concluent directement."
+          "explanation": "Zéro sur zéro est une forme indéterminée (« résultat pas immédiat ») ; les trois autres cas se concluent directement."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_relier",

@@ -1857,7 +1857,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q6",
             "type": "mcq",
-            "prompt": "Quelle est la conclusion du cours sur l'indépendance de l'Algérie ?",
+            "prompt": "De Sétif (1945) aux accords d'Évian (18 mars 1962) puis au 3 juillet 1962, l'Algérie a accédé à l'indépendance après une longue guerre. Quelle conclusion faut-il en tirer ?",
             "options": [
               "Ce sont les nationalistes algériens qui ont conquis l'indépendance",
               "L'indépendance a été octroyée par la France",
@@ -1970,7 +1970,7 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q6",
           "type": "mcq",
-          "prompt": "Quelle est la conclusion du cours sur l'indépendance de l'Algérie ?",
+          "prompt": "De Sétif (1945) aux accords d'Évian (18 mars 1962) puis au 3 juillet 1962, l'Algérie a accédé à l'indépendance après une longue guerre. Quelle conclusion faut-il en tirer ?",
           "options": [
             "Ce sont les nationalistes algériens qui ont conquis l'indépendance",
             "L'indépendance a été octroyée par la France",

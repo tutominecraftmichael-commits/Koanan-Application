@@ -147,7 +147,7 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch1_p1_q3',
               type: 'mcq',
               prompt:
-                'D’après le comparatif ci-dessus, quelle caractéristique appartient EXCLUSIVEMENT à la comptabilité analytique ?',
+                'Par rapport à la comptabilité générale, quelle caractéristique appartient EXCLUSIVEMENT à la comptabilité analytique ?',
               options: [
                 'Elle est strictement imposée par l’administration fiscale pour calculer l’impôt',
                 'Elle est facultative, non normalisée et calcule des coûts et résultats élémentaires par produit',
@@ -656,7 +656,7 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch1_p3_q5',
               type: 'mcq',
               prompt:
-                'D’après le tableau de répartition ci-dessus, si un lot de produit fini P consomme 120 heures-machine en Production et 400 kg de matières achetées, quel montant total de charges indirectes lui impute-t-on ?',
+                'Après répartition secondaire, le coût de l’unité d’œuvre vaut 250 F par kg de matières achetées en Approvisionnement et 1 500 F par heure-machine en Production. Si un lot de produit fini P consomme 120 heures-machine en Production et 400 kg de matières achetées, quel montant total de charges indirectes lui impute-t-on ?',
               options: [
                 '180 000 FCFA',
                 '280 000 FCFA',
@@ -1089,7 +1089,7 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch2_p2_q4',
               type: 'mcq',
               prompt:
-                'Dans la fiche de stock ci-dessus, comment obtient-on le CUMP de 116,03 F le 17/01 ?',
+                'Dans une fiche de stock tenue au CUMP après chaque entrée, il reste le 17/01 10 unités valant 1 371,5 F, puis on reçoit 35 unités à 110 F (3 850 F). Comment obtient-on le nouveau CUMP de 116,03 F ?',
               options: [
                 '(137,14 + 110) / 2 = 123,57 F',
                 '(1 371,5 + 3 850) / (10 + 35) = 5 221,5 / 45 = 116,03 F',
@@ -2198,7 +2198,7 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch4_p1_q3',
               type: 'mcq',
               prompt:
-                'D’après le compte différentiel ci-dessus, si l’entreprise augmente son chiffre d’affaires de 1 000 000 F (à structure fixe et taux de MCV inchangés de 40 %), de combien augmente son résultat ?',
+                'Une entreprise a un taux de marge sur coût variable de 40 %. Si son chiffre d’affaires augmente de 1 000 000 F, à charges fixes et taux de MCV inchangés, de combien augmente son résultat ?',
               options: [
                 '+1 000 000 FCFA',
                 '+400 000 FCFA',
@@ -2417,7 +2417,7 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch4_p2_q2',
               type: 'mcq',
               prompt:
-                'Sur le graphique ci-dessus ($MCV(x) = 0{,}4x$ et $CF = 2$ M FCFA), que représente l’écart vertical entre la droite bleue ($MCV$) et la droite orange ($CF$) pour un chiffre d’affaires de $x = 8$ millions FCFA ?',
+                'Une entreprise a une marge sur coût variable $MCV(x) = 0{,}4x$ et des charges fixes $CF = 2$ M FCFA, où $x$ est le chiffre d’affaires en millions de FCFA. Si l’on trace les droites $MCV$ et $CF$, que représente l’écart vertical entre elles pour $x = 8$ millions FCFA ?',
               options: [
                 'Le coût variable total',
                 'Un bénéfice net de +1,2 million FCFA (3,2 − 2,0)',

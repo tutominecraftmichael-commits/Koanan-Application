@@ -740,7 +740,7 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q6",
             "type": "mcq",
-            "prompt": "D'après la situation complexe, quelle est la proportion d'élèves de terminale D ?",
+            "prompt": "Une enquête révèle que 25 % des élèves de terminale C aiment jouer au damier, ainsi qu'un tiers des élèves de terminale D. Au total, 3 élèves sur 10 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
             "options": [
               "$\\frac{1}{3}$",
               "$\\frac{3}{10}$",
@@ -853,7 +853,7 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q6",
           "type": "mcq",
-          "prompt": "D'après la situation complexe, quelle est la proportion d'élèves de terminale D ?",
+          "prompt": "Une enquête révèle que 25 % des élèves de terminale C aiment jouer au damier, ainsi qu'un tiers des élèves de terminale D. Au total, 3 élèves sur 10 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
           "options": [
             "$\\frac{1}{3}$",
             "$\\frac{3}{10}$",

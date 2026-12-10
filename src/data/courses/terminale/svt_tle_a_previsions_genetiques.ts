@@ -129,7 +129,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q5",
             "type": "mcq",
-            "prompt": "Dans le choix des symboles de la leçon, HbS désigne :",
+            "prompt": "Dans l'étude de la drépanocytose par électrophorèse des hémoglobines A et S, que désigne HbS ?",
             "options": [
               "L'hémoglobine normale",
               "L'hémoglobine de la maladie",
@@ -250,7 +250,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q5",
           "type": "mcq",
-          "prompt": "Dans le choix des symboles de la leçon, HbS désigne :",
+          "prompt": "Dans l'étude de la drépanocytose par électrophorèse des hémoglobines A et S, que désigne HbS ?",
           "options": [
             "L'hémoglobine normale",
             "L'hémoglobine de la maladie",
@@ -655,7 +655,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q3",
             "type": "mcq",
-            "prompt": "Pour l'hémophilie, le choix des symboles de la leçon est :",
+            "prompt": "L'hémophilie est due à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
             "options": [
               "Normal HbA, malade HbS",
               "Normal H, maladie h",
@@ -792,7 +792,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q3",
           "type": "mcq",
-          "prompt": "Pour l'hémophilie, le choix des symboles de la leçon est :",
+          "prompt": "L'hémophilie est due à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
           "options": [
             "Normal HbA, malade HbS",
             "Normal H, maladie h",
@@ -918,7 +918,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q2",
             "type": "mcq",
-            "prompt": "Dans le bilan de la leçon, les filles sont :",
+            "prompt": "L'allèle de l'hémophilie ($h$, récessif) est porté par le chromosome X. Une femme saine conductrice $X^H X^h$ et un homme sain $X^H Y$ ont des enfants. Que peut-on dire des filles ?",
             "options": [
               "Toutes hémophiles",
               "Pour moitié hémophiles",
@@ -1063,7 +1063,7 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q2",
           "type": "mcq",
-          "prompt": "Dans le bilan de la leçon, les filles sont :",
+          "prompt": "L'allèle de l'hémophilie ($h$, récessif) est porté par le chromosome X. Une femme saine conductrice $X^H X^h$ et un homme sain $X^H Y$ ont des enfants. Que peut-on dire des filles ?",
           "options": [
             "Toutes hémophiles",
             "Pour moitié hémophiles",

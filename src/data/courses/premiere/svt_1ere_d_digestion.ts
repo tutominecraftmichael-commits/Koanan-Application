@@ -713,7 +713,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p03_q6",
             "type": "mcq",
-            "prompt": "Dans cette expérience, on considère que la réaction a eu lieu lorsque :",
+            "prompt": "On étudie l’action de l’amylase salivaire sur de l’empois d’amidon en prélevant régulièrement des gouttes, auxquelles on ajoute de la liqueur de Fehling. Quand considère-t-on que la réaction a eu lieu ?",
             "options": [
               "Le premier précipité rouge apparaît au test à la liqueur de Fehling",
               "L’amidon disparaît visiblement",
@@ -826,7 +826,7 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q6",
           "type": "mcq",
-          "prompt": "Dans cette expérience, on considère que la réaction a eu lieu lorsque :",
+          "prompt": "On étudie l’action de l’amylase salivaire sur de l’empois d’amidon en prélevant régulièrement des gouttes, auxquelles on ajoute de la liqueur de Fehling. Quand considère-t-on que la réaction a eu lieu ?",
           "options": [
             "Le premier précipité rouge apparaît au test à la liqueur de Fehling",
             "L’amidon disparaît visiblement",

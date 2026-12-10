@@ -1006,7 +1006,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q6",
             "type": "mcq",
-            "prompt": "Dans Ville cruelle, le « tanga sud » désigne, selon la rédaction de la leçon :",
+            "prompt": "Dans le roman Ville cruelle d'Eza Boto, le « tanga nord » est habité par une minorité de riches. Que désigne le « tanga sud » ?",
             "options": [
               "Une minorité de riches",
               "Le quartier des dirigeants corrompus",
@@ -1119,7 +1119,7 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q6",
           "type": "mcq",
-          "prompt": "Dans Ville cruelle, le « tanga sud » désigne, selon la rédaction de la leçon :",
+          "prompt": "Dans le roman Ville cruelle d'Eza Boto, le « tanga nord » est habité par une minorité de riches. Que désigne le « tanga sud » ?",
           "options": [
             "Une minorité de riches",
             "Le quartier des dirigeants corrompus",

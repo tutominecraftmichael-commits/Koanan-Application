@@ -977,7 +977,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
               "$-\\infty$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "D'après le tableau des limites d'une somme, réel plus $-\\infty$ donne $-\\infty$."
+            "explanation": "Limite d'une somme : un réel plus $-\\infty$ donne $-\\infty$."
           }
         },
         {
@@ -998,7 +998,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
               "Elle vaut $1$"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le produit de $0$ par l'infini est une forme indéterminée, d'après le tableau des produits."
+            "explanation": "Le produit de $0$ par l'infini est une forme indéterminée (règle des produits de limites)."
           }
         },
         {
@@ -1122,7 +1122,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "$-\\infty$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "D'après le tableau des limites d'une somme, réel plus $-\\infty$ donne $-\\infty$."
+          "explanation": "Limite d'une somme : un réel plus $-\\infty$ donne $-\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q3",
@@ -1135,7 +1135,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
             "Elle vaut $1$"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le produit de $0$ par l'infini est une forme indéterminée, d'après le tableau des produits."
+          "explanation": "Le produit de $0$ par l'infini est une forme indéterminée (règle des produits de limites)."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q4",
@@ -1547,7 +1547,7 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "stepTitle": "La dérivée d'une constante",
           "stepTheme": "La dérivée d'une constante",
           "stepBadge": "La dérivée d'une constante",
-          "paragraphText": "• Dans le tableau des dérivées élémentaires, la fonction constante $f(x) = a$ a pour dérivée $f'(x) = 0$ sur $\\mathbb{R}$.\nAinsi la dérivée de la fonction constante égale à $-6$ est nulle.",
+          "paragraphText": "• La fonction constante $f(x) = a$ a pour dérivée $f'(x) = 0$ sur $\\mathbb{R}$.\nAinsi la dérivée de la fonction constante égale à $-6$ est nulle.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q1",
             "type": "mcq",

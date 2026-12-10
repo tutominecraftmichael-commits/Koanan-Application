@@ -16,6 +16,8 @@ import { isChimieChapter } from './curriculumExpander';
 import { voletFromSubjectName } from './curriculumMatcher';
 import { notifyLearningChanged } from './learningEvents';
 import { getReviewMap } from './reviewMemory';
+import { noteLessonsJustCompleted } from './lessonCelebration';
+import { rememberStudyMoment } from '../../services/studyHabit';
 
 const PROGRESS_STORAGE_PREFIX = 'konan_curriculum_progress_v1_';
 
@@ -285,6 +287,8 @@ export function initializeSubCategoryPosition(
     totalExercisesAnswered: existingSubCategories[subCategory]?.totalExercisesAnswered || 0,
     correctExercisesCount: existingSubCategories[subCategory]?.correctExercisesCount || 0,
     lastSessionAt: nowIso,
+    // KONAN V2 : changer la réponse « où en est ton prof » ne fait jamais perdre les scores
+    ...(existingSubCategories[subCategory]?.pointScores ? { pointScores: existingSubCategories[subCategory]!.pointScores } : {}),
   };
 
   const updatedSubjectProg: SubjectStudentProgress = {
@@ -690,6 +694,106 @@ export function buildTutorSessionPayload(
   };
 }
 
+// ============================================================================
+// KONAN V2 : carte de la matière (une mini-leçon choisie par l'élève)
+// ============================================================================
+
+/** Chapitres d'un volet, dans l'ordre du programme de la classe (cours chargés avant). */
+export function getVoletChapters(
+  subjectId: StemSubjectId,
+  gradeLevel: CurriculumGradeLevel,
+  subCategory: StemSubCategory
+): CurriculumChapter[] {
+  return chaptersOfSubCategory(getCurriculumChapters(subjectId, gradeLevel), subjectId, subCategory, gradeLevel);
+}
+
+/** Progression d'un volet (undefined : l'élève n'a pas encore dit où en est son prof). */
+export function getVoletProgress(
+  userId: string,
+  subjectId: StemSubjectId,
+  gradeLevel: CurriculumGradeLevel,
+  subCategory: StemSubCategory
+): SubCategoryStudentProgress | undefined {
+  return readSubjectProgress(getStudentProgressMap(userId), subjectId, gradeLevel)?.subCategories?.[subCategory];
+}
+
+/**
+ * Prochaine mini-leçon NOUVELLE du volet (la « frontière ») : { chapitre, index }.
+ * null : volet pas encore positionné, ou programme du volet entièrement parcouru.
+ */
+export function getVoletFrontier(
+  subChapters: CurriculumChapter[],
+  subProg: SubCategoryStudentProgress | undefined
+): { chapter: CurriculumChapter; index: number } | null {
+  if (!subProg?.positioningCompleted) return null;
+  let chIdx = subChapters.findIndex(c => c.id === subProg.currentChapterId);
+  if (chIdx === -1) return null;
+  let idx = resolveNextPointIndex(subChapters[chIdx], subProg);
+  while (chIdx < subChapters.length && idx >= subChapters[chIdx].points.length) {
+    chIdx += 1;
+    idx = 0;
+  }
+  return chIdx < subChapters.length ? { chapter: subChapters[chIdx], index: idx } : null;
+}
+
+/**
+ * Séance d'UNE mini-leçon choisie sur la carte. Si c'est la prochaine mini-leçon nouvelle,
+ * la position avance normalement ; sinon c'est une reprise qui ne fait jamais reculer la position.
+ * null : mini-leçon introuvable pour cette classe (contenu mis à jour).
+ */
+export function buildFocusedPointPayload(
+  userId: string,
+  subjectId: StemSubjectId,
+  subjectName: string,
+  gradeLevel: CurriculumGradeLevel,
+  subCategory: StemSubCategory,
+  pointId: string,
+  durationMinutes = 10
+): BuildTutorSessionResult | null {
+  const subChapters = getVoletChapters(subjectId, gradeLevel, subCategory);
+  const chapter = subChapters.find(c => c.points.some(p => p.id === pointId));
+  if (!chapter) return null;
+  const index = chapter.points.findIndex(p => p.id === pointId);
+  const subProg = getVoletProgress(userId, subjectId, gradeLevel, subCategory);
+  if (!subProg?.positioningCompleted) return null;
+  const frontier = getVoletFrontier(subChapters, subProg);
+  const isFrontier = Boolean(frontier && frontier.chapter.id === chapter.id && frontier.index === index);
+  const point = chapter.points[index];
+  const item: TutorPointSessionItem = {
+    point,
+    chapterId: chapter.id,
+    chapterTitle: chapter.title,
+    chapterOrder: chapter.order,
+    pointIndexInChapter: index,
+    isLastPointOfChapter: index === chapter.points.length - 1,
+    totalPointsInChapter: chapter.points.length,
+    ...(isFrontier ? {} : { isReview: true }),
+  };
+  const subCategoryName = getSubCategoryName(subCategory, gradeLevel);
+  return {
+    noContentAvailable: false,
+    needsVoletChoice: false,
+    needsPositioning: false,
+    isSecondSessionAlternance: false,
+    availableChapters: subChapters,
+    subCategory,
+    subCategoryName,
+    subCategoryQuestion: getSubCategoryQuestion(subCategory, gradeLevel),
+    payload: {
+      subjectId,
+      subCategory,
+      subCategoryName,
+      subjectName,
+      gradeLevel,
+      itemsToReview: [item],
+      targetPointsCount: 1,
+      durationMinutes,
+      chapter,
+      pointsToReview: [point],
+    },
+  };
+}
+
 /**
  * Marque-page d'un volet (ex. Physique) : séance arrêtée au milieu d'une mini-leçon.
  * Chaque volet a le sien : Physique et Chimie reprennent chacun là où ils s'étaient arrêtés.
@@ -770,7 +874,9 @@ export function recordCompletedTutorSession(
   subCategory: StemSubCategory,
   completedItems: TutorPointSessionItem[],
   totalExercisesAnswered: number,
-  correctExercisesCount: number
+  correctExercisesCount: number,
+  /** Score de la mini-leçon (0-100, réussies du premier coup) : on garde celui de la dernière fois. */
+  scorePercent?: number
 ): void {
   if (completedItems.length === 0) return;
   const currentMap = getStudentProgressMap(userId);
@@ -792,6 +898,11 @@ export function recordCompletedTutorSession(
     totalExercisesAnswered: 0,
     correctExercisesCount: 0,
   };
+
+  // Animation au retour sur le chemin : seulement les mini-leçons finies pour la première fois
+  noteLessonsJustCompleted(completedItems.filter(item => !item.isReview && !currentSubProg.masteredPointIds.includes(item.point.id)).map(item => item.point.id));
+  // Heure habituelle de travail : le rappel du mode libre se cale dessus
+  rememberStudyMoment();
 
   const updatedMastered = Array.from(new Set([...currentSubProg.masteredPointIds, ...completedItems.map(item => item.point.id)]));
   const updatedCompletedChapters = [...currentSubProg.completedChapterIds];
@@ -842,9 +953,19 @@ export function recordCompletedTutorSession(
     }
   }
 
+  const pointScores = { ...(currentSubProg.pointScores || {}) };
+  if (typeof scorePercent === 'number' && Number.isFinite(scorePercent)) {
+    const score = Math.max(0, Math.min(100, Math.round(scorePercent)));
+    // Score RÉEL de la dernière fois où l'élève a fini la mini-leçon (pas le meilleur)
+    for (const item of completedItems) {
+      pointScores[item.point.id] = score;
+    }
+  }
+
   const nowIso = new Date().toISOString();
   const updatedSubProg: SubCategoryStudentProgress = {
     ...currentSubProg,
+    pointScores,
     gradeLevel,
     currentChapterId: nextChapterId,
     currentPointIndex: nextPointIndex,

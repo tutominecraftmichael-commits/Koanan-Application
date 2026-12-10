@@ -533,7 +533,7 @@ export const ARCHI_ORDINATEURS_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               [r`$A\cdot B$`, r`$\overline{A} + \overline{B}$`, r`$A + B$`, r`$\overline{A}\cdot\overline{B}$`],
               2, r`Un seul 0, pour $AB = 00$ : le maxterme est $A + B$ (les variables valent 0, elles ne sont pas complémentées). $F = A + B$, c’est le OU.`,
               'Pense à la table de vérité du OU.')),
-          step(4, 'propriete', 'Code de Gray', 'L’ordre des cases dans le tableau',
+          step(4, 'propriete', 'Code de Gray', 'L’ordre des cases dans le tableau de Karnaugh',
             r`Dans un tableau de Karnaugh, les lignes et colonnes sont rangées dans l’ordre **00, 01, 11, 10** (code de Gray) : deux cases voisines ne diffèrent que d’**un seul bit**. C’est ce qui permet de regrouper les 1 voisins.`,
             qcm('lmd_srit_l1_archi_ch3_p2_ex4',
               'Dans quel ordre range-t-on les valeurs de deux variables AB en tête des colonnes d’un tableau de Karnaugh ?',

@@ -331,7 +331,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q1",
             "type": "mcq",
-            "prompt": "Toulon et le Havre sont, dans la leçon :",
+            "prompt": "Dans l’histoire de l’urbanisation de la France, que sont Toulon et le Havre ?",
             "options": [
               "Des villes portuaires des temps modernes",
               "Des cités médiévales",
@@ -484,7 +484,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q1",
           "type": "mcq",
-          "prompt": "Toulon et le Havre sont, dans la leçon :",
+          "prompt": "Dans l’histoire de l’urbanisation de la France, que sont Toulon et le Havre ?",
           "options": [
             "Des villes portuaires des temps modernes",
             "Des cités médiévales",
@@ -636,7 +636,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q2",
             "type": "mcq",
-            "prompt": "Le baby-boom intervient dans la leçon comme :",
+            "prompt": "Dans l’urbanisation de la France après la guerre, quel rôle joue le baby-boom ?",
             "options": [
               "Une baisse de la fécondité des années 1970",
               "La croissance démographique des années 1960 qui alimente l'explosion urbaine",
@@ -781,7 +781,7 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q2",
           "type": "mcq",
-          "prompt": "Le baby-boom intervient dans la leçon comme :",
+          "prompt": "Dans l’urbanisation de la France après la guerre, quel rôle joue le baby-boom ?",
           "options": [
             "Une baisse de la fécondité des années 1970",
             "La croissance démographique des années 1960 qui alimente l'explosion urbaine",

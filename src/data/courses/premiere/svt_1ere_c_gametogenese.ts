@@ -1224,7 +1224,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
               "Après la ménopause"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la différence de rythme inscrite dans le tableau de comparaison."
+            "explanation": "La spermatogenèse commence à la puberté et se poursuit sans arrêt ; l’ovogenèse commence avant la naissance et se déroule de façon cyclique jusqu’à la ménopause."
           }
         },
         {
@@ -1361,7 +1361,7 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
             "Après la ménopause"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la différence de rythme inscrite dans le tableau de comparaison."
+          "explanation": "La spermatogenèse commence à la puberté et se poursuit sans arrêt ; l’ovogenèse commence avant la naissance et se déroule de façon cyclique jusqu’à la ménopause."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q4",

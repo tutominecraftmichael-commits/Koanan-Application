@@ -106,7 +106,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
               "$37{,}5$"
             ],
             "correctAnswerIndex": 3,
-            "explanation": "Le centre est la demi-somme des bornes : on obtient $37{,}5$, comme dans le tableau de la leçon."
+            "explanation": "Le centre est la demi-somme des bornes : on obtient $37{,}5$."
           }
         },
         {
@@ -211,7 +211,7 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
             "$37{,}5$"
           ],
           "correctAnswerIndex": 3,
-          "explanation": "Le centre est la demi-somme des bornes : on obtient $37{,}5$, comme dans le tableau de la leçon."
+          "explanation": "Le centre est la demi-somme des bornes : on obtient $37{,}5$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q4",

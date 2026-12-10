@@ -132,7 +132,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q5",
             "type": "mcq",
-            "prompt": "Selon les généralités de la leçon, les indications du libellé sont :",
+            "prompt": "Dans un sujet de commentaire composé, les indications du libellé (les centres d’intérêt suggérés) sont :",
             "options": [
               "Exhaustives et contraignantes",
               "À ignorer complètement",
@@ -253,7 +253,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q5",
           "type": "mcq",
-          "prompt": "Selon les généralités de la leçon, les indications du libellé sont :",
+          "prompt": "Dans un sujet de commentaire composé, les indications du libellé (les centres d’intérêt suggérés) sont :",
           "options": [
             "Exhaustives et contraignantes",
             "À ignorer complètement",
@@ -396,7 +396,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q4",
             "type": "mcq",
-            "prompt": "Selon l’explication de la leçon, la nostalgie de Nafi naît :",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, mariée et partie vivre en France, écrit que « tout est fade » et se souvient de son pays. D’où naît sa nostalgie ?",
             "options": [
               "De la vie fade découverte en France, qui la fait plonger dans les souvenirs radieux de son pays",
               "D’une lettre reçue de son mari",
@@ -525,7 +525,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q4",
           "type": "mcq",
-          "prompt": "Selon l’explication de la leçon, la nostalgie de Nafi naît :",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, mariée et partie vivre en France, écrit que « tout est fade » et se souvient de son pays. D’où naît sa nostalgie ?",
           "options": [
             "De la vie fade découverte en France, qui la fait plonger dans les souvenirs radieux de son pays",
             "D’une lettre reçue de son mari",
@@ -943,7 +943,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q3",
             "type": "mcq",
-            "prompt": "Quelle présentation respecte la démarche de la leçon ?",
+            "prompt": "Pour rédiger le développement d’un commentaire composé, quelle présentation respecte la méthode ?",
             "options": [
               "Des paragraphes numérotés avec des titres",
               "Un seul bloc de texte sans alinéa",
@@ -1080,7 +1080,7 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q3",
           "type": "mcq",
-          "prompt": "Quelle présentation respecte la démarche de la leçon ?",
+          "prompt": "Pour rédiger le développement d’un commentaire composé, quelle présentation respecte la méthode ?",
           "options": [
             "Des paragraphes numérotés avec des titres",
             "Un seul bloc de texte sans alinéa",
@@ -1291,10 +1291,10 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q6",
             "type": "mcq",
-            "prompt": "Quelle conclusion est fautive, selon la démarche de la leçon ?",
+            "prompt": "D’après la méthode du commentaire composé, quelle conclusion est fautive ?",
             "options": [
               "Celle qui fait le bilan en un seul paragraphe",
-              "Celle qui prend position sur le sort de Nafi",
+              "Celle qui prend position sur le sort du personnage principal",
               "Celle qui ajoute une nouvelle analyse d’indices jamais étudiés",
               "Celle qui se ferme par un rapprochement avec un autre texte"
             ],
@@ -1404,10 +1404,10 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q6",
           "type": "mcq",
-          "prompt": "Quelle conclusion est fautive, selon la démarche de la leçon ?",
+          "prompt": "D’après la méthode du commentaire composé, quelle conclusion est fautive ?",
           "options": [
             "Celle qui fait le bilan en un seul paragraphe",
-            "Celle qui prend position sur le sort de Nafi",
+            "Celle qui prend position sur le sort du personnage principal",
             "Celle qui ajoute une nouvelle analyse d’indices jamais étudiés",
             "Celle qui se ferme par un rapprochement avec un autre texte"
           ],

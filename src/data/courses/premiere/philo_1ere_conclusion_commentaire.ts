@@ -629,7 +629,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q5",
             "type": "mcq",
-            "prompt": "Quel début de conclusion ne suit pas le conseil de la leçon ?",
+            "prompt": "Dans un commentaire de texte philosophique, quel début de conclusion est à éviter ?",
             "options": [
               "Commencer directement par un nouvel argument, sans expression annonçant la fin",
               "Commencer par « au terme de notre travail »",
@@ -729,7 +729,7 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q5",
           "type": "mcq",
-          "prompt": "Quel début de conclusion ne suit pas le conseil de la leçon ?",
+          "prompt": "Dans un commentaire de texte philosophique, quel début de conclusion est à éviter ?",
           "options": [
             "Commencer directement par un nouvel argument, sans expression annonçant la fin",
             "Commencer par « au terme de notre travail »",

@@ -25,6 +25,10 @@ function mergeSubject(a: SubjectStudentProgress, b: SubjectStudentProgress): Sub
       // Les notions maîtrisées s'additionnent, d'où qu'elles viennent
       masteredPointIds: Array.from(new Set([...(sa.masteredPointIds || []), ...(sb.masteredPointIds || [])])),
       completedChapterIds: Array.from(new Set([...(sa.completedChapterIds || []), ...(sb.completedChapterIds || [])])),
+      // Score de chaque mini-leçon : celui du téléphone le plus récent l'emporte
+      ...(sa.pointScores || sb.pointScores
+        ? { pointScores: { ...((winner === sa ? sb : sa).pointScores || {}), ...(winner.pointScores || {}) } }
+        : {}),
     };
   }
   return {

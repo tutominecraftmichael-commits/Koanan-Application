@@ -925,7 +925,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
               "Sans signe constant"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "Entre les zéros, le signe est celui, contraire, de $-a$ dans le tableau de la leçon."
+            "explanation": "Entre les zéros, le signe est celui, contraire, de $-a$."
           }
         },
         {
@@ -1030,7 +1030,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
               "Toujours nul"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau de la leçon donne le signe de $a$ à l'extérieur des zéros."
+            "explanation": "Le polynôme a le signe de $a$ à l'extérieur des zéros, et le signe contraire entre eux."
           }
         },
         {
@@ -1078,7 +1078,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "Sans signe constant"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "Entre les zéros, le signe est celui, contraire, de $-a$ dans le tableau de la leçon."
+          "explanation": "Entre les zéros, le signe est celui, contraire, de $-a$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q2",
@@ -1143,7 +1143,7 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
             "Toujours nul"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau de la leçon donne le signe de $a$ à l'extérieur des zéros."
+          "explanation": "Le polynôme a le signe de $a$ à l'extérieur des zéros, et le signe contraire entre eux."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_relier",

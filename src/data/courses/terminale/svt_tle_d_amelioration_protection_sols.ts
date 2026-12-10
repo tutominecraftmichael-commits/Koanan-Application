@@ -64,7 +64,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q2",
             "type": "mcq",
-            "prompt": "Les engrais simples cités dans la leçon sont :",
+            "prompt": "Quels sont les engrais chimiques simples, directement assimilables par les plantes ?",
             "options": [
               "Le calcium et l’humus",
               "N, P et K",
@@ -209,7 +209,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q2",
           "type": "mcq",
-          "prompt": "Les engrais simples cités dans la leçon sont :",
+          "prompt": "Quels sont les engrais chimiques simples, directement assimilables par les plantes ?",
           "options": [
             "Le calcium et l’humus",
             "N, P et K",
@@ -302,12 +302,12 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
       "order": 2,
       "title": "L’amendement organique : vers de terre, minéralisation et engrais verts",
       "summary": "Montrer comment la matière organique est minéralisée et quels sont les deux types d’engrais organiques.",
-      "conceptExplanation": "Dans la fertilisation des sols de forêts, les vers de terre jouent un rôle très important : ils perforent le sol, consomment la terre mélangée à de la matière organique et forment des excréments appelés « turricules ».\nLe tableau de la leçon montre qu’en présence de vers de terre, la teneur en éléments minéraux du sol est plus élevée que dans un sol sans vers de terre, pour le calcium, le manganèse, les nitrates, le phosphore et le potassium.\nLes vers de terre décomposent la matière organique, animale et végétale, non assimilable directement par les plantes ; à travers leurs déchets rejetés, ils libèrent les sels minéraux : c’est la minéralisation, qui enrichit le sol en éléments que les plantes absorbent.\nLa matière organique ainsi décomposée constitue l’engrais organique, dont on distingue deux types : les débris animaux et végétaux (paille, purin, fumier) et les engrais verts.\nUn engrais vert est une culture de végétation rapide à incorporer au sol qui la fait pousser pour améliorer sa fertilité ; les engrais verts favorisent la nutrition minérale, protègent et améliorent la structure du sol.",
+      "conceptExplanation": "Dans la fertilisation des sols de forêts, les vers de terre jouent un rôle très important : ils perforent le sol, consomment la terre mélangée à de la matière organique et forment des excréments appelés « turricules ».\nLes mesures montrent qu’en présence de vers de terre, la teneur en éléments minéraux du sol est plus élevée que dans un sol sans vers de terre, pour le calcium, le manganèse, les nitrates, le phosphore et le potassium.\nLes vers de terre décomposent la matière organique, animale et végétale, non assimilable directement par les plantes ; à travers leurs déchets rejetés, ils libèrent les sels minéraux : c’est la minéralisation, qui enrichit le sol en éléments que les plantes absorbent.\nLa matière organique ainsi décomposée constitue l’engrais organique, dont on distingue deux types : les débris animaux et végétaux (paille, purin, fumier) et les engrais verts.\nUn engrais vert est une culture de végétation rapide à incorporer au sol qui la fait pousser pour améliorer sa fertilité ; les engrais verts favorisent la nutrition minérale, protègent et améliorent la structure du sol.",
       "keyRule": "Les engrais organiques doivent d’abord être minéralisés, par les vers de terre notamment, avant que les plantes puissent assimiler leurs éléments.",
       "formulas": [],
       "workedExample": {
         "title": "Comparer un sol avec et sans vers de terre",
-        "statement": "À partir du tableau de la leçon (calcium : 1,990 sans vers contre 2,79 avec vers ; potassium : 0,032 contre 0,358), explique le rôle des vers de terre dans la fertilité du sol.",
+        "statement": "À partir de ces mesures (calcium : 1,990 sans vers contre 2,79 avec vers ; potassium : 0,032 contre 0,358), explique le rôle des vers de terre dans la fertilité du sol.",
         "methodSteps": [
           "Pour chaque élément minéral, la teneur est plus élevée dans le sol avec vers de terre que dans le sol sans vers.",
           "Les vers de terre consomment la terre mélangée à la matière organique et rejettent des turricules.",
@@ -611,7 +611,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q1",
             "type": "mcq",
-            "prompt": "Le sol diagnostiqué dans la leçon a un pH de :",
+            "prompt": "Les études pédologiques d’un champ révèlent beaucoup d’ions H+, aucun ion calcium et très peu d’humus. Quel pH peut-on attendre pour ce sol ?",
             "options": [
               "4,5, donc acide",
               "7, donc neutre",
@@ -764,7 +764,7 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q1",
           "type": "mcq",
-          "prompt": "Le sol diagnostiqué dans la leçon a un pH de :",
+          "prompt": "Les études pédologiques d’un champ révèlent beaucoup d’ions H+, aucun ion calcium et très peu d’humus. Quel pH peut-on attendre pour ce sol ?",
           "options": [
             "4,5, donc acide",
             "7, donc neutre",
