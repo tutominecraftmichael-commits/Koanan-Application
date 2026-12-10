@@ -2973,6 +2973,7 @@ export function App() {
             unlimited: hasUnlimitedEnergy(exercisePlan),
           } : null}
           onOpenExercises={() => setIsExerciseOpen(true)}
+          leagueDivision={leagueBoard?.division ?? null}
           subjectBackpack={gradeHasGuidedCourses ? (
             <Suspense fallback={null}>
               <SubjectBackpack

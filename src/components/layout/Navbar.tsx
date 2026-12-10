@@ -28,7 +28,7 @@ import {
   AnimatedSubjectsIcon,
   AnimatedScheduleIcon,
 } from '../common/AnimatedNavIcons';
-import { BarChart3, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, Trophy, UserRound, Zap } from 'lucide-react';
+import { BarChart3, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 
@@ -292,6 +292,8 @@ export interface NavbarProps {
   onOpenExercises?: () => void;
   /** Sac à dos des matières, affiché à côté de l'avatar (KONAN V2, 2026-12-09) */
   subjectBackpack?: React.ReactNode;
+  /** Division actuelle de l'élève dans la Ligue (1=Bronze, 2=Argent, 3=Gold, 4=Diamant, 5=Perle) */
+  leagueDivision?: number | null;
 }
 
 /** Icône KONAN (le cube) pour l'onglet Accueil de la barre du bas. */
@@ -305,7 +307,35 @@ const KonanTabIcon: React.FC<{ isActive?: boolean; className?: string }> = ({ is
 );
 const lucideTab = (Icon: React.FC<{ className?: string; strokeWidth?: number }>) =>
   ({ className }: { isActive?: boolean; className?: string }) => <Icon className={className} strokeWidth={2.2} />;
-const LeagueTabIcon = lucideTab(Trophy);
+const LEAGUE_BADGE_BY_DIVISION: Record<number, string> = {
+  1: '/league-badges/bronze.webp?v=3',
+  2: '/league-badges/argent.webp?v=3',
+  3: '/league-badges/gold.webp?v=3',
+  4: '/league-badges/diamant.webp?v=3',
+  5: '/league-badges/perle.webp?v=3',
+};
+const LEAGUE_ACTIVE_TEXT_BY_DIVISION: Record<number, string> = {
+  1: 'text-amber-800 dark:text-amber-400',
+  2: 'text-slate-600 dark:text-slate-200',
+  3: 'text-amber-600 dark:text-[#F5C451]',
+  4: 'text-sky-600 dark:text-sky-300',
+  5: 'text-pink-600 dark:text-pink-300',
+};
+const makeLeagueTabIcon = (division?: number | null): React.FC<{ isActive?: boolean; className?: string }> => {
+  const src = LEAGUE_BADGE_BY_DIVISION[division || 1] || LEAGUE_BADGE_BY_DIVISION[1];
+  return ({ isActive }) => (
+    <img
+      src={src}
+      alt=""
+      aria-hidden="true"
+      draggable={false}
+      width={isActive ? 26 : 24}
+      height={isActive ? 26 : 24}
+      className="object-contain select-none"
+      style={{ width: isActive ? 26 : 24, height: isActive ? 26 : 24, opacity: isActive ? 1 : 0.82 }}
+    />
+  );
+};
 const ScheduleTabIcon = lucideTab(Clock);
 
 const SEEN_NOTIFICATIONS_KEY = 'konan_seen_notification_ids';
@@ -358,6 +388,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onDeclineInvitation,
   energy = null,
   onOpenExercises,
+  leagueDivision = null,
 }) => {
   const [lang] = useLanguage();
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
@@ -533,6 +564,9 @@ export const Navbar: React.FC<NavbarProps> = ({
       return next;
     });
   }, [isNotificationsOpen, seenNotificationIds, normalizedOwnerNotifications, paymentNotices, effectiveFriendNotices, effectiveQuestNotices]);
+
+  // Icône de l'onglet Ligue : affiche le vrai trophée de la division actuelle (Bronze, Argent, Gold, Diamant, Perle)
+  const LeagueTabIcon = React.useMemo(() => makeLeagueTabIcon(leagueDivision), [leagueDivision]);
 
   // KONAN V2 : Accueil, Matières, Ligue, EDT ; le reste est rangé dans « … »
   const navItems = [
@@ -1254,7 +1288,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             const Icon = item.icon;
             const isActive = activeView === item.id && !isNotificationsOpen;
             const activeColor = item.id === 'league'
-              ? 'text-amber-700 dark:text-[#F5C451]'
+              ? (LEAGUE_ACTIVE_TEXT_BY_DIVISION[leagueDivision || 1] || 'text-amber-700 dark:text-[#F5C451]')
               : item.id === 'dashboard'
                 ? 'text-slate-900 dark:text-white'
                 : 'text-sky-700 dark:text-[#38BDF8]';
