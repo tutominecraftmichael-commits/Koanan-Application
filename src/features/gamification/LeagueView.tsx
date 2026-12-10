@@ -1,17 +1,28 @@
 import React from 'react';
-import { ArrowDown, ArrowUp, Info, Lock, Trophy, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, Clock, Info, Lock, Trophy, X } from 'lucide-react';
 import type { LeagueBoard } from '../../services/leagueApi';
 import { DIVISION_STYLES } from '../../services/leagueApi';
 import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
 
 /**
- * Ligue : carte du tableau de bord + écran du classement de la semaine.
+ * Ligue : carte du tableau de bord + écran du classement de la semaine (format Duolingo).
  * Les données viennent du serveur (/api/league) : XP vérifiés, groupes de 30, divisions.
  */
 
-const DIVISION_ORDER = [1, 2, 3, 4, 5];
-/** Couleur pleine de chaque division (badge hexagonal de la maquette) */
-const HEX_COLORS: Record<number, string> = { 1: '#B45309', 2: '#94A3B8', 3: '#F5C451', 4: '#38BDF8', 5: '#F472B6' };
+const DIVISION_ORDER = [1, 2, 3, 4, 5] as const;
+const DIVISION_META: Record<number, {
+  slug: 'bronze' | 'argent' | 'gold' | 'diamant' | 'perle';
+  src: string;
+  tint: string;
+  sparkColor: string;
+  auraLevel: 'none' | 'soft' | 'strong' | 'intense' | 'iridescent';
+}> = {
+  1: { slug: 'bronze', src: '/league-badges/bronze.webp', tint: '#B45309', sparkColor: '#F59E0B', auraLevel: 'none' },
+  2: { slug: 'argent', src: '/league-badges/argent.webp', tint: '#94A3B8', sparkColor: '#E2E8F0', auraLevel: 'soft' },
+  3: { slug: 'gold', src: '/league-badges/gold.webp', tint: '#F5C451', sparkColor: '#FDE047', auraLevel: 'strong' },
+  4: { slug: 'diamant', src: '/league-badges/diamant.webp', tint: '#38BDF8', sparkColor: '#7DD3FC', auraLevel: 'intense' },
+  5: { slug: 'perle', src: '/league-badges/perle.webp', tint: '#F472B6', sparkColor: '#FBCFE8', auraLevel: 'iridescent' },
+};
 const PROMOTE_COUNT = 15;
 const ordinal = (n: number) => (n === 1 ? '1er' : `${n}e`);
 
@@ -25,14 +36,117 @@ export function timeLeftLabel(endsAt: number, now = Date.now()): string {
   return `${m} min`;
 }
 
-export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ division, size = 40 }) => {
+/** Trophée illustré de division avec aura progressive (Bronze = aucune, Argent = légère, Gold/Diamant/Perle = aura animée). */
+const LeagueTrophyArt: React.FC<{
+  division: number;
+  size: number;
+  active?: boolean;
+}> = ({ division, size, active = false }) => {
+  const meta = DIVISION_META[division] || DIVISION_META[1];
   const st = DIVISION_STYLES[division] || DIVISION_STYLES[1];
+  const showSoftAura = active && meta.auraLevel === 'soft';
+  const showRichAura = active && (meta.auraLevel === 'strong' || meta.auraLevel === 'intense' || meta.auraLevel === 'iridescent');
+
   return (
-    <span className={`inline-flex items-center justify-center rounded-full text-white shadow-md ring-4 ${st.badge} ${st.ring}`} style={{ width: size, height: size }} aria-label={`Division ${st.name}`}>
-      <Trophy style={{ width: size * 0.5, height: size * 0.5 }} />
+    <span
+      className="relative inline-flex items-center justify-center select-none shrink-0"
+      style={{ width: size, height: size }}
+      aria-label={`Trophée Division ${st.name}`}
+    >
+      {/* Halo / aura lumineuse (jamais pour Bronze, très légère pour Argent, marquée à partir de Gold) */}
+      {showSoftAura && (
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -inset-2 rounded-full blur-md konan-aura-ring-argent"
+        />
+      )}
+      {showRichAura && (
+        <>
+          <span
+            aria-hidden="true"
+            className={`pointer-events-none absolute -inset-3 rounded-full blur-md konan-aura-ring-${meta.slug}`}
+          />
+          <span
+            aria-hidden="true"
+            className={`pointer-events-none absolute -inset-2.5 rounded-full opacity-75 blur-[3px] konan-aura-rays-${meta.slug}`}
+          />
+        </>
+      )}
+
+      <img
+        src={meta.src}
+        alt={`Division ${st.name}`}
+        width={size}
+        height={size}
+        draggable={false}
+        className={`relative z-10 w-full h-full object-contain ${
+          active ? `konan-league-active-${meta.slug}` : 'opacity-85 drop-shadow-sm'
+        }`}
+      />
+
+      {/* Petits éclats scintillants pour Gold, Diamant et Perle */}
+      {showRichAura && (
+        <>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 16 16"
+            className="pointer-events-none absolute -top-0.5 right-0.5 z-20 w-3.5 h-3.5 konan-aura-spark"
+            style={{ color: meta.sparkColor }}
+          >
+            <path fill="currentColor" d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" />
+          </svg>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 16 16"
+            className="pointer-events-none absolute bottom-1 -left-0.5 z-20 w-2.5 h-2.5 konan-aura-spark"
+            style={{ color: meta.sparkColor, animationDelay: '0.9s' }}
+          >
+            <path fill="currentColor" d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" />
+          </svg>
+          {(meta.auraLevel === 'intense' || meta.auraLevel === 'iridescent') && (
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 16 16"
+              className="pointer-events-none absolute top-1.5 -left-1 z-20 w-2.5 h-2.5 konan-aura-spark"
+              style={{ color: '#FFFFFF', animationDelay: '0.45s' }}
+            >
+              <path fill="currentColor" d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" />
+            </svg>
+          )}
+        </>
+      )}
     </span>
   );
 };
+
+/** Carré flouté pour les divisions non encore atteintes : cache totalement la forme du trophée jusqu'au déblocage. */
+const LockedDivisionSquare: React.FC<{ division: number }> = ({ division }) => {
+  const meta = DIVISION_META[division] || DIVISION_META[1];
+  const st = DIVISION_STYLES[division] || DIVISION_STYLES[1];
+  return (
+    <span
+      title={`Division ${st.name} — à débloquer`}
+      aria-label={`Division ${st.name} verrouillée`}
+      className="relative inline-flex items-center justify-center w-[48px] h-[48px] sm:w-[54px] sm:h-[54px] rounded-2xl overflow-hidden border border-slate-200/90 dark:border-white/10 bg-slate-100/90 dark:bg-slate-800/85 shadow-inner select-none shrink-0"
+    >
+      {/* Lueur de couleur abstraite fortement floutée (impossible de deviner la forme du trophée) */}
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-1 rounded-xl blur-[12px] opacity-45"
+        style={{ background: `radial-gradient(circle, ${meta.tint} 0%, transparent 72%)` }}
+      />
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 backdrop-blur-md bg-white/45 dark:bg-slate-900/50"
+      />
+      <Lock className="relative z-10 w-4 h-4 text-slate-400 dark:text-slate-500" />
+    </span>
+  );
+};
+
+export const DivisionBadge: React.FC<{ division: number; size?: number }> = ({ division, size = 44 }) => (
+  <LeagueTrophyArt division={division} size={size} active />
+);
 
 /**
  * Zone d'un rang (mêmes règles que le serveur, api/_leagueRules.js computeMovements) :
@@ -197,123 +311,147 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
   const [showRules, setShowRules] = React.useState(false);
   const promoteLimit = Math.max(board.promoteCount || 0, board.keepCount || 0, PROMOTE_COUNT);
   const current = DIVISION_STYLES[board.division] || DIVISION_STYLES[1];
+  const nextDivisionName = DIVISION_STYLES[board.division + 1]?.name;
   // Ta ligne : combien d'XP pour dépasser l'élève juste devant
   const meIndex = board.rows.findIndex((r) => r.me);
   const ahead = meIndex > 0 ? board.rows[meIndex - 1] : null;
   const gapToNext = ahead && meIndex >= 0 ? Math.max(1, ahead.xp - board.rows[meIndex].xp + 1) : 0;
+
   return (
     <div>
       <div className="max-w-xl mx-auto space-y-4">
-        {/* En-tête : badge de la division, petit titre doré, nom de la division, fin de semaine */}
-        <div className="flex items-center gap-3.5">
-          {/* Badge hexagonal de la division (maquette) */}
-          <svg width="60" height="66" viewBox="0 0 64 70" aria-label={`Division ${current.name}`} role="img" className="shrink-0">
-            <polygon points="32,2 61,18 61,52 32,68 3,52 3,18" fill="#141A28" stroke={HEX_COLORS[board.division] || HEX_COLORS[3]} strokeWidth="2.5" strokeLinejoin="round" />
-            <polygon points="32,10 54,22 54,48 32,60 10,48 10,22" fill={HEX_COLORS[board.division] || HEX_COLORS[3]} />
-            <path d="M24 26h16v6a8 8 0 0 1-16 0z M28 44h8 M32 40v4" fill="none" stroke="#141A28" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M24 28h-4v2a4 4 0 0 0 4 4 M40 28h4v2a4 4 0 0 1-4 4" fill="none" stroke="#141A28" strokeWidth="2.5" strokeLinecap="round" />
-          </svg>
-          <div className="min-w-0 flex-1">
-            <span className="konan-kicker">Ligue de la semaine</span>
-            <h1 className="text-[26px] leading-tight font-extrabold tracking-tight text-slate-900 dark:text-white">Division {current.name}</h1>
-            <p className="text-[13px] text-slate-600 dark:text-slate-400">Se termine dans <b className="text-slate-900 dark:text-white">{timeLeftLabel(board.endsAt)}</b></p>
+        {/* Bloc principal au format Duolingo : titre + temps restant, rangée des trophées de division, puis classement */}
+        <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xs dark:border-white/10 dark:bg-slate-900">
+          {/* En-tête épuré façon Duolingo */}
+          <div className="px-4 sm:px-5 pt-4 sm:pt-5 pb-2">
+            <div className="flex items-center justify-between gap-2">
+              <h1 className="text-[22px] sm:text-[25px] leading-tight font-black tracking-tight text-slate-900 dark:text-white">
+                Division {current.name}
+              </h1>
+              <div className="flex items-center gap-1.5 shrink-0">
+                <span
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 dark:bg-amber-500/15 border border-amber-200/80 dark:border-amber-400/25 text-amber-600 dark:text-amber-300 text-xs font-extrabold uppercase tracking-wide tabular-nums"
+                  title="Temps restant avant la fin de la semaine"
+                >
+                  <Clock className="w-3.5 h-3.5 stroke-[2.5]" />
+                  <span>{timeLeftLabel(board.endsAt)}</span>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setShowRules((v) => !v)}
+                  aria-expanded={showRules}
+                  aria-label="Comment ça marche ?"
+                  title="Comment ça marche ?"
+                  className={`w-7 h-7 rounded-full flex items-center justify-center cursor-pointer transition-colors ${showRules ? 'bg-sky-400 text-slate-950' : 'bg-slate-100 text-slate-500 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'}`}
+                >
+                  <Info className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            </div>
+            <p className="mt-1 text-[13px] font-semibold text-slate-500 dark:text-slate-400">
+              {board.division < 5 && nextDivisionName
+                ? `Les ${promoteLimit} premiers montent en division ${nextDivisionName}`
+                : `Les ${promoteLimit} premiers se maintiennent en division Perle`}
+            </p>
           </div>
-          <div className="shrink-0 flex flex-col items-end gap-1.5">
-            <button
-              type="button"
-              onClick={() => setShowRules((v) => !v)}
-              aria-expanded={showRules}
-              aria-label="Comment ça marche ?"
-              title="Comment ça marche ?"
-              className={`w-8 h-8 rounded-full flex items-center justify-center cursor-pointer transition-colors ${showRules ? 'bg-sky-400 text-slate-950' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 border border-transparent dark:border-white/10'}`}
-            >
-              <Info className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
-        {showRules && <LeagueRules />}
 
-        {/* Quête d'XP hebdomadaire en duo entre amis */}
+          {showRules && (
+            <div className="px-4 sm:px-5 pt-2">
+              <LeagueRules />
+            </div>
+          )}
+
+          {/* Galerie horizontale des 5 trophées (façon Duolingo) :
+              - Divisions atteintes : trophée réel visible
+              - Division actuelle : plus grande, animée, avec aura progressive (aucune pour Bronze)
+              - Divisions supérieures non atteintes : floutées en carré (forme masquée jusqu'au déblocage) */}
+          <div className="px-3 sm:px-5 pt-4 pb-5 flex items-center justify-between sm:justify-around gap-1.5 sm:gap-3">
+            {DIVISION_ORDER.map((d) => {
+              const isCurrent = d === board.division;
+              const isUnlocked = d <= board.division;
+              return (
+                <div
+                  key={d}
+                  className={`flex flex-col items-center justify-center transition-transform duration-300 ${
+                    isCurrent ? 'scale-105 z-10' : ''
+                  }`}
+                >
+                  {isUnlocked ? (
+                    <LeagueTrophyArt
+                      division={d}
+                      size={isCurrent ? 86 : 52}
+                      active={isCurrent}
+                    />
+                  ) : (
+                    <LockedDivisionSquare division={d} />
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Ligne fine de séparation façon Duolingo puis classement */}
+          <ol className="border-t border-slate-200 dark:border-white/10 py-1">
+            {board.rows.map((row) => {
+              const zone = zoneOf(board, row.rank);
+              const lastUp = row.rank === Math.min(promoteLimit, size);
+              const hasDownZone = board.division > 1 && size > promoteLimit;
+              return (
+                <React.Fragment key={`${row.rank}-${row.name}`}>
+                  <li className={`relative flex items-center gap-3 px-3.5 sm:px-4 py-2.5 ${row.me ? 'bg-emerald-50 dark:bg-emerald-500/10' : ''}`}>
+                    {/* Toucher un élève ouvre sa fiche */}
+                    {onOpenPlayer && row.konanId && (
+                      <button type="button" onClick={() => onOpenPlayer(row.konanId!)} aria-label={`Voir le profil de ${row.name}`} className="absolute inset-0 z-10 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400" />
+                    )}
+                    <span className="flex w-8 shrink-0 justify-center">
+                      {row.rank <= 3 ? (
+                        <RankMedal rank={row.rank} />
+                      ) : (
+                        <span className={`text-[16px] font-black tabular-nums ${
+                          zone === 'down' ? 'text-rose-600 dark:text-rose-400' : zone === 'stay' ? 'text-slate-500 dark:text-slate-400' : 'text-emerald-600 dark:text-emerald-400'
+                        }`}>{row.rank}</span>
+                      )}
+                    </span>
+                    <span className="relative shrink-0">
+                      <AnimatedAvatar config={row.avatarConfig} seed={row.konanId || row.name} size={46} alt={`Personnage de ${row.name}`} />
+                      {row.online && (
+                        <span aria-label="En ligne" title="En ligne" className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-500 dark:border-slate-900" />
+                      )}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      {/* Nom jaune pour les abonnés Pro, multicolore pour Plus (sans mention de la formule) */}
+                      <span className={`block truncate text-[15px] ${row.tier === 'plus' ? 'plus-multicolor-shimmer-text font-black'
+                        : row.tier === 'pro' ? 'gold-shimmer-text font-black'
+                          : 'font-bold text-slate-800 dark:text-slate-100'
+                        }`}>{row.name}</span>
+                      <span className="block truncate text-[12px] font-semibold text-slate-500 dark:text-slate-400">
+                        {row.classLabel}{row.me && gapToNext ? `${row.classLabel ? ' · ' : ''}encore ${gapToNext} XP pour la ${ordinal(row.rank - 1)} place` : ''}
+                      </span>
+                    </span>
+                    <span className={`shrink-0 text-[15px] font-extrabold tabular-nums ${row.me ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`}>
+                      {row.xp} XP
+                    </span>
+                  </li>
+                  {lastUp && (
+                    <li aria-hidden="true" className="flex items-center justify-center gap-2 py-2.5 text-[13px] font-black uppercase tracking-[0.12em] text-emerald-600 dark:text-emerald-400">
+                      <ArrowUp className="h-4 w-4 stroke-[3]" />{board.division === 5 ? 'Zone de maintien' : 'Zone de montée'}<ArrowUp className="h-4 w-4 stroke-[3]" />
+                    </li>
+                  )}
+                  {lastUp && hasDownZone && (
+                    <li aria-hidden="true" className="flex items-center justify-center gap-2 py-2.5 text-[13px] font-black uppercase tracking-[0.12em] text-rose-600 dark:text-rose-400">
+                      <ArrowDown className="h-4 w-4 stroke-[3]" />Zone de relégation<ArrowDown className="h-4 w-4 stroke-[3]" />
+                    </li>
+                  )}
+                </React.Fragment>
+              );
+            })}
+            {!size && <li className="px-3 py-6 text-center text-sm text-slate-500 dark:text-slate-400">Ton groupe se remplit : gagne des XP pour lancer le classement !</li>}
+          </ol>
+        </div>
+
+        {/* Quête d'XP hebdomadaire en duo entre amis (placée sous le classement pour garder l'en-tête Duolingo épuré) */}
         {questSection}
 
-        {/* Chemin des divisions : Bronze → Perle */}
-        <div className="flex items-center justify-between px-3.5 py-3 rounded-[18px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10">
-          {DIVISION_ORDER.map((d, i) => {
-            const passed = d < board.division;
-            const isCurrent = d === board.division;
-            return (
-              <React.Fragment key={d}>
-                {i > 0 && <span aria-hidden="true" className={`flex-1 h-0.5 mx-1 mb-4 ${d <= board.division ? 'bg-slate-300 dark:bg-white/20' : 'bg-slate-200 dark:bg-white/[0.07]'}`} />}
-                <span className={`flex flex-col items-center gap-1 text-[10px] font-bold ${isCurrent ? current.text + ' font-extrabold' : passed ? 'text-slate-600 dark:text-slate-400' : 'text-slate-400 dark:text-slate-500'}`}>
-                  <span
-                    className={`rounded-[9px] ${isCurrent ? 'w-8 h-8 ring-[3px] ring-offset-[3px] ring-offset-white dark:ring-offset-slate-900 ' + DIVISION_STYLES[d].ring : 'w-[26px] h-[26px]'} ${!isCurrent && !passed ? 'border-[1.5px] border-dashed' : ''}`}
-                    style={isCurrent || passed ? { background: HEX_COLORS[d] } : { background: HEX_COLORS[d] + '40', borderColor: HEX_COLORS[d] }}
-                  />
-                  {DIVISION_STYLES[d].name}
-                </span>
-              </React.Fragment>
-            );
-          })}
-        </div>
-
-        {/* Classement sobre, comme Duolingo : médailles pour les 3 premiers, sinon le numéro seul
-            (vert en zone de montée, rouge en zone de relégation) ; deux repères seulement entre les zones. */}
-        <ol className="overflow-hidden rounded-2xl border border-slate-200 bg-white py-1 dark:border-slate-800 dark:bg-slate-900">
-          {board.rows.map((row) => {
-            const zone = zoneOf(board, row.rank);
-            const lastUp = row.rank === Math.min(promoteLimit, size);
-            const hasDownZone = board.division > 1 && size > promoteLimit;
-            return (
-              <React.Fragment key={`${row.rank}-${row.name}`}>
-                <li className={`relative flex items-center gap-3 px-3.5 py-2.5 ${row.me ? 'bg-emerald-50 dark:bg-emerald-500/10' : ''}`}>
-                  {/* Toucher un élève ouvre sa fiche */}
-                  {onOpenPlayer && row.konanId && (
-                    <button type="button" onClick={() => onOpenPlayer(row.konanId!)} aria-label={`Voir le profil de ${row.name}`} className="absolute inset-0 z-10 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400" />
-                  )}
-                  <span className="flex w-8 shrink-0 justify-center">
-                    {row.rank <= 3 ? (
-                      <RankMedal rank={row.rank} />
-                    ) : (
-                      <span className={`text-[16px] font-black tabular-nums ${
-                        zone === 'down' ? 'text-rose-600 dark:text-rose-400' : zone === 'stay' ? 'text-slate-500 dark:text-slate-400' : 'text-emerald-600 dark:text-emerald-400'
-                      }`}>{row.rank}</span>
-                    )}
-                  </span>
-                  <span className="relative shrink-0">
-                    <AnimatedAvatar config={row.avatarConfig} seed={row.konanId || row.name} size={46} alt={`Personnage de ${row.name}`} />
-                    {row.online && (
-                      <span aria-label="En ligne" title="En ligne" className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-white bg-emerald-500 dark:border-slate-900" />
-                    )}
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    {/* Nom jaune pour les abonnés Pro, multicolore pour Plus (sans mention de la formule) */}
-                    <span className={`block truncate text-[15px] ${row.tier === 'plus' ? 'plus-multicolor-shimmer-text font-black'
-                      : row.tier === 'pro' ? 'gold-shimmer-text font-black'
-                        : 'font-bold text-slate-800 dark:text-slate-100'
-                      }`}>{row.name}</span>
-                    <span className="block truncate text-[12px] font-semibold text-slate-500 dark:text-slate-400">
-                      {row.classLabel}{row.me && gapToNext ? `${row.classLabel ? ' · ' : ''}encore ${gapToNext} XP pour la ${ordinal(row.rank - 1)} place` : ''}
-                    </span>
-                  </span>
-                  <span className={`shrink-0 text-[15px] font-extrabold tabular-nums ${row.me ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`}>
-                    {row.xp} XP
-                  </span>
-                </li>
-                {lastUp && (
-                  <li aria-hidden="true" className="flex items-center justify-center gap-2 py-2.5 text-[13px] font-black uppercase tracking-[0.12em] text-emerald-600 dark:text-emerald-400">
-                    <ArrowUp className="h-4 w-4 stroke-[3]" />{board.division === 5 ? 'Zone de maintien' : 'Zone de montée'}<ArrowUp className="h-4 w-4 stroke-[3]" />
-                  </li>
-                )}
-                {lastUp && hasDownZone && (
-                  <li aria-hidden="true" className="flex items-center justify-center gap-2 py-2.5 text-[13px] font-black uppercase tracking-[0.12em] text-rose-600 dark:text-rose-400">
-                    <ArrowDown className="h-4 w-4 stroke-[3]" />Zone de relégation<ArrowDown className="h-4 w-4 stroke-[3]" />
-                  </li>
-                )}
-              </React.Fragment>
-            );
-          })}
-          {!size && <li className="px-3 py-6 text-center text-sm text-slate-500 dark:text-slate-400">Ton groupe se remplit : gagne des XP pour lancer le classement !</li>}
-        </ol>
         <p className="text-xs text-center text-slate-500 dark:text-slate-400 pb-4">
           Groupe de {size} élève{size > 1 ? 's' : ''} (30 au maximum). Les XP sont vérifiés par KONAN. Les XP du classement repartent de 0 chaque semaine (et donc dans ta nouvelle division) ; ton total est dans ton profil.
         </p>
