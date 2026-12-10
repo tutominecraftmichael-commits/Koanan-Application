@@ -7,7 +7,7 @@
  * celles déjà publiées. Les réussites sont détectées par le serveur (XP vérifiés), jamais déclarées par l'appli.
  * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league).
  */
-import { FieldValue } from 'firebase-admin/firestore';
+import { FieldPath, FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
 
 const feedCol = (db) => leagueCol(db, 'feed');
@@ -22,6 +22,22 @@ export const STREAK_MILESTONES = [7, 30, 50, 100, 150, 200, 365];
 export const DAY_LESSON_MILESTONES = [20];
 const FEED_PAGE = 50;
 const MAX_LIKES = 500;
+/** Réactions au choix (fondateur, 2026-12-10, comme Duolingo) ; les anciens « J'aime » comptent comme « bravo ». */
+export const FEED_REACTIONS = ['bravo', 'clap', 'fire', 'strong', 'wow'];
+
+/** Nombre de réactions de chaque sorte, et celle de l'élève. Fonction pure. */
+export function reactionSummary(doc, uid) {
+  const counts = {};
+  const map = doc?.reactions && typeof doc.reactions === 'object' ? doc.reactions : {};
+  const likes = Array.isArray(doc?.likes) ? doc.likes : [];
+  for (const [who, r] of Object.entries(map)) if (FEED_REACTIONS.includes(r) && !likes.includes(who)) counts[r] = (counts[r] || 0) + 1;
+  for (const who of likes) {
+    const r = FEED_REACTIONS.includes(map[who]) ? map[who] : 'bravo';
+    counts[r] = (counts[r] || 0) + 1;
+  }
+  const mine = FEED_REACTIONS.includes(map[uid]) ? map[uid] : likes.includes(uid) ? 'bravo' : null;
+  return { counts, mine };
+}
 const MAX_COMMENTS = 30;
 const COMMENT_MAX_LEN = 140;
 
@@ -128,7 +144,10 @@ export async function feedList(db, uid) {
     const x = d.data();
     const mine = x.uid === uid;
     const friend = friends.has(x.uid);
+    const reactions = reactionSummary(x, uid);
     return {
+      reactions: reactions.counts,
+      myReaction: reactions.mine,
       id: d.id,
       name: x.name || 'Un élève',
       konanId: x.konanId || '',
@@ -159,6 +178,34 @@ export async function feedLike(db, uid, id, like) {
     else if (!like && has) tx.update(ref, { likes: FieldValue.arrayRemove(uid), likeCount: FieldValue.increment(-1) });
     const likeCount = (Number(snap.data().likeCount) || 0) + (like && !has ? 1 : !like && has ? -1 : 0);
     return { liked: like, likeCount: Math.max(0, likeCount) };
+  });
+}
+
+/**
+ * Réagir à une réussite (🎉 👏 🔥 💪 🤩), une réaction par élève, qu'on peut changer ; `reaction` null = retirer.
+ * Pas sur ses propres réussites.
+ */
+export async function feedReact(db, uid, id, reaction) {
+  const r = reaction === null || reaction === undefined || reaction === '' ? null : String(reaction);
+  if (r !== null && !FEED_REACTIONS.includes(r)) return { error: 'BAD_REACTION' };
+  const ref = feedCol(db).doc(String(id || '').slice(0, 140));
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    const data = snap.data();
+    if (data.uid === uid) return { error: 'OWN_ITEM' };
+    const map = data.reactions && typeof data.reactions === 'object' ? data.reactions : {};
+    const likes = Array.isArray(data.likes) ? data.likes : [];
+    const had = Boolean(map[uid]) || likes.includes(uid);
+    if (r && !had && Object.keys(map).length + likes.length >= MAX_LIKES) return { error: 'TOO_MANY' };
+    // Ancien « J'aime » remplacé par la réaction choisie
+    const updates = [new FieldPath('reactions', uid), r === null ? FieldValue.delete() : r];
+    if (likes.includes(uid)) updates.push('likes', FieldValue.arrayRemove(uid), 'likeCount', FieldValue.increment(-1));
+    tx.update(ref, ...updates);
+    const nextMap = { ...map };
+    if (r === null) delete nextMap[uid]; else nextMap[uid] = r;
+    const summary = reactionSummary({ reactions: nextMap, likes: likes.filter((u) => u !== uid) }, uid);
+    return { reactions: summary.counts, myReaction: summary.mine };
   });
 }
 

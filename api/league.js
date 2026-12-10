@@ -18,7 +18,7 @@ import { isAdminPayload, verifyFirebaseIdToken } from './_firebaseToken.js';
 import { nextNameChangeAt } from './_nameRules.js';
 import { serverPlanTier } from './_subscriptionStore.js';
 import { paymentsEnabled } from './_subscriptionRules.js';
-import { feedComment, feedEventsFromSync, feedLike, feedList, postFeedItems, setShareFeed } from './_feed.js';
+import { feedComment, feedEventsFromSync, feedLike, feedList, feedReact, postFeedItems, setShareFeed } from './_feed.js';
 import { clearFriendNotices, friendsState, konanIdFromUid, normalizeKonanId, publicProfile, removeFriend, respondFriendRequest, savePrivacy, sendFriendRequest } from './_friends.js';
 import {
   cancelFriendQuest, claimQuestReward, ensureUserGold, getQuestState, nudgeQuestPartner, proposeFriendQuest, recordQuestXp, respondFriendQuest,
@@ -334,7 +334,7 @@ export default async function handler(req, res) {
   }
 
   // Fil de la communauté (2026-12-09) : réussites du monde entier, « J'aime » pour tous, commentaires entre amis
-  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_comment', 'feed_share'];
+  const FEED_ACTIONS = ['feed_list', 'feed_like', 'feed_react', 'feed_comment', 'feed_share'];
   if (FEED_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -342,6 +342,7 @@ export default async function handler(req, res) {
       let out;
       if (body.action === 'feed_list') out = await feedList(db, uid);
       else if (body.action === 'feed_like') out = await feedLike(db, uid, id, body.like !== false);
+      else if (body.action === 'feed_react') out = await feedReact(db, uid, id, body.reaction ?? null);
       else if (body.action === 'feed_share') out = await setShareFeed(db, uid, body.share === true);
       else {
         const lp = await leagueCol(db, 'league_players').doc(uid).get();
