@@ -2129,80 +2129,48 @@ select,
    moment court et important, comme chez Duolingo. Le fondateur ne voyait rien sur son PC à cause de ça. */
 
 /* ---------------------------------------------------------------------------
-   Ligue Hebdomadaire — Trophées de division, animations & auras progressives
-   Bronze : pas d'aura | Argent : légère aura | Gold : aura dorée marquée |
-   Diamant : aura cristalline lumineuse | Perle : aura nacrée irisée
+   Ligue Hebdomadaire — Trophées STATIQUES avec reflet de lumière interne
+   Le trophée ne bouge jamais (aucun saut, aucune aura externe).
+   Seul un reflet lumineux glisse sur la surface du trophée (masqué à sa forme) :
+   Bronze : aucun | Argent : très léger | Gold : doré | Diamant : cristallin | Perle : nacré
    --------------------------------------------------------------------------- */
-@keyframes konan-league-float {
-  0%, 100% { transform: translateY(0px) scale(1); }
-  50% { transform: translateY(-4px) scale(1.03); }
-}
-@keyframes konan-league-aura-pulse {
-  0%, 100% { transform: scale(0.92); opacity: 0.65; }
-  50% { transform: scale(1.12); opacity: 1; }
-}
-@keyframes konan-league-aura-soft {
-  0%, 100% { transform: scale(0.95); opacity: 0.28; }
-  50% { transform: scale(1.05); opacity: 0.48; }
-}
-@keyframes konan-league-rays-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-@keyframes konan-league-sparkle {
-  0%, 100% { transform: scale(0.55) rotate(0deg); opacity: 0.25; }
-  50% { transform: scale(1.15) rotate(25deg); opacity: 0.95; }
+@keyframes konan-trophy-sheen-sweep {
+  0% { transform: translateX(-140%) skewX(-24deg); opacity: 0; }
+  12% { opacity: 1; }
+  42% { transform: translateX(160%) skewX(-24deg); opacity: 1; }
+  48%, 100% { transform: translateX(160%) skewX(-24deg); opacity: 0; }
 }
 
-.konan-league-active-bronze {
-  filter: drop-shadow(0 6px 10px rgba(120, 53, 15, 0.28));
-}
-.konan-league-active-argent {
-  animation: konan-league-float 3.8s ease-in-out infinite;
-  filter: drop-shadow(0 0 8px rgba(203, 213, 225, 0.55)) drop-shadow(0 6px 12px rgba(100, 116, 139, 0.3));
-}
-.konan-league-active-gold {
-  animation: konan-league-float 3.2s ease-in-out infinite;
-  filter: drop-shadow(0 0 14px rgba(250, 204, 21, 0.72)) drop-shadow(0 8px 16px rgba(217, 119, 6, 0.38));
-}
-.konan-league-active-diamant {
-  animation: konan-league-float 2.8s ease-in-out infinite;
-  filter: drop-shadow(0 0 16px rgba(56, 189, 248, 0.85)) drop-shadow(0 0 28px rgba(125, 211, 252, 0.45));
-}
-.konan-league-active-perle {
-  animation: konan-league-float 2.6s ease-in-out infinite;
-  filter: drop-shadow(0 0 16px rgba(244, 114, 182, 0.78)) drop-shadow(0 0 30px rgba(251, 191, 36, 0.42));
+.konan-trophy-sheen-mask {
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
 }
 
-.konan-aura-ring-argent {
-  background: radial-gradient(circle, rgba(226, 232, 240, 0.55) 0%, rgba(148, 163, 184, 0.18) 52%, transparent 72%);
-  animation: konan-league-aura-soft 3.6s ease-in-out infinite;
-}
-.konan-aura-ring-gold {
-  background: radial-gradient(circle, rgba(253, 224, 71, 0.68) 0%, rgba(245, 158, 11, 0.28) 48%, transparent 74%);
-  animation: konan-league-aura-pulse 2.8s ease-in-out infinite;
-}
-.konan-aura-ring-diamant {
-  background: radial-gradient(circle, rgba(125, 211, 252, 0.78) 0%, rgba(56, 189, 248, 0.36) 46%, rgba(99, 102, 241, 0.12) 64%, transparent 76%);
-  animation: konan-league-aura-pulse 2.4s ease-in-out infinite;
-}
-.konan-aura-ring-perle {
-  background: radial-gradient(circle, rgba(249, 168, 212, 0.8) 0%, rgba(253, 230, 138, 0.38) 42%, rgba(192, 132, 252, 0.24) 62%, transparent 76%);
-  animation: konan-league-aura-pulse 2.2s ease-in-out infinite;
+.konan-trophy-sheen-bar {
+  position: absolute;
+  inset: -15% 0;
+  width: 58%;
+  pointer-events: none;
+  will-change: transform, opacity;
 }
 
-.konan-aura-rays-gold {
-  background: conic-gradient(from 0deg, transparent 0deg, rgba(253, 224, 71, 0.42) 22deg, transparent 48deg, transparent 90deg, rgba(251, 191, 36, 0.36) 112deg, transparent 138deg, transparent 180deg, rgba(253, 224, 71, 0.42) 202deg, transparent 228deg, transparent 270deg, rgba(251, 191, 36, 0.36) 292deg, transparent 318deg);
-  animation: konan-league-rays-spin 11s linear infinite;
+.konan-trophy-sheen-argent {
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.38) 50%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 4.4s ease-in-out infinite;
 }
-.konan-aura-rays-diamant {
-  background: conic-gradient(from 0deg, transparent 0deg, rgba(125, 211, 252, 0.55) 18deg, transparent 42deg, transparent 90deg, rgba(56, 189, 248, 0.48) 108deg, transparent 132deg, transparent 180deg, rgba(186, 230, 253, 0.55) 198deg, transparent 222deg, transparent 270deg, rgba(56, 189, 248, 0.48) 288deg, transparent 312deg);
-  animation: konan-league-rays-spin 9s linear infinite;
+.konan-trophy-sheen-gold {
+  background: linear-gradient(90deg, transparent 0%, rgba(254, 240, 138, 0.72) 48%, rgba(255, 255, 255, 0.85) 54%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 3.3s ease-in-out infinite;
 }
-.konan-aura-rays-perle {
-  background: conic-gradient(from 0deg, transparent 0deg, rgba(244, 114, 182, 0.52) 18deg, transparent 44deg, transparent 90deg, rgba(253, 224, 71, 0.45) 108deg, transparent 134deg, transparent 180deg, rgba(192, 132, 252, 0.5) 198deg, transparent 224deg, transparent 270deg, rgba(125, 211, 252, 0.45) 288deg, transparent 314deg);
-  animation: konan-league-rays-spin 8s linear infinite;
+.konan-trophy-sheen-diamant {
+  background: linear-gradient(90deg, transparent 0%, rgba(125, 211, 252, 0.78) 44%, rgba(255, 255, 255, 0.95) 54%, rgba(186, 230, 253, 0.7) 64%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 2.8s ease-in-out infinite;
 }
-.konan-aura-spark {
-  animation: konan-league-sparkle 2s ease-in-out infinite;
+.konan-trophy-sheen-perle {
+  background: linear-gradient(90deg, transparent 0%, rgba(249, 168, 212, 0.72) 42%, rgba(255, 255, 255, 0.92) 54%, rgba(253, 230, 138, 0.72) 66%, transparent 100%);
+  animation: konan-trophy-sheen-sweep 2.8s ease-in-out infinite;
 }

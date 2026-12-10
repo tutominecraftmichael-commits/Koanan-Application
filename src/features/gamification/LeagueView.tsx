@@ -36,7 +36,7 @@ export function timeLeftLabel(endsAt: number, now = Date.now()): string {
   return `${m} min`;
 }
 
-/** Trophée illustré de division avec aura progressive (Bronze = aucune, Argent = légère, Gold/Diamant/Perle = aura animée). */
+/** Trophée illustré de division 100 % statique : reflet lumineux uniquement sur la surface du trophée (aucun saut, aucune aura externe). */
 const LeagueTrophyArt: React.FC<{
   division: number;
   size: number;
@@ -44,8 +44,7 @@ const LeagueTrophyArt: React.FC<{
 }> = ({ division, size, active = false }) => {
   const meta = DIVISION_META[division] || DIVISION_META[1];
   const st = DIVISION_STYLES[division] || DIVISION_STYLES[1];
-  const showSoftAura = active && meta.auraLevel === 'soft';
-  const showRichAura = active && (meta.auraLevel === 'strong' || meta.auraLevel === 'intense' || meta.auraLevel === 'iridescent');
+  const hasSheen = active && meta.slug !== 'bronze';
 
   return (
     <span
@@ -53,67 +52,27 @@ const LeagueTrophyArt: React.FC<{
       style={{ width: size, height: size }}
       aria-label={`Trophée Division ${st.name}`}
     >
-      {/* Halo / aura lumineuse (jamais pour Bronze, très légère pour Argent, marquée à partir de Gold) */}
-      {showSoftAura && (
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute -inset-2 rounded-full blur-md konan-aura-ring-argent"
-        />
-      )}
-      {showRichAura && (
-        <>
-          <span
-            aria-hidden="true"
-            className={`pointer-events-none absolute -inset-3 rounded-full blur-md konan-aura-ring-${meta.slug}`}
-          />
-          <span
-            aria-hidden="true"
-            className={`pointer-events-none absolute -inset-2.5 rounded-full opacity-75 blur-[3px] konan-aura-rays-${meta.slug}`}
-          />
-        </>
-      )}
-
       <img
         src={meta.src}
         alt={`Division ${st.name}`}
         width={size}
         height={size}
         draggable={false}
-        className={`relative z-10 w-full h-full object-contain ${
-          active ? `konan-league-active-${meta.slug}` : 'opacity-85 drop-shadow-sm'
-        }`}
+        className={`relative z-10 w-full h-full object-contain ${active ? '' : 'opacity-85'}`}
       />
 
-      {/* Petits éclats scintillants pour Gold, Diamant et Perle */}
-      {showRichAura && (
-        <>
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 16 16"
-            className="pointer-events-none absolute -top-0.5 right-0.5 z-20 w-3.5 h-3.5 konan-aura-spark"
-            style={{ color: meta.sparkColor }}
-          >
-            <path fill="currentColor" d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" />
-          </svg>
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 16 16"
-            className="pointer-events-none absolute bottom-1 -left-0.5 z-20 w-2.5 h-2.5 konan-aura-spark"
-            style={{ color: meta.sparkColor, animationDelay: '0.9s' }}
-          >
-            <path fill="currentColor" d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" />
-          </svg>
-          {(meta.auraLevel === 'intense' || meta.auraLevel === 'iridescent') && (
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 16 16"
-              className="pointer-events-none absolute top-1.5 -left-1 z-20 w-2.5 h-2.5 konan-aura-spark"
-              style={{ color: '#FFFFFF', animationDelay: '0.45s' }}
-            >
-              <path fill="currentColor" d="M8 0 L9.8 6.2 L16 8 L9.8 9.8 L8 16 L6.2 9.8 L0 8 L6.2 6.2 Z" />
-            </svg>
-          )}
-        </>
+      {/* Reflet de lumière doux qui glisse uniquement SUR le trophée (masqué à sa silhouette) */}
+      {hasSheen && (
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-20 overflow-hidden konan-trophy-sheen-mask"
+          style={{
+            WebkitMaskImage: `url(${meta.src})`,
+            maskImage: `url(${meta.src})`,
+          }}
+        >
+          <span className={`konan-trophy-sheen-bar konan-trophy-sheen-${meta.slug}`} />
+        </span>
       )}
     </span>
   );
@@ -372,14 +331,12 @@ export const LeagueView: React.FC<{ board: LeagueBoard; onOpenPlayer?: (konanId:
               return (
                 <div
                   key={d}
-                  className={`flex flex-col items-center justify-center transition-transform duration-300 ${
-                    isCurrent ? 'scale-105 z-10' : ''
-                  }`}
+                  className="flex flex-col items-center justify-center"
                 >
                   {isUnlocked ? (
                     <LeagueTrophyArt
                       division={d}
-                      size={isCurrent ? 86 : 52}
+                      size={isCurrent ? 84 : 52}
                       active={isCurrent}
                     />
                   ) : (
