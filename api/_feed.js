@@ -13,8 +13,13 @@ import { leagueCol } from './_leagueRules.js';
 const feedCol = (db) => leagueCol(db, 'feed');
 const friendsCol = (db) => leagueCol(db, 'friendships');
 
-export const STREAK_MILESTONES = [3, 7, 14, 30, 50, 100, 150, 200, 365];
-export const DAY_LESSON_MILESTONES = [5, 10, 20];
+/**
+ * 2026-12-10 (fondateur : « pas à chaque fois qu'il y a un truc, rarement, comme Duolingo ») : seulement les
+ * GRANDES réussites (plus de « mini-leçon sans faute » chaque jour, ni 5 / 10 leçons, ni coffre Épique, ni
+ * quêtes), et au plus UNE publication par élève et par jour.
+ */
+export const STREAK_MILESTONES = [7, 30, 50, 100, 150, 200, 365];
+export const DAY_LESSON_MILESTONES = [20];
 const FEED_PAGE = 50;
 const MAX_LIKES = 500;
 const MAX_COMMENTS = 30;
@@ -46,17 +51,10 @@ export function firstNameOf(name) {
  * @param prev fiche de ligue avant, next après ; events = événements envoyés ; accepted = ids acceptés.
  * @returns {{ key: string, kind: string, text: string, subjectKey?: string }[]}
  */
-export function feedEventsFromSync(prev, next, events, accepted, nowMs = Date.now()) {
+export function feedEventsFromSync(prev, next, _events, _accepted, nowMs = Date.now()) {
   const out = [];
-  const ok = new Set(accepted || []);
   const day = next?.dayKey || dayKeyOf(nowMs);
-  // Mini-leçon sans faute (une par jour au plus)
-  const perfect = (Array.isArray(events) ? events : []).find((e) => e && ok.has(String(e.id || '').slice(0, 120)) && e.kind === 'minilesson'
-    && Math.round(Number(e.total)) >= 3 && Math.round(Number(e.firstTry)) === Math.round(Number(e.total)));
-  if (perfect) {
-    const label = subjectLabel(perfect.subjectKey);
-    out.push({ key: `perfect_${day}`, kind: 'perfect', subjectKey: String(perfect.subjectKey || '').slice(0, 60), text: label ? `a réussi une mini-leçon de ${label} sans faute` : 'a réussi une mini-leçon sans faute' });
-  }
+  // (« mini-leçon sans faute » retirée le 2026-12-10 : trop fréquente ; `events` et `accepted` ne servent plus)
   // Série de jours (bougie allumée chaque jour)
   const before = prev?.streakDay === next?.streakDay ? Number(prev?.streak) || 0 : (Number(next?.streak) || 0) - 1;
   const after = Number(next?.streak) || 0;
@@ -73,13 +71,21 @@ export function feedEventsFromSync(prev, next, events, accepted, nowMs = Date.no
   return out;
 }
 
-/** Publie des réussites (si l'élève n'a pas caché les siennes). Une réussite = un document (clé fixe : pas de doublon). */
+/**
+ * Publie UNE réussite au plus par élève et par jour (la plus importante : série, puis le reste). Toutes les
+ * réussites sont partagées : plus de réglage « Montrer mes réussites » (fondateur, 2026-12-10). Prénom et
+ * avatar seulement. Une réussite = un document (clé fixe : pas de doublon).
+ */
 export async function postFeedItems(db, uid, items, { name, konanId, avatarConfig } = {}, nowMs = Date.now()) {
   if (!items?.length) return 0;
-  const fr = await friendsCol(db).doc(uid).get();
-  if (fr.exists && fr.data()?.shareFeed === false) return 0;
+  const day = dayKeyOf(nowMs);
+  const frRef = friendsCol(db).doc(uid);
+  const fr = await frRef.get();
+  if (fr.exists && fr.data()?.lastFeedDay === day) return 0;
+  const rank = (k) => (k === 'streak' ? 0 : k === 'lessons' ? 1 : 2);
+  const best = [...items].sort((a, b) => rank(a.kind) - rank(b.kind)).slice(0, 1);
   let posted = 0;
-  for (const it of items) {
+  for (const it of best) {
     const ref = feedCol(db).doc(`${uid}_${it.key}`.slice(0, 140));
     try {
       await ref.create({
@@ -100,6 +106,7 @@ export async function postFeedItems(db, uid, items, { name, konanId, avatarConfi
       // déjà publiée (même clé) : rien à faire
     }
   }
+  if (posted) await frRef.set({ lastFeedDay: day }, { merge: true }).catch(() => {});
   return posted;
 }
 
@@ -137,7 +144,7 @@ export async function feedList(db, uid) {
       relation: mine ? 'me' : friend ? 'friend' : groupMates.has(x.uid) ? 'league' : 'world',
     };
   });
-  return { items, shareFeed: !(frSnap.exists && frSnap.data()?.shareFeed === false) };
+  return { items, shareFeed: true };
 }
 
 /** « J'aime » (ou ne plus aimer) une réussite. */

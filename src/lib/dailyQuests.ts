@@ -18,7 +18,7 @@ import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
 import { localYmd } from './curriculum/reviewMemory';
 import { getMinutesBySubject } from './studyChrono';
 import { GOLD_EVENT, QUEST_EVENT, questLessons } from './questTime';
-import { buildRevisionPlan, questHomework, type HomeworkKind } from './homework';
+import { buildRevisionPlan, pruneHomeworkOutsideTimetable, questHomework, type HomeworkKind } from './homework';
 
 export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
@@ -138,9 +138,13 @@ function homeworkQuest(card: QuestInput['cards'][number], hw: NonNullable<QuestI
 export function buildDailyQuests(input: QuestInput): QuestDay {
   const { today, classDays, seed } = input;
   const count = isWeekend(today) ? WEEKEND_QUEST_COUNT : QUEST_COUNT;
+  // Avec un emploi du temps : SEULEMENT ses matières (fondateur, 2026-12-10 : « Algorithmique » n'est pas dans
+  // mon EDT, pourquoi on me la propose ?). Sans emploi du temps : toutes les matières de la classe.
+  const hasTimetable = Object.keys(classDays).length > 0;
+  const cards = hasTimetable ? input.cards.filter((c) => classDays[c.key]?.length) : input.cards;
   // Matières terminées à 100 % écartées, sauf s'il ne reste qu'elles
-  const open = input.cards.filter((c) => c.percent < 100);
-  const pool = open.length >= count ? open : input.cards;
+  const open = cards.filter((c) => c.percent < 100);
+  const pool = open.length >= count ? open : cards;
   const tie = (key: string) => hash(`${seed}|${today}|${key}`);
   const leastWorked = (minutes: Record<string, number>) => (a: { key: string }, b: { key: string }) =>
     (minutes[a.key] || 0) - (minutes[b.key] || 0) || tie(a.key) - tie(b.key);
@@ -149,11 +153,10 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   const hwQuests: DailyQuest[] = [];
   for (const hw of input.homework || []) {
     if (hwQuests.length >= count - 1) break;
-    const card = input.cards.find((c) => c.key === hw.subjectKey);
+    const card = cards.find((c) => c.key === hw.subjectKey);
     if (card && !hwQuests.some((q) => q.subjectKey === card.key)) hwQuests.push(homeworkQuest(card, hw, today));
   }
 
-  const hasTimetable = Object.keys(classDays).length > 0;
   const chosen: { card: (typeof pool)[number]; reason: DailyQuest['reason'] }[] = [];
   const revisionCount = count - hwQuests.length;
   const taken = (key: string) => hwQuests.some((q) => q.subjectKey === key) || chosen.some((c) => c.card.key === key);
@@ -196,8 +199,8 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
 // ---------------------------------------------------------------------------
 // Quêtes figées pour la journée, et progression
 // ---------------------------------------------------------------------------
-// v3 (2026-12-10) : quêtes de révision 4 à 7 mini-leçons ; les quêtes v2 du jour sont recalculées
-const DAY_KEY = (uid: string) => `konan_quests_v3_${uid}`;
+// v3 (2026-12-10) : quêtes de révision 4 à 7 mini-leçons ; v4 (même jour) : seulement les matières de l'EDT
+const DAY_KEY = (uid: string) => `konan_quests_v4_${uid}`;
 const SEEN_KEY = (uid: string) => `konan_quests_seen_v2_${uid}`;
 
 function readJson<T>(key: string): T | null {
@@ -222,7 +225,14 @@ export function getDailyQuests(
   timetable: { subjects: Subject[]; classSlots: ClassSlot[]; grade: CurriculumGradeLevel | null },
   today: string = localYmd(),
 ): QuestDay | null {
-  const homework = homeworkInput(uid, cards, today);
+  const classDays = classDaysByCard(cards, timetable.subjects, timetable.classSlots, timetable.grade);
+  // Devoirs : seulement ceux d'une matière de l'emploi du temps (s'il y en a un) ; les autres sont retirés
+  // (après le rendu : retirer un devoir prévient les autres écrans)
+  if (Object.keys(classDays).length) {
+    const keep = new Set(Object.keys(classDays));
+    setTimeout(() => pruneHomeworkOutsideTimetable(uid, keep), 0);
+  }
+  const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, today);
   const saved = readJson<QuestDay>(DAY_KEY(uid));
   if (saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length) {
     // Devoir noté dans la journée : sa quête remplace tout de suite une quête de révision pas encore commencée
@@ -234,7 +244,7 @@ export function getDailyQuests(
   const day = buildDailyQuests({
     today,
     cards,
-    classDays: classDaysByCard(cards, timetable.subjects, timetable.classSlots, timetable.grade),
+    classDays,
     minutes7: getMinutesBySubject(uid, 7, today),
     minutes14: getMinutesBySubject(uid, 14, today),
     seed: uid,

@@ -13,6 +13,8 @@ import { HomeworkView } from './HomeworkView';
 import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, requestOpenHomework, takeOpenHomework, whenLabel, type HomeworkItem, type MockMode } from '../../lib/homework';
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
+import { classDaysByCard } from '../../lib/dailyQuests';
+import type { ClassSlot, Subject } from '../../types';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
 export interface UnlockPassedArgs {
@@ -45,13 +47,22 @@ interface Props {
   onToast?: (message: string) => void;
   /** XP gagnés par matière (statistiques). */
   xpBySubject?: Record<string, number>;
+  /** Emploi du temps : les devoirs ne se notent que pour ses matières. */
+  subjects?: Subject[];
+  classSlots?: ClassSlot[];
 }
 
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
 
 /** Section « Matières » : une carte par matière, puis la carte détaillée de la matière choisie. */
-export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, onToast, xpBySubject }) => {
+export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey, onOpenKeyConsumed, onLaunchLesson, onUnlockPassed, onHomeworkPhoto, onHomeworkMock, onToast, xpBySubject, subjects, classSlots }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
+  // Matières de l'emploi du temps (null : pas d'emploi du temps → toutes)
+  const timetableKeys = useMemo(() => {
+    if (!cards || !subjects?.length || !classSlots?.length) return null;
+    const keys = Object.keys(classDaysByCard(cards, subjects, classSlots, grade));
+    return keys.length ? new Set(keys) : null;
+  }, [cards, subjects, classSlots, grade]);
   // Retour d'une mini-leçon lancée depuis « Mes devoirs » : on rouvre ce devoir, sinon la carte de la matière
   const [homework, setHomework] = useState<{ key: string; id: string | null } | null>(() => {
     const id = openKey ? takeOpenHomework(openKey) : null;
@@ -201,7 +212,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                 {menuKey === card.key && (
                   <CardMenu
                     onClose={() => setMenuKey(null)}
-                    onHomework={() => { setMenuKey(null); setHomework({ key: card.key, id: null }); }}
+                    onHomework={!timetableKeys || timetableKeys.has(card.key) ? () => { setMenuKey(null); setHomework({ key: card.key, id: null }); } : undefined}
                     onProf={() => { setMenuKey(null); setProfSheetKey(card.key); }}
                     onChapters={() => { setMenuKey(null); setSelectedKey(card.key); }}
                     onStats={() => { setMenuKey(null); setStats(card.key); }}
@@ -243,7 +254,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   );
 };
 
-const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: () => void; onChapters: () => void; onStats: () => void }> = ({ onClose, onHomework, onProf, onChapters, onStats }) => {
+const CardMenu: React.FC<{ onClose: () => void; /** Absent : matière hors de l'emploi du temps */ onHomework?: () => void; onProf: () => void; onChapters: () => void; onStats: () => void }> = ({ onClose, onHomework, onProf, onChapters, onStats }) => {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const onDown = (e: MouseEvent | TouchEvent) => { if (ref.current && !ref.current.contains(e.target as Node)) onClose(); };
@@ -260,10 +271,12 @@ const CardMenu: React.FC<{ onClose: () => void; onHomework: () => void; onProf: 
   const item = 'flex w-full items-center gap-2.5 px-3.5 py-2.5 text-left text-[13.5px] font-semibold text-slate-800 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer';
   return (
     <div ref={ref} role="menu" className="absolute right-2 top-[calc(100%-6px)] z-30 w-60 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900">
-      <button type="button" role="menuitem" onClick={onHomework} className={item}>
-        <ClipboardList className="h-4 w-4 text-slate-500" />
-        Mes devoirs
-      </button>
+      {onHomework && (
+        <button type="button" role="menuitem" onClick={onHomework} className={item}>
+          <ClipboardList className="h-4 w-4 text-slate-500" />
+          Mes devoirs
+        </button>
+      )}
       <button type="button" role="menuitem" onClick={onProf} className={item}>
         <MapPin className="h-4 w-4 text-slate-500" />
         Où en est mon prof ?

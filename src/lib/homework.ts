@@ -108,6 +108,24 @@ export function deleteHomework(uid: string, id: string): void {
   save(uid, map);
 }
 
+/**
+ * Retire les devoirs à venir d'une matière qui n'est PAS dans l'emploi du temps (fondateur, 2026-12-10 :
+ * « Interrogation d'Algorithme » alors qu'Algorithmique n'est pas dans mon EDT). `keep` = matières de l'EDT.
+ */
+export function pruneHomeworkOutsideTimetable(uid: string, keep: Set<string>): number {
+  if (!keep.size) return 0;
+  const map = getHomeworkMap(uid);
+  const now = new Date().toISOString();
+  let removed = 0;
+  for (const [id, h] of Object.entries(map)) {
+    if (h.deleted || keep.has(h.subjectKey)) continue;
+    map[id] = { ...h, deleted: true, updatedAt: now };
+    removed += 1;
+  }
+  if (removed) save(uid, map);
+  return removed;
+}
+
 /** Devoirs à venir (et ceux d'il y a 2 jours au plus) d'une matière, du plus proche au plus lointain. */
 export function listHomework(uid: string, subjectKey?: string): HomeworkItem[] {
   const from = addDays(localYmd(), -KEEP_PAST_DAYS);

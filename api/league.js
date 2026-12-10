@@ -309,14 +309,14 @@ export default async function handler(req, res) {
           target: body.target,
           unlimitedEnergy: tier === 'pro' || tier === 'plus',
         });
-        // Fil de la communauté : coffre Épique / Légendaire, et les 3 quêtes du jour finies
+        // Fil de la communauté : seulement un coffre Légendaire (rare) ; plus les coffres Épiques ni les quêtes
+        // du jour (fondateur, 2026-12-10 : publier rarement, comme Duolingo)
         if (out?.chest && !out.error) {
           const day = new Date().toISOString().slice(0, 10);
           const items = [];
-          if (out.chest.rarity === 'legendaire' || out.chest.rarity === 'epique') {
-            items.push({ key: `chest_${str(String(body.subjectKey || ''), 60)}_${day}`, kind: 'chest', text: `a ouvert un coffre ${out.chest.rarity === 'legendaire' ? 'Légendaire' : 'Épique'}` });
+          if (out.chest.rarity === 'legendaire') {
+            items.push({ key: `chest_${str(String(body.subjectKey || ''), 60)}_${day}`, kind: 'chest', text: 'a ouvert un coffre Légendaire' });
           }
-          if (out.openedToday >= 3) items.push({ key: `quests_${day}`, kind: 'quests', text: 'a fini ses 3 quêtes du jour' });
           if (items.length) {
             const lp = await leagueCol(db, 'league_players').doc(uid).get();
             await postFeedItems(db, uid, items, { name: lp.get('displayName'), konanId: lp.get('konanId'), avatarConfig: lp.get('avatarConfig') }).catch(() => {});

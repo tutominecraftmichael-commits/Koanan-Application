@@ -139,11 +139,10 @@ const FeedCard: React.FC<{ item: FeedItem; onChange: (next: FeedItem) => void }>
   );
 };
 
-/** Le fil, avec ses filtres et le réglage « Montrer mes réussites ». */
+/** Le fil, avec ses filtres. Toutes les réussites sont partagées (plus de réglage, fondateur 2026-12-10). */
 export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serveur (tests visuels) */ preview?: FeedItem[] }> = ({ isLoggedIn, preview }) => {
   const [items, setItems] = useState<FeedItem[] | null>(preview || null);
   const [failed, setFailed] = useState(false);
-  const [share, setShare] = useState(true);
   const [filter, setFilter] = useState<Filter>('all');
 
   const load = useCallback(async () => {
@@ -154,19 +153,9 @@ export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serv
     if (!r) { setFailed(true); setItems((prev) => prev || []); return; }
     setFailed(false);
     setItems(r.items);
-    setShare(r.shareFeed);
   }, [isLoggedIn, preview]);
 
   useEffect(() => { void load(); }, [load]);
-
-  const toggleShare = async () => {
-    click();
-    const next = !share;
-    setShare(next);
-    const { setFeedSharing } = await import('../../services/friendsApi');
-    if (!(await setFeedSharing(next))) setShare(!next);
-    else void load();
-  };
 
   const shown = (items || []).filter((it) => filter === 'all' || (filter === 'friends' ? it.relation === 'friend' || it.relation === 'me' : it.relation === 'league' || it.relation === 'me'));
   const replace = (next: FeedItem) => setItems((list) => (list || []).map((x) => (x.id === next.id ? next : x)));
@@ -203,7 +192,7 @@ export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serv
         <p className="mt-4 rounded-2xl border border-dashed border-slate-300 px-4 py-6 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-700 dark:text-slate-400">
           {failed ? 'Pas de connexion : le fil de la communauté s’affichera dès que tu seras en ligne.'
             : filter === 'friends' ? 'Aucune réussite de tes amis pour le moment. Ajoute des amis depuis ton profil !'
-              : 'Aucune réussite pour le moment. Fais une mini-leçon sans faute pour apparaître ici !'}
+              : 'Aucune réussite pour le moment. Garde ta bougie allumée 7 jours d’affilée pour apparaître ici !'}
         </p>
       ) : (
         <ul className="mt-3 space-y-2.5">
@@ -211,18 +200,6 @@ export const ActivityFeed: React.FC<{ isLoggedIn: boolean; /** Aperçu sans serv
         </ul>
       )}
 
-      {isLoggedIn && (
-        <label className="mt-4 flex cursor-pointer items-center gap-3 rounded-2xl bg-slate-50 px-3.5 py-3 dark:bg-slate-800/60">
-          <span className="min-w-0 flex-1">
-            <span className="block text-[13px] font-extrabold text-slate-800 dark:text-slate-100">Montrer mes réussites</span>
-            <span className="block text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">Seuls ton prénom et ton avatar apparaissent, jamais ton école ni ta ville.</span>
-          </span>
-          <input type="checkbox" checked={share} onChange={toggleShare} className="peer sr-only" />
-          <span className={`relative h-6 w-11 shrink-0 rounded-full transition-colors ${share ? 'bg-emerald-500' : 'bg-slate-300 dark:bg-slate-600'}`} aria-hidden="true">
-            <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform ${share ? 'translate-x-[22px]' : 'translate-x-0.5'}`} />
-          </span>
-        </label>
-      )}
     </section>
   );
 };
