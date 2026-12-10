@@ -19,8 +19,10 @@ import {
   rememberQuestChest,
   type ChestRarity,
   type ChestResult,
+  targetClassDay,
   type QuestProgress,
 } from '../../lib/dailyQuests';
+import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { CANDLE_EVENT } from '../../lib/candle';
 import { soundFX } from '../../lib/audioEffects';
 import { GoldCoinIcon } from '../gamification/GoldCoin';
@@ -264,7 +266,7 @@ const QuestRow: React.FC<{ userId: string; quest: QuestProgress; from?: number; 
           ) : <>Fais {quest.target} mini-leçon{quest.target > 1 ? 's' : ''} de {quest.title}</>}
         </p>
         {showReason && (
-          <p className="mt-0.5 text-[11.5px] font-bold text-slate-500 dark:text-slate-400">{quest.reason === 'cours' ? 'Tu as cours demain' : 'Matière peu travaillée'}{onOpen && !quest.completed && <> · <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} className="font-extrabold text-sky-700 dark:text-sky-300 cursor-pointer">Commencer ›</button></>}</p>
+          <p className="mt-0.5 text-[11.5px] font-bold text-slate-500 dark:text-slate-400">{quest.reason === 'cours' ? (targetClassDay(localYmd()) === 0 && new Date().getDay() !== 0 ? 'Tu as cours lundi' : 'Tu as cours demain') : 'Matière peu travaillée'}{onOpen && !quest.completed && <> · <button type="button" onClick={() => { play(() => soundFX.playClick()); onOpen(quest.subjectKey); }} className="font-extrabold text-sky-700 dark:text-sky-300 cursor-pointer">Commencer ›</button></>}</p>
         )}
         <div className="mt-1.5 flex items-center gap-2">
           <div className="relative h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.target} aria-valuenow={shown}>

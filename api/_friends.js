@@ -7,7 +7,7 @@
  * - confidentialité : recevoir ou non des demandes, profil visible par tous ou par mes amis seulement.
  * Données : friendships/{uid} (écrites par le serveur seulement ; les règles Firestore refusent tout accès direct).
  */
-import { leagueCol, publicName, cleanAvatar, DIVISIONS, clampDivision } from './_leagueRules.js';
+import { leagueCol, publicName, cleanAvatar, DIVISIONS, clampDivision, candleOf } from './_leagueRules.js';
 import { sendPushToUser } from './_pushSend.js';
 import { sanitizeAvatarConfig } from './_avatar.js';
 
@@ -98,6 +98,8 @@ export async function publicCards(db, uids) {
       classLabel: String(lp.classLabel || '').slice(0, 40),
       online: Date.now() - (Date.parse(lp.updatedAt || '') || 0) < 5 * 60 * 1000,
       totalXp: Number(lp.totalXp) || 0,
+      // Série de la bougie (page « Série » → onglet « Entre amis »)
+      ...(() => { const c = candleOf(lp, Date.now()); return { streak: c.streak, litToday: c.litToday }; })(),
       division: lp.division ? DIVISIONS[clampDivision(lp.division) - 1].name : null,
       friendsCount: Array.isArray(fr.friends) ? fr.friends.length : 0,
       profileVisibility: fr.profileVisibility === 'friends' ? 'friends' : 'all',
@@ -112,7 +114,7 @@ function cardFor(card, relation) {
   const base = { konanId: card.konanId, name: card.name, avatar: card.avatar, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation };
   // Profil réservé aux amis : un inconnu ne voit que le nom, la photo et l'ID
   if (card.profileVisibility === 'friends' && relation !== 'friend' && relation !== 'self') return { ...base, limited: true, canRequest: card.allowRequests && relation === 'none' };
-  return { ...base, totalXp: card.totalXp, friendsCount: card.friendsCount, tier: card.tier, division: card.division, canRequest: card.allowRequests && relation === 'none' };
+  return { ...base, totalXp: card.totalXp, friendsCount: card.friendsCount, tier: card.tier, division: card.division, streak: card.streak || 0, litToday: Boolean(card.litToday), canRequest: card.allowRequests && relation === 'none' };
 }
 
 const relationOf = (me, otherUid) => (me.uid === otherUid ? 'self'

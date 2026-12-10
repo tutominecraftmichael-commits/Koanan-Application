@@ -340,6 +340,7 @@ const ScheduleTabIcon = lucideTab(Clock);
 
 const SEEN_NOTIFICATIONS_KEY = 'konan_seen_notification_ids';
 // Fil de la communauté (onglet Notifications) : chargé seulement quand on l'ouvre
+const StreakPage = React.lazy(() => import('../../features/v2/StreakPage').then((m) => ({ default: m.StreakPage })));
 const ActivityFeed = React.lazy(() => import('../../features/v2/ActivityFeed').then((m) => ({ default: m.ActivityFeed })));
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -596,6 +597,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   // Bougie bleue du jour + série (jours où la bougie a été allumée)
   const candleUid = userAccount?.googleId || 'local_student';
   const [candle, setCandle] = useState<CandleSnapshot>(() => getCandleSnapshot(candleUid));
+  const [isStreakOpen, setIsStreakOpen] = useState(false);
   useEffect(() => {
     const update = () => setCandle(getCandleSnapshot(candleUid));
     update();
@@ -732,17 +734,25 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
             {/* KONAN V2 : bougie bleue du jour + série (les pièces d'or sont dans « … » → Boutique) */}
             {isAppView && userAccount?.isLoggedIn && (
-              <span
-                role="img"
-                aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui`}
+              <>
+              <button
+                type="button"
+                onClick={() => { soundFX.playCheckmarkPop(); setIsStreakOpen(true); }}
+                aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui. Ouvrir la page Série`}
                 title={candle.litToday ? 'Bougie allumée aujourd’hui' : 'Une mini-leçon allume ta bougie'}
-                className={`flex items-center gap-1 px-1 text-[17px] font-black tabular-nums ${
+                className={`flex items-center gap-1 px-1 text-[17px] font-black tabular-nums cursor-pointer active:scale-95 ${
                   candle.litToday ? 'text-sky-600 dark:text-sky-300' : 'text-slate-400 dark:text-slate-500'
                 }`}
               >
                 <CandleIcon level={candle.level} size={30} />
                 <span>{candle.streak}</span>
-              </span>
+              </button>
+              {isStreakOpen && (
+                <Suspense fallback={null}>
+                  <StreakPage uid={candleUid} onClose={() => setIsStreakOpen(false)} onStartLesson={() => { setIsStreakOpen(false); onNavigate('dashboard'); }} />
+                </Suspense>
+              )}
+              </>
             )}
 
             {/* Énergie ⚡ des exercices (le mode jour / nuit est désormais dans les Paramètres) */}

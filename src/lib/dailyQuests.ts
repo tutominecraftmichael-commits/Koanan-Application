@@ -1,8 +1,8 @@
 /**
  * Quêtes du jour (fondateur, 2026-12-08, sur le modèle de Duolingo).
  *
- * - Chaque jour, 3 nouvelles quêtes « Fais N mini-leçons de <matière> » (2 ou 3 chacune ; 2026-12-09 :
- *   le fondateur a remplacé les minutes, trop longues, par un nombre de mini-leçons).
+ * - Chaque jour, des quêtes de révision « Fais N mini-leçons de <matière> » : 2 en semaine, 3 le week-end
+ *   (jours de bosse), 4 à 7 mini-leçons chacune selon la maîtrise de la matière (2026-12-10).
  * - Avec un emploi du temps : les matières du prochain jour de classe (demain ; le vendredi et le samedi,
  *   celles du lundi), les moins travaillées d'abord. Sans emploi du temps : les matières les moins
  *   travaillées ces 14 derniers jours (l'élève ne choisit pas), plus une quête « Importe ton emploi du temps ».
@@ -21,10 +21,26 @@ import { GOLD_EVENT, QUEST_EVENT, questLessons } from './questTime';
 
 export { addQuestLesson, CHEST_EVENT, GOLD_EVENT, QUEST_EVENT } from './questTime';
 
-export const QUEST_COUNT = 3;
+/**
+ * 2026-12-10 (fondateur) : ce sont des RÉVISIONS, pas un truc rapide → 4 à 7 mini-leçons par matière.
+ * 2 quêtes en semaine, 3 le samedi et le dimanche (jours de bosse).
+ */
+export const QUEST_COUNT = 2;
+export const WEEKEND_QUEST_COUNT = 3;
 export const IMPORT_QUEST_GOLD = 20;
-/** Mini-leçons par quête selon le jour (6 à 9 en tout). */
-const SPLITS: number[][] = [[2, 2, 2], [3, 2, 2], [3, 3, 2], [3, 3, 3]];
+export const QUEST_MIN_LESSONS = 4;
+export const QUEST_MAX_LESSONS = 7;
+
+/** Mini-leçons de la quête selon la matière : moins elle est maîtrisée, plus il y en a (0-24 % → 7 … 75 % et + → 4). */
+export function questTarget(percent: number): number {
+  const p = Math.max(0, Math.min(100, Number(percent) || 0));
+  return Math.max(QUEST_MIN_LESSONS, QUEST_MAX_LESSONS - Math.floor(p / 25));
+}
+
+/** Samedi ou dimanche ? */
+export function isWeekend(ymd: string): boolean {
+  return weekdayOf(ymd) >= 5;
+}
 
 export interface DailyQuest {
   id: string;
@@ -102,9 +118,10 @@ export interface QuestInput {
 /** Les 3 quêtes du jour (calcul pur, testé à part). */
 export function buildDailyQuests(input: QuestInput): QuestDay {
   const { today, classDays, seed } = input;
+  const count = isWeekend(today) ? WEEKEND_QUEST_COUNT : QUEST_COUNT;
   // Matières terminées à 100 % écartées, sauf s'il ne reste qu'elles
   const open = input.cards.filter((c) => c.percent < 100);
-  const pool = open.length >= QUEST_COUNT ? open : input.cards;
+  const pool = open.length >= count ? open : input.cards;
   const tie = (key: string) => hash(`${seed}|${today}|${key}`);
   const leastWorked = (minutes: Record<string, number>) => (a: { key: string }, b: { key: string }) =>
     (minutes[a.key] || 0) - (minutes[b.key] || 0) || tie(a.key) - tie(b.key);
@@ -114,25 +131,24 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   if (hasTimetable) {
     const day = targetClassDay(today);
     for (const card of pool.filter((c) => classDays[c.key]?.includes(day)).sort(leastWorked(input.minutes7))) {
-      if (chosen.length < QUEST_COUNT) chosen.push({ card, reason: 'cours' });
+      if (chosen.length < count) chosen.push({ card, reason: 'cours' });
     }
   }
   for (const card of [...pool].sort(leastWorked(input.minutes14))) {
-    if (chosen.length >= QUEST_COUNT) break;
+    if (chosen.length >= count) break;
     if (!chosen.some((c) => c.card.key === card.key)) chosen.push({ card, reason: 'peu_travaille' });
   }
 
-  const split = SPLITS[tie('total') % SPLITS.length].slice(0, chosen.length);
   return {
     ymd: today,
     fromTimetable: hasTimetable,
-    quests: chosen.map(({ card, reason }, i) => ({
+    quests: chosen.map(({ card, reason }) => ({
       id: `${today}:${card.key}`,
       subjectKey: card.key,
       title: card.title,
       color: card.color,
       glyph: card.glyph,
-      target: split[i],
+      target: questTarget(card.percent),
       reason,
     })),
   };
@@ -141,7 +157,8 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
 // ---------------------------------------------------------------------------
 // Quêtes figées pour la journée, et progression
 // ---------------------------------------------------------------------------
-const DAY_KEY = (uid: string) => `konan_quests_v2_${uid}`;
+// v3 (2026-12-10) : quêtes de révision 4 à 7 mini-leçons ; les quêtes v2 du jour sont recalculées
+const DAY_KEY = (uid: string) => `konan_quests_v3_${uid}`;
 const SEEN_KEY = (uid: string) => `konan_quests_seen_v2_${uid}`;
 
 function readJson<T>(key: string): T | null {

@@ -105,6 +105,25 @@ export function getCandleSnapshot(uid: string): CandleSnapshot {
   return { level: Math.min(3, subjectsToday) as CandleLevel, subjectsToday, streak, litToday };
 }
 
+/** Record de série (copie du serveur, sinon la série actuelle). */
+export function getBestStreak(uid: string): number {
+  const server = readServer(uid);
+  return Math.max(Number(server?.bestStreak) || 0, getCandleSnapshot(uid).streak);
+}
+
+/** Jours où la bougie a été allumée (AAAA-MM-JJ) : historique de ce téléphone + jours de la série en cours. */
+export function litDays(uid: string): Set<string> {
+  const log = readLog(uid);
+  const days = new Set(Object.keys(log).filter((d) => (log[d] || []).length > 0));
+  const snap = getCandleSnapshot(uid);
+  let cursor = snap.litToday ? localYmd() : dayBefore(localYmd());
+  for (let i = 0; i < snap.streak; i++) {
+    days.add(cursor);
+    cursor = dayBefore(cursor);
+  }
+  return days;
+}
+
 /** Mini-leçon déjà faite aujourd'hui ? (refaite le même jour : bougie seulement, pas d'XP) */
 const POINTS_KEY = (uid: string) => `konan_v2_points_today_${uid}`;
 

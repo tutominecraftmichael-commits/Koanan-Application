@@ -96,7 +96,8 @@ export async function openQuestChest(db, uid, { subjectKey, target: targetIn, un
   const key = String(subjectKey || '');
   const target = Math.round(Number(targetIn));
   if (!/^[a-z0-9_:\-]{2,60}$/i.test(key)) return { error: 'BAD_QUEST' };
-  if (!Number.isFinite(target) || target < 1 || target > 10) return { error: 'BAD_QUEST' };
+  // Quêtes de révision : 4 à 7 mini-leçons (2026-12-10) ; en dessous, le coffre ne s'ouvre pas
+  if (!Number.isFinite(target) || target < 4 || target > 10) return { error: 'BAD_QUEST' };
   const { PREMIUM_ITEM_PRICES, ITEM_GENDER, normalizeUnlockedItems } = await import('./_avatar.js');
   const { ENERGY_MAX, ENERGY_UNIT_MS } = await import('./_leagueRules.js');
   const today = dayKeyOf(nowMs);

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Camera, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
+import { Camera, Flame, MapPin, Moon, Plus, User, X, Trash2 } from 'lucide-react';
 import type { ClassSlot, DayOfWeek, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
@@ -131,7 +131,16 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             </button>
           )}
         </div>
-        {daySlots.length === 0 ? (
+        {daySlots.length === 0 && day >= 5 ? (
+          // Samedi, dimanche : pas de cours, mais jour de bosse (fondateur, 2026-12-10)
+          <div className="flex items-center gap-3 rounded-2xl border-2 border-amber-300 bg-amber-50 px-4 py-3.5 dark:border-amber-500/40 dark:bg-amber-500/10">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-400 text-amber-950"><Flame className="h-6 w-6" /></span>
+            <span className="min-w-0">
+              <span className="block text-[15.5px] font-black text-slate-900 dark:text-white">Jour de bosse !</span>
+              <span className="block text-[13px] font-semibold text-slate-600 dark:text-slate-300">Pas de cours, donc c’est le moment de réviser : 3 quêtes au lieu de 2.</span>
+            </span>
+          </div>
+        ) : daySlots.length === 0 ? (
           <p className="rounded-2xl border border-dashed border-slate-300 px-4 py-5 text-center text-[13.5px] font-semibold text-slate-500 dark:border-slate-700 dark:text-slate-400">
             {classSlots.length === 0
               ? `Aucun cours enregistré. Importe une photo de ton emploi du temps${canEdit ? ' ou ajoute tes cours un par un' : ''}.`
@@ -195,14 +204,14 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             ) : (
               <p className="py-3 text-[13px] font-semibold text-slate-600 dark:text-slate-300">
                 {nextNames.length
-                  ? `Ce jour-là, tes quêtes porteront sur ${nextNames.slice(0, 3).join(', ')} : quelques mini-leçons, un coffre par quête.`
-                  : 'Ce jour-là, tes quêtes porteront sur les matières que tu travailles le moins.'}
+                  ? `Ce jour-là, tes ${day >= 5 ? 3 : 2} quêtes de révision porteront sur ${nextNames.slice(0, 3).join(', ')} : 4 à 7 mini-leçons par matière, un coffre par quête.`
+                  : `Ce jour-là, tes ${day >= 5 ? 3 : 2} quêtes de révision porteront sur les matières que tu travailles le moins : 4 à 7 mini-leçons chacune.`}
               </p>
             )}
           </div>
           {day === todayIdx && (
             <p className="border-t border-sky-100 px-4 py-2.5 text-[12px] font-semibold text-slate-500 dark:border-sky-500/20 dark:text-slate-400">
-              Ce sont tes quêtes du jour : chaque quête finie donne un coffre.
+              Ce sont tes quêtes de révision du jour (aussi sur l’accueil) : chaque quête finie donne un coffre.
             </p>
           )}
         </section>

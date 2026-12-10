@@ -1361,6 +1361,14 @@ export function App() {
       loadAuthPage, loadPlannerView,
       loadSubjectManager, loadFocusMode, loadStatsPageV2, loadPdfUploadView,
       loadHomeV2, loadMatieresV2,
+      // 2026-12-10 (« les sections durent à charger ») : onglets de la barre du bas et la leçon elle-même
+      () => import('./features/v2/TimetableV2'),
+      () => import('./features/v2/DailyQuests'),
+      () => import('./features/v2/SubjectBackpack'),
+      () => import('./features/v2/ActivityFeed'),
+      () => import('./features/v2/StreakPage'),
+      () => import('./features/tutor/InteractiveTutorView'),
+      () => import('./lib/curriculum/mastery'),
     ]);
   }, []);
 

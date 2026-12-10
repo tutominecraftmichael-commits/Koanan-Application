@@ -21,6 +21,9 @@ export interface FriendCard {
   friendsCount?: number;
   tier?: 'free' | 'pro' | 'plus';
   division?: string | null;
+  /** Série de la bougie (jours d'affilée) et bougie allumée aujourd'hui */
+  streak?: number;
+  litToday?: boolean;
   canRequest?: boolean;
   at?: number;
 }
