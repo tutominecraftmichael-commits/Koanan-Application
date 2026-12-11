@@ -91,16 +91,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "L'unité S.I. du travail est le joule, de symbole J.\nAvec F en newtons et AB en mètres, le produit $F \\times AB \\times \\cos\\alpha$ donne bien un travail en joules.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p01_q3",
-            "type": "mcq",
-            "prompt": "L'unité du travail dans le système international est :",
+            "type": "fill_words",
+            "prompt": "Le travail d’une force s’exprime en ___.",
             "options": [
-              "Le joule (J)",
-              "Le watt (W)",
-              "Le newton (N)",
-              "Le pascal (Pa)"
+              "joules",
+              "watts",
+              "newtons"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec F en newtons et AB en mètres, F × AB × cos α s'exprime en joules (J) ; le watt est l'unité de la puissance."
+            "explanation": "La puissance, elle, s’exprime en watts."
           }
         },
         {
@@ -133,16 +132,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Deuxième cas : si $\\alpha = 90°$, $\\cos\\alpha = 0$ et le travail est nul, même si la force n'est pas nulle.\nTroisième cas : si $90° < \\alpha < 180°$, $\\cos\\alpha < 0$ et le travail est négatif : il est dit résistant, la force s'oppose au déplacement.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p01_q5",
-            "type": "mcq",
-            "prompt": "Une force perpendiculaire au déplacement de son point d'application effectue un travail :",
+            "type": "true_false",
+            "prompt": "Une force perpendiculaire au déplacement de son point d’application effectue un travail nul.",
             "options": [
-              "Moteur",
-              "Nul",
-              "Résistant",
-              "Toujours maximal"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour α = 90°, cos α = 0 donc W = F × AB × cos α = 0 : une force perpendiculaire au déplacement ne travaille pas, même si elle n'est pas nulle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : cos 90° = 0."
           }
         },
         {
@@ -154,16 +151,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Application de la formule : pour une force de 200 N, un déplacement de 5 m et un angle de 60°, on calcule $W = F \\times AB \\times \\cos\\alpha$.\nComme $\\cos 60° = 0{,}5$, le travail vaut 500 J : il est positif, donc moteur.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p01_q6",
-            "type": "mcq",
-            "prompt": "Calcule le travail d'une force $F = 200$ N pour un déplacement $AB = 5$ m avec $\\alpha = 60°$ :",
+            "type": "fill_words",
+            "prompt": "Une force de 200 N déplace son point d’application de 5 m, avec un angle de 60° entre la force et le déplacement : son travail vaut ___ J.",
             "options": [
-              "1000 J",
-              "250 J",
-              "500 J",
-              "0 J"
+              "500",
+              "1000",
+              "250"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "W = 200 × 5 × cos 60° = 1000 × 0,5 = 500 J."
+            "correctAnswerIndex": 0,
+            "explanation": "W = F × AB × cos α = 200 × 5 × 0,5 = 500 J."
           }
         },
         {
@@ -228,16 +224,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_q3",
-          "type": "mcq",
-          "prompt": "L'unité du travail dans le système international est :",
+          "type": "fill_words",
+          "prompt": "Le travail d’une force s’exprime en ___.",
           "options": [
-            "Le joule (J)",
-            "Le watt (W)",
-            "Le newton (N)",
-            "Le pascal (Pa)"
+            "joules",
+            "watts",
+            "newtons"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec F en newtons et AB en mètres, F × AB × cos α s'exprime en joules (J) ; le watt est l'unité de la puissance."
+          "explanation": "La puissance, elle, s’exprime en watts."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_q4",
@@ -254,29 +249,26 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_q5",
-          "type": "mcq",
-          "prompt": "Une force perpendiculaire au déplacement de son point d'application effectue un travail :",
+          "type": "true_false",
+          "prompt": "Une force perpendiculaire au déplacement de son point d’application effectue un travail nul.",
           "options": [
-            "Moteur",
-            "Nul",
-            "Résistant",
-            "Toujours maximal"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour α = 90°, cos α = 0 donc W = F × AB × cos α = 0 : une force perpendiculaire au déplacement ne travaille pas, même si elle n'est pas nulle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : cos 90° = 0."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_q6",
-          "type": "mcq",
-          "prompt": "Calcule le travail d'une force $F = 200$ N pour un déplacement $AB = 5$ m avec $\\alpha = 60°$ :",
+          "type": "fill_words",
+          "prompt": "Une force de 200 N déplace son point d’application de 5 m, avec un angle de 60° entre la force et le déplacement : son travail vaut ___ J.",
           "options": [
-            "1000 J",
-            "250 J",
-            "500 J",
-            "0 J"
+            "500",
+            "1000",
+            "250"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "W = 200 × 5 × cos 60° = 1000 × 0,5 = 500 J."
+          "correctAnswerIndex": 0,
+          "explanation": "W = F × AB × cos α = 200 × 5 × 0,5 = 500 J."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_relier",
@@ -359,16 +351,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Conclusion : le travail du poids ne dépend pas du chemin suivi, mais uniquement des positions de départ et d'arrivée.\nExemple : une force constante effectue −50 J sur AB, 550 J sur BC et 100 J sur CD ; la somme −50 J + 550 J + 100 J = 600 J est égale au travail sur le trajet direct AD (600 J).",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p02_q2",
-            "type": "mcq",
-            "prompt": "Le travail du poids d'un corps entre deux points A et B dépend :",
+            "type": "true_false",
+            "prompt": "Le travail du poids entre deux points A et B dépend du chemin suivi.",
             "options": [
-              "Uniquement des positions de départ et d'arrivée",
-              "Du chemin suivi entre A et B",
-              "De la durée du déplacement",
-              "De la vitesse du corps"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Dans W = mg(zA − zB), seules les altitudes de départ zA et d'arrivée zB interviennent : ni le chemin, ni la durée, ni la vitesse."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il ne dépend que des altitudes de départ et d’arrivée."
           }
         },
         {
@@ -380,16 +370,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Méthode : relever zA et zB, puis appliquer $W = mg(z_A - z_B)$.\nPour un corps de masse 2 kg qui descend de zA = 5 m à zB = 2 m (g = 10 N/kg), la différence d'altitude vaut 3 m et le travail est positif.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p02_q3",
-            "type": "mcq",
-            "prompt": "Calcule le travail du poids d'un corps de masse 2 kg descendant de 5 m à 2 m d'altitude (g = 10 N/kg) :",
+            "type": "fill_words",
+            "prompt": "Un corps de 2 kg descend de 5 m à 2 m d’altitude (g = 10 N/kg) : le travail de son poids vaut ___ J.",
             "options": [
-              "−60 J",
-              "60 J",
-              "20 J",
-              "100 J"
+              "60",
+              "−60",
+              "100"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "W = mg(zA − zB) = 2 × 10 × (5 − 2) = 60 J, positif car le corps descend."
+            "correctAnswerIndex": 0,
+            "explanation": "W = m g (zA − zB) = 2 × 10 × 3 = 60 J (moteur)."
           }
         },
         {
@@ -401,16 +390,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Piège : si le corps monte, zB > zA, donc (zA − zB) est négatif et le travail du poids est négatif.\nExemple : une caisse de 60 kg tirée vers le haut d'un plan incliné : le travail de son poids est résistant.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p02_q4",
-            "type": "mcq",
-            "prompt": "Lorsqu'un solide monte, le travail de son poids est :",
+            "type": "fill_words",
+            "prompt": "Lorsqu’un solide monte, le travail de son poids est ___.",
             "options": [
-              "Positif et moteur",
-              "Toujours nul",
-              "Négatif et résistant",
-              "Égal à mg × AB dans tous les cas"
+              "résistant",
+              "moteur",
+              "nul"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En montée, zA − zB < 0 donc W = mg(zA − zB) < 0 : le poids s'oppose au déplacement."
+            "correctAnswerIndex": 0,
+            "explanation": "Le poids s’oppose à la montée : son travail est négatif."
           }
         },
         {
@@ -504,42 +492,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p02_q2",
-          "type": "mcq",
-          "prompt": "Le travail du poids d'un corps entre deux points A et B dépend :",
+          "type": "true_false",
+          "prompt": "Le travail du poids entre deux points A et B dépend du chemin suivi.",
           "options": [
-            "Uniquement des positions de départ et d'arrivée",
-            "Du chemin suivi entre A et B",
-            "De la durée du déplacement",
-            "De la vitesse du corps"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Dans W = mg(zA − zB), seules les altitudes de départ zA et d'arrivée zB interviennent : ni le chemin, ni la durée, ni la vitesse."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il ne dépend que des altitudes de départ et d’arrivée."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p02_q3",
-          "type": "mcq",
-          "prompt": "Calcule le travail du poids d'un corps de masse 2 kg descendant de 5 m à 2 m d'altitude (g = 10 N/kg) :",
+          "type": "fill_words",
+          "prompt": "Un corps de 2 kg descend de 5 m à 2 m d’altitude (g = 10 N/kg) : le travail de son poids vaut ___ J.",
           "options": [
-            "−60 J",
-            "60 J",
-            "20 J",
-            "100 J"
+            "60",
+            "−60",
+            "100"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "W = mg(zA − zB) = 2 × 10 × (5 − 2) = 60 J, positif car le corps descend."
+          "correctAnswerIndex": 0,
+          "explanation": "W = m g (zA − zB) = 2 × 10 × 3 = 60 J (moteur)."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p02_q4",
-          "type": "mcq",
-          "prompt": "Lorsqu'un solide monte, le travail de son poids est :",
+          "type": "fill_words",
+          "prompt": "Lorsqu’un solide monte, le travail de son poids est ___.",
           "options": [
-            "Positif et moteur",
-            "Toujours nul",
-            "Négatif et résistant",
-            "Égal à mg × AB dans tous les cas"
+            "résistant",
+            "moteur",
+            "nul"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En montée, zA − zB < 0 donc W = mg(zA − zB) < 0 : le poids s'oppose au déplacement."
+          "correctAnswerIndex": 0,
+          "explanation": "Le poids s’oppose à la montée : son travail est négatif."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p02_q5",
@@ -653,16 +637,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Le travail s'exprime en joules (J), la durée en secondes (s) et la puissance en watts, de symbole W.\nAttention à ne pas confondre le symbole W du watt avec la notation W du travail.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p03_q2",
-            "type": "mcq",
-            "prompt": "L'unité de la puissance dans le système international est :",
+            "type": "fill_words",
+            "prompt": "La puissance d’une force s’exprime en ___.",
             "options": [
-              "Le joule",
-              "Le newton",
-              "Le watt",
-              "Le mètre par seconde"
+              "watts",
+              "joules",
+              "newtons"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dans Pm = W / Δt, W est en joules et Δt en secondes : Pm s'exprime en watts (symbole W), c'est-à-dire en J/s."
+            "correctAnswerIndex": 0,
+            "explanation": "1 W = 1 J/s."
           }
         },
         {
@@ -674,16 +657,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Méthode de l'activité de la grue : on calcule d'abord le travail (30 000 J), puis on divise par la durée (50 s).\nOn obtient une puissance moyenne de 600 W.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p03_q3",
-            "type": "mcq",
-            "prompt": "Une force effectue un travail de 30 000 J en 50 s. Sa puissance moyenne vaut :",
+            "type": "fill_words",
+            "prompt": "Une force effectue un travail de 30 000 J en 50 s : sa puissance moyenne vaut ___ W.",
             "options": [
-              "600 W",
-              "60 W",
-              "1 500 W",
-              "0 W"
+              "600",
+              "60",
+              "1 500"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pmoy = $\\frac{30\\,000}{50} = 600$ W : on divise le travail (en J) par la durée (en s)."
+            "explanation": "P = W / Δt = 30 000 / 50 = 600 W."
           }
         },
         {
@@ -737,16 +719,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Le même travail peut être effectué en marchant ou en courant, mais la puissance nécessaire est beaucoup plus grande dans le second cas.\nLa puissance tient compte de la durée, contrairement au travail seul.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p03_q6",
-            "type": "mcq",
-            "prompt": "Deux systèmes fournissent le même travail. Le plus puissant des deux est :",
+            "type": "true_false",
+            "prompt": "De deux systèmes qui fournissent le même travail, le plus puissant est celui qui le fournit le plus vite.",
             "options": [
-              "Celui qui a la plus grande masse",
-              "Celui qui met le plus de temps",
-              "Celui qui est le plus rapide à fournir ce travail",
-              "Celui dont la force est la plus faible"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : P = W / Δt, donc plus Δt est petit, plus P est grande."
           }
         },
         {
@@ -798,29 +778,27 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q2",
-          "type": "mcq",
-          "prompt": "L'unité de la puissance dans le système international est :",
+          "type": "fill_words",
+          "prompt": "La puissance d’une force s’exprime en ___.",
           "options": [
-            "Le joule",
-            "Le newton",
-            "Le watt",
-            "Le mètre par seconde"
+            "watts",
+            "joules",
+            "newtons"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dans Pm = W / Δt, W est en joules et Δt en secondes : Pm s'exprime en watts (symbole W), c'est-à-dire en J/s."
+          "correctAnswerIndex": 0,
+          "explanation": "1 W = 1 J/s."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q3",
-          "type": "mcq",
-          "prompt": "Une force effectue un travail de 30 000 J en 50 s. Sa puissance moyenne vaut :",
+          "type": "fill_words",
+          "prompt": "Une force effectue un travail de 30 000 J en 50 s : sa puissance moyenne vaut ___ W.",
           "options": [
-            "600 W",
-            "60 W",
-            "1 500 W",
-            "0 W"
+            "600",
+            "60",
+            "1 500"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pmoy = $\\frac{30\\,000}{50} = 600$ W : on divise le travail (en J) par la durée (en s)."
+          "explanation": "P = W / Δt = 30 000 / 50 = 600 W."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q4",
@@ -850,16 +828,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q6",
-          "type": "mcq",
-          "prompt": "Deux systèmes fournissent le même travail. Le plus puissant des deux est :",
+          "type": "true_false",
+          "prompt": "De deux systèmes qui fournissent le même travail, le plus puissant est celui qui le fournit le plus vite.",
           "options": [
-            "Celui qui a la plus grande masse",
-            "Celui qui met le plus de temps",
-            "Celui qui est le plus rapide à fournir ce travail",
-            "Celui dont la force est la plus faible"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La puissance reflète la vitesse à laquelle un travail est fourni : à travail égal, le plus rapide est le plus puissant."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : P = W / Δt, donc plus Δt est petit, plus P est grande."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_relier",
@@ -926,16 +902,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "• Tension d'un ressort : force exercée par le ressort sur le solide lorsqu'il est étiré ou comprimé.\nElle est proportionnelle à l'allongement x : $T = k \\times x$, où k est la constante de raideur du ressort.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p04_q1",
-            "type": "mcq",
-            "prompt": "La valeur de la tension d'un ressort de raideur k allongé de x est :",
+            "type": "fill_words",
+            "prompt": "La valeur de la tension d’un ressort de raideur k allongé de x est T = k ___ x.",
             "options": [
-              "$T = \\frac{k}{x}$",
-              "$T = k \\times x$",
-              "$T = \\frac{x}{k}$",
-              "$T = k + x$"
+              "×",
+              "÷",
+              "+"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les forces de l'opérateur et du ressort sont proportionnelles à l'allongement, le coefficient étant la raideur k : T = F = k × x."
+            "correctAnswerIndex": 0,
+            "explanation": "T en newtons, k en N/m, x en mètres."
           }
         },
         {
@@ -968,16 +943,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "En sommant les travaux élémentaires, le travail de la force de l'opérateur de l'équilibre jusqu'à l'allongement x est l'aire du triangle de la courbe F = kx : $W(\\vec{F}) = \\frac{1}{2}kx^2$.\nLe travail de la tension est son opposé : $W(\\vec{T}) = -\\frac{1}{2}kx^2$.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p04_q3",
-            "type": "mcq",
-            "prompt": "Le travail de la tension d'un ressort allongé de l'équilibre jusqu'à x vaut :",
+            "type": "true_false",
+            "prompt": "Le travail de la tension d’un ressort allongé depuis l’équilibre jusqu’à x vaut +½ k x².",
             "options": [
-              "$W = \\frac{1}{2}kx^2$",
-              "$W = kx^2$",
-              "$W = -\\frac{1}{2}kx^2$",
-              "$W = -kx$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La tension travaille contre l'allongement : son travail est l'opposé de celui de l'opérateur (½kx², aire du triangle), soit W(T) = −½kx²."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il vaut −½ k x² ; la tension s’oppose à l’allongement, son travail est résistant."
           }
         },
         {
@@ -1010,16 +983,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Exemple : pour k = 25 N/m et un allongement de 8 cm depuis l'équilibre, on convertit d'abord 8 cm en 0,08 m avant d'appliquer la formule.\nOn obtient $W(\\vec{T}) = -8 \\times 10^{-2}$ J : un travail résistant, comme attendu pour une force de rappel.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p04_q5",
-            "type": "mcq",
-            "prompt": "Un ressort de raideur k = 25 N/m est allongé de l'équilibre jusqu'à 8 cm. Calcule le travail de sa tension :",
+            "type": "fill_words",
+            "prompt": "Un ressort de raideur 25 N/m est allongé de 8 cm depuis l’équilibre : le travail de sa tension vaut ___ J.",
             "options": [
-              "$+8 \\times 10^{-2}$ J",
-              "$-8 \\times 10^{-2}$ J",
-              "$-0{,}16$ J",
-              "$-2$ J"
+              "−8 × 10⁻²",
+              "+8 × 10⁻²",
+              "−2"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "W(T) = −½ × 25 × 0,08² = −½ × 25 × 0,0064 = −0,08 J = −8·10⁻² J."
+            "correctAnswerIndex": 0,
+            "explanation": "W = −½ × 25 × 0,08² = −0,08 J."
           }
         },
         {
@@ -1079,16 +1051,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q1",
-          "type": "mcq",
-          "prompt": "La valeur de la tension d'un ressort de raideur k allongé de x est :",
+          "type": "fill_words",
+          "prompt": "La valeur de la tension d’un ressort de raideur k allongé de x est T = k ___ x.",
           "options": [
-            "$T = \\frac{k}{x}$",
-            "$T = k \\times x$",
-            "$T = \\frac{x}{k}$",
-            "$T = k + x$"
+            "×",
+            "÷",
+            "+"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les forces de l'opérateur et du ressort sont proportionnelles à l'allongement, le coefficient étant la raideur k : T = F = k × x."
+          "correctAnswerIndex": 0,
+          "explanation": "T en newtons, k en N/m, x en mètres."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q2",
@@ -1105,16 +1076,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q3",
-          "type": "mcq",
-          "prompt": "Le travail de la tension d'un ressort allongé de l'équilibre jusqu'à x vaut :",
+          "type": "true_false",
+          "prompt": "Le travail de la tension d’un ressort allongé depuis l’équilibre jusqu’à x vaut +½ k x².",
           "options": [
-            "$W = \\frac{1}{2}kx^2$",
-            "$W = kx^2$",
-            "$W = -\\frac{1}{2}kx^2$",
-            "$W = -kx$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La tension travaille contre l'allongement : son travail est l'opposé de celui de l'opérateur (½kx², aire du triangle), soit W(T) = −½kx²."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il vaut −½ k x² ; la tension s’oppose à l’allongement, son travail est résistant."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q4",
@@ -1131,16 +1100,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q5",
-          "type": "mcq",
-          "prompt": "Un ressort de raideur k = 25 N/m est allongé de l'équilibre jusqu'à 8 cm. Calcule le travail de sa tension :",
+          "type": "fill_words",
+          "prompt": "Un ressort de raideur 25 N/m est allongé de 8 cm depuis l’équilibre : le travail de sa tension vaut ___ J.",
           "options": [
-            "$+8 \\times 10^{-2}$ J",
-            "$-8 \\times 10^{-2}$ J",
-            "$-0{,}16$ J",
-            "$-2$ J"
+            "−8 × 10⁻²",
+            "+8 × 10⁻²",
+            "−2"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "W(T) = −½ × 25 × 0,08² = −½ × 25 × 0,0064 = −0,08 J = −8·10⁻² J."
+          "correctAnswerIndex": 0,
+          "explanation": "W = −½ × 25 × 0,08² = −0,08 J."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p04_q6",
@@ -1278,16 +1246,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "La tension de la corde est dirigée le long du déplacement : son travail est le produit de sa valeur par la distance parcourue.\nAvec T = 500 N et AB = 11,5 m, on obtient un travail moteur de 5 750 J.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p05_q4",
-            "type": "mcq",
-            "prompt": "Le travail de la tension de la corde (T = 500 N, AB = 11,5 m) vaut :",
+            "type": "fill_words",
+            "prompt": "Une corde tire une caisse avec une tension de 500 N sur 11,5 m, parallèlement au déplacement : son travail vaut ___ J.",
             "options": [
-              "500 J",
-              "11,5 J",
-              "−5 750 J",
-              "5 750 J"
+              "5 750",
+              "500",
+              "−5 750"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "W(T) = T × AB = 500 × 11,5 = 5 750 J, positif car la tension est dans le sens du déplacement."
+            "correctAnswerIndex": 0,
+            "explanation": "W = 500 × 11,5 = 5 750 J (moteur)."
           }
         },
         {
@@ -1299,16 +1266,15 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "La force de frottement, de valeur f = 50 N, est opposée au déplacement sur toute la distance AB.\nSon travail vaut donc $W_{AB}(\\vec{f}) = -f \\times AB$ : c'est le travail que la situation demandait de déterminer.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p05_q5",
-            "type": "mcq",
-            "prompt": "Le travail de la force de frottement subie par la caisse (f = 50 N, AB = 11,5 m) vaut :",
+            "type": "fill_words",
+            "prompt": "Une force de frottement de 50 N s’oppose au déplacement d’une caisse sur 11,5 m : son travail vaut ___ J.",
             "options": [
-              "−575 J",
-              "+575 J",
-              "−50 J",
-              "−2 360 J"
+              "−575",
+              "575",
+              "−50"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "W(f) = −f × AB = −50 × 11,5 = −575 J : le signe moins vient de l'opposition du frottement au déplacement."
+            "explanation": "W = −50 × 11,5 = −575 J (résistant)."
           }
         },
         {
@@ -1320,16 +1286,14 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "paragraphText": "Piège classique : la réaction normale du plan d'appui est perpendiculaire au déplacement, donc son travail est nul.\nPour une skieuse tirée sur une piste, $W_{AB}(\\vec{R}_N) = 0$ J car $\\vec{R}_N$ est perpendiculaire à $\\overrightarrow{AB}$ ; il en va de même pour la réaction normale du plan sur la caisse.",
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p05_q6",
-            "type": "mcq",
-            "prompt": "Le travail de la réaction normale du plan sur la caisse est :",
+            "type": "true_false",
+            "prompt": "Quand une caisse monte un plan incliné, le travail de la réaction normale du plan est nul.",
             "options": [
-              "Moteur",
-              "Nul, car la réaction normale est perpendiculaire au déplacement",
-              "Résistant",
-              "Égal à celui du frottement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La réaction normale fait un angle α = 90° avec le déplacement : cos 90° = 0, donc son travail est nul."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : cette force est perpendiculaire au déplacement."
           }
         },
         {
@@ -1407,42 +1371,38 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p05_q4",
-          "type": "mcq",
-          "prompt": "Le travail de la tension de la corde (T = 500 N, AB = 11,5 m) vaut :",
+          "type": "fill_words",
+          "prompt": "Une corde tire une caisse avec une tension de 500 N sur 11,5 m, parallèlement au déplacement : son travail vaut ___ J.",
           "options": [
-            "500 J",
-            "11,5 J",
-            "−5 750 J",
-            "5 750 J"
+            "5 750",
+            "500",
+            "−5 750"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "W(T) = T × AB = 500 × 11,5 = 5 750 J, positif car la tension est dans le sens du déplacement."
+          "correctAnswerIndex": 0,
+          "explanation": "W = 500 × 11,5 = 5 750 J (moteur)."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p05_q5",
-          "type": "mcq",
-          "prompt": "Le travail de la force de frottement subie par la caisse (f = 50 N, AB = 11,5 m) vaut :",
+          "type": "fill_words",
+          "prompt": "Une force de frottement de 50 N s’oppose au déplacement d’une caisse sur 11,5 m : son travail vaut ___ J.",
           "options": [
-            "−575 J",
-            "+575 J",
-            "−50 J",
-            "−2 360 J"
+            "−575",
+            "575",
+            "−50"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "W(f) = −f × AB = −50 × 11,5 = −575 J : le signe moins vient de l'opposition du frottement au déplacement."
+          "explanation": "W = −50 × 11,5 = −575 J (résistant)."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p05_q6",
-          "type": "mcq",
-          "prompt": "Le travail de la réaction normale du plan sur la caisse est :",
+          "type": "true_false",
+          "prompt": "Quand une caisse monte un plan incliné, le travail de la réaction normale du plan est nul.",
           "options": [
-            "Moteur",
-            "Nul, car la réaction normale est perpendiculaire au déplacement",
-            "Résistant",
-            "Égal à celui du frottement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La réaction normale fait un angle α = 90° avec le déplacement : cos 90° = 0, donc son travail est nul."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : cette force est perpendiculaire au déplacement."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p05_relier",

@@ -117,16 +117,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "On peut se demander si le travail de la force électrostatique dépend des chemins suivis par une charge pour aller de A à B.\nLa réponse est non : comme pour le poids, seuls les points de départ et d'arrivée comptent.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_q4",
-            "type": "mcq",
-            "prompt": "Le travail de la force électrostatique entre deux points A et B dépend du chemin suivi :",
+            "type": "true_false",
+            "prompt": "Le travail de la force électrostatique entre deux points A et B ne dépend pas du chemin suivi.",
             "options": [
-              "Vrai, il faut connaître la trajectoire",
-              "Vrai, uniquement pour les charges négatives",
-              "Faux, il ne dépend que des points A et B",
-              "Faux, car ce travail est toujours nul"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "W = q·(VA − VB) ne dépend que des points A et B : la force électrostatique est conservative, le chemin suivi n'intervient pas."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il ne dépend que des points de départ et d’arrivée."
           }
         },
         {
@@ -138,16 +136,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "Exemple : un pendule porte une charge q = 8·10⁻⁸ C, de masse 1 g, placée entre deux plaques où le champ vaut 10⁵ V/m.\nLa force électrostatique qui s'exerce sur la charge vaut donc $F_e = q \\times E$, à comparer au poids mg = 0,01 N.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_q5",
-            "type": "mcq",
-            "prompt": "Calcule la force électrostatique exercée sur une charge q = 8·10⁻⁸ C placée dans un champ uniforme E = 10⁵ V/m :",
+            "type": "fill_words",
+            "prompt": "Une charge q = 8 × 10⁻⁸ C placée dans un champ uniforme de 10⁵ V/m subit une force de ___ N.",
             "options": [
-              "$8 \\times 10^{-3}$ N",
-              "$8 \\times 10^{-13}$ N",
-              "$0{,}8$ N",
-              "$8 \\times 10^{3}$ N"
+              "8 × 10⁻³",
+              "8 × 10⁻¹³",
+              "0,8"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Fe = q × E = 8·10⁻⁸ × 10⁵ = 8·10⁻³ N : c'est la force qui écarte le pendule de la verticale."
+            "explanation": "F = q × E = 8 × 10⁻⁸ × 10⁵ = 8 × 10⁻³ N."
           }
         },
         {
@@ -159,16 +156,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "Le travail de la force électrostatique peut être nul : c'est le cas lorsqu'on déplace la charge sur une surface équipotentielle.\nLe déplacement est alors perpendiculaire au champ, et le produit scalaire est nul.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_q6",
-            "type": "mcq",
-            "prompt": "Le travail de la force électrostatique est nul lorsque la charge se déplace :",
+            "type": "fill_words",
+            "prompt": "Le travail de la force électrostatique est nul quand la charge se déplace sur une surface ___.",
             "options": [
-              "Le long d'une ligne de champ",
-              "Sur une surface équipotentielle",
-              "Uniquement si la charge est nulle",
-              "Jamais, quel que soit le déplacement"
+              "équipotentielle",
+              "chargée",
+              "plane"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sur une surface équipotentielle, VA = VB donc W = q·(VA − VB) = 0 : le déplacement est perpendiculaire au champ."
+            "correctAnswerIndex": 0,
+            "explanation": "Tous ses points ont le même potentiel : UAB = 0, donc W = 0."
           }
         },
         {
@@ -246,42 +242,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_q4",
-          "type": "mcq",
-          "prompt": "Le travail de la force électrostatique entre deux points A et B dépend du chemin suivi :",
+          "type": "true_false",
+          "prompt": "Le travail de la force électrostatique entre deux points A et B ne dépend pas du chemin suivi.",
           "options": [
-            "Vrai, il faut connaître la trajectoire",
-            "Vrai, uniquement pour les charges négatives",
-            "Faux, il ne dépend que des points A et B",
-            "Faux, car ce travail est toujours nul"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "W = q·(VA − VB) ne dépend que des points A et B : la force électrostatique est conservative, le chemin suivi n'intervient pas."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il ne dépend que des points de départ et d’arrivée."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_q5",
-          "type": "mcq",
-          "prompt": "Calcule la force électrostatique exercée sur une charge q = 8·10⁻⁸ C placée dans un champ uniforme E = 10⁵ V/m :",
+          "type": "fill_words",
+          "prompt": "Une charge q = 8 × 10⁻⁸ C placée dans un champ uniforme de 10⁵ V/m subit une force de ___ N.",
           "options": [
-            "$8 \\times 10^{-3}$ N",
-            "$8 \\times 10^{-13}$ N",
-            "$0{,}8$ N",
-            "$8 \\times 10^{3}$ N"
+            "8 × 10⁻³",
+            "8 × 10⁻¹³",
+            "0,8"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Fe = q × E = 8·10⁻⁸ × 10⁵ = 8·10⁻³ N : c'est la force qui écarte le pendule de la verticale."
+          "explanation": "F = q × E = 8 × 10⁻⁸ × 10⁵ = 8 × 10⁻³ N."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_q6",
-          "type": "mcq",
-          "prompt": "Le travail de la force électrostatique est nul lorsque la charge se déplace :",
+          "type": "fill_words",
+          "prompt": "Le travail de la force électrostatique est nul quand la charge se déplace sur une surface ___.",
           "options": [
-            "Le long d'une ligne de champ",
-            "Sur une surface équipotentielle",
-            "Uniquement si la charge est nulle",
-            "Jamais, quel que soit le déplacement"
+            "équipotentielle",
+            "chargée",
+            "plane"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sur une surface équipotentielle, VA = VB donc W = q·(VA − VB) = 0 : le déplacement est perpendiculaire au champ."
+          "correctAnswerIndex": 0,
+          "explanation": "Tous ses points ont le même potentiel : UAB = 0, donc W = 0."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p01_relier",
@@ -348,16 +340,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "• Différence de potentiel (ddp ou tension) : entre deux points A et B d'un champ uniforme, elle est donnée par $U_{AB} = V_A - V_B$.\nElle s'exprime en volts (V), comme les potentiels VA et VB.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q1",
-            "type": "mcq",
-            "prompt": "La différence de potentiel entre les points A et B est définie par :",
+            "type": "fill_words",
+            "prompt": "La différence de potentiel entre A et B est UAB = VA ___ VB.",
             "options": [
-              "$U_{AB} = V_A - V_B$",
-              "$U_{AB} = V_A + V_B$",
-              "$U_{AB} = V_A \\times V_B$",
-              "$U_{AB} = V_B - V_A$"
+              "−",
+              "+",
+              "×"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, UAB = VA − VB (potentiel du premier point moins celui du second)."
+            "explanation": "UAB = VA − VB."
           }
         },
         {
@@ -369,16 +360,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "Piège fréquent : inverser ce sens et croire que le champ pointe vers les potentiels croissants.\nLe champ $\\vec{E}$ est dans le sens des potentiels décroissants.\nConnaître le sens de $\\vec{E}$ permet donc de comparer les potentiels de deux points : si $\\vec{E}$ va de B vers A, alors VB > VA.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q2",
-            "type": "mcq",
-            "prompt": "Le vecteur champ électrostatique E est orienté :",
+            "type": "true_false",
+            "prompt": "Le vecteur champ électrostatique est orienté dans le sens des potentiels croissants.",
             "options": [
-              "Dans le sens des potentiels croissants",
-              "Perpendiculairement aux potentiels",
-              "Dans le sens des potentiels décroissants",
-              "Sans rapport avec les potentiels"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le champ électrostatique est orienté dans le sens des potentiels décroissants."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est orienté dans le sens des potentiels décroissants."
           }
         },
         {
@@ -390,16 +379,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "• Équipotentiel : ensemble des points qui ont le même potentiel électrostatique.\nDans un champ uniforme, les équipotentiels sont des droites (ou des plans) perpendiculaires aux lignes de champ : le champ $\\vec{E}$ est perpendiculaire aux surfaces équipotentielles.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q3",
-            "type": "mcq",
-            "prompt": "Un équipotentiel est l'ensemble des points qui ont :",
+            "type": "fill_words",
+            "prompt": "Un équipotentiel est l’ensemble des points qui ont le même ___ électrostatique.",
             "options": [
-              "La même charge électrique",
-              "Le même potentiel électrostatique",
-              "La même énergie cinétique",
-              "La même vitesse"
+              "potentiel",
+              "travail",
+              "poids"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un équipotentiel regroupe tous les points de même potentiel électrostatique."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans un champ uniforme, ce sont des plans parallèles aux plaques."
           }
         },
         {
@@ -501,42 +489,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
       "exercises": [
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q1",
-          "type": "mcq",
-          "prompt": "La différence de potentiel entre les points A et B est définie par :",
+          "type": "fill_words",
+          "prompt": "La différence de potentiel entre A et B est UAB = VA ___ VB.",
           "options": [
-            "$U_{AB} = V_A - V_B$",
-            "$U_{AB} = V_A + V_B$",
-            "$U_{AB} = V_A \\times V_B$",
-            "$U_{AB} = V_B - V_A$"
+            "−",
+            "+",
+            "×"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, UAB = VA − VB (potentiel du premier point moins celui du second)."
+          "explanation": "UAB = VA − VB."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q2",
-          "type": "mcq",
-          "prompt": "Le vecteur champ électrostatique E est orienté :",
+          "type": "true_false",
+          "prompt": "Le vecteur champ électrostatique est orienté dans le sens des potentiels croissants.",
           "options": [
-            "Dans le sens des potentiels croissants",
-            "Perpendiculairement aux potentiels",
-            "Dans le sens des potentiels décroissants",
-            "Sans rapport avec les potentiels"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le champ électrostatique est orienté dans le sens des potentiels décroissants."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est orienté dans le sens des potentiels décroissants."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q3",
-          "type": "mcq",
-          "prompt": "Un équipotentiel est l'ensemble des points qui ont :",
+          "type": "fill_words",
+          "prompt": "Un équipotentiel est l’ensemble des points qui ont le même ___ électrostatique.",
           "options": [
-            "La même charge électrique",
-            "Le même potentiel électrostatique",
-            "La même énergie cinétique",
-            "La même vitesse"
+            "potentiel",
+            "travail",
+            "poids"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un équipotentiel regroupe tous les points de même potentiel électrostatique."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans un champ uniforme, ce sont des plans parallèles aux plaques."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p02_q4",
@@ -663,16 +647,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "• Énergie potentielle électrostatique : une particule de charge q placée au point M, de potentiel VM, possède l'énergie $E_p(M) = q \\times V_M$.\nElle s'exprime en joules, avec q en coulombs et VM en volts.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q2",
-            "type": "mcq",
-            "prompt": "L'énergie potentielle électrostatique d'une charge q au point M s'écrit :",
+            "type": "fill_words",
+            "prompt": "L’énergie potentielle électrostatique d’une charge q au point M vaut Ep = q × ___.",
             "options": [
-              "$E_p = \\frac{q}{V_M}$",
-              "$E_p = q \\times V_M$",
-              "$E_p = V_M$ uniquement",
-              "$E_p = q + V_M$"
+              "VM",
+              "E",
+              "AB"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une charge q placée au point M de potentiel VM a pour énergie potentielle Ep = q × VM."
+            "correctAnswerIndex": 0,
+            "explanation": "VM est le potentiel électrostatique au point M."
           }
         },
         {
@@ -684,16 +667,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "Phrase à retenir : le travail de la force électrostatique appliquée à une particule chargée entre deux points est égal à la diminution de l'énergie potentielle électrostatique.\nSi l'énergie potentielle diminue, le travail est positif ; si elle augmente, il est négatif.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q3",
-            "type": "mcq",
-            "prompt": "Le travail de la force électrostatique entre deux points est égal :",
+            "type": "true_false",
+            "prompt": "Le travail de la force électrostatique est égal à la diminution de l’énergie potentielle électrostatique.",
             "options": [
-              "À l'augmentation de l'énergie potentielle dans tous les cas",
-              "À l'énergie cinétique finale",
-              "À la diminution de l'énergie potentielle électrostatique",
-              "À la somme des deux énergies potentielles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "W(A→B) = q·VA − q·VB = Ep(A) − Ep(B) : c'est la diminution de l'énergie potentielle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : W = Ep(A) − Ep(B)."
           }
         },
         {
@@ -726,16 +707,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "On peut aussi donner le résultat en électronvolts : 2,4 eV.\nPour une charge élémentaire e qui traverse une ddp de 2,4 V, le travail en électronvolts est numériquement égal à la ddp en volts.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q5",
-            "type": "mcq",
-            "prompt": "Un électron traverse une ddp de 2,4 V ; la force électrostatique effectue un travail moteur de 3,84·10⁻¹⁹ J. Ce travail, exprimé en électronvolts, vaut :",
+            "type": "fill_words",
+            "prompt": "Un électron traverse une ddp de 2,4 V ; le travail de 3,84 × 10⁻¹⁹ J reçu vaut ___ eV.",
             "options": [
-              "2,4 eV",
-              "3,84 eV",
-              "1,6 eV",
-              "240 eV"
+              "2,4",
+              "3,84",
+              "1,6"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "3,84·10⁻¹⁹ / 1,6·10⁻¹⁹ = 2,4 eV, car 1 eV = 1,6·10⁻¹⁹ J."
+            "explanation": "3,84 × 10⁻¹⁹ ÷ 1,6 × 10⁻¹⁹ = 2,4 eV."
           }
         },
         {
@@ -808,29 +788,26 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q2",
-          "type": "mcq",
-          "prompt": "L'énergie potentielle électrostatique d'une charge q au point M s'écrit :",
+          "type": "fill_words",
+          "prompt": "L’énergie potentielle électrostatique d’une charge q au point M vaut Ep = q × ___.",
           "options": [
-            "$E_p = \\frac{q}{V_M}$",
-            "$E_p = q \\times V_M$",
-            "$E_p = V_M$ uniquement",
-            "$E_p = q + V_M$"
+            "VM",
+            "E",
+            "AB"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une charge q placée au point M de potentiel VM a pour énergie potentielle Ep = q × VM."
+          "correctAnswerIndex": 0,
+          "explanation": "VM est le potentiel électrostatique au point M."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q3",
-          "type": "mcq",
-          "prompt": "Le travail de la force électrostatique entre deux points est égal :",
+          "type": "true_false",
+          "prompt": "Le travail de la force électrostatique est égal à la diminution de l’énergie potentielle électrostatique.",
           "options": [
-            "À l'augmentation de l'énergie potentielle dans tous les cas",
-            "À l'énergie cinétique finale",
-            "À la diminution de l'énergie potentielle électrostatique",
-            "À la somme des deux énergies potentielles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "W(A→B) = q·VA − q·VB = Ep(A) − Ep(B) : c'est la diminution de l'énergie potentielle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : W = Ep(A) − Ep(B)."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q4",
@@ -847,16 +824,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q5",
-          "type": "mcq",
-          "prompt": "Un électron traverse une ddp de 2,4 V ; la force électrostatique effectue un travail moteur de 3,84·10⁻¹⁹ J. Ce travail, exprimé en électronvolts, vaut :",
+          "type": "fill_words",
+          "prompt": "Un électron traverse une ddp de 2,4 V ; le travail de 3,84 × 10⁻¹⁹ J reçu vaut ___ eV.",
           "options": [
-            "2,4 eV",
-            "3,84 eV",
-            "1,6 eV",
-            "240 eV"
+            "2,4",
+            "3,84",
+            "1,6"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "3,84·10⁻¹⁹ / 1,6·10⁻¹⁹ = 2,4 eV, car 1 eV = 1,6·10⁻¹⁹ J."
+          "explanation": "3,84 × 10⁻¹⁹ ÷ 1,6 × 10⁻¹⁹ = 2,4 eV."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p03_q6",
@@ -936,16 +912,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "• Énergie mécanique : en tout point de l'espace où règne le champ, c'est la somme de l'énergie cinétique et de l'énergie potentielle électrostatique de la particule.\nOn écrit $E_M = E_C + E_P$.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q1",
-            "type": "mcq",
-            "prompt": "L'énergie mécanique d'une particule chargée dans un champ électrostatique est :",
+            "type": "fill_words",
+            "prompt": "L’énergie mécanique d’une particule chargée dans un champ électrostatique est la somme de son énergie cinétique et de son énergie ___ électrostatique.",
             "options": [
-              "La somme de son énergie cinétique et de son énergie potentielle électrostatique",
-              "Son énergie cinétique uniquement",
-              "Son énergie potentielle uniquement",
-              "La différence entre le champ et la charge"
+              "potentielle",
+              "thermique",
+              "lumineuse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'énergie mécanique est la somme EM = EC + EP."
+            "explanation": "EM = ½ m v² + q V."
           }
         },
         {
@@ -978,16 +953,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "• Électronvolt (eV) : autre unité de l'énergie, adaptée aux particules chargées.\nOn calcule : 1 eV = 1 × (1,6·10⁻¹⁹ C) × (1 V) = 1,6·10⁻¹⁹ J.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q3",
-            "type": "mcq",
-            "prompt": "Un électronvolt vaut, en joules :",
+            "type": "fill_words",
+            "prompt": "Un électronvolt vaut 1,6 × 10⁻¹⁹ ___.",
             "options": [
-              "$1{,}6 \\times 10^{-19}$ J",
-              "$1{,}6$ J",
-              "$10^{-19}$ J",
-              "$3{,}84 \\times 10^{-19}$ J"
+              "J",
+              "C",
+              "V"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "1 eV est l'énergie d'une charge élémentaire traversant 1 V : 1,6·10⁻¹⁹ C × 1 V = 1,6·10⁻¹⁹ J."
+            "explanation": "1 eV = 1,6 × 10⁻¹⁹ J ; c’est une unité d’énergie."
           }
         },
         {
@@ -1041,16 +1015,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "Faut-il croire que « le champ entre les armatures d'un condensateur est uniforme quelle que soit la forme de ses armatures » ?\nC'est faux : les armatures doivent être planes et parallèles pour que le champ soit uniforme.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q6",
-            "type": "mcq",
-            "prompt": "Le champ électrostatique entre les armatures d'un condensateur est uniforme :",
+            "type": "true_false",
+            "prompt": "Le champ entre les armatures d’un condensateur est uniforme quelle que soit la forme des armatures.",
             "options": [
-              "Quelle que soit la forme des armatures",
-              "Uniquement si la tension est nulle",
-              "Uniquement pour les charges positives",
-              "Seulement si les armatures sont planes et parallèles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le champ n'est uniforme qu'entre des armatures planes et parallèles."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il n’est uniforme que si les armatures sont planes et parallèles."
           }
         },
         {
@@ -1089,16 +1061,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
       "exercises": [
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q1",
-          "type": "mcq",
-          "prompt": "L'énergie mécanique d'une particule chargée dans un champ électrostatique est :",
+          "type": "fill_words",
+          "prompt": "L’énergie mécanique d’une particule chargée dans un champ électrostatique est la somme de son énergie cinétique et de son énergie ___ électrostatique.",
           "options": [
-            "La somme de son énergie cinétique et de son énergie potentielle électrostatique",
-            "Son énergie cinétique uniquement",
-            "Son énergie potentielle uniquement",
-            "La différence entre le champ et la charge"
+            "potentielle",
+            "thermique",
+            "lumineuse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'énergie mécanique est la somme EM = EC + EP."
+          "explanation": "EM = ½ m v² + q V."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q2",
@@ -1115,16 +1086,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q3",
-          "type": "mcq",
-          "prompt": "Un électronvolt vaut, en joules :",
+          "type": "fill_words",
+          "prompt": "Un électronvolt vaut 1,6 × 10⁻¹⁹ ___.",
           "options": [
-            "$1{,}6 \\times 10^{-19}$ J",
-            "$1{,}6$ J",
-            "$10^{-19}$ J",
-            "$3{,}84 \\times 10^{-19}$ J"
+            "J",
+            "C",
+            "V"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "1 eV est l'énergie d'une charge élémentaire traversant 1 V : 1,6·10⁻¹⁹ C × 1 V = 1,6·10⁻¹⁹ J."
+          "explanation": "1 eV = 1,6 × 10⁻¹⁹ J ; c’est une unité d’énergie."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q4",
@@ -1154,16 +1124,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_q6",
-          "type": "mcq",
-          "prompt": "Le champ électrostatique entre les armatures d'un condensateur est uniforme :",
+          "type": "true_false",
+          "prompt": "Le champ entre les armatures d’un condensateur est uniforme quelle que soit la forme des armatures.",
           "options": [
-            "Quelle que soit la forme des armatures",
-            "Uniquement si la tension est nulle",
-            "Uniquement pour les charges positives",
-            "Seulement si les armatures sont planes et parallèles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le champ n'est uniforme qu'entre des armatures planes et parallèles."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il n’est uniforme que si les armatures sont planes et parallèles."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p04_relier",
@@ -1230,16 +1198,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "Piège : un énoncé donne souvent la valeur absolue de la tension, mais la ddp UAB possède un signe qu'il faut déterminer.\nLe champ $\\vec{E}$ est orienté dans le sens des potentiels décroissants : s'il va de la plaque B vers la plaque A, on en déduit VB > VA.\nDonc VA − VB < 0 et la différence de potentiel UAB est négative.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q1",
-            "type": "mcq",
-            "prompt": "Une charge est placée entre deux plaques A et B ; le champ E⃗ est dirigé de la plaque B vers la plaque A. Le signe de la différence de potentiel UAB est :",
+            "type": "fill_words",
+            "prompt": "Entre deux plaques A et B, le champ est dirigé de B vers A : la tension UAB est ___.",
             "options": [
-              "Positif, car VA > VB",
-              "Négatif, car E va vers les potentiels décroissants et VB > VA",
-              "Nul, car le pendule est à l'équilibre",
-              "Impossible à déterminer"
+              "négative",
+              "positive",
+              "nulle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "E étant dans le sens des potentiels décroissants, VB > VA, donc UAB = VA − VB < 0."
+            "correctAnswerIndex": 0,
+            "explanation": "Le champ va vers les potentiels décroissants : VB > VA, donc UAB < 0."
           }
         },
         {
@@ -1251,16 +1218,15 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "La valeur du champ se calcule par $E = \\frac{|U|}{d}$, avec |U| = 10⁴ V et d = 10 cm, soit 0,10 m.\nOn obtient un champ de 10⁵ V/m, dirigé de la plaque de plus haut potentiel vers celle de plus bas potentiel.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q2",
-            "type": "mcq",
-            "prompt": "La valeur du champ entre deux plaques parallèles soumises à |U| = 10⁴ V et distantes de d = 10 cm vaut :",
+            "type": "fill_words",
+            "prompt": "Entre deux plaques parallèles distantes de 10 cm et soumises à 10⁴ V, le champ vaut ___ V/m.",
             "options": [
-              "$10^{3}$ V/m",
-              "$10^{4}$ V/m",
-              "$10^{6}$ V/m",
-              "$10^{5}$ V/m"
+              "10⁵",
+              "10³",
+              "10⁴"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "E = |U|/d = 10⁴ / 0,10 = 10⁵ V/m."
+            "correctAnswerIndex": 0,
+            "explanation": "E = U / d = 10⁴ / 0,1 = 10⁵ V/m."
           }
         },
         {
@@ -1272,16 +1238,14 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "paragraphText": "• Équilibre d'un solide : état dans lequel la somme vectorielle des forces appliquées au solide est nulle.\nLe système est la charge q, soumise à trois forces : son poids, la tension du fil et la force électrostatique.\nÀ l'équilibre, leur somme vectorielle est nulle ; les projections donnent Fe = T sin α et P = T cos α.",
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q3",
-            "type": "mcq",
-            "prompt": "À l'équilibre du pendule électrostatique, les forces appliquées à la charge vérifient :",
+            "type": "true_false",
+            "prompt": "À l’équilibre d’un pendule électrostatique, la somme vectorielle de la force électrostatique, du poids et de la tension du fil est nulle.",
             "options": [
-              "$\\vec{F_e} + \\vec{P} + \\vec{T} = \\vec{0}$",
-              "La force électrostatique est nulle",
-              "La tension du fil est nulle",
-              "Le poids est nul"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "À l'équilibre, la somme vectorielle des trois forces (poids, tension du fil, force électrostatique) est le vecteur nul."
+            "explanation": "Vrai : c’est la condition d’équilibre d’un solide."
           }
         },
         {
@@ -1383,42 +1347,38 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
       "exercises": [
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q1",
-          "type": "mcq",
-          "prompt": "Une charge est placée entre deux plaques A et B ; le champ E⃗ est dirigé de la plaque B vers la plaque A. Le signe de la différence de potentiel UAB est :",
+          "type": "fill_words",
+          "prompt": "Entre deux plaques A et B, le champ est dirigé de B vers A : la tension UAB est ___.",
           "options": [
-            "Positif, car VA > VB",
-            "Négatif, car E va vers les potentiels décroissants et VB > VA",
-            "Nul, car le pendule est à l'équilibre",
-            "Impossible à déterminer"
+            "négative",
+            "positive",
+            "nulle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "E étant dans le sens des potentiels décroissants, VB > VA, donc UAB = VA − VB < 0."
+          "correctAnswerIndex": 0,
+          "explanation": "Le champ va vers les potentiels décroissants : VB > VA, donc UAB < 0."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q2",
-          "type": "mcq",
-          "prompt": "La valeur du champ entre deux plaques parallèles soumises à |U| = 10⁴ V et distantes de d = 10 cm vaut :",
+          "type": "fill_words",
+          "prompt": "Entre deux plaques parallèles distantes de 10 cm et soumises à 10⁴ V, le champ vaut ___ V/m.",
           "options": [
-            "$10^{3}$ V/m",
-            "$10^{4}$ V/m",
-            "$10^{6}$ V/m",
-            "$10^{5}$ V/m"
+            "10⁵",
+            "10³",
+            "10⁴"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "E = |U|/d = 10⁴ / 0,10 = 10⁵ V/m."
+          "correctAnswerIndex": 0,
+          "explanation": "E = U / d = 10⁴ / 0,1 = 10⁵ V/m."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q3",
-          "type": "mcq",
-          "prompt": "À l'équilibre du pendule électrostatique, les forces appliquées à la charge vérifient :",
+          "type": "true_false",
+          "prompt": "À l’équilibre d’un pendule électrostatique, la somme vectorielle de la force électrostatique, du poids et de la tension du fil est nulle.",
           "options": [
-            "$\\vec{F_e} + \\vec{P} + \\vec{T} = \\vec{0}$",
-            "La force électrostatique est nulle",
-            "La tension du fil est nulle",
-            "Le poids est nul"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "À l'équilibre, la somme vectorielle des trois forces (poids, tension du fil, force électrostatique) est le vecteur nul."
+          "explanation": "Vrai : c’est la condition d’équilibre d’un solide."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q4",

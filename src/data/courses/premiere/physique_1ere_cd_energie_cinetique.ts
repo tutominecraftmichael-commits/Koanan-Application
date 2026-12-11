@@ -49,16 +49,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "• Énergie cinétique : énergie qu’un solide possède du fait de sa vitesse.\nUn véhicule qui percute violemment un obstacle cause d’autant plus de dégâts que son énergie cinétique au moment du choc est grande.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p01_q1",
-            "type": "mcq",
-            "prompt": "L’énergie cinétique d’un solide est l’énergie qu’il possède :",
+            "type": "fill_words",
+            "prompt": "L’énergie cinétique est l’énergie qu’un solide possède du fait de sa ___.",
             "options": [
-              "Du fait de sa position par rapport à la Terre",
-              "Du fait de sa vitesse",
-              "Du fait de sa température",
-              "Du fait de sa charge électrique"
+              "vitesse",
+              "position",
+              "température"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’énergie cinétique est liée au mouvement, donc à la vitesse ; l’énergie liée à la position par rapport à la Terre est l’énergie potentielle de pesanteur."
+            "correctAnswerIndex": 0,
+            "explanation": "L’énergie liée à la position est l’énergie potentielle."
           }
         },
         {
@@ -112,16 +111,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : une bille de masse m = 250 g se déplace sur une route rectiligne à la vitesse V = 2 m/s.\nAprès conversion de la masse en kilogrammes (0,25 kg), le calcul donne une énergie cinétique de $0{,}5$ J.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p01_q4",
-            "type": "mcq",
-            "prompt": "L’énergie cinétique de la bille de masse 250 g se déplaçant à 2 m/s vaut :",
+            "type": "fill_words",
+            "prompt": "Une bille de 250 g qui roule à 2 m/s a une énergie cinétique de ___ J.",
             "options": [
-              "$0{,}25$ J",
-              "$1$ J",
-              "$2$ J",
-              "$0{,}5$ J"
+              "0,5",
+              "1",
+              "0,25"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec m = $0{,}25$ kg : $E_c = \\frac{1}{2} \\times 0{,}25 \\times 2^2 = 0{,}5$ J."
+            "correctAnswerIndex": 0,
+            "explanation": "Ec = ½ × 0,25 × 2² = 0,5 J."
           }
         },
         {
@@ -133,16 +131,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Parce que la vitesse est au carré dans l’expression, doubler la vitesse ne double pas l’énergie cinétique.\nElle la multiplie par quatre, ce qui explique la gravité des chocs à vive allure sur la route.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p01_q5",
-            "type": "mcq",
-            "prompt": "Si la vitesse d’un solide double, son énergie cinétique est multipliée par :",
+            "type": "true_false",
+            "prompt": "Si la vitesse d’un solide double, son énergie cinétique est multipliée par 4.",
             "options": [
-              "2",
-              "4",
-              "8",
-              "Elle ne change pas"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La vitesse intervient au carré : $2^2 = 4$, donc $E_c$ est multipliée par 4."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Ec dépend du carré de la vitesse (2² = 4)."
           }
         },
         {
@@ -202,16 +198,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q1",
-          "type": "mcq",
-          "prompt": "L’énergie cinétique d’un solide est l’énergie qu’il possède :",
+          "type": "fill_words",
+          "prompt": "L’énergie cinétique est l’énergie qu’un solide possède du fait de sa ___.",
           "options": [
-            "Du fait de sa position par rapport à la Terre",
-            "Du fait de sa vitesse",
-            "Du fait de sa température",
-            "Du fait de sa charge électrique"
+            "vitesse",
+            "position",
+            "température"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’énergie cinétique est liée au mouvement, donc à la vitesse ; l’énergie liée à la position par rapport à la Terre est l’énergie potentielle de pesanteur."
+          "correctAnswerIndex": 0,
+          "explanation": "L’énergie liée à la position est l’énergie potentielle."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q2",
@@ -241,29 +236,26 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q4",
-          "type": "mcq",
-          "prompt": "L’énergie cinétique de la bille de masse 250 g se déplaçant à 2 m/s vaut :",
+          "type": "fill_words",
+          "prompt": "Une bille de 250 g qui roule à 2 m/s a une énergie cinétique de ___ J.",
           "options": [
-            "$0{,}25$ J",
-            "$1$ J",
-            "$2$ J",
-            "$0{,}5$ J"
+            "0,5",
+            "1",
+            "0,25"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec m = $0{,}25$ kg : $E_c = \\frac{1}{2} \\times 0{,}25 \\times 2^2 = 0{,}5$ J."
+          "correctAnswerIndex": 0,
+          "explanation": "Ec = ½ × 0,25 × 2² = 0,5 J."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q5",
-          "type": "mcq",
-          "prompt": "Si la vitesse d’un solide double, son énergie cinétique est multipliée par :",
+          "type": "true_false",
+          "prompt": "Si la vitesse d’un solide double, son énergie cinétique est multipliée par 4.",
           "options": [
-            "2",
-            "4",
-            "8",
-            "Elle ne change pas"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La vitesse intervient au carré : $2^2 = 4$, donc $E_c$ est multipliée par 4."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Ec dépend du carré de la vitesse (2² = 4)."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q6",
@@ -385,16 +377,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "L’énergie cinétique de l’ensemble, à l’instant considéré, est la somme des énergies cinétiques de chacun de ses points.\nOn écrit $E_c = \\sum E_{ci} = \\sum \\frac{1}{2} m_i v_i^2$.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p02_q3",
-            "type": "mcq",
-            "prompt": "L’énergie cinétique d’un ensemble de points matériels est égale :",
+            "type": "fill_words",
+            "prompt": "L’énergie cinétique d’un ensemble de points matériels est la ___ des énergies cinétiques de ses points.",
             "options": [
-              "À la somme des énergies cinétiques de chacun de ses points",
-              "À l’énergie cinétique du point le plus rapide",
-              "Au produit des énergies cinétiques de ses points",
-              "À la moyenne des vitesses de ses points"
+              "somme",
+              "moyenne",
+              "plus grande"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On additionne les énergies de tous les points : $E_c = \\sum E_{ci} = \\sum \\frac{1}{2} m_i v_i^2$."
+            "explanation": "Ec = Σ ½ mᵢ vᵢ²."
           }
         },
         {
@@ -406,16 +397,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Appliquons l’expression à un point matériel de masse 2 kg animé d’une vitesse de 3 m/s.\nSon énergie cinétique vaut $\\frac{1}{2} \\times 2 \\times 3^2$, soit 9 J, qui entrerait ensuite dans la somme de l’ensemble.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p02_q4",
-            "type": "mcq",
-            "prompt": "L’énergie cinétique d’un point matériel de masse 2 kg et de vitesse 3 m/s vaut :",
+            "type": "fill_words",
+            "prompt": "Un point matériel de 2 kg qui se déplace à 3 m/s a une énergie cinétique de ___ J.",
             "options": [
-              "3 J",
-              "6 J",
-              "9 J",
-              "18 J"
+              "9",
+              "6",
+              "18"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$E_c = \\frac{1}{2} \\times 2 \\times 3^2 = 9$ J."
+            "correctAnswerIndex": 0,
+            "explanation": "Ec = ½ × 2 × 3² = 9 J."
           }
         },
         {
@@ -427,16 +417,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Pour un ensemble de points animés de vitesses différentes, il est faux de calculer l’énergie avec la masse totale et une seule vitesse.\nChaque point contribue avec sa propre vitesse : c’est pour cela que la formule est une somme.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p02_q5",
-            "type": "mcq",
-            "prompt": "Pour un ensemble de points de vitesses différentes, le calcul correct de l’énergie cinétique consiste à :",
+            "type": "true_false",
+            "prompt": "Pour des points de vitesses différentes, on calcule l’énergie cinétique de l’ensemble avec la masse totale et la vitesse moyenne.",
             "options": [
-              "Prendre la masse totale et la plus grande vitesse",
-              "Prendre la masse totale et la vitesse moyenne",
-              "Calculer l’énergie de chaque point puis les additionner",
-              "Prendre uniquement le point le plus lourd"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La formule est une somme sur tous les points : chaque terme $\\frac{1}{2} m_i v_i^2$ utilise la masse et la vitesse du point concerné."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on calcule l’énergie cinétique de chaque point, puis on les additionne."
           }
         },
         {
@@ -522,42 +510,38 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p02_q3",
-          "type": "mcq",
-          "prompt": "L’énergie cinétique d’un ensemble de points matériels est égale :",
+          "type": "fill_words",
+          "prompt": "L’énergie cinétique d’un ensemble de points matériels est la ___ des énergies cinétiques de ses points.",
           "options": [
-            "À la somme des énergies cinétiques de chacun de ses points",
-            "À l’énergie cinétique du point le plus rapide",
-            "Au produit des énergies cinétiques de ses points",
-            "À la moyenne des vitesses de ses points"
+            "somme",
+            "moyenne",
+            "plus grande"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On additionne les énergies de tous les points : $E_c = \\sum E_{ci} = \\sum \\frac{1}{2} m_i v_i^2$."
+          "explanation": "Ec = Σ ½ mᵢ vᵢ²."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p02_q4",
-          "type": "mcq",
-          "prompt": "L’énergie cinétique d’un point matériel de masse 2 kg et de vitesse 3 m/s vaut :",
+          "type": "fill_words",
+          "prompt": "Un point matériel de 2 kg qui se déplace à 3 m/s a une énergie cinétique de ___ J.",
           "options": [
-            "3 J",
-            "6 J",
-            "9 J",
-            "18 J"
+            "9",
+            "6",
+            "18"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$E_c = \\frac{1}{2} \\times 2 \\times 3^2 = 9$ J."
+          "correctAnswerIndex": 0,
+          "explanation": "Ec = ½ × 2 × 3² = 9 J."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p02_q5",
-          "type": "mcq",
-          "prompt": "Pour un ensemble de points de vitesses différentes, le calcul correct de l’énergie cinétique consiste à :",
+          "type": "true_false",
+          "prompt": "Pour des points de vitesses différentes, on calcule l’énergie cinétique de l’ensemble avec la masse totale et la vitesse moyenne.",
           "options": [
-            "Prendre la masse totale et la plus grande vitesse",
-            "Prendre la masse totale et la vitesse moyenne",
-            "Calculer l’énergie de chaque point puis les additionner",
-            "Prendre uniquement le point le plus lourd"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La formule est une somme sur tous les points : chaque terme $\\frac{1}{2} m_i v_i^2$ utilise la masse et la vitesse du point concerné."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on calcule l’énergie cinétique de chaque point, puis on les additionne."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p02_q6",
@@ -647,16 +631,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "• Moment d’inertie : grandeur caractéristique d’un solide en rotation, notée $J_\\Delta = \\sum m_i r_i^2$ pour l’axe $\\Delta$.\nElle dépend de la répartition des masses qui constituent le solide autour de l’axe de rotation.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p03_q1",
-            "type": "mcq",
-            "prompt": "Le moment d’inertie d’un solide par rapport à un axe dépend :",
+            "type": "true_false",
+            "prompt": "Le moment d’inertie d’un solide dépend de la répartition de ses masses autour de l’axe.",
             "options": [
-              "De sa vitesse angulaire uniquement",
-              "De la répartition des masses du solide autour de l’axe",
-              "De la durée de rotation",
-              "De la température du solide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$J_\\Delta = \\sum m_i r_i^2$ ne contient que les masses et leurs distances à l’axe : c’est une grandeur caractéristique du solide, liée à la répartition de ses masses autour de $\\Delta$."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : plus la masse est loin de l’axe, plus le moment d’inertie est grand."
           }
         },
         {
@@ -668,16 +650,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Dans un solide en rotation, tous les points ont la même vitesse angulaire $\\omega$ à l’instant considéré.\nEn revanche, leurs vitesses linéaires diffèrent selon leur distance à l’axe : $v_i = r_i \\omega$.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour les points d’un solide en rotation autour d’un axe fixe, la grandeur commune à l’instant considéré est :",
+            "type": "fill_words",
+            "prompt": "Dans un solide en rotation autour d’un axe fixe, tous les points ont, à un instant donné, la même vitesse ___.",
             "options": [
-              "La vitesse linéaire",
-              "Le rayon des trajectoires",
-              "La vitesse angulaire $\\omega$",
-              "La masse"
+              "angulaire",
+              "linéaire",
+              "initiale"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le solide tourne d’un seul bloc : $\\omega$ a la même valeur pour chaque point matériel, alors que $v_i = r_i \\omega$ dépend de $r_i$."
+            "correctAnswerIndex": 0,
+            "explanation": "Leur vitesse linéaire v = ω × r dépend de leur distance à l’axe."
           }
         },
         {
@@ -752,16 +733,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Voici les unités de l’expression de rotation.\n• L’énergie cinétique $E_c$ s’exprime en joules (J).\n• La vitesse angulaire $\\omega$ s’exprime en radians par seconde (rad/s).\n• Le moment d’inertie $J_\\Delta$ s’exprime en kilogrammes mètres carrés (kg·m²).",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p03_q6",
-            "type": "mcq",
-            "prompt": "L’unité du moment d’inertie $J_\\Delta$ est :",
+            "type": "fill_words",
+            "prompt": "Le moment d’inertie s’exprime en kilogramme ___.",
             "options": [
-              "Le kilogramme (kg)",
-              "Le kilogramme mètre carré (kg·m²)",
-              "Le joule (J)",
-              "Le radian par seconde (rad/s)"
+              "mètre carré",
+              "mètre",
+              "par seconde"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$J_\\Delta = \\sum m_i r_i^2$ est une masse multipliée par une distance au carré : il s’exprime en kg·m²."
+            "correctAnswerIndex": 0,
+            "explanation": "Unité : kg·m²."
           }
         },
         {
@@ -800,29 +780,26 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_q1",
-          "type": "mcq",
-          "prompt": "Le moment d’inertie d’un solide par rapport à un axe dépend :",
+          "type": "true_false",
+          "prompt": "Le moment d’inertie d’un solide dépend de la répartition de ses masses autour de l’axe.",
           "options": [
-            "De sa vitesse angulaire uniquement",
-            "De la répartition des masses du solide autour de l’axe",
-            "De la durée de rotation",
-            "De la température du solide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$J_\\Delta = \\sum m_i r_i^2$ ne contient que les masses et leurs distances à l’axe : c’est une grandeur caractéristique du solide, liée à la répartition de ses masses autour de $\\Delta$."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : plus la masse est loin de l’axe, plus le moment d’inertie est grand."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour les points d’un solide en rotation autour d’un axe fixe, la grandeur commune à l’instant considéré est :",
+          "type": "fill_words",
+          "prompt": "Dans un solide en rotation autour d’un axe fixe, tous les points ont, à un instant donné, la même vitesse ___.",
           "options": [
-            "La vitesse linéaire",
-            "Le rayon des trajectoires",
-            "La vitesse angulaire $\\omega$",
-            "La masse"
+            "angulaire",
+            "linéaire",
+            "initiale"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le solide tourne d’un seul bloc : $\\omega$ a la même valeur pour chaque point matériel, alors que $v_i = r_i \\omega$ dépend de $r_i$."
+          "correctAnswerIndex": 0,
+          "explanation": "Leur vitesse linéaire v = ω × r dépend de leur distance à l’axe."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_q3",
@@ -865,16 +842,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_q6",
-          "type": "mcq",
-          "prompt": "L’unité du moment d’inertie $J_\\Delta$ est :",
+          "type": "fill_words",
+          "prompt": "Le moment d’inertie s’exprime en kilogramme ___.",
           "options": [
-            "Le kilogramme (kg)",
-            "Le kilogramme mètre carré (kg·m²)",
-            "Le joule (J)",
-            "Le radian par seconde (rad/s)"
+            "mètre carré",
+            "mètre",
+            "par seconde"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$J_\\Delta = \\sum m_i r_i^2$ est une masse multipliée par une distance au carré : il s’exprime en kg·m²."
+          "correctAnswerIndex": 0,
+          "explanation": "Unité : kg·m²."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_relier",
@@ -957,16 +933,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Le théorème est énoncé dans un référentiel galiléen : c’est une condition d’application à ne pas oublier.\nSans ce cadre, la relation entre variation d’énergie cinétique et travaux des forces extérieures n’est pas garantie.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p04_q2",
-            "type": "mcq",
-            "prompt": "Le théorème de l’énergie cinétique s’applique dans :",
+            "type": "true_false",
+            "prompt": "Le théorème de l’énergie cinétique s’applique dans n’importe quel référentiel.",
             "options": [
-              "N’importe quel référentiel",
-              "Un référentiel lié au solide",
-              "Un référentiel galiléen",
-              "Uniquement un référentiel en rotation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’énoncé du théorème commence par « Dans un référentiel galiléen » : c’est sa condition de validité."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il s’applique dans un référentiel galiléen."
           }
         },
         {
@@ -999,16 +973,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "La somme du théorème est algébrique : chaque travail compte avec son signe.\nUn travail moteur, comme celui du poids pendant une descente, est positif ; un travail résistant, comme celui des frottements, est négatif.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans le théorème de l’énergie cinétique, les travaux des forces extérieures sont additionnés :",
+            "type": "fill_words",
+            "prompt": "Dans le théorème de l’énergie cinétique, les travaux des forces extérieures sont additionnés ___.",
             "options": [
-              "En valeur absolue",
-              "Algébriquement, chacun avec son signe",
-              "En ne gardant que les travaux positifs",
-              "En ne gardant que le plus grand"
+              "algébriquement",
+              "en valeur absolue",
+              "au carré"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’énoncé parle de « somme algébrique » : un travail résistant, négatif, diminue la somme."
+            "correctAnswerIndex": 0,
+            "explanation": "Un travail résistant (frottements) compte avec un signe moins."
           }
         },
         {
@@ -1020,16 +993,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Le théorème fait intervenir toutes les forces extérieures, y compris les frottements quand ils existent.\nOublier le travail des frottements fausse la variation d’énergie cinétique : une bille qui glisse dans une cuvette arrive au fond moins vite que la vitesse prévue sans frottements.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p04_q5",
-            "type": "mcq",
-            "prompt": "Dans la somme des travaux du théorème, on doit inclure :",
+            "type": "fill_words",
+            "prompt": "Dans le théorème de l’énergie cinétique, on inclut toutes les forces ___, frottements compris.",
             "options": [
-              "Seulement le poids",
-              "Seulement les forces motrices",
-              "Toutes les forces extérieures, frottements compris s’ils existent",
-              "Seulement la réaction de la piste"
+              "extérieures",
+              "intérieures",
+              "motrices"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’énoncé vise « toutes les forces extérieures appliquées » entre les deux instants."
+            "correctAnswerIndex": 0,
+            "explanation": "ΔEc = somme des travaux des forces extérieures."
           }
         },
         {
@@ -1102,16 +1074,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p04_q2",
-          "type": "mcq",
-          "prompt": "Le théorème de l’énergie cinétique s’applique dans :",
+          "type": "true_false",
+          "prompt": "Le théorème de l’énergie cinétique s’applique dans n’importe quel référentiel.",
           "options": [
-            "N’importe quel référentiel",
-            "Un référentiel lié au solide",
-            "Un référentiel galiléen",
-            "Uniquement un référentiel en rotation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’énoncé du théorème commence par « Dans un référentiel galiléen » : c’est sa condition de validité."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il s’applique dans un référentiel galiléen."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p04_q3",
@@ -1128,29 +1098,27 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans le théorème de l’énergie cinétique, les travaux des forces extérieures sont additionnés :",
+          "type": "fill_words",
+          "prompt": "Dans le théorème de l’énergie cinétique, les travaux des forces extérieures sont additionnés ___.",
           "options": [
-            "En valeur absolue",
-            "Algébriquement, chacun avec son signe",
-            "En ne gardant que les travaux positifs",
-            "En ne gardant que le plus grand"
+            "algébriquement",
+            "en valeur absolue",
+            "au carré"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’énoncé parle de « somme algébrique » : un travail résistant, négatif, diminue la somme."
+          "correctAnswerIndex": 0,
+          "explanation": "Un travail résistant (frottements) compte avec un signe moins."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p04_q5",
-          "type": "mcq",
-          "prompt": "Dans la somme des travaux du théorème, on doit inclure :",
+          "type": "fill_words",
+          "prompt": "Dans le théorème de l’énergie cinétique, on inclut toutes les forces ___, frottements compris.",
           "options": [
-            "Seulement le poids",
-            "Seulement les forces motrices",
-            "Toutes les forces extérieures, frottements compris s’ils existent",
-            "Seulement la réaction de la piste"
+            "extérieures",
+            "intérieures",
+            "motrices"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’énoncé vise « toutes les forces extérieures appliquées » entre les deux instants."
+          "correctAnswerIndex": 0,
+          "explanation": "ΔEc = somme des travaux des forces extérieures."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p04_q6",
@@ -1231,16 +1199,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "• Application du théorème : étude d’un trajet précis, entre deux positions bien choisies, avec l’inventaire complet des forces sur ce trajet.\nDans l’activité, la piste est découpée en deux trajets distincts, AB incliné puis BC horizontal, car les forces n’y sont pas les mêmes.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans l’activité de la piste ABC, le théorème est appliqué séparément sur AB puis sur BC car :",
+            "type": "fill_words",
+            "prompt": "Sur une piste ABC, on applique le théorème séparément sur AB puis sur BC, car les ___ ne sont pas les mêmes sur les deux trajets.",
             "options": [
-              "La masse change entre les deux parties",
-              "Les forces en jeu ne sont pas les mêmes sur les deux trajets",
-              "La pesanteur change",
-              "Le théorème ne vaut que sur 20 m"
+              "forces",
+              "masses",
+              "unités"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sur AB on cherche la vitesse avec le travail du poids ; sur BC interviennent en plus les frottements qui arrêtent l’objet."
+            "correctAnswerIndex": 0,
+            "explanation": "Par exemple, il y a des frottements sur BC mais pas sur AB."
           }
         },
         {
@@ -1294,16 +1261,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : une bille de 100 g est lâchée sans vitesse du bord d’une cuvette demi-sphérique de rayon $0{,}5$ m (g = 10 N/kg). Sans frottements, elle devrait atteindre le fond à $\\sqrt{2gR} = 3{,}16$ m/s.\nElle n’y arrive qu’à 2,5 m/s : on conclut que la bille est bien soumise à des forces de frottement.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p05_q4",
-            "type": "mcq",
-            "prompt": "Une bille lâchée du bord d’une cuvette de rayon 0,5 m devrait arriver au fond à 3,16 m/s sans frottements. Si sa vitesse réelle au fond n’est que de 2,5 m/s, on conclut que :",
+            "type": "true_false",
+            "prompt": "Une bille arrive au fond d’une cuvette moins vite que prévu sans frottements : elle est donc soumise à des forces de frottement.",
             "options": [
-              "Le théorème est faux",
-              "La masse a diminué",
-              "La pesanteur a changé",
-              "La bille est soumise à des forces de frottement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sans frottements, seul le poids travaille et la bille atteindrait 3,16 m/s. Une vitesse plus faible signifie qu’un travail négatif supplémentaire s’exerce : celui des forces de frottement."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le travail négatif des frottements réduit son énergie cinétique."
           }
         },
         {
@@ -1336,16 +1301,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "paragraphText": "Toute application du théorème suit la même démarche ordonnée.\n• Préciser le système.\n• Faire l’inventaire des forces.\n• Écrire le théorème entre les deux positions.\n• Isoler l’inconnue et faire l’application numérique.",
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p05_q6",
-            "type": "mcq",
-            "prompt": "Dans la démarche d’application du théorème de l’énergie cinétique, la première étape est de :",
+            "type": "fill_words",
+            "prompt": "Pour appliquer le théorème de l’énergie cinétique, on commence par préciser le ___ étudié.",
             "options": [
-              "Faire l’application numérique",
-              "Préciser le système étudié",
-              "Calculer la vitesse finale",
-              "Négliger les frottements"
+              "système",
+              "résultat",
+              "calcul"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On commence toujours par « Système : … », puis l’inventaire des forces : sans système défini, on ne sait pas quelles forces sont extérieures."
+            "correctAnswerIndex": 0,
+            "explanation": "Ensuite : les forces, les deux instants, puis le calcul."
           }
         },
         {
@@ -1384,16 +1348,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans l’activité de la piste ABC, le théorème est appliqué séparément sur AB puis sur BC car :",
+          "type": "fill_words",
+          "prompt": "Sur une piste ABC, on applique le théorème séparément sur AB puis sur BC, car les ___ ne sont pas les mêmes sur les deux trajets.",
           "options": [
-            "La masse change entre les deux parties",
-            "Les forces en jeu ne sont pas les mêmes sur les deux trajets",
-            "La pesanteur change",
-            "Le théorème ne vaut que sur 20 m"
+            "forces",
+            "masses",
+            "unités"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sur AB on cherche la vitesse avec le travail du poids ; sur BC interviennent en plus les frottements qui arrêtent l’objet."
+          "correctAnswerIndex": 0,
+          "explanation": "Par exemple, il y a des frottements sur BC mais pas sur AB."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p05_q2",
@@ -1423,16 +1386,14 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p05_q4",
-          "type": "mcq",
-          "prompt": "Une bille lâchée du bord d’une cuvette de rayon 0,5 m devrait arriver au fond à 3,16 m/s sans frottements. Si sa vitesse réelle au fond n’est que de 2,5 m/s, on conclut que :",
+          "type": "true_false",
+          "prompt": "Une bille arrive au fond d’une cuvette moins vite que prévu sans frottements : elle est donc soumise à des forces de frottement.",
           "options": [
-            "Le théorème est faux",
-            "La masse a diminué",
-            "La pesanteur a changé",
-            "La bille est soumise à des forces de frottement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sans frottements, seul le poids travaille et la bille atteindrait 3,16 m/s. Une vitesse plus faible signifie qu’un travail négatif supplémentaire s’exerce : celui des forces de frottement."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le travail négatif des frottements réduit son énergie cinétique."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p05_q5",
@@ -1449,16 +1410,15 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p05_q6",
-          "type": "mcq",
-          "prompt": "Dans la démarche d’application du théorème de l’énergie cinétique, la première étape est de :",
+          "type": "fill_words",
+          "prompt": "Pour appliquer le théorème de l’énergie cinétique, on commence par préciser le ___ étudié.",
           "options": [
-            "Faire l’application numérique",
-            "Préciser le système étudié",
-            "Calculer la vitesse finale",
-            "Négliger les frottements"
+            "système",
+            "résultat",
+            "calcul"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On commence toujours par « Système : … », puis l’inventaire des forces : sans système défini, on ne sait pas quelles forces sont extérieures."
+          "correctAnswerIndex": 0,
+          "explanation": "Ensuite : les forces, les deux instants, puis le calcul."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p05_relier",

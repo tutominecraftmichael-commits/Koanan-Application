@@ -85,16 +85,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Les lentilles convergentes sont les lentilles minces à bords minces.\nLeur épaisseur est plus grande au centre que sur les bords : c'est le critère qui permet de les reconnaître.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q3",
-            "type": "mcq",
-            "prompt": "Une lentille convergente est une lentille mince :",
+            "type": "fill_words",
+            "prompt": "Une lentille convergente est une lentille à bords ___.",
             "options": [
-              "À bords épais",
-              "D'épaisseur uniforme",
-              "À bords minces, plus épaisse au centre qu'aux bords",
-              "Toujours utilisée en loupe"
+              "minces",
+              "épais",
+              "plats"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une lentille convergente a des bords minces : elle est plus épaisse au centre qu'aux bords."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle est plus épaisse au centre qu’aux bords."
           }
         },
         {
@@ -127,16 +126,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Les verres correcteurs des lunettes sont des lentilles minces.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q5",
-            "type": "mcq",
-            "prompt": "Les verres correcteurs des lunettes sont :",
+            "type": "true_false",
+            "prompt": "Les verres correcteurs des lunettes sont des lentilles minces.",
             "options": [
-              "Des miroirs minces",
-              "Des lentilles minces",
-              "Des prismes",
-              "Des lentilles épaisses par définition"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les verres de lunettes sont des lentilles minces : des milieux transparents limités par deux calottes sphériques, ou par une calotte et un plan."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : convergentes ou divergentes selon le défaut de l’œil."
           }
         },
         {
@@ -148,16 +145,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Piège fréquent : confondre les deux profils. Il faut retenir l'association complète : centre épais et bords minces pour la convergente, centre mince et bords épais pour la divergente.\nUne lentille de vergence négative, par exemple, est divergente : elle a donc des bords épais.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p01_q6",
-            "type": "mcq",
-            "prompt": "Une lentille dont l'épaisseur est plus grande à ses bords qu'à son centre est :",
+            "type": "fill_words",
+            "prompt": "Une lentille plus épaisse à ses bords qu’à son centre est ___.",
             "options": [
-              "Convergente",
-              "Une loupe dans tous les cas",
-              "Divergente",
-              "Une lentille à capacité variable"
+              "divergente",
+              "convergente",
+              "plane"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une épaisseur plus grande aux bords qu'au centre, c'est le profil d'une lentille divergente."
+            "correctAnswerIndex": 0,
+            "explanation": "Lentille à bords épais = divergente."
           }
         },
         {
@@ -222,16 +218,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q3",
-          "type": "mcq",
-          "prompt": "Une lentille convergente est une lentille mince :",
+          "type": "fill_words",
+          "prompt": "Une lentille convergente est une lentille à bords ___.",
           "options": [
-            "À bords épais",
-            "D'épaisseur uniforme",
-            "À bords minces, plus épaisse au centre qu'aux bords",
-            "Toujours utilisée en loupe"
+            "minces",
+            "épais",
+            "plats"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une lentille convergente a des bords minces : elle est plus épaisse au centre qu'aux bords."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle est plus épaisse au centre qu’aux bords."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q4",
@@ -248,29 +243,26 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q5",
-          "type": "mcq",
-          "prompt": "Les verres correcteurs des lunettes sont :",
+          "type": "true_false",
+          "prompt": "Les verres correcteurs des lunettes sont des lentilles minces.",
           "options": [
-            "Des miroirs minces",
-            "Des lentilles minces",
-            "Des prismes",
-            "Des lentilles épaisses par définition"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les verres de lunettes sont des lentilles minces : des milieux transparents limités par deux calottes sphériques, ou par une calotte et un plan."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : convergentes ou divergentes selon le défaut de l’œil."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_q6",
-          "type": "mcq",
-          "prompt": "Une lentille dont l'épaisseur est plus grande à ses bords qu'à son centre est :",
+          "type": "fill_words",
+          "prompt": "Une lentille plus épaisse à ses bords qu’à son centre est ___.",
           "options": [
-            "Convergente",
-            "Une loupe dans tous les cas",
-            "Divergente",
-            "Une lentille à capacité variable"
+            "divergente",
+            "convergente",
+            "plane"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une épaisseur plus grande aux bords qu'au centre, c'est le profil d'une lentille divergente."
+          "correctAnswerIndex": 0,
+          "explanation": "Lentille à bords épais = divergente."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p01_relier",
@@ -347,16 +339,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Propriété fondamentale du centre optique : tout rayon incident passant par le centre optique d'une lentille mince n'est pas dévié.\nIl traverse donc la lentille en ligne droite : c'est l'un des rayons particuliers utilisés pour construire les images.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q2",
-            "type": "mcq",
-            "prompt": "Un rayon incident qui passe par le centre optique d'une lentille mince :",
+            "type": "true_false",
+            "prompt": "Un rayon qui passe par le centre optique d’une lentille mince est dévié vers le foyer.",
             "options": [
-              "Est réfléchi par la lentille",
-              "Émerge parallèlement à l'axe dans tous les cas",
-              "N'est pas dévié",
-              "Passe nécessairement par le foyer objet"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le centre optique a une propriété fondamentale : tout rayon qui passe par O traverse la lentille en ligne droite, sans être dévié."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un rayon qui passe par le centre optique n’est pas dévié."
           }
         },
         {
@@ -368,16 +358,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Pour une lentille convergente, tous les rayons incidents parallèles à l'axe optique principal convergent en un point F' de l'axe.\nCe point est le foyer principal image ; le plan perpendiculaire à l'axe en F' est le plan focal image.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q3",
-            "type": "mcq",
-            "prompt": "Les rayons incidents parallèles à l'axe d'une lentille convergente convergent, après la lentille, en :",
+            "type": "fill_words",
+            "prompt": "Les rayons parallèles à l’axe d’une lentille convergente convergent, après la lentille, au foyer principal ___.",
             "options": [
-              "Le centre optique O",
-              "Le foyer principal image F'",
-              "Le foyer principal objet F",
-              "Aucun point particulier"
+              "image",
+              "objet",
+              "secondaire"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, le foyer principal image F' est le point de l'axe où convergent, après la lentille, tous les rayons incidents parallèles à l'axe."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce point est noté F’."
           }
         },
         {
@@ -389,16 +378,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Le foyer principal objet F est le point de l'axe tel que tout rayon incident passant par F émerge parallèlement à l'axe optique.\nLes foyers objet et image d'une lentille convergente sont réels, et les distances OF et OF' sont égales.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p02_q4",
-            "type": "mcq",
-            "prompt": "Un rayon incident passant par le foyer principal objet F d'une lentille convergente émerge :",
+            "type": "fill_words",
+            "prompt": "Un rayon passant par le foyer objet F d’une lentille convergente émerge ___ à l’axe optique.",
             "options": [
-              "Par le centre optique",
-              "Perpendiculairement à l'axe",
-              "En repassant par F'",
-              "Parallèlement à l'axe optique"
+              "parallèlement",
+              "perpendiculairement",
+              "symétriquement"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition du foyer principal objet F, tout rayon incident qui passe par F émerge parallèlement à l'axe optique. C'est la propriété réciproque de celle du foyer image."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est le trajet inverse d’un rayon parallèle qui passe par F’."
           }
         },
         {
@@ -513,42 +501,38 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q2",
-          "type": "mcq",
-          "prompt": "Un rayon incident qui passe par le centre optique d'une lentille mince :",
+          "type": "true_false",
+          "prompt": "Un rayon qui passe par le centre optique d’une lentille mince est dévié vers le foyer.",
           "options": [
-            "Est réfléchi par la lentille",
-            "Émerge parallèlement à l'axe dans tous les cas",
-            "N'est pas dévié",
-            "Passe nécessairement par le foyer objet"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le centre optique a une propriété fondamentale : tout rayon qui passe par O traverse la lentille en ligne droite, sans être dévié."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un rayon qui passe par le centre optique n’est pas dévié."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q3",
-          "type": "mcq",
-          "prompt": "Les rayons incidents parallèles à l'axe d'une lentille convergente convergent, après la lentille, en :",
+          "type": "fill_words",
+          "prompt": "Les rayons parallèles à l’axe d’une lentille convergente convergent, après la lentille, au foyer principal ___.",
           "options": [
-            "Le centre optique O",
-            "Le foyer principal image F'",
-            "Le foyer principal objet F",
-            "Aucun point particulier"
+            "image",
+            "objet",
+            "secondaire"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, le foyer principal image F' est le point de l'axe où convergent, après la lentille, tous les rayons incidents parallèles à l'axe."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce point est noté F’."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q4",
-          "type": "mcq",
-          "prompt": "Un rayon incident passant par le foyer principal objet F d'une lentille convergente émerge :",
+          "type": "fill_words",
+          "prompt": "Un rayon passant par le foyer objet F d’une lentille convergente émerge ___ à l’axe optique.",
           "options": [
-            "Par le centre optique",
-            "Perpendiculairement à l'axe",
-            "En repassant par F'",
-            "Parallèlement à l'axe optique"
+            "parallèlement",
+            "perpendiculairement",
+            "symétriquement"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition du foyer principal objet F, tout rayon incident qui passe par F émerge parallèlement à l'axe optique. C'est la propriété réciproque de celle du foyer image."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est le trajet inverse d’un rayon parallèle qui passe par F’."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p02_q5",
@@ -675,16 +659,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Par convention, l'axe principal est orienté dans le sens de la propagation de la lumière.\nC'est cette convention qui donne leurs signes à toutes les distances algébriques de la leçon : $\\overline{OA}$, $\\overline{OA'}$ et $\\overline{OF'}$.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p03_q2",
-            "type": "mcq",
-            "prompt": "Par convention, l'axe principal d'une lentille est orienté :",
+            "type": "fill_words",
+            "prompt": "Par convention, l’axe principal d’une lentille est orienté dans le sens de propagation de la ___.",
             "options": [
-              "Dans le sens de la propagation de la lumière",
-              "De la droite vers la gauche dans tous les cas",
-              "Verticalement",
-              "Dans le sens opposé à la lumière"
+              "lumière",
+              "chaleur",
+              "pesanteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par convention, l'axe principal est orienté dans le sens de propagation de la lumière : c'est cette convention qui donne leur signe aux distances algébriques."
+            "explanation": "Les distances mesurées dans ce sens sont positives."
           }
         },
         {
@@ -717,16 +700,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "• Vergence : inverse de la distance focale image algébrique, $C = \\frac{1}{\\overline{OF'}}$.\nSon unité est la dioptrie, de symbole δ ; la distance focale doit être exprimée en mètres.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p03_q4",
-            "type": "mcq",
-            "prompt": "L'unité de la vergence d'une lentille est :",
+            "type": "fill_words",
+            "prompt": "La vergence d’une lentille s’exprime en ___.",
             "options": [
-              "Le mètre (m)",
-              "La dioptrie (δ)",
-              "Le farad (F)",
-              "Le watt (W)"
+              "dioptries",
+              "mètres",
+              "farads"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La vergence s'exprime en dioptries, de symbole δ (avec la distance focale en mètres)."
+            "correctAnswerIndex": 0,
+            "explanation": "C = 1 / OF’, avec OF’ en mètres ; symbole δ."
           }
         },
         {
@@ -738,16 +720,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Piège : la vergence n'est pas toujours positive ; son signe fait partie de la réponse et distingue les deux types de lentilles.\nAvec la convention d'orientation, $\\overline{OF'}$ est positive pour une lentille convergente, dont le foyer image est réel et situé après la lentille.\nElle est négative pour une lentille divergente : la vergence d'une convergente est donc positive et celle d'une divergente négative.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p03_q5",
-            "type": "mcq",
-            "prompt": "La vergence d'une lentille divergente est :",
+            "type": "true_false",
+            "prompt": "La vergence d’une lentille divergente est négative.",
             "options": [
-              "Positive",
-              "Nulle",
-              "Toujours égale à celle d'une convergente",
-              "Négative"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour une divergente, OF' est négative ; comme C = 1/OF', la vergence est négative."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : celle d’une lentille convergente est positive."
           }
         },
         {
@@ -820,16 +800,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q2",
-          "type": "mcq",
-          "prompt": "Par convention, l'axe principal d'une lentille est orienté :",
+          "type": "fill_words",
+          "prompt": "Par convention, l’axe principal d’une lentille est orienté dans le sens de propagation de la ___.",
           "options": [
-            "Dans le sens de la propagation de la lumière",
-            "De la droite vers la gauche dans tous les cas",
-            "Verticalement",
-            "Dans le sens opposé à la lumière"
+            "lumière",
+            "chaleur",
+            "pesanteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par convention, l'axe principal est orienté dans le sens de propagation de la lumière : c'est cette convention qui donne leur signe aux distances algébriques."
+          "explanation": "Les distances mesurées dans ce sens sont positives."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q3",
@@ -846,29 +825,26 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q4",
-          "type": "mcq",
-          "prompt": "L'unité de la vergence d'une lentille est :",
+          "type": "fill_words",
+          "prompt": "La vergence d’une lentille s’exprime en ___.",
           "options": [
-            "Le mètre (m)",
-            "La dioptrie (δ)",
-            "Le farad (F)",
-            "Le watt (W)"
+            "dioptries",
+            "mètres",
+            "farads"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La vergence s'exprime en dioptries, de symbole δ (avec la distance focale en mètres)."
+          "correctAnswerIndex": 0,
+          "explanation": "C = 1 / OF’, avec OF’ en mètres ; symbole δ."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q5",
-          "type": "mcq",
-          "prompt": "La vergence d'une lentille divergente est :",
+          "type": "true_false",
+          "prompt": "La vergence d’une lentille divergente est négative.",
           "options": [
-            "Positive",
-            "Nulle",
-            "Toujours égale à celle d'une convergente",
-            "Négative"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour une divergente, OF' est négative ; comme C = 1/OF', la vergence est négative."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : celle d’une lentille convergente est positive."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p03_q6",
@@ -959,16 +935,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Pour construire l'image d'un objet, il suffit de tracer la marche de deux rayons particuliers issus du même point objet.\nOn choisit en général le rayon passant par le centre optique, qui n'est pas dévié, et le rayon parallèle à l'axe, qui passe par le foyer image ou semble en provenir.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour construire l'image d'un objet, il suffit de tracer la marche de :",
+            "type": "fill_words",
+            "prompt": "Pour construire l’image d’un objet, il suffit de tracer ___ rayons particuliers issus du même point objet.",
             "options": [
-              "Tous les rayons issus de l'objet",
-              "Un seul rayon quelconque",
-              "Deux rayons particuliers issus du même point objet",
-              "Rayons uniquement parallèles entre eux"
+              "deux",
+              "cinq",
+              "dix"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deux rayons particuliers suffisent : leur intersection donne déjà l'image du point, grâce aux propriétés connues de O, F et F'."
+            "correctAnswerIndex": 0,
+            "explanation": "L’image est à l’intersection de ces deux rayons émergents (ou de leurs prolongements)."
           }
         },
         {
@@ -980,16 +955,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Une image est réelle lorsque les rayons émergents se coupent effectivement en un point.\nDans un appareil photo, par exemple, l'image est réelle car elle peut être recueillie sur un écran : la pellicule.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q3",
-            "type": "mcq",
-            "prompt": "Une image réelle se distingue d'une image virtuelle parce qu'elle :",
+            "type": "true_false",
+            "prompt": "Une image virtuelle peut être recueillie sur un écran.",
             "options": [
-              "Peut être recueillie sur un écran",
-              "Est toujours plus grande que l'objet",
-              "Est toujours droite",
-              "Ne peut pas être observée à l'œil"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Une image réelle est formée par les rayons eux-mêmes : on peut donc la recueillir sur un écran, comme la pellicule d'un appareil photo."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : seule une image réelle peut être recueillie sur un écran."
           }
         },
         {
@@ -1022,16 +995,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Dans un appareil photo, l'objet réel placé devant la lentille convergente donne une image sur la pellicule, située après le foyer image.\nCette image est réelle et renversée par rapport à l'objet : c'est le principe de l'appareil photo.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p04_q5",
-            "type": "mcq",
-            "prompt": "Dans un appareil photo (objet réel placé devant une lentille convergente, au-delà du foyer objet), l'image obtenue sur la pellicule est :",
+            "type": "fill_words",
+            "prompt": "Dans un appareil photo, l’image obtenue sur la pellicule est réelle et ___.",
             "options": [
-              "Virtuelle et droite",
-              "Réelle et renversée",
-              "Virtuelle et renversée",
-              "Réelle et droite"
+              "renversée",
+              "droite",
+              "floue"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'image se forme sur la pellicule, donc elle est réelle ; les rayons se croisent avant de l'atteindre, donc elle est renversée."
+            "correctAnswerIndex": 0,
+            "explanation": "L’objet est au-delà du foyer objet de la lentille convergente."
           }
         },
         {
@@ -1104,29 +1076,26 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour construire l'image d'un objet, il suffit de tracer la marche de :",
+          "type": "fill_words",
+          "prompt": "Pour construire l’image d’un objet, il suffit de tracer ___ rayons particuliers issus du même point objet.",
           "options": [
-            "Tous les rayons issus de l'objet",
-            "Un seul rayon quelconque",
-            "Deux rayons particuliers issus du même point objet",
-            "Rayons uniquement parallèles entre eux"
+            "deux",
+            "cinq",
+            "dix"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deux rayons particuliers suffisent : leur intersection donne déjà l'image du point, grâce aux propriétés connues de O, F et F'."
+          "correctAnswerIndex": 0,
+          "explanation": "L’image est à l’intersection de ces deux rayons émergents (ou de leurs prolongements)."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q3",
-          "type": "mcq",
-          "prompt": "Une image réelle se distingue d'une image virtuelle parce qu'elle :",
+          "type": "true_false",
+          "prompt": "Une image virtuelle peut être recueillie sur un écran.",
           "options": [
-            "Peut être recueillie sur un écran",
-            "Est toujours plus grande que l'objet",
-            "Est toujours droite",
-            "Ne peut pas être observée à l'œil"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une image réelle est formée par les rayons eux-mêmes : on peut donc la recueillir sur un écran, comme la pellicule d'un appareil photo."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : seule une image réelle peut être recueillie sur un écran."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q4",
@@ -1143,16 +1112,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q5",
-          "type": "mcq",
-          "prompt": "Dans un appareil photo (objet réel placé devant une lentille convergente, au-delà du foyer objet), l'image obtenue sur la pellicule est :",
+          "type": "fill_words",
+          "prompt": "Dans un appareil photo, l’image obtenue sur la pellicule est réelle et ___.",
           "options": [
-            "Virtuelle et droite",
-            "Réelle et renversée",
-            "Virtuelle et renversée",
-            "Réelle et droite"
+            "renversée",
+            "droite",
+            "floue"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'image se forme sur la pellicule, donc elle est réelle ; les rayons se croisent avant de l'atteindre, donc elle est renversée."
+          "correctAnswerIndex": 0,
+          "explanation": "L’objet est au-delà du foyer objet de la lentille convergente."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p04_q6",
@@ -1254,16 +1222,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Le signe de γ donne le sens de l'image : si γ > 0, l'image est droite par rapport à l'objet.\nSi γ < 0, l'image est renversée par rapport à l'objet, comme dans l'appareil photo.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q2",
-            "type": "mcq",
-            "prompt": "Si le grandissement est négatif (γ < 0), l'image est :",
+            "type": "true_false",
+            "prompt": "Si le grandissement d’une lentille est négatif, l’image est renversée par rapport à l’objet.",
             "options": [
-              "Droite par rapport à l'objet",
-              "Renversée par rapport à l'objet",
-              "Toujours virtuelle",
-              "Toujours plus grande que l'objet"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "γ < 0 signifie que A'B' et AB sont de signes contraires : l'image est renversée. γ > 0 signifierait une image droite."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : si γ > 0, l’image est droite."
           }
         },
         {
@@ -1275,16 +1241,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Piège : pour juger la taille de l'image, c'est la valeur absolue de γ qu'il faut comparer à 1, et non son signe, qui donne le sens de l'image.\nSi la valeur absolue du grandissement est supérieure à 1, l'image est plus grande que l'objet.\nSi elle est inférieure à 1, l'image est plus petite que l'objet : par exemple |γ| ≈ 0,67 pour un objet placé à 50 cm d'une lentille de distance focale 20 cm.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q3",
-            "type": "mcq",
-            "prompt": "Si la valeur absolue du grandissement est inférieure à 1, l'image est :",
+            "type": "fill_words",
+            "prompt": "Si la valeur absolue du grandissement est inférieure à 1, l’image est plus ___ que l’objet.",
             "options": [
-              "Plus grande que l'objet",
-              "De même taille que l'objet dans tous les cas",
-              "Plus petite que l'objet",
-              "Nécessairement virtuelle"
+              "petite",
+              "grande",
+              "lumineuse"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "|γ| = A'B' / AB : si ce rapport est inférieur à 1, l'image est plus petite que l'objet."
+            "correctAnswerIndex": 0,
+            "explanation": "|γ| > 1 : image plus grande ; |γ| < 1 : image plus petite."
           }
         },
         {
@@ -1317,16 +1282,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Méthode : écrire OA et OF' avec leurs signes (objet réel à gauche : OA = −50 cm ; lentille convergente : OF' = +20 cm), puis appliquer la formule de conjugaison.\n1/OA' = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image se forme à 33 cm de la lentille, de l'autre côté que l'objet.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q5",
-            "type": "mcq",
-            "prompt": "Un objet réel est placé à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF' = +20 cm). La position de l'image est :",
+            "type": "fill_words",
+            "prompt": "Un objet est à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF’ = +20 cm). L’image se forme à OA’ ≈ ___ cm.",
             "options": [
-              "OA' = −33 cm",
-              "OA' = +33 cm",
-              "OA' = +50 cm",
-              "OA' = +20 cm"
+              "+33",
+              "−33",
+              "+20"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "1/OA' = 1/OF' + 1/OA = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image est de l'autre côté de la lentille que l'objet, elle est donc réelle."
+            "correctAnswerIndex": 0,
+            "explanation": "1/OA’ = 1/20 + 1/(−50) = 3/100, donc OA’ ≈ +33 cm."
           }
         },
         {
@@ -1399,29 +1363,26 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q2",
-          "type": "mcq",
-          "prompt": "Si le grandissement est négatif (γ < 0), l'image est :",
+          "type": "true_false",
+          "prompt": "Si le grandissement d’une lentille est négatif, l’image est renversée par rapport à l’objet.",
           "options": [
-            "Droite par rapport à l'objet",
-            "Renversée par rapport à l'objet",
-            "Toujours virtuelle",
-            "Toujours plus grande que l'objet"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "γ < 0 signifie que A'B' et AB sont de signes contraires : l'image est renversée. γ > 0 signifierait une image droite."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : si γ > 0, l’image est droite."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q3",
-          "type": "mcq",
-          "prompt": "Si la valeur absolue du grandissement est inférieure à 1, l'image est :",
+          "type": "fill_words",
+          "prompt": "Si la valeur absolue du grandissement est inférieure à 1, l’image est plus ___ que l’objet.",
           "options": [
-            "Plus grande que l'objet",
-            "De même taille que l'objet dans tous les cas",
-            "Plus petite que l'objet",
-            "Nécessairement virtuelle"
+            "petite",
+            "grande",
+            "lumineuse"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "|γ| = A'B' / AB : si ce rapport est inférieur à 1, l'image est plus petite que l'objet."
+          "correctAnswerIndex": 0,
+          "explanation": "|γ| > 1 : image plus grande ; |γ| < 1 : image plus petite."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q4",
@@ -1438,16 +1399,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q5",
-          "type": "mcq",
-          "prompt": "Un objet réel est placé à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF' = +20 cm). La position de l'image est :",
+          "type": "fill_words",
+          "prompt": "Un objet est à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF’ = +20 cm). L’image se forme à OA’ ≈ ___ cm.",
           "options": [
-            "OA' = −33 cm",
-            "OA' = +33 cm",
-            "OA' = +50 cm",
-            "OA' = +20 cm"
+            "+33",
+            "−33",
+            "+20"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "1/OA' = 1/OF' + 1/OA = 1/20 − 1/50 = 3/100, donc OA' ≈ +33 cm : l'image est de l'autre côté de la lentille que l'objet, elle est donc réelle."
+          "correctAnswerIndex": 0,
+          "explanation": "1/OA’ = 1/20 + 1/(−50) = 3/100, donc OA’ ≈ +33 cm."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q6",
@@ -1522,16 +1482,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "• Théorème des vergences : deux lentilles minces accolées L1 et L2 se comportent comme une lentille unique L.\nLa vergence de cette lentille équivalente est la somme algébrique des vergences : $C = C_1 + C_2$.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q1",
-            "type": "mcq",
-            "prompt": "La vergence de deux lentilles minces accolées de vergences C1 et C2 vaut :",
+            "type": "fill_words",
+            "prompt": "La vergence de deux lentilles minces accolées est la ___ de leurs vergences.",
             "options": [
-              "$C = C_1 + C_2$",
-              "$C = C_2 - C_1$ dans tous les cas",
-              "$\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2}$",
-              "$C = C_1 \\times C_2$"
+              "somme",
+              "différence",
+              "moyenne"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le théorème des vergences : deux lentilles minces accolées équivalent à une lentille unique de vergence C = C1 + C2."
+            "explanation": "Théorème des vergences : C = C1 + C2."
           }
         },
         {
@@ -1543,16 +1502,15 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Méthode : avant d'appliquer le théorème des vergences, convertir chaque donnée en vergence.\nPar exemple, pour une lentille L2 donnée par sa distance focale f2 = +20 cm, la vergence est l'inverse de 0,20 m, soit +5 δ.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q2",
-            "type": "mcq",
-            "prompt": "La vergence d'une lentille L2 de distance focale +20 cm vaut :",
+            "type": "fill_words",
+            "prompt": "Une lentille de distance focale +20 cm a une vergence de ___ δ.",
             "options": [
-              "0,05 δ",
-              "−5 δ",
-              "+5 δ",
-              "+20 δ"
+              "+5",
+              "−5",
+              "+20"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C2 = 1 divisé par 0,20 m = +5 δ (la distance focale doit être en mètres)."
+            "correctAnswerIndex": 0,
+            "explanation": "C = 1 / 0,20 = +5 δ."
           }
         },
         {
@@ -1585,16 +1543,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "paragraphText": "Un troisième exemple de construction est le principe de la lunette de myope.\nLe verre correcteur de la myopie est une lentille divergente : il donne de l'objet réel une image virtuelle, que l'œil myope peut ensuite voir nettement.",
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q4",
-            "type": "mcq",
-            "prompt": "Le verre correcteur utilisé dans la lunette d'un myope est une lentille :",
+            "type": "true_false",
+            "prompt": "Le verre correcteur d’un myope est une lentille convergente.",
             "options": [
-              "Convergente",
-              "À capacité variable",
-              "Divergente",
-              "Plane sans vergence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La myopie se corrige avec une lentille divergente : elle donne de l'objet réel une image virtuelle que l'œil myope voit nettement."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un myope porte des lentilles divergentes."
           }
         },
         {
@@ -1675,29 +1631,27 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q1",
-          "type": "mcq",
-          "prompt": "La vergence de deux lentilles minces accolées de vergences C1 et C2 vaut :",
+          "type": "fill_words",
+          "prompt": "La vergence de deux lentilles minces accolées est la ___ de leurs vergences.",
           "options": [
-            "$C = C_1 + C_2$",
-            "$C = C_2 - C_1$ dans tous les cas",
-            "$\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2}$",
-            "$C = C_1 \\times C_2$"
+            "somme",
+            "différence",
+            "moyenne"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le théorème des vergences : deux lentilles minces accolées équivalent à une lentille unique de vergence C = C1 + C2."
+          "explanation": "Théorème des vergences : C = C1 + C2."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q2",
-          "type": "mcq",
-          "prompt": "La vergence d'une lentille L2 de distance focale +20 cm vaut :",
+          "type": "fill_words",
+          "prompt": "Une lentille de distance focale +20 cm a une vergence de ___ δ.",
           "options": [
-            "0,05 δ",
-            "−5 δ",
-            "+5 δ",
-            "+20 δ"
+            "+5",
+            "−5",
+            "+20"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C2 = 1 divisé par 0,20 m = +5 δ (la distance focale doit être en mètres)."
+          "correctAnswerIndex": 0,
+          "explanation": "C = 1 / 0,20 = +5 δ."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q3",
@@ -1714,16 +1668,14 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q4",
-          "type": "mcq",
-          "prompt": "Le verre correcteur utilisé dans la lunette d'un myope est une lentille :",
+          "type": "true_false",
+          "prompt": "Le verre correcteur d’un myope est une lentille convergente.",
           "options": [
-            "Convergente",
-            "À capacité variable",
-            "Divergente",
-            "Plane sans vergence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La myopie se corrige avec une lentille divergente : elle donne de l'objet réel une image virtuelle que l'œil myope voit nettement."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un myope porte des lentilles divergentes."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q5",
