@@ -43,16 +43,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "• Effet photoélectrique : émission d'électrons par un matériau soumis à l'action de la lumière.\nLes électrons émis sont appelés photoélectrons.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q1",
-            "type": "mcq",
-            "prompt": "L'effet photoélectrique désigne :",
+            "type": "fill_words",
+            "prompt": "L’effet photoélectrique est l’émission d’___ par un matériau soumis à la lumière.",
             "options": [
-              "L'émission d'électrons par un matériau soumis à l'action de la lumière",
-              "L'émission de lumière par un matériau chauffé",
-              "La déviation de la lumière par un champ électrique",
-              "L'absorption de la lumière par un écran noir"
+              "électrons",
+              "ions",
+              "atomes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'effet photoélectrique, c'est la lumière qui arrache des électrons à un matériau ; ces électrons émis s'appellent des photoélectrons."
+            "explanation": "La lumière arrache des électrons au matériau."
           }
         },
         {
@@ -85,16 +84,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Ne pas inverser les rôles : dans l'effet photoélectrique, la lumière est l'agent et les électrons sont les particules émises.\nC'est l'inverse de la situation d'un tube à rayons X ou d'une lampe, où des électrons produisent de la lumière.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans l'effet photoélectrique, les particules émises par le matériau sont :",
+            "type": "true_false",
+            "prompt": "Lors de l’effet photoélectrique, les particules émises par le matériau sont des électrons.",
             "options": [
-              "Des photons",
-              "Des protons",
-              "Des électrons",
-              "Des atomes entiers"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La définition parle d'émission d'électrons par le matériau éclairé."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les photons sont absorbés, les électrons sont émis."
           }
         },
         {
@@ -106,16 +103,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Le débat historique sur la nature de la lumière : la diffraction plaidait pour l'onde, mais au début du XXe siècle on découvrit aussi que la lumière est constituée de corpuscules.\nConclusion : les deux camps ont raison, la lumière est à la fois une onde et un ensemble de corpuscules.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q4",
-            "type": "mcq",
-            "prompt": "Le débat historique sur la nature de la lumière s'est conclu par :",
+            "type": "fill_words",
+            "prompt": "Le débat historique sur la nature de la lumière s’est conclu par la ___ onde-corpuscule.",
             "options": [
-              "La victoire du modèle ondulatoire seul",
-              "La victoire du modèle corpusculaire seul",
-              "L'abandon des deux modèles",
-              "La dualité : la lumière est à la fois une onde et un ensemble de corpuscules"
+              "dualité",
+              "neutralité",
+              "fusion"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le débat s'est conclu par la dualité onde-corpuscule : aucun des deux modèles ne suffit seul."
+            "correctAnswerIndex": 0,
+            "explanation": "La lumière est à la fois une onde et un ensemble de photons."
           }
         },
         {
@@ -196,16 +192,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q1",
-          "type": "mcq",
-          "prompt": "L'effet photoélectrique désigne :",
+          "type": "fill_words",
+          "prompt": "L’effet photoélectrique est l’émission d’___ par un matériau soumis à la lumière.",
           "options": [
-            "L'émission d'électrons par un matériau soumis à l'action de la lumière",
-            "L'émission de lumière par un matériau chauffé",
-            "La déviation de la lumière par un champ électrique",
-            "L'absorption de la lumière par un écran noir"
+            "électrons",
+            "ions",
+            "atomes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'effet photoélectrique, c'est la lumière qui arrache des électrons à un matériau ; ces électrons émis s'appellent des photoélectrons."
+          "explanation": "La lumière arrache des électrons au matériau."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q2",
@@ -222,29 +217,26 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans l'effet photoélectrique, les particules émises par le matériau sont :",
+          "type": "true_false",
+          "prompt": "Lors de l’effet photoélectrique, les particules émises par le matériau sont des électrons.",
           "options": [
-            "Des photons",
-            "Des protons",
-            "Des électrons",
-            "Des atomes entiers"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La définition parle d'émission d'électrons par le matériau éclairé."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les photons sont absorbés, les électrons sont émis."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q4",
-          "type": "mcq",
-          "prompt": "Le débat historique sur la nature de la lumière s'est conclu par :",
+          "type": "fill_words",
+          "prompt": "Le débat historique sur la nature de la lumière s’est conclu par la ___ onde-corpuscule.",
           "options": [
-            "La victoire du modèle ondulatoire seul",
-            "La victoire du modèle corpusculaire seul",
-            "L'abandon des deux modèles",
-            "La dualité : la lumière est à la fois une onde et un ensemble de corpuscules"
+            "dualité",
+            "neutralité",
+            "fusion"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le débat s'est conclu par la dualité onde-corpuscule : aucun des deux modèles ne suffit seul."
+          "correctAnswerIndex": 0,
+          "explanation": "La lumière est à la fois une onde et un ensemble de photons."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p01_q5",
@@ -374,16 +366,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Chaque photon possède un paquet d'énergie appelé quantum : la lumière est un ensemble de paquets d'énergie.\nLa relation de Planck-Einstein relie ce quantum à la fréquence : E = hν, où h = 6,626 × 10⁻³⁴ J·s est la constante de Planck.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q3",
-            "type": "mcq",
-            "prompt": "La relation de Planck-Einstein donne l'énergie d'un photon :",
+            "type": "fill_words",
+            "prompt": "D’après la relation de Planck-Einstein, l’énergie d’un photon vaut E = h × ___.",
             "options": [
-              "E = h/ν",
-              "E = mc²",
-              "E = hν, avec h la constante de Planck",
-              "E = h × λ"
+              "ν",
+              "λ",
+              "c"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la relation du § « Théorie des quanta »."
+            "correctAnswerIndex": 0,
+            "explanation": "ν est la fréquence et h la constante de Planck."
           }
         },
         {
@@ -416,16 +407,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "L'augmentation de l'intensité de la source lumineuse ne change pas l'énergie des photons mais seulement leur nombre.\nUne lumière intense et une lumière faible de même fréquence envoient les mêmes photons, en quantités différentes.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q5",
-            "type": "mcq",
-            "prompt": "Augmenter l'intensité d'une source lumineuse (à fréquence fixe) :",
+            "type": "true_false",
+            "prompt": "Augmenter l’intensité d’une source lumineuse, à fréquence fixe, augmente l’énergie de chaque photon.",
             "options": [
-              "Augmente le nombre de photons émis, sans changer l'énergie de chacun",
-              "Augmente l'énergie de chaque photon",
-              "Augmente la fréquence des photons",
-              "Diminue la vitesse des photons"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "C'est la dernière phrase du § « Photon et ses caractéristiques »."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : cela augmente le nombre de photons, pas l’énergie de chacun."
           }
         },
         {
@@ -437,16 +426,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "La lumière visible ne couvre qu'une toute petite portion du spectre, entre 400 nm (violet) et 700 nm (rouge).\nInfrarouge, ultraviolets, rayons X et ondes radio sont des rayonnements de même nature, hors du visible.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q6",
-            "type": "mcq",
-            "prompt": "La lumière visible occupe la portion du spectre comprise entre environ :",
+            "type": "fill_words",
+            "prompt": "Dans le vide, la lumière visible s’étend d’environ 400 nm à ___ nm.",
             "options": [
-              "10 cm et 1 m",
-              "400 nm et 700 nm",
-              "1 nm et 400 nm",
-              "700 nm et 1 mm"
+              "700",
+              "1 000",
+              "550"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le visible s'étend d'environ 400 nm (violet) à 700 nm (rouge)."
+            "correctAnswerIndex": 0,
+            "explanation": "En dessous : ultraviolet ; au-dessus : infrarouge."
           }
         },
         {
@@ -511,16 +499,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q3",
-          "type": "mcq",
-          "prompt": "La relation de Planck-Einstein donne l'énergie d'un photon :",
+          "type": "fill_words",
+          "prompt": "D’après la relation de Planck-Einstein, l’énergie d’un photon vaut E = h × ___.",
           "options": [
-            "E = h/ν",
-            "E = mc²",
-            "E = hν, avec h la constante de Planck",
-            "E = h × λ"
+            "ν",
+            "λ",
+            "c"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la relation du § « Théorie des quanta »."
+          "correctAnswerIndex": 0,
+          "explanation": "ν est la fréquence et h la constante de Planck."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q4",
@@ -537,29 +524,26 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q5",
-          "type": "mcq",
-          "prompt": "Augmenter l'intensité d'une source lumineuse (à fréquence fixe) :",
+          "type": "true_false",
+          "prompt": "Augmenter l’intensité d’une source lumineuse, à fréquence fixe, augmente l’énergie de chaque photon.",
           "options": [
-            "Augmente le nombre de photons émis, sans changer l'énergie de chacun",
-            "Augmente l'énergie de chaque photon",
-            "Augmente la fréquence des photons",
-            "Diminue la vitesse des photons"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "C'est la dernière phrase du § « Photon et ses caractéristiques »."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : cela augmente le nombre de photons, pas l’énergie de chacun."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q6",
-          "type": "mcq",
-          "prompt": "La lumière visible occupe la portion du spectre comprise entre environ :",
+          "type": "fill_words",
+          "prompt": "Dans le vide, la lumière visible s’étend d’environ 400 nm à ___ nm.",
           "options": [
-            "10 cm et 1 m",
-            "400 nm et 700 nm",
-            "1 nm et 400 nm",
-            "700 nm et 1 mm"
+            "700",
+            "1 000",
+            "550"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le visible s'étend d'environ 400 nm (violet) à 700 nm (rouge)."
+          "correctAnswerIndex": 0,
+          "explanation": "En dessous : ultraviolet ; au-dessus : infrarouge."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_relier",
@@ -621,16 +605,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "• Énergie quantifiée : l'atome ne peut exister que dans certains états caractérisés par un niveau d'énergie bien déterminé.\nEntre deux niveaux, aucun état n'est permis.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q1",
-            "type": "mcq",
-            "prompt": "Dire que l'énergie d'un atome est quantifiée signifie que :",
+            "type": "fill_words",
+            "prompt": "L’énergie d’un atome est ___ : elle ne peut prendre que certaines valeurs.",
             "options": [
-              "L'atome ne peut exister que dans certains états d'énergie déterminés",
-              "Son énergie peut prendre n'importe quelle valeur",
-              "Son énergie est toujours nulle",
-              "Son énergie augmente indéfiniment"
+              "quantifiée",
+              "continue",
+              "nulle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition du § « Quantification de l'énergie d'un atome »."
+            "explanation": "L’atome n’existe que dans des états d’énergie déterminés."
           }
         },
         {
@@ -642,16 +625,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Quand l'atome passe d'un niveau Ep à un niveau inférieur En, il perd de l'énergie.\nCette perte est émise sous forme d'un photon unique, dont l'énergie vaut Ep − En = hν.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q2",
-            "type": "mcq",
-            "prompt": "Lorsqu'un atome passe d'un niveau d'énergie Ep à un niveau inférieur En, il y a :",
+            "type": "true_false",
+            "prompt": "Quand un atome passe d’un niveau Ep à un niveau inférieur En, il émet un photon d’énergie Ep − En.",
             "options": [
-              "Absorption d'un photon",
-              "Émission d'un photon d'énergie Ep − En",
-              "Émission d'un électron",
-              "Aucun échange d'énergie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la conclusion du § « Quantification », avec Ep − En = hν."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’énergie perdue par l’atome est emportée par le photon."
           }
         },
         {
@@ -705,16 +686,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Exemple : un photon de 121,7 nm absorbé par l'hydrogène au fondamental porte une énergie de 10,2 eV.\nC'est exactement l'écart entre le niveau 1 (−13,6 eV) et le niveau 2 (−3,40 eV) : la transition entraînée est 1 → 2.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q5",
-            "type": "mcq",
-            "prompt": "Le photon de 121,7 nm (10,2 eV) absorbé par l'hydrogène au fondamental provoque la transition :",
+            "type": "fill_words",
+            "prompt": "L’hydrogène au fondamental (E₁ = −13,6 eV) absorbe un photon de 10,2 eV : il passe au niveau n = ___.",
             "options": [
-              "Du niveau 1 vers le niveau 2",
-              "Du niveau 2 vers le niveau 1",
-              "Du niveau 3 vers le niveau 2",
-              "Une ionisation directe"
+              "2",
+              "3",
+              "4"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "10,2 eV = E₂ − E₁ = −3,40 − (−13,6) : l'atome monte du niveau 1 au niveau 2 (l'ionisation demanderait 13,6 eV)."
+            "explanation": "E₂ = −3,40 eV et −3,40 − (−13,6) = 10,2 eV."
           }
         },
         {
@@ -774,29 +754,26 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q1",
-          "type": "mcq",
-          "prompt": "Dire que l'énergie d'un atome est quantifiée signifie que :",
+          "type": "fill_words",
+          "prompt": "L’énergie d’un atome est ___ : elle ne peut prendre que certaines valeurs.",
           "options": [
-            "L'atome ne peut exister que dans certains états d'énergie déterminés",
-            "Son énergie peut prendre n'importe quelle valeur",
-            "Son énergie est toujours nulle",
-            "Son énergie augmente indéfiniment"
+            "quantifiée",
+            "continue",
+            "nulle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition du § « Quantification de l'énergie d'un atome »."
+          "explanation": "L’atome n’existe que dans des états d’énergie déterminés."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q2",
-          "type": "mcq",
-          "prompt": "Lorsqu'un atome passe d'un niveau d'énergie Ep à un niveau inférieur En, il y a :",
+          "type": "true_false",
+          "prompt": "Quand un atome passe d’un niveau Ep à un niveau inférieur En, il émet un photon d’énergie Ep − En.",
           "options": [
-            "Absorption d'un photon",
-            "Émission d'un photon d'énergie Ep − En",
-            "Émission d'un électron",
-            "Aucun échange d'énergie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la conclusion du § « Quantification », avec Ep − En = hν."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’énergie perdue par l’atome est emportée par le photon."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q3",
@@ -826,16 +803,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q5",
-          "type": "mcq",
-          "prompt": "Le photon de 121,7 nm (10,2 eV) absorbé par l'hydrogène au fondamental provoque la transition :",
+          "type": "fill_words",
+          "prompt": "L’hydrogène au fondamental (E₁ = −13,6 eV) absorbe un photon de 10,2 eV : il passe au niveau n = ___.",
           "options": [
-            "Du niveau 1 vers le niveau 2",
-            "Du niveau 2 vers le niveau 1",
-            "Du niveau 3 vers le niveau 2",
-            "Une ionisation directe"
+            "2",
+            "3",
+            "4"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "10,2 eV = E₂ − E₁ = −3,40 − (−13,6) : l'atome monte du niveau 1 au niveau 2 (l'ionisation demanderait 13,6 eV)."
+          "explanation": "E₂ = −3,40 eV et −3,40 − (−13,6) = 10,2 eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p03_q6",
@@ -904,16 +880,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "• Spectre d'émission : ensemble des radiations émises par un atome excité qui redescend vers des niveaux inférieurs.\nIl se présente comme des raies colorées discrètes sur un fond noir : un spectre discontinu.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Un spectre d'émission atomique est :",
+            "type": "fill_words",
+            "prompt": "Un spectre d’émission atomique est un spectre de ___, caractéristique de l’élément.",
             "options": [
-              "Un spectre de raies (discontinu), caractéristique de l'élément émetteur",
-              "Un spectre continu comme celui d'un corps chaud",
-              "Un fond noir sans aucune raie",
-              "Toujours identique pour tous les éléments"
+              "raies",
+              "fond continu",
+              "bandes noires"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la description du § « Spectres d'émission »."
+            "explanation": "Il est discontinu, contrairement à celui d’un corps chaud."
           }
         },
         {
@@ -925,16 +900,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Le spectre d'émission est obtenu par apport d'énergie (chaleur, décharge électrique…).\nL'électron est excité par cet apport, puis il émet une radiation en retombant vers son niveau fondamental ou un niveau inférieur.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour obtenir un spectre d'émission, il faut d'abord :",
+            "type": "fill_words",
+            "prompt": "Pour obtenir un spectre d’émission, il faut d’abord ___ l’atome, qui émet en se désexcitant.",
             "options": [
-              "Refroidir l'atome",
-              "Apporter de l'énergie pour exciter l'électron, qui émet ensuite en retombant",
-              "Éclairer l'atome avec une lumière blanche",
-              "Ioniser complètement l'atome"
+              "exciter",
+              "refroidir",
+              "peser"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le mécanisme du § « Spectres d'émission »."
+            "correctAnswerIndex": 0,
+            "explanation": "On lui apporte de l’énergie, par chauffage ou décharge électrique."
           }
         },
         {
@@ -1009,16 +983,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Piège : les raies d'absorption d'un élément sont aux mêmes longueurs d'onde que ses raies d'émission — ce sont les mêmes transitions, lues dans l'autre sens.\nSeul le fond change : noir en émission, spectre de la source en absorption.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q6",
-            "type": "mcq",
-            "prompt": "Les raies du spectre d'absorption d'un élément sont situées :",
+            "type": "true_false",
+            "prompt": "Les raies d’absorption d’un élément sont à des longueurs d’onde sans rapport avec ses raies d’émission.",
             "options": [
-              "À des positions sans rapport avec l'émission",
-              "Aux mêmes longueurs d'onde que ses raies d'émission (mêmes transitions)",
-              "Uniquement dans l'infrarouge",
-              "Uniquement dans l'ultraviolet"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le sens du mot « complémentaire » du § « Spectres d'absorption »."
+            "explanation": "Faux : elles sont aux mêmes longueurs d’onde, car elles correspondent aux mêmes transitions."
           }
         },
         {
@@ -1057,29 +1029,27 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Un spectre d'émission atomique est :",
+          "type": "fill_words",
+          "prompt": "Un spectre d’émission atomique est un spectre de ___, caractéristique de l’élément.",
           "options": [
-            "Un spectre de raies (discontinu), caractéristique de l'élément émetteur",
-            "Un spectre continu comme celui d'un corps chaud",
-            "Un fond noir sans aucune raie",
-            "Toujours identique pour tous les éléments"
+            "raies",
+            "fond continu",
+            "bandes noires"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la description du § « Spectres d'émission »."
+          "explanation": "Il est discontinu, contrairement à celui d’un corps chaud."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour obtenir un spectre d'émission, il faut d'abord :",
+          "type": "fill_words",
+          "prompt": "Pour obtenir un spectre d’émission, il faut d’abord ___ l’atome, qui émet en se désexcitant.",
           "options": [
-            "Refroidir l'atome",
-            "Apporter de l'énergie pour exciter l'électron, qui émet ensuite en retombant",
-            "Éclairer l'atome avec une lumière blanche",
-            "Ioniser complètement l'atome"
+            "exciter",
+            "refroidir",
+            "peser"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le mécanisme du § « Spectres d'émission »."
+          "correctAnswerIndex": 0,
+          "explanation": "On lui apporte de l’énergie, par chauffage ou décharge électrique."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q3",
@@ -1122,16 +1092,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p04_q6",
-          "type": "mcq",
-          "prompt": "Les raies du spectre d'absorption d'un élément sont situées :",
+          "type": "true_false",
+          "prompt": "Les raies d’absorption d’un élément sont à des longueurs d’onde sans rapport avec ses raies d’émission.",
           "options": [
-            "À des positions sans rapport avec l'émission",
-            "Aux mêmes longueurs d'onde que ses raies d'émission (mêmes transitions)",
-            "Uniquement dans l'infrarouge",
-            "Uniquement dans l'ultraviolet"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le sens du mot « complémentaire » du § « Spectres d'absorption »."
+          "explanation": "Faux : elles sont aux mêmes longueurs d’onde, car elles correspondent aux mêmes transitions."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p04_relier",
@@ -1198,16 +1166,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Parmi les expressions possibles, la bonne est celle avec le signe moins et n au carré : En = −13,6/n² (en eV).\nToutes les énergies des états liés sont donc négatives.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q1",
-            "type": "mcq",
-            "prompt": "Les niveaux d'énergie de l'atome d'hydrogène sont donnés par :",
+            "type": "fill_words",
+            "prompt": "Les niveaux d’énergie de l’atome d’hydrogène valent En = −13,6 / ___ (en eV).",
             "options": [
-              "En = −13,6/n² (en eV)",
-              "En = +13,6/n² (en eV)",
-              "En = −13,6/n (en eV)",
-              "En = −13,6 × n² (en eV)"
+              "n²",
+              "n",
+              "2n"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les états liés ont une énergie négative et le niveau dépend de n² : En = −13,6/n² eV (pour n = 1, on retrouve −13,6 eV)."
+            "explanation": "Pour n = 2 : −13,6 / 4 = −3,40 eV."
           }
         },
         {
@@ -1261,16 +1228,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "• Énergie d'ionisation : énergie à fournir pour faire passer l'atome de l'état fondamental à l'infini, c'est-à-dire lui arracher son électron.\nPour l'hydrogène : Ei = E∞ − E₁ = 0 − (−13,6) = 13,6 eV, une énergie positive à apporter.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q4",
-            "type": "mcq",
-            "prompt": "L'énergie d'ionisation de l'atome d'hydrogène vaut :",
+            "type": "fill_words",
+            "prompt": "L’énergie d’ionisation de l’atome d’hydrogène vaut ___.",
             "options": [
+              "+13,6 eV",
               "−13,6 eV",
-              "−13,6 J",
-              "0 eV",
-              "+13,6 eV"
+              "0 eV"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ei = E∞ − E₁ = 0 − (−13,6) = 13,6 eV : c'est une énergie à fournir, donc positive, en eV."
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut fournir 13,6 eV pour passer de −13,6 eV à 0."
           }
         },
         {
@@ -1282,16 +1248,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "Le niveau d'énergie nulle n'est ni le minimum ni le fondamental : c'est l'électron libéré, à l'infini de l'atome.\nOn l'appelle l'état ionisé.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour l'atome d'hydrogène, le niveau d'énergie E = 0 correspond à :",
+            "type": "true_false",
+            "prompt": "Pour l’atome d’hydrogène, le niveau d’énergie E = 0 correspond à l’état ionisé.",
             "options": [
-              "Son état ionisé",
-              "Son état fondamental",
-              "Son état minimal",
-              "Son premier état excité"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "E = 0 correspond à n → ∞ : l'électron est séparé de l'atome, qui est ionisé ; le fondamental est le niveau le plus bas (−13,6 eV)."
+            "explanation": "Vrai : l’électron est alors séparé du noyau, au repos."
           }
         },
         {
@@ -1351,16 +1315,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q1",
-          "type": "mcq",
-          "prompt": "Les niveaux d'énergie de l'atome d'hydrogène sont donnés par :",
+          "type": "fill_words",
+          "prompt": "Les niveaux d’énergie de l’atome d’hydrogène valent En = −13,6 / ___ (en eV).",
           "options": [
-            "En = −13,6/n² (en eV)",
-            "En = +13,6/n² (en eV)",
-            "En = −13,6/n (en eV)",
-            "En = −13,6 × n² (en eV)"
+            "n²",
+            "n",
+            "2n"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les états liés ont une énergie négative et le niveau dépend de n² : En = −13,6/n² eV (pour n = 1, on retrouve −13,6 eV)."
+          "explanation": "Pour n = 2 : −13,6 / 4 = −3,40 eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q2",
@@ -1390,29 +1353,26 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q4",
-          "type": "mcq",
-          "prompt": "L'énergie d'ionisation de l'atome d'hydrogène vaut :",
+          "type": "fill_words",
+          "prompt": "L’énergie d’ionisation de l’atome d’hydrogène vaut ___.",
           "options": [
+            "+13,6 eV",
             "−13,6 eV",
-            "−13,6 J",
-            "0 eV",
-            "+13,6 eV"
+            "0 eV"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ei = E∞ − E₁ = 0 − (−13,6) = 13,6 eV : c'est une énergie à fournir, donc positive, en eV."
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut fournir 13,6 eV pour passer de −13,6 eV à 0."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour l'atome d'hydrogène, le niveau d'énergie E = 0 correspond à :",
+          "type": "true_false",
+          "prompt": "Pour l’atome d’hydrogène, le niveau d’énergie E = 0 correspond à l’état ionisé.",
           "options": [
-            "Son état ionisé",
-            "Son état fondamental",
-            "Son état minimal",
-            "Son premier état excité"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "E = 0 correspond à n → ∞ : l'électron est séparé de l'atome, qui est ionisé ; le fondamental est le niveau le plus bas (−13,6 eV)."
+          "explanation": "Vrai : l’électron est alors séparé du noyau, au repos."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p05_q6",
@@ -1487,16 +1447,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "L'énergie d'ionisation est l'écart entre le fondamental (−5,14 eV) et l'état ionisé (0).\nComparée aux valeurs de référence (hydrogène 13,6 eV, lithium 5,39 eV, sodium 5,14 eV), elle désigne le sodium.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q1",
-            "type": "mcq",
-            "prompt": "Un atome X a pour énergie d'ionisation 5,14 eV. Sachant que l'hydrogène a 13,6 eV, le lithium 5,39 eV et le sodium 5,14 eV, l'atome X est :",
+            "type": "fill_words",
+            "prompt": "Énergies d’ionisation : hydrogène 13,6 eV, lithium 5,39 eV, sodium 5,14 eV. Un atome X d’énergie d’ionisation 5,14 eV est le ___.",
             "options": [
-              "Le sodium",
-              "L'hydrogène",
-              "Le lithium",
-              "Un atome inconnu"
+              "sodium",
+              "lithium",
+              "potassium"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Ei = 5,14 eV correspond au sodium parmi les valeurs de référence."
+            "explanation": "C’est la seule valeur égale à 5,14 eV."
           }
         },
         {
@@ -1550,16 +1509,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "6 eV dépasse l'énergie d'ionisation de 5,14 eV : l'atome est ionisé.\nL'excédent, 6 − 5,14 = 0,86 eV, devient l'énergie cinétique de l'électron extrait.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q4",
-            "type": "mcq",
-            "prompt": "L'atome X (Ei = 5,14 eV) reçoit un photon de 6 eV ; l'électron arraché part avec une énergie cinétique de :",
+            "type": "fill_words",
+            "prompt": "Un atome d’énergie d’ionisation 5,14 eV reçoit un photon de 6 eV : l’électron arraché part avec ___ eV d’énergie cinétique.",
             "options": [
-              "6 eV",
-              "5,14 eV",
-              "0 eV",
-              "0,86 eV"
+              "0,86",
+              "6",
+              "5,14"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ec = E − Ei = 6 − 5,14 = 0,86 eV."
+            "correctAnswerIndex": 0,
+            "explanation": "6 − 5,14 = 0,86 eV."
           }
         },
         {
@@ -1592,16 +1550,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "paragraphText": "La série de Balmer regroupe les raies obtenues lors des transitions d'un niveau p > 2 vers le niveau n = 2.\nSes raies (656, 486, 434 et 410 nm) sont toutes dans le visible, de Hα la rouge à Hδ la violette.",
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q6",
-            "type": "mcq",
-            "prompt": "La série de Balmer de l'hydrogène regroupe les transitions :",
+            "type": "true_false",
+            "prompt": "La série de Balmer de l’hydrogène regroupe les transitions d’un niveau p > 2 vers le niveau n = 1.",
             "options": [
-              "Vers le niveau n = 1",
-              "D'un niveau p > 2 vers le niveau n = 2",
-              "Vers l'état ionisé",
-              "Entre niveaux supérieurs à 6"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Par définition, la série de Balmer rassemble les transitions qui aboutissent au niveau n = 2 depuis un niveau p > 2 ; elles donnent des raies visibles."
+            "explanation": "Faux : elles aboutissent au niveau n = 2."
           }
         },
         {
@@ -1640,16 +1596,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q1",
-          "type": "mcq",
-          "prompt": "Un atome X a pour énergie d'ionisation 5,14 eV. Sachant que l'hydrogène a 13,6 eV, le lithium 5,39 eV et le sodium 5,14 eV, l'atome X est :",
+          "type": "fill_words",
+          "prompt": "Énergies d’ionisation : hydrogène 13,6 eV, lithium 5,39 eV, sodium 5,14 eV. Un atome X d’énergie d’ionisation 5,14 eV est le ___.",
           "options": [
-            "Le sodium",
-            "L'hydrogène",
-            "Le lithium",
-            "Un atome inconnu"
+            "sodium",
+            "lithium",
+            "potassium"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Ei = 5,14 eV correspond au sodium parmi les valeurs de référence."
+          "explanation": "C’est la seule valeur égale à 5,14 eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q2",
@@ -1679,16 +1634,15 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q4",
-          "type": "mcq",
-          "prompt": "L'atome X (Ei = 5,14 eV) reçoit un photon de 6 eV ; l'électron arraché part avec une énergie cinétique de :",
+          "type": "fill_words",
+          "prompt": "Un atome d’énergie d’ionisation 5,14 eV reçoit un photon de 6 eV : l’électron arraché part avec ___ eV d’énergie cinétique.",
           "options": [
-            "6 eV",
-            "5,14 eV",
-            "0 eV",
-            "0,86 eV"
+            "0,86",
+            "6",
+            "5,14"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ec = E − Ei = 6 − 5,14 = 0,86 eV."
+          "correctAnswerIndex": 0,
+          "explanation": "6 − 5,14 = 0,86 eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q5",
@@ -1705,16 +1659,14 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q6",
-          "type": "mcq",
-          "prompt": "La série de Balmer de l'hydrogène regroupe les transitions :",
+          "type": "true_false",
+          "prompt": "La série de Balmer de l’hydrogène regroupe les transitions d’un niveau p > 2 vers le niveau n = 1.",
           "options": [
-            "Vers le niveau n = 1",
-            "D'un niveau p > 2 vers le niveau n = 2",
-            "Vers l'état ionisé",
-            "Entre niveaux supérieurs à 6"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Par définition, la série de Balmer rassemble les transitions qui aboutissent au niveau n = 2 depuis un niveau p > 2 ; elles donnent des raies visibles."
+          "explanation": "Faux : elles aboutissent au niveau n = 2."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_relier",

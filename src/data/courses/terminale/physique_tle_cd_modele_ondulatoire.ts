@@ -43,16 +43,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "• Diffraction : étalement d'un faisceau lumineux à la traversée d'un orifice étroit ou au passage d'un obstacle fin.\nLe faisceau ressort élargi, avec une tache centrale encadrée de zones sombres et de taches secondaires.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q1",
-            "type": "mcq",
-            "prompt": "Le phénomène par lequel un faisceau lumineux s'étale en traversant un orifice étroit s'appelle :",
+            "type": "fill_words",
+            "prompt": "Un faisceau lumineux qui s’étale en traversant un orifice étroit subit une ___.",
             "options": [
-              "La diffraction",
-              "La réfraction",
-              "La réflexion",
-              "La dispersion par un prisme"
+              "diffraction",
+              "réfraction",
+              "réflexion"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'étalement d'un faisceau à la traversée d'un orifice étroit est la diffraction."
+            "explanation": "La réfraction est un changement de direction en changeant de milieu."
           }
         },
         {
@@ -85,16 +84,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "La diffraction est caractéristique des ondes : seuls les phénomènes ondulatoires se comportent ainsi aux petites ouvertures.\nSon observation pour la lumière est donc un argument direct en faveur du modèle ondulatoire.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q3",
-            "type": "mcq",
-            "prompt": "La diffraction de la lumière constitue une preuve de :",
+            "type": "true_false",
+            "prompt": "La diffraction de la lumière est une preuve de son caractère ondulatoire.",
             "options": [
-              "Son caractère corpusculaire",
-              "Sa propagation uniquement dans le vide",
-              "Son caractère ondulatoire",
-              "L'existence de l'éther"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Seules les ondes se diffractent : la diffraction de la lumière prouve son caractère ondulatoire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est un phénomène propre aux ondes."
           }
         },
         {
@@ -106,16 +103,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Plus l'ouverture est petite, plus l'étalement est grand.\nExpérience : avec une fente plus étroite (a₃ < a₁), la tache centrale s'élargit (L₃ > L₁).",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q4",
-            "type": "mcq",
-            "prompt": "Quand on rétrécit la fente dans l'expérience de diffraction, la tache centrale sur l'écran :",
+            "type": "fill_words",
+            "prompt": "Quand on rétrécit la fente, la tache centrale de diffraction sur l’écran ___.",
             "options": [
-              "Rétrécit",
-              "Disparaît",
-              "Ne change pas",
-              "S'élargit : le phénomène est plus marqué"
+              "s’élargit",
+              "rétrécit",
+              "disparaît"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Plus la fente est étroite, plus la diffraction est marquée : la tache centrale s'élargit (L = 2λD/a augmente quand a diminue)."
+            "correctAnswerIndex": 0,
+            "explanation": "θ = λ/a augmente quand a diminue."
           }
         },
         {
@@ -196,16 +192,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q1",
-          "type": "mcq",
-          "prompt": "Le phénomène par lequel un faisceau lumineux s'étale en traversant un orifice étroit s'appelle :",
+          "type": "fill_words",
+          "prompt": "Un faisceau lumineux qui s’étale en traversant un orifice étroit subit une ___.",
           "options": [
-            "La diffraction",
-            "La réfraction",
-            "La réflexion",
-            "La dispersion par un prisme"
+            "diffraction",
+            "réfraction",
+            "réflexion"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'étalement d'un faisceau à la traversée d'un orifice étroit est la diffraction."
+          "explanation": "La réfraction est un changement de direction en changeant de milieu."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q2",
@@ -222,29 +217,26 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q3",
-          "type": "mcq",
-          "prompt": "La diffraction de la lumière constitue une preuve de :",
+          "type": "true_false",
+          "prompt": "La diffraction de la lumière est une preuve de son caractère ondulatoire.",
           "options": [
-            "Son caractère corpusculaire",
-            "Sa propagation uniquement dans le vide",
-            "Son caractère ondulatoire",
-            "L'existence de l'éther"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Seules les ondes se diffractent : la diffraction de la lumière prouve son caractère ondulatoire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est un phénomène propre aux ondes."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q4",
-          "type": "mcq",
-          "prompt": "Quand on rétrécit la fente dans l'expérience de diffraction, la tache centrale sur l'écran :",
+          "type": "fill_words",
+          "prompt": "Quand on rétrécit la fente, la tache centrale de diffraction sur l’écran ___.",
           "options": [
-            "Rétrécit",
-            "Disparaît",
-            "Ne change pas",
-            "S'élargit : le phénomène est plus marqué"
+            "s’élargit",
+            "rétrécit",
+            "disparaît"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Plus la fente est étroite, plus la diffraction est marquée : la tache centrale s'élargit (L = 2λD/a augmente quand a diminue)."
+          "correctAnswerIndex": 0,
+          "explanation": "θ = λ/a augmente quand a diminue."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p01_q5",
@@ -358,16 +350,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Pour une fente de largeur a, l'écart angulaire ne dépend que du rapport de la longueur d'onde à la largeur.\nIl est d'autant plus grand que la fente est étroite ou la longueur d'onde grande.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q2",
-            "type": "mcq",
-            "prompt": "L'écart angulaire de diffraction par une fente de largeur a vaut :",
+            "type": "fill_words",
+            "prompt": "Pour une fente de largeur a, l’écart angulaire de diffraction vaut θ = λ / ___.",
             "options": [
-              "θ = a/λ",
-              "θ = λ/a",
-              "θ = λ × a",
-              "θ = D/a"
+              "a",
+              "D",
+              "2"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour une fente de largeur a, l'écart angulaire vaut θ = λ/a (en radians)."
+            "correctAnswerIndex": 0,
+            "explanation": "θ s’exprime en radians."
           }
         },
         {
@@ -400,16 +391,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Exemple : une tache de largeur l = 12,6 mm est obtenue avec D = 2,00 m et a = 0,200 mm.\nL'angle vaut θ = l/(2D) = 3,15 × 10⁻³ rad, et λ = θ × a donne 630 nm : une mesure complète de longueur d'onde par la diffraction.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q4",
-            "type": "mcq",
-            "prompt": "Une fente de largeur a = 0,200 mm, éclairée par un laser, donne sur un écran à D = 2,00 m une tache centrale de 12,6 mm. La longueur d'onde du laser vaut :",
+            "type": "fill_words",
+            "prompt": "Une fente de 0,200 mm donne, sur un écran à 2,00 m, une tache centrale de 12,6 mm : λ = ___ nm.",
             "options": [
-              "543 nm",
-              "679 nm",
-              "750 nm",
-              "630 nm"
+              "630",
+              "543",
+              "750"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "θ = l/(2D) = 12,6 × 10⁻³ / 4,00 = 3,15 × 10⁻³ rad ; λ = θ × a = 3,15 × 10⁻³ × 0,200 × 10⁻³ = 6,30 × 10⁻⁷ m = 630 nm."
+            "correctAnswerIndex": 0,
+            "explanation": "λ = L·a / (2D) = 12,6 × 10⁻³ × 0,2 × 10⁻³ / 4 = 630 nm."
           }
         },
         {
@@ -442,16 +432,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Pour un trou circulaire de diamètre a, le résultat est analogue : l'écart angulaire vaut 1,22 λ/a.\nLe facteur 1,22 vient de la géométrie circulaire de l'ouverture.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q6",
-            "type": "mcq",
-            "prompt": "Pour un trou circulaire de diamètre a, l'écart angulaire de diffraction vaut :",
+            "type": "true_false",
+            "prompt": "Pour un trou circulaire de diamètre a, l’écart angulaire de diffraction vaut θ = λ/a.",
             "options": [
-              "θ = λ/a",
-              "θ = 1,22 λ/a",
-              "θ = 2λ/a",
-              "θ = λ/(2a)"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Pour un trou circulaire, θ = 1,22 λ/a (le facteur 1,22 vient de la forme circulaire)."
+            "explanation": "Faux : pour un trou circulaire, θ = 1,22 λ/a."
           }
         },
         {
@@ -503,16 +491,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q2",
-          "type": "mcq",
-          "prompt": "L'écart angulaire de diffraction par une fente de largeur a vaut :",
+          "type": "fill_words",
+          "prompt": "Pour une fente de largeur a, l’écart angulaire de diffraction vaut θ = λ / ___.",
           "options": [
-            "θ = a/λ",
-            "θ = λ/a",
-            "θ = λ × a",
-            "θ = D/a"
+            "a",
+            "D",
+            "2"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour une fente de largeur a, l'écart angulaire vaut θ = λ/a (en radians)."
+          "correctAnswerIndex": 0,
+          "explanation": "θ s’exprime en radians."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q3",
@@ -529,16 +516,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q4",
-          "type": "mcq",
-          "prompt": "Une fente de largeur a = 0,200 mm, éclairée par un laser, donne sur un écran à D = 2,00 m une tache centrale de 12,6 mm. La longueur d'onde du laser vaut :",
+          "type": "fill_words",
+          "prompt": "Une fente de 0,200 mm donne, sur un écran à 2,00 m, une tache centrale de 12,6 mm : λ = ___ nm.",
           "options": [
-            "543 nm",
-            "679 nm",
-            "750 nm",
-            "630 nm"
+            "630",
+            "543",
+            "750"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "θ = l/(2D) = 12,6 × 10⁻³ / 4,00 = 3,15 × 10⁻³ rad ; λ = θ × a = 3,15 × 10⁻³ × 0,200 × 10⁻³ = 6,30 × 10⁻⁷ m = 630 nm."
+          "correctAnswerIndex": 0,
+          "explanation": "λ = L·a / (2D) = 12,6 × 10⁻³ × 0,2 × 10⁻³ / 4 = 630 nm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q5",
@@ -555,16 +541,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q6",
-          "type": "mcq",
-          "prompt": "Pour un trou circulaire de diamètre a, l'écart angulaire de diffraction vaut :",
+          "type": "true_false",
+          "prompt": "Pour un trou circulaire de diamètre a, l’écart angulaire de diffraction vaut θ = λ/a.",
           "options": [
-            "θ = λ/a",
-            "θ = 1,22 λ/a",
-            "θ = 2λ/a",
-            "θ = λ/(2a)"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Pour un trou circulaire, θ = 1,22 λ/a (le facteur 1,22 vient de la forme circulaire)."
+          "explanation": "Faux : pour un trou circulaire, θ = 1,22 λ/a."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_relier",
@@ -641,16 +625,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Chaque trou, éclairé par la même source, réémet une onde diffractée dans toutes les directions.\nLes deux trous jouent donc le rôle de deux sources secondaires synchrones, condition des interférences stables.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le dispositif des fentes d'Young, les trous S₁ et S₂ se comportent comme :",
+            "type": "true_false",
+            "prompt": "Dans le dispositif des fentes d’Young, S₁ et S₂, éclairées par la même source, se comportent comme deux sources synchrones.",
             "options": [
-              "Deux sources indépendantes quelconques",
-              "Deux sources ponctuelles synchrones, car issues de la même source",
-              "Deux miroirs",
-              "Deux écrans"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque trou diffracte l'onde reçue : S₁ et S₂ deviennent deux sources ponctuelles synchrones, car elles sont éclairées par la même source."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est ce qui rend les interférences observables."
           }
         },
         {
@@ -683,16 +665,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Sur l'écran, l'intensité n'est ni uniforme ni aléatoire : elle forme des bandes régulières.\nSelon le point, les deux ondes arrivent en phase (frange brillante) ou en opposition de phase (frange sombre).",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q4",
-            "type": "mcq",
-            "prompt": "La figure d'interférences des fentes d'Young est constituée de :",
+            "type": "fill_words",
+            "prompt": "La figure d’interférences des fentes d’Young est faite de franges brillantes et ___ alternées.",
             "options": [
-              "Une tache unique",
-              "Des anneaux concentriques",
-              "Un éclairement uniforme",
-              "Des franges brillantes et sombres alternées"
+              "sombres",
+              "rouges",
+              "circulaires"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "On observe des franges brillantes (ondes en phase) et sombres (ondes en opposition de phase) qui alternent."
+            "correctAnswerIndex": 0,
+            "explanation": "Les franges sont rectilignes et équidistantes."
           }
         },
         {
@@ -704,16 +685,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Piège : deux sources indépendantes n'ont aucune relation de phase stable ; leurs éventuelles franges bougeraient trop vite pour être vues.\nD'où le montage d'Young : une seule source, divisée en deux par les deux trous.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q5",
-            "type": "mcq",
-            "prompt": "Pour observer des interférences stables, les deux sources doivent être :",
+            "type": "fill_words",
+            "prompt": "Pour observer des interférences stables, les deux sources doivent être ___.",
             "options": [
-              "Cohérentes : même fréquence et relation de phase constante",
-              "De couleurs différentes",
-              "Très puissantes",
-              "Très éloignées l'une de l'autre"
+              "cohérentes",
+              "éloignées",
+              "puissantes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la condition de l'interprétation : même nature, fréquence identique, sources issues de la même onde."
+            "explanation": "Même fréquence et relation de phase constante."
           }
         },
         {
@@ -786,16 +766,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le dispositif des fentes d'Young, les trous S₁ et S₂ se comportent comme :",
+          "type": "true_false",
+          "prompt": "Dans le dispositif des fentes d’Young, S₁ et S₂, éclairées par la même source, se comportent comme deux sources synchrones.",
           "options": [
-            "Deux sources indépendantes quelconques",
-            "Deux sources ponctuelles synchrones, car issues de la même source",
-            "Deux miroirs",
-            "Deux écrans"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque trou diffracte l'onde reçue : S₁ et S₂ deviennent deux sources ponctuelles synchrones, car elles sont éclairées par la même source."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est ce qui rend les interférences observables."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q3",
@@ -812,29 +790,27 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q4",
-          "type": "mcq",
-          "prompt": "La figure d'interférences des fentes d'Young est constituée de :",
+          "type": "fill_words",
+          "prompt": "La figure d’interférences des fentes d’Young est faite de franges brillantes et ___ alternées.",
           "options": [
-            "Une tache unique",
-            "Des anneaux concentriques",
-            "Un éclairement uniforme",
-            "Des franges brillantes et sombres alternées"
+            "sombres",
+            "rouges",
+            "circulaires"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "On observe des franges brillantes (ondes en phase) et sombres (ondes en opposition de phase) qui alternent."
+          "correctAnswerIndex": 0,
+          "explanation": "Les franges sont rectilignes et équidistantes."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q5",
-          "type": "mcq",
-          "prompt": "Pour observer des interférences stables, les deux sources doivent être :",
+          "type": "fill_words",
+          "prompt": "Pour observer des interférences stables, les deux sources doivent être ___.",
           "options": [
-            "Cohérentes : même fréquence et relation de phase constante",
-            "De couleurs différentes",
-            "Très puissantes",
-            "Très éloignées l'une de l'autre"
+            "cohérentes",
+            "éloignées",
+            "puissantes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la condition de l'interprétation : même nature, fréquence identique, sources issues de la même onde."
+          "explanation": "Même fréquence et relation de phase constante."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p03_q6",
@@ -935,16 +911,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Si la différence de marche est un nombre entier de longueurs d'onde, les deux ondes arrivent en phase et s'ajoutent.\nOn observe des franges brillantes aux positions y = k·λD/a, avec k ∈ ℤ.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q2",
-            "type": "mcq",
-            "prompt": "On observe une frange brillante lorsque la différence de marche vérifie :",
+            "type": "true_false",
+            "prompt": "Dans les fentes d’Young, on observe une frange brillante lorsque la différence de marche vaut λ/2.",
             "options": [
-              "δ = λ/2",
-              "δ = kλ avec k entier relatif",
-              "δ = (2k+1)λ/2",
-              "δ = 0 uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Franges brillantes si δ = kλ (k entier relatif) ; δ = 0 n'en est que le cas k = 0, la frange centrale."
+            "explanation": "Faux : λ/2 donne une frange sombre ; une frange brillante correspond à δ = kλ."
           }
         },
         {
@@ -977,16 +951,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "• Interfrange : distance séparant deux franges brillantes consécutives — et de façon générale deux franges de même nature.\nElle vaut i = λD/a : elle grandit avec λ et D, et diminue quand les fentes s'écartent.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q4",
-            "type": "mcq",
-            "prompt": "L'interfrange des fentes d'Young (fentes distantes de a, écran à D) vaut :",
+            "type": "fill_words",
+            "prompt": "Pour des fentes d’Young distantes de a et un écran à D, l’interfrange vaut i = λD / ___.",
             "options": [
-              "i = λa/D",
-              "i = D/(λa)",
-              "i = λD seulement si a = 1",
-              "i = λD/a"
+              "a",
+              "2a",
+              "a²"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "i = λD/a, valable entre deux franges brillantes comme entre deux franges sombres consécutives."
+            "correctAnswerIndex": 0,
+            "explanation": "L’interfrange augmente quand les fentes se rapprochent."
           }
         },
         {
@@ -998,16 +971,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "La 3e frange brillante étant à 7,5 mm du centre, l'interfrange vaut le tiers de cette distance : 2,5 mm.\nAvec a = 0,2 mm et D = 1 m, la longueur d'onde calculée est 0,5 µm.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q5",
-            "type": "mcq",
-            "prompt": "Deux fentes d'Young distantes de a = 0,2 mm éclairent un écran placé à D = 1 m. La 3e frange brillante est à 7,5 mm de la frange centrale. La longueur d'onde vaut :",
+            "type": "fill_words",
+            "prompt": "Fentes d’Young : a = 0,2 mm, D = 1 m, 3e frange brillante à 7,5 mm de la frange centrale. λ = ___ µm.",
             "options": [
-              "0,5 µm",
-              "0,6 µm",
-              "2,5 mm",
-              "0,2 mm"
+              "0,5",
+              "0,6",
+              "2,5"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "i = 7,5/3 = 2,5 mm et λ = a·i/D = 0,5 µm ; 0,6 µm serait obtenu si la frange à 7,5 mm était la 3e frange sombre."
+            "explanation": "i = 2,5 mm, donc λ = i·a / D = 0,5 µm."
           }
         },
         {
@@ -1080,16 +1052,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q2",
-          "type": "mcq",
-          "prompt": "On observe une frange brillante lorsque la différence de marche vérifie :",
+          "type": "true_false",
+          "prompt": "Dans les fentes d’Young, on observe une frange brillante lorsque la différence de marche vaut λ/2.",
           "options": [
-            "δ = λ/2",
-            "δ = kλ avec k entier relatif",
-            "δ = (2k+1)λ/2",
-            "δ = 0 uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Franges brillantes si δ = kλ (k entier relatif) ; δ = 0 n'en est que le cas k = 0, la frange centrale."
+          "explanation": "Faux : λ/2 donne une frange sombre ; une frange brillante correspond à δ = kλ."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q3",
@@ -1106,29 +1076,27 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q4",
-          "type": "mcq",
-          "prompt": "L'interfrange des fentes d'Young (fentes distantes de a, écran à D) vaut :",
+          "type": "fill_words",
+          "prompt": "Pour des fentes d’Young distantes de a et un écran à D, l’interfrange vaut i = λD / ___.",
           "options": [
-            "i = λa/D",
-            "i = D/(λa)",
-            "i = λD seulement si a = 1",
-            "i = λD/a"
+            "a",
+            "2a",
+            "a²"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "i = λD/a, valable entre deux franges brillantes comme entre deux franges sombres consécutives."
+          "correctAnswerIndex": 0,
+          "explanation": "L’interfrange augmente quand les fentes se rapprochent."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q5",
-          "type": "mcq",
-          "prompt": "Deux fentes d'Young distantes de a = 0,2 mm éclairent un écran placé à D = 1 m. La 3e frange brillante est à 7,5 mm de la frange centrale. La longueur d'onde vaut :",
+          "type": "fill_words",
+          "prompt": "Fentes d’Young : a = 0,2 mm, D = 1 m, 3e frange brillante à 7,5 mm de la frange centrale. λ = ___ µm.",
           "options": [
-            "0,5 µm",
-            "0,6 µm",
-            "2,5 mm",
-            "0,2 mm"
+            "0,5",
+            "0,6",
+            "2,5"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "i = 7,5/3 = 2,5 mm et λ = a·i/D = 0,5 µm ; 0,6 µm serait obtenu si la frange à 7,5 mm était la 3e frange sombre."
+          "explanation": "i = 2,5 mm, donc λ = i·a / D = 0,5 µm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q6",
@@ -1229,16 +1197,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Une onde électromagnétique est susceptible de se propager dans l'air comme dans le vide.\nC'est ainsi que la lumière du Soleil traverse l'espace vide jusqu'à la Terre.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q2",
-            "type": "mcq",
-            "prompt": "Une onde électromagnétique peut se propager :",
+            "type": "fill_words",
+            "prompt": "Une onde électromagnétique peut se propager dans l’air comme dans le ___.",
             "options": [
-              "Uniquement dans les métaux",
-              "Dans l'air comme dans le vide",
-              "Uniquement dans l'eau",
-              "Uniquement dans les fibres optiques"
+              "vide",
+              "métal",
+              "bois"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une onde électromagnétique n'a pas besoin de support matériel : elle se propage dans l'air comme dans le vide."
+            "correctAnswerIndex": 0,
+            "explanation": "Contrairement au son, elle n’a pas besoin de matière."
           }
         },
         {
@@ -1250,16 +1217,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "L'onde est caractérisée par sa longueur d'onde λ et sa fréquence ν, inverse de la période.\nPendant une période, l'onde avance d'une longueur d'onde : λ = v·T ; dans le vide, v = c.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q3",
-            "type": "mcq",
-            "prompt": "La longueur d'onde d'une onde électromagnétique dans le vide s'écrit :",
+            "type": "fill_words",
+            "prompt": "Dans le vide, la longueur d’onde d’une onde électromagnétique vaut λ = c / ___.",
             "options": [
-              "λ = ν/c",
-              "λ = c × ν",
-              "λ = c/ν",
-              "λ = ν × T²"
+              "ν",
+              "T",
+              "h"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "De λ = v·T et ν = 1/T avec v = c : λ = c/ν."
+            "correctAnswerIndex": 0,
+            "explanation": "ν est la fréquence ; on a aussi λ = c × T."
           }
         },
         {
@@ -1271,16 +1237,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "La valeur exacte est c = 299 792 458 m/s, et l'on retient 3 × 10⁸ m/s.\nRemarque importante : dans le vide, cette célérité ne dépend pas de la fréquence de l'onde, et elle est pratiquement la même dans l'air.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q4",
-            "type": "mcq",
-            "prompt": "La célérité de la lumière dans le vide vaut environ 3 × 10⁸ m/s et elle :",
+            "type": "true_false",
+            "prompt": "La célérité de la lumière dans le vide ne dépend pas de la fréquence de l’onde.",
             "options": [
-              "Dépend fortement de la fréquence",
-              "Est nulle pour le rouge",
-              "Vaut la moitié dans l'air",
-              "Ne dépend pas de la fréquence de l'onde"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Dans le vide, toutes les ondes électromagnétiques vont à la même vitesse c, quelle que soit leur fréquence."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle vaut environ 3 × 10⁸ m/s pour toutes les ondes électromagnétiques."
           }
         },
         {
@@ -1374,42 +1338,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q2",
-          "type": "mcq",
-          "prompt": "Une onde électromagnétique peut se propager :",
+          "type": "fill_words",
+          "prompt": "Une onde électromagnétique peut se propager dans l’air comme dans le ___.",
           "options": [
-            "Uniquement dans les métaux",
-            "Dans l'air comme dans le vide",
-            "Uniquement dans l'eau",
-            "Uniquement dans les fibres optiques"
+            "vide",
+            "métal",
+            "bois"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une onde électromagnétique n'a pas besoin de support matériel : elle se propage dans l'air comme dans le vide."
+          "correctAnswerIndex": 0,
+          "explanation": "Contrairement au son, elle n’a pas besoin de matière."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q3",
-          "type": "mcq",
-          "prompt": "La longueur d'onde d'une onde électromagnétique dans le vide s'écrit :",
+          "type": "fill_words",
+          "prompt": "Dans le vide, la longueur d’onde d’une onde électromagnétique vaut λ = c / ___.",
           "options": [
-            "λ = ν/c",
-            "λ = c × ν",
-            "λ = c/ν",
-            "λ = ν × T²"
+            "ν",
+            "T",
+            "h"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "De λ = v·T et ν = 1/T avec v = c : λ = c/ν."
+          "correctAnswerIndex": 0,
+          "explanation": "ν est la fréquence ; on a aussi λ = c × T."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q4",
-          "type": "mcq",
-          "prompt": "La célérité de la lumière dans le vide vaut environ 3 × 10⁸ m/s et elle :",
+          "type": "true_false",
+          "prompt": "La célérité de la lumière dans le vide ne dépend pas de la fréquence de l’onde.",
           "options": [
-            "Dépend fortement de la fréquence",
-            "Est nulle pour le rouge",
-            "Vaut la moitié dans l'air",
-            "Ne dépend pas de la fréquence de l'onde"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Dans le vide, toutes les ondes électromagnétiques vont à la même vitesse c, quelle que soit leur fréquence."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle vaut environ 3 × 10⁸ m/s pour toutes les ondes électromagnétiques."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p05_q5",
@@ -1518,16 +1478,14 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Deux radiations de fréquences différentes n'ont pas la même couleur.\nC'est la fréquence — grandeur intrinsèque de la radiation — qui détermine la couleur perçue.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q2",
-            "type": "mcq",
-            "prompt": "La couleur d'une lumière monochromatique est liée à :",
+            "type": "true_false",
+            "prompt": "La couleur d’une lumière monochromatique dépend de son intensité.",
             "options": [
-              "Son intensité",
-              "La valeur de sa fréquence",
-              "La distance de la source",
-              "La température de l'écran"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La couleur d'une radiation monochromatique est fixée par sa fréquence."
+            "explanation": "Faux : elle est liée à la valeur de sa fréquence."
           }
         },
         {
@@ -1539,16 +1497,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Exemples : 420 nm correspond au violet, 550 nm au vert, 600 nm au jaune, 750 nm au rouge.\nQuand la longueur d'onde augmente, la fréquence diminue et la couleur glisse du violet vers le rouge.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q3",
-            "type": "mcq",
-            "prompt": "Les radiations de 420 nm, 550 nm, 600 nm et 750 nm sont respectivement :",
+            "type": "fill_words",
+            "prompt": "Dans le vide, une radiation de longueur d’onde 420 nm est de couleur ___.",
             "options": [
-              "Rouge, jaune, vert, violet",
-              "Vert, violet, rouge, jaune",
-              "Violet, vert, jaune, rouge",
-              "Jaune, rouge, violet, vert"
+              "violette",
+              "rouge",
+              "jaune"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "λ = c/f : 7,14 × 10¹⁴ Hz → 420 nm (violet) ; 5,45 × 10¹⁴ Hz → 550 nm (vert) ; 5,00 × 10¹⁴ Hz → 600 nm (jaune) ; 4,00 × 10¹⁴ Hz → 750 nm (rouge)."
+            "correctAnswerIndex": 0,
+            "explanation": "Le rouge est vers 750 nm, le jaune vers 600 nm."
           }
         },
         {
@@ -1560,16 +1517,15 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "paragraphText": "Comme toutes les ondes périodiques, les ondes électromagnétiques présentent une double périodicité : temporelle (période T, fréquence ν) et spatiale (longueur d'onde λ).\nOn note λ₀ = c/f la longueur d'onde dans le vide d'une radiation monochromatique.",
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q4",
-            "type": "mcq",
-            "prompt": "Les ondes électromagnétiques présentent, comme toutes les ondes périodiques :",
+            "type": "fill_words",
+            "prompt": "Les ondes électromagnétiques présentent une double périodicité : temporelle et ___.",
             "options": [
-              "Une périodicité uniquement temporelle",
-              "Une périodicité uniquement spatiale",
-              "Aucune périodicité",
-              "Une double périodicité, temporelle et spatiale"
+              "spatiale",
+              "thermique",
+              "chimique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une onde périodique se répète dans le temps (période T) et dans l'espace (longueur d'onde λ)."
+            "correctAnswerIndex": 0,
+            "explanation": "Période T dans le temps, longueur d’onde λ dans l’espace."
           }
         },
         {
@@ -1663,42 +1619,38 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q2",
-          "type": "mcq",
-          "prompt": "La couleur d'une lumière monochromatique est liée à :",
+          "type": "true_false",
+          "prompt": "La couleur d’une lumière monochromatique dépend de son intensité.",
           "options": [
-            "Son intensité",
-            "La valeur de sa fréquence",
-            "La distance de la source",
-            "La température de l'écran"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La couleur d'une radiation monochromatique est fixée par sa fréquence."
+          "explanation": "Faux : elle est liée à la valeur de sa fréquence."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q3",
-          "type": "mcq",
-          "prompt": "Les radiations de 420 nm, 550 nm, 600 nm et 750 nm sont respectivement :",
+          "type": "fill_words",
+          "prompt": "Dans le vide, une radiation de longueur d’onde 420 nm est de couleur ___.",
           "options": [
-            "Rouge, jaune, vert, violet",
-            "Vert, violet, rouge, jaune",
-            "Violet, vert, jaune, rouge",
-            "Jaune, rouge, violet, vert"
+            "violette",
+            "rouge",
+            "jaune"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "λ = c/f : 7,14 × 10¹⁴ Hz → 420 nm (violet) ; 5,45 × 10¹⁴ Hz → 550 nm (vert) ; 5,00 × 10¹⁴ Hz → 600 nm (jaune) ; 4,00 × 10¹⁴ Hz → 750 nm (rouge)."
+          "correctAnswerIndex": 0,
+          "explanation": "Le rouge est vers 750 nm, le jaune vers 600 nm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q4",
-          "type": "mcq",
-          "prompt": "Les ondes électromagnétiques présentent, comme toutes les ondes périodiques :",
+          "type": "fill_words",
+          "prompt": "Les ondes électromagnétiques présentent une double périodicité : temporelle et ___.",
           "options": [
-            "Une périodicité uniquement temporelle",
-            "Une périodicité uniquement spatiale",
-            "Aucune périodicité",
-            "Une double périodicité, temporelle et spatiale"
+            "spatiale",
+            "thermique",
+            "chimique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une onde périodique se répète dans le temps (période T) et dans l'espace (longueur d'onde λ)."
+          "correctAnswerIndex": 0,
+          "explanation": "Période T dans le temps, longueur d’onde λ dans l’espace."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p06_q5",

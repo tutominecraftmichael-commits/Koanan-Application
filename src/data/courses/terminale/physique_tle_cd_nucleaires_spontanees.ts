@@ -70,16 +70,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "La grande majorité des particules α traverse la feuille sans déviation : la matière est donc essentiellement du vide.\nC'est la conclusion « structure lacunaire » de Rutherford ; les rares déviations trahissent le noyau positif, petit et massif.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q2",
-            "type": "mcq",
-            "prompt": "Le fait que la plupart des particules α traversent la feuille d'or sans déviation montre que l'atome :",
+            "type": "true_false",
+            "prompt": "La plupart des particules α traversent une feuille d’or sans être déviées : l’atome est donc essentiellement vide.",
             "options": [
-              "Est plein et homogène",
-              "Est principalement vide : il a une structure lacunaire",
-              "N'a pas de noyau",
-              "Est chargé négativement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La plupart des particules α passent sans être déviées : l'atome est essentiellement vide, il a une structure lacunaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’atome a une structure lacunaire."
           }
         },
         {
@@ -112,16 +110,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "• Z : numéro atomique (ou nombre de charge), nombre de protons du noyau.\n• A : nombre de masse, nombre total de nucléons ; le nombre de neutrons s'en déduit par N = A − Z.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q4",
-            "type": "mcq",
-            "prompt": "Le nombre de neutrons d'un noyau de nombres A et Z est :",
+            "type": "fill_words",
+            "prompt": "Un noyau de nombre de masse A et de numéro atomique Z contient N = A − ___ neutrons.",
             "options": [
-              "N = A + Z",
-              "N = Z",
-              "N = A × Z",
-              "N = A − Z"
+              "Z",
+              "2Z",
+              "1"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "A compte tous les nucléons et Z les protons : il reste N = A − Z neutrons."
+            "correctAnswerIndex": 0,
+            "explanation": "A compte tous les nucléons, Z les protons."
           }
         },
         {
@@ -133,16 +130,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "En physique nucléaire, les masses s'expriment en unité de masse atomique u : le douzième de la masse de l'isotope carbone 12.\nElle vaut 1 u = 1,66 × 10⁻²⁷ kg, soit 931 MeV/c² ; le proton vaut 1,007276 u et le neutron 1,008665 u.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q5",
-            "type": "mcq",
-            "prompt": "L'unité de masse atomique u représente :",
+            "type": "fill_words",
+            "prompt": "L’unité de masse atomique est le douzième de la masse de l’isotope ___.",
             "options": [
-              "Le douzième de la masse de l'isotope carbone 12",
-              "La masse d'un électron",
-              "La masse d'un atome d'hydrogène",
-              "Un douzième de kilogramme"
+              "carbone 12",
+              "hydrogène 1",
+              "oxygène 16"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "1 u est le douzième de la masse de l'atome de carbone 12, soit 1,66 × 10⁻²⁷ kg ou 931 MeV/c²."
+            "explanation": "1 u ≈ 1,66 × 10⁻²⁷ kg."
           }
         },
         {
@@ -215,16 +211,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q2",
-          "type": "mcq",
-          "prompt": "Le fait que la plupart des particules α traversent la feuille d'or sans déviation montre que l'atome :",
+          "type": "true_false",
+          "prompt": "La plupart des particules α traversent une feuille d’or sans être déviées : l’atome est donc essentiellement vide.",
           "options": [
-            "Est plein et homogène",
-            "Est principalement vide : il a une structure lacunaire",
-            "N'a pas de noyau",
-            "Est chargé négativement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La plupart des particules α passent sans être déviées : l'atome est essentiellement vide, il a une structure lacunaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’atome a une structure lacunaire."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q3",
@@ -241,29 +235,27 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q4",
-          "type": "mcq",
-          "prompt": "Le nombre de neutrons d'un noyau de nombres A et Z est :",
+          "type": "fill_words",
+          "prompt": "Un noyau de nombre de masse A et de numéro atomique Z contient N = A − ___ neutrons.",
           "options": [
-            "N = A + Z",
-            "N = Z",
-            "N = A × Z",
-            "N = A − Z"
+            "Z",
+            "2Z",
+            "1"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "A compte tous les nucléons et Z les protons : il reste N = A − Z neutrons."
+          "correctAnswerIndex": 0,
+          "explanation": "A compte tous les nucléons, Z les protons."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q5",
-          "type": "mcq",
-          "prompt": "L'unité de masse atomique u représente :",
+          "type": "fill_words",
+          "prompt": "L’unité de masse atomique est le douzième de la masse de l’isotope ___.",
           "options": [
-            "Le douzième de la masse de l'isotope carbone 12",
-            "La masse d'un électron",
-            "La masse d'un atome d'hydrogène",
-            "Un douzième de kilogramme"
+            "carbone 12",
+            "hydrogène 1",
+            "oxygène 16"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "1 u est le douzième de la masse de l'atome de carbone 12, soit 1,66 × 10⁻²⁷ kg ou 931 MeV/c²."
+          "explanation": "1 u ≈ 1,66 × 10⁻²⁷ kg."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p01_q6",
@@ -332,16 +324,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "• Élément chimique : ensemble des espèces chimiques ayant le même numéro atomique Z.\nC'est Z, et lui seul, qui décide de l'identité chimique.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q1",
-            "type": "mcq",
-            "prompt": "Un élément chimique est l'ensemble des espèces chimiques ayant :",
+            "type": "fill_words",
+            "prompt": "Un élément chimique regroupe toutes les espèces ayant le même ___.",
             "options": [
-              "Le même numéro atomique Z",
-              "Le même nombre de masse A",
-              "Le même nombre de neutrons",
-              "La même masse atomique"
+              "numéro atomique Z",
+              "nombre de masse A",
+              "nombre de neutrons"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un élément chimique regroupe toutes les espèces de même numéro atomique Z."
+            "explanation": "Le nombre de neutrons peut varier : ce sont les isotopes."
           }
         },
         {
@@ -395,16 +386,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "Les trois noyaux ont 6 protons ; ils portent 6, 7 et 8 neutrons.\nSeul le carbone 14, trop riche en neutrons, est radioactif : l'isotopie a des conséquences nucléaires, pas chimiques.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q4",
-            "type": "mcq",
-            "prompt": "Les isotopes ¹²₆C, ¹³₆C et ¹⁴₆C diffèrent par :",
+            "type": "fill_words",
+            "prompt": "Les isotopes ¹²₆C, ¹³₆C et ¹⁴₆C contiennent respectivement 6, 7 et ___ neutrons.",
             "options": [
-              "Leur nombre de protons",
-              "Leur nombre d'électrons",
-              "Leur élément chimique",
-              "Leur nombre de neutrons : 6, 7 et 8"
+              "8",
+              "14",
+              "6"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Même Z = 6 ; N = A − Z donne 6, 7 et 8 neutrons."
+            "correctAnswerIndex": 0,
+            "explanation": "N = 14 − 6 = 8."
           }
         },
         {
@@ -416,16 +406,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "La chimie dépend de Z et du cortège électronique : les isotopes d'un élément réagissent de la même façon.\nC'est pourquoi le carbone 14 suit le carbone 12 dans la biosphère — la clé de la datation du point 6.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q5",
-            "type": "mcq",
-            "prompt": "Deux isotopes d'un même élément ont :",
+            "type": "true_false",
+            "prompt": "Deux isotopes d’un même élément ont des propriétés chimiques opposées.",
             "options": [
-              "Les mêmes propriétés chimiques, car ils ont le même Z",
-              "Des propriétés chimiques opposées",
-              "Le même comportement nucléaire",
-              "La même stabilité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La chimie est gouvernée par Z ; seule la physique du noyau (stabilité, radioactivité) diffère."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils ont les mêmes propriétés chimiques, car ils ont le même Z."
           }
         },
         {
@@ -485,16 +473,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q1",
-          "type": "mcq",
-          "prompt": "Un élément chimique est l'ensemble des espèces chimiques ayant :",
+          "type": "fill_words",
+          "prompt": "Un élément chimique regroupe toutes les espèces ayant le même ___.",
           "options": [
-            "Le même numéro atomique Z",
-            "Le même nombre de masse A",
-            "Le même nombre de neutrons",
-            "La même masse atomique"
+            "numéro atomique Z",
+            "nombre de masse A",
+            "nombre de neutrons"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un élément chimique regroupe toutes les espèces de même numéro atomique Z."
+          "explanation": "Le nombre de neutrons peut varier : ce sont les isotopes."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q2",
@@ -524,29 +511,26 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q4",
-          "type": "mcq",
-          "prompt": "Les isotopes ¹²₆C, ¹³₆C et ¹⁴₆C diffèrent par :",
+          "type": "fill_words",
+          "prompt": "Les isotopes ¹²₆C, ¹³₆C et ¹⁴₆C contiennent respectivement 6, 7 et ___ neutrons.",
           "options": [
-            "Leur nombre de protons",
-            "Leur nombre d'électrons",
-            "Leur élément chimique",
-            "Leur nombre de neutrons : 6, 7 et 8"
+            "8",
+            "14",
+            "6"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Même Z = 6 ; N = A − Z donne 6, 7 et 8 neutrons."
+          "correctAnswerIndex": 0,
+          "explanation": "N = 14 − 6 = 8."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q5",
-          "type": "mcq",
-          "prompt": "Deux isotopes d'un même élément ont :",
+          "type": "true_false",
+          "prompt": "Deux isotopes d’un même élément ont des propriétés chimiques opposées.",
           "options": [
-            "Les mêmes propriétés chimiques, car ils ont le même Z",
-            "Des propriétés chimiques opposées",
-            "Le même comportement nucléaire",
-            "La même stabilité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La chimie est gouvernée par Z ; seule la physique du noyau (stabilité, radioactivité) diffère."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils ont les mêmes propriétés chimiques, car ils ont le même Z."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p02_q6",
@@ -636,16 +620,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "Le noyau qui subit la désintégration est le noyau père ; le nouveau noyau formé est le noyau fils.\nAprès émission α ou β, le fils est en général un nucléide différent du père.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans une désintégration radioactive, le noyau de départ et le noyau formé s'appellent respectivement :",
+            "type": "fill_words",
+            "prompt": "Dans une désintégration radioactive, le noyau de départ s’appelle le noyau ___.",
             "options": [
-              "Noyau fils et noyau père",
-              "Noyau père et noyau fils",
-              "Isotope et nucléide",
-              "Proton et neutron"
+              "père",
+              "fils",
+              "frère"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le noyau qui se désintègre est le noyau père, celui qui se forme est le noyau fils."
+            "correctAnswerIndex": 0,
+            "explanation": "Le noyau formé est le noyau fils."
           }
         },
         {
@@ -657,16 +640,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "La particule α n'est pas une particule élémentaire : c'est un noyau d'hélium complet, 2 protons et 2 neutrons.\nElle porte donc la charge +2e et une masse de 4 u, de loin la plus lourde des trois émissions.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q3",
-            "type": "mcq",
-            "prompt": "La particule α est :",
+            "type": "true_false",
+            "prompt": "La particule α est un noyau d’hélium ⁴₂He, de charge +2e.",
             "options": [
-              "Un électron rapide",
-              "Un photon très énergétique",
-              "Un noyau d'hélium ⁴₂He, de charge +2e et de masse 4 u",
-              "Un proton seul"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La particule α est un noyau d'hélium : 2 protons et 2 neutrons, charge +2e, masse 4 u."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sa masse vaut environ 4 u."
           }
         },
         {
@@ -720,16 +701,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "Selon le type de radionucléide, on obtient des particules α, β⁺ ou β⁻.\nLe nom de la radioactivité est donc lié à la nature des particules émises : radioactivité α, β⁺ ou β⁻.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q6",
-            "type": "mcq",
-            "prompt": "On parle de radioactivité β⁻ lorsqu'un noyau émet :",
+            "type": "fill_words",
+            "prompt": "On parle de radioactivité β⁻ lorsqu’un noyau émet un ___.",
             "options": [
-              "Un noyau d'hélium",
-              "Un électron",
-              "Un positon",
-              "Uniquement un rayonnement γ"
+              "électron",
+              "positon",
+              "neutron"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le nom de la radioactivité vient de la particule émise : β⁻ signifie émission d'un électron."
+            "correctAnswerIndex": 0,
+            "explanation": "Le positon correspond à la radioactivité β⁺."
           }
         },
         {
@@ -781,29 +761,26 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans une désintégration radioactive, le noyau de départ et le noyau formé s'appellent respectivement :",
+          "type": "fill_words",
+          "prompt": "Dans une désintégration radioactive, le noyau de départ s’appelle le noyau ___.",
           "options": [
-            "Noyau fils et noyau père",
-            "Noyau père et noyau fils",
-            "Isotope et nucléide",
-            "Proton et neutron"
+            "père",
+            "fils",
+            "frère"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le noyau qui se désintègre est le noyau père, celui qui se forme est le noyau fils."
+          "correctAnswerIndex": 0,
+          "explanation": "Le noyau formé est le noyau fils."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q3",
-          "type": "mcq",
-          "prompt": "La particule α est :",
+          "type": "true_false",
+          "prompt": "La particule α est un noyau d’hélium ⁴₂He, de charge +2e.",
           "options": [
-            "Un électron rapide",
-            "Un photon très énergétique",
-            "Un noyau d'hélium ⁴₂He, de charge +2e et de masse 4 u",
-            "Un proton seul"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La particule α est un noyau d'hélium : 2 protons et 2 neutrons, charge +2e, masse 4 u."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sa masse vaut environ 4 u."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q4",
@@ -833,16 +810,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_q6",
-          "type": "mcq",
-          "prompt": "On parle de radioactivité β⁻ lorsqu'un noyau émet :",
+          "type": "fill_words",
+          "prompt": "On parle de radioactivité β⁻ lorsqu’un noyau émet un ___.",
           "options": [
-            "Un noyau d'hélium",
-            "Un électron",
-            "Un positon",
-            "Uniquement un rayonnement γ"
+            "électron",
+            "positon",
+            "neutron"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le nom de la radioactivité vient de la particule émise : β⁻ signifie émission d'un électron."
+          "correctAnswerIndex": 0,
+          "explanation": "Le positon correspond à la radioactivité β⁺."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p03_relier",
@@ -946,16 +922,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "Perdre un paquet de 4 nucléons n'est favorable qu'aux très gros noyaux, trop chargés en protons.\nLa radioactivité α concerne les noyaux lourds instables, A > 200 et Z > 82 — uranium, radium, polonium…",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q3",
-            "type": "mcq",
-            "prompt": "La radioactivité α s'observe pour :",
+            "type": "fill_words",
+            "prompt": "La radioactivité α concerne les noyaux ___ instables (A > 200 et Z > 82).",
             "options": [
-              "Les noyaux très légers",
-              "Les noyaux trop riches en neutrons",
-              "Les noyaux lourds instables (A > 200 et Z > 82)",
-              "Tous les noyaux sans exception"
+              "lourds",
+              "légers",
+              "moyens"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La radioactivité α concerne les noyaux lourds instables : A > 200 et Z > 82."
+            "correctAnswerIndex": 0,
+            "explanation": "Ils perdent un noyau d’hélium pour s’alléger."
           }
         },
         {
@@ -988,16 +963,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "Symétriquement, un neutron excédentaire se désintègre en proton en éjectant un électron : ¹₀n → ¹₁p + ⁰₋₁e.\nLe fils gagne un proton (Z + 1) à A constant : ³²₁₅P → ³²₁₆S + ⁰₋₁e, et le carbone 14 suit ce mode vers l'azote 14.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q5",
-            "type": "mcq",
-            "prompt": "Lors d'une désintégration β⁻, le numéro atomique du noyau fils :",
+            "type": "true_false",
+            "prompt": "Lors d’une désintégration β⁻, le numéro atomique du noyau fils diminue de 1.",
             "options": [
-              "Augmente de 1, à nombre de masse constant",
-              "Diminue de 1",
-              "Diminue de 2",
-              "Augmente de 2"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Un neutron devient un proton : Z augmente de 1, A ne change pas."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il augmente de 1, à nombre de masse constant."
           }
         },
         {
@@ -1009,16 +982,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "La plupart des noyaux sont créés dans un état excité Y* à partir des radioactivités α, β⁺, β⁻.\nCet état instable est de courte durée : la désexcitation s'accompagne de l'émission d'un rayonnement γ, sans changer ni A ni Z.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q6",
-            "type": "mcq",
-            "prompt": "Un noyau fils créé dans un état excité Y* se désexcite en émettant :",
+            "type": "fill_words",
+            "prompt": "Un noyau fils créé dans un état excité Y* se désexcite en émettant un rayonnement ___.",
             "options": [
-              "Une particule α",
-              "Un rayonnement γ, sans changement de A ni de Z",
-              "Un électron β⁻",
-              "Un neutron"
+              "γ",
+              "α",
+              "β⁻"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le noyau fils excité Y* se désexcite en émettant un photon γ : Y* → Y + γ, sans changement de A ni de Z."
+            "correctAnswerIndex": 0,
+            "explanation": "Ni A ni Z ne changent."
           }
         },
         {
@@ -1083,16 +1055,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q3",
-          "type": "mcq",
-          "prompt": "La radioactivité α s'observe pour :",
+          "type": "fill_words",
+          "prompt": "La radioactivité α concerne les noyaux ___ instables (A > 200 et Z > 82).",
           "options": [
-            "Les noyaux très légers",
-            "Les noyaux trop riches en neutrons",
-            "Les noyaux lourds instables (A > 200 et Z > 82)",
-            "Tous les noyaux sans exception"
+            "lourds",
+            "légers",
+            "moyens"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La radioactivité α concerne les noyaux lourds instables : A > 200 et Z > 82."
+          "correctAnswerIndex": 0,
+          "explanation": "Ils perdent un noyau d’hélium pour s’alléger."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q4",
@@ -1109,29 +1080,26 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q5",
-          "type": "mcq",
-          "prompt": "Lors d'une désintégration β⁻, le numéro atomique du noyau fils :",
+          "type": "true_false",
+          "prompt": "Lors d’une désintégration β⁻, le numéro atomique du noyau fils diminue de 1.",
           "options": [
-            "Augmente de 1, à nombre de masse constant",
-            "Diminue de 1",
-            "Diminue de 2",
-            "Augmente de 2"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Un neutron devient un proton : Z augmente de 1, A ne change pas."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il augmente de 1, à nombre de masse constant."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_q6",
-          "type": "mcq",
-          "prompt": "Un noyau fils créé dans un état excité Y* se désexcite en émettant :",
+          "type": "fill_words",
+          "prompt": "Un noyau fils créé dans un état excité Y* se désexcite en émettant un rayonnement ___.",
           "options": [
-            "Une particule α",
-            "Un rayonnement γ, sans changement de A ni de Z",
-            "Un électron β⁻",
-            "Un neutron"
+            "γ",
+            "α",
+            "β⁻"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le noyau fils excité Y* se désexcite en émettant un photon γ : Y* → Y + γ, sans changement de A ni de Z."
+          "correctAnswerIndex": 0,
+          "explanation": "Ni A ni Z ne changent."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p04_relier",
@@ -1198,16 +1166,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "À l'échelle d'un noyau, la désintégration est imprévisible ; à l'échelle d'un échantillon, la proportion qui se désintègre par unité de temps est fixe.\nC'est ce double visage — hasard individuel, loi collective — qui fonde toute la leçon.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q1",
-            "type": "mcq",
-            "prompt": "La désintégration d'un noyau radioactif pris isolément est un phénomène :",
+            "type": "true_false",
+            "prompt": "La désintégration d’un noyau radioactif pris isolément est un phénomène aléatoire.",
             "options": [
-              "Aléatoire : on ne peut pas prévoir quand il se désintégrera",
-              "Parfaitement prévisible à la seconde près",
-              "Provoqué par la température",
-              "Réversible"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La désintégration d'un noyau isolé est aléatoire : on ne peut pas prévoir quand elle se produira."
+            "explanation": "Vrai : on ne peut pas prévoir l’instant de sa désintégration."
           }
         },
         {
@@ -1240,16 +1206,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "L'intégration de dN/N = −λ·dt entre 0 et t donne ln(N/N₀) = −λt.\nLe nombre de noyaux restants décroît donc exponentiellement : c'est la courbe de décroissance radioactive.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q3",
-            "type": "mcq",
-            "prompt": "La loi de décroissance radioactive s'écrit :",
+            "type": "fill_words",
+            "prompt": "La loi de décroissance radioactive s’écrit N = N₀·e^(___).",
             "options": [
-              "N = N₀ − λt",
-              "N = N₀·(1 − λt)",
-              "N = N₀·e^(−λt)",
-              "N = N₀·e^(λt)"
+              "−λt",
+              "λt",
+              "−t/λ"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "ln(N/N₀) = −λt donne N = N₀·e^(−λt) : une décroissance exponentielle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le nombre de noyaux décroît exponentiellement."
           }
         },
         {
@@ -1261,16 +1226,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "• Période ou demi-vie T : temps au bout duquel la moitié des noyaux radioactifs initialement présents a été désintégrée.\nEn posant N(T) = N₀/2 dans la loi de décroissance, on obtient T = ln 2/λ.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q4",
-            "type": "mcq",
-            "prompt": "La demi-vie d'un nucléide est le temps au bout duquel :",
+            "type": "fill_words",
+            "prompt": "La demi-vie est le temps au bout duquel la ___ des noyaux initialement présents s’est désintégrée.",
             "options": [
-              "Tous les noyaux se sont désintégrés",
-              "Le quart des noyaux s'est désintégré",
-              "L'activité devient nulle",
-              "La moitié des noyaux initialement présents s'est désintégrée"
+              "moitié",
+              "totalité",
+              "majorité"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Au bout d'une demi-vie T, il reste la moitié des noyaux : N₀/2 = N₀·e^(−λT), d'où T = ln 2/λ."
+            "correctAnswerIndex": 0,
+            "explanation": "Après deux demi-vies, il reste le quart des noyaux."
           }
         },
         {
@@ -1351,16 +1315,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q1",
-          "type": "mcq",
-          "prompt": "La désintégration d'un noyau radioactif pris isolément est un phénomène :",
+          "type": "true_false",
+          "prompt": "La désintégration d’un noyau radioactif pris isolément est un phénomène aléatoire.",
           "options": [
-            "Aléatoire : on ne peut pas prévoir quand il se désintégrera",
-            "Parfaitement prévisible à la seconde près",
-            "Provoqué par la température",
-            "Réversible"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La désintégration d'un noyau isolé est aléatoire : on ne peut pas prévoir quand elle se produira."
+          "explanation": "Vrai : on ne peut pas prévoir l’instant de sa désintégration."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q2",
@@ -1377,29 +1339,27 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q3",
-          "type": "mcq",
-          "prompt": "La loi de décroissance radioactive s'écrit :",
+          "type": "fill_words",
+          "prompt": "La loi de décroissance radioactive s’écrit N = N₀·e^(___).",
           "options": [
-            "N = N₀ − λt",
-            "N = N₀·(1 − λt)",
-            "N = N₀·e^(−λt)",
-            "N = N₀·e^(λt)"
+            "−λt",
+            "λt",
+            "−t/λ"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "ln(N/N₀) = −λt donne N = N₀·e^(−λt) : une décroissance exponentielle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le nombre de noyaux décroît exponentiellement."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q4",
-          "type": "mcq",
-          "prompt": "La demi-vie d'un nucléide est le temps au bout duquel :",
+          "type": "fill_words",
+          "prompt": "La demi-vie est le temps au bout duquel la ___ des noyaux initialement présents s’est désintégrée.",
           "options": [
-            "Tous les noyaux se sont désintégrés",
-            "Le quart des noyaux s'est désintégré",
-            "L'activité devient nulle",
-            "La moitié des noyaux initialement présents s'est désintégrée"
+            "moitié",
+            "totalité",
+            "majorité"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Au bout d'une demi-vie T, il reste la moitié des noyaux : N₀/2 = N₀·e^(−λT), d'où T = ln 2/λ."
+          "correctAnswerIndex": 0,
+          "explanation": "Après deux demi-vies, il reste le quart des noyaux."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p05_q5",
@@ -1492,16 +1452,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "• Activité A : nombre de désintégrations par unité de temps dans l'échantillon.\nSon unité est le becquerel : 1 Bq correspond à une désintégration par seconde.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q1",
-            "type": "mcq",
-            "prompt": "L'activité d'une substance radioactive est le nombre de désintégrations par unité de temps ; elle s'exprime en :",
+            "type": "fill_words",
+            "prompt": "L’activité d’une substance radioactive s’exprime en ___.",
             "options": [
-              "Becquerels (Bq)",
-              "s⁻¹ par noyau",
-              "Joules",
-              "Unités de masse atomique"
+              "becquerels",
+              "joules",
+              "teslas"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'activité s'exprime en becquerels : 1 Bq = 1 désintégration par seconde."
+            "explanation": "1 Bq = une désintégration par seconde."
           }
         },
         {
@@ -1513,16 +1472,15 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "L'activité est le produit de la constante radioactive par le nombre de noyaux présents.\nComme N décroît en e^(−λt), l'activité fait de même : A = A₀·e^(−λt) — c'est elle qu'on mesure pour dater.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q2",
-            "type": "mcq",
-            "prompt": "L'activité d'un échantillon s'écrit :",
+            "type": "fill_words",
+            "prompt": "L’activité d’un échantillon de N noyaux radioactifs vaut A = ___ × N.",
             "options": [
-              "A = N/λ",
-              "A = λN, et elle décroît comme e^(−λt)",
-              "A = λ/N",
-              "A est constante dans le temps"
+              "λ",
+              "T",
+              "N₀"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "A = λN, et comme N = N₀·e^(−λt), A = A₀·e^(−λt)."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle décroît donc comme e^(−λt)."
           }
         },
         {
@@ -1555,16 +1513,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "paragraphText": "Dans la biosphère, le carbone 14 se renouvelle sans cesse dans les organismes vivants, qui maintiennent sa proportion constante.\nÀ la mort de l'organisme, il cesse de consommer des composés carbonés et la concentration en ¹⁴C commence à décroître : le compte à rebours commence.",
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q4",
-            "type": "mcq",
-            "prompt": "La datation au carbone 14 repose sur le fait qu'à la mort d'un organisme :",
+            "type": "true_false",
+            "prompt": "À la mort d’un organisme, la proportion de carbone 14 qu’il contient se met à augmenter.",
             "options": [
-              "Le carbone 14 se transforme en carbone 12",
-              "La proportion de carbone 14 augmente",
-              "L'organisme continue d'échanger du carbone",
-              "Il cesse de consommer des composés carbonés et la concentration en ¹⁴C commence à décroître"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un organisme vivant renouvelle son carbone 14 ; à sa mort, ce renouvellement cesse et la quantité de ¹⁴C décroît selon la loi de décroissance radioactive."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il n’échange plus de carbone, la quantité de ¹⁴C décroît."
           }
         },
         {
@@ -1645,29 +1601,27 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q1",
-          "type": "mcq",
-          "prompt": "L'activité d'une substance radioactive est le nombre de désintégrations par unité de temps ; elle s'exprime en :",
+          "type": "fill_words",
+          "prompt": "L’activité d’une substance radioactive s’exprime en ___.",
           "options": [
-            "Becquerels (Bq)",
-            "s⁻¹ par noyau",
-            "Joules",
-            "Unités de masse atomique"
+            "becquerels",
+            "joules",
+            "teslas"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'activité s'exprime en becquerels : 1 Bq = 1 désintégration par seconde."
+          "explanation": "1 Bq = une désintégration par seconde."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q2",
-          "type": "mcq",
-          "prompt": "L'activité d'un échantillon s'écrit :",
+          "type": "fill_words",
+          "prompt": "L’activité d’un échantillon de N noyaux radioactifs vaut A = ___ × N.",
           "options": [
-            "A = N/λ",
-            "A = λN, et elle décroît comme e^(−λt)",
-            "A = λ/N",
-            "A est constante dans le temps"
+            "λ",
+            "T",
+            "N₀"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "A = λN, et comme N = N₀·e^(−λt), A = A₀·e^(−λt)."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle décroît donc comme e^(−λt)."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q3",
@@ -1684,16 +1638,14 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q4",
-          "type": "mcq",
-          "prompt": "La datation au carbone 14 repose sur le fait qu'à la mort d'un organisme :",
+          "type": "true_false",
+          "prompt": "À la mort d’un organisme, la proportion de carbone 14 qu’il contient se met à augmenter.",
           "options": [
-            "Le carbone 14 se transforme en carbone 12",
-            "La proportion de carbone 14 augmente",
-            "L'organisme continue d'échanger du carbone",
-            "Il cesse de consommer des composés carbonés et la concentration en ¹⁴C commence à décroître"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un organisme vivant renouvelle son carbone 14 ; à sa mort, ce renouvellement cesse et la quantité de ¹⁴C décroît selon la loi de décroissance radioactive."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il n’échange plus de carbone, la quantité de ¹⁴C décroît."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q5",

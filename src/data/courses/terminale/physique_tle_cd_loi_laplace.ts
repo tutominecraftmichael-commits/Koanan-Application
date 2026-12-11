@@ -70,16 +70,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "La déviation change de sens si l'on modifie le sens du champ magnétique, par exemple en retournant l'aimant.\nElle change aussi de sens si l'on inverse le sens du courant en échangeant les bornes du générateur.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p01_q2",
-            "type": "mcq",
-            "prompt": "La déviation de la tige de Laplace change de sens si l'on :",
+            "type": "true_false",
+            "prompt": "La déviation de la tige de Laplace change de sens si l’on inverse le sens du courant ou celui du champ magnétique.",
             "options": [
-              "Augmente seulement la longueur de la tige",
-              "Inverse le sens du courant ou celui du champ magnétique",
-              "Change la couleur de la tige",
-              "Rapproche l'interrupteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le sens de la force dépend à la fois du sens de B et du sens de I : inverser l'un des deux inverse la déviation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : si on inverse les deux à la fois, le sens ne change pas."
           }
         },
         {
@@ -91,16 +89,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Le conducteur reprend sa position si on supprime le champ B, ou si on ouvre l'interrupteur K.\nUne tige mobile autour d'un axe reste alors dans sa position d'équilibre verticale : la force de Laplace a disparu.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p01_q3",
-            "type": "mcq",
-            "prompt": "La force de Laplace disparaît lorsque :",
+            "type": "fill_words",
+            "prompt": "La force de Laplace disparaît si l’on supprime le champ magnétique ou si l’on ___ le circuit.",
             "options": [
-              "La tige est en cuivre",
-              "Le circuit est fermé",
-              "On supprime le champ magnétique ou on ouvre le circuit",
-              "Le courant est continu"
+              "ouvre",
+              "ferme",
+              "allonge"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour qu'il y ait une force de Laplace, il faut à la fois un courant dans le conducteur et un champ magnétique."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans courant ou sans champ, plus de force."
           }
         },
         {
@@ -112,16 +109,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Deux rails horizontaux reliés à un générateur portent une barre conductrice, dans l'entrefer d'un aimant en U.\nLorsque la barre est parcourue par un courant constant, elle se met en mouvement le long des rails ; sa vitesse augmente avec l'intensité du courant.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans l'expérience des rails de Laplace, la vitesse de la barre augmente lorsque :",
+            "type": "fill_words",
+            "prompt": "Sur les rails de Laplace, la barre va plus vite si l’on ___ l’intensité du courant.",
             "options": [
-              "On éloigne l'aimant",
-              "On coupe le courant",
-              "On diminue l'intensité du courant",
-              "On augmente l'intensité du courant"
+              "augmente",
+              "diminue",
+              "annule"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Plus l'intensité I du courant est grande, plus la force de Laplace est grande, donc plus la barre va vite."
+            "correctAnswerIndex": 0,
+            "explanation": "La force de Laplace est proportionnelle à I."
           }
         },
         {
@@ -215,42 +211,38 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q2",
-          "type": "mcq",
-          "prompt": "La déviation de la tige de Laplace change de sens si l'on :",
+          "type": "true_false",
+          "prompt": "La déviation de la tige de Laplace change de sens si l’on inverse le sens du courant ou celui du champ magnétique.",
           "options": [
-            "Augmente seulement la longueur de la tige",
-            "Inverse le sens du courant ou celui du champ magnétique",
-            "Change la couleur de la tige",
-            "Rapproche l'interrupteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le sens de la force dépend à la fois du sens de B et du sens de I : inverser l'un des deux inverse la déviation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : si on inverse les deux à la fois, le sens ne change pas."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q3",
-          "type": "mcq",
-          "prompt": "La force de Laplace disparaît lorsque :",
+          "type": "fill_words",
+          "prompt": "La force de Laplace disparaît si l’on supprime le champ magnétique ou si l’on ___ le circuit.",
           "options": [
-            "La tige est en cuivre",
-            "Le circuit est fermé",
-            "On supprime le champ magnétique ou on ouvre le circuit",
-            "Le courant est continu"
+            "ouvre",
+            "ferme",
+            "allonge"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour qu'il y ait une force de Laplace, il faut à la fois un courant dans le conducteur et un champ magnétique."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans courant ou sans champ, plus de force."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans l'expérience des rails de Laplace, la vitesse de la barre augmente lorsque :",
+          "type": "fill_words",
+          "prompt": "Sur les rails de Laplace, la barre va plus vite si l’on ___ l’intensité du courant.",
           "options": [
-            "On éloigne l'aimant",
-            "On coupe le courant",
-            "On diminue l'intensité du courant",
-            "On augmente l'intensité du courant"
+            "augmente",
+            "diminue",
+            "annule"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Plus l'intensité I du courant est grande, plus la force de Laplace est grande, donc plus la barre va vite."
+          "correctAnswerIndex": 0,
+          "explanation": "La force de Laplace est proportionnelle à I."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p01_q5",
@@ -359,16 +351,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "La force de Laplace s'applique au milieu de la partie du conducteur placée dans le champ magnétique.\nSi seule une portion du conducteur est dans le champ, c'est le milieu de cette portion qui compte.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p02_q2",
-            "type": "mcq",
-            "prompt": "Le point d'application de la force de Laplace est :",
+            "type": "fill_words",
+            "prompt": "La force de Laplace s’applique au ___ de la partie du conducteur placée dans le champ.",
             "options": [
-              "L'extrémité d'entrée du courant",
-              "Le milieu de la partie du conducteur placée dans le champ",
-              "Le centre de l'aimant",
-              "Le générateur"
+              "milieu",
+              "début",
+              "bout"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La force s'applique au milieu de la portion du conducteur qui se trouve dans le champ magnétique."
+            "correctAnswerIndex": 0,
+            "explanation": "Pour un champ uniforme, c’est le point d’application de la résultante."
           }
         },
         {
@@ -380,16 +371,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "La direction de F est la perpendiculaire au plan formé par le conducteur rectiligne et le vecteur B.\nC'est une conséquence directe du produit vectoriel : F est perpendiculaire à la fois à ℓ⃗ et à B⃗.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p02_q3",
-            "type": "mcq",
-            "prompt": "La direction de la force de Laplace est :",
+            "type": "true_false",
+            "prompt": "La force de Laplace a la même direction que le courant qui traverse le conducteur.",
             "options": [
-              "Celle du courant",
-              "Celle du champ magnétique",
-              "La perpendiculaire au plan formé par le conducteur et le champ B",
-              "Toujours verticale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le produit vectoriel I·ℓ⃗ ∧ B⃗ est perpendiculaire à ℓ⃗ et à B⃗, donc au plan qu'ils forment."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est perpendiculaire au plan formé par le conducteur et le champ B."
           }
         },
         {
@@ -422,16 +411,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Autre formulation : le sens de F est tel que le trièdre (ℓ⃗, B⃗, F⃗) est direct.\nC'est exactement ce que traduit la règle des trois doigts de la main droite, et non de la main gauche.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p02_q5",
-            "type": "mcq",
-            "prompt": "Le sens de la force de Laplace est tel que le trièdre (ℓ⃗, B⃗, F⃗) est :",
+            "type": "fill_words",
+            "prompt": "Le sens de la force de Laplace est tel que le trièdre (ℓ⃗, B⃗, F⃗) est ___.",
             "options": [
-              "Direct",
-              "Indirect",
-              "Plat",
-              "Quelconque"
+              "direct",
+              "indirect",
+              "plat"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "F⃗ = I·ℓ⃗ ∧ B⃗ : par définition du produit vectoriel, le trièdre (ℓ⃗, B⃗, F⃗) est direct, ce que traduit la règle de la main droite."
+            "explanation": "On le retrouve avec la règle des trois doigts de la main droite."
           }
         },
         {
@@ -504,29 +492,26 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q2",
-          "type": "mcq",
-          "prompt": "Le point d'application de la force de Laplace est :",
+          "type": "fill_words",
+          "prompt": "La force de Laplace s’applique au ___ de la partie du conducteur placée dans le champ.",
           "options": [
-            "L'extrémité d'entrée du courant",
-            "Le milieu de la partie du conducteur placée dans le champ",
-            "Le centre de l'aimant",
-            "Le générateur"
+            "milieu",
+            "début",
+            "bout"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La force s'applique au milieu de la portion du conducteur qui se trouve dans le champ magnétique."
+          "correctAnswerIndex": 0,
+          "explanation": "Pour un champ uniforme, c’est le point d’application de la résultante."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q3",
-          "type": "mcq",
-          "prompt": "La direction de la force de Laplace est :",
+          "type": "true_false",
+          "prompt": "La force de Laplace a la même direction que le courant qui traverse le conducteur.",
           "options": [
-            "Celle du courant",
-            "Celle du champ magnétique",
-            "La perpendiculaire au plan formé par le conducteur et le champ B",
-            "Toujours verticale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le produit vectoriel I·ℓ⃗ ∧ B⃗ est perpendiculaire à ℓ⃗ et à B⃗, donc au plan qu'ils forment."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est perpendiculaire au plan formé par le conducteur et le champ B."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q4",
@@ -543,16 +528,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q5",
-          "type": "mcq",
-          "prompt": "Le sens de la force de Laplace est tel que le trièdre (ℓ⃗, B⃗, F⃗) est :",
+          "type": "fill_words",
+          "prompt": "Le sens de la force de Laplace est tel que le trièdre (ℓ⃗, B⃗, F⃗) est ___.",
           "options": [
-            "Direct",
-            "Indirect",
-            "Plat",
-            "Quelconque"
+            "direct",
+            "indirect",
+            "plat"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "F⃗ = I·ℓ⃗ ∧ B⃗ : par définition du produit vectoriel, le trièdre (ℓ⃗, B⃗, F⃗) est direct, ce que traduit la règle de la main droite."
+          "explanation": "On le retrouve avec la règle des trois doigts de la main droite."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p02_q6",
@@ -674,16 +658,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Piège : si le conducteur est parallèle aux lignes de champ, α = 0 et sin α = 0.\nLa force de Laplace est alors nulle, même avec un courant élevé et un champ intense.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q3",
-            "type": "mcq",
-            "prompt": "Un conducteur rectiligne placé parallèlement aux lignes de champ, parcouru par un courant, subit une force de Laplace :",
+            "type": "true_false",
+            "prompt": "Un conducteur parcouru par un courant et placé parallèlement aux lignes de champ subit une force de Laplace nulle.",
             "options": [
-              "Maximale",
-              "Égale à I·ℓ·B",
-              "Nulle",
-              "Égale à son poids"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "F = I·ℓ·B·sin(0°) = 0 : le produit vectoriel de deux vecteurs parallèles est nul."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : α = 0, donc sin α = 0."
           }
         },
         {
@@ -695,16 +677,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Exemple : un conducteur de longueur ℓ = 0,4 m, parcouru par I = 12 A, est placé dans un champ B = 0,25 T ; le produit I·ℓ·B vaut 1,2 N.\nIncliné de 30° sur les lignes de champ, il subit F = 1,2 × sin 30° = 0,6 N, exactement la moitié de la valeur maximale.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q4",
-            "type": "mcq",
-            "prompt": "Un conducteur de longueur 0,4 m, parcouru par un courant de 12 A, est placé dans un champ uniforme de 0,25 T ; il fait un angle de 30° avec les lignes de champ. La force de Laplace vaut :",
+            "type": "fill_words",
+            "prompt": "Un conducteur de 0,4 m parcouru par 12 A fait un angle de 30° avec un champ de 0,25 T : la force vaut ___ N.",
             "options": [
-              "1,2 N",
-              "2,4 N",
-              "0,3 N",
-              "0,6 N"
+              "0,6",
+              "1,2",
+              "2,4"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "F = I·ℓ·B·sin 30° = 0,4 × 12 × 0,25 × 0,5 = 0,6 N."
+            "correctAnswerIndex": 0,
+            "explanation": "F = I·ℓ·B·sin α = 12 × 0,4 × 0,25 × 0,5 = 0,6 N."
           }
         },
         {
@@ -737,16 +718,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "La formule montre que F est proportionnelle à chacun des trois facteurs I, ℓ et B.\nC'est cohérent avec les observations des rails de Laplace : la barre accélère davantage quand l'intensité augmente.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q6",
-            "type": "mcq",
-            "prompt": "Toutes choses égales par ailleurs, si l'on double à la fois I et B, la force de Laplace est multipliée par :",
+            "type": "fill_words",
+            "prompt": "Si l’on double à la fois l’intensité I et le champ B, la force de Laplace est multipliée par ___.",
             "options": [
-              "2",
               "4",
-              "8",
-              "Elle ne change pas"
+              "2",
+              "8"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "F est proportionnelle à I et à B : doubler les deux facteurs quadruple la force."
+            "correctAnswerIndex": 0,
+            "explanation": "F est proportionnelle à I et à B : 2 × 2 = 4."
           }
         },
         {
@@ -811,29 +791,26 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q3",
-          "type": "mcq",
-          "prompt": "Un conducteur rectiligne placé parallèlement aux lignes de champ, parcouru par un courant, subit une force de Laplace :",
+          "type": "true_false",
+          "prompt": "Un conducteur parcouru par un courant et placé parallèlement aux lignes de champ subit une force de Laplace nulle.",
           "options": [
-            "Maximale",
-            "Égale à I·ℓ·B",
-            "Nulle",
-            "Égale à son poids"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "F = I·ℓ·B·sin(0°) = 0 : le produit vectoriel de deux vecteurs parallèles est nul."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : α = 0, donc sin α = 0."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q4",
-          "type": "mcq",
-          "prompt": "Un conducteur de longueur 0,4 m, parcouru par un courant de 12 A, est placé dans un champ uniforme de 0,25 T ; il fait un angle de 30° avec les lignes de champ. La force de Laplace vaut :",
+          "type": "fill_words",
+          "prompt": "Un conducteur de 0,4 m parcouru par 12 A fait un angle de 30° avec un champ de 0,25 T : la force vaut ___ N.",
           "options": [
-            "1,2 N",
-            "2,4 N",
-            "0,3 N",
-            "0,6 N"
+            "0,6",
+            "1,2",
+            "2,4"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "F = I·ℓ·B·sin 30° = 0,4 × 12 × 0,25 × 0,5 = 0,6 N."
+          "correctAnswerIndex": 0,
+          "explanation": "F = I·ℓ·B·sin α = 12 × 0,4 × 0,25 × 0,5 = 0,6 N."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q5",
@@ -850,16 +827,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q6",
-          "type": "mcq",
-          "prompt": "Toutes choses égales par ailleurs, si l'on double à la fois I et B, la force de Laplace est multipliée par :",
+          "type": "fill_words",
+          "prompt": "Si l’on double à la fois l’intensité I et le champ B, la force de Laplace est multipliée par ___.",
           "options": [
-            "2",
             "4",
-            "8",
-            "Elle ne change pas"
+            "2",
+            "8"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "F est proportionnelle à I et à B : doubler les deux facteurs quadruple la force."
+          "correctAnswerIndex": 0,
+          "explanation": "F est proportionnelle à I et à B : 2 × 2 = 4."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_relier",
@@ -921,16 +897,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "La balance de Cotton permet de déterminer la valeur du champ magnétique B.\nOn transforme ainsi une mesure de champ en une pesée, beaucoup plus précise.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q1",
-            "type": "mcq",
-            "prompt": "La balance de Cotton est un dispositif qui permet de mesurer :",
+            "type": "fill_words",
+            "prompt": "La balance de Cotton sert à mesurer la valeur d’un champ ___.",
             "options": [
-              "La valeur d'un champ magnétique B",
-              "Une intensité inconnue seulement",
-              "La masse d'un aimant",
-              "La température d'un conducteur"
+              "magnétique",
+              "électrique",
+              "de pesanteur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "En équilibrant la force de Laplace par un poids connu, on en déduit B = m·g/(I·ℓ)."
+            "explanation": "On équilibre la force de Laplace par le poids d’une masse."
           }
         },
         {
@@ -963,16 +938,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Les portions CA et DE du circuit sont des arcs de cercle de centre O, l'axe de rotation.\nLes forces de Laplace qui s'y exercent ont des droites d'action qui passent par l'axe en O : leurs moments par rapport à l'axe sont nuls.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q3",
-            "type": "mcq",
-            "prompt": "Les forces de Laplace sur les arcs de cercle du circuit n'influencent pas l'équilibre car :",
+            "type": "true_false",
+            "prompt": "Sur la balance de Cotton, les forces de Laplace qui s’exercent sur les arcs de cercle modifient l’équilibre du fléau.",
             "options": [
-              "Elles sont nulles",
-              "Le courant n'y passe pas",
-              "Leurs droites d'action rencontrent l'axe de rotation, donc leurs moments sont nuls",
-              "Elles se compensent deux à deux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une force dont la droite d'action rencontre l'axe de rotation a un moment nul par rapport à cet axe : elle n'intervient pas dans l'équilibre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : leurs droites d’action passent par l’axe de rotation, leurs moments sont nuls."
           }
         },
         {
@@ -1005,16 +978,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Exemple : une balance de Cotton a un conducteur actif de 3 cm, traversé par 8 A, perpendiculaire à un champ de 0,5 T (g = 10 N/kg).\nOn calcule m = I·ℓ·B/g = 0,012 kg, soit 12 grammes dans le plateau.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q5",
-            "type": "mcq",
-            "prompt": "Une balance de Cotton (bras égaux) possède un conducteur actif de longueur ℓ = 3 cm, traversé par I = 8 A, perpendiculaire à un champ B = 0,5 T (g = 10 N/kg). La masse à placer dans le plateau pour l'équilibrer vaut :",
+            "type": "fill_words",
+            "prompt": "Balance de Cotton à bras égaux : ℓ = 3 cm, I = 8 A, B = 0,5 T, g = 10 N/kg. La masse d’équilibre vaut ___ kg.",
             "options": [
-              "0,012 kg",
-              "0,12 kg",
-              "1,2 kg",
-              "0,0012 kg"
+              "0,012",
+              "0,12",
+              "1,2"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "m = I·ℓ·B/g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
+            "explanation": "m = I·ℓ·B / g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
           }
         },
         {
@@ -1074,16 +1046,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q1",
-          "type": "mcq",
-          "prompt": "La balance de Cotton est un dispositif qui permet de mesurer :",
+          "type": "fill_words",
+          "prompt": "La balance de Cotton sert à mesurer la valeur d’un champ ___.",
           "options": [
-            "La valeur d'un champ magnétique B",
-            "Une intensité inconnue seulement",
-            "La masse d'un aimant",
-            "La température d'un conducteur"
+            "magnétique",
+            "électrique",
+            "de pesanteur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "En équilibrant la force de Laplace par un poids connu, on en déduit B = m·g/(I·ℓ)."
+          "explanation": "On équilibre la force de Laplace par le poids d’une masse."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q2",
@@ -1100,16 +1071,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q3",
-          "type": "mcq",
-          "prompt": "Les forces de Laplace sur les arcs de cercle du circuit n'influencent pas l'équilibre car :",
+          "type": "true_false",
+          "prompt": "Sur la balance de Cotton, les forces de Laplace qui s’exercent sur les arcs de cercle modifient l’équilibre du fléau.",
           "options": [
-            "Elles sont nulles",
-            "Le courant n'y passe pas",
-            "Leurs droites d'action rencontrent l'axe de rotation, donc leurs moments sont nuls",
-            "Elles se compensent deux à deux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une force dont la droite d'action rencontre l'axe de rotation a un moment nul par rapport à cet axe : elle n'intervient pas dans l'équilibre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : leurs droites d’action passent par l’axe de rotation, leurs moments sont nuls."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q4",
@@ -1126,16 +1095,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q5",
-          "type": "mcq",
-          "prompt": "Une balance de Cotton (bras égaux) possède un conducteur actif de longueur ℓ = 3 cm, traversé par I = 8 A, perpendiculaire à un champ B = 0,5 T (g = 10 N/kg). La masse à placer dans le plateau pour l'équilibrer vaut :",
+          "type": "fill_words",
+          "prompt": "Balance de Cotton à bras égaux : ℓ = 3 cm, I = 8 A, B = 0,5 T, g = 10 N/kg. La masse d’équilibre vaut ___ kg.",
           "options": [
-            "0,012 kg",
-            "0,12 kg",
-            "1,2 kg",
-            "0,0012 kg"
+            "0,012",
+            "0,12",
+            "1,2"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "m = I·ℓ·B/g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
+          "explanation": "m = I·ℓ·B / g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q6",
@@ -1231,16 +1199,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Le courant traverse le disque depuis l'axe vers la cuve, le long du rayon immergé.\nCe rayon, conducteur parcouru par un courant dans un champ magnétique, est exactement dans la situation de la loi de Laplace.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans la roue de Barlow, l'élément qui subit la force de Laplace est :",
+            "type": "fill_words",
+            "prompt": "Dans la roue de Barlow, c’est le ___ du disque plongé dans la solution conductrice qui subit la force de Laplace.",
             "options": [
-              "L'aimant en U",
-              "Le rayon du disque qui plonge dans la solution conductrice et qui est traversé par le courant",
-              "L'axe de rotation",
-              "La cuve"
+              "rayon",
+              "axe",
+              "support"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rayon immergé est un conducteur parcouru par un courant dans un champ magnétique : il joue le rôle du conducteur de longueur ℓ de la loi de Laplace."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est lui qui est traversé par le courant."
           }
         },
         {
@@ -1273,16 +1240,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "• Haut-parleur : appareil qui transforme des courants électriques en ondes sonores.\nIl est constitué d'un aimant, d'une bobine mobile et d'une membrane solidaire de la bobine.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p05_q4",
-            "type": "mcq",
-            "prompt": "Un haut-parleur transforme :",
+            "type": "true_false",
+            "prompt": "Un haut-parleur transforme des courants électriques en ondes sonores.",
             "options": [
-              "Le son en courant électrique",
-              "La lumière en son",
-              "La chaleur en son",
-              "Des courants électriques en ondes sonores"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le haut-parleur convertit un courant électrique variable en vibration de sa membrane, donc en onde sonore."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le microphone fait l’inverse."
           }
         },
         {
@@ -1294,16 +1259,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "La bobine du haut-parleur, placée dans le champ de l'aimant, est parcourue par le courant à reproduire.\nLes variations de ce courant créent une force de Laplace variable qui fait vibrer la membrane solidaire de la bobine : cette vibration crée le son.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p05_q5",
-            "type": "mcq",
-            "prompt": "Dans un haut-parleur, la membrane vibre parce que :",
+            "type": "fill_words",
+            "prompt": "Dans un haut-parleur, la membrane vibre parce que le courant ___ dans la bobine crée une force de Laplace variable.",
             "options": [
-              "Les variations du courant dans la bobine créent une force de Laplace variable",
-              "L'aimant chauffe l'air",
-              "Un moteur fait tourner la bobine",
-              "Le courant est continu et constant"
+              "variable",
+              "constant",
+              "nul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Courant variable ⇒ force de Laplace variable ⇒ vibration de la membrane ⇒ son."
+            "explanation": "Avec un courant constant, la membrane ne vibrerait pas."
           }
         },
         {
@@ -1376,16 +1340,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans la roue de Barlow, l'élément qui subit la force de Laplace est :",
+          "type": "fill_words",
+          "prompt": "Dans la roue de Barlow, c’est le ___ du disque plongé dans la solution conductrice qui subit la force de Laplace.",
           "options": [
-            "L'aimant en U",
-            "Le rayon du disque qui plonge dans la solution conductrice et qui est traversé par le courant",
-            "L'axe de rotation",
-            "La cuve"
+            "rayon",
+            "axe",
+            "support"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rayon immergé est un conducteur parcouru par un courant dans un champ magnétique : il joue le rôle du conducteur de longueur ℓ de la loi de Laplace."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est lui qui est traversé par le courant."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q3",
@@ -1402,29 +1365,26 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q4",
-          "type": "mcq",
-          "prompt": "Un haut-parleur transforme :",
+          "type": "true_false",
+          "prompt": "Un haut-parleur transforme des courants électriques en ondes sonores.",
           "options": [
-            "Le son en courant électrique",
-            "La lumière en son",
-            "La chaleur en son",
-            "Des courants électriques en ondes sonores"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le haut-parleur convertit un courant électrique variable en vibration de sa membrane, donc en onde sonore."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le microphone fait l’inverse."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q5",
-          "type": "mcq",
-          "prompt": "Dans un haut-parleur, la membrane vibre parce que :",
+          "type": "fill_words",
+          "prompt": "Dans un haut-parleur, la membrane vibre parce que le courant ___ dans la bobine crée une force de Laplace variable.",
           "options": [
-            "Les variations du courant dans la bobine créent une force de Laplace variable",
-            "L'aimant chauffe l'air",
-            "Un moteur fait tourner la bobine",
-            "Le courant est continu et constant"
+            "variable",
+            "constant",
+            "nul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Courant variable ⇒ force de Laplace variable ⇒ vibration de la membrane ⇒ son."
+          "explanation": "Avec un courant constant, la membrane ne vibrerait pas."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p05_q6",
@@ -1546,16 +1506,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Les moments par rapport à l'axe conduisent à I·ℓ·B = m·g·sin α.\nExemple : avec I = 5 A, ℓ = 0,20 m, B = 5 × 10⁻² T, m = 10 g et g = 10 N/kg, sin α vaut un demi : α = 30°.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q3",
-            "type": "mcq",
-            "prompt": "Une tige OA de longueur 20 cm et de masse 10 g, mobile autour d'un axe horizontal en O, est entièrement plongée dans un champ B = 5 × 10⁻² T et parcourue par I = 5 A (g = 10 N/kg). Son inclinaison α par rapport à la verticale, à l'équilibre, vaut :",
+            "type": "fill_words",
+            "prompt": "Une tige OA de 20 cm et 10 g, mobile autour d’un axe horizontal en O, est entièrement dans un champ de 5 × 10⁻² T et parcourue par 5 A (g = 10 N/kg). À l’équilibre, elle fait avec la verticale un angle de ___.",
             "options": [
-              "10°",
+              "30°",
               "45°",
-              "60°",
-              "30°"
+              "60°"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "sin α = I·ℓ·B/(m·g) = 0,05/0,1 = 0,5 donne α = 30°."
+            "correctAnswerIndex": 0,
+            "explanation": "sin α = I·ℓ·B / (m·g) = 0,05 / 0,1 = 0,5."
           }
         },
         {
@@ -1588,16 +1547,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "• Courants de Foucault : courants électriques créés dans une masse conductrice par la variation d'un champ magnétique extérieur, ou par le déplacement de cette masse dans un champ magnétique.\nIls sont une conséquence de l'induction électromagnétique.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q5",
-            "type": "mcq",
-            "prompt": "Les courants de Foucault sont des courants créés dans une masse conductrice par :",
+            "type": "fill_words",
+            "prompt": "Dans une masse conductrice immobile, des courants de Foucault apparaissent si le champ magnétique qui la traverse est ___.",
             "options": [
-              "Un générateur branché à la masse",
-              "La variation d'un champ magnétique traversant le milieu, ou le déplacement de la masse dans un champ",
-              "Le frottement de la masse",
-              "Une réaction chimique"
+              "variable",
+              "constant",
+              "nul"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ce sont des courants induits : ils apparaissent quand le champ magnétique varie dans la masse conductrice ou quand celle-ci se déplace dans un champ."
+            "correctAnswerIndex": 0,
+            "explanation": "Ils apparaissent aussi si la masse se déplace dans un champ."
           }
         },
         {
@@ -1609,16 +1567,14 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "paragraphText": "Les courants de Foucault créent des forces de Laplace qui s'opposent au déplacement : c'est le freinage électromagnétique, sans contact ni usure, des trains et des poids lourds.\nMais ils causent aussi des pertes par effet Joule dans les transformateurs : on y limite leur circulation en feuilletant les circuits magnétiques en tôles.",
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q6",
-            "type": "mcq",
-            "prompt": "Les circuits magnétiques des transformateurs sont constitués de tôles feuilletées afin de :",
+            "type": "true_false",
+            "prompt": "Les circuits magnétiques des transformateurs sont faits de tôles feuilletées pour augmenter les courants de Foucault.",
             "options": [
-              "Augmenter les courants de Foucault",
-              "Faciliter le montage",
-              "Limiter les courants de Foucault et les pertes par effet Joule qui en découlent",
-              "Rendre le transformateur plus lourd"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Des tôles fines et isolées entre elles empêchent les courants de Foucault de circuler dans toute la masse : les pertes par effet Joule diminuent."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est pour les limiter, ainsi que les pertes par effet Joule."
           }
         },
         {
@@ -1683,16 +1639,15 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q3",
-          "type": "mcq",
-          "prompt": "Une tige OA de longueur 20 cm et de masse 10 g, mobile autour d'un axe horizontal en O, est entièrement plongée dans un champ B = 5 × 10⁻² T et parcourue par I = 5 A (g = 10 N/kg). Son inclinaison α par rapport à la verticale, à l'équilibre, vaut :",
+          "type": "fill_words",
+          "prompt": "Une tige OA de 20 cm et 10 g, mobile autour d’un axe horizontal en O, est entièrement dans un champ de 5 × 10⁻² T et parcourue par 5 A (g = 10 N/kg). À l’équilibre, elle fait avec la verticale un angle de ___.",
           "options": [
-            "10°",
+            "30°",
             "45°",
-            "60°",
-            "30°"
+            "60°"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "sin α = I·ℓ·B/(m·g) = 0,05/0,1 = 0,5 donne α = 30°."
+          "correctAnswerIndex": 0,
+          "explanation": "sin α = I·ℓ·B / (m·g) = 0,05 / 0,1 = 0,5."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q4",
@@ -1709,29 +1664,26 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q5",
-          "type": "mcq",
-          "prompt": "Les courants de Foucault sont des courants créés dans une masse conductrice par :",
+          "type": "fill_words",
+          "prompt": "Dans une masse conductrice immobile, des courants de Foucault apparaissent si le champ magnétique qui la traverse est ___.",
           "options": [
-            "Un générateur branché à la masse",
-            "La variation d'un champ magnétique traversant le milieu, ou le déplacement de la masse dans un champ",
-            "Le frottement de la masse",
-            "Une réaction chimique"
+            "variable",
+            "constant",
+            "nul"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ce sont des courants induits : ils apparaissent quand le champ magnétique varie dans la masse conductrice ou quand celle-ci se déplace dans un champ."
+          "correctAnswerIndex": 0,
+          "explanation": "Ils apparaissent aussi si la masse se déplace dans un champ."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q6",
-          "type": "mcq",
-          "prompt": "Les circuits magnétiques des transformateurs sont constitués de tôles feuilletées afin de :",
+          "type": "true_false",
+          "prompt": "Les circuits magnétiques des transformateurs sont faits de tôles feuilletées pour augmenter les courants de Foucault.",
           "options": [
-            "Augmenter les courants de Foucault",
-            "Faciliter le montage",
-            "Limiter les courants de Foucault et les pertes par effet Joule qui en découlent",
-            "Rendre le transformateur plus lourd"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Des tôles fines et isolées entre elles empêchent les courants de Foucault de circuler dans toute la masse : les pertes par effet Joule diminuent."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est pour les limiter, ainsi que les pertes par effet Joule."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_relier",

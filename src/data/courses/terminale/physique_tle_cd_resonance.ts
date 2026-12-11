@@ -112,16 +112,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "À tension d'alimentation égale, l'intensité de résonance décroît quand la résistance augmente.\nÀ la résonance, en effet, I₀ = U/R : la résistance seule fixe le courant maximal.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p01_q4",
-            "type": "mcq",
-            "prompt": "Si on augmente la résistance totale d'un circuit RLC alimenté à U constant, l'intensité à la résonance :",
+            "type": "fill_words",
+            "prompt": "Si l’on augmente la résistance totale d’un RLC série alimenté à tension constante, l’intensité à la résonance ___.",
             "options": [
-              "Augmente",
-              "Ne change pas",
-              "Devient infinie",
-              "Diminue"
+              "diminue",
+              "augmente",
+              "double"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "À la résonance, I₀ = U/R : si R augmente à U constant, I₀ diminue."
+            "correctAnswerIndex": 0,
+            "explanation": "I₀ = U/R."
           }
         },
         {
@@ -133,16 +132,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Loin de la résonance, vers les basses comme vers les hautes fréquences, l'impédance augmente et le courant s'effondre (quelques mA à 60 Hz et à 300 Hz).\nLa courbe I = f(N) a donc un seul maximum, d'autant plus pointu que R est faible.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p01_q5",
-            "type": "mcq",
-            "prompt": "La courbe I = f(N) d'un circuit RLC série présente :",
+            "type": "true_false",
+            "prompt": "La courbe I = f(N) d’un circuit RLC série présente un maximum unique, à la fréquence de résonance.",
             "options": [
-              "Un maximum unique à la fréquence de résonance",
-              "Deux maxima",
-              "Une croissance monotone",
-              "Un minimum à la résonance"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Loin de la résonance, l'impédance est grande et le courant faible ; I passe par un seul maximum, à la fréquence de résonance."
+            "explanation": "Vrai : c’est la résonance d’intensité."
           }
         },
         {
@@ -154,16 +151,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Piège de lecture du tableau : la première ligne donne la fréquence imposée par le GBF, la seconde l'intensité mesurée à l'ampèremètre.\nLa fréquence de résonance est celle du générateur au sommet de la courbe, pas une grandeur mesurée dans le circuit.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans le montage de la courbe de résonance, la fréquence N est :",
+            "type": "fill_words",
+            "prompt": "Pour tracer la courbe de résonance, la fréquence N est imposée et réglée par le ___.",
             "options": [
-              "Mesurée à l'ampèremètre",
-              "Imposée et réglée par le GBF",
-              "Calculée à partir de I",
-              "Toujours égale à 50 Hz"
+              "GBF",
+              "condensateur",
+              "résistor"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le GBF impose la fréquence (oscillations forcées) ; l'ampèremètre ne donne que I."
+            "correctAnswerIndex": 0,
+            "explanation": "Le générateur basse fréquence fixe la fréquence ; l’ampèremètre mesure I."
           }
         },
         {
@@ -241,42 +237,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p01_q4",
-          "type": "mcq",
-          "prompt": "Si on augmente la résistance totale d'un circuit RLC alimenté à U constant, l'intensité à la résonance :",
+          "type": "fill_words",
+          "prompt": "Si l’on augmente la résistance totale d’un RLC série alimenté à tension constante, l’intensité à la résonance ___.",
           "options": [
-            "Augmente",
-            "Ne change pas",
-            "Devient infinie",
-            "Diminue"
+            "diminue",
+            "augmente",
+            "double"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "À la résonance, I₀ = U/R : si R augmente à U constant, I₀ diminue."
+          "correctAnswerIndex": 0,
+          "explanation": "I₀ = U/R."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p01_q5",
-          "type": "mcq",
-          "prompt": "La courbe I = f(N) d'un circuit RLC série présente :",
+          "type": "true_false",
+          "prompt": "La courbe I = f(N) d’un circuit RLC série présente un maximum unique, à la fréquence de résonance.",
           "options": [
-            "Un maximum unique à la fréquence de résonance",
-            "Deux maxima",
-            "Une croissance monotone",
-            "Un minimum à la résonance"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Loin de la résonance, l'impédance est grande et le courant faible ; I passe par un seul maximum, à la fréquence de résonance."
+          "explanation": "Vrai : c’est la résonance d’intensité."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans le montage de la courbe de résonance, la fréquence N est :",
+          "type": "fill_words",
+          "prompt": "Pour tracer la courbe de résonance, la fréquence N est imposée et réglée par le ___.",
           "options": [
-            "Mesurée à l'ampèremètre",
-            "Imposée et réglée par le GBF",
-            "Calculée à partir de I",
-            "Toujours égale à 50 Hz"
+            "GBF",
+            "condensateur",
+            "résistor"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le GBF impose la fréquence (oscillations forcées) ; l'ampèremètre ne donne que I."
+          "correctAnswerIndex": 0,
+          "explanation": "Le générateur basse fréquence fixe la fréquence ; l’ampèremètre mesure I."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p01_relier",
@@ -343,16 +335,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "À la résonance, l'impédance Z = √(R² + (Lω − 1/(Cω))²) est minimale : le terme entre parenthèses doit être nul.\nC'est la compensation exacte des effets de la bobine et du condensateur.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p02_q1",
-            "type": "mcq",
-            "prompt": "La condition de résonance d'intensité d'un circuit RLC série est :",
+            "type": "fill_words",
+            "prompt": "La résonance d’intensité d’un RLC série a lieu quand Lω₀ = 1 / (___·ω₀).",
             "options": [
-              "$L\\omega_0 = 1/(C\\omega_0)$",
-              "$L\\omega_0 = R$",
-              "$C\\omega_0 = R$",
-              "$L = C$"
+              "C",
+              "R",
+              "L"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "À la résonance, Lω₀ = 1/(Cω₀), ce qui équivaut à LC·ω₀² = 1."
+            "explanation": "Les effets de la bobine et du condensateur se compensent."
           }
         },
         {
@@ -406,16 +397,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "La fréquence de résonance est indépendante de la résistance R.\nR règle la hauteur et la largeur de la courbe, mais pas la position de son sommet.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p02_q4",
-            "type": "mcq",
-            "prompt": "Si on double la résistance d'un circuit RLC sans changer L et C, sa fréquence de résonance :",
+            "type": "true_false",
+            "prompt": "Si l’on double la résistance d’un circuit RLC sans changer L et C, sa fréquence de résonance double.",
             "options": [
-              "Double",
-              "Est divisée par deux",
-              "Augmente légèrement",
-              "Ne change pas"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La formule N₀ = 1/(2π√(LC)) ne contient pas R : les courbes pour R = 36 Ω et R = 200 Ω culminent à la même fréquence."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : N₀ = 1/(2π√(LC)) ne dépend pas de R."
           }
         },
         {
@@ -427,16 +416,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Exemple : pour une bobine de 1 H associée à un condensateur de 10 µF, la fréquence propre tombe près de celle du secteur.\nLe calcul N₀ = 1/(2π√(LC)) donne N₀ ≈ 50,32 Hz.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p02_q5",
-            "type": "mcq",
-            "prompt": "La fréquence propre d'un circuit RLC série (L = 1 H ; C = 10 µF) vaut environ :",
+            "type": "fill_words",
+            "prompt": "Un circuit RLC série avec L = 1 H et C = 10 µF a une fréquence propre d’environ ___ Hz.",
             "options": [
-              "50,32 Hz",
-              "211 Hz",
-              "5,03 Hz",
-              "503 Hz"
+              "50,3",
+              "503",
+              "5,03"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π√(10⁻⁵)) ≈ 50,32 Hz."
+            "explanation": "N₀ = 1 / (2π√(10⁻⁵)) ≈ 50,3 Hz."
           }
         },
         {
@@ -496,16 +484,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l14_resonance_p02_q1",
-          "type": "mcq",
-          "prompt": "La condition de résonance d'intensité d'un circuit RLC série est :",
+          "type": "fill_words",
+          "prompt": "La résonance d’intensité d’un RLC série a lieu quand Lω₀ = 1 / (___·ω₀).",
           "options": [
-            "$L\\omega_0 = 1/(C\\omega_0)$",
-            "$L\\omega_0 = R$",
-            "$C\\omega_0 = R$",
-            "$L = C$"
+            "C",
+            "R",
+            "L"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "À la résonance, Lω₀ = 1/(Cω₀), ce qui équivaut à LC·ω₀² = 1."
+          "explanation": "Les effets de la bobine et du condensateur se compensent."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_q2",
@@ -535,29 +522,26 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_q4",
-          "type": "mcq",
-          "prompt": "Si on double la résistance d'un circuit RLC sans changer L et C, sa fréquence de résonance :",
+          "type": "true_false",
+          "prompt": "Si l’on double la résistance d’un circuit RLC sans changer L et C, sa fréquence de résonance double.",
           "options": [
-            "Double",
-            "Est divisée par deux",
-            "Augmente légèrement",
-            "Ne change pas"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La formule N₀ = 1/(2π√(LC)) ne contient pas R : les courbes pour R = 36 Ω et R = 200 Ω culminent à la même fréquence."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : N₀ = 1/(2π√(LC)) ne dépend pas de R."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_q5",
-          "type": "mcq",
-          "prompt": "La fréquence propre d'un circuit RLC série (L = 1 H ; C = 10 µF) vaut environ :",
+          "type": "fill_words",
+          "prompt": "Un circuit RLC série avec L = 1 H et C = 10 µF a une fréquence propre d’environ ___ Hz.",
           "options": [
-            "50,32 Hz",
-            "211 Hz",
-            "5,03 Hz",
-            "503 Hz"
+            "50,3",
+            "503",
+            "5,03"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π√(10⁻⁵)) ≈ 50,32 Hz."
+          "explanation": "N₀ = 1 / (2π√(10⁻⁵)) ≈ 50,3 Hz."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_q6",
@@ -637,16 +621,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "À la résonance, le terme réactif de Z s'annule : il ne reste que la résistance.\nC'est la plus petite valeur possible de l'impédance, ce qui explique le maximum du courant.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p03_q1",
-            "type": "mcq",
-            "prompt": "À la résonance d'intensité, l'impédance d'un circuit RLC série vaut :",
+            "type": "fill_words",
+            "prompt": "À la résonance d’intensité, l’impédance d’un RLC série vaut Z = ___, sa valeur minimale.",
             "options": [
-              "Z = R, sa valeur minimale",
-              "Z = Lω + 1/(Cω)",
-              "Z = 0",
-              "Z est maximale"
+              "R",
+              "0",
+              "Lω"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le terme réactif s'annule et il reste Z = R ; Z = 0 serait un court-circuit, impossible avec R présente."
+            "explanation": "Le circuit se comporte comme un conducteur ohmique."
           }
         },
         {
@@ -679,16 +662,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Sur l'oscilloscope bicourbe, la résonance se reconnaît à la superposition des passages par zéro des deux sinusoïdes.\nC'est le critère le plus simple : si u et i sont en phase à 148 Hz, la fréquence de résonance est N₀ = 148 Hz.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p03_q3",
-            "type": "mcq",
-            "prompt": "À l'oscilloscope, on reconnaît la résonance d'intensité au fait que les sinusoïdes de u et de i sont :",
+            "type": "true_false",
+            "prompt": "À la résonance d’intensité, les sinusoïdes de u et de i observées à l’oscilloscope sont en phase.",
             "options": [
-              "En opposition de phase",
-              "Décalées d'un quart de période",
-              "En phase",
-              "D'amplitudes égales"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "φ = 0 à la résonance : la tension et l'intensité passent par zéro au même instant."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : φ = 0."
           }
         },
         {
@@ -721,16 +702,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Piège : si la bobine a une résistance interne r, l'impédance à la résonance est Z = R + r, pas R.\nExemple : avec un résistor R = 400 Ω et une bobine de résistance r = 7,5 Ω, c'est R + r = 407,5 Ω qui limite le courant, d'où I = U/(R + r) ≈ 4,9 mA pour U = 2,0 V.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p03_q5",
-            "type": "mcq",
-            "prompt": "À la résonance, si la bobine a une résistance interne r en plus du résistor R, l'impédance vaut :",
+            "type": "fill_words",
+            "prompt": "Si la bobine a une résistance interne r en plus du résistor R, l’impédance à la résonance vaut Z = ___.",
             "options": [
-              "Z = R + r",
-              "Z = R, la résistance externe seule",
-              "Z = r, la résistance interne seule",
-              "Z = R − r"
+              "R + r",
+              "R",
+              "R − r"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "À la résonance, le terme réactif s'annule et il reste toute la résistance du circuit : Z = R + r, donc I = U/(R + r)."
+            "explanation": "Toutes les résistances du circuit s’additionnent."
           }
         },
         {
@@ -790,16 +770,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l14_resonance_p03_q1",
-          "type": "mcq",
-          "prompt": "À la résonance d'intensité, l'impédance d'un circuit RLC série vaut :",
+          "type": "fill_words",
+          "prompt": "À la résonance d’intensité, l’impédance d’un RLC série vaut Z = ___, sa valeur minimale.",
           "options": [
-            "Z = R, sa valeur minimale",
-            "Z = Lω + 1/(Cω)",
-            "Z = 0",
-            "Z est maximale"
+            "R",
+            "0",
+            "Lω"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le terme réactif s'annule et il reste Z = R ; Z = 0 serait un court-circuit, impossible avec R présente."
+          "explanation": "Le circuit se comporte comme un conducteur ohmique."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p03_q2",
@@ -816,16 +795,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p03_q3",
-          "type": "mcq",
-          "prompt": "À l'oscilloscope, on reconnaît la résonance d'intensité au fait que les sinusoïdes de u et de i sont :",
+          "type": "true_false",
+          "prompt": "À la résonance d’intensité, les sinusoïdes de u et de i observées à l’oscilloscope sont en phase.",
           "options": [
-            "En opposition de phase",
-            "Décalées d'un quart de période",
-            "En phase",
-            "D'amplitudes égales"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "φ = 0 à la résonance : la tension et l'intensité passent par zéro au même instant."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : φ = 0."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p03_q4",
@@ -842,16 +819,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p03_q5",
-          "type": "mcq",
-          "prompt": "À la résonance, si la bobine a une résistance interne r en plus du résistor R, l'impédance vaut :",
+          "type": "fill_words",
+          "prompt": "Si la bobine a une résistance interne r en plus du résistor R, l’impédance à la résonance vaut Z = ___.",
           "options": [
-            "Z = R + r",
-            "Z = R, la résistance externe seule",
-            "Z = r, la résistance interne seule",
-            "Z = R − r"
+            "R + r",
+            "R",
+            "R − r"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "À la résonance, le terme réactif s'annule et il reste toute la résistance du circuit : Z = R + r, donc I = U/(R + r)."
+          "explanation": "Toutes les résistances du circuit s’additionnent."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p03_q6",
@@ -931,16 +907,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "• Bande passante à 3 dB : intervalle des fréquences pour lesquelles l'intensité efficace vérifie I ≥ I₀/√2.\nEn dessous de ce seuil (environ 71 % du maximum), le circuit est considéré comme ne répondant plus assez.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p04_q1",
-            "type": "mcq",
-            "prompt": "La bande passante à 3 dB d'un circuit RLC série est l'intervalle des fréquences où :",
+            "type": "fill_words",
+            "prompt": "La bande passante à 3 dB est l’intervalle des fréquences où I ≥ I₀ / ___.",
             "options": [
-              "I ≥ I₀/√2",
-              "I ≥ I₀/2",
-              "I = I₀ exactement",
-              "I ≤ I₀/√2"
+              "√2",
+              "2",
+              "3"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On garde les fréquences pour lesquelles l'intensité reste au moins égale à I₀/√2, soit environ 71 % du maximum."
+            "explanation": "La puissance y est au moins la moitié de la puissance maximale."
           }
         },
         {
@@ -952,16 +927,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Le niveau I₀/√2 vaut 38,47 mA pour la courbe à R = 36 Ω.\nIl est atteint pour N₁ = 180 Hz et N₂ = 240 Hz : la bande passante vaut donc 60 Hz.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p04_q2",
-            "type": "mcq",
-            "prompt": "La bande passante du circuit pour R = 36 Ω (coupures à 180 et 240 Hz) vaut :",
+            "type": "fill_words",
+            "prompt": "Un RLC série a ses fréquences de coupure à 180 Hz et 240 Hz : sa bande passante vaut ___ Hz.",
             "options": [
-              "30 Hz",
-              "60 Hz",
-              "90 Hz",
-              "211 Hz"
+              "60",
+              "30",
+              "210"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "ΔN = N₂ − N₁ = 240 − 180 = 60 Hz ; 90 Hz serait la bande pour R = 200 Ω."
+            "correctAnswerIndex": 0,
+            "explanation": "ΔN = 240 − 180 = 60 Hz."
           }
         },
         {
@@ -973,16 +947,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Pour R = 200 Ω, la bande passante passe à 90 Hz : la courbe, plus basse, est aussi plus étalée.\nLa relation ΔN = R/(2πL) le confirme : la largeur de bande est proportionnelle à la résistance.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p04_q3",
-            "type": "mcq",
-            "prompt": "La largeur de la bande passante d'un circuit RLC série, quand la résistance R augmente :",
+            "type": "true_false",
+            "prompt": "Quand la résistance R augmente, la bande passante d’un circuit RLC série se rétrécit.",
             "options": [
-              "Diminue",
-              "Ne change pas",
-              "Augmente (ΔN = R/(2πL))",
-              "Devient nulle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Plus R est grande, plus la courbe s'étale : 60 Hz pour 36 Ω contre 90 Hz pour 200 Ω."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle s’élargit, car ΔN = R/(2πL)."
           }
         },
         {
@@ -1084,42 +1056,38 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l14_resonance_p04_q1",
-          "type": "mcq",
-          "prompt": "La bande passante à 3 dB d'un circuit RLC série est l'intervalle des fréquences où :",
+          "type": "fill_words",
+          "prompt": "La bande passante à 3 dB est l’intervalle des fréquences où I ≥ I₀ / ___.",
           "options": [
-            "I ≥ I₀/√2",
-            "I ≥ I₀/2",
-            "I = I₀ exactement",
-            "I ≤ I₀/√2"
+            "√2",
+            "2",
+            "3"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On garde les fréquences pour lesquelles l'intensité reste au moins égale à I₀/√2, soit environ 71 % du maximum."
+          "explanation": "La puissance y est au moins la moitié de la puissance maximale."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p04_q2",
-          "type": "mcq",
-          "prompt": "La bande passante du circuit pour R = 36 Ω (coupures à 180 et 240 Hz) vaut :",
+          "type": "fill_words",
+          "prompt": "Un RLC série a ses fréquences de coupure à 180 Hz et 240 Hz : sa bande passante vaut ___ Hz.",
           "options": [
-            "30 Hz",
-            "60 Hz",
-            "90 Hz",
-            "211 Hz"
+            "60",
+            "30",
+            "210"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "ΔN = N₂ − N₁ = 240 − 180 = 60 Hz ; 90 Hz serait la bande pour R = 200 Ω."
+          "correctAnswerIndex": 0,
+          "explanation": "ΔN = 240 − 180 = 60 Hz."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p04_q3",
-          "type": "mcq",
-          "prompt": "La largeur de la bande passante d'un circuit RLC série, quand la résistance R augmente :",
+          "type": "true_false",
+          "prompt": "Quand la résistance R augmente, la bande passante d’un circuit RLC série se rétrécit.",
           "options": [
-            "Diminue",
-            "Ne change pas",
-            "Augmente (ΔN = R/(2πL))",
-            "Devient nulle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Plus R est grande, plus la courbe s'étale : 60 Hz pour 36 Ω contre 90 Hz pour 200 Ω."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle s’élargit, car ΔN = R/(2πL)."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p04_q4",
@@ -1220,16 +1188,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "• Facteur de qualité : rapport de la fréquence de résonance à la largeur de la bande passante, Q = N₀/ΔN.\nC'est un nombre sans unité, d'autant plus grand que la courbe de résonance est pointue.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p05_q1",
-            "type": "mcq",
-            "prompt": "Le facteur de qualité d'un circuit RLC série est défini par :",
+            "type": "fill_words",
+            "prompt": "Le facteur de qualité d’un RLC série vaut Q = N₀ / ___.",
             "options": [
-              "Q = N₀/ΔN",
-              "Q = ΔN/N₀",
-              "Q = N₀ × ΔN",
-              "Q = R/L"
+              "ΔN",
+              "R",
+              "L"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le facteur de qualité vaut Q = f₀/Δf, avec les formes équivalentes Lω₀/R et 1/(RCω₀)."
+            "explanation": "Rapport de la fréquence de résonance à la bande passante."
           }
         },
         {
@@ -1262,16 +1229,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Plus Q est grand, plus la bande passante est étroite et la résonance aiguë : le circuit est plus sélectif.\nPlus Q est petit, plus la bande est large et la résonance floue : le circuit est peu sélectif.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p05_q3",
-            "type": "mcq",
-            "prompt": "Un circuit de facteur de qualité élevé possède :",
+            "type": "true_false",
+            "prompt": "Un circuit de facteur de qualité élevé a une bande passante étroite : il est sélectif.",
             "options": [
-              "Une bande passante très large",
-              "Une résonance floue",
-              "Une bande passante étroite et une résonance aiguë : il est sélectif",
-              "Une fréquence de résonance nulle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Q = N₀/ΔN : un grand Q correspond à une bande passante étroite, donc à une résonance aiguë et à un circuit sélectif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sa résonance est aiguë."
           }
         },
         {
@@ -1325,16 +1290,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "Exemple : un circuit résonne à N₀ = 260 Hz avec une bande passante de 21 Hz seulement : Q = N₀/ΔN = 260/21.\nOn obtient Q ≈ 12,38 : c'est le circuit le plus sélectif de toute la leçon.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p05_q6",
-            "type": "mcq",
-            "prompt": "Un circuit RLC série résonne à N₀ = 260 Hz ; sa bande passante vaut ΔN = 21 Hz. Son facteur de qualité vaut environ :",
+            "type": "fill_words",
+            "prompt": "Un RLC série résonne à 260 Hz avec une bande passante de 21 Hz : son facteur de qualité vaut environ ___.",
             "options": [
-              "0,43",
               "12,38",
-              "3,52",
-              "7,6"
+              "0,08",
+              "281"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Q = N₀/ΔN = 260/21 ≈ 12,38."
+            "correctAnswerIndex": 0,
+            "explanation": "Q = 260 / 21 ≈ 12,38."
           }
         },
         {
@@ -1373,16 +1337,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l14_resonance_p05_q1",
-          "type": "mcq",
-          "prompt": "Le facteur de qualité d'un circuit RLC série est défini par :",
+          "type": "fill_words",
+          "prompt": "Le facteur de qualité d’un RLC série vaut Q = N₀ / ___.",
           "options": [
-            "Q = N₀/ΔN",
-            "Q = ΔN/N₀",
-            "Q = N₀ × ΔN",
-            "Q = R/L"
+            "ΔN",
+            "R",
+            "L"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le facteur de qualité vaut Q = f₀/Δf, avec les formes équivalentes Lω₀/R et 1/(RCω₀)."
+          "explanation": "Rapport de la fréquence de résonance à la bande passante."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_q2",
@@ -1399,16 +1362,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_q3",
-          "type": "mcq",
-          "prompt": "Un circuit de facteur de qualité élevé possède :",
+          "type": "true_false",
+          "prompt": "Un circuit de facteur de qualité élevé a une bande passante étroite : il est sélectif.",
           "options": [
-            "Une bande passante très large",
-            "Une résonance floue",
-            "Une bande passante étroite et une résonance aiguë : il est sélectif",
-            "Une fréquence de résonance nulle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Q = N₀/ΔN : un grand Q correspond à une bande passante étroite, donc à une résonance aiguë et à un circuit sélectif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sa résonance est aiguë."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_q4",
@@ -1438,16 +1399,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_q6",
-          "type": "mcq",
-          "prompt": "Un circuit RLC série résonne à N₀ = 260 Hz ; sa bande passante vaut ΔN = 21 Hz. Son facteur de qualité vaut environ :",
+          "type": "fill_words",
+          "prompt": "Un RLC série résonne à 260 Hz avec une bande passante de 21 Hz : son facteur de qualité vaut environ ___.",
           "options": [
-            "0,43",
             "12,38",
-            "3,52",
-            "7,6"
+            "0,08",
+            "281"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Q = N₀/ΔN = 260/21 ≈ 12,38."
+          "correctAnswerIndex": 0,
+          "explanation": "Q = 260 / 21 ≈ 12,38."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_relier",
@@ -1509,16 +1469,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "À la résonance, on rapporte UC = I₀/(Cω₀) à U = R·I₀ : le rapport est exactement le facteur de qualité.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p06_q1",
-            "type": "mcq",
-            "prompt": "À la résonance d'intensité, la tension efficace aux bornes du condensateur vaut :",
+            "type": "true_false",
+            "prompt": "À la résonance d’intensité, la tension efficace aux bornes du condensateur vaut U/Q.",
             "options": [
-              "UC = U toujours",
-              "UC = Q·U",
-              "UC = U/Q",
-              "UC = 0"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "UC/U = 1/(RCω₀) = Q, d'où UC = Q·U ; la même relation vaut pour la bobine : UL = Q·U."
+            "explanation": "Faux : elle vaut Q·U ; c’est la surtension à la résonance."
           }
         },
         {
@@ -1572,16 +1530,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "En courant continu, la bobine se comporte comme sa seule résistance interne : U = r·I.\nExemple : avec U = 15 V et I = 2,0 A, on obtient r = 7,5 Ω.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p06_q4",
-            "type": "mcq",
-            "prompt": "Une bobine est alimentée en courant continu : sous U = 15 V, elle est traversée par I = 2,0 A. Sa résistance interne vaut :",
+            "type": "fill_words",
+            "prompt": "Une bobine alimentée en continu sous 15 V est traversée par 2,0 A : sa résistance interne vaut ___ Ω.",
             "options": [
-              "7,5 Ω",
-              "0,19 Ω",
-              "400 Ω",
-              "30 Ω"
+              "7,5",
+              "30",
+              "0,13"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "En continu, la bobine n'agit que par sa résistance : r = U/I = 15/2,0 = 7,5 Ω."
+            "explanation": "En continu, la bobine se comporte comme une résistance : r = 15 / 2 = 7,5 Ω."
           }
         },
         {
@@ -1614,16 +1571,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "paragraphText": "La résonance a trois grands domaines d'application. En électronique, une résonance aiguë permet de ne pas entendre plusieurs fréquences à la fois — c'est la sélection d'une station de radio.\nEn acoustique, elle sert à fabriquer des instruments de musique ; en mécanique, la balançoire n'amplifie que les impulsions accordées sur ses propres oscillations.",
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p06_q6",
-            "type": "mcq",
-            "prompt": "En électronique, la résonance aiguë d'un circuit RLC sert notamment à :",
+            "type": "fill_words",
+            "prompt": "En électronique, la résonance aiguë d’un RLC sert à ___ une fréquence parmi d’autres, comme une station de radio.",
             "options": [
-              "Produire du courant continu",
-              "Chauffer les composants",
-              "Sélectionner une fréquence parmi d'autres (par exemple une station de radio)",
-              "Supprimer toute résistance"
+              "sélectionner",
+              "chauffer",
+              "redresser"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour capter une station de radio, on accorde un circuit dont la résonance aiguë ne laisse passer que la fréquence choisie."
+            "correctAnswerIndex": 0,
+            "explanation": "Seule la fréquence voisine de N₀ passe bien."
           }
         },
         {
@@ -1662,16 +1618,14 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l14_resonance_p06_q1",
-          "type": "mcq",
-          "prompt": "À la résonance d'intensité, la tension efficace aux bornes du condensateur vaut :",
+          "type": "true_false",
+          "prompt": "À la résonance d’intensité, la tension efficace aux bornes du condensateur vaut U/Q.",
           "options": [
-            "UC = U toujours",
-            "UC = Q·U",
-            "UC = U/Q",
-            "UC = 0"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "UC/U = 1/(RCω₀) = Q, d'où UC = Q·U ; la même relation vaut pour la bobine : UL = Q·U."
+          "explanation": "Faux : elle vaut Q·U ; c’est la surtension à la résonance."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_q2",
@@ -1701,16 +1655,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_q4",
-          "type": "mcq",
-          "prompt": "Une bobine est alimentée en courant continu : sous U = 15 V, elle est traversée par I = 2,0 A. Sa résistance interne vaut :",
+          "type": "fill_words",
+          "prompt": "Une bobine alimentée en continu sous 15 V est traversée par 2,0 A : sa résistance interne vaut ___ Ω.",
           "options": [
-            "7,5 Ω",
-            "0,19 Ω",
-            "400 Ω",
-            "30 Ω"
+            "7,5",
+            "30",
+            "0,13"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "En continu, la bobine n'agit que par sa résistance : r = U/I = 15/2,0 = 7,5 Ω."
+          "explanation": "En continu, la bobine se comporte comme une résistance : r = 15 / 2 = 7,5 Ω."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_q5",
@@ -1727,16 +1680,15 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_q6",
-          "type": "mcq",
-          "prompt": "En électronique, la résonance aiguë d'un circuit RLC sert notamment à :",
+          "type": "fill_words",
+          "prompt": "En électronique, la résonance aiguë d’un RLC sert à ___ une fréquence parmi d’autres, comme une station de radio.",
           "options": [
-            "Produire du courant continu",
-            "Chauffer les composants",
-            "Sélectionner une fréquence parmi d'autres (par exemple une station de radio)",
-            "Supprimer toute résistance"
+            "sélectionner",
+            "chauffer",
+            "redresser"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour capter une station de radio, on accorde un circuit dont la résonance aiguë ne laisse passer que la fréquence choisie."
+          "correctAnswerIndex": 0,
+          "explanation": "Seule la fréquence voisine de N₀ passe bien."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_relier",
