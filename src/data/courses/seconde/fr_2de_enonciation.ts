@@ -43,15 +43,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "L'énonciation est l'acte de produire un énoncé, à l'oral ou à l'écrit.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'énonciation ?",
+            "type": "fill_words",
+            "prompt": "L'énonciation est l'acte de produire un ___.",
             "options": [
-              "L'étude de l'orthographe des mots",
-              "La liste des personnages d'un récit",
-              "L'acte de produire un énoncé",
-              "Le résumé d'un texte"
+              "énoncé",
+              "résumé",
+              "dessin",
+              "calcul"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Énoncer, c'est dire ou écrire quelque chose."
           }
         },
@@ -64,13 +64,13 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "L'énonciateur, ou locuteur, est celui qui produit l'énoncé : celui qui parle ou écrit.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p01_q2",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on celui qui produit un énoncé ?",
+            "type": "fill_words",
+            "prompt": "Celui qui produit un énoncé s'appelle l'___.",
             "options": [
-              "L'énonciateur",
-              "Le référent",
-              "Le canal",
-              "Le narrataire"
+              "énonciateur",
+              "auditeur",
+              "éditeur",
+              "objet"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On dit aussi le locuteur."
@@ -127,16 +127,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Un énoncé coupé de la situation d'énonciation se comprend seul, sans connaître celui qui parle.\n« Le 7 août 1960, la Côte d'Ivoire devint indépendante. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans quel type de texte trouve-t-on surtout des énoncés coupés de la situation d'énonciation ?",
+            "type": "true_false",
+            "prompt": "Un récit historique contient surtout des énoncés coupés de la situation d'énonciation.",
             "options": [
-              "Une lettre à un ami",
-              "Un récit historique",
-              "Un dialogue de théâtre",
-              "Un discours en direct"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le récit historique donne des repères objectifs."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on le comprend sans savoir qui parle, ni où, ni quand (exemple : « En 1893, la Côte d'Ivoire devint une colonie française »)."
           }
         },
         {
@@ -185,26 +183,26 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'énonciation ?",
+          "type": "fill_words",
+          "prompt": "L'énonciation est l'acte de produire un ___.",
           "options": [
-            "L'étude de l'orthographe des mots",
-            "La liste des personnages d'un récit",
-            "L'acte de produire un énoncé",
-            "Le résumé d'un texte"
+            "énoncé",
+            "résumé",
+            "dessin",
+            "calcul"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Énoncer, c'est dire ou écrire quelque chose."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p01_q2",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on celui qui produit un énoncé ?",
+          "type": "fill_words",
+          "prompt": "Celui qui produit un énoncé s'appelle l'___.",
           "options": [
-            "L'énonciateur",
-            "Le référent",
-            "Le canal",
-            "Le narrataire"
+            "énonciateur",
+            "auditeur",
+            "éditeur",
+            "objet"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On dit aussi le locuteur."
@@ -237,16 +235,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans quel type de texte trouve-t-on surtout des énoncés coupés de la situation d'énonciation ?",
+          "type": "true_false",
+          "prompt": "Un récit historique contient surtout des énoncés coupés de la situation d'énonciation.",
           "options": [
-            "Une lettre à un ami",
-            "Un récit historique",
-            "Un dialogue de théâtre",
-            "Un discours en direct"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le récit historique donne des repères objectifs."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on le comprend sans savoir qui parle, ni où, ni quand (exemple : « En 1893, la Côte d'Ivoire devint une colonie française »)."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p01_q6",
@@ -346,15 +342,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Le destinataire apparaît par les pronoms de 2e personne (tu, te, vous) et les possessifs (ton, votre, vos).",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans « J'ai lu votre premier roman », quel mot marque le destinataire ?",
+            "type": "fill_words",
+            "prompt": "Dans « J'ai lu votre premier roman », le mot « ___ » marque le destinataire.",
             "options": [
-              "« J' »",
-              "« premier »",
-              "« votre »",
-              "« roman »"
+              "votre",
+              "J'",
+              "premier",
+              "roman"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Votre » renvoie à l'auteur du roman, à qui l'on écrit."
           }
         },
@@ -367,15 +363,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Les indices de temps se repèrent par rapport au moment où l'on parle : aujourd'hui, hier, demain, maintenant, il y a une semaine.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p02_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces mots est un indice de temps de l'énonciation ?",
+            "type": "fill_words",
+            "prompt": "Le mot « hier » est un indice de ___ de l'énonciation.",
             "options": [
-              "Ici",
-              "Hier",
-              "Vous",
-              "Mon"
+              "temps",
+              "lieu",
+              "personne"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Hier se comprend par rapport au jour où l'on parle."
           }
         },
@@ -409,16 +404,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Dans un énoncé ancré, on emploie surtout le présent, le passé composé et le futur, qui se repèrent par rapport au moment où l'on parle.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p02_q6",
-            "type": "mcq",
-            "prompt": "Quel temps est typique d'un énoncé ancré dans la situation d'énonciation ?",
+            "type": "true_false",
+            "prompt": "Le passé simple est le temps typique d'un énoncé ancré dans la situation d'énonciation.",
             "options": [
-              "Le passé composé",
-              "Le passé simple",
-              "Le passé antérieur",
-              "L'imparfait du subjonctif"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le passé simple est plutôt le temps du récit coupé."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le temps typique de l'énoncé ancré est le passé composé ; le passé simple appartient au récit coupé de la situation."
           }
         },
         {
@@ -472,28 +465,27 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans « J'ai lu votre premier roman », quel mot marque le destinataire ?",
+          "type": "fill_words",
+          "prompt": "Dans « J'ai lu votre premier roman », le mot « ___ » marque le destinataire.",
           "options": [
-            "« J' »",
-            "« premier »",
-            "« votre »",
-            "« roman »"
+            "votre",
+            "J'",
+            "premier",
+            "roman"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Votre » renvoie à l'auteur du roman, à qui l'on écrit."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p02_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces mots est un indice de temps de l'énonciation ?",
+          "type": "fill_words",
+          "prompt": "Le mot « hier » est un indice de ___ de l'énonciation.",
           "options": [
-            "Ici",
-            "Hier",
-            "Vous",
-            "Mon"
+            "temps",
+            "lieu",
+            "personne"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Hier se comprend par rapport au jour où l'on parle."
         },
         {
@@ -511,16 +503,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p02_q6",
-          "type": "mcq",
-          "prompt": "Quel temps est typique d'un énoncé ancré dans la situation d'énonciation ?",
+          "type": "true_false",
+          "prompt": "Le passé simple est le temps typique d'un énoncé ancré dans la situation d'énonciation.",
           "options": [
-            "Le passé composé",
-            "Le passé simple",
-            "Le passé antérieur",
-            "L'imparfait du subjonctif"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le passé simple est plutôt le temps du récit coupé."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le temps typique de l'énoncé ancré est le passé composé ; le passé simple appartient au récit coupé de la situation."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p02_q7",
@@ -564,15 +554,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Le vocabulaire affectif exprime la sensibilité, les émotions du locuteur et cherche à les faire partager au lecteur.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p03_q1",
-            "type": "mcq",
-            "prompt": "Que cherche à faire le vocabulaire affectif ?",
+            "type": "fill_words",
+            "prompt": "Le vocabulaire affectif cherche à exprimer et à faire partager une ___.",
             "options": [
-              "Donner une information chiffrée",
-              "Expliquer le sens d'un mot",
-              "Exprimer et faire partager une émotion",
-              "Situer l'action dans le temps"
+              "émotion",
+              "information",
+              "date",
+              "définition"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Il touche la sensibilité du lecteur."
           }
         },
@@ -627,15 +617,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "L'indignation s'exprime par des mots comme « scandaleux », « honteux », « révoltant », « inadmissible ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p03_q4",
-            "type": "mcq",
-            "prompt": "Quelle émotion exprime « C'est révoltant ! » ?",
+            "type": "fill_words",
+            "prompt": "L'exclamation « C'est révoltant ! » exprime l'___.",
             "options": [
-              "La joie",
-              "La pitié",
-              "L'admiration",
-              "L'indignation"
+              "indignation",
+              "admiration",
+              "amour",
+              "ennui"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Révoltant » marque une colère morale."
           }
         },
@@ -690,31 +680,29 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Un mot neutre décrit sans émotion : « un enfant de cinq ans ».\nUn mot affectif ajoute une émotion : « un pauvre petit bout d'enfant ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p03_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces expressions est neutre, sans valeur affective ?",
+            "type": "true_false",
+            "prompt": "« Un enfant de cinq ans » est une expression neutre, sans valeur affective.",
             "options": [
-              "« un pauvre petit bout d'enfant »",
-              "« un enfant de cinq ans »",
-              "« un adorable bambin »",
-              "« un malheureux orphelin »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'âge est une simple information."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle donne une information sans émotion, au contraire de « un pauvre petit bout d'enfant »."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p03_q1",
-          "type": "mcq",
-          "prompt": "Que cherche à faire le vocabulaire affectif ?",
+          "type": "fill_words",
+          "prompt": "Le vocabulaire affectif cherche à exprimer et à faire partager une ___.",
           "options": [
-            "Donner une information chiffrée",
-            "Expliquer le sens d'un mot",
-            "Exprimer et faire partager une émotion",
-            "Situer l'action dans le temps"
+            "émotion",
+            "information",
+            "date",
+            "définition"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Il touche la sensibilité du lecteur."
         },
         {
@@ -745,15 +733,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p03_q4",
-          "type": "mcq",
-          "prompt": "Quelle émotion exprime « C'est révoltant ! » ?",
+          "type": "fill_words",
+          "prompt": "L'exclamation « C'est révoltant ! » exprime l'___.",
           "options": [
-            "La joie",
-            "La pitié",
-            "L'admiration",
-            "L'indignation"
+            "indignation",
+            "admiration",
+            "amour",
+            "ennui"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Révoltant » marque une colère morale."
         },
         {
@@ -784,16 +772,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p03_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces expressions est neutre, sans valeur affective ?",
+          "type": "true_false",
+          "prompt": "« Un enfant de cinq ans » est une expression neutre, sans valeur affective.",
           "options": [
-            "« un pauvre petit bout d'enfant »",
-            "« un enfant de cinq ans »",
-            "« un adorable bambin »",
-            "« un malheureux orphelin »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'âge est une simple information."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle donne une information sans émotion, au contraire de « un pauvre petit bout d'enfant »."
         }
       ]
     },
@@ -846,15 +832,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Le lexique dévalorisant s'appelle aussi péjoratif ou dépréciatif.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel est un synonyme de « péjoratif » ?",
+            "type": "fill_words",
+            "prompt": "Le mot « péjoratif » a pour synonyme « ___ ».",
             "options": [
-              "Mélioratif",
-              "Valorisant",
-              "Affectueux",
-              "Dépréciatif"
+              "dépréciatif",
+              "mélioratif",
+              "valorisant",
+              "affectueux"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Dépréciatif = qui diminue la valeur."
           }
         },
@@ -867,15 +853,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Verbes évaluatifs : aimer, admirer, préférer (mélioratifs) ; détester, déplaire, mépriser (péjoratifs).",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p04_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces verbes est péjoratif ?",
+            "type": "fill_words",
+            "prompt": "Parmi les verbes « admirer », « préférer », « mépriser » et « aimer », le verbe péjoratif est « ___ ».",
             "options": [
-              "Admirer",
-              "Préférer",
-              "Mépriser",
-              "Aimer"
+              "mépriser",
+              "admirer",
+              "préférer",
+              "aimer"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Mépriser exprime un jugement négatif."
           }
         },
@@ -930,16 +916,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Une même réalité peut être nommée de trois façons :\n• neutre : « un logement » ;\n• méliorative : « une demeure » ;\n• péjorative : « un taudis ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p04_q6",
-            "type": "mcq",
-            "prompt": "Comment qualifier le mot « taudis » ?",
+            "type": "true_false",
+            "prompt": "Le mot « taudis » est mélioratif.",
             "options": [
-              "Mélioratif",
-              "Neutre",
-              "Affectueux",
-              "Péjoratif"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un taudis est un logement misérable."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « taudis » est péjoratif, il dévalorise le logement qu'il désigne."
           }
         },
         {
@@ -980,28 +964,28 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel est un synonyme de « péjoratif » ?",
+          "type": "fill_words",
+          "prompt": "Le mot « péjoratif » a pour synonyme « ___ ».",
           "options": [
-            "Mélioratif",
-            "Valorisant",
-            "Affectueux",
-            "Dépréciatif"
+            "dépréciatif",
+            "mélioratif",
+            "valorisant",
+            "affectueux"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Dépréciatif = qui diminue la valeur."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p04_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces verbes est péjoratif ?",
+          "type": "fill_words",
+          "prompt": "Parmi les verbes « admirer », « préférer », « mépriser » et « aimer », le verbe péjoratif est « ___ ».",
           "options": [
-            "Admirer",
-            "Préférer",
-            "Mépriser",
-            "Aimer"
+            "mépriser",
+            "admirer",
+            "préférer",
+            "aimer"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Mépriser exprime un jugement négatif."
         },
         {
@@ -1032,16 +1016,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p04_q6",
-          "type": "mcq",
-          "prompt": "Comment qualifier le mot « taudis » ?",
+          "type": "true_false",
+          "prompt": "Le mot « taudis » est mélioratif.",
           "options": [
-            "Mélioratif",
-            "Neutre",
-            "Affectueux",
-            "Péjoratif"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un taudis est un logement misérable."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « taudis » est péjoratif, il dévalorise le logement qu'il désigne."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p04_q7",
@@ -1085,16 +1067,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "• Un énoncé subjectif montre les sentiments, les jugements de l'énonciateur.\n• Un énoncé objectif présente les faits sans prendre parti.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p05_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un énoncé objectif ?",
+            "type": "true_false",
+            "prompt": "Un énoncé objectif présente les faits sans prendre parti.",
             "options": [
-              "Un énoncé plein d'émotions et de jugements",
-              "Un énoncé qui présente les faits sans prendre parti",
-              "Un énoncé écrit à la première personne",
-              "Un énoncé qui contient une exclamation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'objectivité exclut le jugement personnel."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple « Le Comoé mesure environ 1 160 km », sans jugement ni émotion."
           }
         },
         {
@@ -1169,15 +1149,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Pour relever les marques de subjectivité, cherche :\n1. je, nous ;\n2. les mots affectifs et évaluatifs ;\n3. les modalisateurs ;\n4. les exclamations et les questions.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p05_q5",
-            "type": "mcq",
-            "prompt": "« Hélas ! je crois que ce projet est désastreux. » Lequel de ces mots est un mot évaluatif péjoratif ?",
+            "type": "fill_words",
+            "prompt": "Dans « Hélas ! je crois que ce projet est désastreux », le mot évaluatif péjoratif est « ___ ».",
             "options": [
-              "« Hélas »",
-              "« je crois »",
-              "« projet »",
-              "« désastreux »"
+              "désastreux",
+              "Hélas",
+              "je crois",
+              "projet"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Désastreux » porte un jugement négatif ; « hélas » est une interjection, « je crois » un modalisateur."
           }
         },
@@ -1211,15 +1191,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "« Sûrement », « peut-être », « je crois » ne donnent pas d'information sur le monde : ils indiquent l'attitude de l'énonciateur face à ce qu'il dit.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p05_q7",
-            "type": "mcq",
-            "prompt": "Dans « Il viendra sûrement », que nous apprend « sûrement » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Il viendra sûrement », l'adverbe « sûrement » indique le degré de ___ de l'énonciateur.",
             "options": [
-              "L'heure exacte de l'arrivée",
-              "Le degré de certitude de l'énonciateur",
-              "Le lieu de l'arrivée",
-              "Le moyen de transport utilisé"
+              "certitude",
+              "colère",
+              "fatigue",
+              "richesse"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'énonciateur qui se montre confiant."
           }
         }
@@ -1227,16 +1207,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p05_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un énoncé objectif ?",
+          "type": "true_false",
+          "prompt": "Un énoncé objectif présente les faits sans prendre parti.",
           "options": [
-            "Un énoncé plein d'émotions et de jugements",
-            "Un énoncé qui présente les faits sans prendre parti",
-            "Un énoncé écrit à la première personne",
-            "Un énoncé qui contient une exclamation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'objectivité exclut le jugement personnel."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple « Le Comoé mesure environ 1 160 km », sans jugement ni émotion."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p05_q2",
@@ -1279,15 +1257,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p05_q5",
-          "type": "mcq",
-          "prompt": "« Hélas ! je crois que ce projet est désastreux. » Lequel de ces mots est un mot évaluatif péjoratif ?",
+          "type": "fill_words",
+          "prompt": "Dans « Hélas ! je crois que ce projet est désastreux », le mot évaluatif péjoratif est « ___ ».",
           "options": [
-            "« Hélas »",
-            "« je crois »",
-            "« projet »",
-            "« désastreux »"
+            "désastreux",
+            "Hélas",
+            "je crois",
+            "projet"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Désastreux » porte un jugement négatif ; « hélas » est une interjection, « je crois » un modalisateur."
         },
         {
@@ -1305,15 +1283,15 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p05_q7",
-          "type": "mcq",
-          "prompt": "Dans « Il viendra sûrement », que nous apprend « sûrement » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Il viendra sûrement », l'adverbe « sûrement » indique le degré de ___ de l'énonciateur.",
           "options": [
-            "L'heure exacte de l'arrivée",
-            "Le degré de certitude de l'énonciateur",
-            "Le lieu de l'arrivée",
-            "Le moyen de transport utilisé"
+            "certitude",
+            "colère",
+            "fatigue",
+            "richesse"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'énonciateur qui se montre confiant."
         }
       ]
@@ -1346,13 +1324,13 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Pour interpeller le destinataire, on utilise l'apostrophe (« Chers parents, chers amis »), le pronom « vous » et l'impératif.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p06_q1",
-            "type": "mcq",
-            "prompt": "Quel procédé trouve-t-on dans « Chers parents, chers amis » ?",
+            "type": "fill_words",
+            "prompt": "« Chers parents, chers amis » est une ___.",
             "options": [
-              "Une apostrophe",
-              "Un indice de temps",
-              "Une comparaison",
-              "Un connecteur de cause"
+              "apostrophe",
+              "comparaison",
+              "litote",
+              "hyperbole"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'énonciateur s'adresse directement à ses destinataires."
@@ -1367,13 +1345,13 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "L'impératif pousse le destinataire à agir : « Évitez les embrassades », « Protégez-vous ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans « Évitez les embrassades », quel mode est employé ?",
+            "type": "fill_words",
+            "prompt": "Dans « Évitez les embrassades », le verbe est à l'___.",
             "options": [
-              "L'impératif",
-              "Le subjonctif",
-              "Le conditionnel",
-              "L'infinitif"
+              "impératif",
+              "indicatif",
+              "infinitif",
+              "imparfait"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« Évitez » donne un conseil, un ordre."
@@ -1451,16 +1429,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Des expressions comme « il est impérieux de », « sans aucun doute » donnent de la force au message.",
           "exercise": {
             "id": "seconde_a_francais_pl_l04_enonciation_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel modalisateur exprime une forte certitude ?",
+            "type": "true_false",
+            "prompt": "Le modalisateur « peut-être » exprime une forte certitude.",
             "options": [
-              "« peut-être »",
-              "« il se pourrait que »",
-              "« il est impérieux de »",
-              "« je me demande si »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Impérieux = absolument nécessaire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « peut-être » exprime le doute ; « il est impérieux de » exprime au contraire une forte certitude."
           }
         },
         {
@@ -1488,26 +1464,26 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p06_q1",
-          "type": "mcq",
-          "prompt": "Quel procédé trouve-t-on dans « Chers parents, chers amis » ?",
+          "type": "fill_words",
+          "prompt": "« Chers parents, chers amis » est une ___.",
           "options": [
-            "Une apostrophe",
-            "Un indice de temps",
-            "Une comparaison",
-            "Un connecteur de cause"
+            "apostrophe",
+            "comparaison",
+            "litote",
+            "hyperbole"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'énonciateur s'adresse directement à ses destinataires."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans « Évitez les embrassades », quel mode est employé ?",
+          "type": "fill_words",
+          "prompt": "Dans « Évitez les embrassades », le verbe est à l'___.",
           "options": [
-            "L'impératif",
-            "Le subjonctif",
-            "Le conditionnel",
-            "L'infinitif"
+            "impératif",
+            "indicatif",
+            "infinitif",
+            "imparfait"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Évitez » donne un conseil, un ordre."
@@ -1553,16 +1529,14 @@ export const FR_2DE_PL_L04_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel modalisateur exprime une forte certitude ?",
+          "type": "true_false",
+          "prompt": "Le modalisateur « peut-être » exprime une forte certitude.",
           "options": [
-            "« peut-être »",
-            "« il se pourrait que »",
-            "« il est impérieux de »",
-            "« je me demande si »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Impérieux = absolument nécessaire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « peut-être » exprime le doute ; « il est impérieux de » exprime au contraire une forte certitude."
         },
         {
           "id": "seconde_a_francais_pl_l04_enonciation_p06_q7",

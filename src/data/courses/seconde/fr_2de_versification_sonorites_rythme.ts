@@ -43,15 +43,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "La rime est le retour d'un ou plusieurs sons identiques à la fin de deux ou plusieurs vers : « idéal / féal ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une rime ?",
+            "type": "fill_words",
+            "prompt": "La rime est le retour de sons identiques en ___ de vers.",
             "options": [
-              "La répétition d'un mot en début de vers",
-              "Le nombre de syllabes d'un vers",
-              "Le retour de sons identiques en fin de vers",
-              "Une pause au milieu du vers"
+              "fin",
+              "début",
+              "milieu"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La rime est un écho sonore à la fin des vers."
           }
         },
@@ -85,15 +84,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Une rime masculine ne se termine pas par un e muet : « odeur / ardeur », « lit / dit ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q3",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on une rime sans e muet final ?",
+            "type": "fill_words",
+            "prompt": "Une rime sans e muet final est une rime ___.",
             "options": [
-              "Une rime féminine",
-              "Une rime pauvre",
-              "Une rime intérieure",
-              "Une rime masculine"
+              "masculine",
+              "féminine",
+              "pauvre",
+              "intérieure"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le genre de la rime dépend du e muet final."
           }
         },
@@ -127,16 +126,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Une rime suffisante a deux sons communs : « repose / déclose » ([o] + [z]).",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q5",
-            "type": "mcq",
-            "prompt": "Combien de sons communs compte une rime suffisante ?",
+            "type": "true_false",
+            "prompt": "Une rime suffisante compte deux sons communs.",
             "options": [
-              "Un",
-              "Deux",
-              "Trois",
-              "Quatre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pauvre 1, suffisante 2, riche 3 ou plus."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pauvre = 1 son commun, suffisante = 2, riche = 3 ou plus."
           }
         },
         {
@@ -185,15 +182,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une rime ?",
+          "type": "fill_words",
+          "prompt": "La rime est le retour de sons identiques en ___ de vers.",
           "options": [
-            "La répétition d'un mot en début de vers",
-            "Le nombre de syllabes d'un vers",
-            "Le retour de sons identiques en fin de vers",
-            "Une pause au milieu du vers"
+            "fin",
+            "début",
+            "milieu"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La rime est un écho sonore à la fin des vers."
         },
         {
@@ -211,15 +207,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q3",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on une rime sans e muet final ?",
+          "type": "fill_words",
+          "prompt": "Une rime sans e muet final est une rime ___.",
           "options": [
-            "Une rime féminine",
-            "Une rime pauvre",
-            "Une rime intérieure",
-            "Une rime masculine"
+            "masculine",
+            "féminine",
+            "pauvre",
+            "intérieure"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le genre de la rime dépend du e muet final."
         },
         {
@@ -237,16 +233,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q5",
-          "type": "mcq",
-          "prompt": "Combien de sons communs compte une rime suffisante ?",
+          "type": "true_false",
+          "prompt": "Une rime suffisante compte deux sons communs.",
           "options": [
-            "Un",
-            "Deux",
-            "Trois",
-            "Quatre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pauvre 1, suffisante 2, riche 3 ou plus."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pauvre = 1 son commun, suffisante = 2, riche = 3 ou plus."
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p01_q6",
@@ -324,16 +318,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Les rimes croisées alternent : ABAB.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel schéma correspond aux rimes croisées ?",
+            "type": "true_false",
+            "prompt": "Les rimes croisées suivent le schéma ABBA.",
             "options": [
-              "AABB",
-              "ABBA",
-              "AAAA",
-              "ABAB"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les rimes se croisent un vers sur deux."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les rimes croisées suivent le schéma ABAB ; ABBA correspond aux rimes embrassées."
           }
         },
         {
@@ -345,15 +337,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Dans les rimes embrassées, une paire de rimes en entoure une autre : ABBA.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel schéma correspond aux rimes embrassées ?",
+            "type": "fill_words",
+            "prompt": "Les rimes embrassées suivent le schéma ___.",
             "options": [
+              "ABBA",
               "ABAB",
               "AABB",
-              "ABBA",
               "ABCA"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "A « embrasse » BB."
           }
         },
@@ -429,15 +421,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Pour trouver la disposition, donne la lettre A à la première rime, B à la suivante si elle est différente, et ainsi de suite.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p02_q7",
-            "type": "mcq",
-            "prompt": "vie / vie / aimerai / chanterai : quel schéma obtient-on ?",
+            "type": "fill_words",
+            "prompt": "Avec les rimes vie / vie / aimerai / chanterai, on obtient le schéma ___.",
             "options": [
-              "ABAB",
               "AABB",
+              "ABAB",
               "ABBA",
               "ABCD"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Deux paires qui se suivent : rimes plates."
           }
         }
@@ -458,28 +450,26 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel schéma correspond aux rimes croisées ?",
+          "type": "true_false",
+          "prompt": "Les rimes croisées suivent le schéma ABBA.",
           "options": [
-            "AABB",
-            "ABBA",
-            "AAAA",
-            "ABAB"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les rimes se croisent un vers sur deux."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les rimes croisées suivent le schéma ABAB ; ABBA correspond aux rimes embrassées."
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel schéma correspond aux rimes embrassées ?",
+          "type": "fill_words",
+          "prompt": "Les rimes embrassées suivent le schéma ___.",
           "options": [
+            "ABBA",
             "ABAB",
             "AABB",
-            "ABBA",
             "ABCA"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "A « embrasse » BB."
         },
         {
@@ -523,15 +513,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p02_q7",
-          "type": "mcq",
-          "prompt": "vie / vie / aimerai / chanterai : quel schéma obtient-on ?",
+          "type": "fill_words",
+          "prompt": "Avec les rimes vie / vie / aimerai / chanterai, on obtient le schéma ___.",
           "options": [
-            "ABAB",
             "AABB",
+            "ABAB",
             "ABBA",
             "ABCD"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Deux paires qui se suivent : rimes plates."
         }
       ]
@@ -606,15 +596,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine).\nLe son [s] revient : sont, ces, serpents, sifflent, sur.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p03_q3",
-            "type": "mcq",
-            "prompt": "Quelle figure de son trouve-t-on dans « ces serpents qui sifflent sur vos têtes » ?",
+            "type": "fill_words",
+            "prompt": "« Ces serpents qui sifflent sur vos têtes » contient une ___ en [s].",
             "options": [
-              "Une assonance en [a]",
-              "Un hiatus",
-              "Une allitération en [s]",
-              "Une rime intérieure"
+              "allitération",
+              "assonance",
+              "rime riche"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La consonne [s] est répétée."
           }
         },
@@ -648,13 +637,13 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "« Le moulin à vent vire et vire. »\nLe son [v] revient : vent, vire, vire. Il suggère le tournoiement des ailes.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel son est répété dans « Le moulin à vent vire et vire » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Le moulin à vent vire et vire », le son répété est le son ___.",
             "options": [
-              "Le son [v]",
-              "Le son [s]",
-              "Le son [m]",
-              "Le son [a]"
+              "[v]",
+              "[s]",
+              "[m]",
+              "[a]"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Allitération en [v]."
@@ -690,16 +679,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Pour ne pas confondre : allitération = consonne (comme dans « consonne », pense au « l » de « allitération ») ; assonance = voyelle (comme dans « son »).",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p03_q7",
-            "type": "mcq",
-            "prompt": "« Les sanglots longs des violons » : la répétition du son [ɔ̃] (on) est une :",
+            "type": "true_false",
+            "prompt": "Dans « Les sanglots longs des violons », la répétition du son [ɔ̃] (on) est une assonance.",
             "options": [
-              "Allitération",
-              "Assonance",
-              "Rime riche",
-              "Rime pauvre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "[ɔ̃] est un son voyelle : c'est une assonance."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : [ɔ̃] est un son voyelle ; sa répétition est donc une assonance."
           }
         }
       ],
@@ -732,15 +719,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p03_q3",
-          "type": "mcq",
-          "prompt": "Quelle figure de son trouve-t-on dans « ces serpents qui sifflent sur vos têtes » ?",
+          "type": "fill_words",
+          "prompt": "« Ces serpents qui sifflent sur vos têtes » contient une ___ en [s].",
           "options": [
-            "Une assonance en [a]",
-            "Un hiatus",
-            "Une allitération en [s]",
-            "Une rime intérieure"
+            "allitération",
+            "assonance",
+            "rime riche"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La consonne [s] est répétée."
         },
         {
@@ -758,13 +744,13 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel son est répété dans « Le moulin à vent vire et vire » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Le moulin à vent vire et vire », le son répété est le son ___.",
           "options": [
-            "Le son [v]",
-            "Le son [s]",
-            "Le son [m]",
-            "Le son [a]"
+            "[v]",
+            "[s]",
+            "[m]",
+            "[a]"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Allitération en [v]."
@@ -784,16 +770,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p03_q7",
-          "type": "mcq",
-          "prompt": "« Les sanglots longs des violons » : la répétition du son [ɔ̃] (on) est une :",
+          "type": "true_false",
+          "prompt": "Dans « Les sanglots longs des violons », la répétition du son [ɔ̃] (on) est une assonance.",
           "options": [
-            "Allitération",
-            "Assonance",
-            "Rime riche",
-            "Rime pauvre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "[ɔ̃] est un son voyelle : c'est une assonance."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : [ɔ̃] est un son voyelle ; sa répétition est donc une assonance."
         }
       ]
     },
@@ -846,15 +830,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "La coupe est une pause placée après chaque syllabe accentuée. Elle découpe le vers en mesures.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une coupe dans un vers ?",
+            "type": "fill_words",
+            "prompt": "Une coupe est une ___ après une syllabe accentuée.",
             "options": [
-              "La suppression d'un vers",
-              "La rime entre deux vers",
-              "Le titre d'un poème",
-              "Une pause après une syllabe accentuée"
+              "pause",
+              "rime",
+              "strophe",
+              "répétition"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les coupes donnent sa respiration au vers."
           }
         },
@@ -888,15 +872,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Le rythme binaire coupe le vers en deux parties égales (6 + 6). Il donne une impression d'équilibre.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q4",
-            "type": "mcq",
-            "prompt": "Quel effet donne un alexandrin au rythme binaire 6 + 6 ?",
+            "type": "fill_words",
+            "prompt": "Un alexandrin au rythme binaire 6 + 6 donne une impression d'équilibre et de ___.",
             "options": [
-              "L'agitation et le désordre",
-              "La surprise brutale",
-              "L'équilibre et la régularité",
-              "La moquerie"
+              "régularité",
+              "désordre",
+              "surprise",
+              "moquerie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Deux moitiés égales : un vers équilibré."
           }
         },
@@ -909,16 +893,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "« Toujours aimer, / toujours souffrir, / toujours mourir ! » (Corneille, Suréna).\nTrois mesures de 4 syllabes : rythme ternaire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q5",
-            "type": "mcq",
-            "prompt": "Quel est le rythme de « Toujours aimer, toujours souffrir, toujours mourir ! » ?",
+            "type": "true_false",
+            "prompt": "« Toujours aimer, toujours souffrir, toujours mourir ! » a un rythme binaire (6 + 6).",
             "options": [
-              "Ternaire (4 + 4 + 4)",
-              "Binaire (6 + 6)",
-              "Irrégulier",
-              "Sans rythme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Trois groupes égaux de quatre syllabes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le rythme est ternaire (4 + 4 + 4) : trois groupes de même longueur."
           }
         },
         {
@@ -980,15 +962,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une coupe dans un vers ?",
+          "type": "fill_words",
+          "prompt": "Une coupe est une ___ après une syllabe accentuée.",
           "options": [
-            "La suppression d'un vers",
-            "La rime entre deux vers",
-            "Le titre d'un poème",
-            "Une pause après une syllabe accentuée"
+            "pause",
+            "rime",
+            "strophe",
+            "répétition"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les coupes donnent sa respiration au vers."
         },
         {
@@ -1006,29 +988,27 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q4",
-          "type": "mcq",
-          "prompt": "Quel effet donne un alexandrin au rythme binaire 6 + 6 ?",
+          "type": "fill_words",
+          "prompt": "Un alexandrin au rythme binaire 6 + 6 donne une impression d'équilibre et de ___.",
           "options": [
-            "L'agitation et le désordre",
-            "La surprise brutale",
-            "L'équilibre et la régularité",
-            "La moquerie"
+            "régularité",
+            "désordre",
+            "surprise",
+            "moquerie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Deux moitiés égales : un vers équilibré."
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q5",
-          "type": "mcq",
-          "prompt": "Quel est le rythme de « Toujours aimer, toujours souffrir, toujours mourir ! » ?",
+          "type": "true_false",
+          "prompt": "« Toujours aimer, toujours souffrir, toujours mourir ! » a un rythme binaire (6 + 6).",
           "options": [
-            "Ternaire (4 + 4 + 4)",
-            "Binaire (6 + 6)",
-            "Irrégulier",
-            "Sans rythme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Trois groupes égaux de quatre syllabes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le rythme est ternaire (4 + 4 + 4) : trois groupes de même longueur."
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p04_q6",
@@ -1085,15 +1065,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Il y a enjambement quand la phrase continue sur le vers suivant, sans pause à la fin du vers.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p05_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un enjambement ?",
+            "type": "fill_words",
+            "prompt": "Un enjambement est une phrase qui continue sur le ___ suivant.",
             "options": [
-              "Une rime répétée au milieu du vers",
-              "Une phrase qui continue sur le vers suivant",
-              "Une pause au milieu de l'alexandrin",
-              "La répétition d'un son voyelle"
+              "vers",
+              "poème",
+              "chapitre",
+              "livre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La phrase « enjambe » la fin du vers."
           }
         },
@@ -1127,13 +1107,12 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Le rejet est un élément court, lié au vers précédent, rejeté au début du vers suivant. Il est mis en relief.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p05_q3",
-            "type": "mcq",
-            "prompt": "Où se place le rejet ?",
+            "type": "fill_words",
+            "prompt": "Le rejet se place au ___ du vers suivant.",
             "options": [
-              "Au début du vers suivant",
-              "À la fin du même vers",
-              "Au milieu de l'hémistiche",
-              "Dans le titre du poème"
+              "début",
+              "milieu",
+              "bout"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le mot est « rejeté » au vers suivant."
@@ -1211,31 +1190,29 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "• Rejet : l'élément isolé est au début du vers suivant.\n• Contre-rejet : l'élément isolé est à la fin du vers.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p05_q7",
-            "type": "mcq",
-            "prompt": "Un mot isolé en fin de vers, dont la suite est au vers suivant, est :",
+            "type": "true_false",
+            "prompt": "Un mot isolé en fin de vers, dont la suite est au vers suivant, est un contre-rejet.",
             "options": [
-              "Un rejet",
-              "Un contre-rejet",
-              "Une césure",
-              "Une rime intérieure"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Fin de vers = contre-rejet ; début du vers suivant = rejet."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le contre-rejet est en fin de vers et annonce la suite ; le rejet, lui, est au début du vers suivant."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p05_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un enjambement ?",
+          "type": "fill_words",
+          "prompt": "Un enjambement est une phrase qui continue sur le ___ suivant.",
           "options": [
-            "Une rime répétée au milieu du vers",
-            "Une phrase qui continue sur le vers suivant",
-            "Une pause au milieu de l'alexandrin",
-            "La répétition d'un son voyelle"
+            "vers",
+            "poème",
+            "chapitre",
+            "livre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La phrase « enjambe » la fin du vers."
         },
         {
@@ -1253,13 +1230,12 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p05_q3",
-          "type": "mcq",
-          "prompt": "Où se place le rejet ?",
+          "type": "fill_words",
+          "prompt": "Le rejet se place au ___ du vers suivant.",
           "options": [
-            "Au début du vers suivant",
-            "À la fin du même vers",
-            "Au milieu de l'hémistiche",
-            "Dans le titre du poème"
+            "début",
+            "milieu",
+            "bout"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le mot est « rejeté » au vers suivant."
@@ -1305,16 +1281,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p05_q7",
-          "type": "mcq",
-          "prompt": "Un mot isolé en fin de vers, dont la suite est au vers suivant, est :",
+          "type": "true_false",
+          "prompt": "Un mot isolé en fin de vers, dont la suite est au vers suivant, est un contre-rejet.",
           "options": [
-            "Un rejet",
-            "Un contre-rejet",
-            "Une césure",
-            "Une rime intérieure"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Fin de vers = contre-rejet ; début du vers suivant = rejet."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le contre-rejet est en fin de vers et annonce la suite ; le rejet, lui, est au début du vers suivant."
         }
       ]
     },
@@ -1387,15 +1361,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "« repose / déclose » se terminent par un e muet ; « odeur / ardeur » non.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel est le genre de la rime « repose / déclose » ?",
+            "type": "fill_words",
+            "prompt": "La rime « repose / déclose » est une rime ___.",
             "options": [
-              "Masculine",
-              "Féminine",
-              "Pauvre",
-              "Intérieure"
+              "féminine",
+              "masculine",
+              "pauvre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le e muet final rend la rime féminine."
           }
         },
@@ -1408,16 +1381,14 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "La poésie classique alterne rimes masculines et féminines, comme chez Ronsard.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p06_q4",
-            "type": "mcq",
-            "prompt": "Que fait la poésie classique avec le genre des rimes ?",
+            "type": "true_false",
+            "prompt": "La poésie classique n'utilise que des rimes masculines.",
             "options": [
-              "Elle n'utilise que des rimes féminines",
-              "Elle n'utilise que des rimes masculines",
-              "Elle alterne rimes masculines et féminines",
-              "Elle supprime toutes les rimes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'alternance crée une musique variée."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle alterne rimes masculines et rimes féminines."
           }
         },
         {
@@ -1429,15 +1400,15 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
           "paragraphText": "Après avoir décrit, on interprète : les sons et le rythme créent une musique, imitent ce qui est décrit, soulignent un sentiment.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p06_q5",
-            "type": "mcq",
-            "prompt": "Que faut-il faire après avoir relevé rimes et sonorités ?",
+            "type": "fill_words",
+            "prompt": "Après avoir relevé rimes et sonorités, il faut interpréter leur ___ sur le sens.",
             "options": [
-              "Recopier le poème",
-              "Compter les lettres",
-              "Changer les rimes",
-              "Interpréter leur effet sur le sens"
+              "effet",
+              "nombre",
+              "orthographe",
+              "prix"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La forme sert toujours le sens."
           }
         },
@@ -1513,41 +1484,38 @@ export const FR_2DE_PL_L06B_VERSIFICATION_SONORITES_RYTHME: CurriculumChapter = 
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel est le genre de la rime « repose / déclose » ?",
+          "type": "fill_words",
+          "prompt": "La rime « repose / déclose » est une rime ___.",
           "options": [
-            "Masculine",
-            "Féminine",
-            "Pauvre",
-            "Intérieure"
+            "féminine",
+            "masculine",
+            "pauvre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le e muet final rend la rime féminine."
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p06_q4",
-          "type": "mcq",
-          "prompt": "Que fait la poésie classique avec le genre des rimes ?",
+          "type": "true_false",
+          "prompt": "La poésie classique n'utilise que des rimes masculines.",
           "options": [
-            "Elle n'utilise que des rimes féminines",
-            "Elle n'utilise que des rimes masculines",
-            "Elle alterne rimes masculines et féminines",
-            "Elle supprime toutes les rimes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'alternance crée une musique variée."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle alterne rimes masculines et rimes féminines."
         },
         {
           "id": "seconde_a_francais_pl_l06b_versification_sonorites_rythme_p06_q5",
-          "type": "mcq",
-          "prompt": "Que faut-il faire après avoir relevé rimes et sonorités ?",
+          "type": "fill_words",
+          "prompt": "Après avoir relevé rimes et sonorités, il faut interpréter leur ___ sur le sens.",
           "options": [
-            "Recopier le poème",
-            "Compter les lettres",
-            "Changer les rimes",
-            "Interpréter leur effet sur le sens"
+            "effet",
+            "nombre",
+            "orthographe",
+            "prix"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La forme sert toujours le sens."
         },
         {

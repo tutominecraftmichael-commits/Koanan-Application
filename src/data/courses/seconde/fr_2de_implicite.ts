@@ -43,15 +43,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Un message explicite dit clairement les choses : tout le sens est dans les mots.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un message explicite ?",
+            "type": "fill_words",
+            "prompt": "Un message ___ dit clairement les choses.",
             "options": [
-              "Un message caché qu'il faut deviner",
-              "Un message écrit en langue étrangère",
-              "Un message qui dit clairement les choses",
-              "Un message sans aucun sens"
+              "explicite",
+              "implicite",
+              "chiffré",
+              "poétique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Explicite = exprimé clairement."
           }
         },
@@ -85,16 +85,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "« Il ne triche plus. »\n• Explicite : il ne triche pas en ce moment.\n• Implicite : avant, il trichait.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p01_q3",
-            "type": "mcq",
-            "prompt": "Que laisse entendre « Il ne triche plus » ?",
+            "type": "true_false",
+            "prompt": "« Il ne triche plus » laisse entendre qu'avant, il trichait.",
             "options": [
-              "Qu'il n'a jamais triché",
-              "Qu'il va tricher demain",
-              "Qu'il est le meilleur élève",
-              "Qu'avant, il trichait"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« Ne… plus » suppose une situation passée différente."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « ne… plus » suppose une situation antérieure où il trichait."
           }
         },
         {
@@ -106,15 +104,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "L'implicite comprend deux formes :\n• le présupposé ;\n• le sous-entendu.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux formes de l'implicite ?",
+            "type": "fill_words",
+            "prompt": "Les deux formes de l'implicite sont le présupposé et le ___.",
             "options": [
-              "La rime et le rythme",
-              "Le présupposé et le sous-entendu",
-              "La métaphore et la comparaison",
-              "L'émetteur et le récepteur"
+              "sous-entendu",
+              "référent",
+              "comparant",
+              "rythme"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les deux manières de dire sans dire."
           }
         },
@@ -185,15 +183,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l07_implicite_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un message explicite ?",
+          "type": "fill_words",
+          "prompt": "Un message ___ dit clairement les choses.",
           "options": [
-            "Un message caché qu'il faut deviner",
-            "Un message écrit en langue étrangère",
-            "Un message qui dit clairement les choses",
-            "Un message sans aucun sens"
+            "explicite",
+            "implicite",
+            "chiffré",
+            "poétique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Explicite = exprimé clairement."
         },
         {
@@ -211,28 +209,26 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p01_q3",
-          "type": "mcq",
-          "prompt": "Que laisse entendre « Il ne triche plus » ?",
+          "type": "true_false",
+          "prompt": "« Il ne triche plus » laisse entendre qu'avant, il trichait.",
           "options": [
-            "Qu'il n'a jamais triché",
-            "Qu'il va tricher demain",
-            "Qu'il est le meilleur élève",
-            "Qu'avant, il trichait"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« Ne… plus » suppose une situation passée différente."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « ne… plus » suppose une situation antérieure où il trichait."
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux formes de l'implicite ?",
+          "type": "fill_words",
+          "prompt": "Les deux formes de l'implicite sont le présupposé et le ___.",
           "options": [
-            "La rime et le rythme",
-            "Le présupposé et le sous-entendu",
-            "La métaphore et la comparaison",
-            "L'émetteur et le récepteur"
+            "sous-entendu",
+            "référent",
+            "comparant",
+            "rythme"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les deux manières de dire sans dire."
         },
         {
@@ -303,15 +299,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Le présupposé est une information contenue dans les mots mêmes de la phrase, sans être affirmée directement.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p02_q1",
-            "type": "mcq",
-            "prompt": "Où se trouve l'information présupposée ?",
+            "type": "fill_words",
+            "prompt": "L'information présupposée se trouve dans les ___ mêmes de la phrase.",
             "options": [
-              "Uniquement dans la situation de parole",
-              "Dans le titre du texte",
-              "Dans les mots mêmes de la phrase",
-              "Dans la ponctuation seulement"
+              "mots",
+              "sons",
+              "silences",
+              "gestes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le présupposé est inscrit dans l'énoncé."
           }
         },
@@ -324,16 +320,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "« Ne… plus », « encore », « déjà » créent des présupposés :\n« Il ne fume plus » → il fumait avant.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel est le présupposé de « Il ne fume plus » ?",
+            "type": "true_false",
+            "prompt": "Le présupposé de « Il ne fume plus » est qu'il n'a jamais fumé.",
             "options": [
-              "Il n'a jamais fumé",
-              "Il va commencer à fumer",
-              "Il fume beaucoup",
-              "Il fumait avant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« Ne… plus » renvoie à une habitude passée."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « ne… plus » présuppose qu'il fumait avant."
           }
         },
         {
@@ -345,15 +339,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Les verbes de changement créent des présupposés : arrêter, cesser, recommencer, reprendre.\n« J'ai repris mon devoir » → je l'avais déjà fait une première fois.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel est le présupposé de « J'ai repris mon devoir » ?",
+            "type": "fill_words",
+            "prompt": "« J'ai repris mon devoir » présuppose que j'avais déjà fait ce devoir une ___ fois.",
             "options": [
-              "Je n'ai jamais fait ce devoir",
-              "Le devoir est facile",
-              "J'avais déjà fait ce devoir une première fois",
-              "Le professeur a oublié le devoir"
+              "première",
+              "dernière",
+              "centième"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Reprendre = refaire."
           }
         },
@@ -445,41 +438,38 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l07_implicite_p02_q1",
-          "type": "mcq",
-          "prompt": "Où se trouve l'information présupposée ?",
+          "type": "fill_words",
+          "prompt": "L'information présupposée se trouve dans les ___ mêmes de la phrase.",
           "options": [
-            "Uniquement dans la situation de parole",
-            "Dans le titre du texte",
-            "Dans les mots mêmes de la phrase",
-            "Dans la ponctuation seulement"
+            "mots",
+            "sons",
+            "silences",
+            "gestes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le présupposé est inscrit dans l'énoncé."
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel est le présupposé de « Il ne fume plus » ?",
+          "type": "true_false",
+          "prompt": "Le présupposé de « Il ne fume plus » est qu'il n'a jamais fumé.",
           "options": [
-            "Il n'a jamais fumé",
-            "Il va commencer à fumer",
-            "Il fume beaucoup",
-            "Il fumait avant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« Ne… plus » renvoie à une habitude passée."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « ne… plus » présuppose qu'il fumait avant."
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel est le présupposé de « J'ai repris mon devoir » ?",
+          "type": "fill_words",
+          "prompt": "« J'ai repris mon devoir » présuppose que j'avais déjà fait ce devoir une ___ fois.",
           "options": [
-            "Je n'ai jamais fait ce devoir",
-            "Le devoir est facile",
-            "J'avais déjà fait ce devoir une première fois",
-            "Le professeur a oublié le devoir"
+            "première",
+            "dernière",
+            "centième"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Reprendre = refaire."
         },
         {
@@ -563,15 +553,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Le sous-entendu est une information qu'on déduit de la situation (qui parle, à qui, où, quand), et non des mots seuls.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p03_q1",
-            "type": "mcq",
-            "prompt": "D'où vient le sens d'un sous-entendu ?",
+            "type": "fill_words",
+            "prompt": "Le sens d'un sous-entendu vient de la ___ de communication.",
             "options": [
-              "Uniquement des mots de la phrase",
-              "Du dictionnaire",
-              "De la situation de communication",
-              "De l'orthographe de la phrase"
+              "situation",
+              "ponctuation",
+              "grammaire",
+              "conjugaison"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le contexte donne le sens caché."
           }
         },
@@ -647,16 +637,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Le sous-entendu peut être contesté : celui qui parle peut toujours dire « Je n'ai pas dit ça ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelle différence le sous-entendu présente-t-il avec le présupposé ?",
+            "type": "true_false",
+            "prompt": "Contrairement au présupposé, un sous-entendu peut être nié par celui qui parle.",
             "options": [
-              "Celui qui parle peut nier l'avoir voulu dire",
-              "Il est impossible à contester",
-              "Il est toujours écrit dans les mots",
-              "Il ne dépend jamais du contexte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le sous-entendu n'engage pas autant celui qui parle."
+            "explanation": "Vrai : il peut dire « je n'ai pas voulu dire ça », car le sens vient de la situation et non des mots."
           }
         },
         {
@@ -689,15 +677,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Le sous-entendu permet de demander ou de critiquer sans le dire ouvertement : c'est souvent une forme de politesse.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p03_q7",
-            "type": "mcq",
-            "prompt": "Pourquoi dire « Il fait chaud ici » plutôt que « Ouvre la fenêtre » ?",
+            "type": "fill_words",
+            "prompt": "Dire « Il fait chaud ici » au lieu de « Ouvre la fenêtre » permet de formuler une demande de façon ___.",
             "options": [
-              "Pour donner un ordre brutal",
-              "Pour formuler une demande de façon polie et indirecte",
-              "Pour parler de la météo du pays",
-              "Pour éviter d'être compris"
+              "polie et indirecte",
+              "brutale",
+              "chiffrée",
+              "officielle"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le sous-entendu adoucit la demande."
           }
         }
@@ -705,15 +693,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l07_implicite_p03_q1",
-          "type": "mcq",
-          "prompt": "D'où vient le sens d'un sous-entendu ?",
+          "type": "fill_words",
+          "prompt": "Le sens d'un sous-entendu vient de la ___ de communication.",
           "options": [
-            "Uniquement des mots de la phrase",
-            "Du dictionnaire",
-            "De la situation de communication",
-            "De l'orthographe de la phrase"
+            "situation",
+            "ponctuation",
+            "grammaire",
+            "conjugaison"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le contexte donne le sens caché."
         },
         {
@@ -757,16 +745,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelle différence le sous-entendu présente-t-il avec le présupposé ?",
+          "type": "true_false",
+          "prompt": "Contrairement au présupposé, un sous-entendu peut être nié par celui qui parle.",
           "options": [
-            "Celui qui parle peut nier l'avoir voulu dire",
-            "Il est impossible à contester",
-            "Il est toujours écrit dans les mots",
-            "Il ne dépend jamais du contexte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le sous-entendu n'engage pas autant celui qui parle."
+          "explanation": "Vrai : il peut dire « je n'ai pas voulu dire ça », car le sens vient de la situation et non des mots."
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p03_q6",
@@ -783,15 +769,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p03_q7",
-          "type": "mcq",
-          "prompt": "Pourquoi dire « Il fait chaud ici » plutôt que « Ouvre la fenêtre » ?",
+          "type": "fill_words",
+          "prompt": "Dire « Il fait chaud ici » au lieu de « Ouvre la fenêtre » permet de formuler une demande de façon ___.",
           "options": [
-            "Pour donner un ordre brutal",
-            "Pour formuler une demande de façon polie et indirecte",
-            "Pour parler de la météo du pays",
-            "Pour éviter d'être compris"
+            "polie et indirecte",
+            "brutale",
+            "chiffrée",
+            "officielle"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le sous-entendu adoucit la demande."
         }
       ]
@@ -823,13 +809,13 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "D'où vient l'information cachée ?\n• d'un mot précis de la phrase → présupposé ;\n• de la situation → sous-entendu.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p04_q1",
-            "type": "mcq",
-            "prompt": "Si l'information cachée vient d'un mot précis comme « encore » ou « ne… plus », de quoi s'agit-il ?",
+            "type": "fill_words",
+            "prompt": "Une information cachée qui vient d'un mot comme « encore » ou « ne… plus » est un ___.",
             "options": [
-              "D'un présupposé",
-              "D'un sous-entendu",
-              "D'une métaphore",
-              "D'une rime"
+              "présupposé",
+              "sous-entendu",
+              "comparant",
+              "refrain"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le présupposé est attaché aux mots."
@@ -865,16 +851,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "« Il est huit heures » ne contient aucun mot qui impose un sens caché : tout dépend de la situation. C'est un sous-entendu.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p04_q3",
-            "type": "mcq",
-            "prompt": "« Il est huit heures », dit à un élève qui arrive, contient :",
+            "type": "true_false",
+            "prompt": "« Il est huit heures », dit à un élève qui arrive, contient un présupposé.",
             "options": [
-              "Un présupposé",
-              "Une comparaison",
-              "Un sous-entendu",
-              "Une allitération"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le reproche se déduit de la situation."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est un sous-entendu. Le sens (« tu es en retard ») vient de la situation, pas des mots."
           }
         },
         {
@@ -907,13 +891,12 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "« Il recommence à travailler. »\nLe verbe « recommence » impose l'idée qu'il avait arrêté : présupposé.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p04_q5",
-            "type": "mcq",
-            "prompt": "Quel est le présupposé de « Il recommence à travailler » ?",
+            "type": "fill_words",
+            "prompt": "« Il recommence à travailler » présuppose qu'il avait ___ de travailler.",
             "options": [
-              "Il avait arrêté de travailler",
-              "Il n'a jamais travaillé",
-              "Il travaille trop",
-              "Il est très fatigué"
+              "arrêté",
+              "envie",
+              "besoin"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Recommencer suppose une interruption."
@@ -965,13 +948,13 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l07_implicite_p04_q1",
-          "type": "mcq",
-          "prompt": "Si l'information cachée vient d'un mot précis comme « encore » ou « ne… plus », de quoi s'agit-il ?",
+          "type": "fill_words",
+          "prompt": "Une information cachée qui vient d'un mot comme « encore » ou « ne… plus » est un ___.",
           "options": [
-            "D'un présupposé",
-            "D'un sous-entendu",
-            "D'une métaphore",
-            "D'une rime"
+            "présupposé",
+            "sous-entendu",
+            "comparant",
+            "refrain"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le présupposé est attaché aux mots."
@@ -991,16 +974,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p04_q3",
-          "type": "mcq",
-          "prompt": "« Il est huit heures », dit à un élève qui arrive, contient :",
+          "type": "true_false",
+          "prompt": "« Il est huit heures », dit à un élève qui arrive, contient un présupposé.",
           "options": [
-            "Un présupposé",
-            "Une comparaison",
-            "Un sous-entendu",
-            "Une allitération"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le reproche se déduit de la situation."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est un sous-entendu. Le sens (« tu es en retard ») vient de la situation, pas des mots."
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p04_q4",
@@ -1017,13 +998,12 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p04_q5",
-          "type": "mcq",
-          "prompt": "Quel est le présupposé de « Il recommence à travailler » ?",
+          "type": "fill_words",
+          "prompt": "« Il recommence à travailler » présuppose qu'il avait ___ de travailler.",
           "options": [
-            "Il avait arrêté de travailler",
-            "Il n'a jamais travaillé",
-            "Il travaille trop",
-            "Il est très fatigué"
+            "arrêté",
+            "envie",
+            "besoin"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Recommencer suppose une interruption."
@@ -1104,15 +1084,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "« Pourquoi le projet a-t-il échoué ? »\nLa question présuppose que le projet a échoué, sans le démontrer.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p05_q2",
-            "type": "mcq",
-            "prompt": "Que présuppose la question « Pourquoi le projet a-t-il échoué ? » ?",
+            "type": "fill_words",
+            "prompt": "La question « Pourquoi le projet a-t-il échoué ? » présuppose que le projet a ___.",
             "options": [
-              "Que le projet a réussi",
-              "Que le projet n'existe pas",
-              "Que personne ne connaît le projet",
-              "Que le projet a échoué"
+              "échoué",
+              "réussi",
+              "été copié"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La question impose l'idée de l'échec."
           }
         },
@@ -1167,16 +1146,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Pour créer un présupposé, emploie « ne... plus », « encore », « recommencer », « pour une fois » :\n« Mon frère ne ronfle plus » → il ronflait.",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle phrase contient un présupposé ?",
+            "type": "true_false",
+            "prompt": "« Mon frère ne ronfle plus » contient un présupposé.",
             "options": [
-              "Il est dix heures.",
-              "Il fait chaud ici.",
-              "Quel temps !",
-              "Mon frère ne ronfle plus."
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« Ne… plus » impose l'idée qu'il ronflait avant."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « ne… plus » présuppose qu'avant, mon frère ronflait."
           }
         },
         {
@@ -1209,15 +1186,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Les écrivains suggèrent souvent plutôt que de tout dire : le lecteur doit interpréter, « lire entre les lignes ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l07_implicite_p05_q7",
-            "type": "mcq",
-            "prompt": "Que signifie « lire entre les lignes » ?",
+            "type": "fill_words",
+            "prompt": "« Lire entre les lignes », c'est comprendre ce qui est ___ sans être dit.",
             "options": [
-              "Lire uniquement les titres",
-              "Comprendre ce qui est suggéré sans être dit",
-              "Sauter des lignes en lisant",
-              "Lire le texte à voix haute"
+              "suggéré",
+              "écrit en gras",
+              "souligné",
+              "répété"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est repérer l'implicite."
           }
         }
@@ -1238,15 +1215,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p05_q2",
-          "type": "mcq",
-          "prompt": "Que présuppose la question « Pourquoi le projet a-t-il échoué ? » ?",
+          "type": "fill_words",
+          "prompt": "La question « Pourquoi le projet a-t-il échoué ? » présuppose que le projet a ___.",
           "options": [
-            "Que le projet a réussi",
-            "Que le projet n'existe pas",
-            "Que personne ne connaît le projet",
-            "Que le projet a échoué"
+            "échoué",
+            "réussi",
+            "été copié"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La question impose l'idée de l'échec."
         },
         {
@@ -1277,16 +1253,14 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle phrase contient un présupposé ?",
+          "type": "true_false",
+          "prompt": "« Mon frère ne ronfle plus » contient un présupposé.",
           "options": [
-            "Il est dix heures.",
-            "Il fait chaud ici.",
-            "Quel temps !",
-            "Mon frère ne ronfle plus."
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« Ne… plus » impose l'idée qu'il ronflait avant."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « ne… plus » présuppose qu'avant, mon frère ronflait."
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p05_q6",
@@ -1303,15 +1277,15 @@ export const FR_2DE_PL_L07_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l07_implicite_p05_q7",
-          "type": "mcq",
-          "prompt": "Que signifie « lire entre les lignes » ?",
+          "type": "fill_words",
+          "prompt": "« Lire entre les lignes », c'est comprendre ce qui est ___ sans être dit.",
           "options": [
-            "Lire uniquement les titres",
-            "Comprendre ce qui est suggéré sans être dit",
-            "Sauter des lignes en lisant",
-            "Lire le texte à voix haute"
+            "suggéré",
+            "écrit en gras",
+            "souligné",
+            "répété"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est repérer l'implicite."
         }
       ]

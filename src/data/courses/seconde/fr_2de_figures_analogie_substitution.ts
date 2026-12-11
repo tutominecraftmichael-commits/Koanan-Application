@@ -85,15 +85,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "Les figures d'analogie reposent sur une ressemblance entre deux éléments : comparaison, métaphore, personnification, allégorie.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p01_q3",
-            "type": "mcq",
-            "prompt": "Sur quoi reposent les figures d'analogie ?",
+            "type": "fill_words",
+            "prompt": "Les figures d'analogie reposent sur une ___ entre deux éléments.",
             "options": [
-              "Sur une opposition entre deux idées",
-              "Sur la répétition d'un son",
-              "Sur une exagération",
-              "Sur une ressemblance entre deux éléments"
+              "ressemblance",
+              "opposition",
+              "exagération",
+              "répétition"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Analogie = ressemblance."
           }
         },
@@ -127,16 +127,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "• Analogie : comparaison, métaphore, personnification, allégorie.\n• Substitution : métonymie, synecdoque, périphrase.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p01_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces figures est une figure de substitution ?",
+            "type": "true_false",
+            "prompt": "La métonymie est une figure de substitution.",
             "options": [
-              "La comparaison",
-              "La métonymie",
-              "La métaphore",
-              "La personnification"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La métonymie remplace un mot par un autre."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la métonymie remplace un mot par un autre qui lui est lié (« boire un verre »)."
           }
         },
         {
@@ -148,15 +146,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "Pour analyser une figure :\n1. la nommer ;\n2. montrer comment elle fonctionne ;\n3. expliquer son effet sur le lecteur.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p01_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la dernière étape de l'analyse d'une figure de style ?",
+            "type": "fill_words",
+            "prompt": "La dernière étape de l'analyse d'une figure de style consiste à expliquer son ___.",
             "options": [
-              "Recopier la phrase",
-              "Compter les mots",
-              "Chercher la date du texte",
-              "Expliquer son effet"
+              "effet",
+              "orthographe",
+              "nombre de mots",
+              "titre"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Nommer une figure ne suffit pas : il faut dire ce qu'elle apporte."
           }
         },
@@ -211,15 +209,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p01_q3",
-          "type": "mcq",
-          "prompt": "Sur quoi reposent les figures d'analogie ?",
+          "type": "fill_words",
+          "prompt": "Les figures d'analogie reposent sur une ___ entre deux éléments.",
           "options": [
-            "Sur une opposition entre deux idées",
-            "Sur la répétition d'un son",
-            "Sur une exagération",
-            "Sur une ressemblance entre deux éléments"
+            "ressemblance",
+            "opposition",
+            "exagération",
+            "répétition"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Analogie = ressemblance."
         },
         {
@@ -237,28 +235,26 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p01_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces figures est une figure de substitution ?",
+          "type": "true_false",
+          "prompt": "La métonymie est une figure de substitution.",
           "options": [
-            "La comparaison",
-            "La métonymie",
-            "La métaphore",
-            "La personnification"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La métonymie remplace un mot par un autre."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la métonymie remplace un mot par un autre qui lui est lié (« boire un verre »)."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p01_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la dernière étape de l'analyse d'une figure de style ?",
+          "type": "fill_words",
+          "prompt": "La dernière étape de l'analyse d'une figure de style consiste à expliquer son ___.",
           "options": [
-            "Recopier la phrase",
-            "Compter les mots",
-            "Chercher la date du texte",
-            "Expliquer son effet"
+            "effet",
+            "orthographe",
+            "nombre de mots",
+            "titre"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Nommer une figure ne suffit pas : il faut dire ce qu'elle apporte."
         },
         {
@@ -324,15 +320,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« La lampe brille comme une étoile. »\n• comparé : la lampe ;\n• comparant : une étoile ;\n• outil : comme ;\n• point commun : la brillance.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans « La lampe brille comme une étoile », quel est le comparant ?",
+            "type": "fill_words",
+            "prompt": "Dans « La lampe brille comme une étoile », le comparant est « ___ ».",
             "options": [
-              "La lampe",
-              "Comme",
-              "Brille",
-              "Une étoile"
+              "une étoile",
+              "la lampe",
+              "comme",
+              "brille"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le comparant est l'image à laquelle on compare."
           }
         },
@@ -345,16 +341,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "La métaphore rapproche deux éléments sans outil de comparaison.\n« Un gros serpent de fumée noire » (Maupassant).",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p02_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui distingue la métaphore de la comparaison ?",
+            "type": "true_false",
+            "prompt": "La métaphore se distingue de la comparaison par la présence du mot « comme ».",
             "options": [
-              "La présence du mot « comme »",
-              "L'emploi de chiffres",
-              "L'absence d'outil de comparaison",
-              "L'emploi du passé simple"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La métaphore assimile directement les deux éléments."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est l'inverse. La comparaison a un outil (comme, tel, pareil à…) ; la métaphore n'en a pas."
           }
         },
         {
@@ -366,15 +360,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« Un gros serpent de fumée noire » : la fumée est assimilée à un serpent par sa forme longue et ondulante.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans « un gros serpent de fumée noire », quel est le comparé ?",
+            "type": "fill_words",
+            "prompt": "Dans « un gros serpent de fumée noire », le comparé est la ___.",
             "options": [
-              "Le serpent",
-              "La fumée",
-              "La couleur noire",
-              "La grosseur"
+              "fumée",
+              "couleur",
+              "grosseur",
+              "nuit"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On parle de la fumée, qu'on compare à un serpent."
           }
         },
@@ -458,41 +452,39 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans « La lampe brille comme une étoile », quel est le comparant ?",
+          "type": "fill_words",
+          "prompt": "Dans « La lampe brille comme une étoile », le comparant est « ___ ».",
           "options": [
-            "La lampe",
-            "Comme",
-            "Brille",
-            "Une étoile"
+            "une étoile",
+            "la lampe",
+            "comme",
+            "brille"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le comparant est l'image à laquelle on compare."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p02_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui distingue la métaphore de la comparaison ?",
+          "type": "true_false",
+          "prompt": "La métaphore se distingue de la comparaison par la présence du mot « comme ».",
           "options": [
-            "La présence du mot « comme »",
-            "L'emploi de chiffres",
-            "L'absence d'outil de comparaison",
-            "L'emploi du passé simple"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La métaphore assimile directement les deux éléments."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est l'inverse. La comparaison a un outil (comme, tel, pareil à…) ; la métaphore n'en a pas."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans « un gros serpent de fumée noire », quel est le comparé ?",
+          "type": "fill_words",
+          "prompt": "Dans « un gros serpent de fumée noire », le comparé est la ___.",
           "options": [
-            "Le serpent",
-            "La fumée",
-            "La couleur noire",
-            "La grosseur"
+            "fumée",
+            "couleur",
+            "grosseur",
+            "nuit"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On parle de la fumée, qu'on compare à un serpent."
         },
         {
@@ -563,15 +555,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "La personnification attribue des caractéristiques humaines (actions, sentiments, paroles) à une chose, un animal ou une idée.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une personnification ?",
+            "type": "fill_words",
+            "prompt": "La personnification donne des traits ___ à une chose.",
             "options": [
-              "Comparer deux personnes réelles",
-              "Remplacer un nom par sa définition",
-              "Donner des traits humains à une chose",
-              "Exagérer une qualité"
+              "humains",
+              "animaux",
+              "végétaux",
+              "chimiques"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La chose agit ou ressent comme une personne."
           }
         },
@@ -584,15 +576,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« La forêt gémit sous le vent. »\nGémir est une action humaine : la forêt est personnifiée.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q2",
-            "type": "mcq",
-            "prompt": "Quel mot crée la personnification dans « La forêt gémit sous le vent » ?",
+            "type": "fill_words",
+            "prompt": "Dans « La forêt gémit sous le vent », le mot qui crée la personnification est « ___ ».",
             "options": [
-              "« forêt »",
-              "« vent »",
-              "« sous »",
-              "« gémit »"
+              "gémit",
+              "forêt",
+              "vent",
+              "sous"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Seul un être vivant peut gémir."
           }
         },
@@ -668,16 +660,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "Une femme aux yeux bandés tenant une balance représente la Justice :\n• yeux bandés = impartialité ;\n• balance = équité.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q6",
-            "type": "mcq",
-            "prompt": "Que représente une femme aux yeux bandés tenant une balance ?",
+            "type": "true_false",
+            "prompt": "Une femme aux yeux bandés tenant une balance est une allégorie de la Justice.",
             "options": [
-              "La Guerre",
-              "La Justice",
-              "La Richesse",
-              "La Vieillesse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est l'allégorie traditionnelle de la Justice."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'idée abstraite de justice est représentée de façon concrète (impartialité, équilibre)."
           }
         },
         {
@@ -705,28 +695,28 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une personnification ?",
+          "type": "fill_words",
+          "prompt": "La personnification donne des traits ___ à une chose.",
           "options": [
-            "Comparer deux personnes réelles",
-            "Remplacer un nom par sa définition",
-            "Donner des traits humains à une chose",
-            "Exagérer une qualité"
+            "humains",
+            "animaux",
+            "végétaux",
+            "chimiques"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La chose agit ou ressent comme une personne."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q2",
-          "type": "mcq",
-          "prompt": "Quel mot crée la personnification dans « La forêt gémit sous le vent » ?",
+          "type": "fill_words",
+          "prompt": "Dans « La forêt gémit sous le vent », le mot qui crée la personnification est « ___ ».",
           "options": [
-            "« forêt »",
-            "« vent »",
-            "« sous »",
-            "« gémit »"
+            "gémit",
+            "forêt",
+            "vent",
+            "sous"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Seul un être vivant peut gémir."
         },
         {
@@ -770,16 +760,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q6",
-          "type": "mcq",
-          "prompt": "Que représente une femme aux yeux bandés tenant une balance ?",
+          "type": "true_false",
+          "prompt": "Une femme aux yeux bandés tenant une balance est une allégorie de la Justice.",
           "options": [
-            "La Guerre",
-            "La Justice",
-            "La Richesse",
-            "La Vieillesse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est l'allégorie traditionnelle de la Justice."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'idée abstraite de justice est représentée de façon concrète (impartialité, équilibre)."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p03_q7",
@@ -845,15 +833,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« Boire un verre » : on ne boit pas le verre, mais son contenu.\nLe contenant remplace le contenu.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p04_q2",
-            "type": "mcq",
-            "prompt": "Dans « boire un verre », quel lien établit la métonymie ?",
+            "type": "fill_words",
+            "prompt": "Dans « boire un verre », la métonymie désigne le contenu par le ___.",
             "options": [
-              "La partie pour le tout",
-              "L'auteur pour l'œuvre",
-              "La cause pour l'effet",
-              "Le contenant pour le contenu"
+              "contenant",
+              "tout",
+              "lieu",
+              "symbole"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le verre (contenant) désigne la boisson (contenu)."
           }
         },
@@ -887,16 +875,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« La table douze s'impatiente » : ce n'est pas la table qui s'impatiente, mais les clients assis à cette table.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans « La table douze s'impatiente », qui s'impatiente réellement ?",
+            "type": "true_false",
+            "prompt": "Dans « La table douze s'impatiente », c'est le serveur qui s'impatiente.",
             "options": [
-              "Le serveur du restaurant",
-              "Le cuisinier",
-              "Les clients de la table douze",
-              "Le propriétaire du restaurant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le lieu désigne les personnes qui s'y trouvent."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ce sont les clients assis à la table douze. La table désigne ceux qui l'occupent (métonymie)."
           }
         },
         {
@@ -908,13 +894,13 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« Lire un Camara Laye » : on lit un livre écrit par Camara Laye.\nL'auteur remplace son œuvre.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p04_q5",
-            "type": "mcq",
-            "prompt": "Que signifie « J'ai lu un Camara Laye » ?",
+            "type": "fill_words",
+            "prompt": "« J'ai lu un Camara Laye » signifie : j'ai lu un ___ de Camara Laye.",
             "options": [
-              "J'ai lu un livre de Camara Laye",
-              "J'ai rencontré Camara Laye",
-              "J'ai lu la biographie d'un inconnu",
-              "J'ai écrit à Camara Laye"
+              "livre",
+              "portrait",
+              "ami",
+              "frère"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le nom de l'auteur désigne l'un de ses livres."
@@ -979,15 +965,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p04_q2",
-          "type": "mcq",
-          "prompt": "Dans « boire un verre », quel lien établit la métonymie ?",
+          "type": "fill_words",
+          "prompt": "Dans « boire un verre », la métonymie désigne le contenu par le ___.",
           "options": [
-            "La partie pour le tout",
-            "L'auteur pour l'œuvre",
-            "La cause pour l'effet",
-            "Le contenant pour le contenu"
+            "contenant",
+            "tout",
+            "lieu",
+            "symbole"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le verre (contenant) désigne la boisson (contenu)."
         },
         {
@@ -1005,26 +991,24 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans « La table douze s'impatiente », qui s'impatiente réellement ?",
+          "type": "true_false",
+          "prompt": "Dans « La table douze s'impatiente », c'est le serveur qui s'impatiente.",
           "options": [
-            "Le serveur du restaurant",
-            "Le cuisinier",
-            "Les clients de la table douze",
-            "Le propriétaire du restaurant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le lieu désigne les personnes qui s'y trouvent."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ce sont les clients assis à la table douze. La table désigne ceux qui l'occupent (métonymie)."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p04_q5",
-          "type": "mcq",
-          "prompt": "Que signifie « J'ai lu un Camara Laye » ?",
+          "type": "fill_words",
+          "prompt": "« J'ai lu un Camara Laye » signifie : j'ai lu un ___ de Camara Laye.",
           "options": [
-            "J'ai lu un livre de Camara Laye",
-            "J'ai rencontré Camara Laye",
-            "J'ai lu la biographie d'un inconnu",
-            "J'ai écrit à Camara Laye"
+            "livre",
+            "portrait",
+            "ami",
+            "frère"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le nom de l'auteur désigne l'un de ses livres."
@@ -1084,15 +1068,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "La synecdoque est une variété de métonymie : elle désigne surtout la partie pour le tout (ou le tout pour la partie).",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel est le procédé le plus fréquent de la synecdoque ?",
+            "type": "fill_words",
+            "prompt": "Le procédé le plus fréquent de la synecdoque consiste à désigner la ___ pour le tout.",
             "options": [
-              "Comparer avec « comme »",
-              "Désigner la partie pour le tout",
-              "Exagérer une qualité",
-              "Opposer deux idées"
+              "partie",
+              "cause",
+              "couleur",
+              "forme"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Exemple : « cent voiles » pour « cent navires »."
           }
         },
@@ -1168,15 +1152,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« La langue de Molière » désigne le français, la langue du célèbre auteur de théâtre.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q5",
-            "type": "mcq",
-            "prompt": "Que désigne la périphrase « la langue de Molière » ?",
+            "type": "fill_words",
+            "prompt": "La périphrase « la langue de Molière » désigne le ___.",
             "options": [
-              "L'anglais",
-              "Le latin",
-              "Le théâtre",
-              "Le français"
+              "français",
+              "latin",
+              "anglais",
+              "théâtre"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Molière est le grand dramaturge de langue française."
           }
         },
@@ -1189,16 +1173,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "• « La Perle des lagunes » = Abidjan.\n• « Le Bélier de Yamoussoukro » = Félix Houphouët-Boigny, premier président de la Côte d'Ivoire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q6",
-            "type": "mcq",
-            "prompt": "Qui est désigné par la périphrase « le Bélier de Yamoussoukro » ?",
+            "type": "true_false",
+            "prompt": "« Le Bélier de Yamoussoukro » est une périphrase qui désigne Félix Houphouët-Boigny.",
             "options": [
-              "Bernard Dadié",
-              "Samory Touré",
-              "Félix Houphouët-Boigny",
-              "Abla Pokou"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est un surnom du premier président ivoirien."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'expression remplace son nom en le caractérisant par sa ville natale et un animal symbole de force."
           }
         },
         {
@@ -1226,15 +1208,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel est le procédé le plus fréquent de la synecdoque ?",
+          "type": "fill_words",
+          "prompt": "Le procédé le plus fréquent de la synecdoque consiste à désigner la ___ pour le tout.",
           "options": [
-            "Comparer avec « comme »",
-            "Désigner la partie pour le tout",
-            "Exagérer une qualité",
-            "Opposer deux idées"
+            "partie",
+            "cause",
+            "couleur",
+            "forme"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Exemple : « cent voiles » pour « cent navires »."
         },
         {
@@ -1278,29 +1260,27 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q5",
-          "type": "mcq",
-          "prompt": "Que désigne la périphrase « la langue de Molière » ?",
+          "type": "fill_words",
+          "prompt": "La périphrase « la langue de Molière » désigne le ___.",
           "options": [
-            "L'anglais",
-            "Le latin",
-            "Le théâtre",
-            "Le français"
+            "français",
+            "latin",
+            "anglais",
+            "théâtre"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Molière est le grand dramaturge de langue française."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q6",
-          "type": "mcq",
-          "prompt": "Qui est désigné par la périphrase « le Bélier de Yamoussoukro » ?",
+          "type": "true_false",
+          "prompt": "« Le Bélier de Yamoussoukro » est une périphrase qui désigne Félix Houphouët-Boigny.",
           "options": [
-            "Bernard Dadié",
-            "Samory Touré",
-            "Félix Houphouët-Boigny",
-            "Abla Pokou"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est un surnom du premier président ivoirien."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'expression remplace son nom en le caractérisant par sa ville natale et un animal symbole de force."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p05_q7",
@@ -1365,13 +1345,13 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "• « Il est fort comme un lion » : outil « comme » → comparaison.\n• « Ce guerrier est un lion » : pas d'outil → métaphore.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p06_q2",
-            "type": "mcq",
-            "prompt": "« Ce guerrier est un lion. » Quelle figure ?",
+            "type": "fill_words",
+            "prompt": "« Ce guerrier est un lion. » Cette figure sans outil de comparaison est une ___.",
             "options": [
-              "Une métaphore",
-              "Une comparaison",
-              "Une métonymie",
-              "Une synecdoque"
+              "métaphore",
+              "comparaison",
+              "métonymie",
+              "synecdoque"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pas d'outil de comparaison : métaphore."
@@ -1386,16 +1366,14 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« C'est une décision de l'Élysée. »\nLe lieu (le palais présidentiel) remplace ceux qui y décident.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p06_q3",
-            "type": "mcq",
-            "prompt": "« C'est une décision de l'Élysée. » Quelle figure ?",
+            "type": "true_false",
+            "prompt": "« C'est une décision de l'Élysée » contient une comparaison.",
             "options": [
-              "Une personnification",
-              "Une métonymie",
-              "Une comparaison",
-              "Une allégorie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le lieu désigne l'institution : lien de proximité."
+            "explanation": "Faux : c'est une métonymie. Le lieu (l'Élysée) désigne le président français et ses services."
           }
         },
         {
@@ -1407,15 +1385,15 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
           "paragraphText": "« La Perle des lagunes » remplace « Abidjan » par une expression qui la caractérise (sa beauté, ses lagunes).",
           "exercise": {
             "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p06_q4",
-            "type": "mcq",
-            "prompt": "« La Perle des lagunes s'éveille. » Quelle figure désigne Abidjan ?",
+            "type": "fill_words",
+            "prompt": "Dans « La Perle des lagunes s'éveille », Abidjan est désignée par une ___.",
             "options": [
-              "Une comparaison",
-              "Une synecdoque",
-              "Une périphrase",
-              "Une allégorie"
+              "périphrase",
+              "comparaison",
+              "synecdoque",
+              "allégorie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Une expression remplace le nom de la ville."
           }
         },
@@ -1499,41 +1477,39 @@ export const FR_2DE_PL_L05_FIGURES_ANALOGIE_SUBSTITUTION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p06_q2",
-          "type": "mcq",
-          "prompt": "« Ce guerrier est un lion. » Quelle figure ?",
+          "type": "fill_words",
+          "prompt": "« Ce guerrier est un lion. » Cette figure sans outil de comparaison est une ___.",
           "options": [
-            "Une métaphore",
-            "Une comparaison",
-            "Une métonymie",
-            "Une synecdoque"
+            "métaphore",
+            "comparaison",
+            "métonymie",
+            "synecdoque"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pas d'outil de comparaison : métaphore."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p06_q3",
-          "type": "mcq",
-          "prompt": "« C'est une décision de l'Élysée. » Quelle figure ?",
+          "type": "true_false",
+          "prompt": "« C'est une décision de l'Élysée » contient une comparaison.",
           "options": [
-            "Une personnification",
-            "Une métonymie",
-            "Une comparaison",
-            "Une allégorie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le lieu désigne l'institution : lien de proximité."
+          "explanation": "Faux : c'est une métonymie. Le lieu (l'Élysée) désigne le président français et ses services."
         },
         {
           "id": "seconde_a_francais_pl_l05_figures_analogie_substitution_p06_q4",
-          "type": "mcq",
-          "prompt": "« La Perle des lagunes s'éveille. » Quelle figure désigne Abidjan ?",
+          "type": "fill_words",
+          "prompt": "Dans « La Perle des lagunes s'éveille », Abidjan est désignée par une ___.",
           "options": [
-            "Une comparaison",
-            "Une synecdoque",
-            "Une périphrase",
-            "Une allégorie"
+            "périphrase",
+            "comparaison",
+            "synecdoque",
+            "allégorie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Une expression remplace le nom de la ville."
         },
         {

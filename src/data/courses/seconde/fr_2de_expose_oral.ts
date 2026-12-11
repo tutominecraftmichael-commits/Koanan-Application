@@ -65,13 +65,13 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "La première étape d'un exposé est de bien comprendre le sujet.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de la préparation d'un exposé ?",
+            "type": "fill_words",
+            "prompt": "La première étape de la préparation d'un exposé est de comprendre le ___.",
             "options": [
-              "Comprendre le sujet",
-              "Présenter devant la classe",
-              "Répondre aux questions",
-              "Imprimer les documents"
+              "sujet",
+              "public",
+              "tableau",
+              "chronomètre"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On ne peut pas chercher sans savoir ce qu'on cherche."
@@ -107,16 +107,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "En groupe, on répartit les différentes parties de l'exposé entre les exposants, et chacun maîtrise l'ensemble.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p01_q4",
-            "type": "mcq",
-            "prompt": "Comment s'organise un exposé de groupe ?",
+            "type": "true_false",
+            "prompt": "Dans un exposé de groupe, on répartit les parties entre les exposants.",
             "options": [
-              "Un seul élève fait tout le travail",
-              "On répartit les parties entre les exposants",
-              "Chacun présente un sujet différent",
-              "On lit le même texte à tour de rôle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La répartition rend le travail plus efficace."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chacun prépare et présente une partie, et le groupe veille à l'unité de l'ensemble."
           }
         },
         {
@@ -149,15 +147,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Après la présentation, le public pose des questions : les exposants doivent être prêts à y répondre.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p01_q6",
-            "type": "mcq",
-            "prompt": "Que se passe-t-il généralement après la présentation d'un exposé ?",
+            "type": "fill_words",
+            "prompt": "Après la présentation d'un exposé, le public pose généralement des ___.",
             "options": [
-              "Les exposants quittent la salle",
-              "Le professeur lit un autre exposé",
-              "Rien, l'exercice est terminé",
-              "Le public pose des questions"
+              "questions",
+              "conditions",
+              "exercices"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les questions montrent si le sujet est maîtrisé."
           }
         },
@@ -199,13 +196,13 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de la préparation d'un exposé ?",
+          "type": "fill_words",
+          "prompt": "La première étape de la préparation d'un exposé est de comprendre le ___.",
           "options": [
-            "Comprendre le sujet",
-            "Présenter devant la classe",
-            "Répondre aux questions",
-            "Imprimer les documents"
+            "sujet",
+            "public",
+            "tableau",
+            "chronomètre"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On ne peut pas chercher sans savoir ce qu'on cherche."
@@ -225,16 +222,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p01_q4",
-          "type": "mcq",
-          "prompt": "Comment s'organise un exposé de groupe ?",
+          "type": "true_false",
+          "prompt": "Dans un exposé de groupe, on répartit les parties entre les exposants.",
           "options": [
-            "Un seul élève fait tout le travail",
-            "On répartit les parties entre les exposants",
-            "Chacun présente un sujet différent",
-            "On lit le même texte à tour de rôle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La répartition rend le travail plus efficace."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chacun prépare et présente une partie, et le groupe veille à l'unité de l'ensemble."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p01_q5",
@@ -251,15 +246,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p01_q6",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il généralement après la présentation d'un exposé ?",
+          "type": "fill_words",
+          "prompt": "Après la présentation d'un exposé, le public pose généralement des ___.",
           "options": [
-            "Les exposants quittent la salle",
-            "Le professeur lit un autre exposé",
-            "Rien, l'exercice est terminé",
-            "Le public pose des questions"
+            "questions",
+            "conditions",
+            "exercices"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les questions montrent si le sujet est maîtrisé."
         },
         {
@@ -304,15 +298,15 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Pour comprendre un sujet, on repère ses mots-clés et on cherche leur sens précis.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans le sujet « Les formes de la tricherie en milieu scolaire », quel est le mot-clé qui indique ce qu'il faut présenter ?",
+            "type": "fill_words",
+            "prompt": "Dans le sujet « Les formes de la tricherie en milieu scolaire », le mot-clé qui indique ce qu'il faut présenter est « ___ ».",
             "options": [
-              "« les »",
-              "« en »",
-              "« formes »",
-              "« de »"
+              "formes",
+              "les",
+              "en",
+              "de"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Il faut présenter les différentes manières de tricher."
           }
         },
@@ -367,16 +361,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Sur internet, toutes les informations ne sont pas fiables : on les compare avec d'autres sources avant de les utiliser.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p02_q4",
-            "type": "mcq",
-            "prompt": "Que faut-il faire avec une information trouvée sur internet ?",
+            "type": "true_false",
+            "prompt": "Une information trouvée sur internet peut être crue tout de suite, sans vérification.",
             "options": [
-              "La recopier entièrement sans la lire",
-              "La vérifier en la comparant à d'autres sources",
-              "La croire tout de suite sans réfléchir",
-              "La cacher soigneusement au professeur"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Croiser les sources évite les erreurs."
+            "explanation": "Faux : il faut la vérifier en la comparant à d'autres sources."
           }
         },
         {
@@ -388,13 +380,12 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "On prend des notes avec ses propres mots, en abrégé, en gardant l'essentiel. On ne recopie pas des pages entières.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la bonne façon de prendre des notes ?",
+            "type": "fill_words",
+            "prompt": "Pour bien prendre des notes, on écrit l'essentiel avec ses propres ___.",
             "options": [
-              "Noter l'essentiel avec ses propres mots",
-              "Recopier des pages entières",
-              "Ne rien noter et tout retenir",
-              "Photocopier tout le livre"
+              "mots",
+              "photocopies",
+              "dessins"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les notes doivent être courtes et personnelles."
@@ -446,15 +437,15 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans le sujet « Les formes de la tricherie en milieu scolaire », quel est le mot-clé qui indique ce qu'il faut présenter ?",
+          "type": "fill_words",
+          "prompt": "Dans le sujet « Les formes de la tricherie en milieu scolaire », le mot-clé qui indique ce qu'il faut présenter est « ___ ».",
           "options": [
-            "« les »",
-            "« en »",
-            "« formes »",
-            "« de »"
+            "formes",
+            "les",
+            "en",
+            "de"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Il faut présenter les différentes manières de tricher."
         },
         {
@@ -485,26 +476,23 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p02_q4",
-          "type": "mcq",
-          "prompt": "Que faut-il faire avec une information trouvée sur internet ?",
+          "type": "true_false",
+          "prompt": "Une information trouvée sur internet peut être crue tout de suite, sans vérification.",
           "options": [
-            "La recopier entièrement sans la lire",
-            "La vérifier en la comparant à d'autres sources",
-            "La croire tout de suite sans réfléchir",
-            "La cacher soigneusement au professeur"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Croiser les sources évite les erreurs."
+          "explanation": "Faux : il faut la vérifier en la comparant à d'autres sources."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la bonne façon de prendre des notes ?",
+          "type": "fill_words",
+          "prompt": "Pour bien prendre des notes, on écrit l'essentiel avec ses propres ___.",
           "options": [
-            "Noter l'essentiel avec ses propres mots",
-            "Recopier des pages entières",
-            "Ne rien noter et tout retenir",
-            "Photocopier tout le livre"
+            "mots",
+            "photocopies",
+            "dessins"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les notes doivent être courtes et personnelles."
@@ -564,15 +552,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Un exposé s'organise en trois parties : l'introduction, le développement et la conclusion.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p03_q1",
-            "type": "mcq",
-            "prompt": "En combien de grandes parties s'organise un exposé ?",
+            "type": "fill_words",
+            "prompt": "Un exposé s'organise en ___ grandes parties.",
             "options": [
-              "Deux",
-              "Cinq",
-              "Trois",
-              "Une seule"
+              "trois",
+              "deux",
+              "cinq"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Introduction, développement, conclusion."
           }
         },
@@ -627,15 +614,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "La conclusion fait le bilan de l'exposé, montre l'intérêt de l'étude et peut ouvrir sur une question plus large.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p03_q4",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de la conclusion d'un exposé ?",
+            "type": "fill_words",
+            "prompt": "La conclusion d'un exposé fait le ___ et montre l'intérêt de l'étude.",
             "options": [
-              "Annoncer le plan de l'exposé",
-              "Présenter les membres du groupe",
-              "Donner la liste des sources",
-              "Faire le bilan et montrer l'intérêt de l'étude"
+              "bilan",
+              "plan",
+              "sommaire"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "On termine en résumant et en élargissant."
           }
         },
@@ -669,16 +655,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Écrire le plan au tableau ou le projeter aide le public à suivre l'exposé.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p03_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi écrire le plan au tableau pendant un exposé ?",
+            "type": "true_false",
+            "prompt": "On écrit le plan au tableau pour aider le public à suivre l'exposé.",
             "options": [
-              "Pour remplir le tableau",
-              "Pour aider le public à suivre",
-              "Pour éviter de parler",
-              "Pour cacher les notes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le public sait où il en est."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le public voit où l'on en est et suit plus facilement les parties."
           }
         },
         {
@@ -706,15 +690,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p03_q1",
-          "type": "mcq",
-          "prompt": "En combien de grandes parties s'organise un exposé ?",
+          "type": "fill_words",
+          "prompt": "Un exposé s'organise en ___ grandes parties.",
           "options": [
-            "Deux",
-            "Cinq",
-            "Trois",
-            "Une seule"
+            "trois",
+            "deux",
+            "cinq"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Introduction, développement, conclusion."
         },
         {
@@ -745,15 +728,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p03_q4",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de la conclusion d'un exposé ?",
+          "type": "fill_words",
+          "prompt": "La conclusion d'un exposé fait le ___ et montre l'intérêt de l'étude.",
           "options": [
-            "Annoncer le plan de l'exposé",
-            "Présenter les membres du groupe",
-            "Donner la liste des sources",
-            "Faire le bilan et montrer l'intérêt de l'étude"
+            "bilan",
+            "plan",
+            "sommaire"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "On termine en résumant et en élargissant."
         },
         {
@@ -771,16 +753,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p03_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi écrire le plan au tableau pendant un exposé ?",
+          "type": "true_false",
+          "prompt": "On écrit le plan au tableau pour aider le public à suivre l'exposé.",
           "options": [
-            "Pour remplir le tableau",
-            "Pour aider le public à suivre",
-            "Pour éviter de parler",
-            "Pour cacher les notes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le public sait où il en est."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le public voit où l'on en est et suit plus facilement les parties."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p03_q7",
@@ -824,13 +804,12 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Sur les fiches, on écrit les idées en mots-clés, avec le plan et les exemples, sans rédiger tout le texte.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p04_q1",
-            "type": "mcq",
-            "prompt": "Que doit-on écrire sur ses fiches de notes ?",
+            "type": "fill_words",
+            "prompt": "Sur ses fiches de notes, on écrit des ___, le plan et les exemples.",
             "options": [
-              "Des mots-clés, le plan et les exemples",
-              "Tout le texte, mot à mot",
-              "Seulement le titre de l'exposé",
-              "Les noms des autres groupes"
+              "mots-clés",
+              "phrases complètes",
+              "noms d'élèves"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les mots-clés aident à parler sans lire."
@@ -845,16 +824,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Si l'on rédige tout le texte, on est tenté de le lire, sans regarder le public : l'exposé devient ennuyeux.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p04_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi ne faut-il pas rédiger tout son exposé sur ses fiches ?",
+            "type": "true_false",
+            "prompt": "Il faut rédiger tout son exposé, mot à mot, sur ses fiches.",
             "options": [
-              "Parce que le papier coûte cher",
-              "Parce que le professeur l'interdit toujours",
-              "Parce que les fiches seraient trop légères",
-              "Parce qu'on serait tenté de lire au lieu de parler"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Lire coupe le contact avec le public."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on serait tenté de lire au lieu de parler. Les fiches portent des mots-clés, le plan et les exemples."
           }
         },
         {
@@ -887,15 +864,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Un support visuel doit être lisible (grande écriture, peu de texte) et utile (illustrer une idée, pas seulement décorer).",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle qualité doit avoir une diapositive de diaporama ?",
+            "type": "fill_words",
+            "prompt": "Une bonne diapositive est lisible, avec ___ de texte.",
             "options": [
-              "Contenir le plus de texte possible",
-              "Être écrite en tout petit",
-              "Être lisible, avec peu de texte",
-              "N'avoir aucun lien avec le sujet"
+              "peu",
+              "beaucoup",
+              "énormément"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Trop de texte empêche d'écouter l'orateur."
           }
         },
@@ -966,29 +942,26 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p04_q1",
-          "type": "mcq",
-          "prompt": "Que doit-on écrire sur ses fiches de notes ?",
+          "type": "fill_words",
+          "prompt": "Sur ses fiches de notes, on écrit des ___, le plan et les exemples.",
           "options": [
-            "Des mots-clés, le plan et les exemples",
-            "Tout le texte, mot à mot",
-            "Seulement le titre de l'exposé",
-            "Les noms des autres groupes"
+            "mots-clés",
+            "phrases complètes",
+            "noms d'élèves"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les mots-clés aident à parler sans lire."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p04_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi ne faut-il pas rédiger tout son exposé sur ses fiches ?",
+          "type": "true_false",
+          "prompt": "Il faut rédiger tout son exposé, mot à mot, sur ses fiches.",
           "options": [
-            "Parce que le papier coûte cher",
-            "Parce que le professeur l'interdit toujours",
-            "Parce que les fiches seraient trop légères",
-            "Parce qu'on serait tenté de lire au lieu de parler"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Lire coupe le contact avec le public."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on serait tenté de lire au lieu de parler. Les fiches portent des mots-clés, le plan et les exemples."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p04_q3",
@@ -1005,15 +978,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle qualité doit avoir une diapositive de diaporama ?",
+          "type": "fill_words",
+          "prompt": "Une bonne diapositive est lisible, avec ___ de texte.",
           "options": [
-            "Contenir le plus de texte possible",
-            "Être écrite en tout petit",
-            "Être lisible, avec peu de texte",
-            "N'avoir aucun lien avec le sujet"
+            "peu",
+            "beaucoup",
+            "énormément"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Trop de texte empêche d'écouter l'orateur."
         },
         {
@@ -1106,15 +1078,15 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "La diction est la manière de prononcer les mots. Il faut bien articuler pour être compris de tous.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p05_q2",
-            "type": "mcq",
-            "prompt": "Que signifie « avoir une bonne diction » ?",
+            "type": "fill_words",
+            "prompt": "Avoir une bonne diction, c'est prononcer les mots ___.",
             "options": [
-              "Connaître beaucoup de mots rares",
-              "Parler le plus vite possible",
-              "Lire ses notes à voix basse",
-              "Prononcer les mots clairement"
+              "clairement",
+              "rapidement",
+              "à voix basse",
+              "au hasard"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Une bonne diction rend le discours compréhensible."
           }
         },
@@ -1148,15 +1120,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "On regarde l'ensemble du public, et pas seulement le professeur ou ses fiches.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p05_q4",
-            "type": "mcq",
-            "prompt": "Où l'exposant doit-il principalement porter son regard ?",
+            "type": "fill_words",
+            "prompt": "Pendant l'exposé, l'exposant porte son regard sur l'ensemble du ___.",
             "options": [
-              "Uniquement sur ses fiches",
-              "Uniquement sur le professeur",
-              "Sur l'ensemble du public",
-              "Vers la fenêtre"
+              "public",
+              "tableau",
+              "plafond"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le regard maintient l'attention de l'auditoire."
           }
         },
@@ -1211,16 +1182,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Si l'on ne connaît pas la réponse à une question, il vaut mieux le reconnaître honnêtement et proposer de chercher, plutôt qu'inventer.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p05_q7",
-            "type": "mcq",
-            "prompt": "Que faire si l'on ne connaît pas la réponse à une question du public ?",
+            "type": "true_false",
+            "prompt": "Si l'on ne connaît pas la réponse à une question du public, on le reconnaît et on propose de chercher.",
             "options": [
-              "Inventer une réponse rapidement",
-              "Le reconnaître et proposer de chercher",
-              "Changer de sujet sans répondre",
-              "Accuser le camarade de mal poser la question"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'honnêteté renforce la crédibilité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est plus honnête et plus sérieux que d'inventer une réponse."
           }
         }
       ],
@@ -1240,15 +1209,15 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p05_q2",
-          "type": "mcq",
-          "prompt": "Que signifie « avoir une bonne diction » ?",
+          "type": "fill_words",
+          "prompt": "Avoir une bonne diction, c'est prononcer les mots ___.",
           "options": [
-            "Connaître beaucoup de mots rares",
-            "Parler le plus vite possible",
-            "Lire ses notes à voix basse",
-            "Prononcer les mots clairement"
+            "clairement",
+            "rapidement",
+            "à voix basse",
+            "au hasard"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Une bonne diction rend le discours compréhensible."
         },
         {
@@ -1266,15 +1235,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p05_q4",
-          "type": "mcq",
-          "prompt": "Où l'exposant doit-il principalement porter son regard ?",
+          "type": "fill_words",
+          "prompt": "Pendant l'exposé, l'exposant porte son regard sur l'ensemble du ___.",
           "options": [
-            "Uniquement sur ses fiches",
-            "Uniquement sur le professeur",
-            "Sur l'ensemble du public",
-            "Vers la fenêtre"
+            "public",
+            "tableau",
+            "plafond"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le regard maintient l'attention de l'auditoire."
         },
         {
@@ -1305,16 +1273,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p05_q7",
-          "type": "mcq",
-          "prompt": "Que faire si l'on ne connaît pas la réponse à une question du public ?",
+          "type": "true_false",
+          "prompt": "Si l'on ne connaît pas la réponse à une question du public, on le reconnaît et on propose de chercher.",
           "options": [
-            "Inventer une réponse rapidement",
-            "Le reconnaître et proposer de chercher",
-            "Changer de sujet sans répondre",
-            "Accuser le camarade de mal poser la question"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'honnêteté renforce la crédibilité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est plus honnête et plus sérieux que d'inventer une réponse."
         }
       ]
     },
@@ -1387,15 +1353,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "À l'oral, on évalue la voix, la diction, le regard, les gestes, et le fait que l'exposé soit dit et non lu.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel défaut de présentation orale est le plus fréquent ?",
+            "type": "fill_words",
+            "prompt": "Le défaut de présentation orale le plus fréquent est de ___ ses notes sans regarder le public.",
             "options": [
-              "Parler assez fort",
-              "Lire ses notes sans regarder le public",
-              "Regarder toute la classe",
-              "Respecter le temps"
+              "lire",
+              "ranger",
+              "déchirer"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La lecture coupe le contact avec l'auditoire."
           }
         },
@@ -1408,16 +1373,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Dans un exposé de groupe, chaque membre intervient et les passages de parole sont fluides.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p06_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui montre un bon travail d'équipe pendant un exposé ?",
+            "type": "true_false",
+            "prompt": "Dans un exposé de groupe, un bon travail d'équipe, c'est un seul élève qui parle pendant que les autres regardent.",
             "options": [
-              "Un seul élève parle pendant que les autres regardent",
-              "Les membres se coupent la parole",
-              "Chaque membre intervient avec des transitions fluides",
-              "Chacun présente un sujet différent"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'exposé de groupe doit être cohérent."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : chaque membre intervient, avec des transitions fluides entre les parties."
           }
         },
         {
@@ -1429,15 +1392,14 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
           "paragraphText": "Une grille d'observation liste les critères (contenu, organisation, oral, supports, équipe, temps) pour évaluer un exposé de façon juste.",
           "exercise": {
             "id": "seconde_a_francais_sf_l02_expose_oral_p06_q5",
-            "type": "mcq",
-            "prompt": "À quoi sert une grille d'observation ?",
+            "type": "fill_words",
+            "prompt": "Une grille d'observation sert à évaluer un exposé selon des ___ précis.",
             "options": [
-              "À noter les absences de la classe",
-              "À dessiner le plan de la salle",
-              "À remplacer l'exposé",
-              "À évaluer un exposé selon des critères précis"
+              "critères",
+              "horaires",
+              "dessins"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les critères rendent l'évaluation objective."
           }
         },
@@ -1513,41 +1475,37 @@ export const FR_2DE_SF_L02_EXPOSE_ORAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel défaut de présentation orale est le plus fréquent ?",
+          "type": "fill_words",
+          "prompt": "Le défaut de présentation orale le plus fréquent est de ___ ses notes sans regarder le public.",
           "options": [
-            "Parler assez fort",
-            "Lire ses notes sans regarder le public",
-            "Regarder toute la classe",
-            "Respecter le temps"
+            "lire",
+            "ranger",
+            "déchirer"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La lecture coupe le contact avec l'auditoire."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p06_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui montre un bon travail d'équipe pendant un exposé ?",
+          "type": "true_false",
+          "prompt": "Dans un exposé de groupe, un bon travail d'équipe, c'est un seul élève qui parle pendant que les autres regardent.",
           "options": [
-            "Un seul élève parle pendant que les autres regardent",
-            "Les membres se coupent la parole",
-            "Chaque membre intervient avec des transitions fluides",
-            "Chacun présente un sujet différent"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'exposé de groupe doit être cohérent."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : chaque membre intervient, avec des transitions fluides entre les parties."
         },
         {
           "id": "seconde_a_francais_sf_l02_expose_oral_p06_q5",
-          "type": "mcq",
-          "prompt": "À quoi sert une grille d'observation ?",
+          "type": "fill_words",
+          "prompt": "Une grille d'observation sert à évaluer un exposé selon des ___ précis.",
           "options": [
-            "À noter les absences de la classe",
-            "À dessiner le plan de la salle",
-            "À remplacer l'exposé",
-            "À évaluer un exposé selon des critères précis"
+            "critères",
+            "horaires",
+            "dessins"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les critères rendent l'évaluation objective."
         },
         {

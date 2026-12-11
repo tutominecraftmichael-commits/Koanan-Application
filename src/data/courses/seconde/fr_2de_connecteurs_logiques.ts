@@ -64,13 +64,13 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les conjonctions de coordination sont : mais, ou, et, donc, or, ni, car.\nAstuce : « Mais où est donc Ornicar ? »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p01_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces mots est une conjonction de coordination ?",
+            "type": "fill_words",
+            "prompt": "« Car » est une conjonction de ___.",
             "options": [
-              "Car",
-              "Parce que",
-              "Cependant",
-              "Malgré"
+              "coordination",
+              "subordination",
+              "comparaison",
+              "négation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Car fait partie de mais, ou, et, donc, or, ni, car."
@@ -106,16 +106,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les adverbes de liaison relient des phrases ou des paragraphes : d'abord, ensuite, enfin, cependant, pourtant, toutefois, en effet, par conséquent...",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p01_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces connecteurs est un adverbe de liaison ?",
+            "type": "true_false",
+            "prompt": "« Pourtant » est un adverbe de liaison.",
             "options": [
-              "Mais",
-              "Pourtant",
-              "Bien que",
-              "À cause de"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pourtant est un adverbe ; mais est une conjonction de coordination."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : comme « cependant » ou « en effet », c'est un adverbe qui relie deux idées."
           }
         },
         {
@@ -127,15 +125,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Certaines prépositions jouent le rôle de connecteur. Elles sont suivies d'un nom ou d'un infinitif : malgré, grâce à, à cause de, afin de...\n« Je pars à cause du froid. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans « Malgré sa timidité, elle est allée voir la maîtresse », que suit le connecteur « malgré » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Malgré sa timidité, elle est allée voir la maîtresse », le connecteur « malgré » est suivi d'un groupe ___.",
             "options": [
-              "Une proposition avec un verbe conjugué",
-              "Un groupe nominal",
-              "Un adverbe",
-              "Un point final"
+              "nominal",
+              "verbal",
+              "adverbial",
+              "infinitif"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Malgré + nom : « malgré sa timidité »."
           }
         },
@@ -198,13 +196,13 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p01_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces mots est une conjonction de coordination ?",
+          "type": "fill_words",
+          "prompt": "« Car » est une conjonction de ___.",
           "options": [
-            "Car",
-            "Parce que",
-            "Cependant",
-            "Malgré"
+            "coordination",
+            "subordination",
+            "comparaison",
+            "négation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Car fait partie de mais, ou, et, donc, or, ni, car."
@@ -224,28 +222,26 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p01_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces connecteurs est un adverbe de liaison ?",
+          "type": "true_false",
+          "prompt": "« Pourtant » est un adverbe de liaison.",
           "options": [
-            "Mais",
-            "Pourtant",
-            "Bien que",
-            "À cause de"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pourtant est un adverbe ; mais est une conjonction de coordination."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : comme « cependant » ou « en effet », c'est un adverbe qui relie deux idées."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans « Malgré sa timidité, elle est allée voir la maîtresse », que suit le connecteur « malgré » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Malgré sa timidité, elle est allée voir la maîtresse », le connecteur « malgré » est suivi d'un groupe ___.",
           "options": [
-            "Une proposition avec un verbe conjugué",
-            "Un groupe nominal",
-            "Un adverbe",
-            "Un point final"
+            "nominal",
+            "verbal",
+            "adverbial",
+            "infinitif"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Malgré + nom : « malgré sa timidité »."
         },
         {
@@ -324,15 +320,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Connecteurs de cause : car, parce que, puisque, comme, étant donné que, vu que, en raison de.\n« Il est absent car il est malade. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces connecteurs exprime la cause ?",
+            "type": "fill_words",
+            "prompt": "Le connecteur « puisque » exprime la ___.",
             "options": [
-              "Par conséquent",
-              "Cependant",
-              "Afin que",
-              "Puisque"
+              "cause",
+              "conséquence",
+              "opposition",
+              "condition"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Puisque introduit une cause connue de tous."
           }
         },
@@ -345,15 +341,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "« Grâce à » introduit une cause positive : « Il a réussi grâce à son travail. »\n« À cause de » introduit une cause plutôt négative : « Il a échoué à cause de sa paresse. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel connecteur convient : « Il a été reçu … son sérieux » ?",
+            "type": "fill_words",
+            "prompt": "Complète avec le bon connecteur : « Il a été reçu ___ son sérieux. »",
             "options": [
-              "à cause de",
-              "malgré",
               "grâce à",
-              "bien que"
+              "malgré",
+              "bien que",
+              "pourvu que"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Être reçu est positif : on emploie « grâce à »."
           }
         },
@@ -387,16 +383,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "« Le ciel est nuageux, donc il va sans doute pleuvoir. »\nLa pluie probable est la conséquence des nuages.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans « Le ciel est nuageux, donc il va pleuvoir », quel rapport exprime « donc » ?",
+            "type": "true_false",
+            "prompt": "Dans « Le ciel est nuageux, donc il va pleuvoir », le connecteur « donc » exprime la cause.",
             "options": [
-              "La conséquence",
-              "La cause",
-              "L'opposition",
-              "Le but"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La pluie est le résultat attendu du ciel nuageux."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « donc » exprime la conséquence ; la cause est « le ciel est nuageux »."
           }
         },
         {
@@ -458,28 +452,28 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces connecteurs exprime la cause ?",
+          "type": "fill_words",
+          "prompt": "Le connecteur « puisque » exprime la ___.",
           "options": [
-            "Par conséquent",
-            "Cependant",
-            "Afin que",
-            "Puisque"
+            "cause",
+            "conséquence",
+            "opposition",
+            "condition"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Puisque introduit une cause connue de tous."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel connecteur convient : « Il a été reçu … son sérieux » ?",
+          "type": "fill_words",
+          "prompt": "Complète avec le bon connecteur : « Il a été reçu ___ son sérieux. »",
           "options": [
-            "à cause de",
-            "malgré",
             "grâce à",
-            "bien que"
+            "malgré",
+            "bien que",
+            "pourvu que"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Être reçu est positif : on emploie « grâce à »."
         },
         {
@@ -497,16 +491,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans « Le ciel est nuageux, donc il va pleuvoir », quel rapport exprime « donc » ?",
+          "type": "true_false",
+          "prompt": "Dans « Le ciel est nuageux, donc il va pleuvoir », le connecteur « donc » exprime la cause.",
           "options": [
-            "La conséquence",
-            "La cause",
-            "L'opposition",
-            "Le but"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La pluie est le résultat attendu du ciel nuageux."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « donc » exprime la conséquence ; la cause est « le ciel est nuageux »."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p02_q6",
@@ -584,15 +576,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "« Luc est très malade ; cependant, il reste dévoué à la tâche. »\nOn s'attendrait à ce qu'il se repose : le connecteur marque le contraste.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q2",
-            "type": "mcq",
-            "prompt": "Quel rapport exprime « cependant » dans « Luc est malade ; cependant, il reste dévoué » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Luc est malade ; cependant, il reste dévoué », le connecteur « cependant » exprime l'___.",
             "options": [
-              "La cause",
-              "La conséquence",
-              "L'addition",
-              "L'opposition"
+              "opposition",
+              "addition",
+              "explication",
+              "hypothèse"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le dévouement contraste avec la maladie."
           }
         },
@@ -605,16 +597,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Faire une concession, c'est reconnaître la valeur d'un argument adverse avant de le dépasser par son propre argument.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que faire une concession dans une argumentation ?",
+            "type": "true_false",
+            "prompt": "Faire une concession, c'est admettre un argument adverse avant de le dépasser.",
             "options": [
-              "Refuser d'écouter l'avis des autres",
-              "Répéter plusieurs fois le même argument",
-              "Admettre un argument adverse avant de le dépasser",
-              "Conclure sans donner d'arguments"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On accorde un point à l'adversaire, puis on le réfute."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple « Certes…, mais… » ; cela rend sa propre thèse plus convaincante."
           }
         },
         {
@@ -668,15 +658,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "« Bien que » exprime la concession et se construit avec le subjonctif :\n« Bien qu'il pleuve, nous sortirons. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q6",
-            "type": "mcq",
-            "prompt": "Quel mode suit « bien que » ?",
+            "type": "fill_words",
+            "prompt": "Le connecteur « bien que » est suivi du ___.",
             "options": [
-              "L'indicatif",
-              "Le subjonctif",
-              "L'impératif",
-              "L'infinitif"
+              "subjonctif",
+              "indicatif",
+              "conditionnel",
+              "participe"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Bien qu'il pleuve (subjonctif)."
           }
         },
@@ -718,29 +708,27 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q2",
-          "type": "mcq",
-          "prompt": "Quel rapport exprime « cependant » dans « Luc est malade ; cependant, il reste dévoué » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Luc est malade ; cependant, il reste dévoué », le connecteur « cependant » exprime l'___.",
           "options": [
-            "La cause",
-            "La conséquence",
-            "L'addition",
-            "L'opposition"
+            "opposition",
+            "addition",
+            "explication",
+            "hypothèse"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le dévouement contraste avec la maladie."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que faire une concession dans une argumentation ?",
+          "type": "true_false",
+          "prompt": "Faire une concession, c'est admettre un argument adverse avant de le dépasser.",
           "options": [
-            "Refuser d'écouter l'avis des autres",
-            "Répéter plusieurs fois le même argument",
-            "Admettre un argument adverse avant de le dépasser",
-            "Conclure sans donner d'arguments"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On accorde un point à l'adversaire, puis on le réfute."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple « Certes…, mais… » ; cela rend sa propre thèse plus convaincante."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q4",
@@ -770,15 +758,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p03_q6",
-          "type": "mcq",
-          "prompt": "Quel mode suit « bien que » ?",
+          "type": "fill_words",
+          "prompt": "Le connecteur « bien que » est suivi du ___.",
           "options": [
-            "L'indicatif",
-            "Le subjonctif",
-            "L'impératif",
-            "L'infinitif"
+            "subjonctif",
+            "indicatif",
+            "conditionnel",
+            "participe"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Bien qu'il pleuve (subjonctif)."
         },
         {
@@ -824,13 +812,13 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les connecteurs d'addition ajoutent une idée nouvelle : et, de plus, en outre, par ailleurs, d'ailleurs, de surcroît, ainsi que.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Lequel de ces connecteurs exprime l'addition ?",
+            "type": "fill_words",
+            "prompt": "Le connecteur « en outre » exprime l'___.",
             "options": [
-              "En outre",
-              "Toutefois",
-              "Puisque",
-              "Afin que"
+              "addition",
+              "opposition",
+              "explication",
+              "hypothèse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "En outre = de plus."
@@ -866,16 +854,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les connecteurs d'ordre indiquent la place des arguments : d'abord, premièrement, ensuite, puis, enfin, d'une part... d'autre part.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q3",
-            "type": "mcq",
-            "prompt": "Quel connecteur annonce le dernier argument d'une énumération ?",
+            "type": "true_false",
+            "prompt": "Dans une énumération, « d'abord » annonce le dernier argument.",
             "options": [
-              "D'abord",
-              "Ensuite",
-              "Enfin",
-              "D'une part"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Enfin clôt la série d'arguments."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « d'abord » annonce le premier argument ; c'est « enfin » qui annonce le dernier."
           }
         },
         {
@@ -950,15 +936,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Pour compléter un texte à trous, lis la phrase avant et la phrase après le trou, puis cherche le rapport entre elles (ajout, opposition, conséquence...).",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q7",
-            "type": "mcq",
-            "prompt": "« La boisson était réservée aux anciens. … de nos jours, tout le monde en boit. » Quel connecteur convient ?",
+            "type": "fill_words",
+            "prompt": "Complète : « La boisson était réservée aux anciens. ___ de nos jours, tout le monde en boit. »",
             "options": [
-              "Donc",
               "Mais",
+              "Donc",
               "De plus",
               "Car"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les deux phrases s'opposent (autrefois / de nos jours) : « Mais »."
           }
         }
@@ -966,13 +952,13 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Lequel de ces connecteurs exprime l'addition ?",
+          "type": "fill_words",
+          "prompt": "Le connecteur « en outre » exprime l'___.",
           "options": [
-            "En outre",
-            "Toutefois",
-            "Puisque",
-            "Afin que"
+            "addition",
+            "opposition",
+            "explication",
+            "hypothèse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "En outre = de plus."
@@ -992,16 +978,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q3",
-          "type": "mcq",
-          "prompt": "Quel connecteur annonce le dernier argument d'une énumération ?",
+          "type": "true_false",
+          "prompt": "Dans une énumération, « d'abord » annonce le dernier argument.",
           "options": [
-            "D'abord",
-            "Ensuite",
-            "Enfin",
-            "D'une part"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Enfin clôt la série d'arguments."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « d'abord » annonce le premier argument ; c'est « enfin » qui annonce le dernier."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q4",
@@ -1044,15 +1028,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p04_q7",
-          "type": "mcq",
-          "prompt": "« La boisson était réservée aux anciens. … de nos jours, tout le monde en boit. » Quel connecteur convient ?",
+          "type": "fill_words",
+          "prompt": "Complète : « La boisson était réservée aux anciens. ___ de nos jours, tout le monde en boit. »",
           "options": [
-            "Donc",
             "Mais",
+            "Donc",
             "De plus",
             "Car"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les deux phrases s'opposent (autrefois / de nos jours) : « Mais »."
         }
       ]
@@ -1084,15 +1068,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les connecteurs de but indiquent l'objectif visé : pour, afin de, pour que, afin que, de peur que.\n« Je vais à l'école pour apprendre. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel rapport exprime « pour » dans « Je vais à l'école pour apprendre » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Je vais à l'école pour apprendre », le connecteur « pour » exprime le ___.",
             "options": [
-              "La cause",
-              "Le but",
-              "La conséquence",
-              "L'opposition"
+              "but",
+              "temps",
+              "lieu",
+              "contraste"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Apprendre est l'objectif visé."
           }
         },
@@ -1126,16 +1110,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les connecteurs de condition indiquent ce qui doit se réaliser pour qu'un fait ait lieu : si, au cas où, à condition que, pourvu que.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q3",
-            "type": "mcq",
-            "prompt": "Quel rapport exprime « pourvu que » dans « Tu réussiras pourvu que tu travailles » ?",
+            "type": "true_false",
+            "prompt": "Dans « Tu réussiras pourvu que tu travailles », le connecteur « pourvu que » exprime la condition.",
             "options": [
-              "La condition",
-              "La cause",
-              "Le but",
-              "L'addition"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La réussite dépend d'une condition : travailler."
+            "explanation": "Vrai : la réussite dépend d'une condition, le travail."
           }
         },
         {
@@ -1210,15 +1192,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Ne confonds pas :\n• « parce que » = cause (ce qui explique) ;\n• « pour que » = but (ce qu'on vise).\n« Il économise pour pouvoir voyager » : le voyage est l'objectif.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q7",
-            "type": "mcq",
-            "prompt": "Quel connecteur convient : « Il économise … pouvoir acheter un vélo » ?",
+            "type": "fill_words",
+            "prompt": "Complète : « Il économise ___ pouvoir acheter un vélo. »",
             "options": [
-              "parce que",
               "afin de",
+              "parce que",
               "bien que",
               "si bien que"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Acheter un vélo est un objectif : afin de + infinitif."
           }
         }
@@ -1226,15 +1208,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel rapport exprime « pour » dans « Je vais à l'école pour apprendre » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Je vais à l'école pour apprendre », le connecteur « pour » exprime le ___.",
           "options": [
-            "La cause",
-            "Le but",
-            "La conséquence",
-            "L'opposition"
+            "but",
+            "temps",
+            "lieu",
+            "contraste"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Apprendre est l'objectif visé."
         },
         {
@@ -1252,16 +1234,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q3",
-          "type": "mcq",
-          "prompt": "Quel rapport exprime « pourvu que » dans « Tu réussiras pourvu que tu travailles » ?",
+          "type": "true_false",
+          "prompt": "Dans « Tu réussiras pourvu que tu travailles », le connecteur « pourvu que » exprime la condition.",
           "options": [
-            "La condition",
-            "La cause",
-            "Le but",
-            "L'addition"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La réussite dépend d'une condition : travailler."
+          "explanation": "Vrai : la réussite dépend d'une condition, le travail."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q4",
@@ -1304,15 +1284,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p05_q7",
-          "type": "mcq",
-          "prompt": "Quel connecteur convient : « Il économise … pouvoir acheter un vélo » ?",
+          "type": "fill_words",
+          "prompt": "Complète : « Il économise ___ pouvoir acheter un vélo. »",
           "options": [
-            "parce que",
             "afin de",
+            "parce que",
             "bien que",
             "si bien que"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Acheter un vélo est un objectif : afin de + infinitif."
         }
       ]
@@ -1365,16 +1345,14 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Un lien logique est implicite quand aucun mot ne l'exprime : c'est le contexte qui permet de le deviner.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p06_q2",
-            "type": "mcq",
-            "prompt": "Que signifie « lien logique implicite » ?",
+            "type": "true_false",
+            "prompt": "Un lien logique implicite est un lien exprimé par un connecteur comme « parce que ».",
             "options": [
-              "Un lien non écrit, deviné grâce au contexte",
-              "Un lien exprimé par « parce que »",
-              "Un lien toujours placé en début de texte",
-              "Un lien qui n'a aucun sens"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Implicite = sous-entendu."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un lien implicite n'est pas écrit ; on le devine grâce au contexte ou à la ponctuation."
           }
         },
         {
@@ -1386,15 +1364,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les deux-points annoncent souvent une cause, une conséquence ou une explication :\n« Il est absent : il est malade. » (cause)",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel rapport le deux-points exprime-t-il dans « Il est absent : il est malade » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Il est absent : il est malade », le deux-points exprime la ___.",
             "options": [
-              "Le but",
-              "La cause",
-              "L'addition",
-              "La comparaison"
+              "cause",
+              "conséquence",
+              "comparaison",
+              "concession"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On peut dire : « Il est absent car il est malade »."
           }
         },
@@ -1407,15 +1385,15 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Deux propositions séparées par une virgule ou un point-virgule peuvent cacher un lien logique :\n« Il pleuvait ; nous sommes restés à la maison. » (conséquence)",
           "exercise": {
             "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p06_q4",
-            "type": "mcq",
-            "prompt": "Quel connecteur peut-on ajouter dans « Il pleuvait ; nous sommes restés à la maison » sans changer le sens ?",
+            "type": "fill_words",
+            "prompt": "Dans « Il pleuvait ; nous sommes restés à la maison », on peut ajouter « ___ » sans changer le sens.",
             "options": [
+              "donc",
               "pourtant",
               "bien que",
-              "donc",
               "afin que"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Il pleuvait, donc nous sommes restés : c'est une conséquence."
           }
         },
@@ -1499,41 +1477,39 @@ export const FR_2DE_PL_L02_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p06_q2",
-          "type": "mcq",
-          "prompt": "Que signifie « lien logique implicite » ?",
+          "type": "true_false",
+          "prompt": "Un lien logique implicite est un lien exprimé par un connecteur comme « parce que ».",
           "options": [
-            "Un lien non écrit, deviné grâce au contexte",
-            "Un lien exprimé par « parce que »",
-            "Un lien toujours placé en début de texte",
-            "Un lien qui n'a aucun sens"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Implicite = sous-entendu."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un lien implicite n'est pas écrit ; on le devine grâce au contexte ou à la ponctuation."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel rapport le deux-points exprime-t-il dans « Il est absent : il est malade » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Il est absent : il est malade », le deux-points exprime la ___.",
           "options": [
-            "Le but",
-            "La cause",
-            "L'addition",
-            "La comparaison"
+            "cause",
+            "conséquence",
+            "comparaison",
+            "concession"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On peut dire : « Il est absent car il est malade »."
         },
         {
           "id": "seconde_a_francais_pl_l02_connecteurs_logiques_p06_q4",
-          "type": "mcq",
-          "prompt": "Quel connecteur peut-on ajouter dans « Il pleuvait ; nous sommes restés à la maison » sans changer le sens ?",
+          "type": "fill_words",
+          "prompt": "Dans « Il pleuvait ; nous sommes restés à la maison », on peut ajouter « ___ » sans changer le sens.",
           "options": [
+            "donc",
             "pourtant",
             "bien que",
-            "donc",
             "afin que"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Il pleuvait, donc nous sommes restés : c'est une conséquence."
         },
         {
