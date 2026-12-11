@@ -45,15 +45,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "• Période contemporaine : elle part du XIXe siècle à nos jours.\nC'est la quatrième et dernière des grandes périodes de l'histoire de la philosophie présentées dans ce thème.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_q1",
-            "type": "mcq",
-            "prompt": "La période contemporaine part :",
+            "type": "fill_words",
+            "prompt": "La période contemporaine part du ___ siècle, jusqu’à nos jours.",
             "options": [
-              "Du VIe siècle avant J.-C.",
-              "Du XVIe siècle",
-              "Du XIXe siècle, jusqu'à nos jours",
-              "Du VIe siècle après J.-C."
+              "XIXe",
+              "XVIe",
+              "VIe"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "XIXe siècle à nos jours : ce sont les bornes données dès la première phrase de la leçon."
           }
         },
@@ -108,16 +107,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "La seconde partie est consacrée à l'existentialisme, avec Jean-Paul Sartre.\nL'existentialisme est un courant de pensée philosophique qui considère que l'homme, en raison de sa liberté, est une valeur fondamentale, et qui accorde la priorité à l'existence.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_q4",
-            "type": "mcq",
-            "prompt": "L'existentialisme accorde la priorité à :",
+            "type": "true_false",
+            "prompt": "L’existentialisme accorde la priorité à l’essence sur l’existence.",
             "options": [
-              "L'essence sur l'existence",
-              "L'opinion sur la science",
-              "L'existence, l'homme libre étant une valeur fondamentale",
-              "La sensation sur la raison"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Priorité à l'existence et liberté comme valeur fondamentale : c'est la définition du courant dans la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’existentialisme accorde la priorité à l’existence ; l’homme libre y est une valeur fondamentale."
           }
         },
         {
@@ -129,15 +126,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Exemple d'organisation : Bachelard, auteur de La Formation de l'esprit scientifique (1938), illustre l'épistémologie.\nSartre, auteur de L'Existentialisme est un humanisme (1946), illustre l'existentialisme.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_q5",
-            "type": "mcq",
-            "prompt": "La Formation de l'esprit scientifique (1938) est l'œuvre de :",
+            "type": "fill_words",
+            "prompt": "La Formation de l’esprit scientifique (1938) est l’œuvre de Gaston ___.",
             "options": [
-              "Jean-Paul Sartre",
-              "Gaston Bachelard",
-              "Claude Bernard",
-              "Henri Bergson"
+              "Bachelard",
+              "Bergson",
+              "Bernard"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le texte sur l'opinion comme premier obstacle est extrait de cet ouvrage de Bachelard."
           }
         },
@@ -198,15 +194,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_q1",
-          "type": "mcq",
-          "prompt": "La période contemporaine part :",
+          "type": "fill_words",
+          "prompt": "La période contemporaine part du ___ siècle, jusqu’à nos jours.",
           "options": [
-            "Du VIe siècle avant J.-C.",
-            "Du XVIe siècle",
-            "Du XIXe siècle, jusqu'à nos jours",
-            "Du VIe siècle après J.-C."
+            "XIXe",
+            "XVIe",
+            "VIe"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "XIXe siècle à nos jours : ce sont les bornes données dès la première phrase de la leçon."
         },
         {
@@ -237,28 +232,25 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_q4",
-          "type": "mcq",
-          "prompt": "L'existentialisme accorde la priorité à :",
+          "type": "true_false",
+          "prompt": "L’existentialisme accorde la priorité à l’essence sur l’existence.",
           "options": [
-            "L'essence sur l'existence",
-            "L'opinion sur la science",
-            "L'existence, l'homme libre étant une valeur fondamentale",
-            "La sensation sur la raison"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Priorité à l'existence et liberté comme valeur fondamentale : c'est la définition du courant dans la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’existentialisme accorde la priorité à l’existence ; l’homme libre y est une valeur fondamentale."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p01_q5",
-          "type": "mcq",
-          "prompt": "La Formation de l'esprit scientifique (1938) est l'œuvre de :",
+          "type": "fill_words",
+          "prompt": "La Formation de l’esprit scientifique (1938) est l’œuvre de Gaston ___.",
           "options": [
-            "Jean-Paul Sartre",
-            "Gaston Bachelard",
-            "Claude Bernard",
-            "Henri Bergson"
+            "Bachelard",
+            "Bergson",
+            "Bernard"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le texte sur l'opinion comme premier obstacle est extrait de cet ouvrage de Bachelard."
         },
         {
@@ -350,15 +342,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "« La science, dans son besoin d'achèvement comme dans son principe, s'oppose absolument à l'opinion. »\nL'opinion a, en droit, toujours tort, même quand il arrive à la science de la légitimer sur un point particulier pour d'autres raisons.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour Bachelard, l'opinion a, en droit :",
+            "type": "fill_words",
+            "prompt": "Pour Bachelard, l’opinion a, en droit, toujours ___.",
             "options": [
-              "Toujours raison",
-              "Raison quand elle est ancienne",
-              "Toujours tort",
-              "La même valeur que la science"
+              "tort",
+              "raison",
+              "peur"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'opinion pense mal, elle ne pense pas : elle traduit des besoins en connaissances."
           }
         },
@@ -371,16 +362,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Exemple du mécanisme de l'opinion : elle désigne les objets par leur utilité.\nCe faisant, elle s'interdit de les connaître véritablement, car elle prend les besoins pour des connaissances.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q3",
-            "type": "mcq",
-            "prompt": "En désignant les objets par leur utilité, l'opinion :",
+            "type": "true_false",
+            "prompt": "Pour Bachelard, en désignant les objets par leur utilité, l’opinion s’interdit de les connaître.",
             "options": [
-              "Fonde la connaissance scientifique",
-              "S'interdit de les connaître",
-              "Pose correctement les problèmes",
-              "Construit la vérité scientifique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est pourquoi l'opinion constitue, selon l'identification de la leçon, un véritable obstacle épistémologique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’opinion pense mal, elle traduit des besoins en connaissances ; c’est pourquoi il faut la détruire."
           }
         },
         {
@@ -413,13 +402,12 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Méthode de l'esprit scientifique : avant tout, il faut savoir poser des problèmes, car dans la vie scientifique les problèmes ne se posent pas d'eux-mêmes.\nCe « sens du problème » donne la marque du véritable esprit scientifique.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q5",
-            "type": "mcq",
-            "prompt": "La marque du véritable esprit scientifique est, pour Bachelard :",
+            "type": "fill_words",
+            "prompt": "Pour Bachelard, la marque du véritable esprit scientifique est le sens du ___.",
             "options": [
-              "Le sens du problème",
-              "La fidélité aux opinions reçues",
-              "L'accumulation des observations sans question",
-              "La connaissance vulgaire provisoire"
+              "problème",
+              "devoir",
+              "beau"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'esprit scientifique interdit même d'avoir une opinion sur des questions qu'on ne sait pas formuler clairement."
@@ -495,29 +483,26 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour Bachelard, l'opinion a, en droit :",
+          "type": "fill_words",
+          "prompt": "Pour Bachelard, l’opinion a, en droit, toujours ___.",
           "options": [
-            "Toujours raison",
-            "Raison quand elle est ancienne",
-            "Toujours tort",
-            "La même valeur que la science"
+            "tort",
+            "raison",
+            "peur"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'opinion pense mal, elle ne pense pas : elle traduit des besoins en connaissances."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q3",
-          "type": "mcq",
-          "prompt": "En désignant les objets par leur utilité, l'opinion :",
+          "type": "true_false",
+          "prompt": "Pour Bachelard, en désignant les objets par leur utilité, l’opinion s’interdit de les connaître.",
           "options": [
-            "Fonde la connaissance scientifique",
-            "S'interdit de les connaître",
-            "Pose correctement les problèmes",
-            "Construit la vérité scientifique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est pourquoi l'opinion constitue, selon l'identification de la leçon, un véritable obstacle épistémologique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’opinion pense mal, elle traduit des besoins en connaissances ; c’est pourquoi il faut la détruire."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q4",
@@ -534,13 +519,12 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p02_q5",
-          "type": "mcq",
-          "prompt": "La marque du véritable esprit scientifique est, pour Bachelard :",
+          "type": "fill_words",
+          "prompt": "Pour Bachelard, la marque du véritable esprit scientifique est le sens du ___.",
           "options": [
-            "Le sens du problème",
-            "La fidélité aux opinions reçues",
-            "L'accumulation des observations sans question",
-            "La connaissance vulgaire provisoire"
+            "problème",
+            "devoir",
+            "beau"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'esprit scientifique interdit même d'avoir une opinion sur des questions qu'on ne sait pas formuler clairement."
@@ -634,15 +618,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Pour Bachelard, la vérité scientifique est une réalité dynamique.\nElle est toujours approchée, jamais achevée, ni définitive, ni absolue.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q2",
-            "type": "mcq",
-            "prompt": "La vérité scientifique est, pour Bachelard :",
+            "type": "fill_words",
+            "prompt": "Pour Bachelard, la vérité scientifique est toujours ___, jamais achevée.",
             "options": [
-              "Définitive et absolue une fois découverte",
-              "Toujours approchée, jamais achevée ni définitive ni absolue",
-              "Identique à l'opinion rectifiée",
-              "Un don reçu sans construction"
+              "approchée",
+              "absolue",
+              "définitive"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Dynamique et approchée : la vérité scientifique ne se fige jamais en acquis définitif."
           }
         },
@@ -655,15 +638,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Piège : envisager le progrès scientifique en termes de continuité et d'accumulation des savoirs.\nBachelard l'exclut expressément : la science progresse bien au contraire par fractures et ruptures.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q3",
-            "type": "mcq",
-            "prompt": "Le progrès scientifique, chez Bachelard, se fait :",
+            "type": "fill_words",
+            "prompt": "Chez Bachelard, le progrès scientifique se fait par fractures et ___.",
             "options": [
-              "Par continuité et accumulation des savoirs",
-              "Par fractures et ruptures",
-              "Par conservation des préjugés",
-              "Par habitude mentale renforcée"
+              "ruptures",
+              "accumulations",
+              "habitudes"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Fractures et ruptures remplacent l'image d'une accumulation paisible et continue."
           }
         },
@@ -697,16 +679,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Exemple de rupture : avant tout problème scientifique, il faut détruire l'opinion.\nElle prend les besoins pour des connaissances et constitue un véritable obstacle épistémologique, au sens d'obstacle à l'élaboration de la connaissance.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q5",
-            "type": "mcq",
-            "prompt": "Pour Gaston Bachelard, l’opinion prend les besoins pour des connaissances. Comment la qualifie-t-il ?",
+            "type": "true_false",
+            "prompt": "Pour Bachelard, l’opinion, qui prend les besoins pour des connaissances, est une connaissance approchée.",
             "options": [
-              "Véritable obstacle épistémologique",
-              "Connaissance approchée",
-              "Rupture scientifique réussie",
-              "Problème bien posé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "C'est l'identification de la position de Bachelard après le texte : un obstacle à détruire, non un point de départ."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : Bachelard la qualifie de véritable obstacle épistémologique, qu’il faut détruire."
           }
         },
         {
@@ -779,28 +759,26 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q2",
-          "type": "mcq",
-          "prompt": "La vérité scientifique est, pour Bachelard :",
+          "type": "fill_words",
+          "prompt": "Pour Bachelard, la vérité scientifique est toujours ___, jamais achevée.",
           "options": [
-            "Définitive et absolue une fois découverte",
-            "Toujours approchée, jamais achevée ni définitive ni absolue",
-            "Identique à l'opinion rectifiée",
-            "Un don reçu sans construction"
+            "approchée",
+            "absolue",
+            "définitive"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Dynamique et approchée : la vérité scientifique ne se fige jamais en acquis définitif."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q3",
-          "type": "mcq",
-          "prompt": "Le progrès scientifique, chez Bachelard, se fait :",
+          "type": "fill_words",
+          "prompt": "Chez Bachelard, le progrès scientifique se fait par fractures et ___.",
           "options": [
-            "Par continuité et accumulation des savoirs",
-            "Par fractures et ruptures",
-            "Par conservation des préjugés",
-            "Par habitude mentale renforcée"
+            "ruptures",
+            "accumulations",
+            "habitudes"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Fractures et ruptures remplacent l'image d'une accumulation paisible et continue."
         },
         {
@@ -818,16 +796,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q5",
-          "type": "mcq",
-          "prompt": "Pour Gaston Bachelard, l’opinion prend les besoins pour des connaissances. Comment la qualifie-t-il ?",
+          "type": "true_false",
+          "prompt": "Pour Bachelard, l’opinion, qui prend les besoins pour des connaissances, est une connaissance approchée.",
           "options": [
-            "Véritable obstacle épistémologique",
-            "Connaissance approchée",
-            "Rupture scientifique réussie",
-            "Problème bien posé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "C'est l'identification de la position de Bachelard après le texte : un obstacle à détruire, non un point de départ."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : Bachelard la qualifie de véritable obstacle épistémologique, qu’il faut détruire."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p03_q6",
@@ -897,16 +873,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "Jean-Paul Sartre (1905-1980), né à Paris, entre à l'École Normale Supérieure en 1924 et est agrégé en 1929.\nEn 1964, il obtient le prix Nobel de littérature, qu'il refuse ; parmi ses œuvres figurent L'Être et le Néant et L'Existentialisme est un humanisme.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q1",
-            "type": "mcq",
-            "prompt": "Pour quel fait Jean-Paul Sartre (1905-1980) est-il notamment connu ?",
+            "type": "true_false",
+            "prompt": "Jean-Paul Sartre a refusé le prix Nobel de littérature qui lui avait été attribué en 1964.",
             "options": [
-              "Refusé le prix Nobel de littérature obtenu en 1964",
-              "Fondé l'école sceptique",
-              "Écrit Le Prince en prison",
-              "Occupé la chaire de philosophie des sciences à la Sorbonne"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Agrégé, enseignant puis écrivain, il refuse le prix Nobel de 1964 : ce sont les repères biographiques de la présentation."
+            "explanation": "Vrai : Sartre (1905-1980), philosophe de l’existentialisme athée, a refusé ce prix."
           }
         },
         {
@@ -918,15 +892,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "• Essence du coupe-papier : l'ensemble des recettes et des qualités qui permettent de le produire et de le définir.\nL'artisan s'inspire d'un concept et d'une technique de production préalable, et l'objet a une utilité définie.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour un objet fabriqué comme le coupe-papier, Sartre dit que :",
+            "type": "fill_words",
+            "prompt": "Pour un objet fabriqué comme le coupe-papier, Sartre dit que l’___ précède l’existence.",
             "options": [
-              "L'existence précède l'essence",
-              "L'essence précède l'existence",
-              "Il n'a ni essence ni existence",
-              "Il se définit après avoir surgi dans le monde"
+              "essence",
+              "homme",
+              "atelier"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le concept et la recette précèdent la fabrication : pour l'objet, l'essence précède l'existence."
           }
         },
@@ -960,15 +933,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "L'existentialisme athée déclare que, si Dieu n'existe pas, il y a au moins un être chez qui l'existence précède l'essence.\nCet être est l'homme, qui existe d'abord et se définit après.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q4",
-            "type": "mcq",
-            "prompt": "L'être chez qui l'existence précède l'essence est, pour l'existentialisme athée :",
+            "type": "fill_words",
+            "prompt": "Pour l’existentialisme athée, l’être chez qui l’existence précède l’essence est l’___.",
             "options": [
-              "Le coupe-papier",
-              "Dieu créateur",
-              "L'homme",
-              "L'objet fabriqué"
+              "homme",
+              "objet",
+              "outil"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la formule centrale de L'Existentialisme est un humanisme reprise par l'identification de la position de l'auteur."
           }
         },
@@ -1050,28 +1022,25 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q1",
-          "type": "mcq",
-          "prompt": "Pour quel fait Jean-Paul Sartre (1905-1980) est-il notamment connu ?",
+          "type": "true_false",
+          "prompt": "Jean-Paul Sartre a refusé le prix Nobel de littérature qui lui avait été attribué en 1964.",
           "options": [
-            "Refusé le prix Nobel de littérature obtenu en 1964",
-            "Fondé l'école sceptique",
-            "Écrit Le Prince en prison",
-            "Occupé la chaire de philosophie des sciences à la Sorbonne"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Agrégé, enseignant puis écrivain, il refuse le prix Nobel de 1964 : ce sont les repères biographiques de la présentation."
+          "explanation": "Vrai : Sartre (1905-1980), philosophe de l’existentialisme athée, a refusé ce prix."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour un objet fabriqué comme le coupe-papier, Sartre dit que :",
+          "type": "fill_words",
+          "prompt": "Pour un objet fabriqué comme le coupe-papier, Sartre dit que l’___ précède l’existence.",
           "options": [
-            "L'existence précède l'essence",
-            "L'essence précède l'existence",
-            "Il n'a ni essence ni existence",
-            "Il se définit après avoir surgi dans le monde"
+            "essence",
+            "homme",
+            "atelier"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le concept et la recette précèdent la fabrication : pour l'objet, l'essence précède l'existence."
         },
         {
@@ -1089,15 +1058,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p04_q4",
-          "type": "mcq",
-          "prompt": "L'être chez qui l'existence précède l'essence est, pour l'existentialisme athée :",
+          "type": "fill_words",
+          "prompt": "Pour l’existentialisme athée, l’être chez qui l’existence précède l’essence est l’___.",
           "options": [
-            "Le coupe-papier",
-            "Dieu créateur",
-            "L'homme",
-            "L'objet fabriqué"
+            "homme",
+            "objet",
+            "outil"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la formule centrale de L'Existentialisme est un humanisme reprise par l'identification de la position de l'auteur."
         },
         {
@@ -1181,15 +1149,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "• Existentialisme : courant de pensée philosophique qui considère que l'homme, en raison de sa liberté, est une valeur fondamentale.\nIl accorde la priorité à l'existence.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q1",
-            "type": "mcq",
-            "prompt": "L'existentialisme considère que l'homme est une valeur fondamentale en raison de :",
+            "type": "fill_words",
+            "prompt": "L’existentialisme considère l’homme comme une valeur fondamentale en raison de sa ___.",
             "options": [
-              "Son essence éternelle",
-              "Sa liberté",
-              "Son utilité sociale",
-              "Ses sensations"
+              "liberté",
+              "richesse",
+              "naissance"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Liberté et priorité à l'existence : ce sont les deux marques de la définition donnée dans la leçon."
           }
         },
@@ -1202,13 +1169,12 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "L'existentialisme n'est pas un courant homogène.\nOn distingue deux tendances : l'existentialisme chrétien et l'existentialisme athée, celui que Sartre déclare dans le texte étudié.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q2",
-            "type": "mcq",
-            "prompt": "Les deux tendances de l'existentialisme sont :",
+            "type": "fill_words",
+            "prompt": "Les deux tendances de l’existentialisme sont l’existentialisme chrétien et l’existentialisme ___.",
             "options": [
-              "L'existentialisme chrétien et l'existentialisme athée",
-              "Le rationalisme et l'empirisme",
-              "Le scepticisme et le stoïcisme",
-              "L'innéisme et la table rase"
+              "athée",
+              "antique",
+              "païen"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Chrétien et athée : la leçon insiste sur cette dualité d'un courant non homogène."
@@ -1223,16 +1189,14 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
           "paragraphText": "• Essentialisme : doctrine qui considère qu'il existe une essence humaine antérieure à l'existence de l'homme.\nPar cette essence, on peut savoir précisément ce que l'homme est, avant même qu'il existe.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q3",
-            "type": "mcq",
-            "prompt": "L'essentialisme considère :",
+            "type": "true_false",
+            "prompt": "L’essentialisme considère que l’homme ne se définit qu’après avoir existé.",
             "options": [
-              "Que l'homme se définit après avoir existé",
-              "Qu'il existe une essence humaine antérieure à l'existence de l'homme",
-              "Que la vérité scientifique est toujours approchée",
-              "Que l'opinion doit être détruite"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Essence antérieure permettant de savoir précisément ce qu'est l'homme : c'est le contraire exact de la thèse sartrienne."
+            "explanation": "Faux : l’essentialisme pose une essence humaine antérieure à l’existence de l’homme ; c’est l’existentialisme qui dit l’inverse."
           }
         },
         {
@@ -1334,42 +1298,38 @@ export const PHILO_1ERE_L09_PERIODE_CONTEMPORAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q1",
-          "type": "mcq",
-          "prompt": "L'existentialisme considère que l'homme est une valeur fondamentale en raison de :",
+          "type": "fill_words",
+          "prompt": "L’existentialisme considère l’homme comme une valeur fondamentale en raison de sa ___.",
           "options": [
-            "Son essence éternelle",
-            "Sa liberté",
-            "Son utilité sociale",
-            "Ses sensations"
+            "liberté",
+            "richesse",
+            "naissance"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Liberté et priorité à l'existence : ce sont les deux marques de la définition donnée dans la leçon."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q2",
-          "type": "mcq",
-          "prompt": "Les deux tendances de l'existentialisme sont :",
+          "type": "fill_words",
+          "prompt": "Les deux tendances de l’existentialisme sont l’existentialisme chrétien et l’existentialisme ___.",
           "options": [
-            "L'existentialisme chrétien et l'existentialisme athée",
-            "Le rationalisme et l'empirisme",
-            "Le scepticisme et le stoïcisme",
-            "L'innéisme et la table rase"
+            "athée",
+            "antique",
+            "païen"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Chrétien et athée : la leçon insiste sur cette dualité d'un courant non homogène."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q3",
-          "type": "mcq",
-          "prompt": "L'essentialisme considère :",
+          "type": "true_false",
+          "prompt": "L’essentialisme considère que l’homme ne se définit qu’après avoir existé.",
           "options": [
-            "Que l'homme se définit après avoir existé",
-            "Qu'il existe une essence humaine antérieure à l'existence de l'homme",
-            "Que la vérité scientifique est toujours approchée",
-            "Que l'opinion doit être détruite"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Essence antérieure permettant de savoir précisément ce qu'est l'homme : c'est le contraire exact de la thèse sartrienne."
+          "explanation": "Faux : l’essentialisme pose une essence humaine antérieure à l’existence de l’homme ; c’est l’existentialisme qui dit l’inverse."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l09_periode_contemporaine_p05_q4",

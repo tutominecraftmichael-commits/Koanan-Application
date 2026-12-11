@@ -45,15 +45,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "• Moyen Âge et Renaissance : période comprise entre le VIe siècle et le XVe siècle après J.-C.\nElle succède à l'Antiquité dans la subdivision de l'histoire de la philosophie.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q1",
-            "type": "mcq",
-            "prompt": "Le Moyen Âge et la Renaissance s'étendent :",
+            "type": "fill_words",
+            "prompt": "Le Moyen Âge et la Renaissance s’étendent du VIe siècle au ___ siècle après J.-C.",
             "options": [
-              "Du VIe siècle avant J.-C. au Ve siècle après J.-C.",
-              "Du VIe siècle au XVe siècle après J.-C.",
-              "Du XVIe siècle au XVIIIe siècle",
-              "Du XIXe siècle à nos jours"
+              "XVe",
+              "XVIIIe",
+              "IIIe"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les bornes données dans l'introduction de la leçon."
           }
         },
@@ -108,13 +107,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "La première partie de la leçon porte sur les rapports entre la philosophie et la religion au Moyen Âge.\nElle s'appuie sur Saint Augustin, premier grand penseur chrétien, puis dégage la complémentarité entre philosophie et religion.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q4",
-            "type": "mcq",
-            "prompt": "Au Moyen Âge (avec Saint Augustin), quel rapport la philosophie étudie-t-elle principalement ?",
+            "type": "fill_words",
+            "prompt": "Au Moyen Âge, avec Saint Augustin, la philosophie étudie surtout ses rapports avec la ___.",
             "options": [
-              "Les rapports entre la philosophie et la religion",
-              "Les rapports entre la philosophie et la politique",
-              "La classification des désirs",
-              "La théorie des Idées"
+              "religion",
+              "politique",
+              "science"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le titre de la première partie est explicite : les rapports entre la philosophie et la religion au Moyen Âge."
@@ -150,16 +148,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer la politique au Moyen Âge de la leçon et la religion à la Renaissance.\nDans le plan de la leçon, la religion est traitée au Moyen Âge avec Saint Augustin, et la politique à la Renaissance avec Machiavel.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour la période du Moyen Âge et de la Renaissance, quel appariement entre période, rapport étudié et auteur est correct ?",
+            "type": "true_false",
+            "prompt": "Au Moyen Âge, Machiavel étudie les rapports entre la philosophie et la religion.",
             "options": [
-              "Moyen Âge et politique avec Machiavel",
-              "Moyen Âge et religion avec Saint Augustin",
-              "Renaissance et religion avec Saint Augustin",
-              "Renaissance et ontologie avec Parménide"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Saint Augustin illustre le rapport philosophie et religion au Moyen Âge ; Machiavel illustre le rapport philosophie et politique à la Renaissance."
+            "explanation": "Faux : Machiavel appartient à la Renaissance et étudie les rapports entre philosophie et politique ; au Moyen Âge, c’est Saint Augustin qui étudie le rapport à la religion."
           }
         },
         {
@@ -198,15 +194,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q1",
-          "type": "mcq",
-          "prompt": "Le Moyen Âge et la Renaissance s'étendent :",
+          "type": "fill_words",
+          "prompt": "Le Moyen Âge et la Renaissance s’étendent du VIe siècle au ___ siècle après J.-C.",
           "options": [
-            "Du VIe siècle avant J.-C. au Ve siècle après J.-C.",
-            "Du VIe siècle au XVe siècle après J.-C.",
-            "Du XVIe siècle au XVIIIe siècle",
-            "Du XIXe siècle à nos jours"
+            "XVe",
+            "XVIIIe",
+            "IIIe"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les bornes données dans l'introduction de la leçon."
         },
         {
@@ -237,13 +232,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q4",
-          "type": "mcq",
-          "prompt": "Au Moyen Âge (avec Saint Augustin), quel rapport la philosophie étudie-t-elle principalement ?",
+          "type": "fill_words",
+          "prompt": "Au Moyen Âge, avec Saint Augustin, la philosophie étudie surtout ses rapports avec la ___.",
           "options": [
-            "Les rapports entre la philosophie et la religion",
-            "Les rapports entre la philosophie et la politique",
-            "La classification des désirs",
-            "La théorie des Idées"
+            "religion",
+            "politique",
+            "science"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le titre de la première partie est explicite : les rapports entre la philosophie et la religion au Moyen Âge."
@@ -263,16 +257,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour la période du Moyen Âge et de la Renaissance, quel appariement entre période, rapport étudié et auteur est correct ?",
+          "type": "true_false",
+          "prompt": "Au Moyen Âge, Machiavel étudie les rapports entre la philosophie et la religion.",
           "options": [
-            "Moyen Âge et politique avec Machiavel",
-            "Moyen Âge et religion avec Saint Augustin",
-            "Renaissance et religion avec Saint Augustin",
-            "Renaissance et ontologie avec Parménide"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Saint Augustin illustre le rapport philosophie et religion au Moyen Âge ; Machiavel illustre le rapport philosophie et politique à la Renaissance."
+          "explanation": "Faux : Machiavel appartient à la Renaissance et étudie les rapports entre philosophie et politique ; au Moyen Âge, c’est Saint Augustin qui étudie le rapport à la religion."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p01_relier",
@@ -349,15 +341,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "• Cité terrestre : la terre des hommes, la cité humaine dominée par le désir, les passions, la glorification de soi et la domination exercée sur les autres.\nElle naît de l'amour de soi jusqu'au mépris de Dieu.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q2",
-            "type": "mcq",
-            "prompt": "La cité terrestre est faite par :",
+            "type": "fill_words",
+            "prompt": "Pour Saint Augustin, la cité terrestre est faite par l’amour de soi jusqu’au mépris de ___.",
             "options": [
-              "L'amour de Dieu jusqu'au mépris de soi",
-              "L'amour de soi jusqu'au mépris de Dieu",
-              "La charité et le don de soi",
-              "La piété envers le vrai Dieu"
+              "Dieu",
+              "la richesse",
+              "la guerre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Citation du texte : « l'amour de soi jusqu'au mépris de Dieu, la cité terrestre »."
           }
         },
@@ -370,16 +361,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "• Cité céleste : la cité de Dieu, fondée uniquement sur l'amour.\nElle naît de l'amour de Dieu jusqu'au mépris de soi ; sa principale gloire est Dieu, témoin de sa conscience.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q3",
-            "type": "mcq",
-            "prompt": "La cité céleste se caractérise par :",
+            "type": "true_false",
+            "prompt": "Chez Saint Augustin, la cité céleste se caractérise par l’amour de Dieu, le don de soi et la charité.",
             "options": [
-              "La passion de dominer",
-              "La glorification de soi",
-              "La recherche de la gloire auprès des hommes",
-              "L'amour de Dieu, le don de soi et la charité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ses chefs décident et ses sujets obéissent en se dévouant les uns aux autres par charité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle s’oppose à la cité terrestre, faite de l’amour de soi et de la passion de dominer."
           }
         },
         {
@@ -391,13 +380,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Exemple du texte : dans la cité terrestre, les chefs et les nations soumises sont dominés par la passion de dominer, c'est-à-dire le désir absolu d'exercer le pouvoir.\nDans la cité céleste, au contraire, on dit à Dieu : « Je t'aimerai, Seigneur, toi qui es ma force. »",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q4",
-            "type": "mcq",
-            "prompt": "La « passion de dominer » désigne :",
+            "type": "fill_words",
+            "prompt": "La « passion de dominer » est le désir absolu d’exercer le ___.",
             "options": [
-              "Le désir absolu d'exercer le pouvoir",
-              "L'amour que l'on porte à Dieu",
-              "Le don de soi aux autres",
-              "La modération des désirs"
+              "pouvoir",
+              "commerce",
+              "culte"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est l'explication littérale de la leçon : être assoiffé de pouvoir, trait de la cité terrestre."
@@ -494,39 +482,35 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q2",
-          "type": "mcq",
-          "prompt": "La cité terrestre est faite par :",
+          "type": "fill_words",
+          "prompt": "Pour Saint Augustin, la cité terrestre est faite par l’amour de soi jusqu’au mépris de ___.",
           "options": [
-            "L'amour de Dieu jusqu'au mépris de soi",
-            "L'amour de soi jusqu'au mépris de Dieu",
-            "La charité et le don de soi",
-            "La piété envers le vrai Dieu"
+            "Dieu",
+            "la richesse",
+            "la guerre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Citation du texte : « l'amour de soi jusqu'au mépris de Dieu, la cité terrestre »."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q3",
-          "type": "mcq",
-          "prompt": "La cité céleste se caractérise par :",
+          "type": "true_false",
+          "prompt": "Chez Saint Augustin, la cité céleste se caractérise par l’amour de Dieu, le don de soi et la charité.",
           "options": [
-            "La passion de dominer",
-            "La glorification de soi",
-            "La recherche de la gloire auprès des hommes",
-            "L'amour de Dieu, le don de soi et la charité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ses chefs décident et ses sujets obéissent en se dévouant les uns aux autres par charité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle s’oppose à la cité terrestre, faite de l’amour de soi et de la passion de dominer."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p02_q4",
-          "type": "mcq",
-          "prompt": "La « passion de dominer » désigne :",
+          "type": "fill_words",
+          "prompt": "La « passion de dominer » est le désir absolu d’exercer le ___.",
           "options": [
-            "Le désir absolu d'exercer le pouvoir",
-            "L'amour que l'on porte à Dieu",
-            "Le don de soi aux autres",
-            "La modération des désirs"
+            "pouvoir",
+            "commerce",
+            "culte"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est l'explication littérale de la leçon : être assoiffé de pouvoir, trait de la cité terrestre."
@@ -633,15 +617,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Conclusion de la leçon pour Saint Augustin : foi et raison sont complémentaires.\nLa philosophie, définie comme amour de Dieu, ne s'oppose pas à la religion mais s'articule avec elle.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour Saint Augustin, foi et raison sont :",
+            "type": "fill_words",
+            "prompt": "Pour Saint Augustin, la foi et la raison sont ___.",
             "options": [
-              "Contradictoires",
-              "Sans aucun rapport",
-              "Complémentaires",
-              "Interchangeables en tout"
+              "complémentaires",
+              "contradictoires",
+              "étrangères"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la conclusion explicite de la partie : « foi et raison sont complémentaires »."
           }
         },
@@ -654,16 +637,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Exemple du texte de Saint Thomas d'Aquin : les dons des grâces s'ajoutent à la nature sans la supprimer, mais la mènent à sa perfection.\nLa lumière de la foi ne détruit donc pas la lumière de la raison naturelle mise en nous par Dieu.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q3",
-            "type": "mcq",
-            "prompt": "Chez Saint Thomas d'Aquin, la lumière de la foi :",
+            "type": "true_false",
+            "prompt": "Chez Saint Thomas d’Aquin, la lumière de la foi détruit la lumière de la raison naturelle.",
             "options": [
-              "Détruit la lumière de la raison naturelle",
-              "Supprime la nature humaine",
-              "S'ajoute à la nature et la mène à sa perfection sans détruire la raison",
-              "Rend la philosophie inutile"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La grâce perfectionne la nature au lieu de la supprimer : foi et raison coexistent sans se détruire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la foi s’ajoute à la nature et la mène à sa perfection sans détruire la raison ; toutes deux viennent de Dieu."
           }
         },
         {
@@ -696,13 +677,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "• La religion est fondée sur la lumière de la foi.\n• La philosophie est fondée sur la lumière de la raison.\nDe là découle l'impossibilité que ce qui est philosophique soit contradictoire avec ce qui est religieux.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q5",
-            "type": "mcq",
-            "prompt": "La philosophie et la religion sont respectivement fondées sur :",
+            "type": "fill_words",
+            "prompt": "La philosophie est fondée sur la lumière de la raison, la religion sur la lumière de la ___.",
             "options": [
-              "La lumière de la raison et la lumière de la foi",
-              "La passion et le désir",
-              "La nature et la loi",
-              "L'expérience et l'induction"
+              "foi",
+              "nature",
+              "science"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Saint Thomas d'Aquin, la philosophie repose sur la lumière de la raison et la religion sur la lumière de la foi."
@@ -778,29 +758,26 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour Saint Augustin, foi et raison sont :",
+          "type": "fill_words",
+          "prompt": "Pour Saint Augustin, la foi et la raison sont ___.",
           "options": [
-            "Contradictoires",
-            "Sans aucun rapport",
-            "Complémentaires",
-            "Interchangeables en tout"
+            "complémentaires",
+            "contradictoires",
+            "étrangères"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la conclusion explicite de la partie : « foi et raison sont complémentaires »."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q3",
-          "type": "mcq",
-          "prompt": "Chez Saint Thomas d'Aquin, la lumière de la foi :",
+          "type": "true_false",
+          "prompt": "Chez Saint Thomas d’Aquin, la lumière de la foi détruit la lumière de la raison naturelle.",
           "options": [
-            "Détruit la lumière de la raison naturelle",
-            "Supprime la nature humaine",
-            "S'ajoute à la nature et la mène à sa perfection sans détruire la raison",
-            "Rend la philosophie inutile"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La grâce perfectionne la nature au lieu de la supprimer : foi et raison coexistent sans se détruire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la foi s’ajoute à la nature et la mène à sa perfection sans détruire la raison ; toutes deux viennent de Dieu."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q4",
@@ -817,13 +794,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p03_q5",
-          "type": "mcq",
-          "prompt": "La philosophie et la religion sont respectivement fondées sur :",
+          "type": "fill_words",
+          "prompt": "La philosophie est fondée sur la lumière de la raison, la religion sur la lumière de la ___.",
           "options": [
-            "La lumière de la raison et la lumière de la foi",
-            "La passion et le désir",
-            "La nature et la loi",
-            "L'expérience et l'induction"
+            "foi",
+            "nature",
+            "science"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Saint Thomas d'Aquin, la philosophie repose sur la lumière de la raison et la religion sur la lumière de la foi."
@@ -917,15 +893,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "• Le Prince : le souverain, celui qui exerce le pouvoir ; il incarne l'État.\n• État : terme créé par Machiavel pour désigner l'institution du pouvoir souverain.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q2",
-            "type": "mcq",
-            "prompt": "Le terme « État », désignant l'institution du pouvoir souverain, a été créé par :",
+            "type": "fill_words",
+            "prompt": "Le terme « État », pour désigner l’institution du pouvoir souverain, a été créé par ___.",
             "options": [
-              "Saint Augustin",
-              "Saint Thomas d'Aquin",
               "Machiavel",
-              "Platon"
+              "Platon",
+              "Saint Augustin"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'explication littérale attribue à Machiavel la création du terme État ; le Prince est le souverain qui l'incarne."
           }
         },
@@ -938,15 +913,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Le prince nouveau est souvent contraint, pour maintenir ses États, d'agir contre sa parole, contre la charité, contre l'humanité, contre la religion.\nIl lui faut un entendement prêt à tourner selon le vent de la fortune et le changement des circonstances.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q3",
-            "type": "mcq",
-            "prompt": "Le Prince est contraint d'agir contre sa parole et la charité afin de :",
+            "type": "fill_words",
+            "prompt": "Selon Machiavel, le Prince est contraint d’agir contre sa parole et la charité afin de maintenir ses ___.",
             "options": [
-              "Acquérir des connaissances scientifiques",
-              "Maintenir ses États",
-              "Atteindre la quiétude de l'âme",
-              "Fonder la cité céleste"
+              "États",
+              "amis",
+              "richesses"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La nécessité de maintenir ses États explique cette contrainte, selon le chapitre XVIII du Prince."
           }
         },
@@ -980,16 +954,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Piège : croire que Machiavel demande au Prince d'être réellement vertueux en tout.\nIl lui demande surtout de sembler, à qui le voit et l'entend, plein de miséricorde, de fidélité, d'intégrité, d'humanité et de religion, car les hommes jugent plutôt avec les yeux qu'avec les mains.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi le Prince doit-il sembler religieux par-dessus tout ?",
+            "type": "true_false",
+            "prompt": "Pour Machiavel, le Prince doit sembler religieux, car les hommes jugent plutôt avec les yeux qu’avec les mains.",
             "options": [
-              "Parce que la religion fonde la philosophie",
-              "Parce que les hommes jugent plutôt avec les yeux qu'avec les mains",
-              "Parce que la foi détruit la raison",
-              "Parce que les sujets obéissent par charité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chacun a occasion de voir, mais de tâter, bien peu : l'apparence de religion est la qualité la plus nécessaire à sembler posséder."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : peu de gens touchent la réalité, tous voient l’apparence ; le Prince doit donc soigner ce qu’il paraît."
           }
         },
         {
@@ -1062,28 +1034,26 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q2",
-          "type": "mcq",
-          "prompt": "Le terme « État », désignant l'institution du pouvoir souverain, a été créé par :",
+          "type": "fill_words",
+          "prompt": "Le terme « État », pour désigner l’institution du pouvoir souverain, a été créé par ___.",
           "options": [
-            "Saint Augustin",
-            "Saint Thomas d'Aquin",
             "Machiavel",
-            "Platon"
+            "Platon",
+            "Saint Augustin"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'explication littérale attribue à Machiavel la création du terme État ; le Prince est le souverain qui l'incarne."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q3",
-          "type": "mcq",
-          "prompt": "Le Prince est contraint d'agir contre sa parole et la charité afin de :",
+          "type": "fill_words",
+          "prompt": "Selon Machiavel, le Prince est contraint d’agir contre sa parole et la charité afin de maintenir ses ___.",
           "options": [
-            "Acquérir des connaissances scientifiques",
-            "Maintenir ses États",
-            "Atteindre la quiétude de l'âme",
-            "Fonder la cité céleste"
+            "États",
+            "amis",
+            "richesses"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La nécessité de maintenir ses États explique cette contrainte, selon le chapitre XVIII du Prince."
         },
         {
@@ -1101,16 +1071,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi le Prince doit-il sembler religieux par-dessus tout ?",
+          "type": "true_false",
+          "prompt": "Pour Machiavel, le Prince doit sembler religieux, car les hommes jugent plutôt avec les yeux qu’avec les mains.",
           "options": [
-            "Parce que la religion fonde la philosophie",
-            "Parce que les hommes jugent plutôt avec les yeux qu'avec les mains",
-            "Parce que la foi détruit la raison",
-            "Parce que les sujets obéissent par charité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chacun a occasion de voir, mais de tâter, bien peu : l'apparence de religion est la qualité la plus nécessaire à sembler posséder."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : peu de gens touchent la réalité, tous voient l’apparence ; le Prince doit donc soigner ce qu’il paraît."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q6",
@@ -1179,13 +1147,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "La philosophie doit contribuer efficacement à la gestion du pouvoir politique.\nCette gestion comprend l'acquisition du pouvoir, son exercice et sa conservation.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q1",
-            "type": "mcq",
-            "prompt": "La gestion du pouvoir politique à laquelle la philosophie contribue comprend :",
+            "type": "fill_words",
+            "prompt": "La philosophie contribue à l’acquisition, à l’exercice et à la ___ du pouvoir politique.",
             "options": [
-              "L'acquisition, l'exercice et la conservation du pouvoir",
-              "La création, la destruction et l'oubli du pouvoir",
-              "La prière, la piété et la charité",
-              "L'induction, la démonstration et la sensation"
+              "conservation",
+              "destruction",
+              "prière"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois temps énumérés dans la conclusion de la partie Renaissance."
@@ -1242,16 +1209,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "Piège : lire la complémentarité philosophie et politique comme un appel à gouverner par les seuls sentiments.\nLa position de Machiavel place le souverain, pour la conservation du pouvoir et le maintien de l'ordre social, au-dessus des considérations sentimentales et des valeurs morales.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q4",
-            "type": "mcq",
-            "prompt": "Dans la conservation du pouvoir, le souverain est placé, chez Machiavel :",
+            "type": "true_false",
+            "prompt": "Chez Machiavel, le souverain reste soumis aux considérations sentimentales et aux valeurs morales.",
             "options": [
-              "Sous les considérations sentimentales",
-              "Au-dessus des considérations sentimentales et des valeurs morales",
-              "Dans l'indifférence sceptique absolue",
-              "Sous la seule loi de la nature des sophistes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est l'identification de la position de l'auteur, qui fonde la complémentarité entre philosophie et politique dans cette leçon."
+            "explanation": "Faux : pour conserver le pouvoir, Machiavel place le souverain au-dessus des considérations sentimentales et des valeurs morales."
           }
         },
         {
@@ -1284,13 +1249,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "paragraphText": "La période associe deux complémentarités successives.\n• Au Moyen Âge : complémentarité entre philosophie et religion, foi et raison complémentaires chez Augustin.\n• À la Renaissance : complémentarité entre philosophie et politique, la philosophie au service de la gestion du pouvoir.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q6",
-            "type": "mcq",
-            "prompt": "Du Moyen Âge à la Renaissance, quelles sont les deux complémentarités successives étudiées par la philosophie ?",
+            "type": "fill_words",
+            "prompt": "Du Moyen Âge à la Renaissance, la philosophie étudie d’abord sa complémentarité avec la religion, puis avec la ___.",
             "options": [
-              "Philosophie et religion, puis philosophie et politique",
-              "Raison et sensation, puis induction et démonstration",
-              "Nature et loi, puis essence et existence",
-              "Opinion et science, puis liberté et nécessité"
+              "politique",
+              "science",
+              "nature"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Religion au Moyen Âge, politique à la Renaissance : ce sont les deux volets complémentaires du chapitre."
@@ -1332,13 +1296,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q1",
-          "type": "mcq",
-          "prompt": "La gestion du pouvoir politique à laquelle la philosophie contribue comprend :",
+          "type": "fill_words",
+          "prompt": "La philosophie contribue à l’acquisition, à l’exercice et à la ___ du pouvoir politique.",
           "options": [
-            "L'acquisition, l'exercice et la conservation du pouvoir",
-            "La création, la destruction et l'oubli du pouvoir",
-            "La prière, la piété et la charité",
-            "L'induction, la démonstration et la sensation"
+            "conservation",
+            "destruction",
+            "prière"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois temps énumérés dans la conclusion de la partie Renaissance."
@@ -1371,16 +1334,14 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q4",
-          "type": "mcq",
-          "prompt": "Dans la conservation du pouvoir, le souverain est placé, chez Machiavel :",
+          "type": "true_false",
+          "prompt": "Chez Machiavel, le souverain reste soumis aux considérations sentimentales et aux valeurs morales.",
           "options": [
-            "Sous les considérations sentimentales",
-            "Au-dessus des considérations sentimentales et des valeurs morales",
-            "Dans l'indifférence sceptique absolue",
-            "Sous la seule loi de la nature des sophistes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est l'identification de la position de l'auteur, qui fonde la complémentarité entre philosophie et politique dans cette leçon."
+          "explanation": "Faux : pour conserver le pouvoir, Machiavel place le souverain au-dessus des considérations sentimentales et des valeurs morales."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q5",
@@ -1397,13 +1358,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p05_q6",
-          "type": "mcq",
-          "prompt": "Du Moyen Âge à la Renaissance, quelles sont les deux complémentarités successives étudiées par la philosophie ?",
+          "type": "fill_words",
+          "prompt": "Du Moyen Âge à la Renaissance, la philosophie étudie d’abord sa complémentarité avec la religion, puis avec la ___.",
           "options": [
-            "Philosophie et religion, puis philosophie et politique",
-            "Raison et sensation, puis induction et démonstration",
-            "Nature et loi, puis essence et existence",
-            "Opinion et science, puis liberté et nécessité"
+            "politique",
+            "science",
+            "nature"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Religion au Moyen Âge, politique à la Renaissance : ce sont les deux volets complémentaires du chapitre."

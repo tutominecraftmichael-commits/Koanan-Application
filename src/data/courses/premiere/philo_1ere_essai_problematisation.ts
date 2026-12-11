@@ -66,15 +66,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "L’essai de problématisation est la phase préparatoire de la dissertation philosophique.\nIl se situe donc avant la rédaction de la dissertation.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q2",
-            "type": "mcq",
-            "prompt": "L’essai de problématisation est, par rapport à la dissertation :",
+            "type": "fill_words",
+            "prompt": "L’essai de problématisation est la phase ___ de la dissertation.",
             "options": [
-              "Sa conclusion",
-              "Son développement",
-              "Sa phase préparatoire",
-              "Son synonyme exact"
+              "préparatoire",
+              "finale",
+              "facultative"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Phase préparatoire : il prépare la dissertation sans se confondre avec elle."
           }
         },
@@ -87,15 +86,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "L’essai comporte trois étapes.\n• La compréhension du sujet\n• La problématisation du sujet\n• La structuration des axes d’analyse du sujet",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q3",
-            "type": "mcq",
-            "prompt": "Combien d’étapes comporte l’essai de problématisation ?",
+            "type": "fill_words",
+            "prompt": "L’essai de problématisation comporte ___ étapes.",
             "options": [
-              "Deux étapes",
-              "Quatre étapes",
-              "Cinq étapes",
-              "Trois étapes"
+              "trois",
+              "deux",
+              "cinq"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Compréhension, problématisation et structuration des axes : trois étapes."
           }
         },
@@ -108,16 +106,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Piège : soutenir que l’essai de problématisation est synonyme de dissertation.\nIl y a une nuance : l’essai est la phase préparatoire de la dissertation.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q4",
-            "type": "mcq",
-            "prompt": "Soutenir que l’essai est le synonyme exact de la dissertation est :",
+            "type": "true_false",
+            "prompt": "L’essai de problématisation est le synonyme exact de la dissertation.",
             "options": [
-              "Faux, car l’essai est sa phase préparatoire",
-              "Vrai, selon la définition",
-              "Vrai, car les deux ont trois étapes",
-              "Sans rapport avec la leçon"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La nuance est dans la définition : préparatoire ne signifie pas synonyme."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il en est la phase préparatoire ; il permet de dégager le sens du sujet avant de rédiger."
           }
         },
         {
@@ -190,42 +186,38 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q2",
-          "type": "mcq",
-          "prompt": "L’essai de problématisation est, par rapport à la dissertation :",
+          "type": "fill_words",
+          "prompt": "L’essai de problématisation est la phase ___ de la dissertation.",
           "options": [
-            "Sa conclusion",
-            "Son développement",
-            "Sa phase préparatoire",
-            "Son synonyme exact"
+            "préparatoire",
+            "finale",
+            "facultative"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Phase préparatoire : il prépare la dissertation sans se confondre avec elle."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q3",
-          "type": "mcq",
-          "prompt": "Combien d’étapes comporte l’essai de problématisation ?",
+          "type": "fill_words",
+          "prompt": "L’essai de problématisation comporte ___ étapes.",
           "options": [
-            "Deux étapes",
-            "Quatre étapes",
-            "Cinq étapes",
-            "Trois étapes"
+            "trois",
+            "deux",
+            "cinq"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Compréhension, problématisation et structuration des axes : trois étapes."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q4",
-          "type": "mcq",
-          "prompt": "Soutenir que l’essai est le synonyme exact de la dissertation est :",
+          "type": "true_false",
+          "prompt": "L’essai de problématisation est le synonyme exact de la dissertation.",
           "options": [
-            "Faux, car l’essai est sa phase préparatoire",
-            "Vrai, selon la définition",
-            "Vrai, car les deux ont trois étapes",
-            "Sans rapport avec la leçon"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La nuance est dans la définition : préparatoire ne signifie pas synonyme."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il en est la phase préparatoire ; il permet de dégager le sens du sujet avant de rédiger."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p01_q5",
@@ -296,15 +288,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "• Étude parcellaire : recenser et définir selon le contexte les mots ou expressions essentiels du sujet.\nElle fait partie de la compréhension du sujet, avec la reformulation.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q1",
-            "type": "mcq",
-            "prompt": "L’étude parcellaire consiste à :",
+            "type": "fill_words",
+            "prompt": "L’étude ___ consiste à recenser et définir selon le contexte les mots ou expressions essentiels du sujet.",
             "options": [
-              "Dégager le problème du sujet",
-              "Recenser et définir selon le contexte les mots ou expressions essentiels du sujet",
-              "Structurer les axes d’analyse",
-              "Rédiger l’introduction"
+              "parcellaire",
+              "globale",
+              "historique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Recenser et définir selon le contexte : définition de l’étude parcellaire."
           }
         },
@@ -338,16 +329,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "• Reformulation : à partir de l’étude parcellaire, dire autrement le sujet dans le but de le clarifier sans en altérer le sens initial.\nElle s’appuie donc sur les définitions dégagées dans l’étude parcellaire.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q3",
-            "type": "mcq",
-            "prompt": "La reformulation du sujet consiste à :",
+            "type": "true_false",
+            "prompt": "Reformuler un sujet, c’est le dire autrement pour le clarifier, sans en altérer le sens initial.",
             "options": [
-              "Changer le sens du sujet pour le simplifier",
-              "Poser le problème du sujet",
-              "Ordonner les arguments du sujet",
-              "Dire autrement le sujet pour le clarifier sans en altérer le sens initial"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Clarifier sans altérer le sens initial : les deux exigences de la reformulation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple « Doit-on condamner le progrès technique ? » devient « Faut-il blâmer les avancées de la technique ? »."
           }
         },
         {
@@ -380,15 +369,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Étude parcellaire du sujet « Doit-on condamner le progrès technique ? ».\n• Condamner : blâmer, critiquer, désapprouver, rejeter\n• Le progrès technique : les avancées, les exploits réalisés par la technique",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans le sujet « Doit-on condamner le progrès technique ? », le terme « condamner » se définit, selon le contexte, par :",
+            "type": "fill_words",
+            "prompt": "Dans le sujet « Doit-on condamner le progrès technique ? », le terme « condamner » signifie blâmer, critiquer, ___.",
             "options": [
-              "A-t-on le droit, faut-il",
-              "Blâmer, critiquer, désapprouver, rejeter",
-              "Les avancées réalisées par la technique",
-              "Rendre humain, donner de la dignité"
+              "désapprouver",
+              "admirer",
+              "encourager"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Blâmer, critiquer, désapprouver, rejeter : la définition selon le contexte."
           }
         },
@@ -449,15 +437,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q1",
-          "type": "mcq",
-          "prompt": "L’étude parcellaire consiste à :",
+          "type": "fill_words",
+          "prompt": "L’étude ___ consiste à recenser et définir selon le contexte les mots ou expressions essentiels du sujet.",
           "options": [
-            "Dégager le problème du sujet",
-            "Recenser et définir selon le contexte les mots ou expressions essentiels du sujet",
-            "Structurer les axes d’analyse",
-            "Rédiger l’introduction"
+            "parcellaire",
+            "globale",
+            "historique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Recenser et définir selon le contexte : définition de l’étude parcellaire."
         },
         {
@@ -475,16 +462,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q3",
-          "type": "mcq",
-          "prompt": "La reformulation du sujet consiste à :",
+          "type": "true_false",
+          "prompt": "Reformuler un sujet, c’est le dire autrement pour le clarifier, sans en altérer le sens initial.",
           "options": [
-            "Changer le sens du sujet pour le simplifier",
-            "Poser le problème du sujet",
-            "Ordonner les arguments du sujet",
-            "Dire autrement le sujet pour le clarifier sans en altérer le sens initial"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Clarifier sans altérer le sens initial : les deux exigences de la reformulation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple « Doit-on condamner le progrès technique ? » devient « Faut-il blâmer les avancées de la technique ? »."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q4",
@@ -501,15 +486,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans le sujet « Doit-on condamner le progrès technique ? », le terme « condamner » se définit, selon le contexte, par :",
+          "type": "fill_words",
+          "prompt": "Dans le sujet « Doit-on condamner le progrès technique ? », le terme « condamner » signifie blâmer, critiquer, ___.",
           "options": [
-            "A-t-on le droit, faut-il",
-            "Blâmer, critiquer, désapprouver, rejeter",
-            "Les avancées réalisées par la technique",
-            "Rendre humain, donner de la dignité"
+            "désapprouver",
+            "admirer",
+            "encourager"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Blâmer, critiquer, désapprouver, rejeter : la définition selon le contexte."
         },
         {
@@ -601,15 +585,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "• Problème : difficulté intellectuelle liée au sujet.\nOn y accède par une bonne reformulation du sujet.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_q2",
-            "type": "mcq",
-            "prompt": "Le problème est :",
+            "type": "fill_words",
+            "prompt": "Le problème est la difficulté ___ liée au sujet.",
             "options": [
-              "Une question qui annonce un axe",
-              "Un argument ordonné",
-              "La difficulté intellectuelle liée au sujet",
-              "La reformulation du sujet"
+              "intellectuelle",
+              "matérielle",
+              "financière"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Difficulté intellectuelle liée au sujet : définition du problème."
           }
         },
@@ -622,16 +605,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Méthode : on accède au problème par une bonne reformulation du sujet.\nSans compréhension préalable du sujet, la problématisation risque de manquer la difficulté réelle.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_q3",
-            "type": "mcq",
-            "prompt": "On accède au problème :",
+            "type": "true_false",
+            "prompt": "On accède au problème en structurant d’abord les axes d’analyse.",
             "options": [
-              "En structurant d’abord les axes",
-              "En rédigeant l’introduction",
-              "En définissant les connecteurs",
-              "Par une bonne reformulation du sujet"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La bonne reformulation est la voie d’accès au problème indiquée par la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on accède au problème par une bonne reformulation du sujet ; les axes viennent après."
           }
         },
         {
@@ -643,13 +624,12 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "• Aspects du problème : questions qui annoncent les axes d’analyse.\nChaque aspect correspond donc à un axe qui sera structuré à l’étape suivante.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_q4",
-            "type": "mcq",
-            "prompt": "Les aspects du problème sont :",
+            "type": "fill_words",
+            "prompt": "Les aspects du problème sont des questions qui annoncent les ___ d’analyse.",
             "options": [
-              "Des questions qui annoncent les axes d’analyse",
-              "Les définitions des termes essentiels",
-              "Les arguments déjà ordonnés",
-              "Les mouvements d’un texte"
+              "axes",
+              "mots",
+              "exemples"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Questions annonçant les axes : définition des aspects."
@@ -746,39 +726,35 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_q2",
-          "type": "mcq",
-          "prompt": "Le problème est :",
+          "type": "fill_words",
+          "prompt": "Le problème est la difficulté ___ liée au sujet.",
           "options": [
-            "Une question qui annonce un axe",
-            "Un argument ordonné",
-            "La difficulté intellectuelle liée au sujet",
-            "La reformulation du sujet"
+            "intellectuelle",
+            "matérielle",
+            "financière"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Difficulté intellectuelle liée au sujet : définition du problème."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_q3",
-          "type": "mcq",
-          "prompt": "On accède au problème :",
+          "type": "true_false",
+          "prompt": "On accède au problème en structurant d’abord les axes d’analyse.",
           "options": [
-            "En structurant d’abord les axes",
-            "En rédigeant l’introduction",
-            "En définissant les connecteurs",
-            "Par une bonne reformulation du sujet"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La bonne reformulation est la voie d’accès au problème indiquée par la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on accède au problème par une bonne reformulation du sujet ; les axes viennent après."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p03_q4",
-          "type": "mcq",
-          "prompt": "Les aspects du problème sont :",
+          "type": "fill_words",
+          "prompt": "Les aspects du problème sont des questions qui annoncent les ___ d’analyse.",
           "options": [
-            "Des questions qui annoncent les axes d’analyse",
-            "Les définitions des termes essentiels",
-            "Les arguments déjà ordonnés",
-            "Les mouvements d’un texte"
+            "axes",
+            "mots",
+            "exemples"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Questions annonçant les axes : définition des aspects."
@@ -864,13 +840,12 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "• Structuration des axes d’analyse : mettre en ordre les arguments.\nElle constitue la troisième étape de l’essai de problématisation.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_q1",
-            "type": "mcq",
-            "prompt": "Structurer les axes d’analyse du sujet revient à :",
+            "type": "fill_words",
+            "prompt": "Structurer les axes d’analyse du sujet revient à mettre en ordre les ___.",
             "options": [
-              "Mettre en ordre les arguments",
-              "Définir les termes essentiels",
-              "Reformuler le sujet",
-              "Dégager le problème"
+              "arguments",
+              "définitions",
+              "citations"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Mettre en ordre les arguments : définition de la structuration."
@@ -885,15 +860,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Ordre des étapes : compréhension du sujet, problématisation du sujet, structuration des axes d’analyse.\nLa structuration vient donc en dernier, une fois le problème et ses aspects dégagés.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_q2",
-            "type": "mcq",
-            "prompt": "La structuration des axes est, dans l’essai :",
+            "type": "fill_words",
+            "prompt": "La structuration des axes d’analyse est la ___ étape de l’essai de problématisation.",
             "options": [
-              "La première étape",
-              "La deuxième étape",
-              "La troisième étape",
-              "Une étape facultative après la dissertation"
+              "troisième",
+              "première",
+              "deuxième"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Troisième et dernière étape de l’essai de problématisation."
           }
         },
@@ -948,16 +922,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Piège : vouloir classer les arguments avant d’avoir dégagé le problème et ses aspects.\nSans aspects, il n’y a pas d’axes sous lesquels ordonner les arguments.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi ne peut-on pas structurer les axes avant la problématisation ?",
+            "type": "true_false",
+            "prompt": "On ne peut pas structurer les axes avant de problématiser, car les axes sont annoncés par les aspects du problème.",
             "options": [
-              "Parce que les termes ne sont pas définis",
-              "Parce que la dissertation est déjà rédigée",
-              "Parce que les axes sont annoncés par les aspects du problème, dégagés en problématisant",
-              "Parce que les arguments sont toujours désordonnés"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les aspects annoncent les axes : ils doivent donc être dégagés avant la structuration."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il faut d’abord dégager le problème et ses aspects, qui annoncent les axes d’analyse."
           }
         },
         {
@@ -996,28 +968,26 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_q1",
-          "type": "mcq",
-          "prompt": "Structurer les axes d’analyse du sujet revient à :",
+          "type": "fill_words",
+          "prompt": "Structurer les axes d’analyse du sujet revient à mettre en ordre les ___.",
           "options": [
-            "Mettre en ordre les arguments",
-            "Définir les termes essentiels",
-            "Reformuler le sujet",
-            "Dégager le problème"
+            "arguments",
+            "définitions",
+            "citations"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Mettre en ordre les arguments : définition de la structuration."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_q2",
-          "type": "mcq",
-          "prompt": "La structuration des axes est, dans l’essai :",
+          "type": "fill_words",
+          "prompt": "La structuration des axes d’analyse est la ___ étape de l’essai de problématisation.",
           "options": [
-            "La première étape",
-            "La deuxième étape",
-            "La troisième étape",
-            "Une étape facultative après la dissertation"
+            "troisième",
+            "première",
+            "deuxième"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Troisième et dernière étape de l’essai de problématisation."
         },
         {
@@ -1048,16 +1018,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi ne peut-on pas structurer les axes avant la problématisation ?",
+          "type": "true_false",
+          "prompt": "On ne peut pas structurer les axes avant de problématiser, car les axes sont annoncés par les aspects du problème.",
           "options": [
-            "Parce que les termes ne sont pas définis",
-            "Parce que la dissertation est déjà rédigée",
-            "Parce que les axes sont annoncés par les aspects du problème, dégagés en problématisant",
-            "Parce que les arguments sont toujours désordonnés"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les aspects annoncent les axes : ils doivent donc être dégagés avant la structuration."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il faut d’abord dégager le problème et ses aspects, qui annoncent les axes d’analyse."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p04_relier",
@@ -1157,16 +1125,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Axe 2 : le progrès technique suscite des inquiétudes.\nTrois arguments le composent : la perversion des mœurs, les risques des manipulations génétiques et la négation de la dimension spirituelle de l’homme.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q3",
-            "type": "mcq",
-            "prompt": "L’axe 2 du sujet sur le progrès technique soutient que celui-ci :",
+            "type": "true_false",
+            "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », l’axe 2 soutient que le progrès technique est uniquement facteur de développement.",
             "options": [
-              "Est uniquement facteur de développement",
-              "Améliore les conditions de vie",
-              "Confère un pouvoir sur la nature",
-              "Suscite des inquiétudes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Axe 2 : le progrès technique suscite des inquiétudes, en trois arguments."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’axe 1 montre que le progrès technique est facteur de développement ; l’axe 2 montre qu’il suscite des inquiétudes."
           }
         },
         {
@@ -1178,13 +1144,12 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Premier argument de l’axe 2 : le progrès technique a perverti les mœurs.\nRéférences : François Rabelais, « Science sans conscience n’est que ruine de l’âme », dans Pantagruel ; Jean-Jacques Rousseau sur les âmes corrompues à mesure que les sciences et les arts avançaient à la perfection.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q4",
-            "type": "mcq",
-            "prompt": "La formule « Science sans conscience n’est que ruine de l’âme », citée pour montrer que le progrès technique a perverti les mœurs, est de :",
+            "type": "fill_words",
+            "prompt": "« Science sans conscience n’est que ruine de l’âme » est une formule de François ___, dans Pantagruel.",
             "options": [
-              "François Rabelais, dans Pantagruel",
-              "Henri Bergson",
-              "René Descartes",
-              "Platon, dans le Protagoras"
+              "Rabelais",
+              "Bergson",
+              "Descartes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Rabelais, Pantagruel : référence du premier argument de l’axe 2."
@@ -1220,15 +1185,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
           "paragraphText": "Troisième argument de l’axe 2 : le progrès technique a nié la dimension spirituelle de l’homme.\nRéférence : Henri Bergson, « Le corps a besoin d’un supplément d’âme », dans Les deux sources de la morale et de la religion.",
           "exercise": {
             "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q6",
-            "type": "mcq",
-            "prompt": "Selon Henri Bergson (Les deux sources de la morale et de la religion), cité pour montrer que le progrès technique nie la dimension spirituelle de l’homme, le corps a besoin :",
+            "type": "fill_words",
+            "prompt": "Pour Bergson, cité contre le progrès technique, le corps agrandi par la technique a besoin d’un supplément d’___.",
             "options": [
-              "D’un pouvoir sur la nature",
-              "D’une division du travail",
-              "D’un supplément d’âme",
-              "D’une avancée technique supplémentaire"
+              "âme",
+              "argent",
+              "outils"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Le corps a besoin d’un supplément d’âme » : Bergson, Les deux sources de la morale et de la religion."
           }
         },
@@ -1315,26 +1279,23 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q3",
-          "type": "mcq",
-          "prompt": "L’axe 2 du sujet sur le progrès technique soutient que celui-ci :",
+          "type": "true_false",
+          "prompt": "Pour le sujet « Doit-on condamner le progrès technique ? », l’axe 2 soutient que le progrès technique est uniquement facteur de développement.",
           "options": [
-            "Est uniquement facteur de développement",
-            "Améliore les conditions de vie",
-            "Confère un pouvoir sur la nature",
-            "Suscite des inquiétudes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Axe 2 : le progrès technique suscite des inquiétudes, en trois arguments."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’axe 1 montre que le progrès technique est facteur de développement ; l’axe 2 montre qu’il suscite des inquiétudes."
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q4",
-          "type": "mcq",
-          "prompt": "La formule « Science sans conscience n’est que ruine de l’âme », citée pour montrer que le progrès technique a perverti les mœurs, est de :",
+          "type": "fill_words",
+          "prompt": "« Science sans conscience n’est que ruine de l’âme » est une formule de François ___, dans Pantagruel.",
           "options": [
-            "François Rabelais, dans Pantagruel",
-            "Henri Bergson",
-            "René Descartes",
-            "Platon, dans le Protagoras"
+            "Rabelais",
+            "Bergson",
+            "Descartes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Rabelais, Pantagruel : référence du premier argument de l’axe 2."
@@ -1354,15 +1315,14 @@ export const PHILO_1ERE_L04_ESSAI_PROBLEMATISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l04_essai_problematisation_p05_q6",
-          "type": "mcq",
-          "prompt": "Selon Henri Bergson (Les deux sources de la morale et de la religion), cité pour montrer que le progrès technique nie la dimension spirituelle de l’homme, le corps a besoin :",
+          "type": "fill_words",
+          "prompt": "Pour Bergson, cité contre le progrès technique, le corps agrandi par la technique a besoin d’un supplément d’___.",
           "options": [
-            "D’un pouvoir sur la nature",
-            "D’une division du travail",
-            "D’un supplément d’âme",
-            "D’une avancée technique supplémentaire"
+            "âme",
+            "argent",
+            "outils"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Le corps a besoin d’un supplément d’âme » : Bergson, Les deux sources de la morale et de la religion."
         },
         {
