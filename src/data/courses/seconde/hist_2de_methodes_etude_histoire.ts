@@ -64,13 +64,13 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Les sources écrites sont des textes : manuscrits, lettres, documents officiels (traités, lois), mémoires, récits d'explorateurs, livres saints.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p01_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces sources est une source écrite ?",
+            "type": "fill_words",
+            "prompt": "Un ___ signé entre deux royaumes est une source écrite.",
             "options": [
-              "Un traité signé entre deux royaumes",
-              "Le récit d'un griot",
-              "Une gravure rupestre",
-              "Un squelette ancien"
+              "traité",
+              "griot",
+              "squelette",
+              "masque"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Un traité est un texte : c'est une source écrite."
@@ -127,16 +127,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Les griots et les traditionnistes sont des spécialistes de la parole.\nIls conservent et transmettent l'histoire, les généalogies et les épopées de leur peuple.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p01_q5",
-            "type": "mcq",
-            "prompt": "Quel est le rôle des griots dans l'histoire africaine ?",
+            "type": "true_false",
+            "prompt": "Les griots conservent et transmettent oralement l'histoire et les généalogies.",
             "options": [
-              "Fouiller le sol pour trouver des objets anciens",
-              "Conserver et transmettre oralement l'histoire et les généalogies",
-              "Rédiger les traités entre les royaumes",
-              "Photographier les événements importants"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les griots sont la mémoire vivante des sociétés de l'oralité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les griots sont les gardiens de la mémoire orale des sociétés africaines."
           }
         },
         {
@@ -148,15 +146,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "La tradition orale est une source valable, mais elle a des limites :\n• une datation souvent imprécise ;\n• la fragilité de la mémoire ;\n• des déformations au fil des générations.\nElle doit donc être critiquée, comme toute source.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p01_q6",
-            "type": "mcq",
-            "prompt": "Quelle est une limite de la tradition orale ?",
+            "type": "fill_words",
+            "prompt": "Une limite de la tradition orale est que sa ___ est souvent imprécise.",
             "options": [
-              "Elle ne parle jamais du passé",
-              "Elle n'existe pas en Afrique",
-              "Elle est toujours parfaitement exacte",
-              "Sa datation est souvent imprécise"
+              "datation",
+              "langue",
+              "musique",
+              "longueur"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Sans écrit, il est difficile de dater précisément les événements rapportés."
           }
         },
@@ -198,13 +196,13 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p01_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces sources est une source écrite ?",
+          "type": "fill_words",
+          "prompt": "Un ___ signé entre deux royaumes est une source écrite.",
           "options": [
-            "Un traité signé entre deux royaumes",
-            "Le récit d'un griot",
-            "Une gravure rupestre",
-            "Un squelette ancien"
+            "traité",
+            "griot",
+            "squelette",
+            "masque"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Un traité est un texte : c'est une source écrite."
@@ -237,28 +235,26 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p01_q5",
-          "type": "mcq",
-          "prompt": "Quel est le rôle des griots dans l'histoire africaine ?",
+          "type": "true_false",
+          "prompt": "Les griots conservent et transmettent oralement l'histoire et les généalogies.",
           "options": [
-            "Fouiller le sol pour trouver des objets anciens",
-            "Conserver et transmettre oralement l'histoire et les généalogies",
-            "Rédiger les traités entre les royaumes",
-            "Photographier les événements importants"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les griots sont la mémoire vivante des sociétés de l'oralité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les griots sont les gardiens de la mémoire orale des sociétés africaines."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p01_q6",
-          "type": "mcq",
-          "prompt": "Quelle est une limite de la tradition orale ?",
+          "type": "fill_words",
+          "prompt": "Une limite de la tradition orale est que sa ___ est souvent imprécise.",
           "options": [
-            "Elle ne parle jamais du passé",
-            "Elle n'existe pas en Afrique",
-            "Elle est toujours parfaitement exacte",
-            "Sa datation est souvent imprécise"
+            "datation",
+            "langue",
+            "musique",
+            "longueur"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Sans écrit, il est difficile de dater précisément les événements rapportés."
         },
         {
@@ -304,16 +300,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Les sources archéologiques sont les vestiges matériels de l'humanité :\nossements, outils, monnaies, poteries, gravures rupestres, sarcophages, monuments.\nOn les appelle aussi sources muettes.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces sources est une source archéologique ?",
+            "type": "true_false",
+            "prompt": "Une gravure rupestre est une source orale.",
             "options": [
-              "Le récit d'un explorateur",
-              "Une légende racontée par un griot",
-              "Une gravure rupestre",
-              "Une interview à la radio"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une gravure sur une paroi rocheuse est un vestige matériel : source archéologique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une gravure rupestre est une source archéologique, une trace matérielle gravée sur un rocher."
           }
         },
         {
@@ -367,15 +361,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Les sources audiovisuelles et numériques sont récentes :\nfilms, reportages, interviews, photographies, radio, télévision, internet.\nElles font revivre les faits et sont d'accès rapide.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces sources est une source audiovisuelle ?",
+            "type": "fill_words",
+            "prompt": "Un reportage filmé est une source ___.",
             "options": [
-              "Un manuscrit ancien",
-              "Un reportage filmé",
-              "Un sarcophage égyptien",
-              "Une épopée chantée par un griot"
+              "audiovisuelle",
+              "archéologique",
+              "orale",
+              "écrite"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Un reportage associe images et sons : source audiovisuelle."
           }
         },
@@ -409,13 +403,13 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Les sciences auxiliaires aident l'historien :\n• le carbone 14 date les vestiges ;\n• la linguistique compare les langues ;\n• la paléontologie étudie les fossiles ;\n• la toponymie étudie les noms de lieux.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q6",
-            "type": "mcq",
-            "prompt": "À quoi sert la méthode du carbone 14 ?",
+            "type": "fill_words",
+            "prompt": "La méthode du ___ 14 sert à dater des vestiges anciens.",
             "options": [
-              "À dater des vestiges anciens",
-              "À traduire des langues anciennes",
-              "À photographier des sites",
-              "À interroger des témoins"
+              "carbone",
+              "fer",
+              "calcium",
+              "plomb"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le carbone 14 permet de dater des restes organiques (os, bois, charbon)."
@@ -446,16 +440,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces sources est une source archéologique ?",
+          "type": "true_false",
+          "prompt": "Une gravure rupestre est une source orale.",
           "options": [
-            "Le récit d'un explorateur",
-            "Une légende racontée par un griot",
-            "Une gravure rupestre",
-            "Une interview à la radio"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une gravure sur une paroi rocheuse est un vestige matériel : source archéologique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une gravure rupestre est une source archéologique, une trace matérielle gravée sur un rocher."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q2",
@@ -485,15 +477,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces sources est une source audiovisuelle ?",
+          "type": "fill_words",
+          "prompt": "Un reportage filmé est une source ___.",
           "options": [
-            "Un manuscrit ancien",
-            "Un reportage filmé",
-            "Un sarcophage égyptien",
-            "Une épopée chantée par un griot"
+            "audiovisuelle",
+            "archéologique",
+            "orale",
+            "écrite"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Un reportage associe images et sons : source audiovisuelle."
         },
         {
@@ -511,13 +503,13 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p02_q6",
-          "type": "mcq",
-          "prompt": "À quoi sert la méthode du carbone 14 ?",
+          "type": "fill_words",
+          "prompt": "La méthode du ___ 14 sert à dater des vestiges anciens.",
           "options": [
-            "À dater des vestiges anciens",
-            "À traduire des langues anciennes",
-            "À photographier des sites",
-            "À interroger des témoins"
+            "carbone",
+            "fer",
+            "calcium",
+            "plomb"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le carbone 14 permet de dater des restes organiques (os, bois, charbon)."
@@ -585,16 +577,16 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "La démarche de l'historien suit ces étapes :\n1. choix du thème ;\n2. collecte des données ;\n3. traitement (critique) des données ;\n4. interprétation ;\n5. synthèse historique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q2",
-            "type": "mcq",
-            "prompt": "Quelle étape vient juste après la collecte des données ?",
+            "type": "fill_words",
+            "prompt": "Juste après la collecte des données vient la ___ des données.",
             "options": [
-              "La synthèse historique",
-              "Le choix du thème",
-              "L'interprétation",
-              "Le traitement (la critique) des données"
+              "critique",
+              "synthèse",
+              "conclusion",
+              "publication"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Après avoir rassemblé les documents, on les critique."
+            "correctAnswerIndex": 0,
+            "explanation": "L'ordre est : collecte, critique, interprétation, synthèse."
           }
         },
         {
@@ -648,13 +640,13 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "La collecte consiste à rassembler le maximum de documents et d'informations sur l'objet de la recherche.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q5",
-            "type": "mcq",
-            "prompt": "En quoi consiste la collecte des données ?",
+            "type": "fill_words",
+            "prompt": "La collecte consiste à rassembler le ___ de documents et d'informations sur le sujet.",
             "options": [
-              "Rassembler le maximum de documents et d'informations sur le sujet",
-              "Écrire directement la conclusion de la recherche",
-              "Choisir un seul document et ignorer les autres",
-              "Inventer les informations manquantes"
+              "maximum",
+              "minimum",
+              "quart",
+              "dixième"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Plus l'historien réunit de sources, plus sa reconstitution sera solide."
@@ -669,16 +661,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Pendant la collecte, l'historien ne néglige aucune source : écrites, orales, archéologiques, audiovisuelles.\nToutes peuvent apporter une information utile.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q6",
-            "type": "mcq",
-            "prompt": "Pendant la collecte, quelles sources l'historien doit-il utiliser ?",
+            "type": "true_false",
+            "prompt": "Pendant la collecte, l'historien utilise uniquement les sources écrites.",
             "options": [
-              "Uniquement les sources écrites",
-              "Toutes les sources disponibles, sans en négliger aucune",
-              "Uniquement les sources orales",
-              "Uniquement les sources les plus récentes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Aucune source n'est à négliger dans la recherche historique."
+            "explanation": "Faux : il utilise toutes les sources disponibles (écrites, orales, archéologiques, audiovisuelles), sans en négliger aucune."
           }
         },
         {
@@ -719,16 +709,16 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q2",
-          "type": "mcq",
-          "prompt": "Quelle étape vient juste après la collecte des données ?",
+          "type": "fill_words",
+          "prompt": "Juste après la collecte des données vient la ___ des données.",
           "options": [
-            "La synthèse historique",
-            "Le choix du thème",
-            "L'interprétation",
-            "Le traitement (la critique) des données"
+            "critique",
+            "synthèse",
+            "conclusion",
+            "publication"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Après avoir rassemblé les documents, on les critique."
+          "correctAnswerIndex": 0,
+          "explanation": "L'ordre est : collecte, critique, interprétation, synthèse."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q3",
@@ -758,29 +748,27 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q5",
-          "type": "mcq",
-          "prompt": "En quoi consiste la collecte des données ?",
+          "type": "fill_words",
+          "prompt": "La collecte consiste à rassembler le ___ de documents et d'informations sur le sujet.",
           "options": [
-            "Rassembler le maximum de documents et d'informations sur le sujet",
-            "Écrire directement la conclusion de la recherche",
-            "Choisir un seul document et ignorer les autres",
-            "Inventer les informations manquantes"
+            "maximum",
+            "minimum",
+            "quart",
+            "dixième"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Plus l'historien réunit de sources, plus sa reconstitution sera solide."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q6",
-          "type": "mcq",
-          "prompt": "Pendant la collecte, quelles sources l'historien doit-il utiliser ?",
+          "type": "true_false",
+          "prompt": "Pendant la collecte, l'historien utilise uniquement les sources écrites.",
           "options": [
-            "Uniquement les sources écrites",
-            "Toutes les sources disponibles, sans en négliger aucune",
-            "Uniquement les sources orales",
-            "Uniquement les sources les plus récentes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Aucune source n'est à négliger dans la recherche historique."
+          "explanation": "Faux : il utilise toutes les sources disponibles (écrites, orales, archéologiques, audiovisuelles), sans en négliger aucune."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p03_q7",
@@ -846,16 +834,16 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "La critique externe porte sur la forme du document :\n• sa nature et son origine ;\n• son auteur (qui, pourquoi, témoin ou acteur) ;\n• sa date et son contexte.\nElle établit l'authenticité du document.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q2",
-            "type": "mcq",
-            "prompt": "Sur quoi porte la critique externe ?",
+            "type": "fill_words",
+            "prompt": "La critique ___ porte sur la forme du document : auteur, date, origine, authenticité.",
             "options": [
-              "Sur le fond du document : l'exactitude des informations",
-              "Sur la longueur du document",
-              "Sur la beauté de l'écriture du document",
-              "Sur la forme du document : auteur, date, origine, authenticité"
+              "externe",
+              "interne",
+              "positive",
+              "sévère"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Externe = la forme et l'origine du document."
+            "correctAnswerIndex": 0,
+            "explanation": "Critique externe : la forme (auteur, date, origine). Critique interne : le fond (exactitude des informations)."
           }
         },
         {
@@ -888,15 +876,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Un anachronisme consiste à attribuer à une époque une chose qui appartient à une autre.\nExemple : parler de téléphone au XVe siècle.\nLa date du document est donc très importante.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un anachronisme ?",
+            "type": "fill_words",
+            "prompt": "Un ___ consiste à attribuer à une époque une chose qui appartient à une autre.",
             "options": [
-              "Raconter les faits dans l'ordre chronologique",
-              "Dater précisément un document grâce au carbone 14",
-              "Attribuer à une époque une chose qui appartient à une autre",
-              "Comparer deux documents de la même époque"
+              "anachronisme",
+              "pléonasme",
+              "néologisme",
+              "témoignage"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ana-chronisme = « hors du temps » : une erreur de date."
           }
         },
@@ -930,16 +918,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Pour vérifier une information, on la compare avec d'autres documents.\nSi plusieurs sources indépendantes concordent, l'information est plus sûre.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q6",
-            "type": "mcq",
-            "prompt": "Comment l'historien vérifie-t-il l'exactitude d'une information ?",
+            "type": "true_false",
+            "prompt": "Pour vérifier une information, l'historien la compare avec d'autres documents indépendants.",
             "options": [
-              "En la croyant si elle est bien écrite",
-              "En la recopiant plusieurs fois",
-              "En demandant l'avis d'un ami",
-              "En la comparant avec d'autres documents indépendants"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le croisement des sources est la base de la critique interne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : si plusieurs documents indépendants disent la même chose, l'information est plus sûre."
           }
         },
         {
@@ -980,16 +966,16 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q2",
-          "type": "mcq",
-          "prompt": "Sur quoi porte la critique externe ?",
+          "type": "fill_words",
+          "prompt": "La critique ___ porte sur la forme du document : auteur, date, origine, authenticité.",
           "options": [
-            "Sur le fond du document : l'exactitude des informations",
-            "Sur la longueur du document",
-            "Sur la beauté de l'écriture du document",
-            "Sur la forme du document : auteur, date, origine, authenticité"
+            "externe",
+            "interne",
+            "positive",
+            "sévère"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Externe = la forme et l'origine du document."
+          "correctAnswerIndex": 0,
+          "explanation": "Critique externe : la forme (auteur, date, origine). Critique interne : le fond (exactitude des informations)."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q3",
@@ -1006,15 +992,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un anachronisme ?",
+          "type": "fill_words",
+          "prompt": "Un ___ consiste à attribuer à une époque une chose qui appartient à une autre.",
           "options": [
-            "Raconter les faits dans l'ordre chronologique",
-            "Dater précisément un document grâce au carbone 14",
-            "Attribuer à une époque une chose qui appartient à une autre",
-            "Comparer deux documents de la même époque"
+            "anachronisme",
+            "pléonasme",
+            "néologisme",
+            "témoignage"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ana-chronisme = « hors du temps » : une erreur de date."
         },
         {
@@ -1032,16 +1018,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q6",
-          "type": "mcq",
-          "prompt": "Comment l'historien vérifie-t-il l'exactitude d'une information ?",
+          "type": "true_false",
+          "prompt": "Pour vérifier une information, l'historien la compare avec d'autres documents indépendants.",
           "options": [
-            "En la croyant si elle est bien écrite",
-            "En la recopiant plusieurs fois",
-            "En demandant l'avis d'un ami",
-            "En la comparant avec d'autres documents indépendants"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le croisement des sources est la base de la critique interne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : si plusieurs documents indépendants disent la même chose, l'information est plus sûre."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p04_q7",
@@ -1087,15 +1071,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "L'interprétation consiste à tirer de chaque document toutes les informations utiles, pour donner un sens aux événements et aux objets du passé.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q1",
-            "type": "mcq",
-            "prompt": "En quoi consiste l'interprétation des documents ?",
+            "type": "fill_words",
+            "prompt": "Interpréter les documents, c'est leur donner un ___ en tirant toutes les informations utiles.",
             "options": [
-              "Rassembler le maximum de documents",
-              "Donner un sens aux documents en tirant toutes les informations utiles",
-              "Vérifier la date et l'auteur du document",
-              "Choisir le thème de la recherche"
+              "sens",
+              "titre",
+              "prix",
+              "numéro"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Interpréter, c'est faire parler le document : lui donner un sens."
           }
         },
@@ -1150,15 +1134,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "La synthèse historique est la reconstitution des faits.\nC'est la dernière étape et le résultat de toute la démarche de l'historien.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la dernière étape de la démarche de l'historien ?",
+            "type": "fill_words",
+            "prompt": "La dernière étape de la démarche de l'historien est la ___ historique.",
             "options": [
-              "La collecte des données",
-              "La critique externe",
-              "La synthèse historique",
-              "Le choix du thème"
+              "synthèse",
+              "collecte",
+              "critique",
+              "recherche"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La synthèse reconstitue les faits : elle conclut la démarche."
           }
         },
@@ -1192,16 +1176,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "La synthèse est le résultat vérifié de toute la démarche.\nElle est retenue comme vérité historique et peut servir à son tour de document de référence.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q6",
-            "type": "mcq",
-            "prompt": "Que devient la synthèse historique une fois réalisée ?",
+            "type": "true_false",
+            "prompt": "Une fois réalisée, la synthèse historique n'est qu'un brouillon sans valeur.",
             "options": [
-              "Un brouillon sans valeur",
-              "Une légende transmise par les griots",
-              "Une vérité historique qui peut servir de référence",
-              "Un document à détruire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Fruit d'une démarche rigoureuse, la synthèse devient une référence."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la synthèse devient une vérité historique qui peut servir de référence."
           }
         },
         {
@@ -1229,15 +1211,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q1",
-          "type": "mcq",
-          "prompt": "En quoi consiste l'interprétation des documents ?",
+          "type": "fill_words",
+          "prompt": "Interpréter les documents, c'est leur donner un ___ en tirant toutes les informations utiles.",
           "options": [
-            "Rassembler le maximum de documents",
-            "Donner un sens aux documents en tirant toutes les informations utiles",
-            "Vérifier la date et l'auteur du document",
-            "Choisir le thème de la recherche"
+            "sens",
+            "titre",
+            "prix",
+            "numéro"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Interpréter, c'est faire parler le document : lui donner un sens."
         },
         {
@@ -1268,15 +1250,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la dernière étape de la démarche de l'historien ?",
+          "type": "fill_words",
+          "prompt": "La dernière étape de la démarche de l'historien est la ___ historique.",
           "options": [
-            "La collecte des données",
-            "La critique externe",
-            "La synthèse historique",
-            "Le choix du thème"
+            "synthèse",
+            "collecte",
+            "critique",
+            "recherche"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La synthèse reconstitue les faits : elle conclut la démarche."
         },
         {
@@ -1294,16 +1276,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q6",
-          "type": "mcq",
-          "prompt": "Que devient la synthèse historique une fois réalisée ?",
+          "type": "true_false",
+          "prompt": "Une fois réalisée, la synthèse historique n'est qu'un brouillon sans valeur.",
           "options": [
-            "Un brouillon sans valeur",
-            "Une légende transmise par les griots",
-            "Une vérité historique qui peut servir de référence",
-            "Un document à détruire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Fruit d'une démarche rigoureuse, la synthèse devient une référence."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la synthèse devient une vérité historique qui peut servir de référence."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p05_q7",
@@ -1390,16 +1370,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Pour l'historien Joseph Ki-Zerbo, la tradition orale est une source aussi respectable que les écrits, même si elle est en général moins précise.\nLe vrai problème est de trouver une méthode pour sélectionner les traditions dignes de foi.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q3",
-            "type": "mcq",
-            "prompt": "Selon Joseph Ki-Zerbo, comment considérer la tradition orale ?",
+            "type": "true_false",
+            "prompt": "Selon Joseph Ki-Zerbo, la tradition orale est une source respectable, même si elle est souvent moins précise que les écrits.",
             "options": [
-              "Comme une source sans aucune valeur historique",
-              "Comme une source respectable, quoique souvent moins précise que les écrits",
-              "Comme une source plus précise que tous les écrits",
-              "Comme une source à utiliser sans aucune vérification"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ki-Zerbo défend la tradition orale tout en reconnaissant ses limites."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle a de la valeur, mais elle doit être critiquée comme toute source."
           }
         },
         {
@@ -1432,15 +1410,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "L'archéologie apporte beaucoup à l'histoire africaine, mais elle souffre d'un manque de moyens financiers et humains, et le climat humide abîme les vestiges.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q5",
-            "type": "mcq",
-            "prompt": "De quoi souffre l'archéologie en Afrique ?",
+            "type": "fill_words",
+            "prompt": "L'archéologie en Afrique souffre d'un manque de moyens financiers et ___.",
             "options": [
-              "D'un excès de chercheurs et de financements",
-              "De l'absence totale de vestiges",
-              "De l'interdiction des fouilles par l'ONU",
-              "D'un manque de moyens financiers et humains"
+              "humains",
+              "religieux",
+              "militaires",
+              "politiques"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les fouilles coûtent cher et les moyens manquent."
           }
         },
@@ -1474,15 +1452,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
           "paragraphText": "Le bon historien est impartial : il ne prend pas parti et dit toute la vérité.\nIl croise toutes les sources et les soumet à la critique, sans préférer celles qui flattent son camp.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q7",
-            "type": "mcq",
-            "prompt": "Quelle qualité doit avoir le bon historien ?",
+            "type": "fill_words",
+            "prompt": "La qualité essentielle du bon historien est l'___.",
             "options": [
-              "La partialité en faveur de son peuple",
-              "La crédulité envers tous les témoignages",
-              "Le rejet systématique des sources orales",
-              "L'impartialité"
+              "impartialité",
+              "imagination",
+              "éloquence",
+              "obéissance"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'impartialité est la première qualité de l'historien."
           }
         }
@@ -1516,16 +1494,14 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q3",
-          "type": "mcq",
-          "prompt": "Selon Joseph Ki-Zerbo, comment considérer la tradition orale ?",
+          "type": "true_false",
+          "prompt": "Selon Joseph Ki-Zerbo, la tradition orale est une source respectable, même si elle est souvent moins précise que les écrits.",
           "options": [
-            "Comme une source sans aucune valeur historique",
-            "Comme une source respectable, quoique souvent moins précise que les écrits",
-            "Comme une source plus précise que tous les écrits",
-            "Comme une source à utiliser sans aucune vérification"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ki-Zerbo défend la tradition orale tout en reconnaissant ses limites."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle a de la valeur, mais elle doit être critiquée comme toute source."
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q4",
@@ -1542,15 +1518,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q5",
-          "type": "mcq",
-          "prompt": "De quoi souffre l'archéologie en Afrique ?",
+          "type": "fill_words",
+          "prompt": "L'archéologie en Afrique souffre d'un manque de moyens financiers et ___.",
           "options": [
-            "D'un excès de chercheurs et de financements",
-            "De l'absence totale de vestiges",
-            "De l'interdiction des fouilles par l'ONU",
-            "D'un manque de moyens financiers et humains"
+            "humains",
+            "religieux",
+            "militaires",
+            "politiques"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les fouilles coûtent cher et les moyens manquent."
         },
         {
@@ -1568,15 +1544,15 @@ export const HIST_2DE_L02_METHODES_ETUDE_HISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l02_methodes_etude_histoire_p06_q7",
-          "type": "mcq",
-          "prompt": "Quelle qualité doit avoir le bon historien ?",
+          "type": "fill_words",
+          "prompt": "La qualité essentielle du bon historien est l'___.",
           "options": [
-            "La partialité en faveur de son peuple",
-            "La crédulité envers tous les témoignages",
-            "Le rejet systématique des sources orales",
-            "L'impartialité"
+            "impartialité",
+            "imagination",
+            "éloquence",
+            "obéissance"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'impartialité est la première qualité de l'historien."
         }
       ]

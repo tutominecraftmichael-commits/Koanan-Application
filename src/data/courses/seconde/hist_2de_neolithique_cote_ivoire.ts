@@ -64,13 +64,13 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "« Néolithique » vient du grec neos (nouveau) et lithos (pierre).\nIl signifie donc « pierre nouvelle ».",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q2",
-            "type": "mcq",
-            "prompt": "Que signifie le mot « néolithique » ?",
+            "type": "fill_words",
+            "prompt": "Le mot « néolithique » signifie pierre ___.",
             "options": [
-              "Pierre nouvelle",
-              "Pierre ancienne",
-              "Terre cultivée",
-              "Feu domestiqué"
+              "nouvelle",
+              "ancienne",
+              "précieuse",
+              "taillée"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Neos = nouveau, lithos = pierre."
@@ -85,15 +85,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Selon le programme, en Côte d'Ivoire, le néolithique s'étend d'environ -8000 à -1500 ans.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les bornes du néolithique en Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, le néolithique va d'environ -8000 à environ ___ ans.",
             "options": [
-              "D'environ -3000 à l'an 1000",
-              "Du VIIe au XVe siècle",
-              "D'environ -2 millions à -8000 ans",
-              "D'environ -8000 à -1500 ans"
+              "-1500",
+              "-3000",
+              "-500",
+              "1000"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le cours retient -8000 à -1500 ans pour le néolithique ivoirien."
           }
         },
@@ -106,16 +106,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "On parle de « révolution néolithique » car le mode de vie des hommes change profondément : ils produisent leur nourriture et se fixent.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi parle-t-on de « révolution » néolithique ?",
+            "type": "true_false",
+            "prompt": "On parle de « révolution » néolithique parce que le mode de vie des hommes change profondément.",
             "options": [
-              "Parce que les hommes renversent leurs rois",
-              "Parce que le mode de vie des hommes change profondément",
-              "Parce que l'écriture est inventée à ce moment",
-              "Parce que la Terre change d'orbite autour du Soleil"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le mot révolution désigne ici un changement profond du mode de vie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les hommes deviennent agriculteurs, éleveurs et sédentaires."
           }
         },
         {
@@ -198,42 +196,40 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q2",
-          "type": "mcq",
-          "prompt": "Que signifie le mot « néolithique » ?",
+          "type": "fill_words",
+          "prompt": "Le mot « néolithique » signifie pierre ___.",
           "options": [
-            "Pierre nouvelle",
-            "Pierre ancienne",
-            "Terre cultivée",
-            "Feu domestiqué"
+            "nouvelle",
+            "ancienne",
+            "précieuse",
+            "taillée"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Neos = nouveau, lithos = pierre."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les bornes du néolithique en Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, le néolithique va d'environ -8000 à environ ___ ans.",
           "options": [
-            "D'environ -3000 à l'an 1000",
-            "Du VIIe au XVe siècle",
-            "D'environ -2 millions à -8000 ans",
-            "D'environ -8000 à -1500 ans"
+            "-1500",
+            "-3000",
+            "-500",
+            "1000"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le cours retient -8000 à -1500 ans pour le néolithique ivoirien."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi parle-t-on de « révolution » néolithique ?",
+          "type": "true_false",
+          "prompt": "On parle de « révolution » néolithique parce que le mode de vie des hommes change profondément.",
           "options": [
-            "Parce que les hommes renversent leurs rois",
-            "Parce que le mode de vie des hommes change profondément",
-            "Parce que l'écriture est inventée à ce moment",
-            "Parce que la Terre change d'orbite autour du Soleil"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le mot révolution désigne ici un changement profond du mode de vie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les hommes deviennent agriculteurs, éleveurs et sédentaires."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p01_q5",
@@ -303,16 +299,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Un amas de coquillages est un grand tas de coquilles accumulées par les hommes.\nOn en trouve sur le littoral ivoirien.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q1",
-            "type": "mcq",
-            "prompt": "Où trouve-t-on les amas de coquillages du néolithique ivoirien ?",
+            "type": "true_false",
+            "prompt": "Les amas de coquillages du néolithique ivoirien se trouvent dans les savanes du nord.",
             "options": [
-              "Dans les savanes du nord",
-              "Sur les montagnes de l'ouest",
-              "Sur le littoral",
-              "Au bord du fleuve Niger"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les amas de coquillages sont sur la côte, près de la mer et des lagunes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils se trouvent sur le littoral, par exemple à Dabou."
           }
         },
         {
@@ -387,8 +381,8 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Des haches polies ont été trouvées dans le sud, notamment à Loviguié, Toupa et Divo.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans quelle localité a-t-on trouvé des haches polies néolithiques ?",
+            "type": "fill_words",
+            "prompt": "Des haches polies du néolithique ont été trouvées dans la localité de ___.",
             "options": [
               "Divo",
               "Grand-Bassam",
@@ -408,13 +402,13 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "La croyance populaire appelle les haches polies « pierres de foudre ».\nC'est une erreur : ce sont des outils fabriqués par les hommes du néolithique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q6",
-            "type": "mcq",
-            "prompt": "Que sont réellement les « pierres de foudre » ?",
+            "type": "fill_words",
+            "prompt": "Les « pierres de foudre » sont en réalité des haches ___ fabriquées par les hommes.",
             "options": [
-              "Des haches polies fabriquées par les hommes",
-              "Des pierres tombées du ciel pendant l'orage",
-              "Des météorites venues de l'espace",
-              "Des cailloux roulés par les rivières"
+              "polies",
+              "volcaniques",
+              "célestes",
+              "magiques"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les « pierres de foudre » sont des haches polies néolithiques."
@@ -445,16 +439,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q1",
-          "type": "mcq",
-          "prompt": "Où trouve-t-on les amas de coquillages du néolithique ivoirien ?",
+          "type": "true_false",
+          "prompt": "Les amas de coquillages du néolithique ivoirien se trouvent dans les savanes du nord.",
           "options": [
-            "Dans les savanes du nord",
-            "Sur les montagnes de l'ouest",
-            "Sur le littoral",
-            "Au bord du fleuve Niger"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les amas de coquillages sont sur la côte, près de la mer et des lagunes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils se trouvent sur le littoral, par exemple à Dabou."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q2",
@@ -497,8 +489,8 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans quelle localité a-t-on trouvé des haches polies néolithiques ?",
+          "type": "fill_words",
+          "prompt": "Des haches polies du néolithique ont été trouvées dans la localité de ___.",
           "options": [
             "Divo",
             "Grand-Bassam",
@@ -510,13 +502,13 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p02_q6",
-          "type": "mcq",
-          "prompt": "Que sont réellement les « pierres de foudre » ?",
+          "type": "fill_words",
+          "prompt": "Les « pierres de foudre » sont en réalité des haches ___ fabriquées par les hommes.",
           "options": [
-            "Des haches polies fabriquées par les hommes",
-            "Des pierres tombées du ciel pendant l'orage",
-            "Des météorites venues de l'espace",
-            "Des cailloux roulés par les rivières"
+            "polies",
+            "volcaniques",
+            "célestes",
+            "magiques"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les « pierres de foudre » sont des haches polies néolithiques."
@@ -605,15 +597,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "À Odienné, au nord-ouest, on a découvert de grandes dalles de pierre.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel vestige caractérise le site d'Odienné ?",
+            "type": "fill_words",
+            "prompt": "Le site néolithique d'Odienné est caractérisé par de grandes ___.",
             "options": [
-              "Des amas de coquillages",
-              "Des haches en roches vertes",
-              "De grandes dalles",
-              "Des gravures sur des pirogues"
+              "dalles",
+              "pyramides",
+              "statues",
+              "pirogues"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Odienné est connu pour ses grandes dalles."
           }
         },
@@ -626,15 +618,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "L'art rupestre, ce sont des dessins ou gravures réalisés sur des rochers ou les parois des grottes.\nOn en trouve à Man et à Daloa.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p03_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une gravure rupestre ?",
+            "type": "fill_words",
+            "prompt": "Une gravure ___ est un dessin gravé sur un rocher.",
             "options": [
-              "Un texte écrit sur du papyrus",
-              "Un bijou en perles de verre",
-              "Une poterie décorée de motifs",
-              "Un dessin gravé sur un rocher"
+              "rupestre",
+              "murale",
+              "numérique",
+              "sacrée"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Rupestre vient du latin rupes, le rocher."
           }
         },
@@ -689,16 +681,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Les sites néolithiques sont répartis sur tout le territoire : au sud, au centre, au nord et à l'ouest.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p03_q7",
-            "type": "mcq",
-            "prompt": "« Les sites du néolithique ivoirien sont seulement au sud. » Est-ce exact ?",
+            "type": "true_false",
+            "prompt": "Les sites du néolithique ivoirien se trouvent seulement au sud.",
             "options": [
-              "Oui : aucun vestige n'a été trouvé ailleurs",
-              "Non : on en trouve aussi au centre, au nord et à l'ouest",
-              "Oui : le nord était recouvert par la mer",
-              "Non : ils sont tous situés à l'étranger"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les vestiges couvrent l'ensemble du territoire ivoirien."
+            "explanation": "Faux : on en trouve aussi au centre (Bouaké, Toumodi), au nord (Korhogo) et à l'ouest (Odienné)."
           }
         }
       ],
@@ -731,28 +721,28 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel vestige caractérise le site d'Odienné ?",
+          "type": "fill_words",
+          "prompt": "Le site néolithique d'Odienné est caractérisé par de grandes ___.",
           "options": [
-            "Des amas de coquillages",
-            "Des haches en roches vertes",
-            "De grandes dalles",
-            "Des gravures sur des pirogues"
+            "dalles",
+            "pyramides",
+            "statues",
+            "pirogues"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Odienné est connu pour ses grandes dalles."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p03_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une gravure rupestre ?",
+          "type": "fill_words",
+          "prompt": "Une gravure ___ est un dessin gravé sur un rocher.",
           "options": [
-            "Un texte écrit sur du papyrus",
-            "Un bijou en perles de verre",
-            "Une poterie décorée de motifs",
-            "Un dessin gravé sur un rocher"
+            "rupestre",
+            "murale",
+            "numérique",
+            "sacrée"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Rupestre vient du latin rupes, le rocher."
         },
         {
@@ -783,16 +773,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p03_q7",
-          "type": "mcq",
-          "prompt": "« Les sites du néolithique ivoirien sont seulement au sud. » Est-ce exact ?",
+          "type": "true_false",
+          "prompt": "Les sites du néolithique ivoirien se trouvent seulement au sud.",
           "options": [
-            "Oui : aucun vestige n'a été trouvé ailleurs",
-            "Non : on en trouve aussi au centre, au nord et à l'ouest",
-            "Oui : le nord était recouvert par la mer",
-            "Non : ils sont tous situés à l'étranger"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les vestiges couvrent l'ensemble du territoire ivoirien."
+          "explanation": "Faux : on en trouve aussi au centre (Bouaké, Toumodi), au nord (Korhogo) et à l'ouest (Odienné)."
         }
       ]
     },
@@ -824,13 +812,13 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Au néolithique, un changement du climat favorise l'apparition et le développement de nouvelles plantes.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q1",
-            "type": "mcq",
-            "prompt": "Quel phénomène naturel favorise l'apparition de nouvelles plantes au néolithique ?",
+            "type": "fill_words",
+            "prompt": "Au néolithique, un changement du ___ favorise l'apparition de nouvelles plantes.",
             "options": [
-              "Un changement du climat",
-              "Une éruption volcanique géante",
-              "La chute d'une météorite",
-              "Un tremblement de terre"
+              "climat",
+              "relief",
+              "calendrier",
+              "roi"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le climat devient plus favorable à de nouvelles cultures."
@@ -866,16 +854,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Domestiquer un animal, c'est l'apprivoiser et le faire vivre auprès des hommes pour l'élever.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q3",
-            "type": "mcq",
-            "prompt": "Que signifie « domestiquer un animal » ?",
+            "type": "true_false",
+            "prompt": "Domestiquer un animal, c'est l'apprivoiser pour l'élever auprès des hommes.",
             "options": [
-              "Le chasser pour se nourrir de sa viande",
-              "Le peindre sur les parois des grottes",
-              "L'apprivoiser pour l'élever auprès des hommes",
-              "Le vénérer comme un dieu protecteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La domestication est la base de l'élevage."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chèvres, moutons et bœufs sont domestiqués au néolithique."
           }
         },
         {
@@ -929,15 +915,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Avec plus de nourriture et une vie sédentaire, la population augmente fortement : c'est un boom démographique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un « boom démographique » ?",
+            "type": "fill_words",
+            "prompt": "Un « boom démographique » est une forte ___ de la population.",
             "options": [
-              "Une explosion de volcan",
-              "Une forte baisse des naissances",
-              "Un départ massif vers l'étranger",
-              "Une forte augmentation de la population"
+              "augmentation",
+              "baisse",
+              "migration",
+              "maladie"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Démographique se rapporte à la population."
           }
         },
@@ -966,13 +952,13 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q1",
-          "type": "mcq",
-          "prompt": "Quel phénomène naturel favorise l'apparition de nouvelles plantes au néolithique ?",
+          "type": "fill_words",
+          "prompt": "Au néolithique, un changement du ___ favorise l'apparition de nouvelles plantes.",
           "options": [
-            "Un changement du climat",
-            "Une éruption volcanique géante",
-            "La chute d'une météorite",
-            "Un tremblement de terre"
+            "climat",
+            "relief",
+            "calendrier",
+            "roi"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le climat devient plus favorable à de nouvelles cultures."
@@ -992,16 +978,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q3",
-          "type": "mcq",
-          "prompt": "Que signifie « domestiquer un animal » ?",
+          "type": "true_false",
+          "prompt": "Domestiquer un animal, c'est l'apprivoiser pour l'élever auprès des hommes.",
           "options": [
-            "Le chasser pour se nourrir de sa viande",
-            "Le peindre sur les parois des grottes",
-            "L'apprivoiser pour l'élever auprès des hommes",
-            "Le vénérer comme un dieu protecteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La domestication est la base de l'élevage."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chèvres, moutons et bœufs sont domestiqués au néolithique."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q4",
@@ -1031,15 +1015,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p04_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un « boom démographique » ?",
+          "type": "fill_words",
+          "prompt": "Un « boom démographique » est une forte ___ de la population.",
           "options": [
-            "Une explosion de volcan",
-            "Une forte baisse des naissances",
-            "Un départ massif vers l'étranger",
-            "Une forte augmentation de la population"
+            "augmentation",
+            "baisse",
+            "migration",
+            "maladie"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Démographique se rapporte à la population."
         },
         {
@@ -1105,16 +1089,16 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "L'agriculture néolithique porte sur des céréales et des tubercules, comme l'igname.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces aliments est un tubercule ?",
+            "type": "fill_words",
+            "prompt": "L'___ est un tubercule.",
             "options": [
-              "Le mil",
-              "Le riz",
-              "Le sorgho",
-              "L'igname"
+              "igname",
+              "orge",
+              "avoine",
+              "arachide"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'igname est un tubercule ; le mil, le riz et le sorgho sont des céréales."
+            "correctAnswerIndex": 0,
+            "explanation": "L'igname est un tubercule (elle pousse sous terre) ; l'orge et l'avoine sont des céréales, l'arachide est une graine."
           }
         },
         {
@@ -1147,16 +1131,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "La faucille est un outil à lame courbe qui sert à couper les épis de céréales lors de la récolte.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q4",
-            "type": "mcq",
-            "prompt": "À quoi sert une faucille ?",
+            "type": "true_false",
+            "prompt": "La faucille sert à broyer les grains en farine.",
             "options": [
-              "À broyer les grains en farine",
-              "À polir les haches de pierre",
-              "À couper les épis lors de la récolte",
-              "À allumer le feu par frottement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La faucille est l'outil de la moisson."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la faucille sert à couper les épis lors de la récolte ; ce sont le pilon et le mortier qui broient les grains."
           }
         },
         {
@@ -1189,15 +1171,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Le troc est un échange direct d'un produit contre un autre, sans utiliser de monnaie.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le troc ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est un échange de produits sans monnaie.",
             "options": [
-              "Un achat payé en pièces d'or",
-              "Un impôt payé au chef du village",
-              "Un échange de produits sans monnaie",
-              "Un prêt d'argent avec intérêt"
+              "troc",
+              "prêt",
+              "salaire",
+              "marché"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le troc est la première forme de commerce."
           }
         },
@@ -1239,16 +1221,16 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces aliments est un tubercule ?",
+          "type": "fill_words",
+          "prompt": "L'___ est un tubercule.",
           "options": [
-            "Le mil",
-            "Le riz",
-            "Le sorgho",
-            "L'igname"
+            "igname",
+            "orge",
+            "avoine",
+            "arachide"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'igname est un tubercule ; le mil, le riz et le sorgho sont des céréales."
+          "correctAnswerIndex": 0,
+          "explanation": "L'igname est un tubercule (elle pousse sous terre) ; l'orge et l'avoine sont des céréales, l'arachide est une graine."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q3",
@@ -1265,16 +1247,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q4",
-          "type": "mcq",
-          "prompt": "À quoi sert une faucille ?",
+          "type": "true_false",
+          "prompt": "La faucille sert à broyer les grains en farine.",
           "options": [
-            "À broyer les grains en farine",
-            "À polir les haches de pierre",
-            "À couper les épis lors de la récolte",
-            "À allumer le feu par frottement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La faucille est l'outil de la moisson."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la faucille sert à couper les épis lors de la récolte ; ce sont le pilon et le mortier qui broient les grains."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q5",
@@ -1291,15 +1271,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p05_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le troc ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est un échange de produits sans monnaie.",
           "options": [
-            "Un achat payé en pièces d'or",
-            "Un impôt payé au chef du village",
-            "Un échange de produits sans monnaie",
-            "Un prêt d'argent avec intérêt"
+            "troc",
+            "prêt",
+            "salaire",
+            "marché"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le troc est la première forme de commerce."
         },
         {
@@ -1366,13 +1346,13 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Sédentarisés, les hommes construisent des villages près de leurs champs.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q2",
-            "type": "mcq",
-            "prompt": "Où les hommes du néolithique s'installent-ils ?",
+            "type": "fill_words",
+            "prompt": "Au néolithique, les hommes s'installent dans des ___ près de leurs champs.",
             "options": [
-              "Dans des villages près de leurs champs",
-              "Sur des navires le long des côtes",
-              "Dans des tentes qu'ils déplacent chaque jour",
-              "Uniquement dans des grottes profondes"
+              "villages",
+              "grottes",
+              "navires",
+              "tentes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le village est la forme d'habitat du néolithique."
@@ -1387,15 +1367,15 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Une chefferie est un groupe de villages ou de familles dirigé par un chef.\nLes premières chefferies apparaissent au néolithique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une chefferie ?",
+            "type": "fill_words",
+            "prompt": "Une ___ est un groupe dirigé par un chef.",
             "options": [
-              "Une assemblée de tous les citoyens",
-              "Un groupe dirigé par un chef",
-              "Un empire gouverné par un pharaon",
-              "Une association de marchands"
+              "chefferie",
+              "assemblée",
+              "foule",
+              "coopérative"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La chefferie est une organisation politique simple autour d'un chef."
           }
         },
@@ -1429,16 +1409,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Les hommes du néolithique enterrent leurs morts dans des sépultures.\nCela montre des croyances religieuses.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q5",
-            "type": "mcq",
-            "prompt": "Que montrent les sépultures du néolithique ?",
+            "type": "true_false",
+            "prompt": "Les sépultures du néolithique montrent l'existence de croyances religieuses.",
             "options": [
-              "L'invention de l'écriture",
-              "L'usage de la monnaie",
-              "La pratique de la traite",
-              "L'existence de croyances religieuses"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Enterrer ses morts témoigne de croyances."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : enterrer les morts avec soin montre une croyance en une vie après la mort."
           }
         },
         {
@@ -1500,28 +1478,28 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q2",
-          "type": "mcq",
-          "prompt": "Où les hommes du néolithique s'installent-ils ?",
+          "type": "fill_words",
+          "prompt": "Au néolithique, les hommes s'installent dans des ___ près de leurs champs.",
           "options": [
-            "Dans des villages près de leurs champs",
-            "Sur des navires le long des côtes",
-            "Dans des tentes qu'ils déplacent chaque jour",
-            "Uniquement dans des grottes profondes"
+            "villages",
+            "grottes",
+            "navires",
+            "tentes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le village est la forme d'habitat du néolithique."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une chefferie ?",
+          "type": "fill_words",
+          "prompt": "Une ___ est un groupe dirigé par un chef.",
           "options": [
-            "Une assemblée de tous les citoyens",
-            "Un groupe dirigé par un chef",
-            "Un empire gouverné par un pharaon",
-            "Une association de marchands"
+            "chefferie",
+            "assemblée",
+            "foule",
+            "coopérative"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La chefferie est une organisation politique simple autour d'un chef."
         },
         {
@@ -1539,16 +1517,14 @@ export const HIST_2DE_T3_L01_NEOLITHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q5",
-          "type": "mcq",
-          "prompt": "Que montrent les sépultures du néolithique ?",
+          "type": "true_false",
+          "prompt": "Les sépultures du néolithique montrent l'existence de croyances religieuses.",
           "options": [
-            "L'invention de l'écriture",
-            "L'usage de la monnaie",
-            "La pratique de la traite",
-            "L'existence de croyances religieuses"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Enterrer ses morts témoigne de croyances."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : enterrer les morts avec soin montre une croyance en une vie après la mort."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l01_neolithique_ci_p06_q6",

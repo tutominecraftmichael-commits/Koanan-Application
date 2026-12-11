@@ -64,16 +64,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "L'Attique est une région de petites plaines entourées de montagnes.\nLes terres sont rocailleuses et peu fertiles, mais le sous-sol contient de l'argent (mines du Laurion).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle richesse le sous-sol de l'Attique contient-il ?",
+            "type": "true_false",
+            "prompt": "Le sous-sol de l'Attique contient de l'argent, extrait des mines du Laurion.",
             "options": [
-              "De l'argent, extrait des mines du Laurion",
-              "Du pétrole, extrait au Pirée",
-              "De l'or, extrait sur l'Acropole",
-              "Du charbon, extrait à Marathon"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les mines d'argent du Laurion ont enrichi Athènes."
+            "explanation": "Vrai : l'argent du Laurion a fait la richesse d'Athènes."
           }
         },
         {
@@ -85,15 +83,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Athènes s'enrichit grâce :\n• au commerce maritime, par son port du Pirée ;\n• à la monnaie et à l'argent du Laurion ;\n• aux tributs versés par les cités alliées.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p01_q3",
-            "type": "mcq",
-            "prompt": "Quel est le port d'Athènes ?",
+            "type": "fill_words",
+            "prompt": "Le port d'Athènes s'appelle le ___.",
             "options": [
-              "Marathon",
-              "Éleusis",
-              "Le Laurion",
-              "Le Pirée"
+              "Pirée",
+              "Laurion",
+              "Parthénon",
+              "Nil"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le Pirée est le port d'Athènes, centre de son commerce maritime."
           }
         },
@@ -106,15 +104,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Les métèques sont des étrangers libres installés à Athènes.\nIls travaillent (commerce, artisanat) et paient des impôts, mais ne sont pas citoyens et n'ont aucun droit politique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p01_q4",
-            "type": "mcq",
-            "prompt": "Qui sont les métèques à Athènes ?",
+            "type": "fill_words",
+            "prompt": "À Athènes, les ___ sont des étrangers libres qui n'ont pas de droits politiques.",
             "options": [
-              "Des citoyens riches qui dirigent la cité",
-              "Des étrangers libres qui n'ont pas de droits politiques",
-              "Des esclaves affranchis devenus citoyens",
-              "Des magistrats élus par l'Ecclésia"
+              "métèques",
+              "esclaves",
+              "citoyens",
+              "stratèges"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les métèques sont libres mais étrangers : ils ne votent pas."
           }
         },
@@ -198,41 +196,39 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle richesse le sous-sol de l'Attique contient-il ?",
+          "type": "true_false",
+          "prompt": "Le sous-sol de l'Attique contient de l'argent, extrait des mines du Laurion.",
           "options": [
-            "De l'argent, extrait des mines du Laurion",
-            "Du pétrole, extrait au Pirée",
-            "De l'or, extrait sur l'Acropole",
-            "Du charbon, extrait à Marathon"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les mines d'argent du Laurion ont enrichi Athènes."
+          "explanation": "Vrai : l'argent du Laurion a fait la richesse d'Athènes."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p01_q3",
-          "type": "mcq",
-          "prompt": "Quel est le port d'Athènes ?",
+          "type": "fill_words",
+          "prompt": "Le port d'Athènes s'appelle le ___.",
           "options": [
-            "Marathon",
-            "Éleusis",
-            "Le Laurion",
-            "Le Pirée"
+            "Pirée",
+            "Laurion",
+            "Parthénon",
+            "Nil"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le Pirée est le port d'Athènes, centre de son commerce maritime."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p01_q4",
-          "type": "mcq",
-          "prompt": "Qui sont les métèques à Athènes ?",
+          "type": "fill_words",
+          "prompt": "À Athènes, les ___ sont des étrangers libres qui n'ont pas de droits politiques.",
           "options": [
-            "Des citoyens riches qui dirigent la cité",
-            "Des étrangers libres qui n'ont pas de droits politiques",
-            "Des esclaves affranchis devenus citoyens",
-            "Des magistrats élus par l'Ecclésia"
+            "métèques",
+            "esclaves",
+            "citoyens",
+            "stratèges"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les métèques sont libres mais étrangers : ils ne votent pas."
         },
         {
@@ -303,15 +299,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Le mot démocratie vient du grec :\n• « dêmos » : le peuple ;\n• « kratos » : le pouvoir.\nLa démocratie est le pouvoir exercé par le peuple.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p02_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le mot « démocratie » ?",
+            "type": "fill_words",
+            "prompt": "Le mot « démocratie » signifie le pouvoir du ___.",
             "options": [
-              "Le pouvoir d'un seul homme",
-              "Le pouvoir des plus riches",
-              "Le pouvoir du peuple",
-              "Le pouvoir des prêtres"
+              "peuple",
+              "roi",
+              "prêtre",
+              "riche"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Dêmos = peuple, kratos = pouvoir."
           }
         },
@@ -366,16 +362,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "En 508-507 av. J.-C., Clisthène, considéré comme le fondateur de la démocratie :\n• répartit les citoyens en 10 tribus mêlant toute l'Attique ;\n• crée la Boulè de 500 membres tirés au sort ;\n• établit l'égalité des citoyens devant la loi (isonomie).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p02_q4",
-            "type": "mcq",
-            "prompt": "Qui est considéré comme le fondateur de la démocratie athénienne ?",
+            "type": "true_false",
+            "prompt": "Dracon est considéré comme le fondateur de la démocratie athénienne.",
             "options": [
-              "Dracon",
-              "Clisthène",
-              "Thésée",
-              "Alexandre le Grand"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Clisthène établit les institutions et l'isonomie en 508-507 av. J.-C."
+            "explanation": "Faux : le fondateur est Clisthène ; Dracon a donné les premières lois écrites, les mêmes pour tous."
           }
         },
         {
@@ -387,13 +381,13 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "L'isonomie est l'égalité de tous les citoyens devant la loi.\nC'est l'un des principes fondamentaux de la démocratie athénienne.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p02_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'isonomie ?",
+            "type": "fill_words",
+            "prompt": "L'___ est l'égalité de tous les citoyens devant la loi.",
             "options": [
-              "L'égalité de tous les citoyens devant la loi",
-              "Le droit de vote accordé aux esclaves",
-              "Le pouvoir réservé aux riches",
-              "Le bannissement d'un citoyen dangereux"
+              "isonomie",
+              "ostracisme",
+              "Ecclésia",
+              "oligarchie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Iso = égal, nomos = loi."
@@ -445,15 +439,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p02_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le mot « démocratie » ?",
+          "type": "fill_words",
+          "prompt": "Le mot « démocratie » signifie le pouvoir du ___.",
           "options": [
-            "Le pouvoir d'un seul homme",
-            "Le pouvoir des plus riches",
-            "Le pouvoir du peuple",
-            "Le pouvoir des prêtres"
+            "peuple",
+            "roi",
+            "prêtre",
+            "riche"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Dêmos = peuple, kratos = pouvoir."
         },
         {
@@ -484,26 +478,24 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p02_q4",
-          "type": "mcq",
-          "prompt": "Qui est considéré comme le fondateur de la démocratie athénienne ?",
+          "type": "true_false",
+          "prompt": "Dracon est considéré comme le fondateur de la démocratie athénienne.",
           "options": [
-            "Dracon",
-            "Clisthène",
-            "Thésée",
-            "Alexandre le Grand"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Clisthène établit les institutions et l'isonomie en 508-507 av. J.-C."
+          "explanation": "Faux : le fondateur est Clisthène ; Dracon a donné les premières lois écrites, les mêmes pour tous."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p02_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'isonomie ?",
+          "type": "fill_words",
+          "prompt": "L'___ est l'égalité de tous les citoyens devant la loi.",
           "options": [
-            "L'égalité de tous les citoyens devant la loi",
-            "Le droit de vote accordé aux esclaves",
-            "Le pouvoir réservé aux riches",
-            "Le bannissement d'un citoyen dangereux"
+            "isonomie",
+            "ostracisme",
+            "Ecclésia",
+            "oligarchie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Iso = égal, nomos = loi."
@@ -564,16 +556,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "L'Ecclésia est l'assemblée de tous les citoyens.\nElle se réunit environ 40 fois par an sur la colline de la Pnyx.\nElle vote les lois et décide de la paix et de la guerre.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'Ecclésia ?",
+            "type": "fill_words",
+            "prompt": "L'___ est l'assemblée des citoyens qui vote les lois.",
             "options": [
-              "Le conseil de 500 membres tirés au sort",
-              "Le tribunal qui juge les meurtres",
-              "L'assemblée des citoyens qui vote les lois",
-              "Le groupe des 10 stratèges"
+              "Ecclésia",
+              "Héliée",
+              "Aréopage"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'Ecclésia est l'assemblée du peuple : elle détient le pouvoir."
+            "correctAnswerIndex": 0,
+            "explanation": "L'Ecclésia vote les lois ; l'Héliée est le tribunal populaire ; l'Aréopage juge les meurtres."
           }
         },
         {
@@ -648,16 +639,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "L'Aréopage est un tribunal composé d'anciens archontes.\nIl juge les crimes de sang : les meurtres.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelles affaires l'Aréopage juge-t-il ?",
+            "type": "true_false",
+            "prompt": "L'Aréopage juge les vols de récoltes.",
             "options": [
-              "Les meurtres",
-              "Les vols de récoltes",
-              "Les dettes commerciales",
-              "Les conflits entre tribus"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'Aréopage est chargé des crimes de sang."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'Aréopage juge les meurtres."
           }
         },
         {
@@ -669,15 +658,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Les 10 stratèges sont des magistrats élus pour un an par l'Ecclésia, et rééligibles.\nIls commandent l'armée et dirigent la politique de la cité.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q6",
-            "type": "mcq",
-            "prompt": "Comment les stratèges sont-ils désignés ?",
+            "type": "fill_words",
+            "prompt": "Les stratèges sont ___ pour un an et rééligibles.",
             "options": [
-              "Ils sont tirés au sort à vie",
-              "Ils sont élus pour un an et rééligibles",
-              "Ils héritent leur charge de leur père",
-              "Ils sont nommés par le roi de Perse"
+              "élus",
+              "tirés au sort",
+              "nommés par le roi"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les stratèges sont élus, car leur fonction demande des compétences militaires."
           }
         },
@@ -706,16 +694,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'Ecclésia ?",
+          "type": "fill_words",
+          "prompt": "L'___ est l'assemblée des citoyens qui vote les lois.",
           "options": [
-            "Le conseil de 500 membres tirés au sort",
-            "Le tribunal qui juge les meurtres",
-            "L'assemblée des citoyens qui vote les lois",
-            "Le groupe des 10 stratèges"
+            "Ecclésia",
+            "Héliée",
+            "Aréopage"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'Ecclésia est l'assemblée du peuple : elle détient le pouvoir."
+          "correctAnswerIndex": 0,
+          "explanation": "L'Ecclésia vote les lois ; l'Héliée est le tribunal populaire ; l'Aréopage juge les meurtres."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q2",
@@ -758,28 +745,25 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelles affaires l'Aréopage juge-t-il ?",
+          "type": "true_false",
+          "prompt": "L'Aréopage juge les vols de récoltes.",
           "options": [
-            "Les meurtres",
-            "Les vols de récoltes",
-            "Les dettes commerciales",
-            "Les conflits entre tribus"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'Aréopage est chargé des crimes de sang."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'Aréopage juge les meurtres."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p03_q6",
-          "type": "mcq",
-          "prompt": "Comment les stratèges sont-ils désignés ?",
+          "type": "fill_words",
+          "prompt": "Les stratèges sont ___ pour un an et rééligibles.",
           "options": [
-            "Ils sont tirés au sort à vie",
-            "Ils sont élus pour un an et rééligibles",
-            "Ils héritent leur charge de leur père",
-            "Ils sont nommés par le roi de Perse"
+            "élus",
+            "tirés au sort",
+            "nommés par le roi"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les stratèges sont élus, car leur fonction demande des compétences militaires."
         },
         {
@@ -845,16 +829,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "À l'Ecclésia, chaque citoyen peut prendre la parole et proposer un amendement (une modification) aux projets de loi.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p04_q2",
-            "type": "mcq",
-            "prompt": "Que peut faire chaque citoyen lors de l'Ecclésia ?",
+            "type": "true_false",
+            "prompt": "Lors de l'Ecclésia, chaque citoyen peut prendre la parole et proposer un amendement.",
             "options": [
-              "Seulement écouter sans parler",
-              "Nommer seul les stratèges",
-              "Juger les meurtres",
-              "Prendre la parole et proposer un amendement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La liberté de parole à l'assemblée est au cœur de la démocratie athénienne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est une démocratie directe, chaque citoyen participe lui-même aux débats."
           }
         },
         {
@@ -866,15 +848,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Les décisions de l'Ecclésia sont prises à la majorité, par vote à main levée.\nElles sont immédiatement applicables.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p04_q3",
-            "type": "mcq",
-            "prompt": "Comment les décisions de l'Ecclésia sont-elles prises ?",
+            "type": "fill_words",
+            "prompt": "Les décisions de l'Ecclésia sont prises à la majorité, par vote à main ___.",
             "options": [
-              "Par décision du seul stratège",
-              "Par tirage au sort entre les propositions",
-              "À la majorité, par vote à main levée",
-              "À l'unanimité obligatoire de tous les habitants"
+              "levée",
+              "fermée",
+              "gauche",
+              "ouverte"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le vote se fait à main levée, et la majorité l'emporte."
           }
         },
@@ -908,13 +890,13 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Pour tirer au sort, les Athéniens utilisaient une machine en pierre, le klérotérion, dans laquelle on insérait des jetons portant le nom des citoyens.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p04_q5",
-            "type": "mcq",
-            "prompt": "À quoi servait le klérotérion ?",
+            "type": "fill_words",
+            "prompt": "Le ___ servait à tirer au sort les citoyens appelés à exercer une fonction.",
             "options": [
-              "À tirer au sort les citoyens appelés à exercer une fonction",
-              "À mesurer le temps de parole à l'assemblée",
-              "À compter les votes à main levée",
-              "À graver les lois dans la pierre"
+              "klérotérion",
+              "misthos",
+              "ostracon",
+              "Pirée"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le klérotérion était la machine de tirage au sort."
@@ -979,28 +961,26 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p04_q2",
-          "type": "mcq",
-          "prompt": "Que peut faire chaque citoyen lors de l'Ecclésia ?",
+          "type": "true_false",
+          "prompt": "Lors de l'Ecclésia, chaque citoyen peut prendre la parole et proposer un amendement.",
           "options": [
-            "Seulement écouter sans parler",
-            "Nommer seul les stratèges",
-            "Juger les meurtres",
-            "Prendre la parole et proposer un amendement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La liberté de parole à l'assemblée est au cœur de la démocratie athénienne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est une démocratie directe, chaque citoyen participe lui-même aux débats."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p04_q3",
-          "type": "mcq",
-          "prompt": "Comment les décisions de l'Ecclésia sont-elles prises ?",
+          "type": "fill_words",
+          "prompt": "Les décisions de l'Ecclésia sont prises à la majorité, par vote à main ___.",
           "options": [
-            "Par décision du seul stratège",
-            "Par tirage au sort entre les propositions",
-            "À la majorité, par vote à main levée",
-            "À l'unanimité obligatoire de tous les habitants"
+            "levée",
+            "fermée",
+            "gauche",
+            "ouverte"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le vote se fait à main levée, et la majorité l'emporte."
         },
         {
@@ -1018,13 +998,13 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p04_q5",
-          "type": "mcq",
-          "prompt": "À quoi servait le klérotérion ?",
+          "type": "fill_words",
+          "prompt": "Le ___ servait à tirer au sort les citoyens appelés à exercer une fonction.",
           "options": [
-            "À tirer au sort les citoyens appelés à exercer une fonction",
-            "À mesurer le temps de parole à l'assemblée",
-            "À compter les votes à main levée",
-            "À graver les lois dans la pierre"
+            "klérotérion",
+            "misthos",
+            "ostracon",
+            "Pirée"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le klérotérion était la machine de tirage au sort."
@@ -1084,16 +1064,16 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Seuls les citoyens participent à la vie politique : environ 40 000 sur 400 000 habitants, soit 10 %.\nLes femmes, les métèques et les esclaves en sont exclus.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle part de la population de l'Attique participe à la vie politique ?",
+            "type": "fill_words",
+            "prompt": "Seulement environ ___ % de la population de l'Attique participe à la vie politique.",
             "options": [
-              "Environ 50 %",
-              "Environ 10 %",
-              "Environ 90 %",
-              "La totalité"
+              "10",
+              "50",
+              "90",
+              "100"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "40 000 citoyens sur 400 000 habitants : environ 10 %."
+            "correctAnswerIndex": 0,
+            "explanation": "Environ 10 % : femmes, métèques et esclaves sont exclus de la vie politique."
           }
         },
         {
@@ -1147,15 +1127,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Le nombre de mandats n'est pas limité : un stratège peut être réélu sans fin.\nPériclès a été réélu stratège chaque année de 443 à 429 av. J.-C.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q4",
-            "type": "mcq",
-            "prompt": "Quel stratège a été réélu chaque année de 443 à 429 av. J.-C. ?",
+            "type": "fill_words",
+            "prompt": "Le stratège ___ a été réélu chaque année de 443 à 429 av. J.-C.",
             "options": [
+              "Périclès",
               "Clisthène",
               "Solon",
-              "Périclès",
               "Dracon"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Périclès a dominé la vie politique athénienne pendant près de 15 ans."
           }
         },
@@ -1189,16 +1169,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "La démocratie athénienne disparaît au IVe siècle av. J.-C., après les défaites militaires d'Athènes face à la Macédoine.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q6",
-            "type": "mcq",
-            "prompt": "À quelle époque la démocratie athénienne disparaît-elle ?",
+            "type": "true_false",
+            "prompt": "La démocratie athénienne disparaît au XIXe siècle, avec la colonisation.",
             "options": [
-              "Au XIXe siècle après J.-C., avec la colonisation",
-              "Au VIIIe siècle av. J.-C., avant sa création",
-              "Au IVe siècle av. J.-C., après des défaites militaires",
-              "Au XXe siècle, après la Seconde Guerre mondiale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les défaites face à la Macédoine mettent fin à la démocratie athénienne."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle disparaît au IVe siècle av. J.-C., après des défaites militaires."
           }
         },
         {
@@ -1226,16 +1204,16 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle part de la population de l'Attique participe à la vie politique ?",
+          "type": "fill_words",
+          "prompt": "Seulement environ ___ % de la population de l'Attique participe à la vie politique.",
           "options": [
-            "Environ 50 %",
-            "Environ 10 %",
-            "Environ 90 %",
-            "La totalité"
+            "10",
+            "50",
+            "90",
+            "100"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "40 000 citoyens sur 400 000 habitants : environ 10 %."
+          "correctAnswerIndex": 0,
+          "explanation": "Environ 10 % : femmes, métèques et esclaves sont exclus de la vie politique."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q2",
@@ -1265,15 +1243,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q4",
-          "type": "mcq",
-          "prompt": "Quel stratège a été réélu chaque année de 443 à 429 av. J.-C. ?",
+          "type": "fill_words",
+          "prompt": "Le stratège ___ a été réélu chaque année de 443 à 429 av. J.-C.",
           "options": [
+            "Périclès",
             "Clisthène",
             "Solon",
-            "Périclès",
             "Dracon"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Périclès a dominé la vie politique athénienne pendant près de 15 ans."
         },
         {
@@ -1291,16 +1269,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q6",
-          "type": "mcq",
-          "prompt": "À quelle époque la démocratie athénienne disparaît-elle ?",
+          "type": "true_false",
+          "prompt": "La démocratie athénienne disparaît au XIXe siècle, avec la colonisation.",
           "options": [
-            "Au XIXe siècle après J.-C., avec la colonisation",
-            "Au VIIIe siècle av. J.-C., avant sa création",
-            "Au IVe siècle av. J.-C., après des défaites militaires",
-            "Au XXe siècle, après la Seconde Guerre mondiale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les défaites face à la Macédoine mettent fin à la démocratie athénienne."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle disparaît au IVe siècle av. J.-C., après des défaites militaires."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p05_q7",
@@ -1407,15 +1383,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Les démocraties actuelles sont surtout représentatives : les citoyens élisent des représentants (députés, président) qui gouvernent et votent les lois en leur nom.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p06_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une démocratie représentative ?",
+            "type": "fill_words",
+            "prompt": "Dans une démocratie ___, les citoyens élisent des représentants qui décident en leur nom.",
             "options": [
-              "Un régime où tous les citoyens votent eux-mêmes chaque loi sur une colline",
-              "Un régime où un roi décide sans élection",
-              "Un régime où les citoyens élisent des représentants qui décident en leur nom",
-              "Un régime où les juges sont tirés au sort à vie"
+              "représentative",
+              "directe",
+              "absolue",
+              "athénienne"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Dans une démocratie représentative, le peuple délègue son pouvoir à des élus."
           }
         },
@@ -1428,16 +1404,14 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Aujourd'hui, le droit de vote est accordé à tous les citoyens adultes, femmes comprises.\nL'esclavage est aboli.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p06_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui distingue les démocraties actuelles de la démocratie athénienne ?",
+            "type": "true_false",
+            "prompt": "Dans les démocraties actuelles, le droit de vote est accordé à tous les adultes, femmes comprises.",
             "options": [
-              "Seuls les hommes riches peuvent voter",
-              "Les esclaves votent à la place des citoyens",
-              "Le vote est réservé aux soldats",
-              "Le droit de vote est accordé à tous les adultes, femmes comprises"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les démocraties actuelles ont étendu le vote à tous les adultes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est une grande différence avec Athènes, où les femmes étaient exclues."
           }
         },
         {
@@ -1449,15 +1423,15 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
           "paragraphText": "Les démocraties actuelles séparent les pouvoirs :\n• législatif (voter les lois) ;\n• exécutif (gouverner) ;\n• judiciaire (rendre la justice).\nAinsi, aucun pouvoir ne domine les autres.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel pouvoir est chargé de voter les lois ?",
+            "type": "fill_words",
+            "prompt": "Le pouvoir ___ est chargé de voter les lois.",
             "options": [
-              "Le pouvoir exécutif",
-              "Le pouvoir judiciaire",
-              "Le pouvoir législatif",
-              "Le pouvoir religieux"
+              "législatif",
+              "exécutif",
+              "judiciaire",
+              "religieux"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le législatif vote les lois ; l'exécutif gouverne ; le judiciaire juge."
           }
         },
@@ -1525,41 +1499,39 @@ export const HIST_2DE_T2_L03_DEMOCRATIE_ATHENIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p06_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une démocratie représentative ?",
+          "type": "fill_words",
+          "prompt": "Dans une démocratie ___, les citoyens élisent des représentants qui décident en leur nom.",
           "options": [
-            "Un régime où tous les citoyens votent eux-mêmes chaque loi sur une colline",
-            "Un régime où un roi décide sans élection",
-            "Un régime où les citoyens élisent des représentants qui décident en leur nom",
-            "Un régime où les juges sont tirés au sort à vie"
+            "représentative",
+            "directe",
+            "absolue",
+            "athénienne"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Dans une démocratie représentative, le peuple délègue son pouvoir à des élus."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p06_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui distingue les démocraties actuelles de la démocratie athénienne ?",
+          "type": "true_false",
+          "prompt": "Dans les démocraties actuelles, le droit de vote est accordé à tous les adultes, femmes comprises.",
           "options": [
-            "Seuls les hommes riches peuvent voter",
-            "Les esclaves votent à la place des citoyens",
-            "Le vote est réservé aux soldats",
-            "Le droit de vote est accordé à tous les adultes, femmes comprises"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les démocraties actuelles ont étendu le vote à tous les adultes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est une grande différence avec Athènes, où les femmes étaient exclues."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l03_democratie_athenienne_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel pouvoir est chargé de voter les lois ?",
+          "type": "fill_words",
+          "prompt": "Le pouvoir ___ est chargé de voter les lois.",
           "options": [
-            "Le pouvoir exécutif",
-            "Le pouvoir judiciaire",
-            "Le pouvoir législatif",
-            "Le pouvoir religieux"
+            "législatif",
+            "exécutif",
+            "judiciaire",
+            "religieux"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le législatif vote les lois ; l'exécutif gouverne ; le judiciaire juge."
         },
         {

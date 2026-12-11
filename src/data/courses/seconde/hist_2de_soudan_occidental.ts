@@ -65,13 +65,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Le Soudan occidental a vu naître de grands États :\n• le Ghana (Wagadou), le plus ancien ;\n• puis le Mali et le Songhaï.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel est le plus ancien grand État du Soudan occidental ?",
+            "type": "fill_words",
+            "prompt": "Le plus ancien grand État du Soudan occidental est le ___.",
             "options": [
-              "Le Ghana",
-              "Le Songhaï",
-              "Le Sokoto",
-              "Le Wassoulou"
+              "Ghana",
+              "Songhaï",
+              "Sokoto",
+              "Wassoulou"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le Ghana (Wagadou) précède le Mali et le Songhaï."
@@ -128,16 +128,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Le commerce transsaharien relie le Soudan occidental à l'Afrique du Nord, à travers le Sahara, grâce aux caravanes de dromadaires.\n• Le Soudan vend : or, ivoire, gomme, cola, esclaves.\n• Il achète : sel, étoffes, dattes, chevaux, objets de luxe.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q5",
-            "type": "mcq",
-            "prompt": "Quel produit le Soudan occidental vendait-il vers l'Afrique du Nord ?",
+            "type": "true_false",
+            "prompt": "Le Soudan occidental vendait du sel vers l'Afrique du Nord.",
             "options": [
-              "Le sel",
-              "L'or",
-              "Les dattes",
-              "Les étoffes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'or du Soudan était très recherché au nord ; le sel venait du Sahara."
+            "explanation": "Faux : il vendait de l'or ; le sel venait des mines du Sahara, comme Teghaza."
           }
         },
         {
@@ -170,13 +168,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Les échanges se font par troc ou avec des monnaies : métaux, coquillages appelés cauris.\nLes cauris servaient de petite monnaie dans une grande partie de l'Afrique de l'Ouest.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q7",
-            "type": "mcq",
-            "prompt": "Qu'étaient les cauris ?",
+            "type": "fill_words",
+            "prompt": "Les ___ étaient des coquillages utilisés comme monnaie.",
             "options": [
-              "Des coquillages utilisés comme monnaie",
-              "Des pièces d'or frappées par les rois",
-              "Des billets de banque en papier",
-              "Des grains de mil servant de mesure"
+              "cauris",
+              "dattes",
+              "perles",
+              "étoffes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les cauris, petits coquillages, servaient de monnaie."
@@ -199,13 +197,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel est le plus ancien grand État du Soudan occidental ?",
+          "type": "fill_words",
+          "prompt": "Le plus ancien grand État du Soudan occidental est le ___.",
           "options": [
-            "Le Ghana",
-            "Le Songhaï",
-            "Le Sokoto",
-            "Le Wassoulou"
+            "Ghana",
+            "Songhaï",
+            "Sokoto",
+            "Wassoulou"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le Ghana (Wagadou) précède le Mali et le Songhaï."
@@ -238,16 +236,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q5",
-          "type": "mcq",
-          "prompt": "Quel produit le Soudan occidental vendait-il vers l'Afrique du Nord ?",
+          "type": "true_false",
+          "prompt": "Le Soudan occidental vendait du sel vers l'Afrique du Nord.",
           "options": [
-            "Le sel",
-            "L'or",
-            "Les dattes",
-            "Les étoffes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'or du Soudan était très recherché au nord ; le sel venait du Sahara."
+          "explanation": "Faux : il vendait de l'or ; le sel venait des mines du Sahara, comme Teghaza."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q6",
@@ -264,13 +260,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p01_q7",
-          "type": "mcq",
-          "prompt": "Qu'étaient les cauris ?",
+          "type": "fill_words",
+          "prompt": "Les ___ étaient des coquillages utilisés comme monnaie.",
           "options": [
-            "Des coquillages utilisés comme monnaie",
-            "Des pièces d'or frappées par les rois",
-            "Des billets de banque en papier",
-            "Des grains de mil servant de mesure"
+            "cauris",
+            "dattes",
+            "perles",
+            "étoffes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les cauris, petits coquillages, servaient de monnaie."
@@ -346,15 +342,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Chez les Mandé, certains métiers forment des castes héréditaires : forgerons, griots, tisserands...\nOn naît dans une caste et on exerce le métier de ses parents.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une caste chez les Mandé ?",
+            "type": "fill_words",
+            "prompt": "Chez les Mandé, une ___ est un groupe héréditaire lié à un métier, comme les forgerons ou les griots.",
             "options": [
-              "Un groupe de soldats choisis pour leur courage et leur force",
-              "Une association de marchands arabes installés en ville",
-              "Un groupe héréditaire lié à un métier, comme les forgerons ou les griots",
-              "Une assemblée de notables élus par le peuple"
+              "caste",
+              "cour",
+              "armée",
+              "mosquée"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les castes sont héréditaires et liées à un métier."
           }
         },
@@ -367,16 +363,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Les peuples sont animistes : ils croient en un Dieu suprême, mais s'adressent à lui par des intermédiaires (esprits de l'eau, des arbres, des montagnes, des animaux).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q4",
-            "type": "mcq",
-            "prompt": "Comment les animistes s'adressent-ils au Dieu suprême ?",
+            "type": "true_false",
+            "prompt": "Les animistes s'adressent au Dieu suprême par des intermédiaires : esprits de l'eau, des arbres, des animaux.",
             "options": [
-              "Directement, sans aucun intermédiaire",
-              "Par des intermédiaires : esprits de l'eau, des arbres, des animaux",
-              "Uniquement par la lecture d'un livre saint",
-              "Par l'intermédiaire des marchands arabes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'animisme passe par des intermédiaires pour atteindre le Dieu suprême."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le Dieu suprême est lointain, on passe par les esprits et les ancêtres."
           }
         },
         {
@@ -409,13 +403,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Cette religion a ses prêtres.\nLe culte repose sur des sacrifices (d'animaux) et des offrandes (nourriture, boissons) pour obtenir la protection et les faveurs des esprits.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q6",
-            "type": "mcq",
-            "prompt": "Sur quoi repose le culte animiste ?",
+            "type": "fill_words",
+            "prompt": "Le culte animiste repose sur des sacrifices et des ___.",
             "options": [
-              "Sur des sacrifices et des offrandes",
-              "Sur la prière cinq fois par jour",
-              "Sur le pèlerinage à La Mecque",
-              "Sur la lecture de la Bible"
+              "offrandes",
+              "pèlerinages",
+              "lectures",
+              "jeûnes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Sacrifices et offrandes sont au cœur du culte animiste."
@@ -472,29 +466,27 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une caste chez les Mandé ?",
+          "type": "fill_words",
+          "prompt": "Chez les Mandé, une ___ est un groupe héréditaire lié à un métier, comme les forgerons ou les griots.",
           "options": [
-            "Un groupe de soldats choisis pour leur courage et leur force",
-            "Une association de marchands arabes installés en ville",
-            "Un groupe héréditaire lié à un métier, comme les forgerons ou les griots",
-            "Une assemblée de notables élus par le peuple"
+            "caste",
+            "cour",
+            "armée",
+            "mosquée"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les castes sont héréditaires et liées à un métier."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q4",
-          "type": "mcq",
-          "prompt": "Comment les animistes s'adressent-ils au Dieu suprême ?",
+          "type": "true_false",
+          "prompt": "Les animistes s'adressent au Dieu suprême par des intermédiaires : esprits de l'eau, des arbres, des animaux.",
           "options": [
-            "Directement, sans aucun intermédiaire",
-            "Par des intermédiaires : esprits de l'eau, des arbres, des animaux",
-            "Uniquement par la lecture d'un livre saint",
-            "Par l'intermédiaire des marchands arabes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'animisme passe par des intermédiaires pour atteindre le Dieu suprême."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le Dieu suprême est lointain, on passe par les esprits et les ancêtres."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q5",
@@ -511,13 +503,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p02_q6",
-          "type": "mcq",
-          "prompt": "Sur quoi repose le culte animiste ?",
+          "type": "fill_words",
+          "prompt": "Le culte animiste repose sur des sacrifices et des ___.",
           "options": [
-            "Sur des sacrifices et des offrandes",
-            "Sur la prière cinq fois par jour",
-            "Sur le pèlerinage à La Mecque",
-            "Sur la lecture de la Bible"
+            "offrandes",
+            "pèlerinages",
+            "lectures",
+            "jeûnes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sacrifices et offrandes sont au cœur du culte animiste."
@@ -565,15 +557,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "L'islam se diffuse au Soudan occidental à partir du VIIIe siècle, grâce aux Arabes et aux Berbères musulmans venus d'Afrique du Nord.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q1",
-            "type": "mcq",
-            "prompt": "Qui a diffusé l'islam au Soudan occidental ?",
+            "type": "fill_words",
+            "prompt": "L'islam a été diffusé au Soudan occidental par les Arabes et les ___ musulmans.",
             "options": [
-              "Les missionnaires européens",
-              "Les pharaons égyptiens",
-              "Les Arabes et les Berbères musulmans",
-              "Les commerçants chinois"
+              "Berbères",
+              "Européens",
+              "Chinois",
+              "Romains"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'islam arrive du nord, avec les Arabes et les Berbères."
           }
         },
@@ -607,15 +599,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Les marchands dioula (et, plus à l'est, les Haoussa) associent étroitement commerce et islam.\nIls ont diffusé l'islam jusqu'aux lisières de la forêt, par exemple à Kong et à Bondoukou.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel groupe de marchands a diffusé l'islam jusqu'aux lisières de la forêt ?",
+            "type": "fill_words",
+            "prompt": "Les marchands ___ ont diffusé l'islam jusqu'aux lisières de la forêt.",
             "options": [
-              "Les Almoravides",
-              "Les Romains",
-              "Les Dioula",
-              "Les Hyksos"
+              "dioula",
+              "almoravides",
+              "romains",
+              "hyksos"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les Dioula ont porté l'islam vers le sud, avec leurs routes commerciales."
           }
         },
@@ -649,16 +641,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Kankou Moussa, empereur du Mali (règne vers 1312-1337), fait en 1324 un fastueux pèlerinage à La Mecque.\nIl fait construire des mosquées (Djingareyber à Tombouctou) et des écoles.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel empereur du Mali est célèbre pour son pèlerinage à La Mecque en 1324 ?",
+            "type": "true_false",
+            "prompt": "Soundjata Keïta est l'empereur du Mali célèbre pour son pèlerinage à La Mecque en 1324.",
             "options": [
-              "Kankou Moussa",
-              "Soundjata Keïta",
-              "Samory Touré",
-              "Ousmane dan Fodio"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le pèlerinage de Kankou Moussa a fait connaître la richesse du Mali dans tout le monde musulman."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est Kankou Moussa qui a fait ce célèbre pèlerinage en 1324."
           }
         },
         {
@@ -707,15 +697,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q1",
-          "type": "mcq",
-          "prompt": "Qui a diffusé l'islam au Soudan occidental ?",
+          "type": "fill_words",
+          "prompt": "L'islam a été diffusé au Soudan occidental par les Arabes et les ___ musulmans.",
           "options": [
-            "Les missionnaires européens",
-            "Les pharaons égyptiens",
-            "Les Arabes et les Berbères musulmans",
-            "Les commerçants chinois"
+            "Berbères",
+            "Européens",
+            "Chinois",
+            "Romains"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'islam arrive du nord, avec les Arabes et les Berbères."
         },
         {
@@ -733,15 +723,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel groupe de marchands a diffusé l'islam jusqu'aux lisières de la forêt ?",
+          "type": "fill_words",
+          "prompt": "Les marchands ___ ont diffusé l'islam jusqu'aux lisières de la forêt.",
           "options": [
-            "Les Almoravides",
-            "Les Romains",
-            "Les Dioula",
-            "Les Hyksos"
+            "dioula",
+            "almoravides",
+            "romains",
+            "hyksos"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les Dioula ont porté l'islam vers le sud, avec leurs routes commerciales."
         },
         {
@@ -759,16 +749,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel empereur du Mali est célèbre pour son pèlerinage à La Mecque en 1324 ?",
+          "type": "true_false",
+          "prompt": "Soundjata Keïta est l'empereur du Mali célèbre pour son pèlerinage à La Mecque en 1324.",
           "options": [
-            "Kankou Moussa",
-            "Soundjata Keïta",
-            "Samory Touré",
-            "Ousmane dan Fodio"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le pèlerinage de Kankou Moussa a fait connaître la richesse du Mali dans tout le monde musulman."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est Kankou Moussa qui a fait ce célèbre pèlerinage en 1324."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p03_q6",
@@ -846,16 +834,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Les Almoravides sont un mouvement religieux et militaire berbère, apparu vers 1040.\nIls mènent la guerre sainte au Sahara et au Soudan occidental.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q2",
-            "type": "mcq",
-            "prompt": "Qui étaient les Almoravides ?",
+            "type": "true_false",
+            "prompt": "Les Almoravides étaient un mouvement religieux et militaire berbère du XIe siècle.",
             "options": [
-              "Une dynastie de pharaons égyptiens",
-              "Des marchands dioula de Kong",
-              "Des missionnaires européens",
-              "Un mouvement religieux et militaire berbère du XIe siècle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les Almoravides, Berbères, ont mené le djihad au XIe siècle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils prennent Koumbi-Saleh, capitale du Ghana, en 1076."
           }
         },
         {
@@ -888,15 +874,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Au début du XIXe siècle, Ousmane dan Fodio mène un djihad chez les Haoussa et fonde le califat de Sokoto, dans l'actuel Nigeria.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q4",
-            "type": "mcq",
-            "prompt": "Quel État Ousmane dan Fodio a-t-il fondé ?",
+            "type": "fill_words",
+            "prompt": "Ousmane dan Fodio a fondé le califat de ___.",
             "options": [
-              "L'empire du Wassoulou",
-              "L'empire du Ghana",
-              "Le califat de Sokoto",
-              "Le royaume du Mali"
+              "Sokoto",
+              "Wassoulou",
+              "Ghana",
+              "Kong"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ousmane dan Fodio fonde le califat de Sokoto."
           }
         },
@@ -930,15 +916,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Samory Touré fonde au XIXe siècle l'empire du Wassoulou, en s'appuyant sur l'islam.\nIl résiste ensuite longtemps à la conquête coloniale française.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q6",
-            "type": "mcq",
-            "prompt": "Quel empire Samory Touré a-t-il fondé ?",
+            "type": "fill_words",
+            "prompt": "Samory Touré a fondé l'empire du ___.",
             "options": [
-              "Le califat de Sokoto",
-              "L'empire du Ghana",
-              "L'empire toucouleur",
-              "L'empire du Wassoulou"
+              "Wassoulou",
+              "Ghana",
+              "Sokoto",
+              "Songhaï"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Samory Touré fonde l'empire du Wassoulou."
           }
         },
@@ -980,16 +966,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q2",
-          "type": "mcq",
-          "prompt": "Qui étaient les Almoravides ?",
+          "type": "true_false",
+          "prompt": "Les Almoravides étaient un mouvement religieux et militaire berbère du XIe siècle.",
           "options": [
-            "Une dynastie de pharaons égyptiens",
-            "Des marchands dioula de Kong",
-            "Des missionnaires européens",
-            "Un mouvement religieux et militaire berbère du XIe siècle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les Almoravides, Berbères, ont mené le djihad au XIe siècle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils prennent Koumbi-Saleh, capitale du Ghana, en 1076."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q3",
@@ -1006,15 +990,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q4",
-          "type": "mcq",
-          "prompt": "Quel État Ousmane dan Fodio a-t-il fondé ?",
+          "type": "fill_words",
+          "prompt": "Ousmane dan Fodio a fondé le califat de ___.",
           "options": [
-            "L'empire du Wassoulou",
-            "L'empire du Ghana",
-            "Le califat de Sokoto",
-            "Le royaume du Mali"
+            "Sokoto",
+            "Wassoulou",
+            "Ghana",
+            "Kong"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ousmane dan Fodio fonde le califat de Sokoto."
         },
         {
@@ -1032,15 +1016,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p04_q6",
-          "type": "mcq",
-          "prompt": "Quel empire Samory Touré a-t-il fondé ?",
+          "type": "fill_words",
+          "prompt": "Samory Touré a fondé l'empire du ___.",
           "options": [
-            "Le califat de Sokoto",
-            "L'empire du Ghana",
-            "L'empire toucouleur",
-            "L'empire du Wassoulou"
+            "Wassoulou",
+            "Ghana",
+            "Sokoto",
+            "Songhaï"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Samory Touré fonde l'empire du Wassoulou."
         },
         {
@@ -1086,15 +1070,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "L'islam favorise le développement de villes à l'architecture musulmane.\nExemples : les mosquées en terre de Djenné et la mosquée Djingareyber de Tombouctou.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel monument témoigne de l'architecture musulmane au Soudan occidental ?",
+            "type": "fill_words",
+            "prompt": "La mosquée de ___ témoigne de l'architecture musulmane au Soudan occidental.",
             "options": [
-              "La pyramide de Khéops",
-              "La mosquée de Djenné",
-              "L'Acropole d'Athènes",
-              "Le temple de Karnak"
+              "Djenné",
+              "Karnak",
+              "Gizeh",
+              "Memphis"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La grande mosquée en terre de Djenné est un symbole de l'architecture soudanaise."
           }
         },
@@ -1128,13 +1112,12 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Des villes comme Tombouctou et Djenné deviennent de grands centres intellectuels, avec des écoles, des savants et des milliers de manuscrits.\nNaît une civilisation arabo-soudanaise.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q3",
-            "type": "mcq",
-            "prompt": "Quelle ville du Soudan occidental est devenue un grand centre intellectuel ?",
+            "type": "fill_words",
+            "prompt": "La ville de ___ est devenue un grand centre intellectuel du Soudan occidental.",
             "options": [
               "Tombouctou",
               "Teghaza",
-              "Koumbi-Saleh",
-              "Oualata"
+              "Koumbi-Saleh"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Tombouctou, avec ses savants et ses manuscrits, fut un grand centre de savoir."
@@ -1191,16 +1174,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "De nouveaux groupes sociaux apparaissent : les marabouts et les riches marchands.\nUn clivage (une division) se crée entre musulmans et animistes.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle division sociale l'islamisation a-t-elle créée ?",
+            "type": "true_false",
+            "prompt": "L'islamisation a créé un clivage entre musulmans et animistes.",
             "options": [
-              "Un clivage entre Européens et Africains",
-              "Un clivage entre pharaons et scribes",
-              "Un clivage entre musulmans et animistes",
-              "Un clivage entre citoyens et métèques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'islam a séparé ceux qui se convertissaient et ceux qui restaient animistes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la société s'est divisée entre ceux qui se convertissaient et ceux qui restaient fidèles aux croyances traditionnelles."
           }
         },
         {
@@ -1228,15 +1209,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel monument témoigne de l'architecture musulmane au Soudan occidental ?",
+          "type": "fill_words",
+          "prompt": "La mosquée de ___ témoigne de l'architecture musulmane au Soudan occidental.",
           "options": [
-            "La pyramide de Khéops",
-            "La mosquée de Djenné",
-            "L'Acropole d'Athènes",
-            "Le temple de Karnak"
+            "Djenné",
+            "Karnak",
+            "Gizeh",
+            "Memphis"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La grande mosquée en terre de Djenné est un symbole de l'architecture soudanaise."
         },
         {
@@ -1254,13 +1235,12 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q3",
-          "type": "mcq",
-          "prompt": "Quelle ville du Soudan occidental est devenue un grand centre intellectuel ?",
+          "type": "fill_words",
+          "prompt": "La ville de ___ est devenue un grand centre intellectuel du Soudan occidental.",
           "options": [
             "Tombouctou",
             "Teghaza",
-            "Koumbi-Saleh",
-            "Oualata"
+            "Koumbi-Saleh"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Tombouctou, avec ses savants et ses manuscrits, fut un grand centre de savoir."
@@ -1293,16 +1273,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle division sociale l'islamisation a-t-elle créée ?",
+          "type": "true_false",
+          "prompt": "L'islamisation a créé un clivage entre musulmans et animistes.",
           "options": [
-            "Un clivage entre Européens et Africains",
-            "Un clivage entre pharaons et scribes",
-            "Un clivage entre musulmans et animistes",
-            "Un clivage entre citoyens et métèques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'islam a séparé ceux qui se convertissaient et ceux qui restaient animistes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la société s'est divisée entre ceux qui se convertissaient et ceux qui restaient fidèles aux croyances traditionnelles."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p05_q7",
@@ -1347,13 +1325,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "L'islam est d'abord la religion des villes, des marchands, des lettrés et des cours royales.\nDans les campagnes, les populations restent longtemps animistes.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p06_q1",
-            "type": "mcq",
-            "prompt": "Où l'islam s'est-il d'abord implanté au Soudan occidental ?",
+            "type": "fill_words",
+            "prompt": "Au Soudan occidental, l'islam s'est d'abord implanté dans les ___ et chez les marchands.",
             "options": [
-              "Dans les villes et chez les marchands",
-              "Dans les campagnes les plus isolées",
-              "Uniquement chez les esclaves des champs",
-              "Dans la forêt du sud"
+              "villes",
+              "campagnes",
+              "forêts",
+              "montagnes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'islam a suivi les routes commerciales et s'est d'abord installé en ville."
@@ -1431,16 +1409,14 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Au XIXe siècle, l'islam devient une force de résistance à la conquête coloniale européenne.\nExemples : Samory Touré, El Hadj Omar Tall.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p06_q5",
-            "type": "mcq",
-            "prompt": "Quel rôle l'islam a-t-il joué face à la conquête coloniale au XIXe siècle ?",
+            "type": "true_false",
+            "prompt": "Au XIXe siècle, l'islam a facilité l'arrivée des colons au Soudan occidental.",
             "options": [
-              "Il a facilité l'arrivée des colons",
-              "Il a disparu totalement",
-              "Il a été remplacé par l'animisme",
-              "Il a été une force de résistance"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Des chefs musulmans comme Samory Touré ont résisté aux colonisateurs."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'islam a été une force de résistance face à la conquête coloniale."
           }
         },
         {
@@ -1452,15 +1428,15 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "L'islamisation du Soudan occidental s'étend sur plus de mille ans : du VIIIe siècle (commerce) au XIXe siècle (grands djihads).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p06_q6",
-            "type": "mcq",
-            "prompt": "Sur quelle période s'étend l'islamisation du Soudan occidental ?",
+            "type": "fill_words",
+            "prompt": "L'islamisation du Soudan occidental s'étend du VIIIe au ___ siècle.",
             "options": [
-              "Du Ier au IIe siècle",
-              "Du XXe au XXIe siècle",
-              "Du VIIIe au XIXe siècle",
-              "En une seule année"
+              "XIXe",
+              "XIIe",
+              "XVe",
+              "XXe"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Plus de mille ans séparent les premiers marchands musulmans des djihads du XIXe siècle."
           }
         },
@@ -1489,13 +1465,13 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p06_q1",
-          "type": "mcq",
-          "prompt": "Où l'islam s'est-il d'abord implanté au Soudan occidental ?",
+          "type": "fill_words",
+          "prompt": "Au Soudan occidental, l'islam s'est d'abord implanté dans les ___ et chez les marchands.",
           "options": [
-            "Dans les villes et chez les marchands",
-            "Dans les campagnes les plus isolées",
-            "Uniquement chez les esclaves des champs",
-            "Dans la forêt du sud"
+            "villes",
+            "campagnes",
+            "forêts",
+            "montagnes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'islam a suivi les routes commerciales et s'est d'abord installé en ville."
@@ -1541,28 +1517,26 @@ export const HIST_2DE_T2_L04_SOUDAN_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p06_q5",
-          "type": "mcq",
-          "prompt": "Quel rôle l'islam a-t-il joué face à la conquête coloniale au XIXe siècle ?",
+          "type": "true_false",
+          "prompt": "Au XIXe siècle, l'islam a facilité l'arrivée des colons au Soudan occidental.",
           "options": [
-            "Il a facilité l'arrivée des colons",
-            "Il a disparu totalement",
-            "Il a été remplacé par l'animisme",
-            "Il a été une force de résistance"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Des chefs musulmans comme Samory Touré ont résisté aux colonisateurs."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'islam a été une force de résistance face à la conquête coloniale."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l04_soudan_occidental_p06_q6",
-          "type": "mcq",
-          "prompt": "Sur quelle période s'étend l'islamisation du Soudan occidental ?",
+          "type": "fill_words",
+          "prompt": "L'islamisation du Soudan occidental s'étend du VIIIe au ___ siècle.",
           "options": [
-            "Du Ier au IIe siècle",
-            "Du XXe au XXIe siècle",
-            "Du VIIIe au XIXe siècle",
-            "En une seule année"
+            "XIXe",
+            "XIIe",
+            "XVe",
+            "XXe"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Plus de mille ans séparent les premiers marchands musulmans des djihads du XIXe siècle."
         },
         {

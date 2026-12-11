@@ -64,13 +64,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Le réchauffement climatique est la hausse générale des températures moyennes de la planète.\nIl modifie durablement le climat et les écosystèmes.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le réchauffement climatique ?",
+            "type": "fill_words",
+            "prompt": "Le réchauffement climatique est la ___ générale des températures moyennes de la planète.",
             "options": [
-              "La hausse générale des températures moyennes de la planète",
-              "La baisse générale des températures pendant l'hiver",
-              "L'apparition de trous dans la couche d'ozone",
-              "La disparition des saisons des pluies en Afrique"
+              "hausse",
+              "baisse",
+              "stabilité",
+              "mesure"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est une augmentation durable des températures moyennes."
@@ -127,16 +127,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Une ressource non renouvelable (pétrole, charbon, gaz, minerais) se forme très lentement.\nOn parle d'épuisement quand on la consomme plus vite qu'elle ne se renouvelle.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces ressources est non renouvelable ?",
+            "type": "true_false",
+            "prompt": "Le pétrole est une ressource renouvelable.",
             "options": [
-              "L'énergie solaire",
-              "Le pétrole",
-              "Le vent",
-              "L'eau de pluie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le pétrole met des millions d'années à se former : il s'épuise."
+            "explanation": "Faux : le pétrole est non renouvelable, il met des millions d'années à se former. Le soleil, le vent et la pluie sont renouvelables."
           }
         },
         {
@@ -169,13 +167,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Un écosystème est un milieu naturel et l'ensemble des êtres vivants qui y vivent.\nSa destruction est un déséquilibre créé par les activités humaines, par exemple la déforestation.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q7",
-            "type": "mcq",
-            "prompt": "Lequel de ces exemples est une destruction d'écosystème ?",
+            "type": "fill_words",
+            "prompt": "La ___ d'une forêt tropicale est une destruction d'écosystème.",
             "options": [
-              "La déforestation d'une forêt tropicale",
-              "La création d'un parc national",
-              "Le reboisement d'une colline",
-              "Le recyclage du papier"
+              "déforestation",
+              "protection",
+              "visite",
+              "plantation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Couper la forêt détruit le milieu de vie de nombreuses espèces."
@@ -198,13 +196,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le réchauffement climatique ?",
+          "type": "fill_words",
+          "prompt": "Le réchauffement climatique est la ___ générale des températures moyennes de la planète.",
           "options": [
-            "La hausse générale des températures moyennes de la planète",
-            "La baisse générale des températures pendant l'hiver",
-            "L'apparition de trous dans la couche d'ozone",
-            "La disparition des saisons des pluies en Afrique"
+            "hausse",
+            "baisse",
+            "stabilité",
+            "mesure"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est une augmentation durable des températures moyennes."
@@ -237,16 +235,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces ressources est non renouvelable ?",
+          "type": "true_false",
+          "prompt": "Le pétrole est une ressource renouvelable.",
           "options": [
-            "L'énergie solaire",
-            "Le pétrole",
-            "Le vent",
-            "L'eau de pluie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le pétrole met des millions d'années à se former : il s'épuise."
+          "explanation": "Faux : le pétrole est non renouvelable, il met des millions d'années à se former. Le soleil, le vent et la pluie sont renouvelables."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q6",
@@ -263,13 +259,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p01_q7",
-          "type": "mcq",
-          "prompt": "Lequel de ces exemples est une destruction d'écosystème ?",
+          "type": "fill_words",
+          "prompt": "La ___ d'une forêt tropicale est une destruction d'écosystème.",
           "options": [
-            "La déforestation d'une forêt tropicale",
-            "La création d'un parc national",
-            "Le reboisement d'une colline",
-            "Le recyclage du papier"
+            "déforestation",
+            "protection",
+            "visite",
+            "plantation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Couper la forêt détruit le milieu de vie de nombreuses espèces."
@@ -325,15 +321,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "La surexploitation de l'eau pour l'irrigation a contribué à l'assèchement de grandes étendues d'eau :\n• le lac Tchad, en Afrique ;\n• la mer d'Aral, en Asie centrale.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel lac africain s'est fortement asséché, notamment à cause de la surexploitation de son eau ?",
+            "type": "fill_words",
+            "prompt": "Le lac ___ s'est fortement asséché, notamment à cause de la surexploitation de son eau.",
             "options": [
-              "Le lac Victoria",
-              "Le lac de Kossou",
-              "Le lac Tanganyika",
-              "Le lac Tchad"
+              "Tchad",
+              "Victoria",
+              "Tanganyika",
+              "de Kossou"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le lac Tchad a perdu une grande partie de sa surface ; en Asie, c'est la mer d'Aral."
           }
         },
@@ -367,15 +363,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Les usines rejettent des déchets industriels dans l'eau, l'air et les sols.\nElles émettent aussi des gaz toxiques, dont du gaz carbonique (CO₂), un gaz à effet de serre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q4",
-            "type": "mcq",
-            "prompt": "Quel gaz à effet de serre les industries rejettent-elles en grande quantité ?",
+            "type": "fill_words",
+            "prompt": "Les industries rejettent en grande quantité un gaz à effet de serre : le gaz ___ (CO₂).",
             "options": [
-              "Le dioxygène (O₂)",
-              "Le gaz carbonique (CO₂)",
-              "L'hélium (He)",
-              "Le diazote (N₂)"
+              "carbonique",
+              "hilarant",
+              "rare",
+              "lacrymogène"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le CO₂, rejeté par la combustion, est le principal gaz à effet de serre d'origine humaine."
           }
         },
@@ -409,16 +405,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Le commerce produit beaucoup de déchets plastiques qui finissent en ville et dans les océans.\nDans l'océan Pacifique, un « continent de plastique » couvre environ 1,6 million de km².",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q6",
-            "type": "mcq",
-            "prompt": "Quel déchet forme un « continent » dans l'océan Pacifique ?",
+            "type": "true_false",
+            "prompt": "Le « continent » de déchets qui flotte dans l'océan Pacifique est fait de papier.",
             "options": [
-              "Le plastique",
-              "Le verre",
-              "Le papier",
-              "Le bois"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le plastique s'accumule dans le Pacifique : environ 1,6 million de km²."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ce « continent » est fait de déchets de plastique."
           }
         },
         {
@@ -459,15 +453,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel lac africain s'est fortement asséché, notamment à cause de la surexploitation de son eau ?",
+          "type": "fill_words",
+          "prompt": "Le lac ___ s'est fortement asséché, notamment à cause de la surexploitation de son eau.",
           "options": [
-            "Le lac Victoria",
-            "Le lac de Kossou",
-            "Le lac Tanganyika",
-            "Le lac Tchad"
+            "Tchad",
+            "Victoria",
+            "Tanganyika",
+            "de Kossou"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le lac Tchad a perdu une grande partie de sa surface ; en Asie, c'est la mer d'Aral."
         },
         {
@@ -485,15 +479,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q4",
-          "type": "mcq",
-          "prompt": "Quel gaz à effet de serre les industries rejettent-elles en grande quantité ?",
+          "type": "fill_words",
+          "prompt": "Les industries rejettent en grande quantité un gaz à effet de serre : le gaz ___ (CO₂).",
           "options": [
-            "Le dioxygène (O₂)",
-            "Le gaz carbonique (CO₂)",
-            "L'hélium (He)",
-            "Le diazote (N₂)"
+            "carbonique",
+            "hilarant",
+            "rare",
+            "lacrymogène"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le CO₂, rejeté par la combustion, est le principal gaz à effet de serre d'origine humaine."
         },
         {
@@ -511,16 +505,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q6",
-          "type": "mcq",
-          "prompt": "Quel déchet forme un « continent » dans l'océan Pacifique ?",
+          "type": "true_false",
+          "prompt": "Le « continent » de déchets qui flotte dans l'océan Pacifique est fait de papier.",
           "options": [
-            "Le plastique",
-            "Le verre",
-            "Le papier",
-            "Le bois"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le plastique s'accumule dans le Pacifique : environ 1,6 million de km²."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ce « continent » est fait de déchets de plastique."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p02_q7",
@@ -586,15 +578,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Les cyclones sont des tempêtes tropicales très violentes.\nIls naissent dans la zone intertropicale et frappent surtout les côtes est des continents : Madagascar, le Mozambique, Haïti, les Caraïbes.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q2",
-            "type": "mcq",
-            "prompt": "Où se forment les cyclones ?",
+            "type": "fill_words",
+            "prompt": "Les cyclones se forment dans la zone ___.",
             "options": [
-              "Dans les zones polaires",
-              "Au cœur des déserts",
-              "Dans les zones tempérées uniquement",
-              "Dans la zone intertropicale"
+              "intertropicale",
+              "polaire",
+              "tempérée",
+              "désertique"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les cyclones naissent au-dessus des mers chaudes de la zone intertropicale."
           }
         },
@@ -607,16 +599,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Sur la côte est de l'Afrique, Madagascar et le Mozambique sont souvent frappés par des cyclones venus de l'océan Indien.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces pays africains est souvent frappé par des cyclones ?",
+            "type": "true_false",
+            "prompt": "Madagascar est souvent frappé par des cyclones.",
             "options": [
-              "Le Mali",
-              "Le Burkina Faso",
-              "Madagascar",
-              "Le Niger"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Madagascar, sur la côte est de l'Afrique, reçoit les cyclones de l'océan Indien."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Madagascar, dans l'océan Indien et en zone intertropicale, est régulièrement touché par des cyclones."
           }
         },
         {
@@ -649,13 +639,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "La désertification est la transformation d'une région en désert : les sols se dégradent et la végétation disparaît.\nExemples : certaines régions de Chine et de Mongolie.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la désertification ?",
+            "type": "fill_words",
+            "prompt": "La ___ est la transformation progressive d'une région en désert.",
             "options": [
-              "La transformation progressive d'une région en désert",
-              "La plantation d'arbres dans le désert",
-              "La montée du niveau de la mer sur les côtes",
-              "La fonte des glaciers en montagne"
+              "désertification",
+              "déforestation",
+              "urbanisation",
+              "irrigation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La désertification : les sols se dégradent, la végétation disparaît, le désert avance."
@@ -720,29 +710,27 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q2",
-          "type": "mcq",
-          "prompt": "Où se forment les cyclones ?",
+          "type": "fill_words",
+          "prompt": "Les cyclones se forment dans la zone ___.",
           "options": [
-            "Dans les zones polaires",
-            "Au cœur des déserts",
-            "Dans les zones tempérées uniquement",
-            "Dans la zone intertropicale"
+            "intertropicale",
+            "polaire",
+            "tempérée",
+            "désertique"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les cyclones naissent au-dessus des mers chaudes de la zone intertropicale."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces pays africains est souvent frappé par des cyclones ?",
+          "type": "true_false",
+          "prompt": "Madagascar est souvent frappé par des cyclones.",
           "options": [
-            "Le Mali",
-            "Le Burkina Faso",
-            "Madagascar",
-            "Le Niger"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Madagascar, sur la côte est de l'Afrique, reçoit les cyclones de l'océan Indien."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Madagascar, dans l'océan Indien et en zone intertropicale, est régulièrement touché par des cyclones."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q4",
@@ -759,13 +747,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p03_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la désertification ?",
+          "type": "fill_words",
+          "prompt": "La ___ est la transformation progressive d'une région en désert.",
           "options": [
-            "La transformation progressive d'une région en désert",
-            "La plantation d'arbres dans le désert",
-            "La montée du niveau de la mer sur les côtes",
-            "La fonte des glaciers en montagne"
+            "désertification",
+            "déforestation",
+            "urbanisation",
+            "irrigation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La désertification : les sols se dégradent, la végétation disparaît, le désert avance."
@@ -846,15 +834,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Selon le PNUE (Programme des Nations unies pour l'environnement), en 2015, un décès sur six dans le monde était lié à la pollution, surtout dans les pays en développement.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p04_q2",
-            "type": "mcq",
-            "prompt": "Selon le PNUE, quelle part des décès était liée à la pollution en 2015 ?",
+            "type": "fill_words",
+            "prompt": "Selon le PNUE, en 2015, un décès sur ___ était lié à la pollution.",
             "options": [
-              "Un décès sur cent",
-              "La moitié des décès",
-              "Aucun décès",
-              "Un décès sur six"
+              "six",
+              "cent",
+              "deux",
+              "mille"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le PNUE estime qu'un décès sur six était lié à la pollution en 2015."
           }
         },
@@ -888,16 +876,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Le réchauffement climatique :\n• dérègle le climat (pluies irrégulières, vagues de chaleur) ;\n• rend le calendrier agricole inadapté ;\n• peut assécher les barrages hydroélectriques et réduire la production d'électricité.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p04_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi le réchauffement climatique peut-il réduire la production d'électricité en Côte d'Ivoire ?",
+            "type": "true_false",
+            "prompt": "Le réchauffement climatique augmente la production d'électricité des barrages en Côte d'Ivoire.",
             "options": [
-              "Parce qu'il fait tourner les turbines trop vite",
-              "Parce qu'il rend le pétrole plus abondant",
-              "Parce qu'il assèche les retenues d'eau des barrages hydroélectriques",
-              "Parce qu'il fait tomber trop de pluie sur les centrales"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Moins de pluie et plus d'évaporation : les barrages se vident et produisent moins."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il peut la réduire, car il assèche les retenues d'eau des barrages hydroélectriques."
           }
         },
         {
@@ -909,13 +895,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "La biodiversité (ou diversité biologique) est la variété des espèces vivantes.\nElle est indispensable aux équilibres naturels.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p04_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la biodiversité ?",
+            "type": "fill_words",
+            "prompt": "La ___ est la variété des espèces vivantes.",
             "options": [
-              "La variété des espèces vivantes",
-              "La quantité d'eau douce sur la Terre",
-              "La température moyenne de la planète",
-              "Le nombre d'habitants d'un pays"
+              "biodiversité",
+              "biologie",
+              "démographie",
+              "géologie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Bio = vie, diversité = variété : la variété du vivant."
@@ -980,15 +966,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p04_q2",
-          "type": "mcq",
-          "prompt": "Selon le PNUE, quelle part des décès était liée à la pollution en 2015 ?",
+          "type": "fill_words",
+          "prompt": "Selon le PNUE, en 2015, un décès sur ___ était lié à la pollution.",
           "options": [
-            "Un décès sur cent",
-            "La moitié des décès",
-            "Aucun décès",
-            "Un décès sur six"
+            "six",
+            "cent",
+            "deux",
+            "mille"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le PNUE estime qu'un décès sur six était lié à la pollution en 2015."
         },
         {
@@ -1006,26 +992,24 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p04_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi le réchauffement climatique peut-il réduire la production d'électricité en Côte d'Ivoire ?",
+          "type": "true_false",
+          "prompt": "Le réchauffement climatique augmente la production d'électricité des barrages en Côte d'Ivoire.",
           "options": [
-            "Parce qu'il fait tourner les turbines trop vite",
-            "Parce qu'il rend le pétrole plus abondant",
-            "Parce qu'il assèche les retenues d'eau des barrages hydroélectriques",
-            "Parce qu'il fait tomber trop de pluie sur les centrales"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Moins de pluie et plus d'évaporation : les barrages se vident et produisent moins."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il peut la réduire, car il assèche les retenues d'eau des barrages hydroélectriques."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p04_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la biodiversité ?",
+          "type": "fill_words",
+          "prompt": "La ___ est la variété des espèces vivantes.",
           "options": [
-            "La variété des espèces vivantes",
-            "La quantité d'eau douce sur la Terre",
-            "La température moyenne de la planète",
-            "Le nombre d'habitants d'un pays"
+            "biodiversité",
+            "biologie",
+            "démographie",
+            "géologie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Bio = vie, diversité = variété : la variété du vivant."
@@ -1148,15 +1132,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "En 1992, le premier Sommet de la Terre s'est tenu à Rio de Janeiro, au Brésil.\nLes pays y ont pris des engagements pour l'environnement, dont la réduction des gaz à effet de serre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p05_q4",
-            "type": "mcq",
-            "prompt": "Où et quand s'est tenu le premier Sommet de la Terre ?",
+            "type": "fill_words",
+            "prompt": "Le premier Sommet de la Terre s'est tenu à Rio de Janeiro, au Brésil, en ___.",
             "options": [
-              "À Paris, en France, en 2015",
-              "À Abidjan, en Côte d'Ivoire, en 1960",
-              "À Rio de Janeiro, au Brésil, en 1992",
-              "À New York, aux États-Unis, en 1945"
+              "1992",
+              "1945",
+              "1960",
+              "2015"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le premier Sommet de la Terre a eu lieu à Rio en 1992."
           }
         },
@@ -1169,16 +1153,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Les COP sont des conférences internationales sur le climat, organisées chaque année.\nLa COP de 2015 a adopté l'Accord de Paris pour limiter le réchauffement climatique.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p05_q5",
-            "type": "mcq",
-            "prompt": "Quel accord international sur le climat a été adopté en 2015 ?",
+            "type": "true_false",
+            "prompt": "L'Accord de Paris sur le climat a été adopté en 2015.",
             "options": [
-              "Le traité de Rome",
-              "La convention de Lomé",
-              "L'accord de Cotonou",
-              "L'Accord de Paris"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'Accord de Paris (2015) vise à limiter le réchauffement climatique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'Accord de Paris (2015) vise à limiter le réchauffement climatique."
           }
         },
         {
@@ -1190,15 +1172,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Pour réduire la pollution de l'air :\n• développer les énergies renouvelables (solaire, éolien) ;\n• installer des filtres en sortie d'usine ;\n• développer les transports en commun, le covoiturage, le vélo, la marche.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p05_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces mesures lutte contre la pollution de l'air ?",
+            "type": "fill_words",
+            "prompt": "Le ___ lutte contre la pollution de l'air en réduisant le nombre de voitures sur les routes.",
             "options": [
-              "La création de parcs et réserves",
-              "La limitation des produits phytosanitaires",
-              "La pratique du covoiturage",
-              "Le développement de l'agroforesterie"
+              "covoiturage",
+              "recyclage",
+              "reboisement",
+              "dessalement"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Moins de voitures sur la route, c'est moins de gaz d'échappement."
           }
         },
@@ -1266,41 +1248,39 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p05_q4",
-          "type": "mcq",
-          "prompt": "Où et quand s'est tenu le premier Sommet de la Terre ?",
+          "type": "fill_words",
+          "prompt": "Le premier Sommet de la Terre s'est tenu à Rio de Janeiro, au Brésil, en ___.",
           "options": [
-            "À Paris, en France, en 2015",
-            "À Abidjan, en Côte d'Ivoire, en 1960",
-            "À Rio de Janeiro, au Brésil, en 1992",
-            "À New York, aux États-Unis, en 1945"
+            "1992",
+            "1945",
+            "1960",
+            "2015"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le premier Sommet de la Terre a eu lieu à Rio en 1992."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p05_q5",
-          "type": "mcq",
-          "prompt": "Quel accord international sur le climat a été adopté en 2015 ?",
+          "type": "true_false",
+          "prompt": "L'Accord de Paris sur le climat a été adopté en 2015.",
           "options": [
-            "Le traité de Rome",
-            "La convention de Lomé",
-            "L'accord de Cotonou",
-            "L'Accord de Paris"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'Accord de Paris (2015) vise à limiter le réchauffement climatique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'Accord de Paris (2015) vise à limiter le réchauffement climatique."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p05_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces mesures lutte contre la pollution de l'air ?",
+          "type": "fill_words",
+          "prompt": "Le ___ lutte contre la pollution de l'air en réduisant le nombre de voitures sur les routes.",
           "options": [
-            "La création de parcs et réserves",
-            "La limitation des produits phytosanitaires",
-            "La pratique du covoiturage",
-            "Le développement de l'agroforesterie"
+            "covoiturage",
+            "recyclage",
+            "reboisement",
+            "dessalement"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Moins de voitures sur la route, c'est moins de gaz d'échappement."
         },
         {
@@ -1346,13 +1326,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "L'agroforesterie associe sur une même parcelle des arbres et des cultures.\nLes arbres protègent le sol de l'érosion et l'enrichissent.\nAvec l'agroécologie, elle protège les sols.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'agroforesterie ?",
+            "type": "fill_words",
+            "prompt": "L'___ consiste à associer des arbres et des cultures sur une même parcelle.",
             "options": [
-              "Associer des arbres et des cultures sur une même parcelle",
-              "Couper tous les arbres pour agrandir les champs",
-              "Cultiver uniquement sous serre",
-              "Brûler la forêt avant de semer"
+              "agroforesterie",
+              "élevage",
+              "irrigation",
+              "urbanisation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Agro = champ, foresterie = arbres : on cultive avec les arbres."
@@ -1388,16 +1368,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "• Les terrasses : des marches aménagées sur une pente pour retenir l'eau et le sol.\n• La culture en bandes : on alterne des bandes cultivées et des bandes en jachère, ce qui limite l'érosion par le vent.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la culture en bandes ?",
+            "type": "true_false",
+            "prompt": "La culture en bandes consiste à cultiver une seule plante sur tout le terrain.",
             "options": [
-              "Cultiver une seule plante sur tout le terrain",
-              "Alterner des bandes cultivées et des bandes laissées en jachère",
-              "Planter des bandes de plastique entre les champs",
-              "Brûler les champs en bandes successives"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'alternance de bandes protège le sol contre l'érosion, surtout éolienne."
+            "explanation": "Faux : elle alterne des bandes cultivées et des bandes laissées en jachère, ce qui freine l'érosion."
           }
         },
         {
@@ -1451,15 +1429,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
           "paragraphText": "Certaines espèces ne peuvent plus être capturées.\nExemple : la chasse commerciale à la baleine est interdite depuis 1986 par la Commission baleinière internationale.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q6",
-            "type": "mcq",
-            "prompt": "Depuis quand la chasse commerciale à la baleine est-elle interdite ?",
+            "type": "fill_words",
+            "prompt": "La chasse commerciale à la baleine est interdite depuis ___.",
             "options": [
-              "Depuis 1945",
-              "Depuis 2015",
-              "Depuis 1986",
-              "Depuis 1960"
+              "1986",
+              "1945",
+              "1960",
+              "2015"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La Commission baleinière internationale l'a interdite en 1986."
           }
         },
@@ -1488,13 +1466,13 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'agroforesterie ?",
+          "type": "fill_words",
+          "prompt": "L'___ consiste à associer des arbres et des cultures sur une même parcelle.",
           "options": [
-            "Associer des arbres et des cultures sur une même parcelle",
-            "Couper tous les arbres pour agrandir les champs",
-            "Cultiver uniquement sous serre",
-            "Brûler la forêt avant de semer"
+            "agroforesterie",
+            "élevage",
+            "irrigation",
+            "urbanisation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Agro = champ, foresterie = arbres : on cultive avec les arbres."
@@ -1514,16 +1492,14 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la culture en bandes ?",
+          "type": "true_false",
+          "prompt": "La culture en bandes consiste à cultiver une seule plante sur tout le terrain.",
           "options": [
-            "Cultiver une seule plante sur tout le terrain",
-            "Alterner des bandes cultivées et des bandes laissées en jachère",
-            "Planter des bandes de plastique entre les champs",
-            "Brûler les champs en bandes successives"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'alternance de bandes protège le sol contre l'érosion, surtout éolienne."
+          "explanation": "Faux : elle alterne des bandes cultivées et des bandes laissées en jachère, ce qui freine l'érosion."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q4",
@@ -1553,15 +1529,15 @@ export const GEO_2DE_T3_L02_PROBLEMES_ENVIRONNEMENTAUX: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l02_problemes_environnementaux_actuels_p06_q6",
-          "type": "mcq",
-          "prompt": "Depuis quand la chasse commerciale à la baleine est-elle interdite ?",
+          "type": "fill_words",
+          "prompt": "La chasse commerciale à la baleine est interdite depuis ___.",
           "options": [
-            "Depuis 1945",
-            "Depuis 2015",
-            "Depuis 1986",
-            "Depuis 1960"
+            "1986",
+            "1945",
+            "1960",
+            "2015"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La Commission baleinière internationale l'a interdite en 1986."
         },
         {

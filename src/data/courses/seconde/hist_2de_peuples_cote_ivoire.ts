@@ -65,13 +65,13 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "L'histoire des peuples de Côte d'Ivoire est connue grâce à :\n• la tradition orale ;\n• la linguistique (l'étude des langues) ;\n• l'archéologie.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la principale source de l'histoire des peuples de Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "La principale source de l'histoire des peuples de Côte d'Ivoire est la tradition ___.",
             "options": [
-              "La tradition orale",
-              "Les journaux du XIXe siècle",
-              "Les manuscrits égyptiens",
-              "Les photographies anciennes"
+              "orale",
+              "écrite",
+              "égyptienne",
+              "numérique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La tradition orale (griots, anciens) est la source principale."
@@ -86,15 +86,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "La linguistique étudie les langues.\nEn comparant les langues, on retrouve les liens de parenté entre les peuples.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q3",
-            "type": "mcq",
-            "prompt": "Qu'étudie la linguistique ?",
+            "type": "fill_words",
+            "prompt": "La linguistique étudie les ___.",
             "options": [
-              "Les fossiles",
-              "Les climats",
-              "Les étoiles",
-              "Les langues"
+              "langues",
+              "fossiles",
+              "climats",
+              "étoiles"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Des langues proches révèlent des peuples apparentés."
           }
         },
@@ -128,16 +128,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Les Gour sont aussi appelés Voltaïques.\nIls vivent surtout dans le nord et le nord-est du pays.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q5",
-            "type": "mcq",
-            "prompt": "Quel autre nom donne-t-on aux Gour ?",
+            "type": "true_false",
+            "prompt": "Les Gour sont aussi appelés les Voltaïques.",
             "options": [
-              "Les lagunaires",
-              "Les Voltaïques",
-              "Les Mandé du sud",
-              "Les Protokrou"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Gour et Voltaïques désignent le même groupe."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Gour et Voltaïques désignent le même grand groupe."
           }
         },
         {
@@ -199,28 +197,28 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la principale source de l'histoire des peuples de Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "La principale source de l'histoire des peuples de Côte d'Ivoire est la tradition ___.",
           "options": [
-            "La tradition orale",
-            "Les journaux du XIXe siècle",
-            "Les manuscrits égyptiens",
-            "Les photographies anciennes"
+            "orale",
+            "écrite",
+            "égyptienne",
+            "numérique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La tradition orale (griots, anciens) est la source principale."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q3",
-          "type": "mcq",
-          "prompt": "Qu'étudie la linguistique ?",
+          "type": "fill_words",
+          "prompt": "La linguistique étudie les ___.",
           "options": [
-            "Les fossiles",
-            "Les climats",
-            "Les étoiles",
-            "Les langues"
+            "langues",
+            "fossiles",
+            "climats",
+            "étoiles"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Des langues proches révèlent des peuples apparentés."
         },
         {
@@ -238,16 +236,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q5",
-          "type": "mcq",
-          "prompt": "Quel autre nom donne-t-on aux Gour ?",
+          "type": "true_false",
+          "prompt": "Les Gour sont aussi appelés les Voltaïques.",
           "options": [
-            "Les lagunaires",
-            "Les Voltaïques",
-            "Les Mandé du sud",
-            "Les Protokrou"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Gour et Voltaïques désignent le même groupe."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Gour et Voltaïques désignent le même grand groupe."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p01_q6",
@@ -304,15 +300,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "« Proto » signifie « premier ».\nLes Protoakan sont les premiers Akan, installés avant les grandes migrations.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le préfixe « proto » dans « Protoakan » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Protoakan », le préfixe « proto » signifie ___.",
             "options": [
-              "Étranger",
-              "Guerrier",
-              "Premier",
-              "Lagunaire"
+              "premier",
+              "étranger",
+              "guerrier",
+              "lagunaire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les Proto sont les peuples anciens, installés les premiers."
           }
         },
@@ -346,16 +342,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Les Brékégonin, installés dans la région d'Abidjan, sont les ancêtres des Ébrié.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q3",
-            "type": "mcq",
-            "prompt": "De quel peuple actuel les Brékégonin sont-ils les ancêtres ?",
+            "type": "true_false",
+            "prompt": "Les Brékégonin sont les ancêtres des Bété.",
             "options": [
-              "Les Bété",
-              "Les Sénoufo",
-              "Les Ébrié",
-              "Les Dan"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les Brékégonin sont assimilés aux Ébrié."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les Brékégonin sont les ancêtres des Ébrié."
           }
         },
         {
@@ -409,13 +403,13 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "• Protosénoufo : Falafala, Nabé, Myoro.\n• Protokoulango : Loron, Ananfo.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q6",
-            "type": "mcq",
-            "prompt": "À quel groupe appartiennent les Falafala ?",
+            "type": "fill_words",
+            "prompt": "Les Falafala appartiennent au groupe des ___.",
             "options": [
-              "Aux Protosénoufo",
-              "Aux Protoakan",
-              "Aux Protokrou",
-              "Aux Protomandé"
+              "Protosénoufo",
+              "Protoakan",
+              "Protokrou",
+              "Protomandé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les Falafala sont des Protosénoufo du nord."
@@ -446,15 +440,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le préfixe « proto » dans « Protoakan » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Protoakan », le préfixe « proto » signifie ___.",
           "options": [
-            "Étranger",
-            "Guerrier",
-            "Premier",
-            "Lagunaire"
+            "premier",
+            "étranger",
+            "guerrier",
+            "lagunaire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les Proto sont les peuples anciens, installés les premiers."
         },
         {
@@ -472,16 +466,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q3",
-          "type": "mcq",
-          "prompt": "De quel peuple actuel les Brékégonin sont-ils les ancêtres ?",
+          "type": "true_false",
+          "prompt": "Les Brékégonin sont les ancêtres des Bété.",
           "options": [
-            "Les Bété",
-            "Les Sénoufo",
-            "Les Ébrié",
-            "Les Dan"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les Brékégonin sont assimilés aux Ébrié."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les Brékégonin sont les ancêtres des Ébrié."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q4",
@@ -511,13 +503,13 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p02_q6",
-          "type": "mcq",
-          "prompt": "À quel groupe appartiennent les Falafala ?",
+          "type": "fill_words",
+          "prompt": "Les Falafala appartiennent au groupe des ___.",
           "options": [
-            "Aux Protosénoufo",
-            "Aux Protoakan",
-            "Aux Protokrou",
-            "Aux Protomandé"
+            "Protosénoufo",
+            "Protoakan",
+            "Protokrou",
+            "Protomandé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les Falafala sont des Protosénoufo du nord."
@@ -564,15 +556,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Une migration est le déplacement d'un peuple ou d'un groupe d'un territoire vers un autre pour s'y installer.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p03_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une migration ?",
+            "type": "fill_words",
+            "prompt": "Une ___ est le déplacement d'un groupe pour s'installer ailleurs.",
             "options": [
-              "Un voyage touristique de quelques jours",
-              "Le commerce de l'or à travers le Sahara",
-              "Le déplacement d'un groupe pour s'installer ailleurs",
-              "La transmission orale des récits"
+              "migration",
+              "tradition",
+              "succession",
+              "récolte"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Migrer, c'est quitter un territoire pour s'installer dans un autre."
           }
         },
@@ -627,16 +619,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Une crise de succession est une lutte entre prétendants pour prendre le pouvoir après la mort d'un roi.\nElle pousse les vaincus et leurs partisans à partir.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p03_q4",
-            "type": "mcq",
-            "prompt": "Quel type de cause est une crise de succession ?",
+            "type": "true_false",
+            "prompt": "Une crise de succession est une cause économique de migration.",
             "options": [
-              "Une cause économique",
-              "Une cause religieuse",
-              "Une cause climatique",
-              "Une cause politique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La lutte pour le pouvoir est une cause politique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une crise de succession est une cause politique (la lutte pour le pouvoir)."
           }
         },
         {
@@ -648,13 +638,13 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Au XVIIIe siècle, après une crise de succession dans le royaume ashanti, Abla Pokou et ses partisans partent vers l'ouest.\nIls deviennent les Baoulé.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel peuple naît du départ d'Abla Pokou et de ses partisans ?",
+            "type": "fill_words",
+            "prompt": "Le départ d'Abla Pokou et de ses partisans donne naissance au peuple des ___.",
             "options": [
-              "Les Baoulé",
-              "Les Sénoufo",
-              "Les Dan",
-              "Les Kroumen"
+              "Baoulé",
+              "Sénoufo",
+              "Dan",
+              "Kroumen"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les partisans d'Abla Pokou sont à l'origine du peuple baoulé."
@@ -706,15 +696,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p03_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une migration ?",
+          "type": "fill_words",
+          "prompt": "Une ___ est le déplacement d'un groupe pour s'installer ailleurs.",
           "options": [
-            "Un voyage touristique de quelques jours",
-            "Le commerce de l'or à travers le Sahara",
-            "Le déplacement d'un groupe pour s'installer ailleurs",
-            "La transmission orale des récits"
+            "migration",
+            "tradition",
+            "succession",
+            "récolte"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Migrer, c'est quitter un territoire pour s'installer dans un autre."
         },
         {
@@ -745,26 +735,24 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p03_q4",
-          "type": "mcq",
-          "prompt": "Quel type de cause est une crise de succession ?",
+          "type": "true_false",
+          "prompt": "Une crise de succession est une cause économique de migration.",
           "options": [
-            "Une cause économique",
-            "Une cause religieuse",
-            "Une cause climatique",
-            "Une cause politique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La lutte pour le pouvoir est une cause politique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une crise de succession est une cause politique (la lutte pour le pouvoir)."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel peuple naît du départ d'Abla Pokou et de ses partisans ?",
+          "type": "fill_words",
+          "prompt": "Le départ d'Abla Pokou et de ses partisans donne naissance au peuple des ___.",
           "options": [
-            "Les Baoulé",
-            "Les Sénoufo",
-            "Les Dan",
-            "Les Kroumen"
+            "Baoulé",
+            "Sénoufo",
+            "Dan",
+            "Kroumen"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les partisans d'Abla Pokou sont à l'origine du peuple baoulé."
@@ -845,16 +833,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Les Mandé arrivent par le nord, depuis les régions du Mali et de la Guinée, après l'essor et le déclin des empires du Soudan occidental.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p04_q2",
-            "type": "mcq",
-            "prompt": "D'où viennent les Mandé ?",
+            "type": "true_false",
+            "prompt": "Les Mandé viennent du nord, des régions du Mali et de la Guinée.",
             "options": [
-              "De l'est (actuel Ghana)",
-              "De l'ouest (actuel Libéria)",
-              "Du sud, par l'océan Atlantique",
-              "Du nord (régions du Mali et de la Guinée)"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les Mandé descendent du Soudan occidental."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les Mandé arrivent du nord ; les Akan viennent de l'est (Ghana), les Krou de l'ouest (Libéria)."
           }
         },
         {
@@ -866,15 +852,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Les Krou viennent de l'actuel Libéria.\nIls franchissent le fleuve Cavally et s'installent entre le Sassandra et le Bandama.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p04_q3",
-            "type": "mcq",
-            "prompt": "Quel fleuve les Krou franchissent-ils en arrivant de l'ouest ?",
+            "type": "fill_words",
+            "prompt": "En arrivant de l'ouest, les Krou franchissent le fleuve ___.",
             "options": [
-              "Le Comoé",
-              "Le Niger",
-              "Le Cavally",
-              "Le Nil"
+              "Cavally",
+              "Comoé",
+              "Niger",
+              "Nil"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le Cavally marque la frontière avec le Libéria."
           }
         },
@@ -908,8 +894,8 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Les Abron, peuple akan, s'installent autour de Bondoukou, dans le nord-est.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p04_q5",
-            "type": "mcq",
-            "prompt": "Autour de quelle ville les Abron s'installent-ils ?",
+            "type": "fill_words",
+            "prompt": "Les Abron s'installent autour de la ville de ___.",
             "options": [
               "Bondoukou",
               "Man",
@@ -979,28 +965,26 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p04_q2",
-          "type": "mcq",
-          "prompt": "D'où viennent les Mandé ?",
+          "type": "true_false",
+          "prompt": "Les Mandé viennent du nord, des régions du Mali et de la Guinée.",
           "options": [
-            "De l'est (actuel Ghana)",
-            "De l'ouest (actuel Libéria)",
-            "Du sud, par l'océan Atlantique",
-            "Du nord (régions du Mali et de la Guinée)"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les Mandé descendent du Soudan occidental."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les Mandé arrivent du nord ; les Akan viennent de l'est (Ghana), les Krou de l'ouest (Libéria)."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p04_q3",
-          "type": "mcq",
-          "prompt": "Quel fleuve les Krou franchissent-ils en arrivant de l'ouest ?",
+          "type": "fill_words",
+          "prompt": "En arrivant de l'ouest, les Krou franchissent le fleuve ___.",
           "options": [
-            "Le Comoé",
-            "Le Niger",
-            "Le Cavally",
-            "Le Nil"
+            "Cavally",
+            "Comoé",
+            "Niger",
+            "Nil"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le Cavally marque la frontière avec le Libéria."
         },
         {
@@ -1018,8 +1002,8 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p04_q5",
-          "type": "mcq",
-          "prompt": "Autour de quelle ville les Abron s'installent-ils ?",
+          "type": "fill_words",
+          "prompt": "Les Abron s'installent autour de la ville de ___.",
           "options": [
             "Bondoukou",
             "Man",
@@ -1106,15 +1090,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Dans une démocratie villageoise, chaque village est dirigé par un chef assisté d'un conseil de notables ; il n'y a pas de roi.\nOn devient chef, on ne naît pas chef.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une démocratie villageoise ?",
+            "type": "fill_words",
+            "prompt": "Une démocratie villageoise est un village dirigé par un chef et un conseil de ___.",
             "options": [
-              "Un royaume dirigé par un roi tout-puissant",
-              "Un empire dirigé par un pharaon",
-              "Une république avec un président élu",
-              "Un village dirigé par un chef et un conseil de notables"
+              "notables",
+              "ministres",
+              "prêtres",
+              "soldats"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le pouvoir reste au niveau du village, sans roi."
           }
         },
@@ -1148,15 +1132,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Dans un régime matrilinéaire, la parenté et l'héritage passent par la mère.\nSouvent, c'est le neveu (fils de la sœur) qui hérite de son oncle.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « régime matrilinéaire » ?",
+            "type": "fill_words",
+            "prompt": "Dans un régime ___, la parenté et l'héritage passent par la mère.",
             "options": [
-              "Le pouvoir est exercé uniquement par les femmes",
-              "L'héritage passe du père à son fils aîné",
-              "La parenté et l'héritage passent par la mère",
-              "Les enfants appartiennent au village entier"
+              "matrilinéaire",
+              "patrilinéaire",
+              "monarchique",
+              "villageois"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Matri = mère : la lignée se compte par la mère."
           }
         },
@@ -1169,16 +1153,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "• Matrilinéaires : les Akan et les Sénoufo.\n• Patrilinéaires : les Mandé et les Krou.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q5",
-            "type": "mcq",
-            "prompt": "Lesquels de ces peuples sont patrilinéaires ?",
+            "type": "true_false",
+            "prompt": "Les Akan et les Sénoufo sont des peuples patrilinéaires.",
             "options": [
-              "Les Akan et les Sénoufo",
-              "Les Baoulé et les Agni",
-              "Les Ébrié et les Abron",
-              "Les Mandé et les Krou"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Mandé et Krou font passer l'héritage par le père."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les peuples patrilinéaires sont les Mandé et les Krou."
           }
         },
         {
@@ -1240,15 +1222,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une démocratie villageoise ?",
+          "type": "fill_words",
+          "prompt": "Une démocratie villageoise est un village dirigé par un chef et un conseil de ___.",
           "options": [
-            "Un royaume dirigé par un roi tout-puissant",
-            "Un empire dirigé par un pharaon",
-            "Une république avec un président élu",
-            "Un village dirigé par un chef et un conseil de notables"
+            "notables",
+            "ministres",
+            "prêtres",
+            "soldats"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le pouvoir reste au niveau du village, sans roi."
         },
         {
@@ -1266,29 +1248,27 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « régime matrilinéaire » ?",
+          "type": "fill_words",
+          "prompt": "Dans un régime ___, la parenté et l'héritage passent par la mère.",
           "options": [
-            "Le pouvoir est exercé uniquement par les femmes",
-            "L'héritage passe du père à son fils aîné",
-            "La parenté et l'héritage passent par la mère",
-            "Les enfants appartiennent au village entier"
+            "matrilinéaire",
+            "patrilinéaire",
+            "monarchique",
+            "villageois"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Matri = mère : la lignée se compte par la mère."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q5",
-          "type": "mcq",
-          "prompt": "Lesquels de ces peuples sont patrilinéaires ?",
+          "type": "true_false",
+          "prompt": "Les Akan et les Sénoufo sont des peuples patrilinéaires.",
           "options": [
-            "Les Akan et les Sénoufo",
-            "Les Baoulé et les Agni",
-            "Les Ébrié et les Abron",
-            "Les Mandé et les Krou"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Mandé et Krou font passer l'héritage par le père."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les peuples patrilinéaires sont les Mandé et les Krou."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p05_q6",
@@ -1345,13 +1325,13 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Un emprunt culturel, c'est quand un peuple adopte un élément de la culture d'un autre : une danse, un masque, un mot, une fête.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un emprunt culturel ?",
+            "type": "fill_words",
+            "prompt": "L'adoption par un peuple d'un élément culturel d'un autre peuple s'appelle un ___ culturel.",
             "options": [
-              "L'adoption par un peuple d'un élément culturel d'un autre",
-              "Un prêt d'argent entre deux villages voisins",
-              "Un échange d'or contre du sel",
-              "Un impôt payé à un roi étranger"
+              "emprunt",
+              "impôt",
+              "conflit",
+              "musée"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les cultures se transmettent et s'échangent."
@@ -1408,16 +1388,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "L'alliance à plaisanterie (toukpê) unit deux peuples : ils ne doivent pas se faire la guerre et peuvent se moquer gentiment l'un de l'autre.\nElle sert à préserver la paix.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q4",
-            "type": "mcq",
-            "prompt": "À quoi sert l'alliance à plaisanterie (toukpê) ?",
+            "type": "true_false",
+            "prompt": "L'alliance à plaisanterie (toukpê) sert à préserver la paix entre les peuples alliés.",
             "options": [
-              "À organiser le commerce des esclaves",
-              "À choisir le roi d'un royaume",
-              "À préserver la paix entre les peuples alliés",
-              "À fixer les frontières avec le Ghana"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le toukpê est un outil de paix et de cohésion."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on se moque gentiment de l'allié, mais on ne se fait jamais la guerre."
           }
         },
         {
@@ -1450,15 +1428,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
           "paragraphText": "Aujourd'hui, le français, hérité de la colonisation, permet aux différents peuples de communiquer entre eux.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q6",
-            "type": "mcq",
-            "prompt": "Quelle langue permet aujourd'hui aux différents peuples ivoiriens de communiquer ?",
+            "type": "fill_words",
+            "prompt": "Aujourd'hui, le ___ permet aux différents peuples ivoiriens de communiquer entre eux.",
             "options": [
-              "L'arabe",
-              "Le latin",
-              "Le français",
-              "Le portugais"
+              "français",
+              "latin",
+              "portugais",
+              "russe"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le français est la langue officielle et de communication."
           }
         },
@@ -1487,13 +1465,13 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un emprunt culturel ?",
+          "type": "fill_words",
+          "prompt": "L'adoption par un peuple d'un élément culturel d'un autre peuple s'appelle un ___ culturel.",
           "options": [
-            "L'adoption par un peuple d'un élément culturel d'un autre",
-            "Un prêt d'argent entre deux villages voisins",
-            "Un échange d'or contre du sel",
-            "Un impôt payé à un roi étranger"
+            "emprunt",
+            "impôt",
+            "conflit",
+            "musée"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les cultures se transmettent et s'échangent."
@@ -1526,16 +1504,14 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q4",
-          "type": "mcq",
-          "prompt": "À quoi sert l'alliance à plaisanterie (toukpê) ?",
+          "type": "true_false",
+          "prompt": "L'alliance à plaisanterie (toukpê) sert à préserver la paix entre les peuples alliés.",
           "options": [
-            "À organiser le commerce des esclaves",
-            "À choisir le roi d'un royaume",
-            "À préserver la paix entre les peuples alliés",
-            "À fixer les frontières avec le Ghana"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le toukpê est un outil de paix et de cohésion."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on se moque gentiment de l'allié, mais on ne se fait jamais la guerre."
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q5",
@@ -1552,15 +1528,15 @@ export const HIST_2DE_T3_L02_PEUPLES_CI: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t3_l02_peuples_ci_p06_q6",
-          "type": "mcq",
-          "prompt": "Quelle langue permet aujourd'hui aux différents peuples ivoiriens de communiquer ?",
+          "type": "fill_words",
+          "prompt": "Aujourd'hui, le ___ permet aux différents peuples ivoiriens de communiquer entre eux.",
           "options": [
-            "L'arabe",
-            "Le latin",
-            "Le français",
-            "Le portugais"
+            "français",
+            "latin",
+            "portugais",
+            "russe"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le français est la langue officielle et de communication."
         },
         {

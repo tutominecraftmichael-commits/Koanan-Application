@@ -86,15 +86,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Le Nil mesure environ 6 700 km.\nIl naît dans la région du lac Victoria (Nil Blanc) et au lac Tana en Éthiopie (Nil Bleu), puis se jette dans la Méditerranée par un vaste delta.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p01_q3",
-            "type": "mcq",
-            "prompt": "Où le Nil se jette-t-il ?",
+            "type": "fill_words",
+            "prompt": "Le Nil se jette dans la mer Méditerranée par un ___.",
             "options": [
-              "Dans la mer Rouge, par un estuaire",
-              "Dans l'océan Atlantique",
-              "Dans le lac Victoria",
-              "Dans la mer Méditerranée, par un delta"
+              "delta",
+              "estuaire",
+              "lac",
+              "canal"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le Nil coule du sud vers le nord et se jette dans la Méditerranée."
           }
         },
@@ -107,16 +107,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Chaque année, la crue du Nil (de juin à septembre) inonde la vallée.\nEn se retirant, elle dépose le limon, une boue très fertile qui permet les cultures.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p01_q4",
-            "type": "mcq",
-            "prompt": "Qu'apporte la crue annuelle du Nil ?",
+            "type": "true_false",
+            "prompt": "La crue annuelle du Nil apporte un limon fertile qui permet les cultures.",
             "options": [
-              "Du sable qui recouvre les champs",
-              "Un limon fertile qui permet les cultures",
-              "Du sel qui rend la terre stérile",
-              "Des pierres pour construire les pyramides"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le limon déposé par la crue fertilise les terres."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : en se retirant, la crue laisse un limon noir et fertile sur les champs."
           }
         },
         {
@@ -128,15 +126,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "L'historien grec Hérodote a écrit : « L'Égypte est un don du Nil ».\nLe fleuve apporte l'eau, la terre fertile, une voie de transport ; il a permis aux hommes de se sédentariser. Il était vénéré comme un dieu.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p01_q5",
-            "type": "mcq",
-            "prompt": "Qui a écrit « L'Égypte est un don du Nil » ?",
+            "type": "fill_words",
+            "prompt": "C'est ___ qui a écrit « L'Égypte est un don du Nil ».",
             "options": [
-              "Ramsès II",
               "Hérodote",
+              "Ramsès II",
               "Cheikh Anta Diop",
               "Alexandre le Grand"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'historien grec Hérodote."
           }
         },
@@ -212,41 +210,39 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p01_q3",
-          "type": "mcq",
-          "prompt": "Où le Nil se jette-t-il ?",
+          "type": "fill_words",
+          "prompt": "Le Nil se jette dans la mer Méditerranée par un ___.",
           "options": [
-            "Dans la mer Rouge, par un estuaire",
-            "Dans l'océan Atlantique",
-            "Dans le lac Victoria",
-            "Dans la mer Méditerranée, par un delta"
+            "delta",
+            "estuaire",
+            "lac",
+            "canal"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le Nil coule du sud vers le nord et se jette dans la Méditerranée."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p01_q4",
-          "type": "mcq",
-          "prompt": "Qu'apporte la crue annuelle du Nil ?",
+          "type": "true_false",
+          "prompt": "La crue annuelle du Nil apporte un limon fertile qui permet les cultures.",
           "options": [
-            "Du sable qui recouvre les champs",
-            "Un limon fertile qui permet les cultures",
-            "Du sel qui rend la terre stérile",
-            "Des pierres pour construire les pyramides"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le limon déposé par la crue fertilise les terres."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : en se retirant, la crue laisse un limon noir et fertile sur les champs."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p01_q5",
-          "type": "mcq",
-          "prompt": "Qui a écrit « L'Égypte est un don du Nil » ?",
+          "type": "fill_words",
+          "prompt": "C'est ___ qui a écrit « L'Égypte est un don du Nil ».",
           "options": [
-            "Ramsès II",
             "Hérodote",
+            "Ramsès II",
             "Cheikh Anta Diop",
             "Alexandre le Grand"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'historien grec Hérodote."
         },
         {
@@ -304,16 +300,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Le pharaon est le roi de l'Égypte.\nIl est considéré comme un dieu vivant, fils du dieu Soleil Rê (Amon-Rê).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q1",
-            "type": "mcq",
-            "prompt": "Comment les Égyptiens considéraient-ils le pharaon ?",
+            "type": "true_false",
+            "prompt": "Les Égyptiens considéraient le pharaon comme un simple chef élu par le peuple.",
             "options": [
-              "Comme un simple chef élu par le peuple",
-              "Comme un prêtre sans pouvoir politique",
-              "Comme un dieu vivant, fils du dieu Soleil",
-              "Comme un étranger venu d'Asie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le pharaon est d'essence divine : fils de Rê."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le pharaon était considéré comme un dieu vivant, fils du dieu Soleil."
           }
         },
         {
@@ -367,15 +361,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Le pharaon porte aussi :\n• le cobra dressé sur le front (uraeus), qui le protège ;\n• la crosse et le fléau (fouet), symboles de son autorité.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces objets fait partie des attributs du pharaon ?",
+            "type": "fill_words",
+            "prompt": "Parmi les attributs du pharaon, on trouve la crosse et le ___.",
             "options": [
-              "L'épée et le bouclier",
-              "La crosse et le fléau",
-              "La balance et le glaive",
-              "Le compas et l'équerre"
+              "fléau",
+              "bouclier",
+              "compas",
+              "glaive"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La crosse et le fléau symbolisent l'autorité du pharaon sur son peuple."
           }
         },
@@ -409,13 +403,13 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Le pays est divisé en provinces appelées nomes (environ 42).\nChaque nome est dirigé par un gouverneur (nomarque).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q6",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on les provinces de l'Égypte ancienne ?",
+            "type": "fill_words",
+            "prompt": "Les provinces de l'Égypte ancienne s'appellent les ___.",
             "options": [
-              "Les nomes",
-              "Les dèmes",
-              "Les tribus",
-              "Les cercles"
+              "nomes",
+              "dèmes",
+              "tribus",
+              "cercles"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les provinces égyptiennes s'appellent des nomes."
@@ -446,16 +440,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q1",
-          "type": "mcq",
-          "prompt": "Comment les Égyptiens considéraient-ils le pharaon ?",
+          "type": "true_false",
+          "prompt": "Les Égyptiens considéraient le pharaon comme un simple chef élu par le peuple.",
           "options": [
-            "Comme un simple chef élu par le peuple",
-            "Comme un prêtre sans pouvoir politique",
-            "Comme un dieu vivant, fils du dieu Soleil",
-            "Comme un étranger venu d'Asie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le pharaon est d'essence divine : fils de Rê."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le pharaon était considéré comme un dieu vivant, fils du dieu Soleil."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q2",
@@ -485,15 +477,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces objets fait partie des attributs du pharaon ?",
+          "type": "fill_words",
+          "prompt": "Parmi les attributs du pharaon, on trouve la crosse et le ___.",
           "options": [
-            "L'épée et le bouclier",
-            "La crosse et le fléau",
-            "La balance et le glaive",
-            "Le compas et l'équerre"
+            "fléau",
+            "bouclier",
+            "compas",
+            "glaive"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La crosse et le fléau symbolisent l'autorité du pharaon sur son peuple."
         },
         {
@@ -511,13 +503,13 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p02_q6",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on les provinces de l'Égypte ancienne ?",
+          "type": "fill_words",
+          "prompt": "Les provinces de l'Égypte ancienne s'appellent les ___.",
           "options": [
-            "Les nomes",
-            "Les dèmes",
-            "Les tribus",
-            "Les cercles"
+            "nomes",
+            "dèmes",
+            "tribus",
+            "cercles"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les provinces égyptiennes s'appellent des nomes."
@@ -606,15 +598,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Les paysans forment la majorité du peuple.\nIls cultivent la terre au bord du Nil et travaillent aussi sur les grands chantiers du pharaon.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel groupe forme la majorité de la population égyptienne ?",
+            "type": "fill_words",
+            "prompt": "Les ___ forment la majorité de la population égyptienne.",
             "options": [
-              "Les scribes",
-              "Les prêtres",
-              "Les paysans",
-              "Les nobles"
+              "paysans",
+              "scribes",
+              "prêtres",
+              "nobles"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Comme dans toutes les sociétés agricoles, les paysans sont les plus nombreux."
           }
         },
@@ -648,16 +640,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Pour mesurer la crue, établir le calendrier agricole et remesurer les champs après l'inondation, les Égyptiens ont développé :\n• les mathématiques et la géométrie ;\n• l'astronomie.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p03_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi les Égyptiens ont-ils développé l'astronomie ?",
+            "type": "true_false",
+            "prompt": "Les Égyptiens ont développé l'astronomie pour prévoir la crue et établir le calendrier agricole.",
             "options": [
-              "Pour prévoir la crue et établir le calendrier agricole",
-              "Pour naviguer vers l'Amérique",
-              "Pour fabriquer des armes en fer",
-              "Pour construire des moulins à vent"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Observer le ciel permettait de prévoir la crue et d'organiser les travaux agricoles."
+            "explanation": "Vrai : observer les astres permettait de prévoir la crue du Nil et d'organiser les travaux des champs."
           }
         },
         {
@@ -669,15 +659,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "L'artisanat est développé : menuiserie, orfèvrerie, tissage du lin, poterie.\nLe commerce se fait sur le Nil et avec les voisins : l'Égypte exporte papyrus, lin, céréales et importe du bois.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p03_q6",
-            "type": "mcq",
-            "prompt": "Lequel de ces produits l'Égypte exportait-elle ?",
+            "type": "fill_words",
+            "prompt": "L'Égypte ancienne exportait notamment le ___.",
             "options": [
-              "Le pétrole",
-              "Le papyrus",
-              "Le café",
-              "Le cacao"
+              "papyrus",
+              "pétrole",
+              "café",
+              "cacao"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le papyrus, plante du Nil, servait à fabriquer un support d'écriture exporté."
           }
         },
@@ -732,15 +722,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel groupe forme la majorité de la population égyptienne ?",
+          "type": "fill_words",
+          "prompt": "Les ___ forment la majorité de la population égyptienne.",
           "options": [
-            "Les scribes",
-            "Les prêtres",
-            "Les paysans",
-            "Les nobles"
+            "paysans",
+            "scribes",
+            "prêtres",
+            "nobles"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Comme dans toutes les sociétés agricoles, les paysans sont les plus nombreux."
         },
         {
@@ -758,28 +748,26 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p03_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi les Égyptiens ont-ils développé l'astronomie ?",
+          "type": "true_false",
+          "prompt": "Les Égyptiens ont développé l'astronomie pour prévoir la crue et établir le calendrier agricole.",
           "options": [
-            "Pour prévoir la crue et établir le calendrier agricole",
-            "Pour naviguer vers l'Amérique",
-            "Pour fabriquer des armes en fer",
-            "Pour construire des moulins à vent"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Observer le ciel permettait de prévoir la crue et d'organiser les travaux agricoles."
+          "explanation": "Vrai : observer les astres permettait de prévoir la crue du Nil et d'organiser les travaux des champs."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p03_q6",
-          "type": "mcq",
-          "prompt": "Lequel de ces produits l'Égypte exportait-elle ?",
+          "type": "fill_words",
+          "prompt": "L'Égypte ancienne exportait notamment le ___.",
           "options": [
-            "Le pétrole",
-            "Le papyrus",
-            "Le café",
-            "Le cacao"
+            "papyrus",
+            "pétrole",
+            "café",
+            "cacao"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le papyrus, plante du Nil, servait à fabriquer un support d'écriture exporté."
         },
         {
@@ -846,15 +834,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Les principaux dieux égyptiens :\n• Amon-Rê : le dieu Soleil ;\n• Horus : le dieu faucon ;\n• Isis : la déesse mère ;\n• Osiris : le dieu des morts.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel dieu égyptien est le dieu des morts ?",
+            "type": "fill_words",
+            "prompt": "Le dieu égyptien des morts s'appelle ___.",
             "options": [
-              "Amon-Rê",
+              "Osiris",
               "Horus",
               "Isis",
-              "Osiris"
+              "Amon-Rê"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Osiris règne sur le monde des morts."
           }
         },
@@ -888,16 +876,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Les pyramides sont les tombeaux des pharaons.\nLes plus célèbres sont celles de Khéops, Khéphren et Mykérinos, à Gizeh, construites sous l'Ancien Empire.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p04_q4",
-            "type": "mcq",
-            "prompt": "À quoi servaient les grandes pyramides de Gizeh ?",
+            "type": "true_false",
+            "prompt": "Les grandes pyramides de Gizeh étaient des palais où vivaient les pharaons.",
             "options": [
-              "De greniers pour stocker le blé",
-              "De palais où vivaient les pharaons",
-              "De tombeaux pour les pharaons",
-              "De phares pour guider les bateaux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les pyramides sont des sépultures royales."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les pyramides de Gizeh étaient des tombeaux pour les pharaons."
           }
         },
         {
@@ -909,13 +895,13 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Les hiéroglyphes sont l'écriture égyptienne.\nApparus vers 3200-3100 av. J.-C., ils sont, avec l'écriture de Mésopotamie, parmi les plus anciennes écritures du monde.\nOn les écrit sur papyrus et on les grave dans la pierre.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p04_q5",
-            "type": "mcq",
-            "prompt": "Comment s'appelle l'écriture de l'Égypte ancienne ?",
+            "type": "fill_words",
+            "prompt": "L'écriture de l'Égypte ancienne s'appelle les ___.",
             "options": [
-              "Les hiéroglyphes",
-              "L'alphabet latin",
-              "Le cunéiforme",
-              "L'écriture arabe"
+              "hiéroglyphes",
+              "runes",
+              "cunéiformes",
+              "caractères latins"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cunéiforme est l'écriture de Mésopotamie ; celle de l'Égypte, ce sont les hiéroglyphes."
@@ -980,15 +966,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel dieu égyptien est le dieu des morts ?",
+          "type": "fill_words",
+          "prompt": "Le dieu égyptien des morts s'appelle ___.",
           "options": [
-            "Amon-Rê",
+            "Osiris",
             "Horus",
             "Isis",
-            "Osiris"
+            "Amon-Rê"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Osiris règne sur le monde des morts."
         },
         {
@@ -1006,26 +992,24 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p04_q4",
-          "type": "mcq",
-          "prompt": "À quoi servaient les grandes pyramides de Gizeh ?",
+          "type": "true_false",
+          "prompt": "Les grandes pyramides de Gizeh étaient des palais où vivaient les pharaons.",
           "options": [
-            "De greniers pour stocker le blé",
-            "De palais où vivaient les pharaons",
-            "De tombeaux pour les pharaons",
-            "De phares pour guider les bateaux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les pyramides sont des sépultures royales."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les pyramides de Gizeh étaient des tombeaux pour les pharaons."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p04_q5",
-          "type": "mcq",
-          "prompt": "Comment s'appelle l'écriture de l'Égypte ancienne ?",
+          "type": "fill_words",
+          "prompt": "L'écriture de l'Égypte ancienne s'appelle les ___.",
           "options": [
-            "Les hiéroglyphes",
-            "L'alphabet latin",
-            "Le cunéiforme",
-            "L'écriture arabe"
+            "hiéroglyphes",
+            "runes",
+            "cunéiformes",
+            "caractères latins"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cunéiforme est l'écriture de Mésopotamie ; celle de l'Égypte, ce sont les hiéroglyphes."
@@ -1107,15 +1091,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Vers 3100 av. J.-C., le pharaon Ménès (aussi appelé Narmer) unit la Haute et la Basse-Égypte.\nC'est le début de l'histoire de l'Égypte unifiée.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p05_q2",
-            "type": "mcq",
-            "prompt": "Quel pharaon a unifié la Haute et la Basse-Égypte vers 3100 av. J.-C. ?",
+            "type": "fill_words",
+            "prompt": "Le pharaon ___ a unifié la Haute et la Basse-Égypte vers 3100 av. J.-C.",
             "options": [
+              "Ménès",
               "Ramsès II",
               "Toutankhamon",
-              "Montouhotep II",
-              "Ménès"
+              "Montouhotep II"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Ménès (Narmer) est le pharaon de l'unification."
           }
         },
@@ -1170,16 +1154,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Le Moyen Empire s'achève par l'invasion des Hyksos, des cavaliers venus d'Asie.\nC'est la Deuxième Période intermédiaire.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p05_q5",
-            "type": "mcq",
-            "prompt": "Qui étaient les Hyksos ?",
+            "type": "true_false",
+            "prompt": "Les Hyksos étaient des prêtres du dieu Amon.",
             "options": [
-              "Des prêtres du dieu Amon",
-              "Des scribes de l'administration",
-              "Des paysans de la vallée du Nil",
-              "Des envahisseurs venus d'Asie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les Hyksos ont envahi l'Égypte à la fin du Moyen Empire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les Hyksos étaient des envahisseurs venus d'Asie."
           }
         },
         {
@@ -1191,15 +1173,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "Le Nouvel Empire (vers 1550-1070 av. J.-C.) commence quand les Hyksos sont chassés.\nL'armée est réorganisée et l'Égypte conquiert la Palestine et la Syrie.\nGrands pharaons : Thoutmosis III, Akhenaton, Toutankhamon, Ramsès II.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p05_q6",
-            "type": "mcq",
-            "prompt": "À quelle période appartient le pharaon Ramsès II ?",
+            "type": "fill_words",
+            "prompt": "Le pharaon Ramsès II appartient au ___ Empire.",
             "options": [
-              "L'Ancien Empire",
-              "Le Moyen Empire",
-              "Le Nouvel Empire",
-              "La Première Période intermédiaire"
+              "Nouvel",
+              "Moyen",
+              "Ancien"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ramsès II est un grand pharaon du Nouvel Empire."
           }
         },
@@ -1241,15 +1222,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p05_q2",
-          "type": "mcq",
-          "prompt": "Quel pharaon a unifié la Haute et la Basse-Égypte vers 3100 av. J.-C. ?",
+          "type": "fill_words",
+          "prompt": "Le pharaon ___ a unifié la Haute et la Basse-Égypte vers 3100 av. J.-C.",
           "options": [
+            "Ménès",
             "Ramsès II",
             "Toutankhamon",
-            "Montouhotep II",
-            "Ménès"
+            "Montouhotep II"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Ménès (Narmer) est le pharaon de l'unification."
         },
         {
@@ -1280,28 +1261,25 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p05_q5",
-          "type": "mcq",
-          "prompt": "Qui étaient les Hyksos ?",
+          "type": "true_false",
+          "prompt": "Les Hyksos étaient des prêtres du dieu Amon.",
           "options": [
-            "Des prêtres du dieu Amon",
-            "Des scribes de l'administration",
-            "Des paysans de la vallée du Nil",
-            "Des envahisseurs venus d'Asie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les Hyksos ont envahi l'Égypte à la fin du Moyen Empire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les Hyksos étaient des envahisseurs venus d'Asie."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p05_q6",
-          "type": "mcq",
-          "prompt": "À quelle période appartient le pharaon Ramsès II ?",
+          "type": "fill_words",
+          "prompt": "Le pharaon Ramsès II appartient au ___ Empire.",
           "options": [
-            "L'Ancien Empire",
-            "Le Moyen Empire",
-            "Le Nouvel Empire",
-            "La Première Période intermédiaire"
+            "Nouvel",
+            "Moyen",
+            "Ancien"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ramsès II est un grand pharaon du Nouvel Empire."
         },
         {
@@ -1368,13 +1346,13 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "En 525 av. J.-C., les Perses conquièrent l'Égypte.\nAvant eux, les Assyriens l'avaient déjà envahie au VIIe siècle av. J.-C.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q2",
-            "type": "mcq",
-            "prompt": "Quel peuple conquiert l'Égypte en 525 av. J.-C. ?",
+            "type": "fill_words",
+            "prompt": "En 525 av. J.-C., l'Égypte est conquise par les ___.",
             "options": [
-              "Les Perses",
-              "Les Romains",
-              "Les Hyksos",
-              "Les Nubiens"
+              "Perses",
+              "Romains",
+              "Hyksos",
+              "Nubiens"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les Perses conquièrent l'Égypte en 525 av. J.-C."
@@ -1410,16 +1388,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "En 30 av. J.-C., les Romains font de l'Égypte une province de leur empire.\nC'est la fin de l'Égypte des pharaons.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q4",
-            "type": "mcq",
-            "prompt": "En quelle année l'Égypte devient-elle une province romaine ?",
+            "type": "true_false",
+            "prompt": "L'Égypte devient une province romaine en 30 av. J.-C.",
             "options": [
-              "332 av. J.-C.",
-              "525 av. J.-C.",
-              "30 av. J.-C.",
-              "3100 av. J.-C."
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En 30 av. J.-C., l'Égypte passe sous la domination de Rome."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : après les Perses (525 av. J.-C.) et les Grecs d'Alexandre (332 av. J.-C.), viennent les Romains (30 av. J.-C.)."
           }
         },
         {
@@ -1473,15 +1449,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
           "paragraphText": "L'Égypte laisse un immense héritage : l'écriture, les mathématiques, la géométrie, la médecine, l'architecture et les pyramides, qui fascinent encore le monde.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q7",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments fait partie de l'héritage de l'Égypte ancienne ?",
+            "type": "fill_words",
+            "prompt": "L'Égypte ancienne nous a laissé en héritage la ___ et l'architecture monumentale.",
             "options": [
-              "L'imprimerie et la boussole",
-              "La démocratie et l'Ecclésia",
-              "L'alphabet latin et le droit romain",
-              "La géométrie et l'architecture monumentale"
+              "géométrie",
+              "démocratie",
+              "boussole",
+              "imprimerie"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Géométrie, architecture, écriture et médecine sont des apports égyptiens."
           }
         }
@@ -1502,13 +1478,13 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q2",
-          "type": "mcq",
-          "prompt": "Quel peuple conquiert l'Égypte en 525 av. J.-C. ?",
+          "type": "fill_words",
+          "prompt": "En 525 av. J.-C., l'Égypte est conquise par les ___.",
           "options": [
-            "Les Perses",
-            "Les Romains",
-            "Les Hyksos",
-            "Les Nubiens"
+            "Perses",
+            "Romains",
+            "Hyksos",
+            "Nubiens"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les Perses conquièrent l'Égypte en 525 av. J.-C."
@@ -1528,16 +1504,14 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q4",
-          "type": "mcq",
-          "prompt": "En quelle année l'Égypte devient-elle une province romaine ?",
+          "type": "true_false",
+          "prompt": "L'Égypte devient une province romaine en 30 av. J.-C.",
           "options": [
-            "332 av. J.-C.",
-            "525 av. J.-C.",
-            "30 av. J.-C.",
-            "3100 av. J.-C."
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En 30 av. J.-C., l'Égypte passe sous la domination de Rome."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : après les Perses (525 av. J.-C.) et les Grecs d'Alexandre (332 av. J.-C.), viennent les Romains (30 av. J.-C.)."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q5",
@@ -1567,15 +1541,15 @@ export const HIST_2DE_T2_L02_EGYPTE_ANCIENNE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l02_egypte_ancienne_p06_q7",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments fait partie de l'héritage de l'Égypte ancienne ?",
+          "type": "fill_words",
+          "prompt": "L'Égypte ancienne nous a laissé en héritage la ___ et l'architecture monumentale.",
           "options": [
-            "L'imprimerie et la boussole",
-            "La démocratie et l'Ecclésia",
-            "L'alphabet latin et le droit romain",
-            "La géométrie et l'architecture monumentale"
+            "géométrie",
+            "démocratie",
+            "boussole",
+            "imprimerie"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Géométrie, architecture, écriture et médecine sont des apports égyptiens."
         }
       ]
