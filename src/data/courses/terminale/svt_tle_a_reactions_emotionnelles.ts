@@ -64,16 +64,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Manifestation invisible : manifestation imperceptible d'une réaction émotionnelle, comme l'augmentation du taux de certaines hormones dans le sang.\nC'est le cas de l'adrénaline et des glucocorticoïdes, dosés dans le sang en situation de stress.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle manifestation est invisible ?",
+            "type": "fill_words",
+            "prompt": "L’augmentation du taux d’adrénaline dans le sang est une manifestation ___ de l’émotion.",
             "options": [
-              "Les larmes",
-              "Le rire",
-              "L'augmentation du taux d'adrénaline dans le sang",
-              "Les sauts"
+              "invisible",
+              "visible",
+              "volontaire"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'augmentation du taux d'adrénaline ne se perçoit pas à l'œil nu : elle se révèle par un dosage hormonal. Le rire, les larmes et les sauts sont visibles."
+            "correctAnswerIndex": 0,
+            "explanation": "On ne la voit pas : il faut une analyse de sang. Les larmes, le rire ou la pâleur, eux, sont visibles."
           }
         },
         {
@@ -85,16 +84,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "Les manifestations citées dans le texte sont des réponses nettement visibles et des expressions involontaires de la réaction émotionnelle.\nElles ne dépendent donc pas d'une décision réfléchie de la personne émue.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q3",
-            "type": "mcq",
-            "prompt": "Selon le texte, les manifestations visibles de l'émotion sont :",
+            "type": "true_false",
+            "prompt": "Les manifestations visibles de l’émotion sont des expressions involontaires.",
             "options": [
-              "Des réponses volontaires et réfléchies",
-              "Des expressions involontaires de la réaction émotionnelle",
-              "Des réponses uniquement musculaires",
-              "Des réponses toujours identiques chez tous"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte précise que ces réponses sont des expressions involontaires de la réaction émotionnelle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on ne décide pas de pâlir, de transpirer ou de pleurer."
           }
         },
         {
@@ -106,16 +103,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "La pâleur du visage est due à la diminution du diamètre des vaisseaux sanguins sous-cutanés.\nMoins de sang sous la peau donne au visage son aspect pâle pendant l'émotion.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q4",
-            "type": "mcq",
-            "prompt": "La pâleur du visage pendant une émotion est due à :",
+            "type": "fill_words",
+            "prompt": "Pendant une émotion, la pâleur du visage est due à la diminution du ___ des vaisseaux sanguins sous-cutanés.",
             "options": [
-              "L'augmentation du diamètre des vaisseaux sous-cutanés",
-              "La transpiration abondante",
-              "La diminution du diamètre des vaisseaux sanguins sous-cutanés",
-              "La libération de larmes"
+              "diamètre",
+              "nombre",
+              "poids"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est l'interprétation donnée par la leçon : les vaisseaux sanguins sous-cutanés voient leur diamètre diminuer, d'où la pâleur."
+            "correctAnswerIndex": 0,
+            "explanation": "Les vaisseaux de la peau se resserrent : moins de sang arrive au visage, qui pâlit."
           }
         },
         {
@@ -209,42 +205,38 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle manifestation est invisible ?",
+          "type": "fill_words",
+          "prompt": "L’augmentation du taux d’adrénaline dans le sang est une manifestation ___ de l’émotion.",
           "options": [
-            "Les larmes",
-            "Le rire",
-            "L'augmentation du taux d'adrénaline dans le sang",
-            "Les sauts"
+            "invisible",
+            "visible",
+            "volontaire"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'augmentation du taux d'adrénaline ne se perçoit pas à l'œil nu : elle se révèle par un dosage hormonal. Le rire, les larmes et les sauts sont visibles."
+          "correctAnswerIndex": 0,
+          "explanation": "On ne la voit pas : il faut une analyse de sang. Les larmes, le rire ou la pâleur, eux, sont visibles."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q3",
-          "type": "mcq",
-          "prompt": "Selon le texte, les manifestations visibles de l'émotion sont :",
+          "type": "true_false",
+          "prompt": "Les manifestations visibles de l’émotion sont des expressions involontaires.",
           "options": [
-            "Des réponses volontaires et réfléchies",
-            "Des expressions involontaires de la réaction émotionnelle",
-            "Des réponses uniquement musculaires",
-            "Des réponses toujours identiques chez tous"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte précise que ces réponses sont des expressions involontaires de la réaction émotionnelle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on ne décide pas de pâlir, de transpirer ou de pleurer."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q4",
-          "type": "mcq",
-          "prompt": "La pâleur du visage pendant une émotion est due à :",
+          "type": "fill_words",
+          "prompt": "Pendant une émotion, la pâleur du visage est due à la diminution du ___ des vaisseaux sanguins sous-cutanés.",
           "options": [
-            "L'augmentation du diamètre des vaisseaux sous-cutanés",
-            "La transpiration abondante",
-            "La diminution du diamètre des vaisseaux sanguins sous-cutanés",
-            "La libération de larmes"
+            "diamètre",
+            "nombre",
+            "poids"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est l'interprétation donnée par la leçon : les vaisseaux sanguins sous-cutanés voient leur diamètre diminuer, d'où la pâleur."
+          "correctAnswerIndex": 0,
+          "explanation": "Les vaisseaux de la peau se resserrent : moins de sang arrive au visage, qui pâlit."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p01_q5",
@@ -347,16 +339,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Agressions physiques : atteintes directes du corps susceptibles de représenter un stress.\nLa leçon cite les accidents, les traumatismes, les hémorragies, les douleurs, les exercices physiques intenses et prolongés, les maladies infectieuses et les intoxications.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q2",
-            "type": "mcq",
-            "prompt": "Parmi les causes suivantes, laquelle est une agression physique ?",
+            "type": "fill_words",
+            "prompt": "Une hémorragie est une cause de réaction émotionnelle de type agression ___.",
             "options": [
-              "L'inquiétude due à une situation nouvelle",
-              "Une hémorragie",
-              "L'attente d'un résultat",
-              "La violence dans un film"
+              "physique",
+              "morale",
+              "verbale"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une hémorragie est citée parmi les agressions physiques. Les autres propositions relèvent des contraintes d'ordre émotionnel."
+            "correctAnswerIndex": 0,
+            "explanation": "Les agressions physiques (hémorragie, accident) atteignent directement le corps."
           }
         },
         {
@@ -368,16 +359,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Modifications brutales de l'environnement : changements soudains du milieu susceptibles de représenter un stress.\nLa leçon cite une brusque et importante variation de la température, une diminution de l'apport d'oxygène et une déshydratation.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q3",
-            "type": "mcq",
-            "prompt": "La déshydratation est classée par la leçon parmi :",
+            "type": "fill_words",
+            "prompt": "La déshydratation est classée parmi les modifications brutales de l’___.",
             "options": [
-              "Les contraintes d'ordre émotionnel",
-              "Les agressions physiques",
-              "Les manifestations invisibles",
-              "Les modifications brutales de l'environnement"
+              "environnement",
+              "appétit",
+              "humeur"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La déshydratation figure, avec la variation brutale de température et la baisse d'apport d'oxygène, parmi les modifications brutales de l'environnement."
+            "correctAnswerIndex": 0,
+            "explanation": "Les causes des réactions émotionnelles : agressions physiques, modifications brutales de l’environnement, contraintes d’ordre émotionnel."
           }
         },
         {
@@ -431,16 +421,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "L'attente d'une intervention chirurgicale est citée parmi les contraintes d'ordre émotionnel.\nDe même, la violence présentée dans certains films de cinéma ou de télévision peut représenter un stress sans aucune atteinte physique directe.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q6",
-            "type": "mcq",
-            "prompt": "La violence présentée dans un film relève, selon la leçon, des :",
+            "type": "true_false",
+            "prompt": "La violence présentée dans un film est une agression physique.",
             "options": [
-              "Agressions physiques",
-              "Contraintes d'ordre émotionnel",
-              "Modifications brutales de l'environnement",
-              "Manifestations invisibles"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte range la violence présentée dans certains films parmi les contraintes d'ordre émotionnel."
+            "explanation": "Faux : c’est une contrainte d’ordre émotionnel, comme l’approche d’un examen ou la joie."
           }
         },
         {
@@ -492,29 +480,27 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q2",
-          "type": "mcq",
-          "prompt": "Parmi les causes suivantes, laquelle est une agression physique ?",
+          "type": "fill_words",
+          "prompt": "Une hémorragie est une cause de réaction émotionnelle de type agression ___.",
           "options": [
-            "L'inquiétude due à une situation nouvelle",
-            "Une hémorragie",
-            "L'attente d'un résultat",
-            "La violence dans un film"
+            "physique",
+            "morale",
+            "verbale"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une hémorragie est citée parmi les agressions physiques. Les autres propositions relèvent des contraintes d'ordre émotionnel."
+          "correctAnswerIndex": 0,
+          "explanation": "Les agressions physiques (hémorragie, accident) atteignent directement le corps."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q3",
-          "type": "mcq",
-          "prompt": "La déshydratation est classée par la leçon parmi :",
+          "type": "fill_words",
+          "prompt": "La déshydratation est classée parmi les modifications brutales de l’___.",
           "options": [
-            "Les contraintes d'ordre émotionnel",
-            "Les agressions physiques",
-            "Les manifestations invisibles",
-            "Les modifications brutales de l'environnement"
+            "environnement",
+            "appétit",
+            "humeur"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La déshydratation figure, avec la variation brutale de température et la baisse d'apport d'oxygène, parmi les modifications brutales de l'environnement."
+          "correctAnswerIndex": 0,
+          "explanation": "Les causes des réactions émotionnelles : agressions physiques, modifications brutales de l’environnement, contraintes d’ordre émotionnel."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q4",
@@ -544,16 +530,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_q6",
-          "type": "mcq",
-          "prompt": "La violence présentée dans un film relève, selon la leçon, des :",
+          "type": "true_false",
+          "prompt": "La violence présentée dans un film est une agression physique.",
           "options": [
-            "Agressions physiques",
-            "Contraintes d'ordre émotionnel",
-            "Modifications brutales de l'environnement",
-            "Manifestations invisibles"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte range la violence présentée dans certains films parmi les contraintes d'ordre émotionnel."
+          "explanation": "Faux : c’est une contrainte d’ordre émotionnel, comme l’approche d’un examen ou la joie."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p02_relier",
@@ -611,16 +595,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Système limbique : ensemble comprenant un cortex (cingulum, hippocampe) et des noyaux sous-corticaux associés (amygdale, septum).\nLa leçon y situe le cerveau émotionnel.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q1",
-            "type": "mcq",
-            "prompt": "Le système limbique comprend notamment :",
+            "type": "fill_words",
+            "prompt": "Le système limbique comprend notamment le cingulum, l’hippocampe, l’___ et le septum.",
             "options": [
-              "Le cervelet et la moelle épinière uniquement",
-              "Le cingulum, l'hippocampe, l'amygdale et le septum",
-              "La corticosurrénale et la médullosurrénale",
-              "Le thalamus seul"
+              "amygdale",
+              "appendice",
+              "œsophage"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le système limbique associe une partie de cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum) : c'est le cerveau émotionnel."
+            "correctAnswerIndex": 0,
+            "explanation": "Ces structures du cerveau jouent un rôle capital dans le déclenchement des émotions."
           }
         },
         {
@@ -653,16 +636,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "L'hippocampe atténue l'anxiété chez l'Homme.\nLe cortex, lui, atténue les réactions émotionnelles chez l'Homme.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q3",
-            "type": "mcq",
-            "prompt": "Qui atténue l'anxiété chez l'Homme, selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Chez l’Homme, l’hippocampe atténue l’anxiété.",
             "options": [
-              "L'amygdale",
-              "Le septum",
-              "La médullosurrénale",
-              "L'hippocampe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon attribue à l'hippocampe le rôle d'atténuer l'anxiété, et au cortex celui d'atténuer les réactions émotionnelles."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’hippocampe, structure du système limbique, a un effet calmant sur l’anxiété."
           }
         },
         {
@@ -674,16 +655,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "Méthode : suivre l'ordre du mécanisme décrit dans la leçon.\nInformations de l'environnement, aires corticales sensorielles, système limbique, hypothalamus, zones bulbo-médullaires orthosympathiques, réponse somatique.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans la régulation nerveuse, le système limbique met en alerte :",
+            "type": "fill_words",
+            "prompt": "Dans la régulation nerveuse, le système limbique met en alerte l’___.",
             "options": [
-              "L'hypothalamus",
-              "La corticosurrénale directement",
-              "Les glandes surrénales uniquement",
-              "Le cortex visuel"
+              "hypothalamus",
+              "oreille",
+              "estomac"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le mécanisme de la leçon : le système limbique met en alerte l'hypothalamus, puis les zones bulbo-médullaires orthosympathiques."
+            "explanation": "L’hypothalamus déclenche ensuite les réponses nerveuses et hormonales de l’émotion."
           }
         },
         {
@@ -764,16 +744,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q1",
-          "type": "mcq",
-          "prompt": "Le système limbique comprend notamment :",
+          "type": "fill_words",
+          "prompt": "Le système limbique comprend notamment le cingulum, l’hippocampe, l’___ et le septum.",
           "options": [
-            "Le cervelet et la moelle épinière uniquement",
-            "Le cingulum, l'hippocampe, l'amygdale et le septum",
-            "La corticosurrénale et la médullosurrénale",
-            "Le thalamus seul"
+            "amygdale",
+            "appendice",
+            "œsophage"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le système limbique associe une partie de cortex (cingulum, hippocampe) et des noyaux sous-corticaux (amygdale, septum) : c'est le cerveau émotionnel."
+          "correctAnswerIndex": 0,
+          "explanation": "Ces structures du cerveau jouent un rôle capital dans le déclenchement des émotions."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q2",
@@ -790,29 +769,26 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q3",
-          "type": "mcq",
-          "prompt": "Qui atténue l'anxiété chez l'Homme, selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Chez l’Homme, l’hippocampe atténue l’anxiété.",
           "options": [
-            "L'amygdale",
-            "Le septum",
-            "La médullosurrénale",
-            "L'hippocampe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon attribue à l'hippocampe le rôle d'atténuer l'anxiété, et au cortex celui d'atténuer les réactions émotionnelles."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’hippocampe, structure du système limbique, a un effet calmant sur l’anxiété."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans la régulation nerveuse, le système limbique met en alerte :",
+          "type": "fill_words",
+          "prompt": "Dans la régulation nerveuse, le système limbique met en alerte l’___.",
           "options": [
-            "L'hypothalamus",
-            "La corticosurrénale directement",
-            "Les glandes surrénales uniquement",
-            "Le cortex visuel"
+            "hypothalamus",
+            "oreille",
+            "estomac"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le mécanisme de la leçon : le système limbique met en alerte l'hypothalamus, puis les zones bulbo-médullaires orthosympathiques."
+          "explanation": "L’hypothalamus déclenche ensuite les réponses nerveuses et hormonales de l’émotion."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p03_q5",
@@ -894,16 +870,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Catécholamines : hormones du stress regroupant l'adrénaline et la noradrénaline.\nElles sont libérées par la médullosurrénale.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q1",
-            "type": "mcq",
-            "prompt": "Les catécholamines sont :",
+            "type": "fill_words",
+            "prompt": "Les catécholamines sont l’adrénaline et la ___.",
             "options": [
-              "Le cortisol et la cortisone",
-              "L'adrénaline et la noradrénaline",
-              "La CRH et l'ACTH",
-              "Le glucose et le glycogène"
+              "noradrénaline",
+              "cortisone",
+              "insuline"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit les catécholamines comme l'adrénaline et la noradrénaline, libérées par la médullosurrénale."
+            "correctAnswerIndex": 0,
+            "explanation": "La cortisone est un glucocorticoïde, pas une catécholamine."
           }
         },
         {
@@ -915,16 +890,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "L'adrénaline est libérée par la médullosurrénale pendant la phase d'alarme.\nC'est la partie de la glande surrénale à distinguer de la corticosurrénale, qui libère les glucocorticoïdes.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q2",
-            "type": "mcq",
-            "prompt": "L'adrénaline est libérée par :",
+            "type": "true_false",
+            "prompt": "L’adrénaline est libérée par la corticosurrénale.",
             "options": [
-              "La corticosurrénale",
-              "L'hypophyse antérieure",
-              "L'hypothalamus",
-              "La médullosurrénale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La médullosurrénale libère les catécholamines. La corticosurrénale libère les glucocorticoïdes, pendant la phase d'adaptation."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’adrénaline est libérée par la médullosurrénale ; la corticosurrénale libère les glucocorticoïdes."
           }
         },
         {
@@ -957,16 +930,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "La glycogénolyse hépatique est la transformation en glucose du glycogène stocké dans le foie.\nElle augmente la concentration du glucose dans le sang, fournissant de l'énergie rapidement disponible.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q4",
-            "type": "mcq",
-            "prompt": "La glycogénolyse hépatique consiste à :",
+            "type": "fill_words",
+            "prompt": "La transformation du glycogène du foie en glucose s’appelle la ___ hépatique.",
             "options": [
-              "Stocker du glucose dans le foie",
-              "Transformer le glycogène du foie en glucose",
-              "Transformer les protéines en glucose",
-              "Libérer des triglycérides du tissu adipeux"
+              "glycogénolyse",
+              "glycogenèse",
+              "digestion"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la définition donnée entre parenthèses dans la leçon. La conversion des acides aminés en glucose est la néoglucogenèse, effet des glucocorticoïdes."
+            "correctAnswerIndex": 0,
+            "explanation": "Glycogénolyse : le glycogène est « cassé » en glucose. La glycogenèse fait l’inverse : elle stocke le glucose."
           }
         },
         {
@@ -1047,29 +1019,26 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q1",
-          "type": "mcq",
-          "prompt": "Les catécholamines sont :",
+          "type": "fill_words",
+          "prompt": "Les catécholamines sont l’adrénaline et la ___.",
           "options": [
-            "Le cortisol et la cortisone",
-            "L'adrénaline et la noradrénaline",
-            "La CRH et l'ACTH",
-            "Le glucose et le glycogène"
+            "noradrénaline",
+            "cortisone",
+            "insuline"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit les catécholamines comme l'adrénaline et la noradrénaline, libérées par la médullosurrénale."
+          "correctAnswerIndex": 0,
+          "explanation": "La cortisone est un glucocorticoïde, pas une catécholamine."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q2",
-          "type": "mcq",
-          "prompt": "L'adrénaline est libérée par :",
+          "type": "true_false",
+          "prompt": "L’adrénaline est libérée par la corticosurrénale.",
           "options": [
-            "La corticosurrénale",
-            "L'hypophyse antérieure",
-            "L'hypothalamus",
-            "La médullosurrénale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La médullosurrénale libère les catécholamines. La corticosurrénale libère les glucocorticoïdes, pendant la phase d'adaptation."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’adrénaline est libérée par la médullosurrénale ; la corticosurrénale libère les glucocorticoïdes."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q3",
@@ -1086,16 +1055,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q4",
-          "type": "mcq",
-          "prompt": "La glycogénolyse hépatique consiste à :",
+          "type": "fill_words",
+          "prompt": "La transformation du glycogène du foie en glucose s’appelle la ___ hépatique.",
           "options": [
-            "Stocker du glucose dans le foie",
-            "Transformer le glycogène du foie en glucose",
-            "Transformer les protéines en glucose",
-            "Libérer des triglycérides du tissu adipeux"
+            "glycogénolyse",
+            "glycogenèse",
+            "digestion"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la définition donnée entre parenthèses dans la leçon. La conversion des acides aminés en glucose est la néoglucogenèse, effet des glucocorticoïdes."
+          "correctAnswerIndex": 0,
+          "explanation": "Glycogénolyse : le glycogène est « cassé » en glucose. La glycogenèse fait l’inverse : elle stocke le glucose."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p04_q5",
@@ -1179,16 +1147,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Glucocorticoïdes : hormones libérées par la corticosurrénale, dont le cortisol et la cortisone.\nLa leçon cite aussi la corticostérone parmi les glucocorticoïdes sécrétés.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q1",
-            "type": "mcq",
-            "prompt": "Le cortisol et la cortisone sont :",
+            "type": "fill_words",
+            "prompt": "Le cortisol et la cortisone sont des ___.",
             "options": [
-              "Des catécholamines",
-              "Des glucocorticoïdes",
-              "Les hormones CRH et ACTH",
-              "Des acides aminés"
+              "glucocorticoïdes",
+              "catécholamines",
+              "enzymes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le cortisol et la cortisone sont les glucocorticoïdes cités dans la leçon, libérés par la corticosurrénale."
+            "correctAnswerIndex": 0,
+            "explanation": "Les glucocorticoïdes sont libérés par la corticosurrénale pendant la phase d’adaptation."
           }
         },
         {
@@ -1200,16 +1167,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "Les glucocorticoïdes sont libérés pendant la phase d'ajustement ou d'adaptation.\nCette phase suit la réaction d'alarme, marquée par la libération de l'adrénaline.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q2",
-            "type": "mcq",
-            "prompt": "Les glucocorticoïdes sont libérés pendant :",
+            "type": "true_false",
+            "prompt": "Les glucocorticoïdes sont libérés pendant la phase d’ajustement, ou d’adaptation.",
             "options": [
-              "La phase d'alarme",
-              "Le sommeil uniquement",
-              "La phase d'ajustement ou d'adaptation",
-              "La phase préparatoire du mouvement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon situe leur libération dans la phase d'adaptation qui suit la réaction d'alarme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la phase d’alarme, elle, est assurée par les catécholamines."
           }
         },
         {
@@ -1242,16 +1207,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "Méthode : retenir l'ordre des messagers hormonaux.\nHypothalamus : CRH ; hypophyse antérieure : ACTH ; corticosurrénale : glucocorticoïdes.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q4",
-            "type": "mcq",
-            "prompt": "La CRH sécrétée par l'hypothalamus agit sur :",
+            "type": "fill_words",
+            "prompt": "La CRH sécrétée par l’hypothalamus agit sur l’hypophyse ___.",
             "options": [
-              "La corticosurrénale directement",
-              "La médullosurrénale",
-              "L'hypophyse antérieure",
-              "Les muscles"
+              "antérieure",
+              "postérieure",
+              "latérale"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La CRH agit sur l'hypophyse antérieure, qui sécrète alors l'ACTH destinée à la corticosurrénale."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hypophyse antérieure libère alors l’ACTH, qui stimule la corticosurrénale."
           }
         },
         {
@@ -1332,29 +1296,26 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q1",
-          "type": "mcq",
-          "prompt": "Le cortisol et la cortisone sont :",
+          "type": "fill_words",
+          "prompt": "Le cortisol et la cortisone sont des ___.",
           "options": [
-            "Des catécholamines",
-            "Des glucocorticoïdes",
-            "Les hormones CRH et ACTH",
-            "Des acides aminés"
+            "glucocorticoïdes",
+            "catécholamines",
+            "enzymes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le cortisol et la cortisone sont les glucocorticoïdes cités dans la leçon, libérés par la corticosurrénale."
+          "correctAnswerIndex": 0,
+          "explanation": "Les glucocorticoïdes sont libérés par la corticosurrénale pendant la phase d’adaptation."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q2",
-          "type": "mcq",
-          "prompt": "Les glucocorticoïdes sont libérés pendant :",
+          "type": "true_false",
+          "prompt": "Les glucocorticoïdes sont libérés pendant la phase d’ajustement, ou d’adaptation.",
           "options": [
-            "La phase d'alarme",
-            "Le sommeil uniquement",
-            "La phase d'ajustement ou d'adaptation",
-            "La phase préparatoire du mouvement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon situe leur libération dans la phase d'adaptation qui suit la réaction d'alarme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la phase d’alarme, elle, est assurée par les catécholamines."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q3",
@@ -1371,16 +1332,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q4",
-          "type": "mcq",
-          "prompt": "La CRH sécrétée par l'hypothalamus agit sur :",
+          "type": "fill_words",
+          "prompt": "La CRH sécrétée par l’hypothalamus agit sur l’hypophyse ___.",
           "options": [
-            "La corticosurrénale directement",
-            "La médullosurrénale",
-            "L'hypophyse antérieure",
-            "Les muscles"
+            "antérieure",
+            "postérieure",
+            "latérale"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La CRH agit sur l'hypophyse antérieure, qui sécrète alors l'ACTH destinée à la corticosurrénale."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hypophyse antérieure libère alors l’ACTH, qui stimule la corticosurrénale."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p05_q5",
@@ -1484,16 +1444,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "• Émotion : réaction affective transitoire d'assez grande intensité, habituellement provoquée par une stimulation venue de l'environnement.\nUne réaction émotionnelle est un ensemble de sentiments et émotions provoqué par des contraintes d'ordre émotionnel, des agressions physiques ou des modifications brutales de l'environnement.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q2",
-            "type": "mcq",
-            "prompt": "L'émotion est :",
+            "type": "fill_words",
+            "prompt": "L’émotion est une réaction affective ___, d’assez grande intensité.",
             "options": [
-              "Une réaction affective transitoire d'assez grande intensité",
-              "Un état permanent sans cause",
-              "Une sécrétion hormonale",
-              "Un réflexe de la moelle épinière"
+              "transitoire",
+              "permanente",
+              "héréditaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition exacte donnée dans la synthèse de la leçon."
+            "explanation": "L’émotion est passagère : elle apparaît brusquement puis disparaît."
           }
         },
         {
@@ -1505,16 +1464,14 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "La cohérence du fonctionnement des organes sollicités est possible grâce au rôle primordial d'intégrateurs du système limbique et de l'hypothalamus.\nC'est ce qui fonde l'intégration neuro-hormonale.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q3",
-            "type": "mcq",
-            "prompt": "Les deux intégrateurs de la régulation neuro-hormonale sont :",
+            "type": "true_false",
+            "prompt": "Les deux intégrateurs de la régulation neuro-hormonale sont le cervelet et la moelle épinière.",
             "options": [
-              "Le cervelet et la moelle épinière",
-              "Le système limbique et l'hypothalamus",
-              "L'hypophyse et la thyroïde",
-              "Le cortex visuel et le cortex auditif"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon attribue le rôle primordial d'intégrateurs au système limbique et à l'hypothalamus."
+            "explanation": "Faux : ce sont le système limbique et l’hypothalamus."
           }
         },
         {
@@ -1568,16 +1525,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
           "paragraphText": "Pour gérer les émotions et le stress, la leçon propose la prise d'une bonne décision en cinq étapes.\nIdentifier le problème posé, analyser différentes options (avantages et inconvénients), prendre conseils, prendre la bonne décision, appliquer la bonne décision.",
           "exercise": {
             "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de la prise de décision selon la leçon ?",
+            "type": "fill_words",
+            "prompt": "La première étape de la prise de décision consiste à ___ le problème posé.",
             "options": [
-              "Prendre conseils",
-              "Appliquer la bonne décision",
-              "Analyser les options",
-              "Identifier le problème posé"
+              "identifier",
+              "oublier",
+              "ignorer"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La liste de la leçon commence par identifier le problème posé, avant l'analyse des options et la prise de conseils."
+            "correctAnswerIndex": 0,
+            "explanation": "On identifie d’abord le problème, puis on analyse les options, on prend conseil et on applique la décision."
           }
         },
         {
@@ -1629,29 +1585,26 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q2",
-          "type": "mcq",
-          "prompt": "L'émotion est :",
+          "type": "fill_words",
+          "prompt": "L’émotion est une réaction affective ___, d’assez grande intensité.",
           "options": [
-            "Une réaction affective transitoire d'assez grande intensité",
-            "Un état permanent sans cause",
-            "Une sécrétion hormonale",
-            "Un réflexe de la moelle épinière"
+            "transitoire",
+            "permanente",
+            "héréditaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition exacte donnée dans la synthèse de la leçon."
+          "explanation": "L’émotion est passagère : elle apparaît brusquement puis disparaît."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q3",
-          "type": "mcq",
-          "prompt": "Les deux intégrateurs de la régulation neuro-hormonale sont :",
+          "type": "true_false",
+          "prompt": "Les deux intégrateurs de la régulation neuro-hormonale sont le cervelet et la moelle épinière.",
           "options": [
-            "Le cervelet et la moelle épinière",
-            "Le système limbique et l'hypothalamus",
-            "L'hypophyse et la thyroïde",
-            "Le cortex visuel et le cortex auditif"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon attribue le rôle primordial d'intégrateurs au système limbique et à l'hypothalamus."
+          "explanation": "Faux : ce sont le système limbique et l’hypothalamus."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q4",
@@ -1681,16 +1634,15 @@ export const SVT_TLE_A_L01_REACTIONS_EMOTIONNELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de la prise de décision selon la leçon ?",
+          "type": "fill_words",
+          "prompt": "La première étape de la prise de décision consiste à ___ le problème posé.",
           "options": [
-            "Prendre conseils",
-            "Appliquer la bonne décision",
-            "Analyser les options",
-            "Identifier le problème posé"
+            "identifier",
+            "oublier",
+            "ignorer"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La liste de la leçon commence par identifier le problème posé, avant l'analyse des options et la prise de conseils."
+          "correctAnswerIndex": 0,
+          "explanation": "On identifie d’abord le problème, puis on analyse les options, on prend conseil et on applique la décision."
         },
         {
           "id": "terminale_a1_svt_l01_reactions_emotionnelles_p06_relier",

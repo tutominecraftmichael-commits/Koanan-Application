@@ -83,16 +83,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Ovulation : libération de l’ovocyte II après rupture de la paroi du follicule mûr.\nElle sépare la phase folliculaire de la phase lutéinique.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q3",
-            "type": "mcq",
-            "prompt": "L’ovulation correspond à :",
+            "type": "true_false",
+            "prompt": "L’ovulation est la libération de l’ovocyte II, après rupture de la paroi du follicule mûr.",
             "options": [
-              "La formation du corps jaune",
-              "La destruction de l’endomètre",
-              "La libération de l’ovocyte II après rupture de la paroi du follicule mûr",
-              "La fécondation de l’ovule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon définit l’ovulation comme la libération de l’ovocyte II après rupture de la paroi du follicule mûr."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle sépare la phase folliculaire de la phase lutéinique."
           }
         },
         {
@@ -104,16 +102,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Phase lutéinique (ou post-ovulatoire) : phase caractérisée par la formation, la croissance puis la régression du corps jaune.\nLe corps jaune est issu de la transformation du follicule rompu.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q4",
-            "type": "mcq",
-            "prompt": "Le corps jaune provient :",
+            "type": "fill_words",
+            "prompt": "Le corps jaune provient de la transformation du follicule ___.",
             "options": [
-              "D’un follicule en croissance",
-              "De l’endomètre",
-              "De l’hypophyse",
-              "De la transformation du follicule rompu"
+              "rompu",
+              "intact",
+              "cavitaire"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le texte précise que le corps jaune est issu de la transformation du follicule rompu."
+            "correctAnswerIndex": 0,
+            "explanation": "Après l’ovulation, le follicule vidé de son ovocyte devient le corps jaune."
           }
         },
         {
@@ -146,16 +143,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "L’affirmation « le corps jaune se forme pendant la phase lutéale » est vraie.\nC’est cohérent : après l’ovulation, le follicule rompu se transforme en corps jaune.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q6",
-            "type": "mcq",
-            "prompt": "Le corps jaune se forme pendant :",
+            "type": "fill_words",
+            "prompt": "Le corps jaune se forme pendant la phase ___.",
             "options": [
-              "La phase folliculaire",
-              "La phase lutéale",
-              "La menstruation",
-              "La phase pré-ovulatoire"
+              "lutéale",
+              "folliculaire",
+              "menstruelle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Après l’ovulation, le follicule rompu se transforme en corps jaune : c’est ce qui définit la phase lutéale (ou lutéinique)."
+            "correctAnswerIndex": 0,
+            "explanation": "« Lutéale » vient du latin luteus, « jaune »."
           }
         },
         {
@@ -220,29 +216,26 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q3",
-          "type": "mcq",
-          "prompt": "L’ovulation correspond à :",
+          "type": "true_false",
+          "prompt": "L’ovulation est la libération de l’ovocyte II, après rupture de la paroi du follicule mûr.",
           "options": [
-            "La formation du corps jaune",
-            "La destruction de l’endomètre",
-            "La libération de l’ovocyte II après rupture de la paroi du follicule mûr",
-            "La fécondation de l’ovule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon définit l’ovulation comme la libération de l’ovocyte II après rupture de la paroi du follicule mûr."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle sépare la phase folliculaire de la phase lutéinique."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q4",
-          "type": "mcq",
-          "prompt": "Le corps jaune provient :",
+          "type": "fill_words",
+          "prompt": "Le corps jaune provient de la transformation du follicule ___.",
           "options": [
-            "D’un follicule en croissance",
-            "De l’endomètre",
-            "De l’hypophyse",
-            "De la transformation du follicule rompu"
+            "rompu",
+            "intact",
+            "cavitaire"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le texte précise que le corps jaune est issu de la transformation du follicule rompu."
+          "correctAnswerIndex": 0,
+          "explanation": "Après l’ovulation, le follicule vidé de son ovocyte devient le corps jaune."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q5",
@@ -259,16 +252,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_q6",
-          "type": "mcq",
-          "prompt": "Le corps jaune se forme pendant :",
+          "type": "fill_words",
+          "prompt": "Le corps jaune se forme pendant la phase ___.",
           "options": [
-            "La phase folliculaire",
-            "La phase lutéale",
-            "La menstruation",
-            "La phase pré-ovulatoire"
+            "lutéale",
+            "folliculaire",
+            "menstruelle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Après l’ovulation, le follicule rompu se transforme en corps jaune : c’est ce qui définit la phase lutéale (ou lutéinique)."
+          "correctAnswerIndex": 0,
+          "explanation": "« Lutéale » vient du latin luteus, « jaune »."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p01_relier",
@@ -366,16 +358,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Les œstrogènes sont sécrétés par la thèque interne et la granulosa des follicules en maturation.\nIls permettent la reconstruction et l’épaississement de la muqueuse utérine et favorisent les contractions rythmiques du myomètre.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q3",
-            "type": "mcq",
-            "prompt": "Les œstrogènes ont pour rôle principal sur l’utérus :",
+            "type": "fill_words",
+            "prompt": "Les œstrogènes permettent la reconstruction et l’___ de la muqueuse utérine.",
             "options": [
-              "De détruire l’endomètre",
-              "De déclencher l’ovulation",
-              "De permettre la reconstruction et l’épaississement de la muqueuse utérine",
-              "De former le corps jaune"
+              "épaississement",
+              "élimination",
+              "assèchement"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon attribue aux œstrogènes la reconstruction et l’épaississement de la muqueuse utérine, ainsi que les contractions rythmiques du myomètre."
+            "correctAnswerIndex": 0,
+            "explanation": "Sous l’effet des œstrogènes, l’endomètre se reconstitue après les règles."
           }
         },
         {
@@ -387,16 +378,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "La progestérone est sécrétée en grande quantité par le corps jaune pendant la phase lutéale.\nElle accentue la prolifération de la muqueuse utérine, qui présente alors une structure favorable à l’accueil de l’embryon.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q4",
-            "type": "mcq",
-            "prompt": "La progestérone est sécrétée en grande quantité par :",
+            "type": "true_false",
+            "prompt": "La progestérone est sécrétée en grande quantité par les follicules en croissance.",
             "options": [
-              "Les follicules en croissance",
-              "L’hypophyse",
-              "L’hypothalamus",
-              "Le corps jaune"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le texte indique que le taux de progestérone croît pendant la phase lutéale parce qu’elle est sécrétée en grande quantité par le corps jaune."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est sécrétée en grande quantité par le corps jaune ; les follicules sécrètent surtout des œstrogènes."
           }
         },
         {
@@ -429,16 +418,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Piège : « la LH stimule la maturation des follicules » est faux, et « la FSH stimule la croissance du corps jaune » est faux aussi.\nLa maturation des follicules relève de la FSH, et l’ovulation est déclenchée par le pic de LH.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q6",
-            "type": "mcq",
-            "prompt": "L’ovulation est déclenchée par :",
+            "type": "fill_words",
+            "prompt": "L’ovulation est déclenchée par le pic de ___.",
             "options": [
-              "Le pic de FSH",
-              "Le pic de LH, libération massive et brève de cette hormone",
-              "La progestérone du corps jaune",
-              "La chute des œstrogènes"
+              "LH",
+              "FSH",
+              "progestérone"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Peu avant l’ovulation, l’hypophyse libère brusquement une grande quantité de LH (le pic de LH) : le follicule mûr se rompt alors et libère l’ovocyte. La FSH, elle, assure la maturation des follicules."
+            "correctAnswerIndex": 0,
+            "explanation": "Le pic de LH, libération massive et brève, se produit juste avant l’ovulation."
           }
         },
         {
@@ -524,29 +512,26 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q3",
-          "type": "mcq",
-          "prompt": "Les œstrogènes ont pour rôle principal sur l’utérus :",
+          "type": "fill_words",
+          "prompt": "Les œstrogènes permettent la reconstruction et l’___ de la muqueuse utérine.",
           "options": [
-            "De détruire l’endomètre",
-            "De déclencher l’ovulation",
-            "De permettre la reconstruction et l’épaississement de la muqueuse utérine",
-            "De former le corps jaune"
+            "épaississement",
+            "élimination",
+            "assèchement"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon attribue aux œstrogènes la reconstruction et l’épaississement de la muqueuse utérine, ainsi que les contractions rythmiques du myomètre."
+          "correctAnswerIndex": 0,
+          "explanation": "Sous l’effet des œstrogènes, l’endomètre se reconstitue après les règles."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q4",
-          "type": "mcq",
-          "prompt": "La progestérone est sécrétée en grande quantité par :",
+          "type": "true_false",
+          "prompt": "La progestérone est sécrétée en grande quantité par les follicules en croissance.",
           "options": [
-            "Les follicules en croissance",
-            "L’hypophyse",
-            "L’hypothalamus",
-            "Le corps jaune"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le texte indique que le taux de progestérone croît pendant la phase lutéale parce qu’elle est sécrétée en grande quantité par le corps jaune."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est sécrétée en grande quantité par le corps jaune ; les follicules sécrètent surtout des œstrogènes."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q5",
@@ -563,16 +548,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q6",
-          "type": "mcq",
-          "prompt": "L’ovulation est déclenchée par :",
+          "type": "fill_words",
+          "prompt": "L’ovulation est déclenchée par le pic de ___.",
           "options": [
-            "Le pic de FSH",
-            "Le pic de LH, libération massive et brève de cette hormone",
-            "La progestérone du corps jaune",
-            "La chute des œstrogènes"
+            "LH",
+            "FSH",
+            "progestérone"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Peu avant l’ovulation, l’hypophyse libère brusquement une grande quantité de LH (le pic de LH) : le follicule mûr se rompt alors et libère l’ovocyte. La FSH, elle, assure la maturation des follicules."
+          "correctAnswerIndex": 0,
+          "explanation": "Le pic de LH, libération massive et brève, se produit juste avant l’ovulation."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p02_q7",
@@ -641,16 +625,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "L’ablation de l’hypophyse chez une rate adulte provoque l’atrophie des ovaires.\nElle provoque également l’arrêt du cycle ovarien.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q1",
-            "type": "mcq",
-            "prompt": "L’hypophysectomie chez une rate adulte provoque :",
+            "type": "true_false",
+            "prompt": "Chez une rate adulte, l’ablation de l’hypophyse provoque l’atrophie des ovaires et l’arrêt du cycle ovarien.",
             "options": [
-              "L’atrophie des ovaires et l’arrêt du cycle ovarien",
-              "Une ovulation immédiate",
-              "L’hypertrophie des ovaires",
-              "La formation de corps jaunes nombreux"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D’après les résultats de la première série, l’ablation de l’hypophyse entraîne l’atrophie de l’ovaire et l’arrêt du cycle ovarien."
+            "explanation": "Vrai : sans les gonadostimulines de l’hypophyse, les ovaires ne fonctionnent plus."
           }
         },
         {
@@ -746,16 +728,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Piège : croire que l’ablation des ovaires fait baisser les hormones hypophysaires.\nL’ovariectomie bilatérale provoque au contraire l’hypertrophie de l’hypophyse et l’augmentation du taux sanguin de gonadostimulines, car le frein ovarien a disparu.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q6",
-            "type": "mcq",
-            "prompt": "Après une ovariectomie bilatérale chez la rate, on observe :",
+            "type": "fill_words",
+            "prompt": "Après une ovariectomie bilatérale chez la rate, l’hypophyse ___ et les gonadostimulines augmentent.",
             "options": [
-              "Une baisse du taux de gonadostimulines",
-              "Une hypertrophie de l’hypophyse et une augmentation des gonadostimulines",
-              "Un arrêt de toute sécrétion hypophysaire",
-              "La formation d’un corps jaune"
+              "s’hypertrophie",
+              "s’atrophie",
+              "disparaît"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les résultats de la troisième série montrent hypertrophie de l’hypophyse et augmentation du taux sanguin de gonadostimulines après ovariectomie."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans hormones ovariennes, le rétrocontrôle négatif disparaît : l’hypophyse s’emballe."
           }
         },
         {
@@ -767,16 +748,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "L’introduction d’une petite quantité d’œstrogènes dans l’hypothalamus entraîne l’atrophie des ovaires et la diminution de la production de FSH et de LH.\nLe même résultat est obtenu avec la progestérone introduite dans l’hypothalamus.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q7",
-            "type": "mcq",
-            "prompt": "L’introduction d’œstrogènes dans l’hypothalamus provoque :",
+            "type": "fill_words",
+            "prompt": "L’introduction d’œstrogènes dans l’hypothalamus ___ la production de FSH et de LH.",
             "options": [
-              "Une augmentation de FSH et de LH",
-              "L’ovulation",
-              "Une diminution de la production de FSH et de LH",
-              "La croissance des follicules"
+              "diminue",
+              "augmente",
+              "double"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "D’après les résultats, les œstrogènes comme la progestérone introduits dans l’hypothalamus diminuent la production de FSH et de LH."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la preuve du rétrocontrôle négatif des œstrogènes sur le complexe hypothalamo-hypophysaire."
           }
         },
         {
@@ -815,16 +795,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q1",
-          "type": "mcq",
-          "prompt": "L’hypophysectomie chez une rate adulte provoque :",
+          "type": "true_false",
+          "prompt": "Chez une rate adulte, l’ablation de l’hypophyse provoque l’atrophie des ovaires et l’arrêt du cycle ovarien.",
           "options": [
-            "L’atrophie des ovaires et l’arrêt du cycle ovarien",
-            "Une ovulation immédiate",
-            "L’hypertrophie des ovaires",
-            "La formation de corps jaunes nombreux"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D’après les résultats de la première série, l’ablation de l’hypophyse entraîne l’atrophie de l’ovaire et l’arrêt du cycle ovarien."
+          "explanation": "Vrai : sans les gonadostimulines de l’hypophyse, les ovaires ne fonctionnent plus."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q2",
@@ -880,29 +858,27 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q6",
-          "type": "mcq",
-          "prompt": "Après une ovariectomie bilatérale chez la rate, on observe :",
+          "type": "fill_words",
+          "prompt": "Après une ovariectomie bilatérale chez la rate, l’hypophyse ___ et les gonadostimulines augmentent.",
           "options": [
-            "Une baisse du taux de gonadostimulines",
-            "Une hypertrophie de l’hypophyse et une augmentation des gonadostimulines",
-            "Un arrêt de toute sécrétion hypophysaire",
-            "La formation d’un corps jaune"
+            "s’hypertrophie",
+            "s’atrophie",
+            "disparaît"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les résultats de la troisième série montrent hypertrophie de l’hypophyse et augmentation du taux sanguin de gonadostimulines après ovariectomie."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans hormones ovariennes, le rétrocontrôle négatif disparaît : l’hypophyse s’emballe."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_q7",
-          "type": "mcq",
-          "prompt": "L’introduction d’œstrogènes dans l’hypothalamus provoque :",
+          "type": "fill_words",
+          "prompt": "L’introduction d’œstrogènes dans l’hypothalamus ___ la production de FSH et de LH.",
           "options": [
-            "Une augmentation de FSH et de LH",
-            "L’ovulation",
-            "Une diminution de la production de FSH et de LH",
-            "La croissance des follicules"
+            "diminue",
+            "augmente",
+            "double"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "D’après les résultats, les œstrogènes comme la progestérone introduits dans l’hypothalamus diminuent la production de FSH et de LH."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la preuve du rétrocontrôle négatif des œstrogènes sur le complexe hypothalamo-hypophysaire."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p03_relier",
@@ -959,16 +935,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• GnRH (gonadotrophin releasing hormone, ou hormone de libération des gonadotrophines) : hormone par laquelle l’hypothalamus contrôle le fonctionnement de l’hypophyse.\nSa sécrétion est pulsatile, au début du cycle.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q1",
-            "type": "mcq",
-            "prompt": "La GnRH est sécrétée par :",
+            "type": "true_false",
+            "prompt": "La GnRH est sécrétée par l’hypophyse antérieure.",
             "options": [
-              "L’hypothalamus",
-              "L’hypophyse antérieure",
-              "Le corps jaune",
-              "Les follicules ovariens"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La leçon présente la GnRH comme l’hormone de l’hypothalamus qui contrôle l’hypophyse."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la GnRH est sécrétée par l’hypothalamus ; elle agit sur l’hypophyse antérieure."
           }
         },
         {
@@ -1022,16 +996,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "La décharge de LH provoque la lutéinisation des cellules folliculaires, c’est-à-dire la formation du corps jaune.\nLe corps jaune bien développé sécrète la progestérone en abondance et un taux plus faible d’œstradiol.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q4",
-            "type": "mcq",
-            "prompt": "La décharge de LH provoque aussi :",
+            "type": "fill_words",
+            "prompt": "La décharge de LH provoque aussi la ___ des cellules folliculaires, qui forment le corps jaune.",
             "options": [
-              "La destruction de l’endomètre",
-              "La sécrétion de GnRH",
-              "L’arrêt de la FSH définitif",
-              "La lutéinisation des cellules folliculaires, formant le corps jaune"
+              "lutéinisation",
+              "capacitation",
+              "myélinisation"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Juste après le pic de LH, les cellules du follicule rompu se transforment (lutéinisation) en corps jaune, qui sécrète alors beaucoup de progestérone."
+            "correctAnswerIndex": 0,
+            "explanation": "Lutéinisation : transformation des cellules du follicule en cellules du corps jaune."
           }
         },
         {
@@ -1043,16 +1016,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Piège : opposer définitivement œstradiol et sécrétions hypophysaires.\nÀ taux croissant modéré, l’œstradiol freine la FSH (rétrocontrôle négatif) ; en très grande quantité en fin de phase folliculaire, il déclenche le pic de LH (rétrocontrôle positif).",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q5",
-            "type": "mcq",
-            "prompt": "En phase lutéale, le taux élevé de progestérone et d’œstradiol :",
+            "type": "fill_words",
+            "prompt": "En phase lutéale, la progestérone et l’œstradiol freinent la production de FSH et de LH par rétrocontrôle ___.",
             "options": [
-              "Freine, par rétrocontrôle négatif, la production de FSH et de LH",
-              "Déclenche un nouveau pic de LH",
-              "Stimule la croissance de nouveaux follicules",
-              "Provoque une deuxième ovulation"
+              "négatif",
+              "positif",
+              "nul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon précise que le taux relativement élevé de ces hormones freine, par rétrocontrôle négatif, la production de FSH et de LH pendant la phase lutéale."
+            "explanation": "Ce frein empêche la maturation de nouveaux follicules pendant la phase lutéale."
           }
         },
         {
@@ -1112,16 +1084,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q1",
-          "type": "mcq",
-          "prompt": "La GnRH est sécrétée par :",
+          "type": "true_false",
+          "prompt": "La GnRH est sécrétée par l’hypophyse antérieure.",
           "options": [
-            "L’hypothalamus",
-            "L’hypophyse antérieure",
-            "Le corps jaune",
-            "Les follicules ovariens"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La leçon présente la GnRH comme l’hormone de l’hypothalamus qui contrôle l’hypophyse."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la GnRH est sécrétée par l’hypothalamus ; elle agit sur l’hypophyse antérieure."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q2",
@@ -1151,29 +1121,27 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q4",
-          "type": "mcq",
-          "prompt": "La décharge de LH provoque aussi :",
+          "type": "fill_words",
+          "prompt": "La décharge de LH provoque aussi la ___ des cellules folliculaires, qui forment le corps jaune.",
           "options": [
-            "La destruction de l’endomètre",
-            "La sécrétion de GnRH",
-            "L’arrêt de la FSH définitif",
-            "La lutéinisation des cellules folliculaires, formant le corps jaune"
+            "lutéinisation",
+            "capacitation",
+            "myélinisation"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Juste après le pic de LH, les cellules du follicule rompu se transforment (lutéinisation) en corps jaune, qui sécrète alors beaucoup de progestérone."
+          "correctAnswerIndex": 0,
+          "explanation": "Lutéinisation : transformation des cellules du follicule en cellules du corps jaune."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q5",
-          "type": "mcq",
-          "prompt": "En phase lutéale, le taux élevé de progestérone et d’œstradiol :",
+          "type": "fill_words",
+          "prompt": "En phase lutéale, la progestérone et l’œstradiol freinent la production de FSH et de LH par rétrocontrôle ___.",
           "options": [
-            "Freine, par rétrocontrôle négatif, la production de FSH et de LH",
-            "Déclenche un nouveau pic de LH",
-            "Stimule la croissance de nouveaux follicules",
-            "Provoque une deuxième ovulation"
+            "négatif",
+            "positif",
+            "nul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon précise que le taux relativement élevé de ces hormones freine, par rétrocontrôle négatif, la production de FSH et de LH pendant la phase lutéale."
+          "explanation": "Ce frein empêche la maturation de nouveaux follicules pendant la phase lutéale."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p04_q6",
@@ -1264,16 +1232,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Cellules de Sertoli : cellules sur lesquelles agit la FSH pour activer la spermatogenèse.\nElles élaborent une protéine, l’inhibine, indispensable à la fixation de la testostérone sur les cellules de la lignée germinale.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q2",
-            "type": "mcq",
-            "prompt": "La FSH active la spermatogenèse par le biais :",
+            "type": "true_false",
+            "prompt": "La FSH active la spermatogenèse par l’intermédiaire des cellules de Sertoli.",
             "options": [
-              "Des cellules de Leydig",
-              "Des cellules de Sertoli",
-              "De l’hypothalamus",
-              "Des neurones hypothalamiques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon indique que la FSH active la spermatogenèse par le biais des cellules de Sertoli."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les cellules de Sertoli soutiennent et nourrissent les cellules germinales."
           }
         },
         {
@@ -1285,16 +1251,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Cellules de Leydig : cellules stimulées par la LH.\nSous l’action de la LH, elles synthétisent la testostérone.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q3",
-            "type": "mcq",
-            "prompt": "La LH active la synthèse de la testostérone en stimulant :",
+            "type": "fill_words",
+            "prompt": "La LH stimule les cellules de ___, qui synthétisent la testostérone.",
             "options": [
-              "Les cellules de Sertoli",
-              "L’hypophyse",
-              "Les cellules de Leydig",
-              "La lignée germinale directement"
+              "Leydig",
+              "Sertoli",
+              "Schwann"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Selon le texte, la LH active la synthèse de la testostérone par les cellules de Leydig qu’elle stimule."
+            "correctAnswerIndex": 0,
+            "explanation": "LH → cellules de Leydig → testostérone ; FSH → cellules de Sertoli → spermatogenèse."
           }
         },
         {
@@ -1306,16 +1271,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Inhibine : hormone sécrétée par les cellules de Sertoli.\nElle contrôle en retour la production de FSH et, avec la testostérone, exerce un effet modérateur sur le complexe hypothalamo-hypophysaire.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q4",
-            "type": "mcq",
-            "prompt": "L’inhibine est sécrétée par :",
+            "type": "fill_words",
+            "prompt": "Chez l’homme, l’inhibine est sécrétée par les cellules de ___.",
             "options": [
-              "Les cellules de Leydig",
-              "L’hypophyse antérieure",
-              "L’hypothalamus",
-              "Les cellules de Sertoli"
+              "Sertoli",
+              "Leydig",
+              "Purkinje"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon précise que les cellules de Sertoli contrôlent en retour la production de FSH grâce à une hormone qu’elles sécrètent : l’inhibine."
+            "correctAnswerIndex": 0,
+            "explanation": "L’inhibine freine la sécrétion de FSH par l’hypophyse."
           }
         },
         {
@@ -1430,42 +1394,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q2",
-          "type": "mcq",
-          "prompt": "La FSH active la spermatogenèse par le biais :",
+          "type": "true_false",
+          "prompt": "La FSH active la spermatogenèse par l’intermédiaire des cellules de Sertoli.",
           "options": [
-            "Des cellules de Leydig",
-            "Des cellules de Sertoli",
-            "De l’hypothalamus",
-            "Des neurones hypothalamiques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon indique que la FSH active la spermatogenèse par le biais des cellules de Sertoli."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les cellules de Sertoli soutiennent et nourrissent les cellules germinales."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q3",
-          "type": "mcq",
-          "prompt": "La LH active la synthèse de la testostérone en stimulant :",
+          "type": "fill_words",
+          "prompt": "La LH stimule les cellules de ___, qui synthétisent la testostérone.",
           "options": [
-            "Les cellules de Sertoli",
-            "L’hypophyse",
-            "Les cellules de Leydig",
-            "La lignée germinale directement"
+            "Leydig",
+            "Sertoli",
+            "Schwann"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Selon le texte, la LH active la synthèse de la testostérone par les cellules de Leydig qu’elle stimule."
+          "correctAnswerIndex": 0,
+          "explanation": "LH → cellules de Leydig → testostérone ; FSH → cellules de Sertoli → spermatogenèse."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q4",
-          "type": "mcq",
-          "prompt": "L’inhibine est sécrétée par :",
+          "type": "fill_words",
+          "prompt": "Chez l’homme, l’inhibine est sécrétée par les cellules de ___.",
           "options": [
-            "Les cellules de Leydig",
-            "L’hypophyse antérieure",
-            "L’hypothalamus",
-            "Les cellules de Sertoli"
+            "Sertoli",
+            "Leydig",
+            "Purkinje"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon précise que les cellules de Sertoli contrôlent en retour la production de FSH grâce à une hormone qu’elles sécrètent : l’inhibine."
+          "correctAnswerIndex": 0,
+          "explanation": "L’inhibine freine la sécrétion de FSH par l’hypophyse."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p05_q5",
@@ -1624,16 +1584,14 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Micropilule (pilule microdosée) : pilule qui ne contient que des progestatifs.\nElle rend la glaire imperméable aux spermatozoïdes et l’utérus impropre à la nidation.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q4",
-            "type": "mcq",
-            "prompt": "La micropilule contient :",
+            "type": "true_false",
+            "prompt": "La micropilule contient des œstrogènes et de la progestérone.",
             "options": [
-              "Des œstrogènes et de la progestérone",
-              "De la GnRH",
-              "Des œstrogènes seuls",
-              "Uniquement des progestatifs"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "D’après la leçon, les pilules microdosées ou micropilules ne contiennent que des progestatifs."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la micropilule ne contient que des progestatifs ; c’est la pilule combinée qui associe œstrogènes et progestérone."
           }
         },
         {
@@ -1645,16 +1603,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• Pilule du lendemain : pilule contenant de fortes doses d’un œstrogène et d’un progestatif de synthèse, destinée à empêcher une éventuelle nidation.\nElle se prend après un rapport sexuel pendant la période fertile de la femme, et son action porterait sur les contractions des trompes de Fallope et sur les caractéristiques de la muqueuse utérine.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q5",
-            "type": "mcq",
-            "prompt": "La pilule du lendemain se prend :",
+            "type": "fill_words",
+            "prompt": "La pilule du ___ se prend après un rapport sexuel pendant la période fertile.",
             "options": [
-              "Après un rapport sexuel pendant la période fertile",
-              "Pendant 21 jours chaque mois",
-              "Avant la puberté",
-              "Uniquement en phase lutéale"
+              "lendemain",
+              "matin",
+              "soir"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte précise que cette pilule se prend après un rapport sexuel pendant la période fertile de la femme."
+            "explanation": "Elle contient de fortes doses d’hormones et ne doit rester qu’une solution d’urgence."
           }
         },
         {
@@ -1666,16 +1623,15 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Piège : croire que la pilule agit en détruisant les gamètes.\nEn réalité, le taux élevé d’œstrogènes de synthèse pendant la période pré-ovulatoire inhibe, par rétrocontrôle négatif, l’activité de l’hypophyse, ce qui empêche l’ovulation.",
           "exercise": {
             "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q6",
-            "type": "mcq",
-            "prompt": "Les pilules empêchent l’ovulation parce que les hormones de synthèse :",
+            "type": "fill_words",
+            "prompt": "Les hormones de synthèse des pilules inhibent l’activité de l’___ par rétrocontrôle négatif.",
             "options": [
-              "Détruisent les follicules",
-              "Inhibent l’activité de l’hypophyse par rétrocontrôle négatif",
-              "Bloquent mécaniquement les trompes",
-              "Détruisent la glaire cervicale"
+              "hypophyse",
+              "utérus",
+              "ovule"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon explique que, par rétrocontrôle négatif, les hormones de synthèse inhibent l’activité de l’hypophyse, ce qui empêche l’ovulation."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans pic de LH, il n’y a pas d’ovulation."
           }
         },
         {
@@ -1774,42 +1730,38 @@ export const SVT_TLE_D_L09_FONCTIONNEMENT_ORGANES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q4",
-          "type": "mcq",
-          "prompt": "La micropilule contient :",
+          "type": "true_false",
+          "prompt": "La micropilule contient des œstrogènes et de la progestérone.",
           "options": [
-            "Des œstrogènes et de la progestérone",
-            "De la GnRH",
-            "Des œstrogènes seuls",
-            "Uniquement des progestatifs"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "D’après la leçon, les pilules microdosées ou micropilules ne contiennent que des progestatifs."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la micropilule ne contient que des progestatifs ; c’est la pilule combinée qui associe œstrogènes et progestérone."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q5",
-          "type": "mcq",
-          "prompt": "La pilule du lendemain se prend :",
+          "type": "fill_words",
+          "prompt": "La pilule du ___ se prend après un rapport sexuel pendant la période fertile.",
           "options": [
-            "Après un rapport sexuel pendant la période fertile",
-            "Pendant 21 jours chaque mois",
-            "Avant la puberté",
-            "Uniquement en phase lutéale"
+            "lendemain",
+            "matin",
+            "soir"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte précise que cette pilule se prend après un rapport sexuel pendant la période fertile de la femme."
+          "explanation": "Elle contient de fortes doses d’hormones et ne doit rester qu’une solution d’urgence."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q6",
-          "type": "mcq",
-          "prompt": "Les pilules empêchent l’ovulation parce que les hormones de synthèse :",
+          "type": "fill_words",
+          "prompt": "Les hormones de synthèse des pilules inhibent l’activité de l’___ par rétrocontrôle négatif.",
           "options": [
-            "Détruisent les follicules",
-            "Inhibent l’activité de l’hypophyse par rétrocontrôle négatif",
-            "Bloquent mécaniquement les trompes",
-            "Détruisent la glaire cervicale"
+            "hypophyse",
+            "utérus",
+            "ovule"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon explique que, par rétrocontrôle négatif, les hormones de synthèse inhibent l’activité de l’hypophyse, ce qui empêche l’ovulation."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans pic de LH, il n’y a pas d’ovulation."
         },
         {
           "id": "terminale_d_svt_l09_fonctionnement_organes_sexuels_p06_q7",

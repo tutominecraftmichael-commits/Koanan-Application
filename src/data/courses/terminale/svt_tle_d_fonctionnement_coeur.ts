@@ -42,16 +42,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Un cœur de grenouille isolé par section des vaisseaux sanguins et plongé dans un liquide physiologique, la solution de Ringer, continue de battre.\nUn cœur isolé de batracien placé en milieu de culture se comporte de la même façon.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q1",
-            "type": "mcq",
-            "prompt": "Un cœur isolé et plongé dans une solution de Ringer :",
+            "type": "true_false",
+            "prompt": "Un cœur isolé, plongé dans une solution de Ringer, continue de battre.",
             "options": [
-              "S’arrête immédiatement",
-              "Continue de battre",
-              "Ne bat que si on le stimule électriquement",
-              "Bat une seule fois puis s’arrête"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultat des expériences numéro 1 de la partie sur l’autonomie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le cœur est automatique ; son rythme naît dans le tissu nodal."
           }
         },
         {
@@ -126,16 +124,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Piège : attribuer le rôle de moteur au premier élément sectionné ou au nœud septal.\nLa leçon dit que le nœud sinusal impose son rythme au myocarde : il est le moteur de l’automatisme et le pacemaker du cœur.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q5",
-            "type": "mcq",
-            "prompt": "Le pacemaker du cœur, qui impose son rythme au myocarde, est :",
+            "type": "fill_words",
+            "prompt": "Le pacemaker du cœur, qui impose son rythme au myocarde, est le nœud ___.",
             "options": [
-              "Le nœud septal",
-              "Le faisceau de His",
-              "Le réseau de Purkinje",
-              "Le nœud sinusal"
+              "sinusal",
+              "septal",
+              "lymphatique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Interprétation des expériences sur l’automatisme cardiaque."
+            "correctAnswerIndex": 0,
+            "explanation": "Le nœud sinusal donne le rythme ; le nœud septal relaie l’influx vers les ventricules."
           }
         },
         {
@@ -147,16 +144,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Le potentiel d’action né dans le nœud sinusal passe dans le myocarde auriculaire et provoque la contraction des oreillettes.\nIl parvient ensuite au nœud septal, puis au faisceau de His et enfin au réseau de Purkinje, où il déclenche la contraction des ventricules.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q6",
-            "type": "mcq",
-            "prompt": "Après le nœud septal, le potentiel d’action emprunte :",
+            "type": "fill_words",
+            "prompt": "Après le nœud septal, le potentiel d’action emprunte le faisceau de ___, puis le réseau de Purkinje.",
             "options": [
-              "Le nerf vague",
-              "Le faisceau de His puis le réseau de Purkinje",
-              "Directement les vaisseaux sanguins",
-              "Le bulbe rachidien"
+              "His",
+              "Cyon",
+              "Héring"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ordre de propagation décrit dans l’interprétation de la partie sur l’autonomie."
+            "correctAnswerIndex": 0,
+            "explanation": "Cyon et Héring sont des nerfs sensitifs, pas des éléments du tissu nodal."
           }
         },
         {
@@ -195,16 +191,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q1",
-          "type": "mcq",
-          "prompt": "Un cœur isolé et plongé dans une solution de Ringer :",
+          "type": "true_false",
+          "prompt": "Un cœur isolé, plongé dans une solution de Ringer, continue de battre.",
           "options": [
-            "S’arrête immédiatement",
-            "Continue de battre",
-            "Ne bat que si on le stimule électriquement",
-            "Bat une seule fois puis s’arrête"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultat des expériences numéro 1 de la partie sur l’autonomie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le cœur est automatique ; son rythme naît dans le tissu nodal."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q2",
@@ -247,29 +241,27 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q5",
-          "type": "mcq",
-          "prompt": "Le pacemaker du cœur, qui impose son rythme au myocarde, est :",
+          "type": "fill_words",
+          "prompt": "Le pacemaker du cœur, qui impose son rythme au myocarde, est le nœud ___.",
           "options": [
-            "Le nœud septal",
-            "Le faisceau de His",
-            "Le réseau de Purkinje",
-            "Le nœud sinusal"
+            "sinusal",
+            "septal",
+            "lymphatique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Interprétation des expériences sur l’automatisme cardiaque."
+          "correctAnswerIndex": 0,
+          "explanation": "Le nœud sinusal donne le rythme ; le nœud septal relaie l’influx vers les ventricules."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_q6",
-          "type": "mcq",
-          "prompt": "Après le nœud septal, le potentiel d’action emprunte :",
+          "type": "fill_words",
+          "prompt": "Après le nœud septal, le potentiel d’action emprunte le faisceau de ___, puis le réseau de Purkinje.",
           "options": [
-            "Le nerf vague",
-            "Le faisceau de His puis le réseau de Purkinje",
-            "Directement les vaisseaux sanguins",
-            "Le bulbe rachidien"
+            "His",
+            "Cyon",
+            "Héring"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ordre de propagation décrit dans l’interprétation de la partie sur l’autonomie."
+          "correctAnswerIndex": 0,
+          "explanation": "Cyon et Héring sont des nerfs sensitifs, pas des éléments du tissu nodal."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p01_relier",
@@ -367,16 +359,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "La phase de dépolarisation du potentiel nodal est due à l’augmentation de la perméabilité membranaire aux ions calcium.\nCes ions entrent massivement à travers la membrane de la cellule nodale.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q3",
-            "type": "mcq",
-            "prompt": "La dépolarisation du potentiel d’action nodal est due à l’entrée massive d’ions :",
+            "type": "true_false",
+            "prompt": "La dépolarisation du potentiel d’action nodal est due à l’entrée massive d’ions sodium.",
             "options": [
-              "Sodium",
-              "Potassium",
-              "Calcium",
-              "Chlorure"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation ionique du potentiel du nœud sino-auriculaire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est due à l’entrée massive d’ions calcium."
           }
         },
         {
@@ -388,16 +378,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Le potentiel d’action du myocarde comporte un temps de latence et une dépolarisation brusque.\nIl présente ensuite une phase de dépolarisation maintenue, appelée plateau, puis une phase de repolarisation rapide.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q4",
-            "type": "mcq",
-            "prompt": "La phase caractéristique du potentiel d’action du myocarde, absente de la description du potentiel nodal, est :",
+            "type": "fill_words",
+            "prompt": "Le potentiel d’action du myocarde présente un ___ de dépolarisation maintenue.",
             "options": [
-              "Le pré-potentiel",
-              "Le plateau de dépolarisation maintenue",
-              "Le temps de latence nul",
-              "La dépolarisation lente"
+              "plateau",
+              "creux",
+              "arrêt"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Description du potentiel du myocarde dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce plateau, absent du potentiel nodal, prolonge la contraction du myocarde."
           }
         },
         {
@@ -409,16 +398,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Piège : croire que la période réfractaire cardiaque est brève comme celle d’un nerf.\nLa leçon précise que la période réfractaire du potentiel du myocarde est aussi longue que celle de la contraction.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q5",
-            "type": "mcq",
-            "prompt": "La période réfractaire du potentiel du myocarde est :",
+            "type": "fill_words",
+            "prompt": "La période réfractaire du potentiel du myocarde est aussi longue que celle de la ___.",
             "options": [
-              "Très courte, sans rapport avec la contraction",
-              "Aussi longue que celle de la contraction",
-              "Absente chez les mammifères",
-              "Égale au temps de latence nodal"
+              "contraction",
+              "latence",
+              "digestion"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dernière phrase de la description du potentiel du myocarde."
+            "correctAnswerIndex": 0,
+            "explanation": "Le cœur ne peut donc pas être excité pendant qu’il se contracte : il ne fait pas de tétanos."
           }
         },
         {
@@ -504,42 +492,38 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q3",
-          "type": "mcq",
-          "prompt": "La dépolarisation du potentiel d’action nodal est due à l’entrée massive d’ions :",
+          "type": "true_false",
+          "prompt": "La dépolarisation du potentiel d’action nodal est due à l’entrée massive d’ions sodium.",
           "options": [
-            "Sodium",
-            "Potassium",
-            "Calcium",
-            "Chlorure"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation ionique du potentiel du nœud sino-auriculaire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est due à l’entrée massive d’ions calcium."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q4",
-          "type": "mcq",
-          "prompt": "La phase caractéristique du potentiel d’action du myocarde, absente de la description du potentiel nodal, est :",
+          "type": "fill_words",
+          "prompt": "Le potentiel d’action du myocarde présente un ___ de dépolarisation maintenue.",
           "options": [
-            "Le pré-potentiel",
-            "Le plateau de dépolarisation maintenue",
-            "Le temps de latence nul",
-            "La dépolarisation lente"
+            "plateau",
+            "creux",
+            "arrêt"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Description du potentiel du myocarde dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce plateau, absent du potentiel nodal, prolonge la contraction du myocarde."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q5",
-          "type": "mcq",
-          "prompt": "La période réfractaire du potentiel du myocarde est :",
+          "type": "fill_words",
+          "prompt": "La période réfractaire du potentiel du myocarde est aussi longue que celle de la ___.",
           "options": [
-            "Très courte, sans rapport avec la contraction",
-            "Aussi longue que celle de la contraction",
-            "Absente chez les mammifères",
-            "Égale au temps de latence nodal"
+            "contraction",
+            "latence",
+            "digestion"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dernière phrase de la description du potentiel du myocarde."
+          "correctAnswerIndex": 0,
+          "explanation": "Le cœur ne peut donc pas être excité pendant qu’il se contracte : il ne fait pas de tétanos."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p02_q6",
@@ -608,16 +592,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "• Cardiographe : appareil constitué d’un stylet inscripteur relié au cœur par un fil, qui permet d’enregistrer les activités du cœur.\n• Cardiogramme : tracé obtenu avec le cardiographe, avec une courbe des oreillettes puis une courbe des ventricules.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q1",
-            "type": "mcq",
-            "prompt": "Le cardiogramme est le tracé obtenu avec :",
+            "type": "fill_words",
+            "prompt": "Le cardiogramme est le tracé obtenu avec un cardiographe à ___ inscripteur.",
             "options": [
-              "Un électrocardiographe",
-              "Un cardiographe à stylet inscripteur",
-              "Un oscilloscope cathodique",
-              "Un myographe"
+              "stylet",
+              "écran",
+              "laser"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le cardiographe enregistre mécaniquement les mouvements du cœur grâce à un stylet relié au cœur par un fil ; le tracé obtenu est le cardiogramme. L’électrocardiographe, lui, enregistre l’activité électrique."
+            "correctAnswerIndex": 0,
+            "explanation": "L’électrocardiogramme, lui, enregistre l’activité électrique du cœur."
           }
         },
         {
@@ -671,16 +654,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "L’onde P précède la systole auriculaire et traduit la dépolarisation des oreillettes.\nLe complexe QRS précède la systole ventriculaire et correspond à la dépolarisation des ventricules.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q4",
-            "type": "mcq",
-            "prompt": "Le complexe d’ondes QRS traduit :",
+            "type": "fill_words",
+            "prompt": "Le complexe d’ondes QRS traduit la ___ des ventricules, avant leur systole.",
             "options": [
-              "La repolarisation des ventricules",
-              "La dépolarisation des oreillettes",
-              "La dépolarisation des ventricules, avant leur systole",
-              "La conduction auriculo-ventriculaire seule"
+              "dépolarisation",
+              "repolarisation",
+              "relaxation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de l’électrocardiogramme dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Onde P : dépolarisation des oreillettes ; QRS : dépolarisation des ventricules ; T : repolarisation des ventricules."
           }
         },
         {
@@ -692,16 +674,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Piège : attribuer à toutes les ondes de l’électrocardiogramme une dépolarisation.\nL’onde T correspond à la repolarisation des ventricules, qui entraîne la diastole générale.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q5",
-            "type": "mcq",
-            "prompt": "L’onde T de l’électrocardiogramme correspond à :",
+            "type": "true_false",
+            "prompt": "L’onde T de l’électrocardiogramme correspond à la repolarisation des ventricules.",
             "options": [
-              "La dépolarisation des oreillettes",
-              "La dépolarisation des ventricules",
-              "La repolarisation des ventricules",
-              "La conduction dans la zone auriculo-ventriculaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de l’électrocardiogramme : onde T égale repolarisation ventriculaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle suit le complexe QRS."
           }
         },
         {
@@ -761,16 +741,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q1",
-          "type": "mcq",
-          "prompt": "Le cardiogramme est le tracé obtenu avec :",
+          "type": "fill_words",
+          "prompt": "Le cardiogramme est le tracé obtenu avec un cardiographe à ___ inscripteur.",
           "options": [
-            "Un électrocardiographe",
-            "Un cardiographe à stylet inscripteur",
-            "Un oscilloscope cathodique",
-            "Un myographe"
+            "stylet",
+            "écran",
+            "laser"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le cardiographe enregistre mécaniquement les mouvements du cœur grâce à un stylet relié au cœur par un fil ; le tracé obtenu est le cardiogramme. L’électrocardiographe, lui, enregistre l’activité électrique."
+          "correctAnswerIndex": 0,
+          "explanation": "L’électrocardiogramme, lui, enregistre l’activité électrique du cœur."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q2",
@@ -800,29 +779,26 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q4",
-          "type": "mcq",
-          "prompt": "Le complexe d’ondes QRS traduit :",
+          "type": "fill_words",
+          "prompt": "Le complexe d’ondes QRS traduit la ___ des ventricules, avant leur systole.",
           "options": [
-            "La repolarisation des ventricules",
-            "La dépolarisation des oreillettes",
-            "La dépolarisation des ventricules, avant leur systole",
-            "La conduction auriculo-ventriculaire seule"
+            "dépolarisation",
+            "repolarisation",
+            "relaxation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de l’électrocardiogramme dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Onde P : dépolarisation des oreillettes ; QRS : dépolarisation des ventricules ; T : repolarisation des ventricules."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q5",
-          "type": "mcq",
-          "prompt": "L’onde T de l’électrocardiogramme correspond à :",
+          "type": "true_false",
+          "prompt": "L’onde T de l’électrocardiogramme correspond à la repolarisation des ventricules.",
           "options": [
-            "La dépolarisation des oreillettes",
-            "La dépolarisation des ventricules",
-            "La repolarisation des ventricules",
-            "La conduction dans la zone auriculo-ventriculaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de l’électrocardiogramme : onde T égale repolarisation ventriculaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle suit le complexe QRS."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p03_q6",
@@ -891,16 +867,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Les nerfs parasympathiques du cœur portent plusieurs noms dans la leçon.\nCe sont les nerfs X, ou nerfs vagues, ou nerfs pneumogastriques.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q1",
-            "type": "mcq",
-            "prompt": "Les nerfs parasympathiques du cœur sont aussi appelés :",
+            "type": "fill_words",
+            "prompt": "Les nerfs parasympathiques du cœur sont aussi appelés nerfs X, nerfs ___ ou pneumogastriques.",
             "options": [
-              "Nerfs de Héring et de Cyon",
-              "Nerfs X ou nerfs vagues ou pneumogastriques",
-              "Nerfs sino-aortiques",
-              "Faisceau de His"
+              "vagues",
+              "sciatiques",
+              "optiques"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Présentation de la première série d’expériences sur les nerfs."
+            "correctAnswerIndex": 0,
+            "explanation": "Les nerfs vagues freinent le cœur ; les nerfs orthosympathiques l’accélèrent."
           }
         },
         {
@@ -933,16 +908,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "La section des nerfs parasympathiques entraîne, après un temps de latence, une accélération du rythme cardiaque.\nCela montre que ces nerfs exerçaient en permanence une action modératrice.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q3",
-            "type": "mcq",
-            "prompt": "La section des nerfs vagues entraîne :",
+            "type": "true_false",
+            "prompt": "La section des nerfs vagues ralentit le rythme cardiaque.",
             "options": [
-              "Un ralentissement du rythme",
-              "Un arrêt en diastole",
-              "Une accélération du rythme cardiaque",
-              "Aucun effet après latence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Analyse de l’expérience 2 de la première série."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle l’accélère, car le frein exercé par les nerfs vagues disparaît."
           }
         },
         {
@@ -975,16 +948,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Piège : inverser les deux termes du rythme.\nLa diminution du rythme cardiaque sous l’effet des influx modérateurs s’appelle bradycardie ; son augmentation sous l’effet des influx accélérateurs s’appelle tachycardie.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q5",
-            "type": "mcq",
-            "prompt": "La bradycardie désigne :",
+            "type": "fill_words",
+            "prompt": "La diminution du rythme cardiaque s’appelle la ___.",
             "options": [
-              "L’augmentation du rythme cardiaque",
-              "La diminution du rythme cardiaque",
-              "L’arrêt définitif du cœur",
-              "La contraction des seuls ventricules"
+              "bradycardie",
+              "tachycardie",
+              "diastole"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définitions données dans l’interprétation de la première série d’expériences."
+            "correctAnswerIndex": 0,
+            "explanation": "Bradycardie : rythme lent ; tachycardie : rythme rapide."
           }
         },
         {
@@ -1044,16 +1016,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q1",
-          "type": "mcq",
-          "prompt": "Les nerfs parasympathiques du cœur sont aussi appelés :",
+          "type": "fill_words",
+          "prompt": "Les nerfs parasympathiques du cœur sont aussi appelés nerfs X, nerfs ___ ou pneumogastriques.",
           "options": [
-            "Nerfs de Héring et de Cyon",
-            "Nerfs X ou nerfs vagues ou pneumogastriques",
-            "Nerfs sino-aortiques",
-            "Faisceau de His"
+            "vagues",
+            "sciatiques",
+            "optiques"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Présentation de la première série d’expériences sur les nerfs."
+          "correctAnswerIndex": 0,
+          "explanation": "Les nerfs vagues freinent le cœur ; les nerfs orthosympathiques l’accélèrent."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q2",
@@ -1070,16 +1041,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q3",
-          "type": "mcq",
-          "prompt": "La section des nerfs vagues entraîne :",
+          "type": "true_false",
+          "prompt": "La section des nerfs vagues ralentit le rythme cardiaque.",
           "options": [
-            "Un ralentissement du rythme",
-            "Un arrêt en diastole",
-            "Une accélération du rythme cardiaque",
-            "Aucun effet après latence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Analyse de l’expérience 2 de la première série."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle l’accélère, car le frein exercé par les nerfs vagues disparaît."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q4",
@@ -1096,16 +1065,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q5",
-          "type": "mcq",
-          "prompt": "La bradycardie désigne :",
+          "type": "fill_words",
+          "prompt": "La diminution du rythme cardiaque s’appelle la ___.",
           "options": [
-            "L’augmentation du rythme cardiaque",
-            "La diminution du rythme cardiaque",
-            "L’arrêt définitif du cœur",
-            "La contraction des seuls ventricules"
+            "bradycardie",
+            "tachycardie",
+            "diastole"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définitions données dans l’interprétation de la première série d’expériences."
+          "correctAnswerIndex": 0,
+          "explanation": "Bradycardie : rythme lent ; tachycardie : rythme rapide."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p04_q6",
@@ -1175,16 +1143,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Les nerfs sino-aortiques transmettent des influx nerveux aux centres nerveux.\nCe sont des nerfs sensitifs, alors que les nerfs parasympathiques et orthosympathiques sont des nerfs moteurs.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q1",
-            "type": "mcq",
-            "prompt": "Les nerfs de Héring et de Cyon sont des nerfs :",
+            "type": "fill_words",
+            "prompt": "Les nerfs de Héring et de Cyon sont des nerfs ___.",
             "options": [
-              "Moteurs cardiomodérateurs",
-              "Moteurs cardioaccélérateurs",
-              "Sensitifs, transmettant l’influx aux centres",
-              "Mixtes sans rôle dans la régulation"
+              "sensitifs",
+              "moteurs",
+              "optiques"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la deuxième série d’expériences."
+            "correctAnswerIndex": 0,
+            "explanation": "Ils conduisent l’information des barorécepteurs vers les centres cardiaques."
           }
         },
         {
@@ -1217,16 +1184,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "Le bulbe rachidien contient un centre cardio-modérateur, révélé par le ralentissement après son excitation.\nLa région cervico-dorsale de la moelle épinière contient un centre cardio-accélérateur, révélé par l’accélération après son excitation.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q3",
-            "type": "mcq",
-            "prompt": "Le centre cardio-modérateur est situé dans :",
+            "type": "fill_words",
+            "prompt": "Le centre cardio-modérateur est situé dans le ___ rachidien.",
             "options": [
-              "La moelle épinière cervico-dorsale",
-              "Le bulbe rachidien",
-              "Le nœud sinusal",
-              "La crosse aortique"
+              "bulbe",
+              "canal",
+              "nerf"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de l’expérience 2 de la deuxième série."
+            "correctAnswerIndex": 0,
+            "explanation": "Le bulbe rachidien commande le ralentissement du cœur par les nerfs vagues."
           }
         },
         {
@@ -1238,16 +1204,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "• Barorécepteurs : récepteurs sensibles à la variation de la pression artérielle.\nIls sont situés au niveau de la crosse aortique et du sinus carotidien.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q4",
-            "type": "mcq",
-            "prompt": "Les barorécepteurs qui déclenchent la régulation sont situés :",
+            "type": "true_false",
+            "prompt": "Les barorécepteurs qui déclenchent la régulation du rythme cardiaque sont situés dans la crosse aortique et le sinus carotidien.",
             "options": [
-              "Dans le nœud septal",
-              "Dans la crosse aortique et le sinus carotidien",
-              "Dans les ventricules",
-              "Dans la moelle épinière"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Description du mécanisme de régulation dans l’interprétation de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils sont sensibles aux variations de la pression artérielle."
           }
         },
         {
@@ -1328,16 +1292,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q1",
-          "type": "mcq",
-          "prompt": "Les nerfs de Héring et de Cyon sont des nerfs :",
+          "type": "fill_words",
+          "prompt": "Les nerfs de Héring et de Cyon sont des nerfs ___.",
           "options": [
-            "Moteurs cardiomodérateurs",
-            "Moteurs cardioaccélérateurs",
-            "Sensitifs, transmettant l’influx aux centres",
-            "Mixtes sans rôle dans la régulation"
+            "sensitifs",
+            "moteurs",
+            "optiques"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la deuxième série d’expériences."
+          "correctAnswerIndex": 0,
+          "explanation": "Ils conduisent l’information des barorécepteurs vers les centres cardiaques."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q2",
@@ -1354,29 +1317,26 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q3",
-          "type": "mcq",
-          "prompt": "Le centre cardio-modérateur est situé dans :",
+          "type": "fill_words",
+          "prompt": "Le centre cardio-modérateur est situé dans le ___ rachidien.",
           "options": [
-            "La moelle épinière cervico-dorsale",
-            "Le bulbe rachidien",
-            "Le nœud sinusal",
-            "La crosse aortique"
+            "bulbe",
+            "canal",
+            "nerf"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de l’expérience 2 de la deuxième série."
+          "correctAnswerIndex": 0,
+          "explanation": "Le bulbe rachidien commande le ralentissement du cœur par les nerfs vagues."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q4",
-          "type": "mcq",
-          "prompt": "Les barorécepteurs qui déclenchent la régulation sont situés :",
+          "type": "true_false",
+          "prompt": "Les barorécepteurs qui déclenchent la régulation du rythme cardiaque sont situés dans la crosse aortique et le sinus carotidien.",
           "options": [
-            "Dans le nœud septal",
-            "Dans la crosse aortique et le sinus carotidien",
-            "Dans les ventricules",
-            "Dans la moelle épinière"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Description du mécanisme de régulation dans l’interprétation de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils sont sensibles aux variations de la pression artérielle."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p05_q5",
@@ -1500,16 +1460,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "• Médiateur chimique : substance chimique sécrétée au niveau des terminaisons nerveuses et déversée dans les fentes synaptiques pour permettre la transmission de l’influx nerveux.\nIl est détruit par des enzymes spécifiques et son activité peut être inhibée par certains poisons.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q3",
-            "type": "mcq",
-            "prompt": "Un médiateur chimique est détruit, après son action, par :",
+            "type": "fill_words",
+            "prompt": "Après son action, un médiateur chimique est détruit par des ___ spécifiques.",
             "options": [
-              "Le liquide de Ringer",
-              "Des enzymes spécifiques",
-              "Les barorécepteurs",
-              "La myéline"
+              "enzymes",
+              "anticorps",
+              "hormones"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition du médiateur chimique donnée à la fin de la partie sur les substances."
+            "correctAnswerIndex": 0,
+            "explanation": "Par exemple, l’acétylcholinestérase détruit l’acétylcholine."
           }
         },
         {
@@ -1521,16 +1480,14 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "La perfusion d’un cœur de grenouille avec de l’acétylcholine ralentit le rythme, après un temps de latence, et arrête le cœur en diastole.\nL’acétylcholine inhibe l’activité du nœud sinusal : c’est une substance cardiomodératrice, libérée lors de l’excitation des nerfs parasympathiques.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q4",
-            "type": "mcq",
-            "prompt": "L’acétylcholine perfusée sur un cœur de grenouille provoque :",
+            "type": "true_false",
+            "prompt": "L’acétylcholine perfusée sur un cœur de grenouille accélère son rythme.",
             "options": [
-              "Une accélération du rythme",
-              "Un ralentissement puis un arrêt en diastole",
-              "Aucun effet même après latence",
-              "Une contraction tétanique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Expérience 1 de la deuxième série sur les substances."
+            "explanation": "Faux : elle le ralentit, puis l’arrête en diastole, comme l’excitation du nerf vague."
           }
         },
         {
@@ -1563,16 +1520,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
           "paragraphText": "La perfusion d’adrénaline accélère le rythme cardiaque, après un temps de latence, car elle stimule l’activité du nœud sinusal : c’est une substance cardioaccélératrice.\nQuant à l’échappement observé lors des stimulations prolongées du vague, il est dû à la destruction des molécules d’acétylcholine par l’acétylcholinestérase dans les fentes synaptiques.",
           "exercise": {
             "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q6",
-            "type": "mcq",
-            "prompt": "L’échappement du cœur lors d’une stimulation prolongée du nerf vague s’explique par :",
+            "type": "fill_words",
+            "prompt": "L’échappement du cœur, pendant une stimulation prolongée du nerf vague, s’explique par la destruction de l’acétylcholine par l’___.",
             "options": [
-              "La synthèse d’adrénaline par le cœur",
-              "La destruction de l’acétylcholine par l’acétylcholinestérase",
-              "La section spontanée du nerf",
-              "L’épuisement du tissu nodal"
+              "acétylcholinestérase",
+              "amylase",
+              "intégrase"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de l’échappement dans la partie sur les substances chimiques."
+            "correctAnswerIndex": 0,
+            "explanation": "L’acétylcholine détruite ne freine plus le cœur, qui reprend son rythme."
           }
         },
         {
@@ -1637,29 +1593,26 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q3",
-          "type": "mcq",
-          "prompt": "Un médiateur chimique est détruit, après son action, par :",
+          "type": "fill_words",
+          "prompt": "Après son action, un médiateur chimique est détruit par des ___ spécifiques.",
           "options": [
-            "Le liquide de Ringer",
-            "Des enzymes spécifiques",
-            "Les barorécepteurs",
-            "La myéline"
+            "enzymes",
+            "anticorps",
+            "hormones"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition du médiateur chimique donnée à la fin de la partie sur les substances."
+          "correctAnswerIndex": 0,
+          "explanation": "Par exemple, l’acétylcholinestérase détruit l’acétylcholine."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q4",
-          "type": "mcq",
-          "prompt": "L’acétylcholine perfusée sur un cœur de grenouille provoque :",
+          "type": "true_false",
+          "prompt": "L’acétylcholine perfusée sur un cœur de grenouille accélère son rythme.",
           "options": [
-            "Une accélération du rythme",
-            "Un ralentissement puis un arrêt en diastole",
-            "Aucun effet même après latence",
-            "Une contraction tétanique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Expérience 1 de la deuxième série sur les substances."
+          "explanation": "Faux : elle le ralentit, puis l’arrête en diastole, comme l’excitation du nerf vague."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q5",
@@ -1676,16 +1629,15 @@ export const SVT_TLE_D_L04_FONCTIONNEMENT_COEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_q6",
-          "type": "mcq",
-          "prompt": "L’échappement du cœur lors d’une stimulation prolongée du nerf vague s’explique par :",
+          "type": "fill_words",
+          "prompt": "L’échappement du cœur, pendant une stimulation prolongée du nerf vague, s’explique par la destruction de l’acétylcholine par l’___.",
           "options": [
-            "La synthèse d’adrénaline par le cœur",
-            "La destruction de l’acétylcholine par l’acétylcholinestérase",
-            "La section spontanée du nerf",
-            "L’épuisement du tissu nodal"
+            "acétylcholinestérase",
+            "amylase",
+            "intégrase"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de l’échappement dans la partie sur les substances chimiques."
+          "correctAnswerIndex": 0,
+          "explanation": "L’acétylcholine détruite ne freine plus le cœur, qui reprend son rythme."
         },
         {
           "id": "terminale_d_svt_l04_fonctionnement_coeur_p06_relier",

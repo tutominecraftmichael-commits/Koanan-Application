@@ -46,16 +46,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Capside protéique : le cœur du VIH, qui contient deux molécules d'ARN.\nChaque molécule d'ARN est associée à une transcriptase inverse, enzyme caractéristique du virus.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p01_q1",
-            "type": "mcq",
-            "prompt": "Que contient la capside protéique du VIH ?",
+            "type": "true_false",
+            "prompt": "La capside du VIH contient deux molécules d’ARN, associées chacune à une transcriptase inverse.",
             "options": [
-              "Un seul brin d'ADN",
-              "Deux molécules d'ARN associées chacune à une transcriptase inverse",
-              "Uniquement des protéines d'enveloppe",
-              "Un noyau entouré d'une membrane"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La capside contient deux molécules d'ARN, chacune associée à une transcriptase inverse (ou réverse)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le matériel génétique du VIH est de l’ARN, et non de l’ADN."
           }
         },
         {
@@ -67,16 +65,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Transcriptase inverse (ou réverse, ou rétrotranscriptase) : l'enzyme associée à l'ARN viral dans la capside.\nLa leçon relève deux transcriptases reverses dans la structure du virus observée.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p01_q2",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on encore la transcriptase inverse du VIH ?",
+            "type": "fill_words",
+            "prompt": "La transcriptase inverse du VIH est aussi appelée ___.",
             "options": [
-              "Intégrase",
-              "Rétrotranscriptase",
-              "Polymérase cellulaire",
-              "Protéine Gp120"
+              "rétrotranscriptase",
+              "intégrase",
+              "amylase"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon donne trois noms équivalents : transcriptase inverse, transcriptase réverse ou rétrotranscriptase."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle fabrique de l’ADN à partir de l’ARN viral : c’est la transcription « à l’envers »."
           }
         },
         {
@@ -88,16 +85,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "La capside est entourée d'une couche de protéines internes puis d'une enveloppe externe lipidique.\nCette enveloppe est hérissée de protéines d'enveloppe précises : Gp120 et Gp41.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelles protéines d'enveloppe sont hérissées sur l'enveloppe lipidique du VIH ?",
+            "type": "fill_words",
+            "prompt": "Sur l’enveloppe lipidique du VIH sont hérissées les protéines Gp120 et ___.",
             "options": [
-              "Les protéines internes",
-              "CD4 et CD8",
-              "Gp120 et Gp41",
-              "L'intégrase et la transcriptase"
+              "Gp41",
+              "CD4",
+              "CD8"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'enveloppe externe lipidique porte les protéines d'enveloppe Gp120 et Gp41."
+            "correctAnswerIndex": 0,
+            "explanation": "CD4 et CD8 sont des marqueurs des lymphocytes, pas des protéines du virus."
           }
         },
         {
@@ -199,42 +195,38 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q1",
-          "type": "mcq",
-          "prompt": "Que contient la capside protéique du VIH ?",
+          "type": "true_false",
+          "prompt": "La capside du VIH contient deux molécules d’ARN, associées chacune à une transcriptase inverse.",
           "options": [
-            "Un seul brin d'ADN",
-            "Deux molécules d'ARN associées chacune à une transcriptase inverse",
-            "Uniquement des protéines d'enveloppe",
-            "Un noyau entouré d'une membrane"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La capside contient deux molécules d'ARN, chacune associée à une transcriptase inverse (ou réverse)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le matériel génétique du VIH est de l’ARN, et non de l’ADN."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q2",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on encore la transcriptase inverse du VIH ?",
+          "type": "fill_words",
+          "prompt": "La transcriptase inverse du VIH est aussi appelée ___.",
           "options": [
-            "Intégrase",
-            "Rétrotranscriptase",
-            "Polymérase cellulaire",
-            "Protéine Gp120"
+            "rétrotranscriptase",
+            "intégrase",
+            "amylase"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon donne trois noms équivalents : transcriptase inverse, transcriptase réverse ou rétrotranscriptase."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle fabrique de l’ADN à partir de l’ARN viral : c’est la transcription « à l’envers »."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelles protéines d'enveloppe sont hérissées sur l'enveloppe lipidique du VIH ?",
+          "type": "fill_words",
+          "prompt": "Sur l’enveloppe lipidique du VIH sont hérissées les protéines Gp120 et ___.",
           "options": [
-            "Les protéines internes",
-            "CD4 et CD8",
-            "Gp120 et Gp41",
-            "L'intégrase et la transcriptase"
+            "Gp41",
+            "CD4",
+            "CD8"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'enveloppe externe lipidique porte les protéines d'enveloppe Gp120 et Gp41."
+          "correctAnswerIndex": 0,
+          "explanation": "CD4 et CD8 sont des marqueurs des lymphocytes, pas des protéines du virus."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p01_q4",
@@ -330,16 +322,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Adsorption : la fixation du VIH sur le lymphocyte T4, première étape de l'infection.\nLa leçon précise que le processus d'infection du LT4 commence par cette adsorption.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p02_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de l'infection du LT4 par le VIH ?",
+            "type": "true_false",
+            "prompt": "La première étape de l’infection du lymphocyte T4 par le VIH est l’intégration de l’ADN proviral.",
             "options": [
-              "L'intégration de l'ADN proviral",
-              "Le bourgeonnement des virions",
-              "L'adsorption du virus sur le LT4",
-              "La synthèse des protéines virales"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La première étape est l'adsorption, c'est-à-dire la fixation du VIH sur le lymphocyte T4."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la première étape est l’adsorption du virus sur le LT4 ; l’intégration vient plus tard."
           }
         },
         {
@@ -372,16 +362,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "Il se produit ensuite la transcription inverse de l'ARN viral en ADN : on obtient l'ADN proviral.\nC'est la troisième étape, grâce à la transcriptase inverse.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p02_q3",
-            "type": "mcq",
-            "prompt": "Le produit de la transcription inverse de l'ARN viral est :",
+            "type": "fill_words",
+            "prompt": "La transcription inverse de l’ARN viral produit l’ADN ___.",
             "options": [
-              "L'ARN messager viral",
-              "L'ADN proviral",
-              "Une protéine d'enveloppe",
-              "Le kérogène"
+              "proviral",
+              "mitochondrial",
+              "végétal"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À l'intérieur du LT4, la transcription inverse permet la synthèse de l'ADN proviral à partir de l'ARN viral."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ADN proviral est ensuite intégré à l’ADN du lymphocyte T4."
           }
         },
         {
@@ -414,16 +403,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "Piège : les nouveaux virus ne sortent pas avant d'être assemblés.\nL'assemblage des différentes protéines (étape 8) précède le bourgeonnement des virions (étape 9), qui précède l'apparition de nouveaux virus (étape 10).",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans quel ordre se déroulent la fin de l'infection ?",
+            "type": "fill_words",
+            "prompt": "À la fin de l’infection, les nouveaux virus sont assemblés, puis sortent du LT4 par ___.",
             "options": [
-              "Bourgeonnement, assemblage, apparition de nouveaux virus",
-              "Assemblage, bourgeonnement, apparition de nouveaux virus",
-              "Apparition de nouveaux virus, assemblage, bourgeonnement",
-              "Assemblage, apparition de nouveaux virus, bourgeonnement"
+              "bourgeonnement",
+              "mitose",
+              "phagocytose"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'ordre est : 8 assemblage, 9 bourgeonnement des virions, 10 apparition de nouveaux virus."
+            "correctAnswerIndex": 0,
+            "explanation": "Assemblage, bourgeonnement, puis apparition de nouveaux virus."
           }
         },
         {
@@ -483,16 +471,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de l'infection du LT4 par le VIH ?",
+          "type": "true_false",
+          "prompt": "La première étape de l’infection du lymphocyte T4 par le VIH est l’intégration de l’ADN proviral.",
           "options": [
-            "L'intégration de l'ADN proviral",
-            "Le bourgeonnement des virions",
-            "L'adsorption du virus sur le LT4",
-            "La synthèse des protéines virales"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La première étape est l'adsorption, c'est-à-dire la fixation du VIH sur le lymphocyte T4."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la première étape est l’adsorption du virus sur le LT4 ; l’intégration vient plus tard."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q2",
@@ -509,16 +495,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q3",
-          "type": "mcq",
-          "prompt": "Le produit de la transcription inverse de l'ARN viral est :",
+          "type": "fill_words",
+          "prompt": "La transcription inverse de l’ARN viral produit l’ADN ___.",
           "options": [
-            "L'ARN messager viral",
-            "L'ADN proviral",
-            "Une protéine d'enveloppe",
-            "Le kérogène"
+            "proviral",
+            "mitochondrial",
+            "végétal"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À l'intérieur du LT4, la transcription inverse permet la synthèse de l'ADN proviral à partir de l'ARN viral."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ADN proviral est ensuite intégré à l’ADN du lymphocyte T4."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q4",
@@ -535,16 +520,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans quel ordre se déroulent la fin de l'infection ?",
+          "type": "fill_words",
+          "prompt": "À la fin de l’infection, les nouveaux virus sont assemblés, puis sortent du LT4 par ___.",
           "options": [
-            "Bourgeonnement, assemblage, apparition de nouveaux virus",
-            "Assemblage, bourgeonnement, apparition de nouveaux virus",
-            "Apparition de nouveaux virus, assemblage, bourgeonnement",
-            "Assemblage, apparition de nouveaux virus, bourgeonnement"
+            "bourgeonnement",
+            "mitose",
+            "phagocytose"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'ordre est : 8 assemblage, 9 bourgeonnement des virions, 10 apparition de nouveaux virus."
+          "correctAnswerIndex": 0,
+          "explanation": "Assemblage, bourgeonnement, puis apparition de nouveaux virus."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p02_q6",
@@ -614,16 +598,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Cellules cibles du VIH : les lymphocytes T4, cellules de défense de l'organisme.\nElles possèdent à leur surface un récepteur membranaire appelé CD4.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelles sont les cellules cibles du VIH ?",
+            "type": "fill_words",
+            "prompt": "Les cellules cibles du VIH sont les lymphocytes ___.",
             "options": [
-              "Les globules rouges",
-              "Les lymphocytes T4",
-              "Les cellules du foie uniquement",
-              "Les plaquettes sanguines"
+              "T4",
+              "B",
+              "T8"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation de la leçon est claire : le VIH infecte les LT4, qui sont ses cellules cibles."
+            "correctAnswerIndex": 0,
+            "explanation": "Le VIH se fixe sur le récepteur CD4, présent à la surface des lymphocytes T4."
           }
         },
         {
@@ -656,16 +639,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "Le VIH se fixe sur le LT4 grâce à sa glycoprotéine Gp120, qui adhère aux récepteurs CD4.\nCette fixation décroche la Gp120 et libère la Gp41, qui sert d'élément perforateur de la membrane du LT4.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p03_q3",
-            "type": "mcq",
-            "prompt": "Après la fixation de Gp120 sur le CD4, quel est le rôle de Gp41 ?",
+            "type": "true_false",
+            "prompt": "Après la fixation de Gp120 sur le CD4, la Gp41 perfore la membrane du lymphocyte T4.",
             "options": [
-              "Elle fabrique l'ADN proviral",
-              "Elle sert d'élément perforateur de la membrane du LT4",
-              "Elle produit les anticorps",
-              "Elle intègre l'ADN proviral"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La fixation décroche Gp120 et libère Gp41, élément perforateur de la membrane du LT4, ce qui permet la fusion des membranes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la Gp41 sert d’élément perforateur, ce qui permet au virus d’injecter son contenu."
           }
         },
         {
@@ -677,16 +658,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "L'ADN proviral, formé dans le cytoplasme, doit rejoindre l'ADN de la cellule hôte dans le noyau.\nSon intégration à l'ADN du LT4 se fait grâce à une enzyme appelée intégrase.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p03_q4",
-            "type": "mcq",
-            "prompt": "Quelle enzyme intègre l'ADN proviral à l'ADN du LT4 ?",
+            "type": "fill_words",
+            "prompt": "L’enzyme qui intègre l’ADN proviral à l’ADN du LT4 est l’___.",
             "options": [
-              "La transcriptase inverse",
-              "La Gp41",
-              "L'intégrase",
-              "La protéine interne"
+              "intégrase",
+              "amylase",
+              "hémoglobine"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon distingue les rôles : la transcriptase inverse forme l'ADN proviral, et l'intégrase l'intègre à l'ADN du LT4."
+            "correctAnswerIndex": 0,
+            "explanation": "L’intégrase insère l’ADN viral dans l’ADN de la cellule, qui fabrique alors de nouveaux virus."
           }
         },
         {
@@ -767,16 +747,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l06_infection_vih_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelles sont les cellules cibles du VIH ?",
+          "type": "fill_words",
+          "prompt": "Les cellules cibles du VIH sont les lymphocytes ___.",
           "options": [
-            "Les globules rouges",
-            "Les lymphocytes T4",
-            "Les cellules du foie uniquement",
-            "Les plaquettes sanguines"
+            "T4",
+            "B",
+            "T8"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation de la leçon est claire : le VIH infecte les LT4, qui sont ses cellules cibles."
+          "correctAnswerIndex": 0,
+          "explanation": "Le VIH se fixe sur le récepteur CD4, présent à la surface des lymphocytes T4."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p03_q2",
@@ -793,29 +772,26 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p03_q3",
-          "type": "mcq",
-          "prompt": "Après la fixation de Gp120 sur le CD4, quel est le rôle de Gp41 ?",
+          "type": "true_false",
+          "prompt": "Après la fixation de Gp120 sur le CD4, la Gp41 perfore la membrane du lymphocyte T4.",
           "options": [
-            "Elle fabrique l'ADN proviral",
-            "Elle sert d'élément perforateur de la membrane du LT4",
-            "Elle produit les anticorps",
-            "Elle intègre l'ADN proviral"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La fixation décroche Gp120 et libère Gp41, élément perforateur de la membrane du LT4, ce qui permet la fusion des membranes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la Gp41 sert d’élément perforateur, ce qui permet au virus d’injecter son contenu."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p03_q4",
-          "type": "mcq",
-          "prompt": "Quelle enzyme intègre l'ADN proviral à l'ADN du LT4 ?",
+          "type": "fill_words",
+          "prompt": "L’enzyme qui intègre l’ADN proviral à l’ADN du LT4 est l’___.",
           "options": [
-            "La transcriptase inverse",
-            "La Gp41",
-            "L'intégrase",
-            "La protéine interne"
+            "intégrase",
+            "amylase",
+            "hémoglobine"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon distingue les rôles : la transcriptase inverse forme l'ADN proviral, et l'intégrase l'intègre à l'ADN du LT4."
+          "correctAnswerIndex": 0,
+          "explanation": "L’intégrase insère l’ADN viral dans l’ADN de la cellule, qui fabrique alors de nouveaux virus."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p03_q5",
@@ -897,16 +873,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Phase I ou primo-infection : la première phase de l'infection, de 0 à 6 mois après la contamination.\nLa quantité de VIH y augmente rapidement jusqu'à une valeur maximale, puis chute.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle durée la leçon donne-t-elle à la primo-infection ?",
+            "type": "fill_words",
+            "prompt": "Dans l’évolution de l’infection par le VIH, la primo-infection dure de 0 à ___ mois.",
             "options": [
-              "De 6 à 56 mois",
-              "Au-delà de 56 mois",
-              "De 0 à 6 mois",
-              "Une dizaine d'années"
+              "6",
+              "56",
+              "24"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'analyse des courbes situe la phase I, la primo-infection, de 0 à 6 mois."
+            "correctAnswerIndex": 0,
+            "explanation": "Phase I : 0 à 6 mois ; phase II (asymptomatique) : 6 à 56 mois ; phase III (SIDA) : au-delà de 56 mois."
           }
         },
         {
@@ -939,16 +914,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Séropositif : dès l'apparition des anticorps anti-VIH dans son sang, l'individu est qualifié de séropositif.\nLe test ELISA, cité dans les évaluations, révèle justement la présence d'anticorps anti-VIH.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p04_q3",
-            "type": "mcq",
-            "prompt": "Un individu devient séropositif dès :",
+            "type": "fill_words",
+            "prompt": "Un individu devient séropositif dès l’apparition des ___ anti-VIH dans son sang.",
             "options": [
-              "La disparition de ses LT4",
-              "L'apparition des anticorps anti-VIH dans son sang",
-              "L'apparition des maladies opportunistes",
-              "La fin de la phase asymptomatique"
+              "anticorps",
+              "globules rouges",
+              "plaquettes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation de la leçon le dit : dès l'apparition des anticorps anti-VIH, l'individu est qualifié de séropositif."
+            "correctAnswerIndex": 0,
+            "explanation": "Les anticorps anti-VIH, sécrétés par les plasmocytes, sont recherchés par le test de dépistage."
           }
         },
         {
@@ -981,16 +955,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "Piège : la phase asymptomatique ne signifie pas que le virus a disparu.\nLe virus échappe progressivement à l'action du système immunitaire et continue de se multiplier aux dépens des LT4.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p04_q5",
-            "type": "mcq",
-            "prompt": "Pendant la phase asymptomatique, le virus :",
+            "type": "true_false",
+            "prompt": "Pendant la phase asymptomatique, le VIH a complètement disparu de l’organisme.",
             "options": [
-              "A complètement disparu de l'organisme",
-              "Continue de se multiplier en détruisant les LT4",
-              "Est neutralisé définitivement",
-              "Ne peut plus être transmis"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Malgré l'absence de symptômes, le VIH se multiplie en détruisant les LT4 : c'est ce qui prépare la phase symptomatique."
+            "explanation": "Faux : le virus continue de se multiplier en détruisant les lymphocytes T4."
           }
         },
         {
@@ -1050,16 +1022,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle durée la leçon donne-t-elle à la primo-infection ?",
+          "type": "fill_words",
+          "prompt": "Dans l’évolution de l’infection par le VIH, la primo-infection dure de 0 à ___ mois.",
           "options": [
-            "De 6 à 56 mois",
-            "Au-delà de 56 mois",
-            "De 0 à 6 mois",
-            "Une dizaine d'années"
+            "6",
+            "56",
+            "24"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'analyse des courbes situe la phase I, la primo-infection, de 0 à 6 mois."
+          "correctAnswerIndex": 0,
+          "explanation": "Phase I : 0 à 6 mois ; phase II (asymptomatique) : 6 à 56 mois ; phase III (SIDA) : au-delà de 56 mois."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q2",
@@ -1076,16 +1047,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q3",
-          "type": "mcq",
-          "prompt": "Un individu devient séropositif dès :",
+          "type": "fill_words",
+          "prompt": "Un individu devient séropositif dès l’apparition des ___ anti-VIH dans son sang.",
           "options": [
-            "La disparition de ses LT4",
-            "L'apparition des anticorps anti-VIH dans son sang",
-            "L'apparition des maladies opportunistes",
-            "La fin de la phase asymptomatique"
+            "anticorps",
+            "globules rouges",
+            "plaquettes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation de la leçon le dit : dès l'apparition des anticorps anti-VIH, l'individu est qualifié de séropositif."
+          "correctAnswerIndex": 0,
+          "explanation": "Les anticorps anti-VIH, sécrétés par les plasmocytes, sont recherchés par le test de dépistage."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q4",
@@ -1102,16 +1072,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q5",
-          "type": "mcq",
-          "prompt": "Pendant la phase asymptomatique, le virus :",
+          "type": "true_false",
+          "prompt": "Pendant la phase asymptomatique, le VIH a complètement disparu de l’organisme.",
           "options": [
-            "A complètement disparu de l'organisme",
-            "Continue de se multiplier en détruisant les LT4",
-            "Est neutralisé définitivement",
-            "Ne peut plus être transmis"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Malgré l'absence de symptômes, le VIH se multiplie en détruisant les LT4 : c'est ce qui prépare la phase symptomatique."
+          "explanation": "Faux : le virus continue de se multiplier en détruisant les lymphocytes T4."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p04_q6",
@@ -1201,16 +1169,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "• Maladies opportunistes : les maladies qui apparaissent parce que l'organisme affaibli est exposé à tous les agents pathogènes.\nLa leçon cite en exemples la tuberculose et le sarcome de Kaposi.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p05_q2",
-            "type": "mcq",
-            "prompt": "Parmi les exemples suivants, lesquels la leçon cite-t-elle comme maladies opportunistes ?",
+            "type": "fill_words",
+            "prompt": "La tuberculose et le sarcome de Kaposi sont des maladies ___ liées au SIDA.",
             "options": [
-              "La tuberculose et le sarcome de Kaposi",
-              "Le paludisme et la grippe uniquement",
-              "L'albinisme et le daltonisme",
-              "Aucune maladie n'est citée"
+              "opportunistes",
+              "héréditaires",
+              "digestives"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'interprétation de la phase III cite la tuberculose et le sarcome de Kaposi comme maladies opportunistes liées au SIDA."
+            "explanation": "Ces maladies profitent de l’affaiblissement du système immunitaire pour se développer."
           }
         },
         {
@@ -1264,16 +1231,14 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "Piège : croire qu'une personne sans symptôme ne transmet pas le VIH.\nUn sujet séropositif sans symptôme est susceptible de transmettre le virus, par le sang ou par les sécrétions sexuelles.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p05_q5",
-            "type": "mcq",
-            "prompt": "Un sujet séropositif qui ne présente aucun symptôme :",
+            "type": "true_false",
+            "prompt": "Un séropositif qui ne présente aucun symptôme peut transmettre le virus par le sang ou les sécrétions sexuelles.",
             "options": [
-              "Ne peut transmettre le virus en aucun cas",
-              "Peut transmettre le virus par le sang ou les sécrétions sexuelles",
-              "Est définitivement guéri",
-              "N'a plus de virus dans le sang"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Même sans symptôme, le séropositif porte le virus et peut le transmettre par le sang ou les sécrétions sexuelles."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’absence de symptômes ne veut pas dire absence de virus."
           }
         },
         {
@@ -1285,16 +1250,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
           "paragraphText": "Le test ELISA révèle la présence d'anticorps anti-VIH ; la charge virale est le nombre de virus par millilitre de plasma.\nChez un témoin infecté, le test est positif ; chez un témoin non contaminé, il est négatif avec une charge virale de 0.",
           "exercise": {
             "id": "terminale_c_svt_l06_infection_vih_p05_q6",
-            "type": "mcq",
-            "prompt": "Que révèle le test ELISA utilisé pour dépister l'infection par le VIH ?",
+            "type": "fill_words",
+            "prompt": "Le test ___ révèle la présence d’anticorps anti-VIH dans le sang.",
             "options": [
-              "Le nombre de LT4",
-              "La présence d'anticorps anti-VIH",
-              "La présence du récepteur CD4",
-              "Le taux de progestérone"
+              "ELISA",
+              "Rhésus",
+              "de Fehling"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le test ELISA révèle la présence d'anticorps anti-VIH dans le sang."
+            "correctAnswerIndex": 0,
+            "explanation": "Le test ELISA détecte les anticorps anti-VIH : un résultat positif signifie que la personne est séropositive."
           }
         },
         {
@@ -1346,16 +1310,15 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_q2",
-          "type": "mcq",
-          "prompt": "Parmi les exemples suivants, lesquels la leçon cite-t-elle comme maladies opportunistes ?",
+          "type": "fill_words",
+          "prompt": "La tuberculose et le sarcome de Kaposi sont des maladies ___ liées au SIDA.",
           "options": [
-            "La tuberculose et le sarcome de Kaposi",
-            "Le paludisme et la grippe uniquement",
-            "L'albinisme et le daltonisme",
-            "Aucune maladie n'est citée"
+            "opportunistes",
+            "héréditaires",
+            "digestives"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'interprétation de la phase III cite la tuberculose et le sarcome de Kaposi comme maladies opportunistes liées au SIDA."
+          "explanation": "Ces maladies profitent de l’affaiblissement du système immunitaire pour se développer."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_q3",
@@ -1385,29 +1348,26 @@ export const SVT_TLE_CD_L06_INFECTION_VIH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_q5",
-          "type": "mcq",
-          "prompt": "Un sujet séropositif qui ne présente aucun symptôme :",
+          "type": "true_false",
+          "prompt": "Un séropositif qui ne présente aucun symptôme peut transmettre le virus par le sang ou les sécrétions sexuelles.",
           "options": [
-            "Ne peut transmettre le virus en aucun cas",
-            "Peut transmettre le virus par le sang ou les sécrétions sexuelles",
-            "Est définitivement guéri",
-            "N'a plus de virus dans le sang"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Même sans symptôme, le séropositif porte le virus et peut le transmettre par le sang ou les sécrétions sexuelles."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’absence de symptômes ne veut pas dire absence de virus."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_q6",
-          "type": "mcq",
-          "prompt": "Que révèle le test ELISA utilisé pour dépister l'infection par le VIH ?",
+          "type": "fill_words",
+          "prompt": "Le test ___ révèle la présence d’anticorps anti-VIH dans le sang.",
           "options": [
-            "Le nombre de LT4",
-            "La présence d'anticorps anti-VIH",
-            "La présence du récepteur CD4",
-            "Le taux de progestérone"
+            "ELISA",
+            "Rhésus",
+            "de Fehling"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le test ELISA révèle la présence d'anticorps anti-VIH dans le sang."
+          "correctAnswerIndex": 0,
+          "explanation": "Le test ELISA détecte les anticorps anti-VIH : un résultat positif signifie que la personne est séropositive."
         },
         {
           "id": "terminale_c_svt_l06_infection_vih_p05_relier",

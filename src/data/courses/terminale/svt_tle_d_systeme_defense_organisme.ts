@@ -62,16 +62,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "• Barrières mécaniques : la peau et les muqueuses nasales et bronchiques.\nLe mucus de ces muqueuses enveloppe les bactéries, refoulées à l’extérieur grâce à des cils vibratiles.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q2",
-            "type": "mcq",
-            "prompt": "Parmi les éléments suivants, lequel est une barrière mécanique ?",
+            "type": "true_false",
+            "prompt": "La peau, avec sa couche cornée, est une barrière mécanique contre les microbes.",
             "options": [
-              "La sueur acide",
-              "Le lysozyme des larmes",
-              "La peau, avec sa couche cornée",
-              "Les bactéries du tube digestif"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La peau est citée comme barrière mécanique, imperméable grâce à sa couche cornée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle empêche physiquement les microbes d’entrer ; les larmes et l’acide gastrique sont, eux, des barrières chimiques."
           }
         },
         {
@@ -125,16 +123,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Piège : classer les larmes et la salive parmi les barrières mécaniques parce qu’elles sont liquides.\nLa leçon les range parmi les barrières chimiques car elles contiennent le lysozyme, enzyme qui dégrade la paroi de certaines bactéries.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q5",
-            "type": "mcq",
-            "prompt": "Les larmes et la salive protègent grâce au lysozyme : ce sont des barrières :",
+            "type": "fill_words",
+            "prompt": "Grâce au lysozyme qu’elles contiennent, les larmes et la salive sont des barrières ___.",
             "options": [
-              "Mécaniques",
-              "Chimiques",
-              "Biologiques",
-              "Ganglionnaires"
+              "chimiques",
+              "mécaniques",
+              "biologiques"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le lysozyme des larmes et de la salive est une enzyme qui dégrade la paroi externe de certaines bactéries et provoque leur mort : c’est une action chimique."
+            "correctAnswerIndex": 0,
+            "explanation": "Le lysozyme est une substance qui détruit les bactéries : c’est une défense chimique."
           }
         },
         {
@@ -146,16 +143,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Une plaie est une ouverture dans la peau donnant accès aux microbes.\nL’ouverture de la peau à la suite de la piqûre par une épine favorise donc l’entrée des bactéries dans l’organisme et déclenche la réaction locale.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q6",
-            "type": "mcq",
-            "prompt": "Une piqûre d’épine favorise l’infection parce qu’elle :",
+            "type": "fill_words",
+            "prompt": "Une piqûre d’épine favorise l’infection, car elle crée une ___ dans la peau.",
             "options": [
-              "Renforce la couche cornée",
-              "Crée une ouverture dans la peau donnant accès aux microbes",
-              "Produit des anticorps",
-              "Détruit les ganglions lymphatiques"
+              "ouverture",
+              "barrière",
+              "protection"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Première phrase de l’interprétation des résultats sur la plaie."
+            "correctAnswerIndex": 0,
+            "explanation": "Cette ouverture donne aux microbes un accès direct aux tissus."
           }
         },
         {
@@ -207,16 +203,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q2",
-          "type": "mcq",
-          "prompt": "Parmi les éléments suivants, lequel est une barrière mécanique ?",
+          "type": "true_false",
+          "prompt": "La peau, avec sa couche cornée, est une barrière mécanique contre les microbes.",
           "options": [
-            "La sueur acide",
-            "Le lysozyme des larmes",
-            "La peau, avec sa couche cornée",
-            "Les bactéries du tube digestif"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La peau est citée comme barrière mécanique, imperméable grâce à sa couche cornée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle empêche physiquement les microbes d’entrer ; les larmes et l’acide gastrique sont, eux, des barrières chimiques."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q3",
@@ -246,29 +240,27 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q5",
-          "type": "mcq",
-          "prompt": "Les larmes et la salive protègent grâce au lysozyme : ce sont des barrières :",
+          "type": "fill_words",
+          "prompt": "Grâce au lysozyme qu’elles contiennent, les larmes et la salive sont des barrières ___.",
           "options": [
-            "Mécaniques",
-            "Chimiques",
-            "Biologiques",
-            "Ganglionnaires"
+            "chimiques",
+            "mécaniques",
+            "biologiques"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le lysozyme des larmes et de la salive est une enzyme qui dégrade la paroi externe de certaines bactéries et provoque leur mort : c’est une action chimique."
+          "correctAnswerIndex": 0,
+          "explanation": "Le lysozyme est une substance qui détruit les bactéries : c’est une défense chimique."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_q6",
-          "type": "mcq",
-          "prompt": "Une piqûre d’épine favorise l’infection parce qu’elle :",
+          "type": "fill_words",
+          "prompt": "Une piqûre d’épine favorise l’infection, car elle crée une ___ dans la peau.",
           "options": [
-            "Renforce la couche cornée",
-            "Crée une ouverture dans la peau donnant accès aux microbes",
-            "Produit des anticorps",
-            "Détruit les ganglions lymphatiques"
+            "ouverture",
+            "barrière",
+            "protection"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Première phrase de l’interprétation des résultats sur la plaie."
+          "correctAnswerIndex": 0,
+          "explanation": "Cette ouverture donne aux microbes un accès direct aux tissus."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p01_relier",
@@ -346,16 +338,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Au niveau de la plaie, ce sont d’abord les polynucléaires, ou microphages ou granulocytes, qui interviennent.\nEnsuite viennent les macrophages, grosses cellules très mobiles issues de la différenciation des monocytes, qui continuent et intensifient la lutte.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q2",
-            "type": "mcq",
-            "prompt": "Les macrophages qui interviennent après les polynucléaires proviennent de la différenciation :",
+            "type": "true_false",
+            "prompt": "Les macrophages proviennent de la différenciation des lymphocytes B.",
             "options": [
-              "Des lymphocytes B",
-              "Des monocytes",
-              "Des hématies",
-              "Des plasmocytes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Phrase de l’interprétation sur l’ordre d’intervention des phagocytes."
+            "explanation": "Faux : les macrophages proviennent des monocytes ; les lymphocytes B donnent les plasmocytes."
           }
         },
         {
@@ -367,16 +357,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "La phagocytose se déroule en trois étapes.\n• L’adhésion : le phagocyte fixe l’antigène.\n• L’absorption : la membrane enveloppe l’antigène et forme une vésicule de phagocytose.\n• La digestion : les enzymes lytiques des lysosomes inactivent ou détruisent l’antigène.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q3",
-            "type": "mcq",
-            "prompt": "La deuxième étape de la phagocytose, la formation d’une vésicule autour de l’antigène, s’appelle :",
+            "type": "fill_words",
+            "prompt": "Dans la phagocytose, la formation d’une vésicule autour de l’antigène s’appelle l’___.",
             "options": [
-              "L’adhésion",
-              "L’absorption",
-              "La digestion",
-              "La réparation tissulaire"
+              "absorption",
+              "adhésion",
+              "inflammation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Après l’adhésion, la membrane du phagocyte entoure l’antigène et l’enferme dans une vésicule : c’est l’absorption. La digestion vient ensuite."
+            "correctAnswerIndex": 0,
+            "explanation": "Ordre : adhésion, absorption (vésicule), puis digestion de l’antigène."
           }
         },
         {
@@ -409,16 +398,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Piège : confondre les quatre termes de l’escalade infectieuse.\nL’adénite est le gonflement des ganglions lymphatiques et la lymphangite celui des vaisseaux lymphatiques ; la septicémie est l’invasion de tout l’organisme par les microbes et la toxémie la diffusion de leurs toxines.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q5",
-            "type": "mcq",
-            "prompt": "L’invasion de tout l’organisme par les microbes passés dans la circulation sanguine s’appelle :",
+            "type": "fill_words",
+            "prompt": "Quand des microbes passés dans le sang envahissent tout l’organisme, on parle de ___.",
             "options": [
-              "L’adénite",
-              "La lymphangite",
-              "La septicémie",
-              "La phagocytose"
+              "septicémie",
+              "phagocytose",
+              "lymphangite"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Définitions données dans le passage sur la réaction généralisée."
+            "correctAnswerIndex": 0,
+            "explanation": "La septicémie est une infection généralisée, transportée par la circulation sanguine."
           }
         },
         {
@@ -491,29 +479,26 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q2",
-          "type": "mcq",
-          "prompt": "Les macrophages qui interviennent après les polynucléaires proviennent de la différenciation :",
+          "type": "true_false",
+          "prompt": "Les macrophages proviennent de la différenciation des lymphocytes B.",
           "options": [
-            "Des lymphocytes B",
-            "Des monocytes",
-            "Des hématies",
-            "Des plasmocytes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Phrase de l’interprétation sur l’ordre d’intervention des phagocytes."
+          "explanation": "Faux : les macrophages proviennent des monocytes ; les lymphocytes B donnent les plasmocytes."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q3",
-          "type": "mcq",
-          "prompt": "La deuxième étape de la phagocytose, la formation d’une vésicule autour de l’antigène, s’appelle :",
+          "type": "fill_words",
+          "prompt": "Dans la phagocytose, la formation d’une vésicule autour de l’antigène s’appelle l’___.",
           "options": [
-            "L’adhésion",
-            "L’absorption",
-            "La digestion",
-            "La réparation tissulaire"
+            "absorption",
+            "adhésion",
+            "inflammation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Après l’adhésion, la membrane du phagocyte entoure l’antigène et l’enferme dans une vésicule : c’est l’absorption. La digestion vient ensuite."
+          "correctAnswerIndex": 0,
+          "explanation": "Ordre : adhésion, absorption (vésicule), puis digestion de l’antigène."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q4",
@@ -530,16 +515,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q5",
-          "type": "mcq",
-          "prompt": "L’invasion de tout l’organisme par les microbes passés dans la circulation sanguine s’appelle :",
+          "type": "fill_words",
+          "prompt": "Quand des microbes passés dans le sang envahissent tout l’organisme, on parle de ___.",
           "options": [
-            "L’adénite",
-            "La lymphangite",
-            "La septicémie",
-            "La phagocytose"
+            "septicémie",
+            "phagocytose",
+            "lymphangite"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Définitions données dans le passage sur la réaction généralisée."
+          "correctAnswerIndex": 0,
+          "explanation": "La septicémie est une infection généralisée, transportée par la circulation sanguine."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p02_q6",
@@ -609,16 +593,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "• Anatoxine : toxine microbienne atténuée, qui a perdu son pouvoir pathogène.\nElle conserve en revanche son pouvoir antigénique, c’est-à-dire sa capacité à déclencher la défense spécifique.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q1",
-            "type": "mcq",
-            "prompt": "Une anatoxine est une toxine qui a perdu :",
+            "type": "true_false",
+            "prompt": "Une anatoxine a perdu son pouvoir pathogène, mais garde son pouvoir antigénique.",
             "options": [
-              "Son pouvoir antigénique",
-              "Son pouvoir pathogène, tout en conservant son pouvoir antigénique",
-              "Toute capacité d’injection",
-              "Son lien avec le microbe d’origine"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition donnée au début de l’interprétation des expériences de spécificité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle ne rend pas malade, mais elle déclenche une réponse immunitaire."
           }
         },
         {
@@ -672,16 +654,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Dans l’expérience 1, l’injection de toxine intervient 15 jours après celle de l’anatoxine.\nCe délai laisse à l’organisme le temps de mettre en place sa défense spécifique avant l’épreuve.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans l’expérience 1, la toxine est injectée après l’anatoxine avec un délai de :",
+            "type": "fill_words",
+            "prompt": "Dans l’expérience 1, la toxine tétanique est injectée à la souris 15 ___ après l’anatoxine.",
             "options": [
-              "15 minutes",
-              "15 jours",
-              "15 semaines",
-              "Aucun délai, en même temps"
+              "jours",
+              "minutes",
+              "secondes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Protocole de l’expérience 1 décrit dans la présentation des expériences."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce délai de 15 jours laisse à l’organisme le temps de fabriquer sa défense spécifique."
           }
         },
         {
@@ -714,16 +695,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Dans l’expérience 3, le cobaye B1, qui a reçu le sérum du cobaye immunisé contre le bacille de Koch, meurt.\nLe cobaye B2, qui a reçu les lymphocytes vivants du cobaye immunisé, survit au bacille de Koch.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans l’expérience 3 contre le bacille de Koch, l’élément qui protège le cobaye receveur est :",
+            "type": "fill_words",
+            "prompt": "Contre le bacille de Koch, le cobaye receveur est protégé par les ___ vivants d’un cobaye immunisé.",
             "options": [
-              "Le sérum du cobaye immunisé",
-              "Les lymphocytes vivants du cobaye immunisé",
-              "L’anatoxine tétanique",
-              "Le sérum d’un cobaye témoin"
+              "lymphocytes",
+              "hématies",
+              "plaquettes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultats de l’expérience 3, qui annoncent la réponse à médiation cellulaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Le sérum seul ne protège pas : la protection passe par des cellules, les lymphocytes."
           }
         },
         {
@@ -762,16 +742,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q1",
-          "type": "mcq",
-          "prompt": "Une anatoxine est une toxine qui a perdu :",
+          "type": "true_false",
+          "prompt": "Une anatoxine a perdu son pouvoir pathogène, mais garde son pouvoir antigénique.",
           "options": [
-            "Son pouvoir antigénique",
-            "Son pouvoir pathogène, tout en conservant son pouvoir antigénique",
-            "Toute capacité d’injection",
-            "Son lien avec le microbe d’origine"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition donnée au début de l’interprétation des expériences de spécificité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle ne rend pas malade, mais elle déclenche une réponse immunitaire."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q2",
@@ -801,16 +779,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans l’expérience 1, la toxine est injectée après l’anatoxine avec un délai de :",
+          "type": "fill_words",
+          "prompt": "Dans l’expérience 1, la toxine tétanique est injectée à la souris 15 ___ après l’anatoxine.",
           "options": [
-            "15 minutes",
-            "15 jours",
-            "15 semaines",
-            "Aucun délai, en même temps"
+            "jours",
+            "minutes",
+            "secondes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Protocole de l’expérience 1 décrit dans la présentation des expériences."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce délai de 15 jours laisse à l’organisme le temps de fabriquer sa défense spécifique."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q5",
@@ -827,16 +804,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans l’expérience 3 contre le bacille de Koch, l’élément qui protège le cobaye receveur est :",
+          "type": "fill_words",
+          "prompt": "Contre le bacille de Koch, le cobaye receveur est protégé par les ___ vivants d’un cobaye immunisé.",
           "options": [
-            "Le sérum du cobaye immunisé",
-            "Les lymphocytes vivants du cobaye immunisé",
-            "L’anatoxine tétanique",
-            "Le sérum d’un cobaye témoin"
+            "lymphocytes",
+            "hématies",
+            "plaquettes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultats de l’expérience 3, qui annoncent la réponse à médiation cellulaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Le sérum seul ne protège pas : la protection passe par des cellules, les lymphocytes."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p03_relier",
@@ -892,16 +868,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "• Anticorps : protéines du groupe des immunoglobulines, molécules de l’immunité humorale.\nOn distingue cinq classes d’immunoglobulines : IgA, IgE, IgD, IgG et IgM.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q1",
-            "type": "mcq",
-            "prompt": "Les anticorps appartiennent au groupe des protéines appelé :",
+            "type": "fill_words",
+            "prompt": "Les anticorps sont des protéines du groupe des ___.",
             "options": [
-              "Complément",
-              "Immunoglobulines",
-              "Lysozymes",
-              "Perforines"
+              "immunoglobulines",
+              "lysozymes",
+              "perforines"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Présentation des anticorps dans l’interprétation de l’expérience 2."
+            "correctAnswerIndex": 0,
+            "explanation": "Les anticorps sont des immunoglobulines (Ig), par exemple les IgG."
           }
         },
         {
@@ -934,16 +909,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "• Réponse immunitaire humorale (ou à médiation humorale) : réponse dont les effecteurs sont les anticorps circulant dans le milieu intérieur.\nElle est mise en évidence par la protection transférée par le sérum d’un animal immunisé.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q3",
-            "type": "mcq",
-            "prompt": "La réponse immunitaire humorale a pour effecteurs :",
+            "type": "fill_words",
+            "prompt": "La réponse immunitaire humorale a pour effecteurs les ___ circulants.",
             "options": [
-              "Les lymphocytes tueurs par contact",
-              "Les anticorps circulants",
-              "La perforine",
-              "Les seuls macrophages"
+              "anticorps",
+              "antigènes",
+              "agglutinogènes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de l’expérience 2 et définition reprise dans la phase effectrice."
+            "correctAnswerIndex": 0,
+            "explanation": "Les anticorps circulent dans le sang et neutralisent l’antigène en formant des complexes immuns."
           }
         },
         {
@@ -955,16 +929,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Les cellules de l’immunité prennent naissance dans la moelle osseuse.\nElles acquièrent leur maturité dans la moelle osseuse pour les lymphocytes B et dans le thymus pour les lymphocytes T.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q4",
-            "type": "mcq",
-            "prompt": "Les lymphocytes T acquièrent leur maturité dans :",
+            "type": "true_false",
+            "prompt": "Les lymphocytes T acquièrent leur maturité dans la moelle osseuse.",
             "options": [
-              "La moelle osseuse",
-              "La rate",
-              "Le thymus",
-              "Les ganglions uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Document sur la naissance et la maturation des lymphocytes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les lymphocytes T deviennent matures dans le thymus."
           }
         },
         {
@@ -1045,16 +1017,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q1",
-          "type": "mcq",
-          "prompt": "Les anticorps appartiennent au groupe des protéines appelé :",
+          "type": "fill_words",
+          "prompt": "Les anticorps sont des protéines du groupe des ___.",
           "options": [
-            "Complément",
-            "Immunoglobulines",
-            "Lysozymes",
-            "Perforines"
+            "immunoglobulines",
+            "lysozymes",
+            "perforines"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Présentation des anticorps dans l’interprétation de l’expérience 2."
+          "correctAnswerIndex": 0,
+          "explanation": "Les anticorps sont des immunoglobulines (Ig), par exemple les IgG."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q2",
@@ -1071,29 +1042,26 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q3",
-          "type": "mcq",
-          "prompt": "La réponse immunitaire humorale a pour effecteurs :",
+          "type": "fill_words",
+          "prompt": "La réponse immunitaire humorale a pour effecteurs les ___ circulants.",
           "options": [
-            "Les lymphocytes tueurs par contact",
-            "Les anticorps circulants",
-            "La perforine",
-            "Les seuls macrophages"
+            "anticorps",
+            "antigènes",
+            "agglutinogènes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de l’expérience 2 et définition reprise dans la phase effectrice."
+          "correctAnswerIndex": 0,
+          "explanation": "Les anticorps circulent dans le sang et neutralisent l’antigène en formant des complexes immuns."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q4",
-          "type": "mcq",
-          "prompt": "Les lymphocytes T acquièrent leur maturité dans :",
+          "type": "true_false",
+          "prompt": "Les lymphocytes T acquièrent leur maturité dans la moelle osseuse.",
           "options": [
-            "La moelle osseuse",
-            "La rate",
-            "Le thymus",
-            "Les ganglions uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Document sur la naissance et la maturation des lymphocytes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les lymphocytes T deviennent matures dans le thymus."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p04_q5",
@@ -1238,16 +1206,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "• Soi : ensemble de molécules propres à l’individu, marqueurs de son identité biologique comme le système ABO et le CMH.\n• Non soi : tout ce qui n’est pas toléré par l’organisme et déclenche une réaction immunitaire.\n• Antigène : toute substance dont l’introduction dans l’organisme déclenche une réaction immunitaire.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q4",
-            "type": "mcq",
-            "prompt": "Les molécules étrangères à un organisme donné constituent le :",
+            "type": "true_false",
+            "prompt": "Les molécules étrangères à un organisme constituent le non soi.",
             "options": [
-              "Soi",
-              "Non soi",
-              "CMH du receveur",
-              "Groupe sanguin ABO"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le non soi désigne tout ce qui est étranger à l’organisme et n’est pas toléré : il déclenche une réaction immunitaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le soi regroupe les molécules propres à l’organisme ; tout le reste est du non soi."
           }
         },
         {
@@ -1259,16 +1225,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Piège : confondre les antigènes du CMH et ceux des globules rouges.\nLes antigènes portés par les hématies sont appelés agglutinogènes, tandis que les antigènes du CMH ou système HLA sont présents sur toutes les cellules sanguines à part les hématies.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q5",
-            "type": "mcq",
-            "prompt": "Les antigènes portés par les hématies sont appelés :",
+            "type": "fill_words",
+            "prompt": "Les antigènes portés par les hématies sont appelés ___.",
             "options": [
-              "Épitopes",
-              "Agglutinogènes",
-              "Immunoglobulines",
-              "Interleukines"
+              "agglutinogènes",
+              "immunoglobulines",
+              "interleukines"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les antigènes des hématies (comme A et B du système ABO) sont appelés agglutinogènes, car ils provoquent l’agglutination des hématies en présence des anticorps correspondants (agglutinines)."
+            "correctAnswerIndex": 0,
+            "explanation": "Les agglutinogènes, comme A et B, définissent les groupes sanguins."
           }
         },
         {
@@ -1280,16 +1245,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Une greffe peut concerner un organe entier.\nDans ce cas, la leçon précise que cette greffe porte un nom particulier : c’est une transplantation.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q6",
-            "type": "mcq",
-            "prompt": "Une greffe portant sur un organe entier s’appelle une :",
+            "type": "fill_words",
+            "prompt": "La greffe d’un organe entier s’appelle une ___.",
             "options": [
-              "Autogreffe dans tous les cas",
-              "Transplantation",
-              "Phagocytose",
-              "Sérothérapie"
+              "transplantation",
+              "sérothérapie",
+              "vaccination"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Phrase de l’interprétation des expériences de greffes."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemples : la transplantation d’un rein ou d’un cœur."
           }
         },
         {
@@ -1367,42 +1331,38 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q4",
-          "type": "mcq",
-          "prompt": "Les molécules étrangères à un organisme donné constituent le :",
+          "type": "true_false",
+          "prompt": "Les molécules étrangères à un organisme constituent le non soi.",
           "options": [
-            "Soi",
-            "Non soi",
-            "CMH du receveur",
-            "Groupe sanguin ABO"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le non soi désigne tout ce qui est étranger à l’organisme et n’est pas toléré : il déclenche une réaction immunitaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le soi regroupe les molécules propres à l’organisme ; tout le reste est du non soi."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q5",
-          "type": "mcq",
-          "prompt": "Les antigènes portés par les hématies sont appelés :",
+          "type": "fill_words",
+          "prompt": "Les antigènes portés par les hématies sont appelés ___.",
           "options": [
-            "Épitopes",
-            "Agglutinogènes",
-            "Immunoglobulines",
-            "Interleukines"
+            "agglutinogènes",
+            "immunoglobulines",
+            "interleukines"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les antigènes des hématies (comme A et B du système ABO) sont appelés agglutinogènes, car ils provoquent l’agglutination des hématies en présence des anticorps correspondants (agglutinines)."
+          "correctAnswerIndex": 0,
+          "explanation": "Les agglutinogènes, comme A et B, définissent les groupes sanguins."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_q6",
-          "type": "mcq",
-          "prompt": "Une greffe portant sur un organe entier s’appelle une :",
+          "type": "fill_words",
+          "prompt": "La greffe d’un organe entier s’appelle une ___.",
           "options": [
-            "Autogreffe dans tous les cas",
-            "Transplantation",
-            "Phagocytose",
-            "Sérothérapie"
+            "transplantation",
+            "sérothérapie",
+            "vaccination"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Phrase de l’interprétation des expériences de greffes."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemples : la transplantation d’un rein ou d’un cœur."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p05_relier",
@@ -1459,16 +1419,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "• Phase de reconnaissance ou d’induction : le macrophage identifie l’antigène comme non soi, le phagocyte et le dégrade pour en extraire le déterminant antigénique.\nIl présente ensuite ce déterminant aux lymphocytes, qui deviennent actifs.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q1",
-            "type": "mcq",
-            "prompt": "Pendant la phase d’induction, le macrophage présente aux lymphocytes :",
+            "type": "fill_words",
+            "prompt": "Pendant la phase d’induction, le macrophage présente aux lymphocytes le ___ antigénique.",
             "options": [
-              "Des anticorps tout prêts",
-              "Le déterminant antigénique extrait de l’antigène phagocyté",
-              "De la perforine",
-              "Des agglutinogènes"
+              "déterminant",
+              "complément",
+              "lysozyme"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Description de la première étape du mécanisme des réponses immunitaires."
+            "correctAnswerIndex": 0,
+            "explanation": "Il l’extrait de l’antigène qu’il a phagocyté, puis l’expose sur sa membrane."
           }
         },
         {
@@ -1501,16 +1460,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Après activation, les lymphocytes B se différencient en deux types de cellules.\n• Les plasmocytes, qui produisent les anticorps rejetés dans le sang, avec développement des organites de synthèse des protéines.\n• Les lymphocytes B mémoires, à l’origine de la réponse secondaire plus rapide.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q3",
-            "type": "mcq",
-            "prompt": "Les plasmocytes, issus des lymphocytes B, sont les cellules qui :",
+            "type": "fill_words",
+            "prompt": "Les ___, issus des lymphocytes B, sécrètent les anticorps.",
             "options": [
-              "Détruisent les cellules infectées par contact",
-              "Produisent les anticorps",
-              "Présentent uniquement l’antigène sans sécrétion",
-              "Deviennent des macrophages"
+              "plasmocytes",
+              "macrophages",
+              "monocytes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Description de la phase d’activation et de différenciation pour les lymphocytes B."
+            "correctAnswerIndex": 0,
+            "explanation": "Le lymphocyte B activé se différencie en plasmocyte, véritable usine à anticorps."
           }
         },
         {
@@ -1522,16 +1480,14 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
           "paragraphText": "Les lymphocytes T cytotoxiques se fixent par contact direct sur les cellules porteuses de l’antigène spécifique.\nIls libèrent une enzyme, la perforine, qui s’incorpore à la membrane et y constitue des pores ; l’eau entre, la cellule gonfle et éclate : c’est la cytolyse.",
           "exercise": {
             "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q4",
-            "type": "mcq",
-            "prompt": "La destruction des cellules cibles par les lymphocytes cytotoxiques s’appelle :",
+            "type": "true_false",
+            "prompt": "Les lymphocytes cytotoxiques détruisent les cellules cibles par phagocytose.",
             "options": [
-              "La phagocytose",
-              "La cytolyse, par les pores de la perforine",
-              "La neutralisation par complexe immun",
-              "L’adénite"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Description de la phase effectrice de la réponse à médiation cellulaire."
+            "explanation": "Faux : ils les détruisent par cytolyse, en perçant leur membrane grâce à la perforine."
           }
         },
         {
@@ -1612,16 +1568,15 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q1",
-          "type": "mcq",
-          "prompt": "Pendant la phase d’induction, le macrophage présente aux lymphocytes :",
+          "type": "fill_words",
+          "prompt": "Pendant la phase d’induction, le macrophage présente aux lymphocytes le ___ antigénique.",
           "options": [
-            "Des anticorps tout prêts",
-            "Le déterminant antigénique extrait de l’antigène phagocyté",
-            "De la perforine",
-            "Des agglutinogènes"
+            "déterminant",
+            "complément",
+            "lysozyme"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Description de la première étape du mécanisme des réponses immunitaires."
+          "correctAnswerIndex": 0,
+          "explanation": "Il l’extrait de l’antigène qu’il a phagocyté, puis l’expose sur sa membrane."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q2",
@@ -1638,29 +1593,26 @@ export const SVT_TLE_D_L06_SYSTEME_DEFENSE_ORGANISME: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q3",
-          "type": "mcq",
-          "prompt": "Les plasmocytes, issus des lymphocytes B, sont les cellules qui :",
+          "type": "fill_words",
+          "prompt": "Les ___, issus des lymphocytes B, sécrètent les anticorps.",
           "options": [
-            "Détruisent les cellules infectées par contact",
-            "Produisent les anticorps",
-            "Présentent uniquement l’antigène sans sécrétion",
-            "Deviennent des macrophages"
+            "plasmocytes",
+            "macrophages",
+            "monocytes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Description de la phase d’activation et de différenciation pour les lymphocytes B."
+          "correctAnswerIndex": 0,
+          "explanation": "Le lymphocyte B activé se différencie en plasmocyte, véritable usine à anticorps."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q4",
-          "type": "mcq",
-          "prompt": "La destruction des cellules cibles par les lymphocytes cytotoxiques s’appelle :",
+          "type": "true_false",
+          "prompt": "Les lymphocytes cytotoxiques détruisent les cellules cibles par phagocytose.",
           "options": [
-            "La phagocytose",
-            "La cytolyse, par les pores de la perforine",
-            "La neutralisation par complexe immun",
-            "L’adénite"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Description de la phase effectrice de la réponse à médiation cellulaire."
+          "explanation": "Faux : ils les détruisent par cytolyse, en perçant leur membrane grâce à la perforine."
         },
         {
           "id": "terminale_d_svt_l06_systeme_defense_organisme_p06_q5",

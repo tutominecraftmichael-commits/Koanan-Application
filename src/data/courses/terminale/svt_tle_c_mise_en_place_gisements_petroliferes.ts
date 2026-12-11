@@ -62,16 +62,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "Le bassin sédimentaire se subdivise en un bassin terrestre, qui part de Sassandra à la frontière ivoiro-ghanéenne.\nIl comprend aussi un bassin marin, situé sur le plateau continental, où se trouvent en grande partie les gisements.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q2",
-            "type": "mcq",
-            "prompt": "Le bassin sédimentaire terrestre s'étend :",
+            "type": "fill_words",
+            "prompt": "Le bassin sédimentaire terrestre ivoirien s’étend de ___ jusqu’à la frontière ivoiro-ghanéenne.",
             "options": [
-              "De Grand-Bassam à Jacqueville uniquement",
-              "De Sassandra à la frontière ivoiro-ghanéenne",
-              "Sur le plateau continental",
-              "Autour d'Abidjan seulement"
+              "Sassandra",
+              "Korhogo",
+              "Man"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que le bassin terrestre part de Sassandra et va jusqu'à la frontière ivoiro-ghanéenne."
+            "correctAnswerIndex": 0,
+            "explanation": "Le bassin sédimentaire occupe la côte ; Korhogo et Man sont au nord et à l’ouest, sur le socle."
           }
         },
         {
@@ -104,16 +103,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Roches encaissantes : les roches sédimentaires dans lesquelles se trouvent le pétrole et le gaz.\nLa leçon cite le sable, le grès et l'argile comme exemples de telles roches.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q4",
-            "type": "mcq",
-            "prompt": "Le pétrole et le gaz se trouvent dans des roches sédimentaires appelées roches encaissantes. Lesquelles en sont des exemples ?",
+            "type": "fill_words",
+            "prompt": "Le pétrole et le gaz se trouvent dans des roches sédimentaires appelées roches ___.",
             "options": [
-              "Le granite et le basalte",
-              "Le sable, le grès et l'argile",
-              "Le calcaire uniquement",
-              "Le kérogène"
+              "encaissantes",
+              "volcaniques",
+              "métamorphiques"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le pétrole et le gaz se trouvent dans des roches sédimentaires telles que le sable, le grès et l'argile, dites roches encaissantes."
+            "correctAnswerIndex": 0,
+            "explanation": "Les roches encaissantes, comme le sable, le grès et l’argile, contiennent les hydrocarbures."
           }
         },
         {
@@ -125,16 +123,14 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "Piège : attribuer du pétrole à toutes les localités citées.\nGrand-Bassam est la localité où l'on trouve exclusivement le gaz, tandis que pétrole et gaz sont associés au large de Jacqueville notamment.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q5",
-            "type": "mcq",
-            "prompt": "Grand-Bassam est la localité où l'on trouve :",
+            "type": "true_false",
+            "prompt": "À Grand-Bassam, le gisement contient exclusivement du gaz.",
             "options": [
-              "Exclusivement du pétrole",
-              "Exclusivement le gaz",
-              "Ni pétrole ni gaz",
-              "Uniquement des sables bitumineux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon souligne que Grand-Bassam est la localité où l'on trouve exclusivement le gaz."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on n’y trouve pas de pétrole, seulement du gaz."
           }
         },
         {
@@ -207,16 +203,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q2",
-          "type": "mcq",
-          "prompt": "Le bassin sédimentaire terrestre s'étend :",
+          "type": "fill_words",
+          "prompt": "Le bassin sédimentaire terrestre ivoirien s’étend de ___ jusqu’à la frontière ivoiro-ghanéenne.",
           "options": [
-            "De Grand-Bassam à Jacqueville uniquement",
-            "De Sassandra à la frontière ivoiro-ghanéenne",
-            "Sur le plateau continental",
-            "Autour d'Abidjan seulement"
+            "Sassandra",
+            "Korhogo",
+            "Man"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que le bassin terrestre part de Sassandra et va jusqu'à la frontière ivoiro-ghanéenne."
+          "correctAnswerIndex": 0,
+          "explanation": "Le bassin sédimentaire occupe la côte ; Korhogo et Man sont au nord et à l’ouest, sur le socle."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q3",
@@ -233,29 +228,26 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q4",
-          "type": "mcq",
-          "prompt": "Le pétrole et le gaz se trouvent dans des roches sédimentaires appelées roches encaissantes. Lesquelles en sont des exemples ?",
+          "type": "fill_words",
+          "prompt": "Le pétrole et le gaz se trouvent dans des roches sédimentaires appelées roches ___.",
           "options": [
-            "Le granite et le basalte",
-            "Le sable, le grès et l'argile",
-            "Le calcaire uniquement",
-            "Le kérogène"
+            "encaissantes",
+            "volcaniques",
+            "métamorphiques"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le pétrole et le gaz se trouvent dans des roches sédimentaires telles que le sable, le grès et l'argile, dites roches encaissantes."
+          "correctAnswerIndex": 0,
+          "explanation": "Les roches encaissantes, comme le sable, le grès et l’argile, contiennent les hydrocarbures."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q5",
-          "type": "mcq",
-          "prompt": "Grand-Bassam est la localité où l'on trouve :",
+          "type": "true_false",
+          "prompt": "À Grand-Bassam, le gisement contient exclusivement du gaz.",
           "options": [
-            "Exclusivement du pétrole",
-            "Exclusivement le gaz",
-            "Ni pétrole ni gaz",
-            "Uniquement des sables bitumineux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon souligne que Grand-Bassam est la localité où l'on trouve exclusivement le gaz."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on n’y trouve pas de pétrole, seulement du gaz."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q6",
@@ -366,16 +358,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Kérogène : la boue noirâtre obtenue par transformation des matières organiques enfouies.\nSa formation constitue l'étape de maturation, la deuxième étape de la mise en place d'un gisement.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q3",
-            "type": "mcq",
-            "prompt": "Le kérogène est :",
+            "type": "fill_words",
+            "prompt": "La boue noirâtre issue de la transformation des matières organiques s’appelle le ___.",
             "options": [
-              "Un hydrocarbure liquide prêt à exploiter",
-              "Une boue noirâtre issue de la transformation des matières organiques",
-              "Une roche imperméable de couverture",
-              "Un gaz léger"
+              "kérogène",
+              "granite",
+              "basalte"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit le kérogène comme la boue noirâtre formée à partir des matières organiques transformées."
+            "correctAnswerIndex": 0,
+            "explanation": "Le kérogène est une étape intermédiaire avant la formation des hydrocarbures."
           }
         },
         {
@@ -387,16 +378,14 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "La transformation en kérogène se fait sous l'action des bactéries anaérobies, c'est-à-dire des bactéries vivant en absence d'oxygène.\nElle se fait aussi sous l'effet de l'augmentation de la température et de la pression lors de l'enfouissement.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q4",
-            "type": "mcq",
-            "prompt": "Les bactéries anaérobies sont des bactéries qui vivent :",
+            "type": "true_false",
+            "prompt": "Les bactéries anaérobies vivent en présence abondante d’oxygène.",
             "options": [
-              "En présence abondante d'oxygène",
-              "En absence d'oxygène",
-              "Uniquement à la surface de l'eau",
-              "Dans les roches réservoirs"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La parenthèse de la leçon définit les bactéries anaérobies comme vivant en absence d'oxygène."
+            "explanation": "Faux : elles vivent en absence d’oxygène ; elles transforment la matière organique enfouie."
           }
         },
         {
@@ -429,16 +418,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Roche mère : la roche dans laquelle le kérogène est logé.\nLe pétrole se forme souvent dans les argiles, roche mère imperméable et de faible porosité.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q6",
-            "type": "mcq",
-            "prompt": "La substance appelée kérogène est logée dans une roche appelée :",
+            "type": "fill_words",
+            "prompt": "Le kérogène est logé dans la roche ___.",
             "options": [
-              "Roche réservoir",
-              "Roche de couverture",
-              "Roche mère",
-              "Roche magasin"
+              "mère",
+              "réservoir",
+              "de couverture"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon indique que le kérogène est logé dans une roche appelée roche mère."
+            "correctAnswerIndex": 0,
+            "explanation": "Roche mère : là où se forment les hydrocarbures ; roche réservoir : là où ils s’accumulent."
           }
         },
         {
@@ -503,29 +491,26 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q3",
-          "type": "mcq",
-          "prompt": "Le kérogène est :",
+          "type": "fill_words",
+          "prompt": "La boue noirâtre issue de la transformation des matières organiques s’appelle le ___.",
           "options": [
-            "Un hydrocarbure liquide prêt à exploiter",
-            "Une boue noirâtre issue de la transformation des matières organiques",
-            "Une roche imperméable de couverture",
-            "Un gaz léger"
+            "kérogène",
+            "granite",
+            "basalte"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit le kérogène comme la boue noirâtre formée à partir des matières organiques transformées."
+          "correctAnswerIndex": 0,
+          "explanation": "Le kérogène est une étape intermédiaire avant la formation des hydrocarbures."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q4",
-          "type": "mcq",
-          "prompt": "Les bactéries anaérobies sont des bactéries qui vivent :",
+          "type": "true_false",
+          "prompt": "Les bactéries anaérobies vivent en présence abondante d’oxygène.",
           "options": [
-            "En présence abondante d'oxygène",
-            "En absence d'oxygène",
-            "Uniquement à la surface de l'eau",
-            "Dans les roches réservoirs"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La parenthèse de la leçon définit les bactéries anaérobies comme vivant en absence d'oxygène."
+          "explanation": "Faux : elles vivent en absence d’oxygène ; elles transforment la matière organique enfouie."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q5",
@@ -542,16 +527,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_q6",
-          "type": "mcq",
-          "prompt": "La substance appelée kérogène est logée dans une roche appelée :",
+          "type": "fill_words",
+          "prompt": "Le kérogène est logé dans la roche ___.",
           "options": [
-            "Roche réservoir",
-            "Roche de couverture",
-            "Roche mère",
-            "Roche magasin"
+            "mère",
+            "réservoir",
+            "de couverture"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon indique que le kérogène est logé dans une roche appelée roche mère."
+          "correctAnswerIndex": 0,
+          "explanation": "Roche mère : là où se forment les hydrocarbures ; roche réservoir : là où ils s’accumulent."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p02_relier",
@@ -607,16 +591,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Hydrocarbures : les composés formés uniquement de carbones et d'hydrogènes.\nDans la leçon, ce sont le pétrole et le gaz, produits de la transformation du kérogène.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q1",
-            "type": "mcq",
-            "prompt": "Les hydrocarbures sont constitués uniquement :",
+            "type": "fill_words",
+            "prompt": "Les hydrocarbures sont constitués uniquement de carbone et d’___.",
             "options": [
-              "De carbones et d'oxygènes",
-              "De carbones et d'hydrogènes",
-              "D'azote et d'hydrogène",
-              "De carbones et d'azote"
+              "hydrogène",
+              "oxygène",
+              "azote"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Après la pyrolyse, il ne reste que des carbones et des hydrogènes, qui constituent les hydrocarbures."
+            "correctAnswerIndex": 0,
+            "explanation": "Hydro-carbure : hydrogène + carbone."
           }
         },
         {
@@ -628,16 +611,14 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Pyrolyse (craquage thermique) : la transformation du kérogène qui perd de l'azote et de l'oxygène en s'enfonçant.\nElle libère les carbones et l'hydrogène qui formeront les hydrocarbures.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q2",
-            "type": "mcq",
-            "prompt": "La pyrolyse est aussi appelée :",
+            "type": "true_false",
+            "prompt": "La pyrolyse du kérogène est aussi appelée craquage thermique.",
             "options": [
-              "Migration primaire",
-              "Craquage thermique",
-              "Piégeage",
-              "Subsidence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon donne les deux noms de cette transformation : pyrolyse ou craquage thermique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sous l’effet de la chaleur et de la pression, le kérogène se « casse » en hydrocarbures."
           }
         },
         {
@@ -670,16 +651,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "Lors de la pyrolyse, le kérogène perd deux éléments : l'azote et l'oxygène.\nIl libère en revanche des carbones et de l'hydrogène, seuls constituants des hydrocarbures obtenus.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q4",
-            "type": "mcq",
-            "prompt": "Pendant la pyrolyse, le kérogène perd :",
+            "type": "fill_words",
+            "prompt": "Pendant la pyrolyse, le kérogène perd de l’azote et de l’___.",
             "options": [
-              "Son carbone et son hydrogène",
-              "De l'azote et de l'oxygène",
-              "Uniquement de l'eau",
-              "Tous ses éléments"
+              "oxygène",
+              "hydrogène",
+              "argile"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon indique que le kérogène perd de l'azote et de l'oxygène et libère carbones et hydrogène."
+            "correctAnswerIndex": 0,
+            "explanation": "Il ne garde que le carbone et l’hydrogène, les constituants des hydrocarbures."
           }
         },
         {
@@ -760,29 +740,26 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "exercises": [
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q1",
-          "type": "mcq",
-          "prompt": "Les hydrocarbures sont constitués uniquement :",
+          "type": "fill_words",
+          "prompt": "Les hydrocarbures sont constitués uniquement de carbone et d’___.",
           "options": [
-            "De carbones et d'oxygènes",
-            "De carbones et d'hydrogènes",
-            "D'azote et d'hydrogène",
-            "De carbones et d'azote"
+            "hydrogène",
+            "oxygène",
+            "azote"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Après la pyrolyse, il ne reste que des carbones et des hydrogènes, qui constituent les hydrocarbures."
+          "correctAnswerIndex": 0,
+          "explanation": "Hydro-carbure : hydrogène + carbone."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q2",
-          "type": "mcq",
-          "prompt": "La pyrolyse est aussi appelée :",
+          "type": "true_false",
+          "prompt": "La pyrolyse du kérogène est aussi appelée craquage thermique.",
           "options": [
-            "Migration primaire",
-            "Craquage thermique",
-            "Piégeage",
-            "Subsidence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon donne les deux noms de cette transformation : pyrolyse ou craquage thermique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sous l’effet de la chaleur et de la pression, le kérogène se « casse » en hydrocarbures."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q3",
@@ -799,16 +776,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q4",
-          "type": "mcq",
-          "prompt": "Pendant la pyrolyse, le kérogène perd :",
+          "type": "fill_words",
+          "prompt": "Pendant la pyrolyse, le kérogène perd de l’azote et de l’___.",
           "options": [
-            "Son carbone et son hydrogène",
-            "De l'azote et de l'oxygène",
-            "Uniquement de l'eau",
-            "Tous ses éléments"
+            "oxygène",
+            "hydrogène",
+            "argile"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon indique que le kérogène perd de l'azote et de l'oxygène et libère carbones et hydrogène."
+          "correctAnswerIndex": 0,
+          "explanation": "Il ne garde que le carbone et l’hydrogène, les constituants des hydrocarbures."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p03_q5",
@@ -890,16 +866,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Migration primaire : la circulation des hydrocarbures de la roche mère vers les roches poreuses voisines, sous la pression.\nCette pression est celle du poids des sédiments accumulés au-dessus.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q1",
-            "type": "mcq",
-            "prompt": "La migration primaire désigne le passage des hydrocarbures :",
+            "type": "fill_words",
+            "prompt": "Le passage des hydrocarbures de la roche mère vers les roches poreuses voisines s’appelle la migration ___.",
             "options": [
-              "De la roche réservoir vers la surface directement",
-              "De la roche mère vers les roches poreuses voisines",
-              "Du piège vers le puits de forage",
-              "De l'eau vers le gaz"
+              "primaire",
+              "secondaire",
+              "tertiaire"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La définition de la leçon fait passer les hydrocarbures de la roche mère vers les roches poreuses voisines : migration primaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Migration primaire : sortie de la roche mère ; migration secondaire : circulation dans les roches poreuses."
           }
         },
         {
@@ -932,16 +907,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Roche réservoir (ou roche magasin) : la roche poreuse qui reçoit et stocke les hydrocarbures après leur migration.\nLes exemples de roches poreuses cités sont les grès et les sables.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q3",
-            "type": "mcq",
-            "prompt": "La roche poreuse qui reçoit les hydrocarbures est aussi appelée :",
+            "type": "fill_words",
+            "prompt": "La roche poreuse qui reçoit les hydrocarbures est la roche réservoir, ou roche ___.",
             "options": [
-              "Roche mère",
-              "Roche réservoir ou roche magasin",
-              "Roche de couverture",
-              "Roche encaissante uniquement"
+              "magasin",
+              "mère",
+              "de couverture"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon donne les deux synonymes : roche réservoir ou roche magasin."
+            "correctAnswerIndex": 0,
+            "explanation": "La roche réservoir (ou magasin) stocke le pétrole dans ses pores."
           }
         },
         {
@@ -953,16 +927,14 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "La migration vers la surface s'accompagne de celle de l'eau et se fait dans l'ordre de densité décroissante.\nL'eau, plus dense, se dépose d'abord, ensuite le pétrole, et enfin le gaz, le plus léger, au-dessus.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q4",
-            "type": "mcq",
-            "prompt": "Une fois piégés, les trois fluides se disposent de bas en haut dans l'ordre :",
+            "type": "true_false",
+            "prompt": "Une fois piégés, les fluides se disposent de bas en haut dans l’ordre : gaz, pétrole, eau.",
             "options": [
-              "Gaz, pétrole, eau",
-              "Pétrole, gaz, eau",
-              "Eau, pétrole, gaz",
-              "Gaz, eau, pétrole"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les fluides se classent par densité : l'eau, plus dense, en dessous ; le pétrole entre l'eau et le gaz ; le gaz, plus léger, au-dessus."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : de bas en haut, on trouve l’eau, puis le pétrole, puis le gaz, du plus dense au plus léger."
           }
         },
         {
@@ -1043,16 +1015,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "exercises": [
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q1",
-          "type": "mcq",
-          "prompt": "La migration primaire désigne le passage des hydrocarbures :",
+          "type": "fill_words",
+          "prompt": "Le passage des hydrocarbures de la roche mère vers les roches poreuses voisines s’appelle la migration ___.",
           "options": [
-            "De la roche réservoir vers la surface directement",
-            "De la roche mère vers les roches poreuses voisines",
-            "Du piège vers le puits de forage",
-            "De l'eau vers le gaz"
+            "primaire",
+            "secondaire",
+            "tertiaire"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La définition de la leçon fait passer les hydrocarbures de la roche mère vers les roches poreuses voisines : migration primaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Migration primaire : sortie de la roche mère ; migration secondaire : circulation dans les roches poreuses."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q2",
@@ -1069,29 +1040,26 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q3",
-          "type": "mcq",
-          "prompt": "La roche poreuse qui reçoit les hydrocarbures est aussi appelée :",
+          "type": "fill_words",
+          "prompt": "La roche poreuse qui reçoit les hydrocarbures est la roche réservoir, ou roche ___.",
           "options": [
-            "Roche mère",
-            "Roche réservoir ou roche magasin",
-            "Roche de couverture",
-            "Roche encaissante uniquement"
+            "magasin",
+            "mère",
+            "de couverture"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon donne les deux synonymes : roche réservoir ou roche magasin."
+          "correctAnswerIndex": 0,
+          "explanation": "La roche réservoir (ou magasin) stocke le pétrole dans ses pores."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q4",
-          "type": "mcq",
-          "prompt": "Une fois piégés, les trois fluides se disposent de bas en haut dans l'ordre :",
+          "type": "true_false",
+          "prompt": "Une fois piégés, les fluides se disposent de bas en haut dans l’ordre : gaz, pétrole, eau.",
           "options": [
-            "Gaz, pétrole, eau",
-            "Pétrole, gaz, eau",
-            "Eau, pétrole, gaz",
-            "Gaz, eau, pétrole"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les fluides se classent par densité : l'eau, plus dense, en dessous ; le pétrole entre l'eau et le gaz ; le gaz, plus léger, au-dessus."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : de bas en haut, on trouve l’eau, puis le pétrole, puis le gaz, du plus dense au plus léger."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p04_q5",
@@ -1173,16 +1141,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Piégeage : l'arrêt des hydrocarbures en circulation par des roches obstacles imperméables.\nLa roche obstacle est appelée roche de couverture ; le pétrole s'emmagasine alors dans la roche réservoir.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q1",
-            "type": "mcq",
-            "prompt": "Le piégeage des hydrocarbures se produit quand :",
+            "type": "fill_words",
+            "prompt": "Les hydrocarbures sont piégés quand des roches de ___ imperméables les bloquent.",
             "options": [
-              "Les hydrocarbures retournent dans la roche mère",
-              "Des roches de couverture imperméables bloquent les hydrocarbures en circulation",
-              "Le kérogène se forme",
-              "Les bactéries anaérobies disparaissent"
+              "couverture",
+              "sable",
+              "grès"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit le piégeage par l'action des roches obstacles ou roches de couverture imperméables."
+            "correctAnswerIndex": 0,
+            "explanation": "Le sable et le grès sont poreux : ils laissent passer les hydrocarbures au lieu de les bloquer."
           }
         },
         {
@@ -1215,16 +1182,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "• Piège structural : un piège dû aux déformations tectoniques.\nLa leçon cite deux déformations responsables : le pli et la faille.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q3",
-            "type": "mcq",
-            "prompt": "Le piège structural est dû aux déformations tectoniques telles que :",
+            "type": "fill_words",
+            "prompt": "Le piège structural est dû à des déformations tectoniques comme le pli et la ___.",
             "options": [
-              "La subsidence et le dépôt",
-              "Le pli et la faille",
-              "La pyrolyse et la migration",
-              "La floculation et l'érosion"
+              "faille",
+              "pyrolyse",
+              "floculation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La parenthèse de la leçon précise les déformations tectoniques concernées : pli et faille."
+            "correctAnswerIndex": 0,
+            "explanation": "Les plis et les failles déforment les couches et créent des pièges où le pétrole s’accumule."
           }
         },
         {
@@ -1236,16 +1202,14 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "paragraphText": "Il existe aussi des pièges mixtes.\nUn piège mixte combine les deux origines : piège stratigraphique et piège structural à la fois.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q4",
-            "type": "mcq",
-            "prompt": "Un piège mixte combine :",
+            "type": "true_false",
+            "prompt": "Un piège mixte combine un piège stratigraphique et un piège structural.",
             "options": [
-              "Deux roches mères",
-              "Un piège stratigraphique et un piège structural",
-              "Du pétrole et du gaz",
-              "Une migration primaire et une migration secondaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit les pièges mixtes comme étant à la fois stratigraphiques et structuraux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il associe la disposition des couches et une déformation tectonique."
           }
         },
         {
@@ -1326,16 +1290,15 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "exercises": [
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q1",
-          "type": "mcq",
-          "prompt": "Le piégeage des hydrocarbures se produit quand :",
+          "type": "fill_words",
+          "prompt": "Les hydrocarbures sont piégés quand des roches de ___ imperméables les bloquent.",
           "options": [
-            "Les hydrocarbures retournent dans la roche mère",
-            "Des roches de couverture imperméables bloquent les hydrocarbures en circulation",
-            "Le kérogène se forme",
-            "Les bactéries anaérobies disparaissent"
+            "couverture",
+            "sable",
+            "grès"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit le piégeage par l'action des roches obstacles ou roches de couverture imperméables."
+          "correctAnswerIndex": 0,
+          "explanation": "Le sable et le grès sont poreux : ils laissent passer les hydrocarbures au lieu de les bloquer."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q2",
@@ -1352,29 +1315,26 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q3",
-          "type": "mcq",
-          "prompt": "Le piège structural est dû aux déformations tectoniques telles que :",
+          "type": "fill_words",
+          "prompt": "Le piège structural est dû à des déformations tectoniques comme le pli et la ___.",
           "options": [
-            "La subsidence et le dépôt",
-            "Le pli et la faille",
-            "La pyrolyse et la migration",
-            "La floculation et l'érosion"
+            "faille",
+            "pyrolyse",
+            "floculation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La parenthèse de la leçon précise les déformations tectoniques concernées : pli et faille."
+          "correctAnswerIndex": 0,
+          "explanation": "Les plis et les failles déforment les couches et créent des pièges où le pétrole s’accumule."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q4",
-          "type": "mcq",
-          "prompt": "Un piège mixte combine :",
+          "type": "true_false",
+          "prompt": "Un piège mixte combine un piège stratigraphique et un piège structural.",
           "options": [
-            "Deux roches mères",
-            "Un piège stratigraphique et un piège structural",
-            "Du pétrole et du gaz",
-            "Une migration primaire et une migration secondaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit les pièges mixtes comme étant à la fois stratigraphiques et structuraux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il associe la disposition des couches et une déformation tectonique."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p05_q5",

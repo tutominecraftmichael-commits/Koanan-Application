@@ -62,16 +62,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Les éléments de base des engrais chimiques sont l'azote (N), le phosphore (P) et le potassium (K).\nLa leçon les appelle macronutriments.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q2",
-            "type": "mcq",
-            "prompt": "Les macronutriments de base des engrais chimiques sont :",
+            "type": "fill_words",
+            "prompt": "Les macronutriments de base des engrais chimiques sont l’azote, le phosphore et le ___.",
             "options": [
-              "Le calcium, le soufre et le magnésium",
-              "Le fer et le manganèse",
-              "L'azote, le phosphore et le potassium",
-              "Le carbone et l'oxygène"
+              "potassium",
+              "fer",
+              "sodium"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte nomme azote (N), phosphore (P) et potassium (K) comme éléments de base appelés macronutriments."
+            "correctAnswerIndex": 0,
+            "explanation": "Azote (N), phosphore (P), potassium (K) : les engrais « NPK »."
           }
         },
         {
@@ -83,16 +82,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Les engrais chimiques peuvent aussi contenir des éléments secondaires : le calcium, le soufre et le magnésium.\nIls peuvent également contenir des oligo-éléments, comme le fer et le manganèse.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q3",
-            "type": "mcq",
-            "prompt": "Le fer et le manganèse sont cités dans le texte comme :",
+            "type": "fill_words",
+            "prompt": "Le fer et le manganèse, utiles à la plante en très petites quantités, sont des ___.",
             "options": [
-              "Des macronutriments",
-              "Des oligo-éléments",
-              "Des éléments secondaires",
-              "Des bactéries du sol"
+              "oligo-éléments",
+              "macronutriments",
+              "engrais verts"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte range le fer et le manganèse parmi les oligo-éléments, après les éléments secondaires calcium, soufre et magnésium."
+            "correctAnswerIndex": 0,
+            "explanation": "Les oligo-éléments sont indispensables, mais en très faible quantité."
           }
         },
         {
@@ -125,16 +123,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Piège : augmenter les doses pour augmenter indéfiniment la production.\nEn dépit de leurs effets immédiats, les engrais chimiques sont connus pour leur toxicité à fortes doses et les risques de pollution liés à leur mauvaise utilisation.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q5",
-            "type": "mcq",
-            "prompt": "L'abus d'engrais chimiques expose à :",
+            "type": "true_false",
+            "prompt": "L’abus d’engrais chimiques peut être toxique pour la plante et polluer l’environnement.",
             "options": [
-              "Une meilleure structure du sol dans tous les cas",
-              "Des risques de toxicité pour la plante et de pollution de l'environnement",
-              "Aucun inconvénient",
-              "Une disparition des oligo-éléments du sol uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La fin de l'analyse de la partie I et la conclusion insistent sur la toxicité à fortes doses et la pollution en cas d'abus."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il faut respecter les doses adaptées au sol et à la culture."
           }
         },
         {
@@ -207,29 +203,27 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q2",
-          "type": "mcq",
-          "prompt": "Les macronutriments de base des engrais chimiques sont :",
+          "type": "fill_words",
+          "prompt": "Les macronutriments de base des engrais chimiques sont l’azote, le phosphore et le ___.",
           "options": [
-            "Le calcium, le soufre et le magnésium",
-            "Le fer et le manganèse",
-            "L'azote, le phosphore et le potassium",
-            "Le carbone et l'oxygène"
+            "potassium",
+            "fer",
+            "sodium"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte nomme azote (N), phosphore (P) et potassium (K) comme éléments de base appelés macronutriments."
+          "correctAnswerIndex": 0,
+          "explanation": "Azote (N), phosphore (P), potassium (K) : les engrais « NPK »."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q3",
-          "type": "mcq",
-          "prompt": "Le fer et le manganèse sont cités dans le texte comme :",
+          "type": "fill_words",
+          "prompt": "Le fer et le manganèse, utiles à la plante en très petites quantités, sont des ___.",
           "options": [
-            "Des macronutriments",
-            "Des oligo-éléments",
-            "Des éléments secondaires",
-            "Des bactéries du sol"
+            "oligo-éléments",
+            "macronutriments",
+            "engrais verts"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte range le fer et le manganèse parmi les oligo-éléments, après les éléments secondaires calcium, soufre et magnésium."
+          "correctAnswerIndex": 0,
+          "explanation": "Les oligo-éléments sont indispensables, mais en très faible quantité."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q4",
@@ -246,16 +240,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q5",
-          "type": "mcq",
-          "prompt": "L'abus d'engrais chimiques expose à :",
+          "type": "true_false",
+          "prompt": "L’abus d’engrais chimiques peut être toxique pour la plante et polluer l’environnement.",
           "options": [
-            "Une meilleure structure du sol dans tous les cas",
-            "Des risques de toxicité pour la plante et de pollution de l'environnement",
-            "Aucun inconvénient",
-            "Une disparition des oligo-éléments du sol uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La fin de l'analyse de la partie I et la conclusion insistent sur la toxicité à fortes doses et la pollution en cas d'abus."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il faut respecter les doses adaptées au sol et à la culture."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p01_q6",
@@ -324,16 +316,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "• Engrais organiques : des engrais généralement d'origine animale ou végétale.\nContrairement aux engrais chimiques, ils ne sont pas directement assimilables par la plante.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q1",
-            "type": "mcq",
-            "prompt": "Les engrais organiques se distinguent des engrais chimiques car ils :",
+            "type": "true_false",
+            "prompt": "Les engrais organiques sont directement assimilables par la plante.",
             "options": [
-              "Sont directement assimilables par la plante",
-              "Ne sont pas directement assimilables et subissent une minéralisation préalable",
-              "Ne contiennent aucun élément nutritif",
-              "Sont toujours d'origine minérale"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'analyse précise que les engrais organiques subissent au préalable une minéralisation qui libère les éléments assimilables."
+            "explanation": "Faux : ils doivent d’abord être minéralisés par les micro-organismes du sol ; ce sont les engrais chimiques qui sont directement assimilables."
           }
         },
         {
@@ -387,16 +377,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "• Engrais vert : une plante que l'on incorpore au sol qui la fait pousser, pour en améliorer la fertilité.\nCe peut être une plante cultivée spécialement dans ce but.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q4",
-            "type": "mcq",
-            "prompt": "Un engrais vert est :",
+            "type": "fill_words",
+            "prompt": "Une plante cultivée puis incorporée au sol pour améliorer sa fertilité est un engrais ___.",
             "options": [
-              "Un engrais chimique de couleur verte",
-              "Une plante incorporée au sol qui la fait pousser pour améliorer sa fertilité",
-              "Un amendement calcaire",
-              "Un produit de traitement des plantes"
+              "vert",
+              "chimique",
+              "minéral"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La définition du texte est reprise mot pour mot dans cette étape."
+            "correctAnswerIndex": 0,
+            "explanation": "L’engrais vert couvre le sol, le protège de l’érosion, puis l’enrichit en se décomposant."
           }
         },
         {
@@ -408,16 +397,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Les légumineuses utilisées comme engrais vert enrichissent le sol en azote assimilable.\nLeur système radiculaire associe des bactéries du genre Rhizobium, capables de fixer l'azote atmosphérique et de le transformer en azote assimilable.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q5",
-            "type": "mcq",
-            "prompt": "Les légumineuses enrichissent le sol en azote assimilable grâce à :",
+            "type": "fill_words",
+            "prompt": "Les légumineuses enrichissent le sol en azote grâce à des bactéries du genre ___, associées à leurs racines.",
             "options": [
-              "Des bactéries du genre Rhizobium associées à leurs racines, qui fixent l'azote atmosphérique",
-              "Leur décomposition en humus uniquement",
-              "L'apport de chaux vive",
-              "Leurs fleurs très abondantes"
+              "Rhizobium",
+              "Salmonella",
+              "Lactobacillus"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte attribue la fixation de l'azote atmosphérique aux bactéries Rhizobium du système radiculaire des légumineuses."
+            "explanation": "Les Rhizobium fixent l’azote de l’air et le rendent assimilable."
           }
         },
         {
@@ -477,16 +465,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q1",
-          "type": "mcq",
-          "prompt": "Les engrais organiques se distinguent des engrais chimiques car ils :",
+          "type": "true_false",
+          "prompt": "Les engrais organiques sont directement assimilables par la plante.",
           "options": [
-            "Sont directement assimilables par la plante",
-            "Ne sont pas directement assimilables et subissent une minéralisation préalable",
-            "Ne contiennent aucun élément nutritif",
-            "Sont toujours d'origine minérale"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'analyse précise que les engrais organiques subissent au préalable une minéralisation qui libère les éléments assimilables."
+          "explanation": "Faux : ils doivent d’abord être minéralisés par les micro-organismes du sol ; ce sont les engrais chimiques qui sont directement assimilables."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q2",
@@ -516,29 +502,27 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q4",
-          "type": "mcq",
-          "prompt": "Un engrais vert est :",
+          "type": "fill_words",
+          "prompt": "Une plante cultivée puis incorporée au sol pour améliorer sa fertilité est un engrais ___.",
           "options": [
-            "Un engrais chimique de couleur verte",
-            "Une plante incorporée au sol qui la fait pousser pour améliorer sa fertilité",
-            "Un amendement calcaire",
-            "Un produit de traitement des plantes"
+            "vert",
+            "chimique",
+            "minéral"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La définition du texte est reprise mot pour mot dans cette étape."
+          "correctAnswerIndex": 0,
+          "explanation": "L’engrais vert couvre le sol, le protège de l’érosion, puis l’enrichit en se décomposant."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q5",
-          "type": "mcq",
-          "prompt": "Les légumineuses enrichissent le sol en azote assimilable grâce à :",
+          "type": "fill_words",
+          "prompt": "Les légumineuses enrichissent le sol en azote grâce à des bactéries du genre ___, associées à leurs racines.",
           "options": [
-            "Des bactéries du genre Rhizobium associées à leurs racines, qui fixent l'azote atmosphérique",
-            "Leur décomposition en humus uniquement",
-            "L'apport de chaux vive",
-            "Leurs fleurs très abondantes"
+            "Rhizobium",
+            "Salmonella",
+            "Lactobacillus"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte attribue la fixation de l'azote atmosphérique aux bactéries Rhizobium du système radiculaire des légumineuses."
+          "explanation": "Les Rhizobium fixent l’azote de l’air et le rendent assimilable."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p02_q6",
@@ -628,16 +612,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Avant l'amendement calcaire, le sol présente une structure compacte, peu perméable et peu aérée.\nSon activité biologique est faible et son pH est faible, de 4 à 5 : un tel sol est dit infertile.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q2",
-            "type": "mcq",
-            "prompt": "Avant l'amendement calcaire, le sol infertile a un pH :",
+            "type": "fill_words",
+            "prompt": "Avant l’amendement calcaire, le sol infertile est acide, avec un pH de ___.",
             "options": [
-              "Élevé, de 6 à 7",
-              "Faible, de 4 à 5",
-              "Toujours égal à 7",
-              "Supérieur à 8"
+              "4 à 5",
+              "6 à 7",
+              "8 à 9"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les résultats de l'expérience donnent un pH faible de 4 à 5 avant amendement, et de 6 à 7 après."
+            "correctAnswerIndex": 0,
+            "explanation": "Un pH de 4 à 5 est acide ; l’amendement calcaire le fait remonter."
           }
         },
         {
@@ -649,16 +632,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Après l'amendement calcaire, la structure du sol devient grumeleuse : le sol est perméable et aéré.\nSon activité biologique devient intense et son pH s'élève à 6 à 7 : un tel sol est dit fertile.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q3",
-            "type": "mcq",
-            "prompt": "Après l'amendement calcaire, le sol fertile présente :",
+            "type": "true_false",
+            "prompt": "Après un amendement calcaire, le sol a une structure grumeleuse, perméable et aérée.",
             "options": [
-              "Une structure compacte et une activité biologique faible",
-              "Une structure grumeleuse, perméable et aérée, avec une activité biologique intense",
-              "Un pH de 4 à 5",
-              "Un complexe argilo-humique dispersé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les résultats après amendement décrivent une structure grumeleuse, un sol perméable et aéré et une activité biologique intense."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : son activité biologique devient aussi plus intense."
           }
         },
         {
@@ -670,16 +651,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Les ions Ca2+ fournis au sol floculent les particules d'argile et d'humus en agrégats stables, ou grumeaux.\nIls remplacent aussi les ions H+ sur le complexe argilo-humique ; ces H+ libérés se combinent aux ions apportés, ce qui modifie le pH et l'amène vers la neutralité.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q4",
-            "type": "mcq",
-            "prompt": "Les ions Ca2+ améliorent le sol en :",
+            "type": "fill_words",
+            "prompt": "Les ions ___ floculent l’argile et l’humus en grumeaux et remplacent les ions H+ sur le complexe argilo-humique.",
             "options": [
-              "Augmentant son acidité",
-              "Floculant argile et humus en grumeaux et en remplaçant les ions H+ sur le complexe argilo-humique",
-              "Détruisant les vers de terre",
-              "Rendant le sol imperméable"
+              "calcium",
+              "sodium",
+              "hydrogène"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation attribue aux Ca2+ la floculation en agrégats stables et l'échange avec les H+ du complexe argilo-humique."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Ca2+ relient argile et humus en grumeaux : le sol devient aéré et moins acide."
           }
         },
         {
@@ -773,42 +753,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q2",
-          "type": "mcq",
-          "prompt": "Avant l'amendement calcaire, le sol infertile a un pH :",
+          "type": "fill_words",
+          "prompt": "Avant l’amendement calcaire, le sol infertile est acide, avec un pH de ___.",
           "options": [
-            "Élevé, de 6 à 7",
-            "Faible, de 4 à 5",
-            "Toujours égal à 7",
-            "Supérieur à 8"
+            "4 à 5",
+            "6 à 7",
+            "8 à 9"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les résultats de l'expérience donnent un pH faible de 4 à 5 avant amendement, et de 6 à 7 après."
+          "correctAnswerIndex": 0,
+          "explanation": "Un pH de 4 à 5 est acide ; l’amendement calcaire le fait remonter."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q3",
-          "type": "mcq",
-          "prompt": "Après l'amendement calcaire, le sol fertile présente :",
+          "type": "true_false",
+          "prompt": "Après un amendement calcaire, le sol a une structure grumeleuse, perméable et aérée.",
           "options": [
-            "Une structure compacte et une activité biologique faible",
-            "Une structure grumeleuse, perméable et aérée, avec une activité biologique intense",
-            "Un pH de 4 à 5",
-            "Un complexe argilo-humique dispersé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les résultats après amendement décrivent une structure grumeleuse, un sol perméable et aéré et une activité biologique intense."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : son activité biologique devient aussi plus intense."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q4",
-          "type": "mcq",
-          "prompt": "Les ions Ca2+ améliorent le sol en :",
+          "type": "fill_words",
+          "prompt": "Les ions ___ floculent l’argile et l’humus en grumeaux et remplacent les ions H+ sur le complexe argilo-humique.",
           "options": [
-            "Augmentant son acidité",
-            "Floculant argile et humus en grumeaux et en remplaçant les ions H+ sur le complexe argilo-humique",
-            "Détruisant les vers de terre",
-            "Rendant le sol imperméable"
+            "calcium",
+            "sodium",
+            "hydrogène"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation attribue aux Ca2+ la floculation en agrégats stables et l'échange avec les H+ du complexe argilo-humique."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Ca2+ relient argile et humus en grumeaux : le sol devient aéré et moins acide."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p03_q5",
@@ -911,16 +887,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Avant l'amendement humifère, la structure est compacte et instable et le complexe argilo-humique est dispersé.\nL'infiltration est lente et l'absorption des ions par les plantes est faible : le sol est infertile.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q2",
-            "type": "mcq",
-            "prompt": "Avant l'amendement humifère, le complexe argilo-humique est :",
+            "type": "true_false",
+            "prompt": "Avant l’amendement humifère, le complexe argilo-humique est en agrégats stables et aérés.",
             "options": [
-              "En agrégats stables et aérés",
-              "Dispersé",
-              "Absent de tout sol",
-              "Remplacé par du calcaire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les résultats avant apport d'humus décrivent un complexe argilo-humique dispersé, avec une structure compacte et instable."
+            "explanation": "Faux : il est dispersé ; l’apport d’humus permet de le reconstituer."
           }
         },
         {
@@ -953,16 +927,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "• Complexe argilo-humique : l'association de l'humus et de l'argile dans le sol.\nIl soude les éléments sableux et forme des agrégats stables, responsables de la bonne aération et de la bonne perméabilité du sol à l'eau.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q4",
-            "type": "mcq",
-            "prompt": "Le complexe argilo-humique se forme par l'association :",
+            "type": "fill_words",
+            "prompt": "Le complexe argilo-humique se forme par l’association de l’humus et de l’___.",
             "options": [
-              "Du sable et du calcaire",
-              "De l'humus et de l'argile",
-              "Des ions calcium et de l'eau",
-              "Des engrais chimiques entre eux"
+              "argile",
+              "eau",
+              "air"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation physique indique que l'humus s'associe à l'argile pour former le complexe argilo-humique."
+            "correctAnswerIndex": 0,
+            "explanation": "Argile + humus = complexe argilo-humique, qui retient les ions utiles à la plante."
           }
         },
         {
@@ -995,16 +968,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "L'humus nourrit les micro-organismes, par apport de sucres et de matières azotées, et les vers de terre.\nPiège : l'affirmation selon laquelle les engrais organiques apportent uniquement de l'humus au sol est à rejeter ; en revanche, celle qui dit que l'amendement humifère sert de support et d'aliment aux microorganismes du sol est juste.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q6",
-            "type": "mcq",
-            "prompt": "Parmi ces affirmations sur l'amendement humifère (apport d'humus au sol), laquelle est juste ? L'amendement humifère :",
+            "type": "fill_words",
+            "prompt": "L’amendement humifère sert de support et d’aliment aux ___ du sol.",
             "options": [
-              "Apporte uniquement des ions calcium",
-              "Sert de support et d'aliment aux microorganismes du sol",
-              "Élève le pH par la chaux vive",
-              "Évacue l'excès d'eau du sol"
+              "microorganismes",
+              "cailloux",
+              "ions calcium"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'humus apporte des sucres et des matières azotées qui nourrissent les micro-organismes et les vers de terre : il leur sert de support et d'aliment. Les ions calcium et la chaux vive relèvent de l'amendement calcaire, l'évacuation de l'eau relève du drainage."
+            "correctAnswerIndex": 0,
+            "explanation": "L’humus nourrit la microflore du sol, qui entretient sa fertilité."
           }
         },
         {
@@ -1056,16 +1028,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q2",
-          "type": "mcq",
-          "prompt": "Avant l'amendement humifère, le complexe argilo-humique est :",
+          "type": "true_false",
+          "prompt": "Avant l’amendement humifère, le complexe argilo-humique est en agrégats stables et aérés.",
           "options": [
-            "En agrégats stables et aérés",
-            "Dispersé",
-            "Absent de tout sol",
-            "Remplacé par du calcaire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les résultats avant apport d'humus décrivent un complexe argilo-humique dispersé, avec une structure compacte et instable."
+          "explanation": "Faux : il est dispersé ; l’apport d’humus permet de le reconstituer."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q3",
@@ -1082,16 +1052,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q4",
-          "type": "mcq",
-          "prompt": "Le complexe argilo-humique se forme par l'association :",
+          "type": "fill_words",
+          "prompt": "Le complexe argilo-humique se forme par l’association de l’humus et de l’___.",
           "options": [
-            "Du sable et du calcaire",
-            "De l'humus et de l'argile",
-            "Des ions calcium et de l'eau",
-            "Des engrais chimiques entre eux"
+            "argile",
+            "eau",
+            "air"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation physique indique que l'humus s'associe à l'argile pour former le complexe argilo-humique."
+          "correctAnswerIndex": 0,
+          "explanation": "Argile + humus = complexe argilo-humique, qui retient les ions utiles à la plante."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q5",
@@ -1108,16 +1077,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_q6",
-          "type": "mcq",
-          "prompt": "Parmi ces affirmations sur l'amendement humifère (apport d'humus au sol), laquelle est juste ? L'amendement humifère :",
+          "type": "fill_words",
+          "prompt": "L’amendement humifère sert de support et d’aliment aux ___ du sol.",
           "options": [
-            "Apporte uniquement des ions calcium",
-            "Sert de support et d'aliment aux microorganismes du sol",
-            "Élève le pH par la chaux vive",
-            "Évacue l'excès d'eau du sol"
+            "microorganismes",
+            "cailloux",
+            "ions calcium"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'humus apporte des sucres et des matières azotées qui nourrissent les micro-organismes et les vers de terre : il leur sert de support et d'aliment. Les ions calcium et la chaux vive relèvent de l'amendement calcaire, l'évacuation de l'eau relève du drainage."
+          "correctAnswerIndex": 0,
+          "explanation": "L’humus nourrit la microflore du sol, qui entretient sa fertilité."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p04_relier",
@@ -1215,16 +1183,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Le labour consiste à retourner la terre dans le but de l'ameublir.\nIl améliore les propriétés physiques du sol : porosité, perméabilité à l'air et à l'eau.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q3",
-            "type": "mcq",
-            "prompt": "Le labour améliore les propriétés physiques du sol, notamment :",
+            "type": "fill_words",
+            "prompt": "Le labour améliore la porosité et la ___ du sol à l’air et à l’eau.",
             "options": [
-              "Son pH uniquement",
-              "Sa porosité et sa perméabilité à l'air et à l'eau",
-              "Sa teneur en azote atmosphérique",
-              "Son taux de calcium uniquement"
+              "perméabilité",
+              "acidité",
+              "salinité"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'analyse attribue au labour l'amélioration de la porosité et de la perméabilité à l'air et à l'eau."
+            "correctAnswerIndex": 0,
+            "explanation": "En retournant et en ameublissant la terre, le labour laisse mieux circuler l’air et l’eau."
           }
         },
         {
@@ -1236,16 +1203,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Méthode : un sol trop humide ou inondé appelle le drainage ; un sol qui manque d'humidité appelle l'irrigation.\nUn sol tassé qui manque d'aération appelle le labour : les trois techniques régulent l'humidité et l'aération.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q4",
-            "type": "mcq",
-            "prompt": "Pour un sol inondé dont on veut améliorer l'aération, la technique adaptée est :",
+            "type": "fill_words",
+            "prompt": "Pour améliorer l’aération d’un sol inondé, on pratique le ___.",
             "options": [
-              "L'irrigation",
-              "Le drainage",
-              "La jachère",
-              "L'assolement"
+              "drainage",
+              "paillage",
+              "arrosage"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le drainage évacue l'excès d'eau d'un sol trop humide ou inondé en vue d'améliorer sa fertilité et son aération."
+            "correctAnswerIndex": 0,
+            "explanation": "Le drainage évacue l’excès d’eau : l’air peut de nouveau circuler dans le sol."
           }
         },
         {
@@ -1257,16 +1223,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "Piège : confondre drainage et irrigation, qui agissent en sens inverse sur l'eau du sol.\nLe drainage retire l'excès d'eau ; l'irrigation en apporte quand elle manque.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q5",
-            "type": "mcq",
-            "prompt": "Drainage et irrigation se distinguent car :",
+            "type": "true_false",
+            "prompt": "Le drainage évacue l’excès d’eau du sol, tandis que l’irrigation apporte de l’eau quand elle manque.",
             "options": [
-              "Ils font exactement la même chose",
-              "Le drainage évacue l'excès d'eau, l'irrigation apporte de l'eau en cas de manque",
-              "L'irrigation évacue l'eau des sols inondés",
-              "Le drainage apporte l'eau par canalisations"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les deux définitions de la leçon sont symétriques et opposées : évacuer l'excès contre apporter le manquant."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce sont deux techniques opposées qui régulent l’humidité du sol."
           }
         },
         {
@@ -1352,42 +1316,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q3",
-          "type": "mcq",
-          "prompt": "Le labour améliore les propriétés physiques du sol, notamment :",
+          "type": "fill_words",
+          "prompt": "Le labour améliore la porosité et la ___ du sol à l’air et à l’eau.",
           "options": [
-            "Son pH uniquement",
-            "Sa porosité et sa perméabilité à l'air et à l'eau",
-            "Sa teneur en azote atmosphérique",
-            "Son taux de calcium uniquement"
+            "perméabilité",
+            "acidité",
+            "salinité"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'analyse attribue au labour l'amélioration de la porosité et de la perméabilité à l'air et à l'eau."
+          "correctAnswerIndex": 0,
+          "explanation": "En retournant et en ameublissant la terre, le labour laisse mieux circuler l’air et l’eau."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q4",
-          "type": "mcq",
-          "prompt": "Pour un sol inondé dont on veut améliorer l'aération, la technique adaptée est :",
+          "type": "fill_words",
+          "prompt": "Pour améliorer l’aération d’un sol inondé, on pratique le ___.",
           "options": [
-            "L'irrigation",
-            "Le drainage",
-            "La jachère",
-            "L'assolement"
+            "drainage",
+            "paillage",
+            "arrosage"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le drainage évacue l'excès d'eau d'un sol trop humide ou inondé en vue d'améliorer sa fertilité et son aération."
+          "correctAnswerIndex": 0,
+          "explanation": "Le drainage évacue l’excès d’eau : l’air peut de nouveau circuler dans le sol."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q5",
-          "type": "mcq",
-          "prompt": "Drainage et irrigation se distinguent car :",
+          "type": "true_false",
+          "prompt": "Le drainage évacue l’excès d’eau du sol, tandis que l’irrigation apporte de l’eau quand elle manque.",
           "options": [
-            "Ils font exactement la même chose",
-            "Le drainage évacue l'excès d'eau, l'irrigation apporte de l'eau en cas de manque",
-            "L'irrigation évacue l'eau des sols inondés",
-            "Le drainage apporte l'eau par canalisations"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les deux définitions de la leçon sont symétriques et opposées : évacuer l'excès contre apporter le manquant."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce sont deux techniques opposées qui régulent l’humidité du sol."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p05_q6",
@@ -1456,16 +1416,14 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "• Jachère : la mise au repos d'un sol après une culture, pendant un certain temps.\nCe repos lui permet de se reconstituer naturellement.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q1",
-            "type": "mcq",
-            "prompt": "La jachère consiste à :",
+            "type": "true_false",
+            "prompt": "La jachère consiste à alterner chaque année des cultures différentes sur un même sol.",
             "options": [
-              "Alterner les cultures chaque année",
-              "Mettre le sol au repos après une culture pour qu'il se reconstitue naturellement",
-              "Retourner la terre profondément",
-              "Apporter de l'eau par canalisations"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le drainage évacue l'eau en trop d'un sol trop humide ou inondé, pour l'aérer et améliorer sa fertilité. Apporter de l'eau, c'est l'irrigation ; retourner la terre, c'est le labour ; mettre le sol au repos, c'est la jachère."
+            "explanation": "Faux : ça, c’est l’assolement ; la jachère met le sol au repos, sans culture."
           }
         },
         {
@@ -1477,16 +1435,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "La jachère favorise le rétablissement des propriétés physiques, chimiques et biologiques du sol.\nElle entraîne ainsi l'équilibre de l'écosystème du sol mis au repos.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q2",
-            "type": "mcq",
-            "prompt": "La jachère favorise le rétablissement :",
+            "type": "fill_words",
+            "prompt": "La jachère rétablit les propriétés physiques, chimiques et ___ du sol.",
             "options": [
-              "Uniquement de la teneur en eau",
-              "Des propriétés physiques, chimiques et biologiques du sol",
-              "Du seul pH",
-              "Des rendements immédiats"
+              "biologiques",
+              "magnétiques",
+              "électriques"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'analyse attribue à la jachère le rétablissement des trois catégories de propriétés du sol."
+            "correctAnswerIndex": 0,
+            "explanation": "Au repos, le sol se reconstitue naturellement, y compris sa vie microbienne."
           }
         },
         {
@@ -1498,16 +1455,15 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
           "paragraphText": "• Assolement (rotation des cultures) : l'alternance des cultures sur un même sol.\nLes cultures alternées ont des besoins minéraux différents, ce qui assure la conservation de la fertilité du sol.",
           "exercise": {
             "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q3",
-            "type": "mcq",
-            "prompt": "L'assolement est une alternance de cultures :",
+            "type": "fill_words",
+            "prompt": "L’assolement alterne, sur un même sol, des cultures aux besoins ___ différents.",
             "options": [
-              "Ayant exactement les mêmes besoins minéraux",
-              "Ayant des besoins minéraux différents, sur un même sol",
-              "Sur des sols différents chaque année",
-              "Sans aucune culture certaines années"
+              "minéraux",
+              "lumineux",
+              "horaires"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La définition insiste sur des cultures ayant des besoins minéraux différents, alternées sur un même sol."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque culture puise des éléments différents : l’équilibre minéral du sol se rétablit."
           }
         },
         {
@@ -1609,42 +1565,38 @@ export const SVT_TLE_C_L11_AMELIORATION_FERTILITE_SOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q1",
-          "type": "mcq",
-          "prompt": "La jachère consiste à :",
+          "type": "true_false",
+          "prompt": "La jachère consiste à alterner chaque année des cultures différentes sur un même sol.",
           "options": [
-            "Alterner les cultures chaque année",
-            "Mettre le sol au repos après une culture pour qu'il se reconstitue naturellement",
-            "Retourner la terre profondément",
-            "Apporter de l'eau par canalisations"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le drainage évacue l'eau en trop d'un sol trop humide ou inondé, pour l'aérer et améliorer sa fertilité. Apporter de l'eau, c'est l'irrigation ; retourner la terre, c'est le labour ; mettre le sol au repos, c'est la jachère."
+          "explanation": "Faux : ça, c’est l’assolement ; la jachère met le sol au repos, sans culture."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q2",
-          "type": "mcq",
-          "prompt": "La jachère favorise le rétablissement :",
+          "type": "fill_words",
+          "prompt": "La jachère rétablit les propriétés physiques, chimiques et ___ du sol.",
           "options": [
-            "Uniquement de la teneur en eau",
-            "Des propriétés physiques, chimiques et biologiques du sol",
-            "Du seul pH",
-            "Des rendements immédiats"
+            "biologiques",
+            "magnétiques",
+            "électriques"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'analyse attribue à la jachère le rétablissement des trois catégories de propriétés du sol."
+          "correctAnswerIndex": 0,
+          "explanation": "Au repos, le sol se reconstitue naturellement, y compris sa vie microbienne."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q3",
-          "type": "mcq",
-          "prompt": "L'assolement est une alternance de cultures :",
+          "type": "fill_words",
+          "prompt": "L’assolement alterne, sur un même sol, des cultures aux besoins ___ différents.",
           "options": [
-            "Ayant exactement les mêmes besoins minéraux",
-            "Ayant des besoins minéraux différents, sur un même sol",
-            "Sur des sols différents chaque année",
-            "Sans aucune culture certaines années"
+            "minéraux",
+            "lumineux",
+            "horaires"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La définition insiste sur des cultures ayant des besoins minéraux différents, alternées sur un même sol."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque culture puise des éléments différents : l’équilibre minéral du sol se rétablit."
         },
         {
           "id": "terminale_c_svt_l11_amelioration_fertilite_sols_p06_q4",

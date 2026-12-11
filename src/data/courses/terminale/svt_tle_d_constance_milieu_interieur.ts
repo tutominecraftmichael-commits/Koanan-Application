@@ -41,16 +41,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "Une coupe de rein montre plusieurs éléments.\n• Une capsule fibreuse, un cortex et des pyramides de Malpighi.\n• Un bassinet et un uretère pour la collecte et l’évacuation de l’urine.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q1",
-            "type": "mcq",
-            "prompt": "L’urine formée est collectée dans le rein au niveau du :",
+            "type": "fill_words",
+            "prompt": "Dans le rein, l’urine formée est collectée dans le ___.",
             "options": [
-              "Cortex",
-              "Bassinet",
-              "Glomérule",
-              "Tube proximal"
+              "bassinet",
+              "glomérule",
+              "cortex"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La partie centrale est occupée par le bassinet, qui collecte l’urine définitive."
+            "correctAnswerIndex": 0,
+            "explanation": "Du bassinet, l’urine passe dans l’uretère, puis dans la vessie."
           }
         },
         {
@@ -62,16 +61,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Corpuscule de Malpighi : première partie du néphron.\nIl comprend la capsule de Bowman et le glomérule qu’elle entoure.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q2",
-            "type": "mcq",
-            "prompt": "Le corpuscule de Malpighi comprend :",
+            "type": "true_false",
+            "prompt": "Le corpuscule de Malpighi comprend la capsule de Bowman et le glomérule.",
             "options": [
-              "Le tube proximal et le tube distal",
-              "La capsule de Bowman et le glomérule",
-              "L’anse de Henlé et le tube collecteur",
-              "Le bassinet et l’uretère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le corpuscule de Malpighi réunit la capsule de Bowman et le glomérule qu’elle entoure."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est la partie du néphron où se fait la filtration du plasma."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Néphron : unité structurale et fonctionnelle du rein.\nLe rein est constitué de plusieurs néphrons qui collectent l’urine dans le tube collecteur.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q4",
-            "type": "mcq",
-            "prompt": "L’unité structurale et fonctionnelle du rein est :",
+            "type": "fill_words",
+            "prompt": "L’unité structurale et fonctionnelle du rein est le ___.",
             "options": [
-              "Le glomérule seul",
-              "Le néphron",
-              "La pyramide de Malpighi",
-              "L’uretère"
+              "néphron",
+              "neurone",
+              "sarcomère"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Phrase de conclusion de l’analyse de la structure."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque rein contient de très nombreux néphrons, qui fabriquent l’urine."
           }
         },
         {
@@ -194,29 +190,26 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q1",
-          "type": "mcq",
-          "prompt": "L’urine formée est collectée dans le rein au niveau du :",
+          "type": "fill_words",
+          "prompt": "Dans le rein, l’urine formée est collectée dans le ___.",
           "options": [
-            "Cortex",
-            "Bassinet",
-            "Glomérule",
-            "Tube proximal"
+            "bassinet",
+            "glomérule",
+            "cortex"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La partie centrale est occupée par le bassinet, qui collecte l’urine définitive."
+          "correctAnswerIndex": 0,
+          "explanation": "Du bassinet, l’urine passe dans l’uretère, puis dans la vessie."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q2",
-          "type": "mcq",
-          "prompt": "Le corpuscule de Malpighi comprend :",
+          "type": "true_false",
+          "prompt": "Le corpuscule de Malpighi comprend la capsule de Bowman et le glomérule.",
           "options": [
-            "Le tube proximal et le tube distal",
-            "La capsule de Bowman et le glomérule",
-            "L’anse de Henlé et le tube collecteur",
-            "Le bassinet et l’uretère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le corpuscule de Malpighi réunit la capsule de Bowman et le glomérule qu’elle entoure."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est la partie du néphron où se fait la filtration du plasma."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q3",
@@ -233,16 +226,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q4",
-          "type": "mcq",
-          "prompt": "L’unité structurale et fonctionnelle du rein est :",
+          "type": "fill_words",
+          "prompt": "L’unité structurale et fonctionnelle du rein est le ___.",
           "options": [
-            "Le glomérule seul",
-            "Le néphron",
-            "La pyramide de Malpighi",
-            "L’uretère"
+            "néphron",
+            "neurone",
+            "sarcomère"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Phrase de conclusion de l’analyse de la structure."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque rein contient de très nombreux néphrons, qui fabriquent l’urine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p01_q5",
@@ -324,16 +316,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Urine primitive (ou filtrat glomérulaire) : filtrat obtenu à la suite de la filtration glomérulaire du plasma.\nElle se forme au niveau du glomérule du néphron, dans le corpuscule de Malpighi.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q1",
-            "type": "mcq",
-            "prompt": "L’urine primitive est le produit de :",
+            "type": "fill_words",
+            "prompt": "L’urine primitive est le produit de la ___ glomérulaire du plasma.",
             "options": [
-              "La sécrétion tubulaire",
-              "La filtration glomérulaire du plasma",
-              "L’excrétion dans la vessie",
-              "La réabsorption du glucose"
+              "filtration",
+              "digestion",
+              "sécrétion"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’urine primitive est le filtrat obtenu par filtration glomérulaire du plasma."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans le glomérule, le plasma est filtré : c’est la première étape de la formation de l’urine."
           }
         },
         {
@@ -345,16 +336,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "Les substances organiques de poids élevé, protéines, lipides et glucose, sont absentes de l’urine définitive car le rein les bloque pendant la filtration.\nLe rein est donc un filtre sélectif.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q2",
-            "type": "mcq",
-            "prompt": "Le rein est dit filtre sélectif parce qu’il :",
+            "type": "true_false",
+            "prompt": "Pendant la filtration glomérulaire, les protéines du plasma passent dans l’urine primitive.",
             "options": [
-              "Laisse passer toutes les substances du plasma",
-              "Bloque pendant la filtration les substances de poids élevé comme les protéines",
-              "Fabrique les protéines du plasma",
-              "Supprime l’eau de l’urine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la comparaison plasma et urine définitive."
+            "explanation": "Faux : le rein est un filtre sélectif ; il retient les grosses molécules comme les protéines."
           }
         },
         {
@@ -387,16 +376,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Substance à seuil : substance comme le glucose, qui possède un seuil au-delà duquel elle est éliminée ou excrétée dans l’urine définitive.\nEn dessous de ce seuil, elle ne se retrouve pas dans l’urine définitive normale.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q4",
-            "type": "mcq",
-            "prompt": "Une substance à seuil, comme le glucose, est éliminée dans l’urine :",
+            "type": "fill_words",
+            "prompt": "Le glucose est une substance à ___ : il n’apparaît dans l’urine qu’au-delà d’une certaine concentration.",
             "options": [
-              "Toujours, quelle que soit sa concentration",
-              "Au-delà d’un certain seuil de concentration",
-              "Uniquement après sécrétion",
-              "Jamais, même en excès"
+              "seuil",
+              "risque",
+              "vitesse"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le glucose n’apparaît dans l’urine qu’au-delà d’un seuil de concentration sanguine."
+            "correctAnswerIndex": 0,
+            "explanation": "En dessous du seuil, tout le glucose filtré est réabsorbé."
           }
         },
         {
@@ -477,29 +465,26 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q1",
-          "type": "mcq",
-          "prompt": "L’urine primitive est le produit de :",
+          "type": "fill_words",
+          "prompt": "L’urine primitive est le produit de la ___ glomérulaire du plasma.",
           "options": [
-            "La sécrétion tubulaire",
-            "La filtration glomérulaire du plasma",
-            "L’excrétion dans la vessie",
-            "La réabsorption du glucose"
+            "filtration",
+            "digestion",
+            "sécrétion"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’urine primitive est le filtrat obtenu par filtration glomérulaire du plasma."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans le glomérule, le plasma est filtré : c’est la première étape de la formation de l’urine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q2",
-          "type": "mcq",
-          "prompt": "Le rein est dit filtre sélectif parce qu’il :",
+          "type": "true_false",
+          "prompt": "Pendant la filtration glomérulaire, les protéines du plasma passent dans l’urine primitive.",
           "options": [
-            "Laisse passer toutes les substances du plasma",
-            "Bloque pendant la filtration les substances de poids élevé comme les protéines",
-            "Fabrique les protéines du plasma",
-            "Supprime l’eau de l’urine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la comparaison plasma et urine définitive."
+          "explanation": "Faux : le rein est un filtre sélectif ; il retient les grosses molécules comme les protéines."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q3",
@@ -516,16 +501,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q4",
-          "type": "mcq",
-          "prompt": "Une substance à seuil, comme le glucose, est éliminée dans l’urine :",
+          "type": "fill_words",
+          "prompt": "Le glucose est une substance à ___ : il n’apparaît dans l’urine qu’au-delà d’une certaine concentration.",
           "options": [
-            "Toujours, quelle que soit sa concentration",
-            "Au-delà d’un certain seuil de concentration",
-            "Uniquement après sécrétion",
-            "Jamais, même en excès"
+            "seuil",
+            "risque",
+            "vitesse"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le glucose n’apparaît dans l’urine qu’au-delà d’un seuil de concentration sanguine."
+          "correctAnswerIndex": 0,
+          "explanation": "En dessous du seuil, tout le glucose filtré est réabsorbé."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p02_q5",
@@ -608,16 +592,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Sécrétion tubulaire : production et rejet, au niveau des tubules du néphron, de substances comme l’acide hippurique et l’ammoniaque.\nCes substances, absentes du plasma, se retrouvent dans l’urine définitive.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q1",
-            "type": "mcq",
-            "prompt": "L’acide hippurique, absent du plasma mais présent dans l’urine définitive, y arrive par :",
+            "type": "fill_words",
+            "prompt": "L’acide hippurique, absent du plasma mais présent dans l’urine, y arrive par ___ tubulaire.",
             "options": [
-              "La filtration glomérulaire",
-              "La sécrétion au niveau des tubules rénaux",
-              "La réabsorption passive",
-              "Le bassinet"
+              "sécrétion",
+              "filtration",
+              "réabsorption"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’acide hippurique, absent du plasma, est fabriqué et rejeté par les tubules : c’est la sécrétion."
+            "correctAnswerIndex": 0,
+            "explanation": "Les cellules des tubules fabriquent l’acide hippurique et le rejettent dans l’urine."
           }
         },
         {
@@ -650,16 +633,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "La réabsorption permet le retour de certaines substances dans le plasma, au niveau des tubules.\nElle peut être totale ou partielle, et peut se faire activement ou passivement.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q3",
-            "type": "mcq",
-            "prompt": "La réabsorption tubulaire peut être :",
+            "type": "true_false",
+            "prompt": "La réabsorption tubulaire peut être totale ou partielle, active ou passive.",
             "options": [
-              "Uniquement totale et passive",
-              "Totale ou partielle, active ou passive",
-              "Toujours nulle pour l’eau",
-              "Réservée au glomérule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La réabsorption tubulaire peut être totale ou partielle, active ou passive."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple, le glucose est réabsorbé activement, et en totalité tant qu’il reste sous le seuil."
           }
         },
         {
@@ -713,16 +694,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "La réabsorption du glucose est active : elle se fait contre le gradient, avec dépense d’énergie.\nElle a lieu surtout au niveau du tube contourné proximal, juste après le corpuscule de Malpighi.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q6",
-            "type": "mcq",
-            "prompt": "La réabsorption active du glucose se fait surtout au niveau :",
+            "type": "fill_words",
+            "prompt": "La réabsorption active du glucose se fait surtout au niveau du tube contourné ___.",
             "options": [
-              "De la capsule de Bowman",
-              "Du tube contourné proximal",
-              "Des vaisseaux sanguins",
-              "Du bassinet"
+              "proximal",
+              "distal",
+              "central"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le glucose filtré est réabsorbé activement dès le tube contourné proximal."
+            "correctAnswerIndex": 0,
+            "explanation": "Le tube contourné proximal, juste après la capsule de Bowman, récupère le glucose filtré."
           }
         },
         {
@@ -761,16 +741,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q1",
-          "type": "mcq",
-          "prompt": "L’acide hippurique, absent du plasma mais présent dans l’urine définitive, y arrive par :",
+          "type": "fill_words",
+          "prompt": "L’acide hippurique, absent du plasma mais présent dans l’urine, y arrive par ___ tubulaire.",
           "options": [
-            "La filtration glomérulaire",
-            "La sécrétion au niveau des tubules rénaux",
-            "La réabsorption passive",
-            "Le bassinet"
+            "sécrétion",
+            "filtration",
+            "réabsorption"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’acide hippurique, absent du plasma, est fabriqué et rejeté par les tubules : c’est la sécrétion."
+          "correctAnswerIndex": 0,
+          "explanation": "Les cellules des tubules fabriquent l’acide hippurique et le rejettent dans l’urine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q2",
@@ -787,16 +766,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q3",
-          "type": "mcq",
-          "prompt": "La réabsorption tubulaire peut être :",
+          "type": "true_false",
+          "prompt": "La réabsorption tubulaire peut être totale ou partielle, active ou passive.",
           "options": [
-            "Uniquement totale et passive",
-            "Totale ou partielle, active ou passive",
-            "Toujours nulle pour l’eau",
-            "Réservée au glomérule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La réabsorption tubulaire peut être totale ou partielle, active ou passive."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple, le glucose est réabsorbé activement, et en totalité tant qu’il reste sous le seuil."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q4",
@@ -826,16 +803,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_q6",
-          "type": "mcq",
-          "prompt": "La réabsorption active du glucose se fait surtout au niveau :",
+          "type": "fill_words",
+          "prompt": "La réabsorption active du glucose se fait surtout au niveau du tube contourné ___.",
           "options": [
-            "De la capsule de Bowman",
-            "Du tube contourné proximal",
-            "Des vaisseaux sanguins",
-            "Du bassinet"
+            "proximal",
+            "distal",
+            "central"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le glucose filtré est réabsorbé activement dès le tube contourné proximal."
+          "correctAnswerIndex": 0,
+          "explanation": "Le tube contourné proximal, juste après la capsule de Bowman, récupère le glucose filtré."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p03_relier",
@@ -892,16 +868,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• ADH (hormone antidiurétique) : hormone dont la sécrétion par la posthypophyse règle la réabsorption de l’eau au niveau des tubules rénaux.\nElle est produite dans l’hypothalamus puis déversée dans le sang au niveau de la posthypophyse.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q1",
-            "type": "mcq",
-            "prompt": "L’ADH agit sur la diurèse en favorisant :",
+            "type": "fill_words",
+            "prompt": "L’ADH favorise la ___ de l’eau par le tubule urinaire.",
             "options": [
-              "L’élimination du sodium",
-              "La réabsorption de l’eau par le tubule urinaire",
-              "La filtration glomérulaire",
-              "La sécrétion d’aldostérone"
+              "réabsorption",
+              "filtration",
+              "sécrétion"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’ADH freine la diurèse en favorisant la réabsorption de l’eau par le tubule urinaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Plus il y a d’ADH, plus l’eau retourne dans le sang, et moins on urine."
           }
         },
         {
@@ -955,16 +930,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Polyurie : élimination abondante d’une urine peu concentrée, quand la réabsorption de l’eau diminue.\n• Oligurie : élimination d’une urine petite et très concentrée, quand la réabsorption de l’eau augmente.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q4",
-            "type": "mcq",
-            "prompt": "Une urine petite et très concentrée, avec diminution de la diurèse, correspond à une :",
+            "type": "fill_words",
+            "prompt": "Une urine peu abondante et très concentrée correspond à une ___.",
             "options": [
-              "Polyurie",
-              "Oligurie",
-              "Filtration nulle",
-              "Sécrétion tubulaire"
+              "oligurie",
+              "polyurie",
+              "anémie"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définitions associées aux deux cas de régulation de l’eau dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Oligurie : peu d’urine ; polyurie : beaucoup d’urine diluée."
           }
         },
         {
@@ -976,16 +950,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "Piège : croire que l’ingestion d’eau augmente la sécrétion d’ADH pour éliminer l’eau.\nC’est l’inverse : la dilution du plasma diminue la sécrétion d’ADH, ce qui diminue la réabsorption et augmente la diurèse.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q5",
-            "type": "mcq",
-            "prompt": "Après une ingestion importante d’eau, la sécrétion d’ADH :",
+            "type": "true_false",
+            "prompt": "Après une ingestion importante d’eau, la sécrétion d’ADH augmente fortement.",
             "options": [
-              "Augmente fortement",
-              "Diminue, ce qui réduit la réabsorption de l’eau",
-              "Reste toujours maximale",
-              "Est remplacée par l’aldostérone"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Interprétation du premier cas de régulation de l’eau."
+            "explanation": "Faux : elle diminue, ce qui réduit la réabsorption de l’eau ; l’excès d’eau est éliminé dans l’urine."
           }
         },
         {
@@ -1045,16 +1017,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q1",
-          "type": "mcq",
-          "prompt": "L’ADH agit sur la diurèse en favorisant :",
+          "type": "fill_words",
+          "prompt": "L’ADH favorise la ___ de l’eau par le tubule urinaire.",
           "options": [
-            "L’élimination du sodium",
-            "La réabsorption de l’eau par le tubule urinaire",
-            "La filtration glomérulaire",
-            "La sécrétion d’aldostérone"
+            "réabsorption",
+            "filtration",
+            "sécrétion"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’ADH freine la diurèse en favorisant la réabsorption de l’eau par le tubule urinaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Plus il y a d’ADH, plus l’eau retourne dans le sang, et moins on urine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q2",
@@ -1084,29 +1055,26 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q4",
-          "type": "mcq",
-          "prompt": "Une urine petite et très concentrée, avec diminution de la diurèse, correspond à une :",
+          "type": "fill_words",
+          "prompt": "Une urine peu abondante et très concentrée correspond à une ___.",
           "options": [
-            "Polyurie",
-            "Oligurie",
-            "Filtration nulle",
-            "Sécrétion tubulaire"
+            "oligurie",
+            "polyurie",
+            "anémie"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définitions associées aux deux cas de régulation de l’eau dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Oligurie : peu d’urine ; polyurie : beaucoup d’urine diluée."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q5",
-          "type": "mcq",
-          "prompt": "Après une ingestion importante d’eau, la sécrétion d’ADH :",
+          "type": "true_false",
+          "prompt": "Après une ingestion importante d’eau, la sécrétion d’ADH augmente fortement.",
           "options": [
-            "Augmente fortement",
-            "Diminue, ce qui réduit la réabsorption de l’eau",
-            "Reste toujours maximale",
-            "Est remplacée par l’aldostérone"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Interprétation du premier cas de régulation de l’eau."
+          "explanation": "Faux : elle diminue, ce qui réduit la réabsorption de l’eau ; l’excès d’eau est éliminé dans l’urine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p04_q6",
@@ -1175,16 +1143,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Aldostérone : hormone produite par la corticosurrénale, ou glande corticosurrénale.\nElle stimule la réabsorption du sodium au niveau du tubule urinaire.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q1",
-            "type": "mcq",
-            "prompt": "L’aldostérone est sécrétée par :",
+            "type": "true_false",
+            "prompt": "L’aldostérone est sécrétée par la glande corticosurrénale.",
             "options": [
-              "La posthypophyse",
-              "La glande corticosurrénale",
-              "Le foie",
-              "Le glomérule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’aldostérone est produite par la glande corticosurrénale."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’aldostérone règle la réabsorption du sodium par le rein."
           }
         },
         {
@@ -1217,16 +1183,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "La chaîne de régulation comporte trois maillons hormonaux.\n• La rénine, produite au niveau des reins, se combine à l’angiotensinogène du foie pour produire l’angiotensine.\n• L’angiotensine stimule la corticosurrénale, qui produit l’aldostérone agissant sur les tubules.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q3",
-            "type": "mcq",
-            "prompt": "L’angiotensinogène, précurseur de l’angiotensine, est produit par :",
+            "type": "fill_words",
+            "prompt": "L’angiotensinogène, précurseur de l’angiotensine, est produit par le ___.",
             "options": [
-              "Les reins",
-              "La corticosurrénale",
-              "Le foie",
-              "La posthypophyse"
+              "foie",
+              "rein",
+              "cœur"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’angiotensinogène est produit par le foie ; la rénine des reins le transforme en angiotensine."
+            "correctAnswerIndex": 0,
+            "explanation": "Le rein libère la rénine, qui transforme l’angiotensinogène venu du foie en angiotensine."
           }
         },
         {
@@ -1280,16 +1245,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "Un chien soumis à un régime dépourvu de sodium présente une hypersécrétion de la substance X, l’aldostérone.\nÀ l’inverse, un régime très salé entraîne la mise au repos de la sécrétion de cette substance.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q6",
-            "type": "mcq",
-            "prompt": "Un régime très salé entraîne, pour la sécrétion d’aldostérone :",
+            "type": "fill_words",
+            "prompt": "Un régime très salé met au ___ la sécrétion d’aldostérone.",
             "options": [
-              "Une hypersécrétion",
-              "Une mise au repos de la sécrétion",
-              "Aucun changement possible",
-              "Une sécrétion par la posthypophyse"
+              "repos",
+              "maximum",
+              "travail"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un régime très salé met la sécrétion d’aldostérone au repos ; un régime sans sodium la stimule."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec trop de sodium, l’organisme n’a pas besoin d’en réabsorber : l’aldostérone n’est plus sécrétée."
           }
         },
         {
@@ -1328,16 +1292,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q1",
-          "type": "mcq",
-          "prompt": "L’aldostérone est sécrétée par :",
+          "type": "true_false",
+          "prompt": "L’aldostérone est sécrétée par la glande corticosurrénale.",
           "options": [
-            "La posthypophyse",
-            "La glande corticosurrénale",
-            "Le foie",
-            "Le glomérule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’aldostérone est produite par la glande corticosurrénale."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’aldostérone règle la réabsorption du sodium par le rein."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q2",
@@ -1354,16 +1316,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q3",
-          "type": "mcq",
-          "prompt": "L’angiotensinogène, précurseur de l’angiotensine, est produit par :",
+          "type": "fill_words",
+          "prompt": "L’angiotensinogène, précurseur de l’angiotensine, est produit par le ___.",
           "options": [
-            "Les reins",
-            "La corticosurrénale",
-            "Le foie",
-            "La posthypophyse"
+            "foie",
+            "rein",
+            "cœur"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’angiotensinogène est produit par le foie ; la rénine des reins le transforme en angiotensine."
+          "correctAnswerIndex": 0,
+          "explanation": "Le rein libère la rénine, qui transforme l’angiotensinogène venu du foie en angiotensine."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q4",
@@ -1393,16 +1354,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q6",
-          "type": "mcq",
-          "prompt": "Un régime très salé entraîne, pour la sécrétion d’aldostérone :",
+          "type": "fill_words",
+          "prompt": "Un régime très salé met au ___ la sécrétion d’aldostérone.",
           "options": [
-            "Une hypersécrétion",
-            "Une mise au repos de la sécrétion",
-            "Aucun changement possible",
-            "Une sécrétion par la posthypophyse"
+            "repos",
+            "maximum",
+            "travail"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un régime très salé met la sécrétion d’aldostérone au repos ; un régime sans sodium la stimule."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec trop de sodium, l’organisme n’a pas besoin d’en réabsorber : l’aldostérone n’est plus sécrétée."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_relier",
@@ -1458,16 +1418,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "• Homéostasie : ensemble des régulations qui tendent à maintenir un équilibre dynamique de l’organisme.\nEn d’autres termes, c’est la constance du milieu intérieur : pH, glycémie, pression osmotique, eau et sodium.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q1",
-            "type": "mcq",
-            "prompt": "L’homéostasie désigne :",
+            "type": "fill_words",
+            "prompt": "La constance du milieu intérieur, maintenue par des régulations, s’appelle l’___.",
             "options": [
-              "La production de l’urine primitive",
-              "La constance du milieu intérieur maintenue par des régulations",
-              "La seule régulation du sodium",
-              "L’arrêt des échanges cellulaires"
+              "homéostasie",
+              "hémolyse",
+              "ovulation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition donnée à la fin de la partie sur la régulation du sodium et du pH."
+            "correctAnswerIndex": 0,
+            "explanation": "Le rein, avec l’ADH et l’aldostérone, participe à l’homéostasie."
           }
         },
         {
@@ -1500,16 +1459,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "En cas d’acidose, pH inférieur à 7,4, les poumons augmentent l’élimination du dioxyde de carbone par hyperventilation.\nLes reins éliminent en même temps des ions hydrogène dans l’urine pour ramener le pH à 7,4.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q3",
-            "type": "mcq",
-            "prompt": "En cas d’acidose, les reins participent à la correction en éliminant dans l’urine :",
+            "type": "fill_words",
+            "prompt": "En cas d’acidose, les reins éliminent dans l’urine des ions ___.",
             "options": [
-              "Des ions bicarbonate",
-              "Des ions hydrogène",
-              "Du glucose",
-              "De l’aldostérone"
+              "hydrogène",
+              "bicarbonate",
+              "calcium"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Mécanisme de régulation du pH en cas d’acidose."
+            "correctAnswerIndex": 0,
+            "explanation": "En éliminant des ions H+, le rein fait remonter le pH ; en cas d’alcalose, il élimine des bicarbonates."
           }
         },
         {
@@ -1542,16 +1500,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "paragraphText": "Piège : placer la valeur normale du pH plasmatique à 7 ou à 8.\nLa leçon compare l’acidose et l’alcalose à la valeur normale de 7,4, à laquelle les régulations ramènent le pH.",
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q5",
-            "type": "mcq",
-            "prompt": "La valeur normale du pH plasmatique visée par les régulations est :",
+            "type": "true_false",
+            "prompt": "La valeur normale du pH plasmatique est de 7,0.",
             "options": [
-              "6,4",
-              "7,0",
-              "7,4",
-              "8,0"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Seuil répété dans les deux cas de régulation du pH."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est de 7,4 ; le plasma est légèrement basique."
           }
         },
         {
@@ -1611,16 +1567,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q1",
-          "type": "mcq",
-          "prompt": "L’homéostasie désigne :",
+          "type": "fill_words",
+          "prompt": "La constance du milieu intérieur, maintenue par des régulations, s’appelle l’___.",
           "options": [
-            "La production de l’urine primitive",
-            "La constance du milieu intérieur maintenue par des régulations",
-            "La seule régulation du sodium",
-            "L’arrêt des échanges cellulaires"
+            "homéostasie",
+            "hémolyse",
+            "ovulation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition donnée à la fin de la partie sur la régulation du sodium et du pH."
+          "correctAnswerIndex": 0,
+          "explanation": "Le rein, avec l’ADH et l’aldostérone, participe à l’homéostasie."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q2",
@@ -1637,16 +1592,15 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q3",
-          "type": "mcq",
-          "prompt": "En cas d’acidose, les reins participent à la correction en éliminant dans l’urine :",
+          "type": "fill_words",
+          "prompt": "En cas d’acidose, les reins éliminent dans l’urine des ions ___.",
           "options": [
-            "Des ions bicarbonate",
-            "Des ions hydrogène",
-            "Du glucose",
-            "De l’aldostérone"
+            "hydrogène",
+            "bicarbonate",
+            "calcium"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Mécanisme de régulation du pH en cas d’acidose."
+          "correctAnswerIndex": 0,
+          "explanation": "En éliminant des ions H+, le rein fait remonter le pH ; en cas d’alcalose, il élimine des bicarbonates."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q4",
@@ -1663,16 +1617,14 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q5",
-          "type": "mcq",
-          "prompt": "La valeur normale du pH plasmatique visée par les régulations est :",
+          "type": "true_false",
+          "prompt": "La valeur normale du pH plasmatique est de 7,0.",
           "options": [
-            "6,4",
-            "7,0",
-            "7,4",
-            "8,0"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Seuil répété dans les deux cas de régulation du pH."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est de 7,4 ; le plasma est légèrement basique."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p06_q6",

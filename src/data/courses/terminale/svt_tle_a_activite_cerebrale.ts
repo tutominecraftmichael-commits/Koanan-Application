@@ -44,16 +44,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Lobes cérébraux : les aires cérébrales sont réparties dans quatre lobes, frontal, pariétal, occipital et temporal.\nChaque lobe regroupe des aires aux fonctions particulières.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q1",
-            "type": "mcq",
-            "prompt": "Combien de lobes répartissent les aires cérébrales ?",
+            "type": "true_false",
+            "prompt": "Les aires du cortex cérébral sont réparties dans quatre lobes.",
             "options": [
-              "Deux lobes",
-              "Trois lobes",
-              "Quatre lobes",
-              "Six lobes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon liste quatre lobes : frontal, pariétal, occipital et temporal."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les lobes frontal, pariétal, temporal et occipital."
           }
         },
         {
@@ -65,16 +63,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Aire motrice (aire de projection motrice) : aire localisée dans le lobe frontal, en avant du sillon de Rolando.\nElle intervient dans la commande des mouvements intentionnels.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q2",
-            "type": "mcq",
-            "prompt": "L'aire motrice intervient dans :",
+            "type": "fill_words",
+            "prompt": "L’aire motrice commande les mouvements ___.",
             "options": [
-              "La compréhension des mots écrits",
-              "La commande des mouvements intentionnels",
-              "L'audition",
-              "La mémorisation des souvenirs anciens"
+              "intentionnels",
+              "réflexes",
+              "digestifs"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le rôle donné dans la leçon pour l'aire motrice du lobe frontal."
+            "correctAnswerIndex": 0,
+            "explanation": "L’aire motrice commande les mouvements voulus ; l’aire psychomotrice les coordonne."
           }
         },
         {
@@ -107,16 +104,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Les principales aires motrices sont situées en avant du sillon de Rolando.\nLes aires de la sensibilité sont, elles, situées en arrière de ce sillon : c'est le grand partage du cortex.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q4",
-            "type": "mcq",
-            "prompt": "Les aires motrices sont situées par rapport au sillon de Rolando :",
+            "type": "fill_words",
+            "prompt": "Les aires motrices sont situées en ___ du sillon de Rolando.",
             "options": [
-              "En arrière",
-              "En avant",
-              "Uniquement en dessous",
-              "Dans le cervelet"
+              "avant",
+              "arrière",
+              "bas"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon place les aires motrices en avant du sillon de Rolando et les aires de la sensibilité en arrière."
+            "correctAnswerIndex": 0,
+            "explanation": "Les aires motrices sont dans le lobe frontal, en avant du sillon de Rolando ; les aires de la sensibilité générale sont en arrière."
           }
         },
         {
@@ -197,29 +193,26 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q1",
-          "type": "mcq",
-          "prompt": "Combien de lobes répartissent les aires cérébrales ?",
+          "type": "true_false",
+          "prompt": "Les aires du cortex cérébral sont réparties dans quatre lobes.",
           "options": [
-            "Deux lobes",
-            "Trois lobes",
-            "Quatre lobes",
-            "Six lobes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon liste quatre lobes : frontal, pariétal, occipital et temporal."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les lobes frontal, pariétal, temporal et occipital."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q2",
-          "type": "mcq",
-          "prompt": "L'aire motrice intervient dans :",
+          "type": "fill_words",
+          "prompt": "L’aire motrice commande les mouvements ___.",
           "options": [
-            "La compréhension des mots écrits",
-            "La commande des mouvements intentionnels",
-            "L'audition",
-            "La mémorisation des souvenirs anciens"
+            "intentionnels",
+            "réflexes",
+            "digestifs"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le rôle donné dans la leçon pour l'aire motrice du lobe frontal."
+          "correctAnswerIndex": 0,
+          "explanation": "L’aire motrice commande les mouvements voulus ; l’aire psychomotrice les coordonne."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q3",
@@ -236,16 +229,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q4",
-          "type": "mcq",
-          "prompt": "Les aires motrices sont situées par rapport au sillon de Rolando :",
+          "type": "fill_words",
+          "prompt": "Les aires motrices sont situées en ___ du sillon de Rolando.",
           "options": [
-            "En arrière",
-            "En avant",
-            "Uniquement en dessous",
-            "Dans le cervelet"
+            "avant",
+            "arrière",
+            "bas"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon place les aires motrices en avant du sillon de Rolando et les aires de la sensibilité en arrière."
+          "correctAnswerIndex": 0,
+          "explanation": "Les aires motrices sont dans le lobe frontal, en avant du sillon de Rolando ; les aires de la sensibilité générale sont en arrière."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p01_q5",
@@ -327,16 +319,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Aires visuelle et psycho-visuelle : aires du lobe occipital, en relation avec l'œil.\nElles permettent de voir, de reconnaître les objets et de lire et comprendre des textes écrits dans sa langue.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q1",
-            "type": "mcq",
-            "prompt": "Les aires visuelle et psycho-visuelle sont localisées dans :",
+            "type": "true_false",
+            "prompt": "Les aires visuelle et psycho-visuelle se trouvent dans le lobe frontal.",
             "options": [
-              "Le lobe frontal",
-              "Le lobe temporal",
-              "Le lobe occipital",
-              "Le lobe pariétal"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon les localise dans le lobe occipital."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles se trouvent dans le lobe occipital, à l’arrière du cerveau."
           }
         },
         {
@@ -348,16 +338,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Aires auditive et psycho-auditive : aires du lobe temporal, en relation avec l'oreille interne.\nElles permettent l'audition et la compréhension des mots entendus.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q2",
-            "type": "mcq",
-            "prompt": "L'audition et la compréhension des mots entendus dépendent des aires :",
+            "type": "fill_words",
+            "prompt": "Les aires auditive et psycho-auditive, qui permettent d’entendre et de comprendre les mots, sont dans le lobe ___.",
             "options": [
-              "Visuelle et psycho-visuelle",
-              "Auditive et psycho-auditive, dans le lobe temporal",
-              "Motrice et psychomotrice",
-              "Olfactive et gustative"
+              "temporal",
+              "occipital",
+              "frontal"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ce sont les aires auditive et psycho-auditive du lobe temporal, en relation avec l'oreille interne."
+            "correctAnswerIndex": 0,
+            "explanation": "Le lobe temporal, sur le côté du cerveau, abrite les aires de l’audition."
           }
         },
         {
@@ -369,16 +358,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "L'aire visuelle permet de voir, tandis que l'aire psycho-visuelle permet de reconnaître ce qui est vu.\nC'est pourquoi une lésion psycho-visuelle peut laisser la vue tout en empêchant la reconnaissance des personnes, par exemple après une commotion cérébrale.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q3",
-            "type": "mcq",
-            "prompt": "Reconnaître les membres de sa famille parmi des visiteurs relève surtout de :",
+            "type": "fill_words",
+            "prompt": "Reconnaître les membres de sa famille parmi des visiteurs relève surtout de l’aire psycho-___.",
             "options": [
-              "L'aire motrice",
-              "L'aire d'articulation du langage verbal",
-              "L'aire psycho-visuelle",
-              "L'aire auditive"
+              "visuelle",
+              "motrice",
+              "auditive"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ne plus reconnaître ses proches tout en voyant traduit une lésion de l'aire psycho-visuelle."
+            "correctAnswerIndex": 0,
+            "explanation": "L’aire visuelle reçoit l’image ; l’aire psycho-visuelle l’interprète et permet de reconnaître les visages."
           }
         },
         {
@@ -480,42 +468,38 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q1",
-          "type": "mcq",
-          "prompt": "Les aires visuelle et psycho-visuelle sont localisées dans :",
+          "type": "true_false",
+          "prompt": "Les aires visuelle et psycho-visuelle se trouvent dans le lobe frontal.",
           "options": [
-            "Le lobe frontal",
-            "Le lobe temporal",
-            "Le lobe occipital",
-            "Le lobe pariétal"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon les localise dans le lobe occipital."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles se trouvent dans le lobe occipital, à l’arrière du cerveau."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q2",
-          "type": "mcq",
-          "prompt": "L'audition et la compréhension des mots entendus dépendent des aires :",
+          "type": "fill_words",
+          "prompt": "Les aires auditive et psycho-auditive, qui permettent d’entendre et de comprendre les mots, sont dans le lobe ___.",
           "options": [
-            "Visuelle et psycho-visuelle",
-            "Auditive et psycho-auditive, dans le lobe temporal",
-            "Motrice et psychomotrice",
-            "Olfactive et gustative"
+            "temporal",
+            "occipital",
+            "frontal"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ce sont les aires auditive et psycho-auditive du lobe temporal, en relation avec l'oreille interne."
+          "correctAnswerIndex": 0,
+          "explanation": "Le lobe temporal, sur le côté du cerveau, abrite les aires de l’audition."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q3",
-          "type": "mcq",
-          "prompt": "Reconnaître les membres de sa famille parmi des visiteurs relève surtout de :",
+          "type": "fill_words",
+          "prompt": "Reconnaître les membres de sa famille parmi des visiteurs relève surtout de l’aire psycho-___.",
           "options": [
-            "L'aire motrice",
-            "L'aire d'articulation du langage verbal",
-            "L'aire psycho-visuelle",
-            "L'aire auditive"
+            "visuelle",
+            "motrice",
+            "auditive"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ne plus reconnaître ses proches tout en voyant traduit une lésion de l'aire psycho-visuelle."
+          "correctAnswerIndex": 0,
+          "explanation": "L’aire visuelle reçoit l’image ; l’aire psycho-visuelle l’interprète et permet de reconnaître les visages."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p02_q4",
@@ -610,16 +594,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Mouvement volontaire : mouvement qui succède à une intention, comme saisir un objet placé devant soi.\nLe sujet prend la décision de saisir : sa volonté intervient, ce qui distingue ce mouvement d'un simple réflexe.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q1",
-            "type": "mcq",
-            "prompt": "Un mouvement volontaire se caractérise par le fait qu'il :",
+            "type": "fill_words",
+            "prompt": "Un mouvement volontaire succède toujours à une ___.",
             "options": [
-              "Succède à une intention",
-              "Est toujours inconscient",
-              "Ne fait intervenir aucun muscle",
-              "Est commandé uniquement par la moelle épinière"
+              "intention",
+              "chute",
+              "infection"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte définit la saisie comme un mouvement qui succède à une intention de saisir."
+            "explanation": "Le sujet décide d’abord d’agir : c’est ce qui distingue le mouvement volontaire du réflexe."
           }
         },
         {
@@ -652,16 +635,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "À la surface des aires d'association du cortex cérébral, on enregistre une activité électrique appelée potentiel de préparation, ou de disponibilité.\nElle apparaît 0,8 s avant le mouvement, pendant la phase préparatoire.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q3",
-            "type": "mcq",
-            "prompt": "Le potentiel de préparation est enregistré :",
+            "type": "true_false",
+            "prompt": "Le potentiel de préparation est enregistré environ 0,8 seconde avant le mouvement volontaire.",
             "options": [
-              "0,8 s après le mouvement",
-              "0,8 s avant le mouvement",
-              "Uniquement pendant le sommeil",
-              "Dans les muscles du bras"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise : 0,8 s avant le mouvement, à la surface des aires d'association."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le cerveau prépare le mouvement avant même qu’il commence."
           }
         },
         {
@@ -694,16 +675,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer au cortex préfrontal la seule exécution musculaire.\nSes lésions entraînent une diminution de l'initiative motrice, de l'attention et de l'imagination : il intervient donc en amont du mouvement.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q5",
-            "type": "mcq",
-            "prompt": "Des lésions du cortex préfrontal entraînent :",
+            "type": "fill_words",
+            "prompt": "Des lésions du cortex ___ diminuent l’initiative motrice, l’attention et l’imagination.",
             "options": [
-              "Une paralysie complète des jambes",
-              "Une diminution de l'initiative motrice, de l'attention et de l'imagination",
-              "Une perte de l'audition",
-              "Une amélioration de la mémoire"
+              "préfrontal",
+              "occipital",
+              "auditif"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la conséquence rapportée dans le texte de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Le cortex préfrontal intervient dans la décision d’agir : lésé, il réduit l’initiative motrice."
           }
         },
         {
@@ -763,16 +743,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q1",
-          "type": "mcq",
-          "prompt": "Un mouvement volontaire se caractérise par le fait qu'il :",
+          "type": "fill_words",
+          "prompt": "Un mouvement volontaire succède toujours à une ___.",
           "options": [
-            "Succède à une intention",
-            "Est toujours inconscient",
-            "Ne fait intervenir aucun muscle",
-            "Est commandé uniquement par la moelle épinière"
+            "intention",
+            "chute",
+            "infection"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte définit la saisie comme un mouvement qui succède à une intention de saisir."
+          "explanation": "Le sujet décide d’abord d’agir : c’est ce qui distingue le mouvement volontaire du réflexe."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q2",
@@ -789,16 +768,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q3",
-          "type": "mcq",
-          "prompt": "Le potentiel de préparation est enregistré :",
+          "type": "true_false",
+          "prompt": "Le potentiel de préparation est enregistré environ 0,8 seconde avant le mouvement volontaire.",
           "options": [
-            "0,8 s après le mouvement",
-            "0,8 s avant le mouvement",
-            "Uniquement pendant le sommeil",
-            "Dans les muscles du bras"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise : 0,8 s avant le mouvement, à la surface des aires d'association."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le cerveau prépare le mouvement avant même qu’il commence."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q4",
@@ -815,16 +792,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q5",
-          "type": "mcq",
-          "prompt": "Des lésions du cortex préfrontal entraînent :",
+          "type": "fill_words",
+          "prompt": "Des lésions du cortex ___ diminuent l’initiative motrice, l’attention et l’imagination.",
           "options": [
-            "Une paralysie complète des jambes",
-            "Une diminution de l'initiative motrice, de l'attention et de l'imagination",
-            "Une perte de l'audition",
-            "Une amélioration de la mémoire"
+            "préfrontal",
+            "occipital",
+            "auditif"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la conséquence rapportée dans le texte de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Le cortex préfrontal intervient dans la décision d’agir : lésé, il réduit l’initiative motrice."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p03_q6",
@@ -893,16 +869,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Latéralisation : choix du bras à utiliser pour exécuter le mouvement.\nC'est l'un des paramètres programmés avant l'exécution, avec la distance, la direction et la force.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q1",
-            "type": "mcq",
-            "prompt": "La latéralisation désigne :",
+            "type": "fill_words",
+            "prompt": "Le choix du bras à utiliser pour faire un mouvement s’appelle la ___.",
             "options": [
-              "Le côté du cerveau qui voit l'objet",
-              "Le bras à utiliser",
-              "La force du muscle après le mouvement",
-              "La position du cervelet"
+              "latéralisation",
+              "myélinisation",
+              "digestion"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit la latéralisation comme le bras à utiliser."
+            "correctAnswerIndex": 0,
+            "explanation": "La latéralisation est l’un des paramètres programmés du mouvement, avec la force à exercer."
           }
         },
         {
@@ -977,16 +952,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que la phase de programmation est la dernière phase est faux.\nL'ordre est préparation, programmation, puis exécution.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q5",
-            "type": "mcq",
-            "prompt": "L'affirmation « la phase de programmation est la dernière phase de la motricité volontaire » est :",
+            "type": "true_false",
+            "prompt": "La programmation est la dernière phase de la motricité volontaire.",
             "options": [
-              "Vraie",
-              "Vraie seulement pour la saisie",
-              "Sans objet",
-              "Fausse, la dernière phase est l'exécution"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La programmation précède l'exécution, qui est la dernière phase."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la dernière phase est l’exécution ; l’ordre est préparation, programmation, exécution."
           }
         },
         {
@@ -998,16 +971,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Le cortex pariétal postérieur traite l'information sensorielle liée à la représentation de l'espace.\nIl aide ainsi à régler la distance et la direction du geste vers l'objet localisé.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q6",
-            "type": "mcq",
-            "prompt": "La représentation de l'espace pendant la programmation est traitée par :",
+            "type": "fill_words",
+            "prompt": "Pendant la programmation, la représentation de l’espace est traitée par le cortex ___ postérieur.",
             "options": [
-              "Le cortex pariétal postérieur",
-              "L'aire motrice supplémentaire",
-              "Le cortex prémoteur",
-              "La moelle épinière"
+              "pariétal",
+              "frontal",
+              "occipital"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le rôle attribué au cortex pariétal postérieur dans la phase de programmation."
+            "explanation": "Le cortex pariétal postérieur situe l’objet et le corps dans l’espace."
           }
         },
         {
@@ -1046,16 +1018,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q1",
-          "type": "mcq",
-          "prompt": "La latéralisation désigne :",
+          "type": "fill_words",
+          "prompt": "Le choix du bras à utiliser pour faire un mouvement s’appelle la ___.",
           "options": [
-            "Le côté du cerveau qui voit l'objet",
-            "Le bras à utiliser",
-            "La force du muscle après le mouvement",
-            "La position du cervelet"
+            "latéralisation",
+            "myélinisation",
+            "digestion"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit la latéralisation comme le bras à utiliser."
+          "correctAnswerIndex": 0,
+          "explanation": "La latéralisation est l’un des paramètres programmés du mouvement, avec la force à exercer."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q2",
@@ -1098,29 +1069,26 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q5",
-          "type": "mcq",
-          "prompt": "L'affirmation « la phase de programmation est la dernière phase de la motricité volontaire » est :",
+          "type": "true_false",
+          "prompt": "La programmation est la dernière phase de la motricité volontaire.",
           "options": [
-            "Vraie",
-            "Vraie seulement pour la saisie",
-            "Sans objet",
-            "Fausse, la dernière phase est l'exécution"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La programmation précède l'exécution, qui est la dernière phase."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la dernière phase est l’exécution ; l’ordre est préparation, programmation, exécution."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p04_q6",
-          "type": "mcq",
-          "prompt": "La représentation de l'espace pendant la programmation est traitée par :",
+          "type": "fill_words",
+          "prompt": "Pendant la programmation, la représentation de l’espace est traitée par le cortex ___ postérieur.",
           "options": [
-            "Le cortex pariétal postérieur",
-            "L'aire motrice supplémentaire",
-            "Le cortex prémoteur",
-            "La moelle épinière"
+            "pariétal",
+            "frontal",
+            "occipital"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le rôle attribué au cortex pariétal postérieur dans la phase de programmation."
+          "explanation": "Le cortex pariétal postérieur situe l’objet et le corps dans l’espace."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p04_relier",
@@ -1177,16 +1145,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "• Mémoire explicite : mémoire constituée de nos souvenirs autobiographiques.\nC'est elle qui est dévastée chez H. M. après la lésion de l'hippocampe.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q1",
-            "type": "mcq",
-            "prompt": "La mémoire explicite est constituée :",
+            "type": "fill_words",
+            "prompt": "Nos souvenirs autobiographiques forment la mémoire ___.",
             "options": [
-              "Des gestes appris",
-              "De nos souvenirs autobiographiques",
-              "Des réflexes uniquement",
-              "Des mots d'une conversation en cours seulement"
+              "explicite",
+              "implicite",
+              "musculaire"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit la mémoire explicite par les souvenirs autobiographiques."
+            "correctAnswerIndex": 0,
+            "explanation": "La mémoire explicite garde les souvenirs qu’on peut raconter ; la mémoire implicite garde les savoir-faire."
           }
         },
         {
@@ -1240,16 +1207,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Certaines structures, tels que l'hippocampe du système limbique et le cortex, sont impliquées dans la mémoire.\nLa lésion de l'hippocampe chez H. M. illustre ce rôle de façon spectaculaire.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelles structures la leçon dit-elle impliquées dans la mémoire ?",
+            "type": "fill_words",
+            "prompt": "La mémoire fait intervenir le cortex et l’___ du système limbique.",
             "options": [
-              "Le cervelet seul",
-              "Les nerfs rachidiens",
-              "L'hippocampe du système limbique et le cortex",
-              "La moelle épinière"
+              "hippocampe",
+              "œsophage",
+              "estomac"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Hippocampe du système limbique et cortex sont les structures citées."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hippocampe, dans le système limbique, joue un rôle clé dans la formation des nouveaux souvenirs."
           }
         },
         {
@@ -1282,16 +1248,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Pour tester H. M., on lui demande de dessiner les contours d'une étoile sans croiser les lignes, en regardant la figure et ses mains dans un miroir.\nSes performances sont normales et s'améliorent chaque jour, preuve d'une mémoire implicite préservée, même s'il oublie avoir déjà pratiqué la tâche.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q6",
-            "type": "mcq",
-            "prompt": "L'amélioration quotidienne de H. M. à la tâche de l'étoile montre que :",
+            "type": "true_false",
+            "prompt": "Le patient H. M., qui ne peut plus former de nouveaux souvenirs, progresse pourtant chaque jour à une tâche de dessin : sa mémoire implicite est donc relativement préservée.",
             "options": [
-              "Sa mémoire explicite est intacte",
-              "Sa mémoire implicite est relativement préservée",
-              "Son hippocampe est guéri",
-              "Sa mémoire à court terme est abolie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'apprentissage de la tâche progresse sans souvenir conscient : c'est la mémoire implicite, relativement préservée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il ne se souvient pas d’avoir fait l’exercice, mais son savoir-faire s’améliore."
           }
         },
         {
@@ -1330,16 +1294,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q1",
-          "type": "mcq",
-          "prompt": "La mémoire explicite est constituée :",
+          "type": "fill_words",
+          "prompt": "Nos souvenirs autobiographiques forment la mémoire ___.",
           "options": [
-            "Des gestes appris",
-            "De nos souvenirs autobiographiques",
-            "Des réflexes uniquement",
-            "Des mots d'une conversation en cours seulement"
+            "explicite",
+            "implicite",
+            "musculaire"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit la mémoire explicite par les souvenirs autobiographiques."
+          "correctAnswerIndex": 0,
+          "explanation": "La mémoire explicite garde les souvenirs qu’on peut raconter ; la mémoire implicite garde les savoir-faire."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q2",
@@ -1369,16 +1332,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelles structures la leçon dit-elle impliquées dans la mémoire ?",
+          "type": "fill_words",
+          "prompt": "La mémoire fait intervenir le cortex et l’___ du système limbique.",
           "options": [
-            "Le cervelet seul",
-            "Les nerfs rachidiens",
-            "L'hippocampe du système limbique et le cortex",
-            "La moelle épinière"
+            "hippocampe",
+            "œsophage",
+            "estomac"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Hippocampe du système limbique et cortex sont les structures citées."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hippocampe, dans le système limbique, joue un rôle clé dans la formation des nouveaux souvenirs."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q5",
@@ -1395,16 +1357,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p05_q6",
-          "type": "mcq",
-          "prompt": "L'amélioration quotidienne de H. M. à la tâche de l'étoile montre que :",
+          "type": "true_false",
+          "prompt": "Le patient H. M., qui ne peut plus former de nouveaux souvenirs, progresse pourtant chaque jour à une tâche de dessin : sa mémoire implicite est donc relativement préservée.",
           "options": [
-            "Sa mémoire explicite est intacte",
-            "Sa mémoire implicite est relativement préservée",
-            "Son hippocampe est guéri",
-            "Sa mémoire à court terme est abolie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'apprentissage de la tâche progresse sans souvenir conscient : c'est la mémoire implicite, relativement préservée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il ne se souvient pas d’avoir fait l’exercice, mais son savoir-faire s’améliore."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p05_relier",
@@ -1481,16 +1441,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Lors de l'acquisition, l'information persiste, pour la mémoire à court terme, dans des circuits neuroniques fermés.\nCes circuits réverbérants sont capables de réinjections itératives, c'est-à-dire répétitives, d'une même information.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q2",
-            "type": "mcq",
-            "prompt": "Pendant l'acquisition, l'information à court terme persiste dans :",
+            "type": "fill_words",
+            "prompt": "Pendant l’acquisition, l’information persiste dans des circuits neuroniques fermés, dits ___.",
             "options": [
-              "Les muscles",
-              "Des circuits neuroniques fermés, ou circuits réverbérants",
-              "Le liquide céphalo-rachidien uniquement",
-              "Les nerfs crâniens"
+              "réverbérants",
+              "réflexes",
+              "sanguins"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le mécanisme décrit pour l'acquisition dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans les circuits réverbérants, l’influx tourne en boucle : c’est la mémoire à court terme."
           }
         },
         {
@@ -1502,16 +1461,14 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "La consolidation des informations dans la mémoire à long terme exige la mise en place de nouveaux circuits neuroniques.\nSans consolidation, les informations enregistrées peuvent disparaître.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q3",
-            "type": "mcq",
-            "prompt": "La consolidation en mémoire à long terme exige :",
+            "type": "true_false",
+            "prompt": "La consolidation en mémoire à long terme se fait sans aucun changement dans les neurones.",
             "options": [
-              "La destruction des anciens circuits",
-              "Aucun changement dans les neurones",
-              "La mise en place de nouveaux circuits neuroniques",
-              "L'oubli immédiat"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que la consolidation exige de nouveaux circuits neuroniques."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle exige la mise en place de nouveaux circuits neuroniques, grâce à des protéines spécifiques."
           }
         },
         {
@@ -1565,16 +1522,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
           "paragraphText": "Lors de la restitution, un message solliciteur est orienté vers les structures de stockage.\nIl déclencherait la décomposition de la protéine spécifique, qui libèrerait un médiateur chimique du réseau neuronal concerné : le souvenir revient.",
           "exercise": {
             "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q6",
-            "type": "mcq",
-            "prompt": "La restitution du souvenir est aussi appelée :",
+            "type": "fill_words",
+            "prompt": "La restitution du souvenir est aussi appelée phase de ___.",
             "options": [
-              "Phase d'exécution",
-              "Phase de remémoration",
-              "Phase préparatoire",
-              "Phase d'alarme"
+              "remémoration",
+              "programmation",
+              "consolidation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon nomme la restitution « phase de remémoration »."
+            "correctAnswerIndex": 0,
+            "explanation": "Le mécanisme mnésique : acquisition, consolidation, puis restitution (remémoration)."
           }
         },
         {
@@ -1626,29 +1582,26 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q2",
-          "type": "mcq",
-          "prompt": "Pendant l'acquisition, l'information à court terme persiste dans :",
+          "type": "fill_words",
+          "prompt": "Pendant l’acquisition, l’information persiste dans des circuits neuroniques fermés, dits ___.",
           "options": [
-            "Les muscles",
-            "Des circuits neuroniques fermés, ou circuits réverbérants",
-            "Le liquide céphalo-rachidien uniquement",
-            "Les nerfs crâniens"
+            "réverbérants",
+            "réflexes",
+            "sanguins"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le mécanisme décrit pour l'acquisition dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans les circuits réverbérants, l’influx tourne en boucle : c’est la mémoire à court terme."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q3",
-          "type": "mcq",
-          "prompt": "La consolidation en mémoire à long terme exige :",
+          "type": "true_false",
+          "prompt": "La consolidation en mémoire à long terme se fait sans aucun changement dans les neurones.",
           "options": [
-            "La destruction des anciens circuits",
-            "Aucun changement dans les neurones",
-            "La mise en place de nouveaux circuits neuroniques",
-            "L'oubli immédiat"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que la consolidation exige de nouveaux circuits neuroniques."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle exige la mise en place de nouveaux circuits neuroniques, grâce à des protéines spécifiques."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q4",
@@ -1678,16 +1631,15 @@ export const SVT_TLE_A_L02_ACTIVITE_CEREBRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_q6",
-          "type": "mcq",
-          "prompt": "La restitution du souvenir est aussi appelée :",
+          "type": "fill_words",
+          "prompt": "La restitution du souvenir est aussi appelée phase de ___.",
           "options": [
-            "Phase d'exécution",
-            "Phase de remémoration",
-            "Phase préparatoire",
-            "Phase d'alarme"
+            "remémoration",
+            "programmation",
+            "consolidation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon nomme la restitution « phase de remémoration »."
+          "correctAnswerIndex": 0,
+          "explanation": "Le mécanisme mnésique : acquisition, consolidation, puis restitution (remémoration)."
         },
         {
           "id": "terminale_a1_svt_l02_activite_cerebrale_p06_relier",

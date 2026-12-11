@@ -44,16 +44,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Les transformations du crâne et du cerveau sont progressives, des australopithèques jusqu'aux Homo sapiens.\nIl s'agit d'une augmentation progressive de la boîte crânienne et du volume du cerveau, pas d'un changement brutal.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q1",
-            "type": "mcq",
-            "prompt": "Le passage des australopithèques aux Homo sapiens se caractérise par :",
+            "type": "true_false",
+            "prompt": "Des australopithèques aux Homo sapiens, le volume de la boîte crânienne et du cerveau augmente progressivement.",
             "options": [
-              "Une diminution du volume du cerveau",
-              "Une augmentation progressive de la boîte crânienne et du volume du cerveau",
-              "Un crâne sans modification",
-              "Une disparition du cerveau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Des australopithèques aux Homo sapiens, la boîte crânienne et le volume du cerveau augmentent progressivement."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le cerveau grossit et ses circonvolutions se multiplient au cours de l’évolution de la lignée humaine."
           }
         },
         {
@@ -86,16 +84,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Le cerveau présente une vascularisation accentuée au fil de l'évolution.\nLe nombre de vaisseaux sanguins, faible au départ, augmente avec de plus en plus de ramifications, et le nombre de circonvolutions cérébrales augmente aussi.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q3",
-            "type": "mcq",
-            "prompt": "L'évolution du cerveau s'accompagne d'une augmentation :",
+            "type": "fill_words",
+            "prompt": "L’évolution du cerveau s’accompagne d’une augmentation du nombre de ___ sanguins et de leurs ramifications.",
             "options": [
-              "Du nombre de vaisseaux sanguins et de leurs ramifications",
-              "Uniquement de la taille des os du crâne",
-              "Du nombre de dents",
-              "De la courbure de la colonne"
+              "vaisseaux",
+              "groupes",
+              "globules"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'analyse des résultats parle d'une vascularisation accentuée et de ramifications de plus en plus nombreuses."
+            "explanation": "Un cerveau plus gros et plus actif est mieux irrigué : les vaisseaux sanguins se multiplient et se ramifient."
           }
         },
         {
@@ -128,16 +125,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "On peut mettre en relation la taille du cerveau et l'intelligence au cours de l'évolution humaine.\nDes australopithèques aux Homo sapiens, l'augmentation de la taille du cerveau accompagne le développement des capacités intellectuelles.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q5",
-            "type": "mcq",
-            "prompt": "Au cours de l'évolution de la lignée humaine, des australopithèques aux Homo sapiens, plus la taille du cerveau augmente :",
+            "type": "fill_words",
+            "prompt": "Des australopithèques aux Homo sapiens, plus la taille du cerveau augmente, plus l’___ est grande.",
             "options": [
-              "Plus l'intelligence diminue",
-              "Plus l'intelligence est grande",
-              "Moins il y a de circonvolutions",
-              "Plus la stature diminue"
+              "intelligence",
+              "agressivité",
+              "immobilité"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dans la lignée humaine, l'augmentation du volume cérébral accompagne le développement des capacités intellectuelles (on ne compare pas ainsi deux individus d'une même espèce)."
+            "correctAnswerIndex": 0,
+            "explanation": "L’augmentation du volume du cerveau va de pair avec le développement de l’intelligence."
           }
         },
         {
@@ -197,16 +193,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q1",
-          "type": "mcq",
-          "prompt": "Le passage des australopithèques aux Homo sapiens se caractérise par :",
+          "type": "true_false",
+          "prompt": "Des australopithèques aux Homo sapiens, le volume de la boîte crânienne et du cerveau augmente progressivement.",
           "options": [
-            "Une diminution du volume du cerveau",
-            "Une augmentation progressive de la boîte crânienne et du volume du cerveau",
-            "Un crâne sans modification",
-            "Une disparition du cerveau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Des australopithèques aux Homo sapiens, la boîte crânienne et le volume du cerveau augmentent progressivement."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le cerveau grossit et ses circonvolutions se multiplient au cours de l’évolution de la lignée humaine."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q2",
@@ -223,16 +217,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q3",
-          "type": "mcq",
-          "prompt": "L'évolution du cerveau s'accompagne d'une augmentation :",
+          "type": "fill_words",
+          "prompt": "L’évolution du cerveau s’accompagne d’une augmentation du nombre de ___ sanguins et de leurs ramifications.",
           "options": [
-            "Du nombre de vaisseaux sanguins et de leurs ramifications",
-            "Uniquement de la taille des os du crâne",
-            "Du nombre de dents",
-            "De la courbure de la colonne"
+            "vaisseaux",
+            "groupes",
+            "globules"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'analyse des résultats parle d'une vascularisation accentuée et de ramifications de plus en plus nombreuses."
+          "explanation": "Un cerveau plus gros et plus actif est mieux irrigué : les vaisseaux sanguins se multiplient et se ramifient."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q4",
@@ -249,16 +242,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q5",
-          "type": "mcq",
-          "prompt": "Au cours de l'évolution de la lignée humaine, des australopithèques aux Homo sapiens, plus la taille du cerveau augmente :",
+          "type": "fill_words",
+          "prompt": "Des australopithèques aux Homo sapiens, plus la taille du cerveau augmente, plus l’___ est grande.",
           "options": [
-            "Plus l'intelligence diminue",
-            "Plus l'intelligence est grande",
-            "Moins il y a de circonvolutions",
-            "Plus la stature diminue"
+            "intelligence",
+            "agressivité",
+            "immobilité"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dans la lignée humaine, l'augmentation du volume cérébral accompagne le développement des capacités intellectuelles (on ne compare pas ainsi deux individus d'une même espèce)."
+          "correctAnswerIndex": 0,
+          "explanation": "L’augmentation du volume du cerveau va de pair avec le développement de l’intelligence."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p01_q6",
@@ -326,16 +318,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "La colonne vertébrale compte une seule courbure chez le chimpanzé (gorille).\nChez l'Homme, elle présente 4 courbures.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q1",
-            "type": "mcq",
-            "prompt": "La colonne vertébrale de l'Homme présente :",
+            "type": "fill_words",
+            "prompt": "La colonne vertébrale de l’Homme présente ___ courbures.",
             "options": [
-              "Une courbure",
-              "2 courbures",
-              "4 courbures",
-              "Aucune courbure"
+              "quatre",
+              "deux",
+              "trois"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Chez l'Homme, la colonne vertébrale a 4 courbures ; chez le chimpanzé, une seule."
+            "correctAnswerIndex": 0,
+            "explanation": "Ces quatre courbures sont une adaptation à la station debout ; le chimpanzé n’en a qu’une."
           }
         },
         {
@@ -347,16 +338,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Le bassin du chimpanzé est étroit et allongé.\nCelui de l'Homme est large et court : la forme du bassin fait partie des modifications de la stature.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q2",
-            "type": "mcq",
-            "prompt": "Le bassin de l'Homme est :",
+            "type": "fill_words",
+            "prompt": "Le bassin de l’Homme est large et ___.",
             "options": [
-              "Étroit et allongé",
-              "Large et court",
-              "Identique à celui du chimpanzé",
-              "Absent"
+              "court",
+              "allongé",
+              "pointu"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la ligne bassin du tableau comparatif de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Un bassin large et court soutient les organes en station debout ; celui du chimpanzé est étroit et allongé."
           }
         },
         {
@@ -389,16 +379,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Piège classique du tableau : attribuer les 4 courbures au chimpanzé et la courbure unique à l'Homme.\nC'est l'inverse : une courbure chez le chimpanzé, 4 courbures chez l'Homme.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q4",
-            "type": "mcq",
-            "prompt": "Chez le chimpanzé (gorille), la colonne vertébrale présente :",
+            "type": "true_false",
+            "prompt": "Chez le chimpanzé, la colonne vertébrale présente quatre courbures, comme chez l’Homme.",
             "options": [
-              "4 courbures",
-              "Une courbure",
-              "3 courbures",
-              "Une voûte plantaire développée"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Une seule courbure chez le chimpanzé, 4 courbures chez l'Homme."
+            "explanation": "Faux : chez le chimpanzé, la colonne vertébrale ne présente qu’une seule courbure."
           }
         },
         {
@@ -479,29 +467,27 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q1",
-          "type": "mcq",
-          "prompt": "La colonne vertébrale de l'Homme présente :",
+          "type": "fill_words",
+          "prompt": "La colonne vertébrale de l’Homme présente ___ courbures.",
           "options": [
-            "Une courbure",
-            "2 courbures",
-            "4 courbures",
-            "Aucune courbure"
+            "quatre",
+            "deux",
+            "trois"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Chez l'Homme, la colonne vertébrale a 4 courbures ; chez le chimpanzé, une seule."
+          "correctAnswerIndex": 0,
+          "explanation": "Ces quatre courbures sont une adaptation à la station debout ; le chimpanzé n’en a qu’une."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q2",
-          "type": "mcq",
-          "prompt": "Le bassin de l'Homme est :",
+          "type": "fill_words",
+          "prompt": "Le bassin de l’Homme est large et ___.",
           "options": [
-            "Étroit et allongé",
-            "Large et court",
-            "Identique à celui du chimpanzé",
-            "Absent"
+            "court",
+            "allongé",
+            "pointu"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la ligne bassin du tableau comparatif de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Un bassin large et court soutient les organes en station debout ; celui du chimpanzé est étroit et allongé."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q3",
@@ -518,16 +504,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q4",
-          "type": "mcq",
-          "prompt": "Chez le chimpanzé (gorille), la colonne vertébrale présente :",
+          "type": "true_false",
+          "prompt": "Chez le chimpanzé, la colonne vertébrale présente quatre courbures, comme chez l’Homme.",
           "options": [
-            "4 courbures",
-            "Une courbure",
-            "3 courbures",
-            "Une voûte plantaire développée"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Une seule courbure chez le chimpanzé, 4 courbures chez l'Homme."
+          "explanation": "Faux : chez le chimpanzé, la colonne vertébrale ne présente qu’une seule courbure."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p02_q5",
@@ -609,16 +593,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Le membre supérieur de l'Homme est constitué d'un bras long, avec une paume mince et des doigts longs.\nLe pouce y est dégagé, ce qui le distingue de la main du chimpanzé.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q1",
-            "type": "mcq",
-            "prompt": "Le membre supérieur de l'Homme se caractérise par :",
+            "type": "fill_words",
+            "prompt": "Le membre supérieur de l’Homme a un bras long, une paume ___ et des doigts longs.",
             "options": [
-              "Un bras court et une paume large",
-              "Un bras long, une paume mince et des doigts longs",
-              "Des doigts courts uniquement",
-              "Un pouce absent"
+              "mince",
+              "large",
+              "épaisse"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chez l'Homme, le membre supérieur a un bras long, une paume mince et des doigts longs."
+            "correctAnswerIndex": 0,
+            "explanation": "L’Homme a une paume mince ; le chimpanzé a une paume large."
           }
         },
         {
@@ -630,16 +613,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "La voûte plantaire est moins développée chez le chimpanzé.\nChez l'Homme, elle est plus développée, ce qui fait partie des caractères du membre inférieur humain.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q2",
-            "type": "mcq",
-            "prompt": "La voûte plantaire est plus développée chez :",
+            "type": "true_false",
+            "prompt": "La voûte plantaire est plus développée chez l’Homme que chez le chimpanzé.",
             "options": [
-              "Le chimpanzé",
-              "Le gorille uniquement",
-              "L'Homme",
-              "Aucune des deux espèces"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La voûte plantaire est moins développée chez le chimpanzé et plus développée chez l'Homme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la voûte plantaire est une adaptation à la marche sur deux pieds."
           }
         },
         {
@@ -651,16 +632,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Chez l'Homme, tous les orteils du membre inférieur sont parallèles.\nChez le chimpanzé, au contraire, le pouce du membre inférieur est opposé aux autres doigts.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q3",
-            "type": "mcq",
-            "prompt": "Chez le chimpanzé, le membre inférieur présente :",
+            "type": "fill_words",
+            "prompt": "Chez le chimpanzé, au membre inférieur, le pouce est ___ aux autres doigts.",
             "options": [
-              "Tous les orteils parallèles",
-              "Un pouce opposé aux autres doigts",
-              "Une voûte plantaire très développée",
-              "Un membre mince et long"
+              "opposé",
+              "parallèle",
+              "collé"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chez le chimpanzé, le pouce du membre inférieur est opposé aux autres doigts ; chez l'Homme, tous les orteils sont parallèles."
+            "correctAnswerIndex": 0,
+            "explanation": "Le pied du chimpanzé peut saisir comme une main ; chez l’Homme, les orteils sont parallèles."
           }
         },
         {
@@ -762,42 +742,38 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q1",
-          "type": "mcq",
-          "prompt": "Le membre supérieur de l'Homme se caractérise par :",
+          "type": "fill_words",
+          "prompt": "Le membre supérieur de l’Homme a un bras long, une paume ___ et des doigts longs.",
           "options": [
-            "Un bras court et une paume large",
-            "Un bras long, une paume mince et des doigts longs",
-            "Des doigts courts uniquement",
-            "Un pouce absent"
+            "mince",
+            "large",
+            "épaisse"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chez l'Homme, le membre supérieur a un bras long, une paume mince et des doigts longs."
+          "correctAnswerIndex": 0,
+          "explanation": "L’Homme a une paume mince ; le chimpanzé a une paume large."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q2",
-          "type": "mcq",
-          "prompt": "La voûte plantaire est plus développée chez :",
+          "type": "true_false",
+          "prompt": "La voûte plantaire est plus développée chez l’Homme que chez le chimpanzé.",
           "options": [
-            "Le chimpanzé",
-            "Le gorille uniquement",
-            "L'Homme",
-            "Aucune des deux espèces"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La voûte plantaire est moins développée chez le chimpanzé et plus développée chez l'Homme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la voûte plantaire est une adaptation à la marche sur deux pieds."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q3",
-          "type": "mcq",
-          "prompt": "Chez le chimpanzé, le membre inférieur présente :",
+          "type": "fill_words",
+          "prompt": "Chez le chimpanzé, au membre inférieur, le pouce est ___ aux autres doigts.",
           "options": [
-            "Tous les orteils parallèles",
-            "Un pouce opposé aux autres doigts",
-            "Une voûte plantaire très développée",
-            "Un membre mince et long"
+            "opposé",
+            "parallèle",
+            "collé"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chez le chimpanzé, le pouce du membre inférieur est opposé aux autres doigts ; chez l'Homme, tous les orteils sont parallèles."
+          "correctAnswerIndex": 0,
+          "explanation": "Le pied du chimpanzé peut saisir comme une main ; chez l’Homme, les orteils sont parallèles."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p03_q4",
@@ -893,16 +869,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "La comparaison porte sur les 19 premiers acides aminés de la chaîne bêta de l'hémoglobine.\nL'hémoglobine est la protéine choisie pour comparer l'Homme, le gorille, le porc et le cheval.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q1",
-            "type": "mcq",
-            "prompt": "Pour comparer l'Homme, le gorille, le porc et le cheval au niveau moléculaire, on compare :",
+            "type": "fill_words",
+            "prompt": "Pour comparer l’Homme à d’autres mammifères au niveau moléculaire, on compare les 19 premiers acides aminés de la chaîne bêta de l’___.",
             "options": [
-              "Les 19 premiers acides aminés de la chaîne bêta de l'hémoglobine",
-              "Les chromosomes sexuels",
-              "Les courbures de la colonne",
-              "Les volumes du cerveau"
+              "hémoglobine",
+              "insuline",
+              "amylase"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On compare les 19 premiers acides aminés de la chaîne bêta de l'hémoglobine des quatre espèces."
+            "explanation": "Moins il y a de différences entre deux séquences, plus les deux espèces sont proches."
           }
         },
         {
@@ -956,16 +931,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Méthode : plus le nombre d'acides aminés différents est grand, plus la séparation des espèces est ancienne.\nLa séparation d'avec le cheval (4 différences) s'est faite beaucoup plus tôt, puis celle avec le porc (2 différences), puis celle avec le gorille (0 différence), beaucoup plus tard.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q4",
-            "type": "mcq",
-            "prompt": "La séparation la plus ancienne concerne :",
+            "type": "true_false",
+            "prompt": "Sur les 19 premiers acides aminés de la chaîne bêta de l’hémoglobine, l’Homme diffère de 0 acide aminé avec le gorille, de 2 avec le porc et de 4 avec le cheval. La séparation la plus ancienne d’avec l’Homme est donc celle du gorille.",
             "options": [
-              "Le gorille",
-              "Le porc",
-              "Le cheval",
-              "L'Homme lui-même"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Avec 4 différences, le cheval s'est séparé le plus tôt, selon l'interprétation de la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est celle du cheval ; plus il y a de différences, plus la séparation est ancienne."
           }
         },
         {
@@ -998,16 +971,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Chez le porc, en position 4, la thréonine (THR) est remplacée par la sérine (SER).\nEn position 5, la proline (PRO) est remplacée par l'alanine (ALA) : ce sont ses deux seules différences avec l'Homme.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q6",
-            "type": "mcq",
-            "prompt": "Chez le porc, la chaîne bêta de l'hémoglobine diffère de celle de l'Homme en deux positions : en position 4 (THR → SER) et en position 5 (PRO → ALA). En position 4, chez le porc, la THR est remplacée par :",
+            "type": "fill_words",
+            "prompt": "Chez le porc, la chaîne bêta de l’hémoglobine diffère de celle de l’Homme en position 4 (THR → SER) et en position 5 (PRO → ALA). En position 4, la THR est remplacée par ___.",
             "options": [
-              "La GLY",
-              "La LEU",
-              "La SER",
-              "La PRO"
+              "la SER",
+              "l’ALA",
+              "la PRO"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En position 4, la thréonine (THR) de l'Homme est remplacée chez le porc par la sérine (SER)."
+            "correctAnswerIndex": 0,
+            "explanation": "THR → SER en position 4 ; PRO → ALA en position 5 : deux différences entre l’Homme et le porc."
           }
         },
         {
@@ -1046,16 +1018,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q1",
-          "type": "mcq",
-          "prompt": "Pour comparer l'Homme, le gorille, le porc et le cheval au niveau moléculaire, on compare :",
+          "type": "fill_words",
+          "prompt": "Pour comparer l’Homme à d’autres mammifères au niveau moléculaire, on compare les 19 premiers acides aminés de la chaîne bêta de l’___.",
           "options": [
-            "Les 19 premiers acides aminés de la chaîne bêta de l'hémoglobine",
-            "Les chromosomes sexuels",
-            "Les courbures de la colonne",
-            "Les volumes du cerveau"
+            "hémoglobine",
+            "insuline",
+            "amylase"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On compare les 19 premiers acides aminés de la chaîne bêta de l'hémoglobine des quatre espèces."
+          "explanation": "Moins il y a de différences entre deux séquences, plus les deux espèces sont proches."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q2",
@@ -1085,16 +1056,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q4",
-          "type": "mcq",
-          "prompt": "La séparation la plus ancienne concerne :",
+          "type": "true_false",
+          "prompt": "Sur les 19 premiers acides aminés de la chaîne bêta de l’hémoglobine, l’Homme diffère de 0 acide aminé avec le gorille, de 2 avec le porc et de 4 avec le cheval. La séparation la plus ancienne d’avec l’Homme est donc celle du gorille.",
           "options": [
-            "Le gorille",
-            "Le porc",
-            "Le cheval",
-            "L'Homme lui-même"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Avec 4 différences, le cheval s'est séparé le plus tôt, selon l'interprétation de la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est celle du cheval ; plus il y a de différences, plus la séparation est ancienne."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q5",
@@ -1111,16 +1080,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_q6",
-          "type": "mcq",
-          "prompt": "Chez le porc, la chaîne bêta de l'hémoglobine diffère de celle de l'Homme en deux positions : en position 4 (THR → SER) et en position 5 (PRO → ALA). En position 4, chez le porc, la THR est remplacée par :",
+          "type": "fill_words",
+          "prompt": "Chez le porc, la chaîne bêta de l’hémoglobine diffère de celle de l’Homme en position 4 (THR → SER) et en position 5 (PRO → ALA). En position 4, la THR est remplacée par ___.",
           "options": [
-            "La GLY",
-            "La LEU",
-            "La SER",
-            "La PRO"
+            "la SER",
+            "l’ALA",
+            "la PRO"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En position 4, la thréonine (THR) de l'Homme est remplacée chez le porc par la sérine (SER)."
+          "correctAnswerIndex": 0,
+          "explanation": "THR → SER en position 4 ; PRO → ALA en position 5 : deux différences entre l’Homme et le porc."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p04_relier",
@@ -1177,16 +1145,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "• Lamarck (1744-1829) : les êtres vivants ont une tendance spontanée à devenir de plus en plus complexes, infléchie par les circonstances.\nLes modifications acquises sont conservées par la descendance : la fonction crée l'organe.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q1",
-            "type": "mcq",
-            "prompt": "La formule « la fonction crée l'organe » appartient à :",
+            "type": "true_false",
+            "prompt": "La formule « la fonction crée l’organe » est de Lamarck.",
             "options": [
-              "Darwin",
-              "Lamarck",
-              "De Vries",
-              "Morgan"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour Lamarck, les modifications acquises sont transmises : c'est l'idée « la fonction crée l'organe »."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour Lamarck, le besoin et l’usage modifient les organes, et ces modifications sont transmises."
           }
         },
         {
@@ -1240,16 +1206,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Chez Lamarck, les modifications acquises sous l'effet des circonstances sont conservées par la descendance.\nL'interprétation ajoute : c'est le besoin qui amène l'être à évoluer, une évolution spontanée.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q4",
-            "type": "mcq",
-            "prompt": "Chez Lamarck, les modifications acquises sont :",
+            "type": "fill_words",
+            "prompt": "Pour Lamarck, les modifications acquises au cours de la vie sont ___ par la descendance.",
             "options": [
-              "Perdues à chaque génération",
-              "Conservées par la descendance",
-              "Éliminées par sélection",
-              "Dues à des mutations brutales"
+              "conservées",
+              "perdues",
+              "éliminées"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le mécanisme de transmission propre à la théorie de Lamarck."
+            "correctAnswerIndex": 0,
+            "explanation": "Lamarck pense que les caractères acquis se transmettent ; Darwin met l’accent sur la sélection naturelle."
           }
         },
         {
@@ -1261,16 +1226,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Piège : échanger les deux auteurs.\n« La fonction crée l'organe » est l'idée de Lamarck ; « il y a sélection naturelle » est celle de Darwin.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q5",
-            "type": "mcq",
-            "prompt": "« Il y a sélection naturelle » est l'idée centrale de :",
+            "type": "fill_words",
+            "prompt": "L’idée centrale de Darwin est la sélection ___.",
             "options": [
-              "Lamarck",
-              "Darwin",
-              "De Vries et Morgan",
-              "Les généticiens modernes uniquement"
+              "naturelle",
+              "culturelle",
+              "médicale"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La sélection naturelle est l'idée centrale de Darwin."
+            "correctAnswerIndex": 0,
+            "explanation": "Parmi les individus en surnombre, seuls les plus aptes survivent et se reproduisent : c’est la sélection naturelle."
           }
         },
         {
@@ -1330,16 +1294,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q1",
-          "type": "mcq",
-          "prompt": "La formule « la fonction crée l'organe » appartient à :",
+          "type": "true_false",
+          "prompt": "La formule « la fonction crée l’organe » est de Lamarck.",
           "options": [
-            "Darwin",
-            "Lamarck",
-            "De Vries",
-            "Morgan"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour Lamarck, les modifications acquises sont transmises : c'est l'idée « la fonction crée l'organe »."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour Lamarck, le besoin et l’usage modifient les organes, et ces modifications sont transmises."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q2",
@@ -1369,29 +1331,27 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q4",
-          "type": "mcq",
-          "prompt": "Chez Lamarck, les modifications acquises sont :",
+          "type": "fill_words",
+          "prompt": "Pour Lamarck, les modifications acquises au cours de la vie sont ___ par la descendance.",
           "options": [
-            "Perdues à chaque génération",
-            "Conservées par la descendance",
-            "Éliminées par sélection",
-            "Dues à des mutations brutales"
+            "conservées",
+            "perdues",
+            "éliminées"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le mécanisme de transmission propre à la théorie de Lamarck."
+          "correctAnswerIndex": 0,
+          "explanation": "Lamarck pense que les caractères acquis se transmettent ; Darwin met l’accent sur la sélection naturelle."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q5",
-          "type": "mcq",
-          "prompt": "« Il y a sélection naturelle » est l'idée centrale de :",
+          "type": "fill_words",
+          "prompt": "L’idée centrale de Darwin est la sélection ___.",
           "options": [
-            "Lamarck",
-            "Darwin",
-            "De Vries et Morgan",
-            "Les généticiens modernes uniquement"
+            "naturelle",
+            "culturelle",
+            "médicale"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La sélection naturelle est l'idée centrale de Darwin."
+          "correctAnswerIndex": 0,
+          "explanation": "Parmi les individus en surnombre, seuls les plus aptes survivent et se reproduisent : c’est la sélection naturelle."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p05_q6",
@@ -1461,16 +1421,14 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "• Mutationnisme (De Vries, Morgan) : le passage d'une espèce à l'autre se fait par une mutation brutale.\nIl ne se fait donc pas graduellement sous l'action de la sélection naturelle, contrairement au schéma darwinien seul.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour De Vries et Morgan, le passage d'une espèce à l'autre se fait par :",
+            "type": "true_false",
+            "prompt": "Pour De Vries et Morgan, le passage d’une espèce à l’autre se fait lentement, par la seule sélection naturelle.",
             "options": [
-              "La fonction qui crée l'organe",
-              "Une mutation brutale",
-              "La seule sélection naturelle graduelle",
-              "Un changement de stature uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Pour De Vries et Morgan (mutationnisme), une espèce en donne une autre par une mutation brutale."
+            "explanation": "Faux : pour eux (mutationnisme), il se fait par une mutation brutale."
           }
         },
         {
@@ -1482,16 +1440,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Pour les généticiens modernes, l'évolution peut se comprendre comme un changement de fréquence au sein des populations.\nCe sont les fréquences des gènes dans les populations qui évoluent.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q2",
-            "type": "mcq",
-            "prompt": "Les généticiens modernes comprennent l'évolution comme :",
+            "type": "fill_words",
+            "prompt": "Pour les généticiens modernes, l’évolution est un changement de ___ au sein des populations.",
             "options": [
-              "Un changement de fréquence au sein des populations",
-              "Une tendance spontanée à la complexité",
-              "Une destruction au hasard des individus",
-              "Une augmentation du volume du cerveau"
+              "fréquence",
+              "couleur",
+              "taille"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour les généticiens modernes, l'évolution est un changement des fréquences des gènes dans les populations."
+            "explanation": "L’évolution correspond à la variation de la fréquence des gènes (allèles) dans une population au fil des générations."
           }
         },
         {
@@ -1545,16 +1502,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
           "paragraphText": "Piège : présenter la conclusion comme la victoire d'une seule théorie antérieure.\nLa leçon conclut à une synthèse de toutes les théories antérieures, regroupant systématique, paléontologie et génétique.",
           "exercise": {
             "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q5",
-            "type": "mcq",
-            "prompt": "La théorie synthétique regroupe les données de :",
+            "type": "fill_words",
+            "prompt": "La théorie synthétique de l’évolution regroupe la systématique, la paléontologie et la ___.",
             "options": [
-              "La systématique, la paléontologie et la génétique",
-              "La seule paléontologie",
-              "La chimie et la physique uniquement",
-              "L'anatomie du bassin uniquement"
+              "génétique",
+              "chimie",
+              "astronomie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Conclusion de la partie théories : synthèse de ces trois domaines de données."
+            "explanation": "Elle associe mutation (génétique), sélection naturelle et temps long (paléontologie)."
           }
         },
         {
@@ -1614,29 +1570,26 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour De Vries et Morgan, le passage d'une espèce à l'autre se fait par :",
+          "type": "true_false",
+          "prompt": "Pour De Vries et Morgan, le passage d’une espèce à l’autre se fait lentement, par la seule sélection naturelle.",
           "options": [
-            "La fonction qui crée l'organe",
-            "Une mutation brutale",
-            "La seule sélection naturelle graduelle",
-            "Un changement de stature uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Pour De Vries et Morgan (mutationnisme), une espèce en donne une autre par une mutation brutale."
+          "explanation": "Faux : pour eux (mutationnisme), il se fait par une mutation brutale."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q2",
-          "type": "mcq",
-          "prompt": "Les généticiens modernes comprennent l'évolution comme :",
+          "type": "fill_words",
+          "prompt": "Pour les généticiens modernes, l’évolution est un changement de ___ au sein des populations.",
           "options": [
-            "Un changement de fréquence au sein des populations",
-            "Une tendance spontanée à la complexité",
-            "Une destruction au hasard des individus",
-            "Une augmentation du volume du cerveau"
+            "fréquence",
+            "couleur",
+            "taille"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour les généticiens modernes, l'évolution est un changement des fréquences des gènes dans les populations."
+          "explanation": "L’évolution correspond à la variation de la fréquence des gènes (allèles) dans une population au fil des générations."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q3",
@@ -1666,16 +1619,15 @@ export const SVT_TLE_A_L04_EVOLUTION_LIGNEE_HUMAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q5",
-          "type": "mcq",
-          "prompt": "La théorie synthétique regroupe les données de :",
+          "type": "fill_words",
+          "prompt": "La théorie synthétique de l’évolution regroupe la systématique, la paléontologie et la ___.",
           "options": [
-            "La systématique, la paléontologie et la génétique",
-            "La seule paléontologie",
-            "La chimie et la physique uniquement",
-            "L'anatomie du bassin uniquement"
+            "génétique",
+            "chimie",
+            "astronomie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Conclusion de la partie théories : synthèse de ces trois domaines de données."
+          "explanation": "Elle associe mutation (génétique), sélection naturelle et temps long (paléontologie)."
         },
         {
           "id": "terminale_a1_svt_l04_evolution_lignee_humaine_p06_q6",

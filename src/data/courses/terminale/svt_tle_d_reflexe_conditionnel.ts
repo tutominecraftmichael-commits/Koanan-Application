@@ -42,16 +42,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "À la 1ère phase de l’expérience de Pavlov, on fait écouter un son de métronome au chien.\nRésultat : le chien ne salive pas.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q1",
-            "type": "mcq",
-            "prompt": "À la 1ère phase de l’expérience de Pavlov (son de métronome seul), le chien :",
+            "type": "true_false",
+            "prompt": "À la première phase de l’expérience de Pavlov, le son du métronome seul ne fait pas saliver le chien.",
             "options": [
-              "Salive abondamment",
-              "Ne salive pas",
-              "Salive un peu puis s’arrête",
-              "Aboie sans saliver"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le résultat indiqué dans la leçon est clair : à la 1ère phase, le chien ne salive pas au son du métronome."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : au départ, le son est un stimulus neutre pour la salivation."
           }
         },
         {
@@ -84,16 +82,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "À la 3ème phase, on fait écouter le son de métronome au chien puis on lui donne un morceau de viande, et il salive.\nCette opération est répétée plusieurs fois : c’est la phase d’apprentissage.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q3",
-            "type": "mcq",
-            "prompt": "La 3ème phase de l’expérience consiste à :",
+            "type": "fill_words",
+            "prompt": "À la troisième phase de l’expérience de Pavlov, on associe plusieurs fois le son du métronome et la ___.",
             "options": [
-              "Présenter le son seul, une seule fois",
-              "Associer le son puis la viande, plusieurs fois",
-              "Donner la viande sans aucun son",
-              "Supprimer toute stimulation"
+              "viande",
+              "lumière",
+              "cloche"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’association son plus viande, répétée plusieurs fois, est la phase d’apprentissage du conditionnement."
+            "correctAnswerIndex": 0,
+            "explanation": "Le son est présenté juste avant la viande, à de nombreuses reprises."
           }
         },
         {
@@ -105,16 +102,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "À la 4ème phase, on fait écouter seulement le son du métronome au chien et il salive.\nLe son, qui était inefficace au départ, est devenu capable de déclencher seul la réponse.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q4",
-            "type": "mcq",
-            "prompt": "À la 4ème phase (son seul, après apprentissage), le chien :",
+            "type": "fill_words",
+            "prompt": "Après l’apprentissage, le chien de Pavlov salive au ___ seul.",
             "options": [
-              "Ne salive toujours pas",
-              "Salive seulement si la viande est visible",
-              "Attend la viande sans saliver",
-              "Salive au son seul"
+              "son",
+              "silence",
+              "sommeil"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Après l’apprentissage, le son seul provoque la salivation : le conditionnement est installé."
+            "correctAnswerIndex": 0,
+            "explanation": "Le réflexe conditionnel est en place : le son suffit à déclencher la salivation."
           }
         },
         {
@@ -195,16 +191,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q1",
-          "type": "mcq",
-          "prompt": "À la 1ère phase de l’expérience de Pavlov (son de métronome seul), le chien :",
+          "type": "true_false",
+          "prompt": "À la première phase de l’expérience de Pavlov, le son du métronome seul ne fait pas saliver le chien.",
           "options": [
-            "Salive abondamment",
-            "Ne salive pas",
-            "Salive un peu puis s’arrête",
-            "Aboie sans saliver"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le résultat indiqué dans la leçon est clair : à la 1ère phase, le chien ne salive pas au son du métronome."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : au départ, le son est un stimulus neutre pour la salivation."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q2",
@@ -221,29 +215,27 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q3",
-          "type": "mcq",
-          "prompt": "La 3ème phase de l’expérience consiste à :",
+          "type": "fill_words",
+          "prompt": "À la troisième phase de l’expérience de Pavlov, on associe plusieurs fois le son du métronome et la ___.",
           "options": [
-            "Présenter le son seul, une seule fois",
-            "Associer le son puis la viande, plusieurs fois",
-            "Donner la viande sans aucun son",
-            "Supprimer toute stimulation"
+            "viande",
+            "lumière",
+            "cloche"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’association son plus viande, répétée plusieurs fois, est la phase d’apprentissage du conditionnement."
+          "correctAnswerIndex": 0,
+          "explanation": "Le son est présenté juste avant la viande, à de nombreuses reprises."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q4",
-          "type": "mcq",
-          "prompt": "À la 4ème phase (son seul, après apprentissage), le chien :",
+          "type": "fill_words",
+          "prompt": "Après l’apprentissage, le chien de Pavlov salive au ___ seul.",
           "options": [
-            "Ne salive toujours pas",
-            "Salive seulement si la viande est visible",
-            "Attend la viande sans saliver",
-            "Salive au son seul"
+            "son",
+            "silence",
+            "sommeil"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Après l’apprentissage, le son seul provoque la salivation : le conditionnement est installé."
+          "correctAnswerIndex": 0,
+          "explanation": "Le réflexe conditionnel est en place : le son suffit à déclencher la salivation."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p01_q5",
@@ -325,16 +317,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Stimulus neutre : stimulus inefficace, qui n’a aucune action sur la fonction considérée.\nDans l’expérience de Pavlov, le son du métronome est neutre au départ car il ne déclenche pas la salivation.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q1",
-            "type": "mcq",
-            "prompt": "Un stimulus neutre est un stimulus qui :",
+            "type": "fill_words",
+            "prompt": "Un stimulus qui n’a aucune action sur la fonction considérée est un stimulus ___.",
             "options": [
-              "Déclenche toujours la réponse attendue",
-              "Est fabriqué par l’expérimentateur",
-              "N’a aucune action sur la fonction considérée",
-              "Devient absolu après apprentissage"
+              "neutre",
+              "absolu",
+              "conditionnel"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le son ne salive pas au départ car il est inefficace sur les glandes salivaires : c’est la définition du stimulus neutre dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Avant l’apprentissage, le son du métronome est neutre pour la salivation."
           }
         },
         {
@@ -346,16 +337,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Stimulus absolu (ou stimulus inconditionnel) : stimulus efficace qui déclenche naturellement la réponse.\nLa viande est le stimulus absolu du réflexe de salivation.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q2",
-            "type": "mcq",
-            "prompt": "La viande, dans le réflexe de salivation, est :",
+            "type": "true_false",
+            "prompt": "Dans le réflexe de salivation, la viande est un stimulus neutre.",
             "options": [
-              "Un stimulus neutre",
-              "Un stimulus conditionnel",
-              "Un effecteur",
-              "Un stimulus absolu ou inconditionnel"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La viande agit naturellement sur les glandes salivaires : c’est un stimulus inconditionnel, dit aussi stimulus absolu."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la viande est un stimulus absolu (inconditionnel) ; elle fait saliver sans apprentissage."
           }
         },
         {
@@ -388,16 +377,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Stimulus conditionnel : stimulus neutre au départ qui, après apprentissage, provoque une réaction réflexe.\nLa réaction obtenue est un réflexe conditionnel ou réflexe acquis.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q4",
-            "type": "mcq",
-            "prompt": "Après apprentissage, le son du métronome est devenu :",
+            "type": "fill_words",
+            "prompt": "Après l’apprentissage, le son du métronome est devenu un stimulus ___.",
             "options": [
-              "Un stimulus absolu",
-              "Un stimulus neutre",
-              "Un stimulus conditionnel",
-              "Un centre nerveux"
+              "conditionnel",
+              "absolu",
+              "neutre"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le son, neutre au départ, provoque la salivation après apprentissage : il est devenu un stimulus conditionnel."
+            "correctAnswerIndex": 0,
+            "explanation": "Associé à la viande, le son neutre est devenu conditionnel."
           }
         },
         {
@@ -478,29 +466,26 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q1",
-          "type": "mcq",
-          "prompt": "Un stimulus neutre est un stimulus qui :",
+          "type": "fill_words",
+          "prompt": "Un stimulus qui n’a aucune action sur la fonction considérée est un stimulus ___.",
           "options": [
-            "Déclenche toujours la réponse attendue",
-            "Est fabriqué par l’expérimentateur",
-            "N’a aucune action sur la fonction considérée",
-            "Devient absolu après apprentissage"
+            "neutre",
+            "absolu",
+            "conditionnel"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le son ne salive pas au départ car il est inefficace sur les glandes salivaires : c’est la définition du stimulus neutre dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Avant l’apprentissage, le son du métronome est neutre pour la salivation."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q2",
-          "type": "mcq",
-          "prompt": "La viande, dans le réflexe de salivation, est :",
+          "type": "true_false",
+          "prompt": "Dans le réflexe de salivation, la viande est un stimulus neutre.",
           "options": [
-            "Un stimulus neutre",
-            "Un stimulus conditionnel",
-            "Un effecteur",
-            "Un stimulus absolu ou inconditionnel"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La viande agit naturellement sur les glandes salivaires : c’est un stimulus inconditionnel, dit aussi stimulus absolu."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la viande est un stimulus absolu (inconditionnel) ; elle fait saliver sans apprentissage."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q3",
@@ -517,16 +502,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q4",
-          "type": "mcq",
-          "prompt": "Après apprentissage, le son du métronome est devenu :",
+          "type": "fill_words",
+          "prompt": "Après l’apprentissage, le son du métronome est devenu un stimulus ___.",
           "options": [
-            "Un stimulus absolu",
-            "Un stimulus neutre",
-            "Un stimulus conditionnel",
-            "Un centre nerveux"
+            "conditionnel",
+            "absolu",
+            "neutre"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le son, neutre au départ, provoque la salivation après apprentissage : il est devenu un stimulus conditionnel."
+          "correctAnswerIndex": 0,
+          "explanation": "Associé à la viande, le son neutre est devenu conditionnel."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p02_q5",
@@ -609,16 +593,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Nouvelle liaison nerveuse : liaison qui s’établit, pendant l’apprentissage, entre l’aire auditive et l’aire gustative.\nElle permet ensuite au son de stimuler l’aire gustative et de provoquer la sécrétion salivaire.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q1",
-            "type": "mcq",
-            "prompt": "La nouvelle liaison créée pendant l’apprentissage relie :",
+            "type": "fill_words",
+            "prompt": "Pendant l’apprentissage, une nouvelle liaison nerveuse relie l’aire auditive à l’aire ___.",
             "options": [
-              "L’oreille aux glandes salivaires",
-              "L’aire auditive à l’aire gustative",
-              "La moelle épinière à la langue",
-              "Le bulbe rachidien à l’oreille"
+              "gustative",
+              "visuelle",
+              "motrice"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise qu’il s’établit une nouvelle liaison entre l’aire auditive et l’aire gustative."
+            "correctAnswerIndex": 0,
+            "explanation": "Grâce à cette liaison, le message du son atteint le circuit de la salivation."
           }
         },
         {
@@ -651,16 +634,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Dans le réflexe conditionnel de salivation, les organes cités par la leçon sont :\n• Récepteur sensitif : l’oreille.\n• Centres nerveux : le cerveau et la moelle épinière, relais entre le cerveau et l’effecteur.\n• Effecteurs : les glandes salivaires.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans le réflexe conditionnel de salivation de Pavlov, l’effecteur est :",
+            "type": "fill_words",
+            "prompt": "Dans le réflexe conditionnel de Pavlov, l’effecteur est formé par les glandes ___.",
             "options": [
-              "L’oreille",
-              "Le cerveau",
-              "La moelle épinière",
-              "Les glandes salivaires"
+              "salivaires",
+              "sudoripares",
+              "surrénales"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les glandes salivaires produisent la réponse, la salive : ce sont les effecteurs, l’oreille étant le récepteur."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont elles qui produisent la salive, la réponse observée."
           }
         },
         {
@@ -693,16 +675,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Piège : confondre le lieu de la nouvelle liaison et le centre de salivation.\nLa nouvelle liaison se forme dans les hémisphères cérébraux, entre les aires, tandis que le centre salivaire est situé dans le bulbe rachidien.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q5",
-            "type": "mcq",
-            "prompt": "Le centre nerveux de la salivation, par lequel la nourriture agit sur les glandes salivaires, est situé :",
+            "type": "true_false",
+            "prompt": "Le centre nerveux de la salivation est situé dans le bulbe.",
             "options": [
-              "Dans l’oreille",
-              "Dans la glande salivaire",
-              "Dans le bulbe",
-              "Dans la langue"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La nourriture agit sur les glandes salivaires par l'intermédiaire du centre salivaire, situé dans le bulbe rachidien."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est par lui que la nourriture déclenche la salivation."
           }
         },
         {
@@ -762,16 +742,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q1",
-          "type": "mcq",
-          "prompt": "La nouvelle liaison créée pendant l’apprentissage relie :",
+          "type": "fill_words",
+          "prompt": "Pendant l’apprentissage, une nouvelle liaison nerveuse relie l’aire auditive à l’aire ___.",
           "options": [
-            "L’oreille aux glandes salivaires",
-            "L’aire auditive à l’aire gustative",
-            "La moelle épinière à la langue",
-            "Le bulbe rachidien à l’oreille"
+            "gustative",
+            "visuelle",
+            "motrice"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise qu’il s’établit une nouvelle liaison entre l’aire auditive et l’aire gustative."
+          "correctAnswerIndex": 0,
+          "explanation": "Grâce à cette liaison, le message du son atteint le circuit de la salivation."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q2",
@@ -788,16 +767,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans le réflexe conditionnel de salivation de Pavlov, l’effecteur est :",
+          "type": "fill_words",
+          "prompt": "Dans le réflexe conditionnel de Pavlov, l’effecteur est formé par les glandes ___.",
           "options": [
-            "L’oreille",
-            "Le cerveau",
-            "La moelle épinière",
-            "Les glandes salivaires"
+            "salivaires",
+            "sudoripares",
+            "surrénales"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les glandes salivaires produisent la réponse, la salive : ce sont les effecteurs, l’oreille étant le récepteur."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont elles qui produisent la salive, la réponse observée."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q4",
@@ -814,16 +792,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q5",
-          "type": "mcq",
-          "prompt": "Le centre nerveux de la salivation, par lequel la nourriture agit sur les glandes salivaires, est situé :",
+          "type": "true_false",
+          "prompt": "Le centre nerveux de la salivation est situé dans le bulbe.",
           "options": [
-            "Dans l’oreille",
-            "Dans la glande salivaire",
-            "Dans le bulbe",
-            "Dans la langue"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La nourriture agit sur les glandes salivaires par l'intermédiaire du centre salivaire, situé dans le bulbe rachidien."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est par lui que la nourriture déclenche la salivation."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p03_q6",
@@ -892,16 +868,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Première condition citée par la leçon : la présence des hémisphères cérébraux de l’animal.\nC’est là que se trouvent les aires reliées par la nouvelle liaison nerveuse.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q1",
-            "type": "mcq",
-            "prompt": "La mise en place du réflexe conditionnel nécessite obligatoirement :",
+            "type": "fill_words",
+            "prompt": "La mise en place du réflexe conditionnel nécessite le ___, avec ses hémisphères cérébraux.",
             "options": [
-              "La moelle épinière seule",
-              "Le cerveau, avec ses hémisphères cérébraux",
-              "Aucun centre nerveux",
-              "Uniquement les glandes salivaires"
+              "cerveau",
+              "cœur",
+              "foie"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La nouvelle liaison se forme entre des aires des hémisphères cérébraux : le cerveau est indispensable."
+            "correctAnswerIndex": 0,
+            "explanation": "La nouvelle liaison se crée dans le cortex : sans hémisphères cérébraux, pas de réflexe conditionnel."
           }
         },
         {
@@ -955,16 +930,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Les stimuli utilisés doivent être efficaces : intéressants, précis et doux.\nUn stimulus absolu provoque toujours une réaction, quelle que soit la période d'apprentissage.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q4",
-            "type": "mcq",
-            "prompt": "D’après la leçon, les stimuli du conditionnement doivent être :",
+            "type": "fill_words",
+            "prompt": "Les stimuli du conditionnement doivent être intéressants, précis et ___.",
             "options": [
-              "Vagues et changeants à chaque essai",
-              "Intéressants, précis et doux",
-              "Toujours différents",
-              "Présentés au hasard"
+              "doux",
+              "douloureux",
+              "changeants"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’efficacité des stimuli, intéressants, précis et doux, est l’une des conditions énumérées par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Un animal stressé ou effrayé apprend mal."
           }
         },
         {
@@ -976,16 +950,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que le stimulus neutre doit toujours suivre le stimulus absolu pendant le conditionnement.\nC'est faux : il doit le précéder, sinon l'association ne se fait pas dans le bon sens.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q5",
-            "type": "mcq",
-            "prompt": "L’affirmation « le stimulus neutre doit toujours suivre le stimulus absolu pendant le conditionnement » est :",
+            "type": "true_false",
+            "prompt": "Pendant le conditionnement, le stimulus neutre doit toujours suivre le stimulus absolu.",
             "options": [
-              "Vraie, c’est la règle de la leçon",
-              "Fausse, le neutre doit précéder l’absolu",
-              "Vraie seulement chez le chien",
-              "Sans rapport avec le conditionnement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'ordre correct est : stimulus neutre d'abord, stimulus absolu ensuite."
+            "explanation": "Faux : le stimulus neutre doit précéder le stimulus absolu."
           }
         },
         {
@@ -1045,16 +1017,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q1",
-          "type": "mcq",
-          "prompt": "La mise en place du réflexe conditionnel nécessite obligatoirement :",
+          "type": "fill_words",
+          "prompt": "La mise en place du réflexe conditionnel nécessite le ___, avec ses hémisphères cérébraux.",
           "options": [
-            "La moelle épinière seule",
-            "Le cerveau, avec ses hémisphères cérébraux",
-            "Aucun centre nerveux",
-            "Uniquement les glandes salivaires"
+            "cerveau",
+            "cœur",
+            "foie"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La nouvelle liaison se forme entre des aires des hémisphères cérébraux : le cerveau est indispensable."
+          "correctAnswerIndex": 0,
+          "explanation": "La nouvelle liaison se crée dans le cortex : sans hémisphères cérébraux, pas de réflexe conditionnel."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q2",
@@ -1084,29 +1055,26 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q4",
-          "type": "mcq",
-          "prompt": "D’après la leçon, les stimuli du conditionnement doivent être :",
+          "type": "fill_words",
+          "prompt": "Les stimuli du conditionnement doivent être intéressants, précis et ___.",
           "options": [
-            "Vagues et changeants à chaque essai",
-            "Intéressants, précis et doux",
-            "Toujours différents",
-            "Présentés au hasard"
+            "doux",
+            "douloureux",
+            "changeants"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’efficacité des stimuli, intéressants, précis et doux, est l’une des conditions énumérées par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Un animal stressé ou effrayé apprend mal."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q5",
-          "type": "mcq",
-          "prompt": "L’affirmation « le stimulus neutre doit toujours suivre le stimulus absolu pendant le conditionnement » est :",
+          "type": "true_false",
+          "prompt": "Pendant le conditionnement, le stimulus neutre doit toujours suivre le stimulus absolu.",
           "options": [
-            "Vraie, c’est la règle de la leçon",
-            "Fausse, le neutre doit précéder l’absolu",
-            "Vraie seulement chez le chien",
-            "Sans rapport avec le conditionnement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'ordre correct est : stimulus neutre d'abord, stimulus absolu ensuite."
+          "explanation": "Faux : le stimulus neutre doit précéder le stimulus absolu."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p04_q6",
@@ -1176,16 +1144,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Extinction : disparition du réflexe conditionnel lorsque la nouvelle liaison n’est pas entretenue.\nDans l’expérience de la souris, à partir du 14e essai, la lumière seule ne provoque plus la flexion de la patte.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q1",
-            "type": "mcq",
-            "prompt": "L’extinction du réflexe conditionnel correspond à :",
+            "type": "fill_words",
+            "prompt": "La disparition d’un réflexe conditionnel faute d’entretien s’appelle l’___.",
             "options": [
-              "Un renforcement du réflexe",
-              "La disparition du réflexe faute d’entretien de la liaison",
-              "L’apparition d’un nouveau stimulus absolu",
-              "La destruction de l’effecteur"
+              "extinction",
+              "excitation",
+              "ovulation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Aux derniers essais, la liaison non entretenue disparaît : la réponse s'éteint, c'est l'extinction."
+            "correctAnswerIndex": 0,
+            "explanation": "Si le stimulus conditionnel n’est plus suivi du stimulus absolu, la réponse diminue puis disparaît."
           }
         },
         {
@@ -1197,16 +1164,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Le réflexe conditionnel est temporaire : il doit être entretenu ou renforcé pour éviter son extinction.\nLa leçon le dit dès les conditions de mise en place : il n’est pas immuable ou définitif.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q2",
-            "type": "mcq",
-            "prompt": "Le réflexe conditionnel doit être entretenu parce qu’il est :",
+            "type": "true_false",
+            "prompt": "Le réflexe conditionnel est temporaire : il doit être entretenu.",
             "options": [
-              "Définitif et immuable",
-              "Temporaire et peut disparaître",
-              "Indépendant de l’apprentissage",
-              "Toujours stéréotypé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le réflexe conditionnel est temporaire : s'il n'est pas entretenu, il disparaît."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sans renforcement, il s’éteint."
           }
         },
         {
@@ -1260,16 +1225,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Piège : au début de l'expérience, l'animal est indifférent au stimulus neutre.\nCe n'est qu'à l'acquisition qu'il réagit au stimulus neutre devenu conditionnel.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q5",
-            "type": "mcq",
-            "prompt": "Au début de l’expérience de conditionnement, l’animal est, face au stimulus neutre :",
+            "type": "fill_words",
+            "prompt": "Au début du conditionnement, l’animal est ___ face au stimulus neutre.",
             "options": [
-              "En pleine extinction",
-              "Indifférent",
-              "Conditionné",
-              "En train de saliver au stimulus seul"
+              "indifférent",
+              "conditionné",
+              "effrayé"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Au début de l'expérience, le stimulus est encore neutre : l'animal y est indifférent."
+            "correctAnswerIndex": 0,
+            "explanation": "Le stimulus neutre ne provoque encore aucune réponse."
           }
         },
         {
@@ -1329,29 +1293,26 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q1",
-          "type": "mcq",
-          "prompt": "L’extinction du réflexe conditionnel correspond à :",
+          "type": "fill_words",
+          "prompt": "La disparition d’un réflexe conditionnel faute d’entretien s’appelle l’___.",
           "options": [
-            "Un renforcement du réflexe",
-            "La disparition du réflexe faute d’entretien de la liaison",
-            "L’apparition d’un nouveau stimulus absolu",
-            "La destruction de l’effecteur"
+            "extinction",
+            "excitation",
+            "ovulation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Aux derniers essais, la liaison non entretenue disparaît : la réponse s'éteint, c'est l'extinction."
+          "correctAnswerIndex": 0,
+          "explanation": "Si le stimulus conditionnel n’est plus suivi du stimulus absolu, la réponse diminue puis disparaît."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q2",
-          "type": "mcq",
-          "prompt": "Le réflexe conditionnel doit être entretenu parce qu’il est :",
+          "type": "true_false",
+          "prompt": "Le réflexe conditionnel est temporaire : il doit être entretenu.",
           "options": [
-            "Définitif et immuable",
-            "Temporaire et peut disparaître",
-            "Indépendant de l’apprentissage",
-            "Toujours stéréotypé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le réflexe conditionnel est temporaire : s'il n'est pas entretenu, il disparaît."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sans renforcement, il s’éteint."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q3",
@@ -1381,16 +1342,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q5",
-          "type": "mcq",
-          "prompt": "Au début de l’expérience de conditionnement, l’animal est, face au stimulus neutre :",
+          "type": "fill_words",
+          "prompt": "Au début du conditionnement, l’animal est ___ face au stimulus neutre.",
           "options": [
-            "En pleine extinction",
-            "Indifférent",
-            "Conditionné",
-            "En train de saliver au stimulus seul"
+            "indifférent",
+            "conditionné",
+            "effrayé"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Au début de l'expérience, le stimulus est encore neutre : l'animal y est indifférent."
+          "correctAnswerIndex": 0,
+          "explanation": "Le stimulus neutre ne provoque encore aucune réponse."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p05_q6",
@@ -1459,16 +1419,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Exemple : on conditionne un chien et un chimpanzé avec un éclair de lumière blanche d'une durée de 1 seconde, associé à la nourriture.\nC'est à ce stimulus que les deux animaux ont été conditionnés.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour conditionner un chien et un chimpanzé à saliver, on associe à la nourriture un éclair de lumière blanche d'une seconde. Le stimulus utilisé pour conditionner les deux animaux est :",
+            "type": "fill_words",
+            "prompt": "Pour conditionner un chien et un chimpanzé à saliver, on associe à la nourriture un éclair de lumière ___ d’une seconde.",
             "options": [
-              "Un son de métronome",
-              "Un éclair de lumière blanche",
-              "Un courant électrique",
-              "Un morceau de viande"
+              "blanche",
+              "rouge",
+              "verte"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’énoncé précise que les deux animaux ont été conditionnés avec un éclair de lumière blanche."
+            "correctAnswerIndex": 0,
+            "explanation": "On teste ensuite les autres couleurs pour mesurer la précision du conditionnement."
           }
         },
         {
@@ -1501,16 +1460,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Chez le chimpanzé, la lumière bleue, la lumière verte et la lumière rouge donnent 0 goutte de salive.\nSeule la lumière blanche, stimulus du dressage, donne 10 gouttes.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q3",
-            "type": "mcq",
-            "prompt": "Chez le chimpanzé conditionné, un éclair de lumière verte provoque :",
+            "type": "true_false",
+            "prompt": "Un chien et un chimpanzé sont conditionnés à saliver à un éclair de lumière blanche. Ensuite, le chimpanzé salive aussi à un éclair de lumière verte.",
             "options": [
-              "10 gouttes de salive",
-              "0 goutte de salive",
-              "Autant de salive que la lumière blanche",
-              "Une salivation retardée"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Chez le chimpanzé, les lumières bleue, verte et rouge donnent 0 goutte de salive : seule la lumière du dressage déclenche la réponse."
+            "explanation": "Faux : le chimpanzé donne 0 goutte à la lumière verte ; seul le chien répond à toutes les couleurs."
           }
         },
         {
@@ -1564,16 +1521,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Dans un réflexe conditionné à la lumière, l'influx passe par les yeux, récepteurs, puis le nerf optique et l'aire visuelle du cortex cérébral.\nLa nouvelle liaison nerveuse relie ensuite l'aire visuelle à l'aire gustative, avant le centre salivaire du bulbe rachidien et les glandes salivaires, effecteurs.",
           "exercise": {
             "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans ce réflexe conditionné à la lumière, le récepteur est :",
+            "type": "fill_words",
+            "prompt": "Dans un réflexe conditionné à la lumière, le récepteur est l’___.",
             "options": [
-              "L’oreille",
-              "La langue",
-              "Les yeux",
-              "Les glandes salivaires"
+              "œil",
+              "oreille",
+              "intestin"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le stimulus est lumineux : il est capté par les yeux, récepteurs ; les glandes salivaires sont les effecteurs."
+            "correctAnswerIndex": 0,
+            "explanation": "Le récepteur dépend du stimulus : l’œil pour la lumière, l’oreille pour le son."
           }
         },
         {
@@ -1612,16 +1568,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour conditionner un chien et un chimpanzé à saliver, on associe à la nourriture un éclair de lumière blanche d'une seconde. Le stimulus utilisé pour conditionner les deux animaux est :",
+          "type": "fill_words",
+          "prompt": "Pour conditionner un chien et un chimpanzé à saliver, on associe à la nourriture un éclair de lumière ___ d’une seconde.",
           "options": [
-            "Un son de métronome",
-            "Un éclair de lumière blanche",
-            "Un courant électrique",
-            "Un morceau de viande"
+            "blanche",
+            "rouge",
+            "verte"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’énoncé précise que les deux animaux ont été conditionnés avec un éclair de lumière blanche."
+          "correctAnswerIndex": 0,
+          "explanation": "On teste ensuite les autres couleurs pour mesurer la précision du conditionnement."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q2",
@@ -1638,16 +1593,14 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q3",
-          "type": "mcq",
-          "prompt": "Chez le chimpanzé conditionné, un éclair de lumière verte provoque :",
+          "type": "true_false",
+          "prompt": "Un chien et un chimpanzé sont conditionnés à saliver à un éclair de lumière blanche. Ensuite, le chimpanzé salive aussi à un éclair de lumière verte.",
           "options": [
-            "10 gouttes de salive",
-            "0 goutte de salive",
-            "Autant de salive que la lumière blanche",
-            "Une salivation retardée"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Chez le chimpanzé, les lumières bleue, verte et rouge donnent 0 goutte de salive : seule la lumière du dressage déclenche la réponse."
+          "explanation": "Faux : le chimpanzé donne 0 goutte à la lumière verte ; seul le chien répond à toutes les couleurs."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q4",
@@ -1677,16 +1630,15 @@ export const SVT_TLE_D_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans ce réflexe conditionné à la lumière, le récepteur est :",
+          "type": "fill_words",
+          "prompt": "Dans un réflexe conditionné à la lumière, le récepteur est l’___.",
           "options": [
-            "L’oreille",
-            "La langue",
-            "Les yeux",
-            "Les glandes salivaires"
+            "œil",
+            "oreille",
+            "intestin"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le stimulus est lumineux : il est capté par les yeux, récepteurs ; les glandes salivaires sont les effecteurs."
+          "correctAnswerIndex": 0,
+          "explanation": "Le récepteur dépend du stimulus : l’œil pour la lumière, l’oreille pour le son."
         },
         {
           "id": "terminale_d_svt_l01_reflexe_conditionnel_p06_relier",

@@ -63,16 +63,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Les éléments minéraux apportés par les engrais chimiques sont directement assimilables par les plantes.\nCe sont des éléments nutritifs, parmi lesquels on a les engrais simples : N, P, K (azote, phosphore, potassium).",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q2",
-            "type": "mcq",
-            "prompt": "Quels sont les engrais chimiques simples, directement assimilables par les plantes ?",
+            "type": "fill_words",
+            "prompt": "Les engrais chimiques simples, directement assimilables par les plantes, sont notés N, P et ___.",
             "options": [
-              "Le calcium et l’humus",
-              "N, P et K",
-              "Le fumier et le purin",
-              "La chaux vive et le carbonate de calcium"
+              "K",
+              "Ca",
+              "H"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation de l’expérience nomme les engrais simples : N, P, K."
+            "correctAnswerIndex": 0,
+            "explanation": "N : azote ; P : phosphore ; K : potassium."
           }
         },
         {
@@ -105,16 +104,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Piège : affirmer qu’une quantité très élevée d’engrais chimique est bénéfique est faux.\nAu-delà de 150 kg par hectare, le rendement diminue, de 80 quintaux par hectare jusqu’à 40 quintaux par hectare.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q4",
-            "type": "mcq",
-            "prompt": "À des doses très élevées, les engrais chimiques :",
+            "type": "fill_words",
+            "prompt": "À des doses très élevées, les engrais chimiques deviennent ___ pour les plantes.",
             "options": [
-              "Améliorent encore le rendement",
-              "N’ont plus aucun effet",
-              "Rendent le sol définitivement fertile",
-              "Deviennent toxiques pour les plantes, d’où la baisse du rendement"
+              "toxiques",
+              "invisibles",
+              "indispensables"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le rendement augmente jusqu’à 150 kg d’engrais par hectare (80 quintaux par hectare), puis chute jusqu’à 40 quintaux par hectare : à doses élevées, l’engrais chimique devient toxique pour le sol et les plantes."
+            "correctAnswerIndex": 0,
+            "explanation": "Au-delà de la dose optimale, le rendement baisse : l’excès d’engrais empoisonne la plante."
           }
         },
         {
@@ -147,16 +145,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Les engrais chimiques se dissolvent dans la solution du sol et libèrent des éléments minéraux directement assimilables.\nLeur effet est immédiat, mais il ne dure que le temps d’une récolte.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q6",
-            "type": "mcq",
-            "prompt": "L’effet des engrais chimiques sur le sol est :",
+            "type": "true_false",
+            "prompt": "L’effet des engrais chimiques sur le sol est immédiat, mais il ne dure que le temps d’une récolte.",
             "options": [
-              "Lent et définitif",
-              "Immédiat, mais il ne dure que le temps d’une récolte",
-              "Uniquement biologique",
-              "Sans effet sur les plantes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les éléments minéraux des engrais chimiques sont directement absorbés : l’effet est immédiat, mais ils sont vite consommés ou lessivés, donc l’effet ne dure que le temps d’une récolte."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il faut en apporter à nouveau à chaque culture."
           }
         },
         {
@@ -208,16 +204,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q2",
-          "type": "mcq",
-          "prompt": "Quels sont les engrais chimiques simples, directement assimilables par les plantes ?",
+          "type": "fill_words",
+          "prompt": "Les engrais chimiques simples, directement assimilables par les plantes, sont notés N, P et ___.",
           "options": [
-            "Le calcium et l’humus",
-            "N, P et K",
-            "Le fumier et le purin",
-            "La chaux vive et le carbonate de calcium"
+            "K",
+            "Ca",
+            "H"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation de l’expérience nomme les engrais simples : N, P, K."
+          "correctAnswerIndex": 0,
+          "explanation": "N : azote ; P : phosphore ; K : potassium."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q3",
@@ -234,16 +229,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q4",
-          "type": "mcq",
-          "prompt": "À des doses très élevées, les engrais chimiques :",
+          "type": "fill_words",
+          "prompt": "À des doses très élevées, les engrais chimiques deviennent ___ pour les plantes.",
           "options": [
-            "Améliorent encore le rendement",
-            "N’ont plus aucun effet",
-            "Rendent le sol définitivement fertile",
-            "Deviennent toxiques pour les plantes, d’où la baisse du rendement"
+            "toxiques",
+            "invisibles",
+            "indispensables"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le rendement augmente jusqu’à 150 kg d’engrais par hectare (80 quintaux par hectare), puis chute jusqu’à 40 quintaux par hectare : à doses élevées, l’engrais chimique devient toxique pour le sol et les plantes."
+          "correctAnswerIndex": 0,
+          "explanation": "Au-delà de la dose optimale, le rendement baisse : l’excès d’engrais empoisonne la plante."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q5",
@@ -260,16 +254,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_q6",
-          "type": "mcq",
-          "prompt": "L’effet des engrais chimiques sur le sol est :",
+          "type": "true_false",
+          "prompt": "L’effet des engrais chimiques sur le sol est immédiat, mais il ne dure que le temps d’une récolte.",
           "options": [
-            "Lent et définitif",
-            "Immédiat, mais il ne dure que le temps d’une récolte",
-            "Uniquement biologique",
-            "Sans effet sur les plantes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les éléments minéraux des engrais chimiques sont directement absorbés : l’effet est immédiat, mais ils sont vite consommés ou lessivés, donc l’effet ne dure que le temps d’une récolte."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il faut en apporter à nouveau à chaque culture."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p01_relier",
@@ -326,16 +318,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "• Turricules : excréments formés par les vers de terre.\nLes vers perforent le sol, consomment la terre mélangée à de la matière organique et rejettent ces turricules riches en éléments minéraux.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q1",
-            "type": "mcq",
-            "prompt": "Les turricules sont :",
+            "type": "fill_words",
+            "prompt": "Les excréments des vers de terre s’appellent des ___.",
             "options": [
-              "Les excréments des vers de terre",
-              "Des engrais chimiques de synthèse",
-              "Des cultures de végétation rapide",
-              "Des résidus de chaux vive"
+              "turricules",
+              "carottes",
+              "grumeaux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La présentation de l’expérience définit les turricules comme les excréments formés par les vers de terre."
+            "explanation": "Les turricules sont riches en éléments minéraux : les vers de terre enrichissent le sol."
           }
         },
         {
@@ -389,16 +380,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Le premier type d’engrais organique est formé par les débris animaux et végétaux.\nLa leçon donne en exemples la paille, le purin et le fumier.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q4",
-            "type": "mcq",
-            "prompt": "Parmi ces matières, laquelle est un engrais organique de type débris ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est un engrais organique fait de débris.",
             "options": [
-              "Le fumier",
-              "L’engrais N, P, K",
-              "La chaux vive",
-              "Le carbonate de calcium"
+              "fumier",
+              "calcaire",
+              "sable"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon cite la paille, le purin et le fumier comme exemples de débris animaux et végétaux."
+            "explanation": "Le fumier (litière et déjections animales) doit être minéralisé avant d’être utile aux plantes."
           }
         },
         {
@@ -431,16 +421,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Piège : croire que les plantes absorbent directement la matière organique.\nLa matière organique n’est pas assimilable directement par les plantes : elle doit d’abord être décomposée et minéralisée, contrairement aux éléments des engrais chimiques.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q6",
-            "type": "mcq",
-            "prompt": "Les engrais organiques doivent, avant d’être assimilés par les plantes :",
+            "type": "true_false",
+            "prompt": "Les plantes peuvent assimiler les engrais organiques sans qu’ils soient d’abord minéralisés.",
             "options": [
-              "Être dissous dans l’eau chlorée",
-              "Être épandus à 150 kg par hectare",
-              "Être minéralisés",
-              "Être mélangés à la chaux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La matière organique n’est pas directement assimilable : les micro-organismes du sol doivent d’abord la décomposer et la minéraliser pour libérer des éléments minéraux absorbables."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les engrais organiques doivent d’abord être minéralisés pour libérer des sels minéraux assimilables."
           }
         },
         {
@@ -479,16 +467,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q1",
-          "type": "mcq",
-          "prompt": "Les turricules sont :",
+          "type": "fill_words",
+          "prompt": "Les excréments des vers de terre s’appellent des ___.",
           "options": [
-            "Les excréments des vers de terre",
-            "Des engrais chimiques de synthèse",
-            "Des cultures de végétation rapide",
-            "Des résidus de chaux vive"
+            "turricules",
+            "carottes",
+            "grumeaux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La présentation de l’expérience définit les turricules comme les excréments formés par les vers de terre."
+          "explanation": "Les turricules sont riches en éléments minéraux : les vers de terre enrichissent le sol."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q2",
@@ -518,16 +505,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q4",
-          "type": "mcq",
-          "prompt": "Parmi ces matières, laquelle est un engrais organique de type débris ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est un engrais organique fait de débris.",
           "options": [
-            "Le fumier",
-            "L’engrais N, P, K",
-            "La chaux vive",
-            "Le carbonate de calcium"
+            "fumier",
+            "calcaire",
+            "sable"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon cite la paille, le purin et le fumier comme exemples de débris animaux et végétaux."
+          "explanation": "Le fumier (litière et déjections animales) doit être minéralisé avant d’être utile aux plantes."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q5",
@@ -544,16 +530,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_q6",
-          "type": "mcq",
-          "prompt": "Les engrais organiques doivent, avant d’être assimilés par les plantes :",
+          "type": "true_false",
+          "prompt": "Les plantes peuvent assimiler les engrais organiques sans qu’ils soient d’abord minéralisés.",
           "options": [
-            "Être dissous dans l’eau chlorée",
-            "Être épandus à 150 kg par hectare",
-            "Être minéralisés",
-            "Être mélangés à la chaux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La matière organique n’est pas directement assimilable : les micro-organismes du sol doivent d’abord la décomposer et la minéraliser pour libérer des éléments minéraux absorbables."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les engrais organiques doivent d’abord être minéralisés pour libérer des sels minéraux assimilables."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p02_relier",
@@ -610,16 +594,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Le sol étudié a un pH de 4,5, avec beaucoup d’ions H+ et pas d’ions calcium.\nSa propriété chimique est mauvaise : pH acide et absence de sels minéraux.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q1",
-            "type": "mcq",
-            "prompt": "Les études pédologiques d’un champ révèlent beaucoup d’ions H+, aucun ion calcium et très peu d’humus. Quel pH peut-on attendre pour ce sol ?",
+            "type": "fill_words",
+            "prompt": "Un sol riche en ions H+, sans ions calcium et très pauvre en humus a un pH d’environ ___.",
             "options": [
-              "4,5, donc acide",
-              "7, donc neutre",
-              "9, donc basique",
-              "14, donc très basique"
+              "4,5",
+              "7",
+              "9"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau des résultats donne un pH de 4,5, que l’analyse qualifie de pH acide."
+            "explanation": "Beaucoup d’ions H+ rendent le sol acide : un pH de 4,5."
           }
         },
         {
@@ -631,16 +614,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "L’état physico-chimique du sol montre une structure compacte et un manque de granulation.\nL’analyse parle d’une structure non organisée, d’une texture non équilibrée et d’une mauvaise perméabilité à l’eau et à l’air.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q2",
-            "type": "mcq",
-            "prompt": "La mauvaise propriété physique de ce sol se reconnaît à :",
+            "type": "fill_words",
+            "prompt": "Un sol acide et pauvre en humus a une mauvaise structure, ___ et sans granulation.",
             "options": [
-              "Son pH de 4,5",
-              "Sa structure compacte et son manque de granulation",
-              "Sa vie microbienne faible",
-              "Son absence de végétation"
+              "compacte",
+              "grumeleuse",
+              "aérée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La structure compacte et le manque de granulation relèvent de la propriété physique du sol, selon l’analyse de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans calcium ni humus, l’argile n’est pas floculée : le sol est compact."
           }
         },
         {
@@ -652,16 +634,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "L’état biologique du sol montre une vie microbienne presque inexistante et une absence de végétation.\nSon activité biologique est donc faible.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q3",
-            "type": "mcq",
-            "prompt": "La vie microbienne de ce sol est :",
+            "type": "true_false",
+            "prompt": "Un sol très acide, compact et pauvre en humus a une vie microbienne presque inexistante.",
             "options": [
-              "Très active grâce aux vers de terre",
-              "Normale",
-              "Presque inexistante",
-              "Responsable de sa fertilité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le tableau des résultats indique une vie microbienne presque inexistante et une absence de végétation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les micro-organismes manquent de nourriture (humus) et d’air."
           }
         },
         {
@@ -763,42 +743,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q1",
-          "type": "mcq",
-          "prompt": "Les études pédologiques d’un champ révèlent beaucoup d’ions H+, aucun ion calcium et très peu d’humus. Quel pH peut-on attendre pour ce sol ?",
+          "type": "fill_words",
+          "prompt": "Un sol riche en ions H+, sans ions calcium et très pauvre en humus a un pH d’environ ___.",
           "options": [
-            "4,5, donc acide",
-            "7, donc neutre",
-            "9, donc basique",
-            "14, donc très basique"
+            "4,5",
+            "7",
+            "9"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau des résultats donne un pH de 4,5, que l’analyse qualifie de pH acide."
+          "explanation": "Beaucoup d’ions H+ rendent le sol acide : un pH de 4,5."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q2",
-          "type": "mcq",
-          "prompt": "La mauvaise propriété physique de ce sol se reconnaît à :",
+          "type": "fill_words",
+          "prompt": "Un sol acide et pauvre en humus a une mauvaise structure, ___ et sans granulation.",
           "options": [
-            "Son pH de 4,5",
-            "Sa structure compacte et son manque de granulation",
-            "Sa vie microbienne faible",
-            "Son absence de végétation"
+            "compacte",
+            "grumeleuse",
+            "aérée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La structure compacte et le manque de granulation relèvent de la propriété physique du sol, selon l’analyse de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans calcium ni humus, l’argile n’est pas floculée : le sol est compact."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q3",
-          "type": "mcq",
-          "prompt": "La vie microbienne de ce sol est :",
+          "type": "true_false",
+          "prompt": "Un sol très acide, compact et pauvre en humus a une vie microbienne presque inexistante.",
           "options": [
-            "Très active grâce aux vers de terre",
-            "Normale",
-            "Presque inexistante",
-            "Responsable de sa fertilité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le tableau des résultats indique une vie microbienne presque inexistante et une absence de végétation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les micro-organismes manquent de nourriture (humus) et d’air."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p03_q4",
@@ -915,16 +891,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "• Complexe argilo-humique : association de l’argile et de l’humus, floculés grâce au calcium.\nQuand les ions calcium s’y fixent en échange d’ions H+, le sol acquiert une structure organisée, dite grumeleuse.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q2",
-            "type": "mcq",
-            "prompt": "Le complexe argilo-humique se forme par la floculation :",
+            "type": "fill_words",
+            "prompt": "Grâce au calcium, l’argile et l’humus ___ pour former le complexe argilo-humique.",
             "options": [
-              "Du sable et de l’eau",
-              "De l’argile et de l’humus, grâce au calcium",
-              "Des ions H+ entre eux",
-              "Des engrais N, P, K"
+              "floculent",
+              "fondent",
+              "s’évaporent"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "D’après le texte, le calcium permet de floculer l’argile et l’humus pour former le complexe argilo-humique."
+            "correctAnswerIndex": 0,
+            "explanation": "La floculation rassemble argile et humus en grumeaux stables."
           }
         },
         {
@@ -936,16 +911,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "La chaux vive (CaO) est réservée aux sols très acides et a un fort pouvoir tampon.\nElle s’hydrate et se dissocie dans l’eau du sol en ions calcium et ions hydroxyde.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q3",
-            "type": "mcq",
-            "prompt": "La chaux vive est réservée :",
+            "type": "true_false",
+            "prompt": "La chaux vive est réservée aux sols légers et sableux.",
             "options": [
-              "Aux sols légers et sableux",
-              "Aux sols neutres",
-              "Aux sols très acides",
-              "Aux sols riches en humus"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon réserve la chaux vive aux sols très acides, avec un fort pouvoir tampon ; le carbonate de calcium convient aux sols légers."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la chaux vive est réservée aux sols très acides ; le carbonate de calcium convient aux sols légers."
           }
         },
         {
@@ -978,16 +951,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Le carbonate de calcium (CaCO3) convient aux sols légers, c’est-à-dire sableux.\nLes calcaires broyés finement sont attaqués par l’eau chargée de dioxyde de carbone et par les acides du sol, pour se transformer en bicarbonate de calcium qui se dissocie.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q5",
-            "type": "mcq",
-            "prompt": "Le carbonate de calcium convient :",
+            "type": "fill_words",
+            "prompt": "Le carbonate de calcium convient aux sols ___, c’est-à-dire sableux.",
             "options": [
-              "Aux sols légers (sableux)",
-              "Aux sols très acides uniquement",
-              "Aux sols compacts et argileux",
-              "Aux sols de forêt"
+              "légers",
+              "compacts",
+              "inondés"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon attribue le carbonate de calcium aux sols légers (sableux), et la chaux vive aux sols très acides."
+            "explanation": "Il agit plus doucement que la chaux vive, réservée aux sols très acides."
           }
         },
         {
@@ -1081,29 +1053,26 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q2",
-          "type": "mcq",
-          "prompt": "Le complexe argilo-humique se forme par la floculation :",
+          "type": "fill_words",
+          "prompt": "Grâce au calcium, l’argile et l’humus ___ pour former le complexe argilo-humique.",
           "options": [
-            "Du sable et de l’eau",
-            "De l’argile et de l’humus, grâce au calcium",
-            "Des ions H+ entre eux",
-            "Des engrais N, P, K"
+            "floculent",
+            "fondent",
+            "s’évaporent"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "D’après le texte, le calcium permet de floculer l’argile et l’humus pour former le complexe argilo-humique."
+          "correctAnswerIndex": 0,
+          "explanation": "La floculation rassemble argile et humus en grumeaux stables."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q3",
-          "type": "mcq",
-          "prompt": "La chaux vive est réservée :",
+          "type": "true_false",
+          "prompt": "La chaux vive est réservée aux sols légers et sableux.",
           "options": [
-            "Aux sols légers et sableux",
-            "Aux sols neutres",
-            "Aux sols très acides",
-            "Aux sols riches en humus"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon réserve la chaux vive aux sols très acides, avec un fort pouvoir tampon ; le carbonate de calcium convient aux sols légers."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la chaux vive est réservée aux sols très acides ; le carbonate de calcium convient aux sols légers."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q4",
@@ -1120,16 +1089,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q5",
-          "type": "mcq",
-          "prompt": "Le carbonate de calcium convient :",
+          "type": "fill_words",
+          "prompt": "Le carbonate de calcium convient aux sols ___, c’est-à-dire sableux.",
           "options": [
-            "Aux sols légers (sableux)",
-            "Aux sols très acides uniquement",
-            "Aux sols compacts et argileux",
-            "Aux sols de forêt"
+            "légers",
+            "compacts",
+            "inondés"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon attribue le carbonate de calcium aux sols légers (sableux), et la chaux vive aux sols très acides."
+          "explanation": "Il agit plus doucement que la chaux vive, réservée aux sols très acides."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p04_q6",
@@ -1211,16 +1179,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "• Humus : matière organique variée, de couleur brune ou noirâtre, de composition chimique mal définie.\nIl résulte, selon la leçon, de la décomposition de matière organique d’origine exclusivement végétale.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q1",
-            "type": "mcq",
-            "prompt": "L’humus est une matière organique :",
+            "type": "fill_words",
+            "prompt": "L’humus est une matière organique brune ou noirâtre, issue de la décomposition de matière ___.",
             "options": [
-              "De couleur brune ou noirâtre, résultant de la décomposition de matière organique végétale",
-              "De synthèse, produite en usine",
-              "Purement minérale",
-              "Formée uniquement de débris animaux"
+              "végétale",
+              "minérale",
+              "plastique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition donnée dans la partie sur l’amendement humifère de la leçon."
+            "explanation": "Feuilles, tiges et racines mortes sont décomposées par les micro-organismes du sol."
           }
         },
         {
@@ -1232,16 +1199,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Pour les propriétés physiques, l’humus s’associe à l’argile pour former le complexe argilo-humique.\nCe complexe soude les éléments sableux en agrégats stables, responsables de la bonne perméabilité du sol à l’eau et à l’air.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q2",
-            "type": "mcq",
-            "prompt": "Sur le plan physique, l’humus améliore le sol en :",
+            "type": "fill_words",
+            "prompt": "Sur le plan physique, l’humus forme des agrégats ___ qui assurent une bonne perméabilité à l’eau et à l’air.",
             "options": [
-              "Formant des agrégats stables qui assurent une bonne perméabilité à l’eau et à l’air",
-              "Rendant le sol compact",
-              "Supprimant toute perméabilité",
-              "Augmentant l’acidité"
+              "stables",
+              "imperméables",
+              "liquides"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Selon la leçon, le complexe argilo-humique forme des agrégats stables responsables de la bonne perméabilité du sol."
+            "correctAnswerIndex": 0,
+            "explanation": "L’humus améliore la structure : le sol devient grumeleux, aéré et perméable."
           }
         },
         {
@@ -1274,16 +1240,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "Pour les propriétés biologiques, l’humus sert de support et d’aliments aux micro-organismes qui améliorent la structure du sol.\nIl contient aussi des activateurs de croissance qui stimulent l’alimentation minérale des plantes.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q4",
-            "type": "mcq",
-            "prompt": "Sur le plan biologique, l’humus sert :",
+            "type": "true_false",
+            "prompt": "Sur le plan biologique, l’humus sert de support et d’aliment aux micro-organismes du sol.",
             "options": [
-              "À détruire les micro-organismes",
-              "Uniquement de réserve d’eau",
-              "À bloquer l’alimentation des plantes",
-              "De support et d’aliments aux micro-organismes du sol"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’amendement humifère sert de support et d’aliments aux micro-organismes du sol, qui améliorent ensuite sa structure."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il entretient la vie microbienne qui fait la fertilité du sol."
           }
         },
         {
@@ -1364,29 +1328,27 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q1",
-          "type": "mcq",
-          "prompt": "L’humus est une matière organique :",
+          "type": "fill_words",
+          "prompt": "L’humus est une matière organique brune ou noirâtre, issue de la décomposition de matière ___.",
           "options": [
-            "De couleur brune ou noirâtre, résultant de la décomposition de matière organique végétale",
-            "De synthèse, produite en usine",
-            "Purement minérale",
-            "Formée uniquement de débris animaux"
+            "végétale",
+            "minérale",
+            "plastique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition donnée dans la partie sur l’amendement humifère de la leçon."
+          "explanation": "Feuilles, tiges et racines mortes sont décomposées par les micro-organismes du sol."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q2",
-          "type": "mcq",
-          "prompt": "Sur le plan physique, l’humus améliore le sol en :",
+          "type": "fill_words",
+          "prompt": "Sur le plan physique, l’humus forme des agrégats ___ qui assurent une bonne perméabilité à l’eau et à l’air.",
           "options": [
-            "Formant des agrégats stables qui assurent une bonne perméabilité à l’eau et à l’air",
-            "Rendant le sol compact",
-            "Supprimant toute perméabilité",
-            "Augmentant l’acidité"
+            "stables",
+            "imperméables",
+            "liquides"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Selon la leçon, le complexe argilo-humique forme des agrégats stables responsables de la bonne perméabilité du sol."
+          "correctAnswerIndex": 0,
+          "explanation": "L’humus améliore la structure : le sol devient grumeleux, aéré et perméable."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q3",
@@ -1403,16 +1365,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q4",
-          "type": "mcq",
-          "prompt": "Sur le plan biologique, l’humus sert :",
+          "type": "true_false",
+          "prompt": "Sur le plan biologique, l’humus sert de support et d’aliment aux micro-organismes du sol.",
           "options": [
-            "À détruire les micro-organismes",
-            "Uniquement de réserve d’eau",
-            "À bloquer l’alimentation des plantes",
-            "De support et d’aliments aux micro-organismes du sol"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’amendement humifère sert de support et d’aliments aux micro-organismes du sol, qui améliorent ensuite sa structure."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il entretient la vie microbienne qui fait la fertilité du sol."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p05_q5",
@@ -1515,16 +1475,14 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "• Jachère : mise au repos d’un sol pendant un certain temps.\nCe repos lui permet de reconstituer naturellement sa fertilité.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q2",
-            "type": "mcq",
-            "prompt": "La jachère consiste à :",
+            "type": "true_false",
+            "prompt": "La jachère consiste à couvrir le sol d’une couche de paille.",
             "options": [
-              "Couvrir le sol de paille",
-              "Mettre le sol au repos pour qu’il reconstitue naturellement sa fertilité",
-              "Cultiver en terrasses",
-              "Planter une légumineuse"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Selon la leçon, la jachère est la mise au repos du sol afin de lui permettre de reconstituer naturellement sa fertilité."
+            "explanation": "Faux : ça, c’est le paillage ; la jachère met le sol au repos pour qu’il reconstitue sa fertilité."
           }
         },
         {
@@ -1536,16 +1494,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "• Assolement (ou rotation) : alternance de cultures n’ayant pas les mêmes besoins en éléments minéraux sur un même sol.\nSon but est de conserver la fertilité du sol en retardant son épuisement en éléments minéraux.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q3",
-            "type": "mcq",
-            "prompt": "L’assolement vise à :",
+            "type": "fill_words",
+            "prompt": "L’assolement retarde l’épuisement du sol en éléments minéraux grâce à l’___ des cultures.",
             "options": [
-              "Protéger le sol de l’insolation",
-              "Lutter contre l’écoulement rapide des eaux",
-              "Retarder l’épuisement du sol en éléments minéraux par l’alternance des cultures",
-              "Apporter immédiatement des sels minéraux"
+              "alternance",
+              "arrosage",
+              "abandon"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’analyse du texte définit l’assolement comme une alternance de cultures aux besoins différents, pour retarder l’épuisement du sol."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque culture puise des éléments différents : le sol s’épuise moins vite."
           }
         },
         {
@@ -1557,16 +1514,15 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
           "paragraphText": "• Terrassement : aménagement d’un terrain en pente en cultures en terrasse, en forme d’escaliers.\nLa succession de surfaces planes ou peu inclinées permet de lutter contre l’écoulement rapide des eaux.",
           "exercise": {
             "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q4",
-            "type": "mcq",
-            "prompt": "Le terrassement est particulièrement utile :",
+            "type": "fill_words",
+            "prompt": "Sur les terrains en pente, le ___ lutte contre l’écoulement rapide des eaux.",
             "options": [
-              "Sur les sols acides",
-              "Dans les forêts denses",
-              "Pour apporter du calcium",
-              "Sur les terrains pentus, contre l’écoulement rapide des eaux"
+              "terrassement",
+              "chaulage",
+              "assolement"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le texte présente le terrassement comme la réalisation de terrasses sur les terrains pentus, contre l’écoulement rapide des eaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Le terrain est aménagé en escaliers : l’eau ralentit et n’emporte plus la terre."
           }
         },
         {
@@ -1681,42 +1637,38 @@ export const SVT_TLE_D_L15_AMELIORATION_PROTECTION_SOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q2",
-          "type": "mcq",
-          "prompt": "La jachère consiste à :",
+          "type": "true_false",
+          "prompt": "La jachère consiste à couvrir le sol d’une couche de paille.",
           "options": [
-            "Couvrir le sol de paille",
-            "Mettre le sol au repos pour qu’il reconstitue naturellement sa fertilité",
-            "Cultiver en terrasses",
-            "Planter une légumineuse"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Selon la leçon, la jachère est la mise au repos du sol afin de lui permettre de reconstituer naturellement sa fertilité."
+          "explanation": "Faux : ça, c’est le paillage ; la jachère met le sol au repos pour qu’il reconstitue sa fertilité."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q3",
-          "type": "mcq",
-          "prompt": "L’assolement vise à :",
+          "type": "fill_words",
+          "prompt": "L’assolement retarde l’épuisement du sol en éléments minéraux grâce à l’___ des cultures.",
           "options": [
-            "Protéger le sol de l’insolation",
-            "Lutter contre l’écoulement rapide des eaux",
-            "Retarder l’épuisement du sol en éléments minéraux par l’alternance des cultures",
-            "Apporter immédiatement des sels minéraux"
+            "alternance",
+            "arrosage",
+            "abandon"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’analyse du texte définit l’assolement comme une alternance de cultures aux besoins différents, pour retarder l’épuisement du sol."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque culture puise des éléments différents : le sol s’épuise moins vite."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q4",
-          "type": "mcq",
-          "prompt": "Le terrassement est particulièrement utile :",
+          "type": "fill_words",
+          "prompt": "Sur les terrains en pente, le ___ lutte contre l’écoulement rapide des eaux.",
           "options": [
-            "Sur les sols acides",
-            "Dans les forêts denses",
-            "Pour apporter du calcium",
-            "Sur les terrains pentus, contre l’écoulement rapide des eaux"
+            "terrassement",
+            "chaulage",
+            "assolement"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le texte présente le terrassement comme la réalisation de terrasses sur les terrains pentus, contre l’écoulement rapide des eaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Le terrain est aménagé en escaliers : l’eau ralentit et n’emporte plus la terre."
         },
         {
           "id": "terminale_d_svt_l15_amelioration_protection_sols_p06_q5",

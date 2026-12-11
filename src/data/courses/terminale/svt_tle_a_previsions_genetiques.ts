@@ -44,16 +44,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "• Électrophorèse : technique qui consiste à faire migrer des substances ionisées sous l'action d'un champ électrique.\nElle permet notamment le dosage de protéines du sérum, ici les hémoglobines A et S.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q1",
-            "type": "mcq",
-            "prompt": "L'électrophorèse consiste à :",
+            "type": "fill_words",
+            "prompt": "L’électrophorèse fait migrer des substances ionisées sous l’action d’un champ ___.",
             "options": [
-              "Faire migrer des substances ionisées sous l'action d'un champ électrique",
-              "Prendre une photographie des chromosomes",
-              "Prélever du liquide amniotique",
-              "Mesurer uniquement le groupe sanguin"
+              "électrique",
+              "magnétique",
+              "visuel"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'électrophorèse fait migrer des substances ionisées (ici les hémoglobines) sous l'action d'un champ électrique."
+            "explanation": "Les hémoglobines A et S migrent à des vitesses différentes : on les distingue par leurs bandes."
           }
         },
         {
@@ -107,16 +106,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Les deux types d'hémoglobine existent chez le père comme chez la mère.\nLa leçon en déduit que la maladie se rencontre chez l'Homme et la femme, et que sa transmission se fait par des autosomes.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q4",
-            "type": "mcq",
-            "prompt": "La drépanocytose se rencontre :",
+            "type": "true_false",
+            "prompt": "La drépanocytose peut toucher aussi bien les hommes que les femmes.",
             "options": [
-              "Uniquement chez les hommes",
-              "Chez l'Homme et la femme",
-              "Uniquement chez les fœtus",
-              "Uniquement chez les parents"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : son gène est porté par un autosome, pas par un chromosome sexuel."
           }
         },
         {
@@ -128,16 +125,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Piège : inverser les symboles choisis par la leçon.\nNormal correspond à HbA et malade à HbS ; le couple d'allèles est donc formé de HbA et de HbS.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans l'étude de la drépanocytose par électrophorèse des hémoglobines A et S, que désigne HbS ?",
+            "type": "fill_words",
+            "prompt": "Dans l’étude de la drépanocytose, HbA désigne l’hémoglobine normale et HbS l’hémoglobine de la ___.",
             "options": [
-              "L'hémoglobine normale",
-              "L'hémoglobine de la maladie",
-              "Un chromosome sexuel",
-              "Un groupe sanguin"
+              "maladie",
+              "mère",
+              "naissance"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Choix des symboles : normal HbA, malade HbS."
+            "correctAnswerIndex": 0,
+            "explanation": "HbS est l’hémoglobine anormale qui déforme les globules rouges en faucille."
           }
         },
         {
@@ -197,16 +193,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q1",
-          "type": "mcq",
-          "prompt": "L'électrophorèse consiste à :",
+          "type": "fill_words",
+          "prompt": "L’électrophorèse fait migrer des substances ionisées sous l’action d’un champ ___.",
           "options": [
-            "Faire migrer des substances ionisées sous l'action d'un champ électrique",
-            "Prendre une photographie des chromosomes",
-            "Prélever du liquide amniotique",
-            "Mesurer uniquement le groupe sanguin"
+            "électrique",
+            "magnétique",
+            "visuel"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'électrophorèse fait migrer des substances ionisées (ici les hémoglobines) sous l'action d'un champ électrique."
+          "explanation": "Les hémoglobines A et S migrent à des vitesses différentes : on les distingue par leurs bandes."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q2",
@@ -236,29 +231,26 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q4",
-          "type": "mcq",
-          "prompt": "La drépanocytose se rencontre :",
+          "type": "true_false",
+          "prompt": "La drépanocytose peut toucher aussi bien les hommes que les femmes.",
           "options": [
-            "Uniquement chez les hommes",
-            "Chez l'Homme et la femme",
-            "Uniquement chez les fœtus",
-            "Uniquement chez les parents"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : son gène est porté par un autosome, pas par un chromosome sexuel."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans l'étude de la drépanocytose par électrophorèse des hémoglobines A et S, que désigne HbS ?",
+          "type": "fill_words",
+          "prompt": "Dans l’étude de la drépanocytose, HbA désigne l’hémoglobine normale et HbS l’hémoglobine de la ___.",
           "options": [
-            "L'hémoglobine normale",
-            "L'hémoglobine de la maladie",
-            "Un chromosome sexuel",
-            "Un groupe sanguin"
+            "maladie",
+            "mère",
+            "naissance"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Choix des symboles : normal HbA, malade HbS."
+          "correctAnswerIndex": 0,
+          "explanation": "HbS est l’hémoglobine anormale qui déforme les globules rouges en faucille."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p01_q6",
@@ -328,16 +320,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Les allèles HbA et HbS s'expriment en même temps chez les parents qui les portent tous les deux.\nL'allèle A ne domine pas l'allèle S : les deux allèles de la drépanocytose sont codominants.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q1",
-            "type": "mcq",
-            "prompt": "Les allèles de la drépanocytose sont codominants parce que :",
+            "type": "fill_words",
+            "prompt": "Chez les parents porteurs de la drépanocytose, les allèles A et S s’expriment en même temps : ils sont ___.",
             "options": [
-              "L'allèle A écrase toujours l'allèle S",
-              "Les deux allèles s'expriment en même temps chez les parents",
-              "L'allèle S est toujours récessif et invisible",
-              "Ils sont portés par le chromosome X"
+              "codominants",
+              "récessifs",
+              "liés au sexe"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
+            "correctAnswerIndex": 0,
+            "explanation": "L’électrophorèse des parents porteurs montre les deux bandes, HbA et HbS."
           }
         },
         {
@@ -349,16 +340,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "La conclusion de la première partie est nette sur la localisation du gène.\nLe gène responsable de la drépanocytose est porté par un autosome, et ses deux allèles sont codominants.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q2",
-            "type": "mcq",
-            "prompt": "Le gène de la drépanocytose est porté par :",
+            "type": "fill_words",
+            "prompt": "Le gène de la drépanocytose est porté par un ___.",
             "options": [
-              "Le chromosome X",
-              "Le chromosome Y",
-              "Un autosome",
-              "Aucun chromosome"
+              "autosome",
+              "chromosome X",
+              "chromosome Y"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Conclusion de la partie I pour la drépanocytose."
+            "correctAnswerIndex": 0,
+            "explanation": "Un gène autosomal se transmet de la même façon aux filles et aux garçons."
           }
         },
         {
@@ -391,16 +381,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Méthode : le risque d'un enfant malade [S] est la proportion correspondante dans le bilan de l'échiquier.\nUn quart des enfants sont [S], soit 25 pour cent de chances d'avoir un enfant drépanocytaire pour ce couple.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q4",
-            "type": "mcq",
-            "prompt": "Un couple de deux porteurs A double barre S a, à chaque naissance, un risque d'enfant drépanocytaire de :",
+            "type": "true_false",
+            "prompt": "Deux parents porteurs de la drépanocytose (chacun avec un allèle A et un allèle S) ont, à chaque naissance, un risque de 50 % d’avoir un enfant malade.",
             "options": [
-              "0 pour cent",
-              "25 pour cent",
-              "50 pour cent",
-              "100 pour cent"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Un quart des enfants sont S double barre S : le risque est de 25 pour cent à chaque naissance."
+            "explanation": "Faux : le risque est de 25 % (un quart S//S, une moitié A//S, un quart A//A)."
           }
         },
         {
@@ -481,29 +469,27 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q1",
-          "type": "mcq",
-          "prompt": "Les allèles de la drépanocytose sont codominants parce que :",
+          "type": "fill_words",
+          "prompt": "Chez les parents porteurs de la drépanocytose, les allèles A et S s’expriment en même temps : ils sont ___.",
           "options": [
-            "L'allèle A écrase toujours l'allèle S",
-            "Les deux allèles s'expriment en même temps chez les parents",
-            "L'allèle S est toujours récessif et invisible",
-            "Ils sont portés par le chromosome X"
+            "codominants",
+            "récessifs",
+            "liés au sexe"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La maladie existe chez le père et chez la mère : elle touche les deux sexes et se transmet par des autosomes."
+          "correctAnswerIndex": 0,
+          "explanation": "L’électrophorèse des parents porteurs montre les deux bandes, HbA et HbS."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q2",
-          "type": "mcq",
-          "prompt": "Le gène de la drépanocytose est porté par :",
+          "type": "fill_words",
+          "prompt": "Le gène de la drépanocytose est porté par un ___.",
           "options": [
-            "Le chromosome X",
-            "Le chromosome Y",
-            "Un autosome",
-            "Aucun chromosome"
+            "autosome",
+            "chromosome X",
+            "chromosome Y"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Conclusion de la partie I pour la drépanocytose."
+          "correctAnswerIndex": 0,
+          "explanation": "Un gène autosomal se transmet de la même façon aux filles et aux garçons."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q3",
@@ -520,16 +506,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q4",
-          "type": "mcq",
-          "prompt": "Un couple de deux porteurs A double barre S a, à chaque naissance, un risque d'enfant drépanocytaire de :",
+          "type": "true_false",
+          "prompt": "Deux parents porteurs de la drépanocytose (chacun avec un allèle A et un allèle S) ont, à chaque naissance, un risque de 50 % d’avoir un enfant malade.",
           "options": [
-            "0 pour cent",
-            "25 pour cent",
-            "50 pour cent",
-            "100 pour cent"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Un quart des enfants sont S double barre S : le risque est de 25 pour cent à chaque naissance."
+          "explanation": "Faux : le risque est de 25 % (un quart S//S, une moitié A//S, un quart A//A)."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p02_q5",
@@ -612,16 +596,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "• Hémophilie : anomalie héréditaire caractérisée par un sang incoagulable.\nSon pédigrée montre une maladie absente de certaines générations et limitée aux hommes.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q1",
-            "type": "mcq",
-            "prompt": "L'hémophilie est caractérisée par :",
+            "type": "true_false",
+            "prompt": "L’hémophilie se caractérise par un sang incoagulable.",
             "options": [
-              "Une hémoglobine anormale S",
-              "Un sang incoagulable",
-              "Un groupe sanguin AB",
-              "Une absence de chromosomes X"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'hémophilie est une maladie héréditaire où le sang ne coagule pas."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chez l’hémophile, le sang ne coagule pas, et la moindre blessure saigne longtemps."
           }
         },
         {
@@ -654,16 +636,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Les parents sains portent l'allèle de l'anomalie sous forme masquée.\nL'allèle de la maladie est donc récessif (h) et l'allèle normal est dominant (H).",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q3",
-            "type": "mcq",
-            "prompt": "L'hémophilie est due à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
+            "type": "fill_words",
+            "prompt": "L’allèle de l’hémophilie étant récessif, on le note ___, et l’allèle normal dominant H.",
             "options": [
-              "Normal HbA, malade HbS",
-              "Normal H, maladie h",
-              "Normal S, maladie A",
-              "Normal X, maladie Y"
+              "h",
+              "S",
+              "X"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour l'hémophilie, on note H l'allèle normal (dominant) et h l'allèle de la maladie (récessif)."
+            "correctAnswerIndex": 0,
+            "explanation": "Majuscule pour l’allèle dominant (H), minuscule pour l’allèle récessif (h)."
           }
         },
         {
@@ -675,16 +656,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Méthode : croiser les deux indices du pédigrée, récessivité et atteinte des seuls hommes.\nLa leçon en déduit la supposition que le gène est porté par le chromosome sexuel X, à vérifier par l'interprétation chromosomique.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q4",
-            "type": "mcq",
-            "prompt": "La maladie n'atteignant que les hommes, la leçon suppose que le gène est porté par :",
+            "type": "fill_words",
+            "prompt": "L’hémophilie n’atteint que les hommes : on suppose que son gène est porté par le chromosome ___.",
             "options": [
-              "Un autosome",
-              "Le chromosome sexuel X",
-              "Le chromosome Y uniquement",
-              "Les deux chromosomes sexuels également"
+              "X",
+              "Y",
+              "21"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Seuls des hommes sont atteints : on suppose que le gène est porté par le chromosome sexuel X."
+            "correctAnswerIndex": 0,
+            "explanation": "La maladie saute des générations et passe par des mères saines conductrices : le gène est sur X, pas sur Y."
           }
         },
         {
@@ -765,16 +745,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q1",
-          "type": "mcq",
-          "prompt": "L'hémophilie est caractérisée par :",
+          "type": "true_false",
+          "prompt": "L’hémophilie se caractérise par un sang incoagulable.",
           "options": [
-            "Une hémoglobine anormale S",
-            "Un sang incoagulable",
-            "Un groupe sanguin AB",
-            "Une absence de chromosomes X"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'hémophilie est une maladie héréditaire où le sang ne coagule pas."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chez l’hémophile, le sang ne coagule pas, et la moindre blessure saigne longtemps."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q2",
@@ -791,29 +769,27 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q3",
-          "type": "mcq",
-          "prompt": "L'hémophilie est due à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
+          "type": "fill_words",
+          "prompt": "L’allèle de l’hémophilie étant récessif, on le note ___, et l’allèle normal dominant H.",
           "options": [
-            "Normal HbA, malade HbS",
-            "Normal H, maladie h",
-            "Normal S, maladie A",
-            "Normal X, maladie Y"
+            "h",
+            "S",
+            "X"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour l'hémophilie, on note H l'allèle normal (dominant) et h l'allèle de la maladie (récessif)."
+          "correctAnswerIndex": 0,
+          "explanation": "Majuscule pour l’allèle dominant (H), minuscule pour l’allèle récessif (h)."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q4",
-          "type": "mcq",
-          "prompt": "La maladie n'atteignant que les hommes, la leçon suppose que le gène est porté par :",
+          "type": "fill_words",
+          "prompt": "L’hémophilie n’atteint que les hommes : on suppose que son gène est porté par le chromosome ___.",
           "options": [
-            "Un autosome",
-            "Le chromosome sexuel X",
-            "Le chromosome Y uniquement",
-            "Les deux chromosomes sexuels également"
+            "X",
+            "Y",
+            "21"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Seuls des hommes sont atteints : on suppose que le gène est porté par le chromosome sexuel X."
+          "correctAnswerIndex": 0,
+          "explanation": "La maladie saute des générations et passe par des mères saines conductrices : le gène est sur X, pas sur Y."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p03_q5",
@@ -896,16 +872,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "La conclusion de la partie I oppose les deux maladies par la localisation de leur gène.\nLe gène de l'hémophilie est porté par un hétérochromosome, c'est-à-dire un chromosome sexuel, ici le X.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Le gène responsable de l'hémophilie est porté par :",
+            "type": "fill_words",
+            "prompt": "Le gène de l’hémophilie est porté par un ___.",
             "options": [
-              "Un autosome",
-              "Un hétérochromosome",
-              "Aucun chromosome",
-              "Le chromosome Y uniquement selon la conclusion"
+              "hétérochromosome",
+              "autosome",
+              "ribosome"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie I : gène porté par un hétérochromosome."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hétérochromosome X ; la drépanocytose, elle, est portée par un autosome."
           }
         },
         {
@@ -917,16 +892,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Le bilan chromosomique donne une moitié de filles, toutes de phénotype [H].\nLa conclusion est formelle : aucune fille n'est hémophile dans ce croisement.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q2",
-            "type": "mcq",
-            "prompt": "L'allèle de l'hémophilie ($h$, récessif) est porté par le chromosome X. Une femme saine conductrice $X^H X^h$ et un homme sain $X^H Y$ ont des enfants. Que peut-on dire des filles ?",
+            "type": "true_false",
+            "prompt": "Une femme saine conductrice de l’hémophilie et un homme sain ont des enfants : la moitié de leurs filles sont hémophiles.",
             "options": [
-              "Toutes hémophiles",
-              "Pour moitié hémophiles",
-              "Aucune hémophile, toutes [H]",
-              "Absentes du bilan"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Bilan et conclusion de l'interprétation chromosomique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : aucune fille n’est hémophile (toutes reçoivent le X normal du père) ; c’est la moitié des garçons qui est hémophile."
           }
         },
         {
@@ -959,16 +932,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Méthode de vérification de la leçon : comparer les résultats théoriques de l'échiquier chromosomique aux résultats observés sur le pédigrée.\nLeur conformité valide la supposition d'un gène porté par le chromosome X.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q4",
-            "type": "mcq",
-            "prompt": "La vérification est concluante parce que :",
+            "type": "fill_words",
+            "prompt": "La vérification est concluante, car les résultats théoriques sont ___ aux résultats observés.",
             "options": [
-              "Les résultats théoriques sont conformes aux résultats observés",
-              "Le pédigrée a été modifié",
-              "Toutes les filles sont malades",
-              "Le gène est finalement autosomal"
+              "conformes",
+              "contraires",
+              "supérieurs"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les résultats théoriques de l'échiquier (gène sur X) sont conformes aux résultats observés : l'hypothèse est validée."
+            "explanation": "L’échiquier de croisement donne les mêmes proportions que celles du pédigrée : l’hypothèse est validée."
           }
         },
         {
@@ -1049,29 +1021,26 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Le gène responsable de l'hémophilie est porté par :",
+          "type": "fill_words",
+          "prompt": "Le gène de l’hémophilie est porté par un ___.",
           "options": [
-            "Un autosome",
-            "Un hétérochromosome",
-            "Aucun chromosome",
-            "Le chromosome Y uniquement selon la conclusion"
+            "hétérochromosome",
+            "autosome",
+            "ribosome"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie I : gène porté par un hétérochromosome."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hétérochromosome X ; la drépanocytose, elle, est portée par un autosome."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q2",
-          "type": "mcq",
-          "prompt": "L'allèle de l'hémophilie ($h$, récessif) est porté par le chromosome X. Une femme saine conductrice $X^H X^h$ et un homme sain $X^H Y$ ont des enfants. Que peut-on dire des filles ?",
+          "type": "true_false",
+          "prompt": "Une femme saine conductrice de l’hémophilie et un homme sain ont des enfants : la moitié de leurs filles sont hémophiles.",
           "options": [
-            "Toutes hémophiles",
-            "Pour moitié hémophiles",
-            "Aucune hémophile, toutes [H]",
-            "Absentes du bilan"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Bilan et conclusion de l'interprétation chromosomique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : aucune fille n’est hémophile (toutes reçoivent le X normal du père) ; c’est la moitié des garçons qui est hémophile."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q3",
@@ -1088,16 +1057,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q4",
-          "type": "mcq",
-          "prompt": "La vérification est concluante parce que :",
+          "type": "fill_words",
+          "prompt": "La vérification est concluante, car les résultats théoriques sont ___ aux résultats observés.",
           "options": [
-            "Les résultats théoriques sont conformes aux résultats observés",
-            "Le pédigrée a été modifié",
-            "Toutes les filles sont malades",
-            "Le gène est finalement autosomal"
+            "conformes",
+            "contraires",
+            "supérieurs"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les résultats théoriques de l'échiquier (gène sur X) sont conformes aux résultats observés : l'hypothèse est validée."
+          "explanation": "L’échiquier de croisement donne les mêmes proportions que celles du pédigrée : l’hypothèse est validée."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p04_q5",
@@ -1201,16 +1169,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "La consultation chez les parents, avant l'union ou la conception, est appelée consultation prénuptiale dans l'analyse.\nElle recherche notamment l'hémophilie, le facteur rhésus et la drépanocytose.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q2",
-            "type": "mcq",
-            "prompt": "La consultation des parents est appelée :",
+            "type": "fill_words",
+            "prompt": "La consultation des futurs parents, avant le mariage, s’appelle la consultation ___.",
             "options": [
-              "Amniocentèse",
-              "Biopsie fœtale",
-              "Consultation prénuptiale",
-              "Échographie"
+              "prénuptiale",
+              "prénatale",
+              "dentaire"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La consultation génétique faite chez les parents, avant l'union ou la conception, est la consultation prénuptiale."
+            "correctAnswerIndex": 0,
+            "explanation": "Prénuptiale : avant le mariage ; prénatale : pendant la grossesse."
           }
         },
         {
@@ -1222,16 +1189,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "L'analyse liste trois recherches possibles en consultation prénuptiale.\nL'hémophilie en mesurant le taux sanguin, le facteur rhésus par groupage sanguin à partir du sérum test, et la drépanocytose par l'électrophorèse.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q3",
-            "type": "mcq",
-            "prompt": "La drépanocytose est recherchée chez les parents par :",
+            "type": "true_false",
+            "prompt": "Chez les futurs parents, la drépanocytose est recherchée par électrophorèse des hémoglobines.",
             "options": [
-              "Le groupage sanguin",
-              "L'électrophorèse",
-              "La mesure du taux sanguin",
-              "L'échographie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le troisième examen listé dans l'analyse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’électrophorèse révèle les porteurs A//S, qui présentent les deux bandes."
           }
         },
         {
@@ -1243,16 +1208,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Méthode : associer chaque recherche à sa technique.\nTaux sanguin pour l'hémophilie, groupage sanguin à partir du sérum test pour le facteur rhésus, électrophorèse pour la drépanocytose.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q4",
-            "type": "mcq",
-            "prompt": "Le facteur rhésus est recherché par :",
+            "type": "fill_words",
+            "prompt": "Le facteur rhésus est recherché par ___ sanguin, à partir du sérum test.",
             "options": [
-              "L'électrophorèse",
-              "La biopsie des villosités choriales",
-              "Le groupage sanguin à partir du sérum test",
-              "L'embryoscopie"
+              "le groupage",
+              "le filtrage",
+              "le refroidissement"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le facteur rhésus se recherche par groupage sanguin à partir du sérum test."
+            "correctAnswerIndex": 0,
+            "explanation": "Le sérum test agglutine ou non le sang : on lit le groupe et le rhésus."
           }
         },
         {
@@ -1346,42 +1310,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q2",
-          "type": "mcq",
-          "prompt": "La consultation des parents est appelée :",
+          "type": "fill_words",
+          "prompt": "La consultation des futurs parents, avant le mariage, s’appelle la consultation ___.",
           "options": [
-            "Amniocentèse",
-            "Biopsie fœtale",
-            "Consultation prénuptiale",
-            "Échographie"
+            "prénuptiale",
+            "prénatale",
+            "dentaire"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La consultation génétique faite chez les parents, avant l'union ou la conception, est la consultation prénuptiale."
+          "correctAnswerIndex": 0,
+          "explanation": "Prénuptiale : avant le mariage ; prénatale : pendant la grossesse."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q3",
-          "type": "mcq",
-          "prompt": "La drépanocytose est recherchée chez les parents par :",
+          "type": "true_false",
+          "prompt": "Chez les futurs parents, la drépanocytose est recherchée par électrophorèse des hémoglobines.",
           "options": [
-            "Le groupage sanguin",
-            "L'électrophorèse",
-            "La mesure du taux sanguin",
-            "L'échographie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le troisième examen listé dans l'analyse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’électrophorèse révèle les porteurs A//S, qui présentent les deux bandes."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q4",
-          "type": "mcq",
-          "prompt": "Le facteur rhésus est recherché par :",
+          "type": "fill_words",
+          "prompt": "Le facteur rhésus est recherché par ___ sanguin, à partir du sérum test.",
           "options": [
-            "L'électrophorèse",
-            "La biopsie des villosités choriales",
-            "Le groupage sanguin à partir du sérum test",
-            "L'embryoscopie"
+            "le groupage",
+            "le filtrage",
+            "le refroidissement"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le facteur rhésus se recherche par groupage sanguin à partir du sérum test."
+          "correctAnswerIndex": 0,
+          "explanation": "Le sérum test agglutine ou non le sang : on lit le groupe et le rhésus."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p05_q5",
@@ -1463,16 +1423,14 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "• Biopsie fœtale (biopsie des villosités choriales) : prélèvement de cellules d'origine fœtale du placenta, à l'aide d'une pince à biopsie introduite dans l'utérus.\nElle se fait à partir de la 9e semaine, sous contrôle échographique.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q1",
-            "type": "mcq",
-            "prompt": "La biopsie fœtale se fait à partir de :",
+            "type": "true_false",
+            "prompt": "La biopsie fœtale des villosités choriales se fait à partir de la 20e semaine de grossesse.",
             "options": [
-              "La 17e semaine",
-              "La 20e semaine",
-              "La 9e semaine",
-              "La naissance"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La biopsie des villosités choriales se fait à partir de la 9e semaine de grossesse."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle se fait dès la 9e semaine ; c’est le prélèvement le plus précoce."
           }
         },
         {
@@ -1484,16 +1442,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "• Amniocentèse : prélèvement du liquide amniotique contenant des cellules fœtales ou du sang fœtal, à l'aide d'une seringue introduite dans l'abdomen.\nElle se fait à partir de la 17e semaine, sous contrôle échographique.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q2",
-            "type": "mcq",
-            "prompt": "L'amniocentèse prélève :",
+            "type": "fill_words",
+            "prompt": "L’amniocentèse prélève le liquide ___ avec une seringue introduite dans l’abdomen.",
             "options": [
-              "Des cellules du placenta avec une pince",
-              "Le liquide amniotique, avec une seringue introduite dans l'abdomen",
-              "Uniquement du sang maternel",
-              "Des cellules de la peau du fœtus"
+              "amniotique",
+              "céphalo-rachidien",
+              "synovial"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'amniocentèse prélève le liquide amniotique à l'aide d'une seringue introduite dans l'abdomen."
+            "correctAnswerIndex": 0,
+            "explanation": "Le liquide amniotique contient des cellules du fœtus, qu’on met en culture pour le diagnostic."
           }
         },
         {
@@ -1505,16 +1462,15 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
           "paragraphText": "Dans les deux techniques, les cellules prélevées sont mises en culture.\nLe diagnostic se fait ensuite soit par analyse chromosomique, soit par une analyse biochimique, à partir de la 20e semaine.",
           "exercise": {
             "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q3",
-            "type": "mcq",
-            "prompt": "Après mise en culture des cellules, le diagnostic se fait à partir de :",
+            "type": "fill_words",
+            "prompt": "Après l’amniocentèse et la mise en culture des cellules, le diagnostic se fait à partir de la ___ semaine.",
             "options": [
-              "La 9e semaine",
-              "La 17e semaine",
-              "La 20e semaine",
-              "La 40e semaine uniquement"
+              "20e",
+              "9e",
+              "2e"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Après la mise en culture des cellules, le diagnostic se fait à partir de la 20e semaine."
+            "correctAnswerIndex": 0,
+            "explanation": "La culture des cellules prend du temps : le diagnostic arrive vers la 20e semaine."
           }
         },
         {
@@ -1616,42 +1572,38 @@ export const SVT_TLE_A_L06_PREVISIONS_GENETIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q1",
-          "type": "mcq",
-          "prompt": "La biopsie fœtale se fait à partir de :",
+          "type": "true_false",
+          "prompt": "La biopsie fœtale des villosités choriales se fait à partir de la 20e semaine de grossesse.",
           "options": [
-            "La 17e semaine",
-            "La 20e semaine",
-            "La 9e semaine",
-            "La naissance"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La biopsie des villosités choriales se fait à partir de la 9e semaine de grossesse."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle se fait dès la 9e semaine ; c’est le prélèvement le plus précoce."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q2",
-          "type": "mcq",
-          "prompt": "L'amniocentèse prélève :",
+          "type": "fill_words",
+          "prompt": "L’amniocentèse prélève le liquide ___ avec une seringue introduite dans l’abdomen.",
           "options": [
-            "Des cellules du placenta avec une pince",
-            "Le liquide amniotique, avec une seringue introduite dans l'abdomen",
-            "Uniquement du sang maternel",
-            "Des cellules de la peau du fœtus"
+            "amniotique",
+            "céphalo-rachidien",
+            "synovial"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'amniocentèse prélève le liquide amniotique à l'aide d'une seringue introduite dans l'abdomen."
+          "correctAnswerIndex": 0,
+          "explanation": "Le liquide amniotique contient des cellules du fœtus, qu’on met en culture pour le diagnostic."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q3",
-          "type": "mcq",
-          "prompt": "Après mise en culture des cellules, le diagnostic se fait à partir de :",
+          "type": "fill_words",
+          "prompt": "Après l’amniocentèse et la mise en culture des cellules, le diagnostic se fait à partir de la ___ semaine.",
           "options": [
-            "La 9e semaine",
-            "La 17e semaine",
-            "La 20e semaine",
-            "La 40e semaine uniquement"
+            "20e",
+            "9e",
+            "2e"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Après la mise en culture des cellules, le diagnostic se fait à partir de la 20e semaine."
+          "correctAnswerIndex": 0,
+          "explanation": "La culture des cellules prend du temps : le diagnostic arrive vers la 20e semaine."
         },
         {
           "id": "terminale_a1_svt_l06_previsions_genetiques_p06_q4",

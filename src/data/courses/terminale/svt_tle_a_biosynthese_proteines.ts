@@ -64,16 +64,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• ARN : acide ribonucléique, constitué par un seul brin, donc monocaténaire.\nOn distingue l'ARN messager (ARNm), l'ARN de transfert (ARNt) et l'ARN ribosomial (ARNr).",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q2",
-            "type": "mcq",
-            "prompt": "L'ARN est constitué de :",
+            "type": "true_false",
+            "prompt": "Contrairement à l’ADN, l’ARN n’est constitué que d’un seul brin.",
             "options": [
-              "Deux brins complémentaires",
-              "Un seul brin",
-              "Trois brins",
-              "Deux sous-unités"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'ARN est monocaténaire, à la différence de l'ADN bicaténaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ADN est bicaténaire (deux brins), l’ARN est monocaténaire."
           }
         },
         {
@@ -85,16 +83,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Parmi les trois types d'ARN, l'ARN de transfert diffère des autres par sa structure et sa forme.\nC'est lui qui portera les acides aminés pendant la traduction, avec son anticodon.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q3",
-            "type": "mcq",
-            "prompt": "L'ARN qui diffère des autres par sa structure et sa forme est :",
+            "type": "fill_words",
+            "prompt": "L’ARN qui diffère des autres par sa structure et sa forme est l’ARN ___.",
             "options": [
-              "L'ARN messager",
-              "L'ARN ribosomial",
-              "L'ARN de transfert",
-              "L'ADN"
+              "de transfert",
+              "messager",
+              "ribosomial"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Précision donnée dans les résultats de la partie I."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ARN de transfert a une forme repliée particulière ; il porte un acide aminé et un anticodon."
           }
         },
         {
@@ -148,16 +145,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Une protéine est une grosse molécule dont les sous-unités sont des acides aminés.\nNi glucose ni acides gras : ce sont deux confusions fréquentes à écarter.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q6",
-            "type": "mcq",
-            "prompt": "Les sous-unités d'une protéine sont :",
+            "type": "fill_words",
+            "prompt": "Une protéine est une chaîne d’acides ___.",
             "options": [
-              "Des glucoses",
-              "Des acides gras",
-              "Des acides aminés",
-              "Des nucléotides uniquement"
+              "aminés",
+              "gras",
+              "nucléiques"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une protéine est un assemblage d'acides aminés."
+            "correctAnswerIndex": 0,
+            "explanation": "Les acides aminés sont les sous-unités des protéines."
           }
         },
         {
@@ -209,29 +205,26 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q2",
-          "type": "mcq",
-          "prompt": "L'ARN est constitué de :",
+          "type": "true_false",
+          "prompt": "Contrairement à l’ADN, l’ARN n’est constitué que d’un seul brin.",
           "options": [
-            "Deux brins complémentaires",
-            "Un seul brin",
-            "Trois brins",
-            "Deux sous-unités"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'ARN est monocaténaire, à la différence de l'ADN bicaténaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ADN est bicaténaire (deux brins), l’ARN est monocaténaire."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q3",
-          "type": "mcq",
-          "prompt": "L'ARN qui diffère des autres par sa structure et sa forme est :",
+          "type": "fill_words",
+          "prompt": "L’ARN qui diffère des autres par sa structure et sa forme est l’ARN ___.",
           "options": [
-            "L'ARN messager",
-            "L'ARN ribosomial",
-            "L'ARN de transfert",
-            "L'ADN"
+            "de transfert",
+            "messager",
+            "ribosomial"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Précision donnée dans les résultats de la partie I."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ARN de transfert a une forme repliée particulière ; il porte un acide aminé et un anticodon."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q4",
@@ -261,16 +254,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_q6",
-          "type": "mcq",
-          "prompt": "Les sous-unités d'une protéine sont :",
+          "type": "fill_words",
+          "prompt": "Une protéine est une chaîne d’acides ___.",
           "options": [
-            "Des glucoses",
-            "Des acides gras",
-            "Des acides aminés",
-            "Des nucléotides uniquement"
+            "aminés",
+            "gras",
+            "nucléiques"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une protéine est un assemblage d'acides aminés."
+          "correctAnswerIndex": 0,
+          "explanation": "Les acides aminés sont les sous-unités des protéines."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p01_relier",
@@ -328,16 +320,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Codon : triplet de bases de l'ARNm, formé de 3 des 4 bases U, C, G et A.\nLe mot codon désigne donc une séquence de 3 nucléotides constitutifs de l'ARN messager, et non de l'ARNt ou de l'ARNr.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q1",
-            "type": "mcq",
-            "prompt": "Le mot codon désigne une séquence de 3 nucléotides constitutifs :",
+            "type": "true_false",
+            "prompt": "Un codon est une séquence de trois nucléotides de l’ARN de transfert.",
             "options": [
-              "Du brin transcrit de l'ADN uniquement",
-              "De l'ARN ribosomal",
-              "De l'ARN de transfert",
-              "De l'ARN messager"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le codon est un triplet de nucléotides de l'ARN messager."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le codon appartient à l’ARN messager ; la séquence de trois nucléotides de l’ARN de transfert s’appelle l’anticodon."
           }
         },
         {
@@ -370,16 +360,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le code génétique compte 64 codons au total.\n61 codons correspondent aux 20 acides aminés, et trois codons, UAA, UAG et UGA, ne correspondent à aucun acide aminé.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q3",
-            "type": "mcq",
-            "prompt": "Combien de codons compte le code génétique ?",
+            "type": "fill_words",
+            "prompt": "Au total, le code génétique compte ___ codons.",
             "options": [
-              "20 codons",
-              "61 codons",
-              "64 codons",
-              "3 codons"
+              "64",
+              "61",
+              "20"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la partie II : 64 codons dont 61 sens et 3 stop."
+            "correctAnswerIndex": 0,
+            "explanation": "64 codons : 61 codons sens, qui désignent un acide aminé, et 3 codons stop."
           }
         },
         {
@@ -433,16 +422,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La leçon donne la méthionine comme exemple d'acide aminé auquel un seul codon peut correspondre.\nÀ l'inverse, la leucine, la glutamine et l'isoleucine sont citées comme acides aminés à plusieurs codons.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
-            "type": "mcq",
-            "prompt": "Le code génétique compte $64$ codons pour une vingtaine d'acides aminés. Lequel de ces acides aminés ne correspond qu'à un seul codon ?",
+            "type": "fill_words",
+            "prompt": "Parmi les acides aminés, la ___ ne correspond qu’à un seul codon, AUG.",
             "options": [
-              "La leucine",
-              "La glutamine",
-              "L'isoleucine",
-              "La méthionine"
+              "méthionine",
+              "leucine",
+              "glutamine"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Analyse des résultats de la partie II : méthionine en exemple du cas à un seul codon."
+            "correctAnswerIndex": 0,
+            "explanation": "AUG est le seul codon de la méthionine ; c’est aussi le codon initiateur."
           }
         },
         {
@@ -481,16 +469,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q1",
-          "type": "mcq",
-          "prompt": "Le mot codon désigne une séquence de 3 nucléotides constitutifs :",
+          "type": "true_false",
+          "prompt": "Un codon est une séquence de trois nucléotides de l’ARN de transfert.",
           "options": [
-            "Du brin transcrit de l'ADN uniquement",
-            "De l'ARN ribosomal",
-            "De l'ARN de transfert",
-            "De l'ARN messager"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le codon est un triplet de nucléotides de l'ARN messager."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le codon appartient à l’ARN messager ; la séquence de trois nucléotides de l’ARN de transfert s’appelle l’anticodon."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q2",
@@ -507,16 +493,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q3",
-          "type": "mcq",
-          "prompt": "Combien de codons compte le code génétique ?",
+          "type": "fill_words",
+          "prompt": "Au total, le code génétique compte ___ codons.",
           "options": [
-            "20 codons",
-            "61 codons",
-            "64 codons",
-            "3 codons"
+            "64",
+            "61",
+            "20"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la partie II : 64 codons dont 61 sens et 3 stop."
+          "correctAnswerIndex": 0,
+          "explanation": "64 codons : 61 codons sens, qui désignent un acide aminé, et 3 codons stop."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q4",
@@ -546,16 +531,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_q6",
-          "type": "mcq",
-          "prompt": "Le code génétique compte $64$ codons pour une vingtaine d'acides aminés. Lequel de ces acides aminés ne correspond qu'à un seul codon ?",
+          "type": "fill_words",
+          "prompt": "Parmi les acides aminés, la ___ ne correspond qu’à un seul codon, AUG.",
           "options": [
-            "La leucine",
-            "La glutamine",
-            "L'isoleucine",
-            "La méthionine"
+            "méthionine",
+            "leucine",
+            "glutamine"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Analyse des résultats de la partie II : méthionine en exemple du cas à un seul codon."
+          "correctAnswerIndex": 0,
+          "explanation": "AUG est le seul codon de la méthionine ; c’est aussi le codon initiateur."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p02_relier",
@@ -632,16 +616,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Un codon ne correspond qu'à un seul et unique acide aminé.\nLe code génétique est donc non ambigu : aucun codon n'hésite entre deux acides aminés.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q2",
-            "type": "mcq",
-            "prompt": "Le code génétique est non ambigu parce que :",
+            "type": "fill_words",
+            "prompt": "Le code génétique est non ___ : un codon ne correspond qu’à un seul acide aminé.",
             "options": [
-              "Un acide aminé a plusieurs codons",
-              "Un codon ne correspond qu'à un seul et unique acide aminé",
-              "Les codons stop codent parfois un acide aminé",
-              "Il est différent chez chaque espèce"
+              "ambigu",
+              "redondant",
+              "universel"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un codon ne correspond qu'à un seul acide aminé : le code est non ambigu."
+            "correctAnswerIndex": 0,
+            "explanation": "Non ambigu : un codon = un seul acide aminé. Redondant : un acide aminé peut avoir plusieurs codons."
           }
         },
         {
@@ -653,16 +636,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le code génétique est le même pour tous les organismes vivants.\nLa leçon le dit universel : il permet à tous les êtres vivants de synthétiser leurs protéines avec les mêmes correspondances.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q3",
-            "type": "mcq",
-            "prompt": "Le code génétique est universel car :",
+            "type": "true_false",
+            "prompt": "Le code génétique est universel : il est le même pour tous les êtres vivants.",
             "options": [
-              "Il est propre à l'Homme",
-              "Il est le même pour tous les organismes vivants",
-              "Il ne sert qu'aux bactéries",
-              "Il change à chaque génération"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dernière propriété listée dans l'interprétation de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un même codon désigne le même acide aminé chez la bactérie, la plante et l’Homme."
           }
         },
         {
@@ -674,16 +655,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le tableau du code génétique compte 20 acides aminés correspondant aux 61 codons restants après retrait des 3 codons stop.\nC'est ce déséquilibre qui rend le code redondant.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q4",
-            "type": "mcq",
-            "prompt": "Les 61 codons sens correspondent à combien d'acides aminés ?",
+            "type": "fill_words",
+            "prompt": "Les 61 codons sens correspondent à ___ acides aminés.",
             "options": [
-              "64 acides aminés",
-              "61 acides aminés",
-              "20 acides aminés",
-              "3 acides aminés"
+              "20",
+              "61",
+              "64"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le tableau du code génétique compte 20 acides aminés pour les 61 codons sens."
+            "correctAnswerIndex": 0,
+            "explanation": "61 codons pour 20 acides aminés : plusieurs codons désignent souvent le même acide aminé."
           }
         },
         {
@@ -777,42 +757,38 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q2",
-          "type": "mcq",
-          "prompt": "Le code génétique est non ambigu parce que :",
+          "type": "fill_words",
+          "prompt": "Le code génétique est non ___ : un codon ne correspond qu’à un seul acide aminé.",
           "options": [
-            "Un acide aminé a plusieurs codons",
-            "Un codon ne correspond qu'à un seul et unique acide aminé",
-            "Les codons stop codent parfois un acide aminé",
-            "Il est différent chez chaque espèce"
+            "ambigu",
+            "redondant",
+            "universel"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un codon ne correspond qu'à un seul acide aminé : le code est non ambigu."
+          "correctAnswerIndex": 0,
+          "explanation": "Non ambigu : un codon = un seul acide aminé. Redondant : un acide aminé peut avoir plusieurs codons."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q3",
-          "type": "mcq",
-          "prompt": "Le code génétique est universel car :",
+          "type": "true_false",
+          "prompt": "Le code génétique est universel : il est le même pour tous les êtres vivants.",
           "options": [
-            "Il est propre à l'Homme",
-            "Il est le même pour tous les organismes vivants",
-            "Il ne sert qu'aux bactéries",
-            "Il change à chaque génération"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dernière propriété listée dans l'interprétation de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un même codon désigne le même acide aminé chez la bactérie, la plante et l’Homme."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q4",
-          "type": "mcq",
-          "prompt": "Les 61 codons sens correspondent à combien d'acides aminés ?",
+          "type": "fill_words",
+          "prompt": "Les 61 codons sens correspondent à ___ acides aminés.",
           "options": [
-            "64 acides aminés",
-            "61 acides aminés",
-            "20 acides aminés",
-            "3 acides aminés"
+            "20",
+            "61",
+            "64"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le tableau du code génétique compte 20 acides aminés pour les 61 codons sens."
+          "correctAnswerIndex": 0,
+          "explanation": "61 codons pour 20 acides aminés : plusieurs codons désignent souvent le même acide aminé."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q5",
@@ -894,16 +870,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Gène : morceau de l'ADN correspondant à une information génétique particulière, qui code pour une protéine unique.\nLa leçon précise que c'est une très petite portion de chromosome.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q1",
-            "type": "mcq",
-            "prompt": "Un gène est :",
+            "type": "fill_words",
+            "prompt": "Un gène est un morceau d’ADN, très petite portion de ___.",
             "options": [
-              "Une protéine du ribosome",
-              "Un morceau d'ADN codant pour une protéine unique, très petite portion de chromosome",
-              "Un type d'ARNt",
-              "Un codon stop"
+              "chromosome",
+              "ribosome",
+              "protéine"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie III, paragraphe sur la transcription."
+            "correctAnswerIndex": 0,
+            "explanation": "Un chromosome porte de nombreux gènes ; chacun code pour une protéine unique."
           }
         },
         {
@@ -915,16 +890,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La transcription de l'ADN en ARN messager se déroule dans le noyau de la cellule.\nC'est là que l'ADN, localisé dans le noyau, s'ouvre localement sur la portion utile.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q2",
-            "type": "mcq",
-            "prompt": "La transcription se déroule :",
+            "type": "true_false",
+            "prompt": "La transcription se déroule dans le cytoplasme, au niveau du ribosome.",
             "options": [
-              "Dans le cytoplasme, au niveau du ribosome",
-              "Dans le noyau",
-              "Dans le liquide amniotique",
-              "Uniquement chez les bactéries"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'ADN reste dans le noyau : la transcription s'y déroule, pas dans l'hyaloplasme."
+            "explanation": "Faux : la transcription se déroule dans le noyau ; c’est la traduction qui a lieu au ribosome."
           }
         },
         {
@@ -957,16 +930,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Méthode de la transcription : l'enzyme se déplace le long du brin d'ADN portant l'information, en incorporant les nucléotides libres par complémentarité avec le brin matrice.\nIl se forme ainsi progressivement l'ARN messager.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q4",
-            "type": "mcq",
-            "prompt": "Pendant la transcription, les nucléotides libres sont incorporés :",
+            "type": "fill_words",
+            "prompt": "Pendant la transcription, les nucléotides libres s’assemblent par ___ avec le brin d’ADN matrice.",
             "options": [
-              "Au hasard, sans modèle",
-              "Par complémentarité avec le brin d'ADN qui sert de matrice",
-              "Uniquement par le ribosome",
-              "Après la traduction"
+              "complémentarité",
+              "hasard",
+              "opposition"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie III."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque nucléotide de l’ADN appelle son complémentaire : A appelle U, T appelle A, C appelle G, G appelle C."
           }
         },
         {
@@ -1047,29 +1019,26 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q1",
-          "type": "mcq",
-          "prompt": "Un gène est :",
+          "type": "fill_words",
+          "prompt": "Un gène est un morceau d’ADN, très petite portion de ___.",
           "options": [
-            "Une protéine du ribosome",
-            "Un morceau d'ADN codant pour une protéine unique, très petite portion de chromosome",
-            "Un type d'ARNt",
-            "Un codon stop"
+            "chromosome",
+            "ribosome",
+            "protéine"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie III, paragraphe sur la transcription."
+          "correctAnswerIndex": 0,
+          "explanation": "Un chromosome porte de nombreux gènes ; chacun code pour une protéine unique."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q2",
-          "type": "mcq",
-          "prompt": "La transcription se déroule :",
+          "type": "true_false",
+          "prompt": "La transcription se déroule dans le cytoplasme, au niveau du ribosome.",
           "options": [
-            "Dans le cytoplasme, au niveau du ribosome",
-            "Dans le noyau",
-            "Dans le liquide amniotique",
-            "Uniquement chez les bactéries"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'ADN reste dans le noyau : la transcription s'y déroule, pas dans l'hyaloplasme."
+          "explanation": "Faux : la transcription se déroule dans le noyau ; c’est la traduction qui a lieu au ribosome."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q3",
@@ -1086,16 +1055,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q4",
-          "type": "mcq",
-          "prompt": "Pendant la transcription, les nucléotides libres sont incorporés :",
+          "type": "fill_words",
+          "prompt": "Pendant la transcription, les nucléotides libres s’assemblent par ___ avec le brin d’ADN matrice.",
           "options": [
-            "Au hasard, sans modèle",
-            "Par complémentarité avec le brin d'ADN qui sert de matrice",
-            "Uniquement par le ribosome",
-            "Après la traduction"
+            "complémentarité",
+            "hasard",
+            "opposition"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie III."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque nucléotide de l’ADN appelle son complémentaire : A appelle U, T appelle A, C appelle G, G appelle C."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p04_q5",
@@ -1178,16 +1146,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Initiation : première étape de la traduction, au niveau du codon initiateur AUG.\nLa petite sous-unité du ribosome et un ARNt porteur de méthionine se lient à l'ARNm.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q1",
-            "type": "mcq",
-            "prompt": "L'initiation commence toujours par le codon :",
+            "type": "fill_words",
+            "prompt": "L’initiation de la traduction commence toujours par le codon ___.",
             "options": [
-              "UAA",
-              "UAG",
               "AUG",
+              "UAA",
               "UGA"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le premier codon est toujours AUG, codon initiateur correspondant à la méthionine."
+            "correctAnswerIndex": 0,
+            "explanation": "AUG est le codon initiateur ; UAA et UGA sont des codons stop."
           }
         },
         {
@@ -1220,16 +1187,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Pendant l'élongation, un nouveau ARNt se place au site A du ribosome, en face du deuxième codon de l'ARNm.\nSon acide aminé correspond à ce codon selon le code génétique.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q3",
-            "type": "mcq",
-            "prompt": "Pendant l'élongation, le nouvel ARNt se place :",
+            "type": "fill_words",
+            "prompt": "Pendant l’élongation, le nouvel ARN de transfert se place au site ___, en face du codon suivant.",
             "options": [
-              "Au site A, en face du codon suivant",
-              "Au site P déjà occupé définitivement",
-              "Dans le noyau",
-              "Sur l'ADN"
+              "A",
+              "P",
+              "E"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation de la partie III, paragraphe sur l'élongation."
+            "explanation": "Le site P porte l’ARN de transfert précédent ; le nouveau arrive au site A."
           }
         },
         {
@@ -1262,16 +1228,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Piège : croire que le ribosome garde tous les ARNt jusqu'à la fin.\nLe premier ARNt, déchargé de son acide aminé, est libéré ; le ribosome se déplace pour que le site P soit occupé par le deuxième ARNt et le site A libre.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q5",
-            "type": "mcq",
-            "prompt": "Après la liaison peptidique, le premier ARNt :",
+            "type": "true_false",
+            "prompt": "Une fois la liaison peptidique formée, le premier ARN de transfert est libéré, sans son acide aminé.",
             "options": [
-              "Apporte un nouvel acide aminé",
-              "Est déchargé de son acide aminé et libéré",
-              "Retourne dans le noyau",
-              "Devient un ribosome"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie III : le premier ARNt déchargé est libéré."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il a cédé sa méthionine à la chaîne et quitte le ribosome."
           }
         },
         {
@@ -1331,16 +1295,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q1",
-          "type": "mcq",
-          "prompt": "L'initiation commence toujours par le codon :",
+          "type": "fill_words",
+          "prompt": "L’initiation de la traduction commence toujours par le codon ___.",
           "options": [
-            "UAA",
-            "UAG",
             "AUG",
+            "UAA",
             "UGA"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le premier codon est toujours AUG, codon initiateur correspondant à la méthionine."
+          "correctAnswerIndex": 0,
+          "explanation": "AUG est le codon initiateur ; UAA et UGA sont des codons stop."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q2",
@@ -1357,16 +1320,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q3",
-          "type": "mcq",
-          "prompt": "Pendant l'élongation, le nouvel ARNt se place :",
+          "type": "fill_words",
+          "prompt": "Pendant l’élongation, le nouvel ARN de transfert se place au site ___, en face du codon suivant.",
           "options": [
-            "Au site A, en face du codon suivant",
-            "Au site P déjà occupé définitivement",
-            "Dans le noyau",
-            "Sur l'ADN"
+            "A",
+            "P",
+            "E"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation de la partie III, paragraphe sur l'élongation."
+          "explanation": "Le site P porte l’ARN de transfert précédent ; le nouveau arrive au site A."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q4",
@@ -1383,16 +1345,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q5",
-          "type": "mcq",
-          "prompt": "Après la liaison peptidique, le premier ARNt :",
+          "type": "true_false",
+          "prompt": "Une fois la liaison peptidique formée, le premier ARN de transfert est libéré, sans son acide aminé.",
           "options": [
-            "Apporte un nouvel acide aminé",
-            "Est déchargé de son acide aminé et libéré",
-            "Retourne dans le noyau",
-            "Devient un ribosome"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie III : le premier ARNt déchargé est libéré."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il a cédé sa méthionine à la chaîne et quitte le ribosome."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p05_q6",
@@ -1482,16 +1442,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "À la terminaison, l'ARNm et la chaîne polypeptidique se séparent.\nLa protéine ainsi achevée quitte le ribosome, prête à jouer son rôle dans la cellule.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q2",
-            "type": "mcq",
-            "prompt": "À la terminaison, il se produit :",
+            "type": "fill_words",
+            "prompt": "À la terminaison, l’ARN messager et la chaîne polypeptidique se ___.",
             "options": [
-              "Une association définitive entre ARNm et protéine",
-              "Une dissociation entre l'ARNm et la chaîne polypeptidique",
-              "Une nouvelle transcription",
-              "La formation d'un gène"
+              "dissocient",
+              "soudent",
+              "dupliquent"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Phrase exacte de l'interprétation sur la terminaison."
+            "correctAnswerIndex": 0,
+            "explanation": "Le ribosome lâche l’ARN messager et la protéine formée est libérée."
           }
         },
         {
@@ -1545,16 +1504,14 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Piège : attendre un acide aminé supplémentaire au niveau du codon stop.\nPar définition, ce codon ne correspond à aucun acide aminé : aucun ARNt ne vient y déposer d'acide aminé, et la chaîne se termine.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q5",
-            "type": "mcq",
-            "prompt": "Au niveau d'un codon stop, il arrive :",
+            "type": "true_false",
+            "prompt": "Au niveau d’un codon stop, un ARN de transfert apporte la méthionine.",
             "options": [
-              "Un ARNt porteur de méthionine",
-              "Aucun acide aminé, car ce codon ne correspond à aucun acide aminé",
-              "Trois acides aminés à la fois",
-              "Un brin d'ADN nouveau"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Définition même du codon stop, rappelée dans la terminaison."
+            "explanation": "Faux : aucun acide aminé n’arrive, car un codon stop ne correspond à aucun acide aminé ; la traduction s’arrête."
           }
         },
         {
@@ -1566,16 +1523,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La conclusion générale relie la synthèse protéique à l'hérédité des caractères.\nLes protéines synthétisées contribuent à l'expression des caractères déterminés par les gènes, qui sont des portions d'ADN.",
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q6",
-            "type": "mcq",
-            "prompt": "Selon la conclusion générale, les protéines synthétisées contribuent à :",
+            "type": "fill_words",
+            "prompt": "Les protéines synthétisées contribuent à l’expression des ___ déterminés par les gènes.",
             "options": [
-              "La formation des codons stop",
-              "L'expression des caractères déterminés par les gènes",
-              "La disparition des ribosomes",
-              "La création de nouveaux chromosomes"
+              "caractères",
+              "codons",
+              "ribosomes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dernière phrase de la conclusion générale de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Gène → protéine → caractère : c’est ainsi que les gènes s’expriment."
           }
         },
         {
@@ -1627,16 +1583,15 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q2",
-          "type": "mcq",
-          "prompt": "À la terminaison, il se produit :",
+          "type": "fill_words",
+          "prompt": "À la terminaison, l’ARN messager et la chaîne polypeptidique se ___.",
           "options": [
-            "Une association définitive entre ARNm et protéine",
-            "Une dissociation entre l'ARNm et la chaîne polypeptidique",
-            "Une nouvelle transcription",
-            "La formation d'un gène"
+            "dissocient",
+            "soudent",
+            "dupliquent"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Phrase exacte de l'interprétation sur la terminaison."
+          "correctAnswerIndex": 0,
+          "explanation": "Le ribosome lâche l’ARN messager et la protéine formée est libérée."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q3",
@@ -1666,29 +1621,26 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q5",
-          "type": "mcq",
-          "prompt": "Au niveau d'un codon stop, il arrive :",
+          "type": "true_false",
+          "prompt": "Au niveau d’un codon stop, un ARN de transfert apporte la méthionine.",
           "options": [
-            "Un ARNt porteur de méthionine",
-            "Aucun acide aminé, car ce codon ne correspond à aucun acide aminé",
-            "Trois acides aminés à la fois",
-            "Un brin d'ADN nouveau"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Définition même du codon stop, rappelée dans la terminaison."
+          "explanation": "Faux : aucun acide aminé n’arrive, car un codon stop ne correspond à aucun acide aminé ; la traduction s’arrête."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_q6",
-          "type": "mcq",
-          "prompt": "Selon la conclusion générale, les protéines synthétisées contribuent à :",
+          "type": "fill_words",
+          "prompt": "Les protéines synthétisées contribuent à l’expression des ___ déterminés par les gènes.",
           "options": [
-            "La formation des codons stop",
-            "L'expression des caractères déterminés par les gènes",
-            "La disparition des ribosomes",
-            "La création de nouveaux chromosomes"
+            "caractères",
+            "codons",
+            "ribosomes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dernière phrase de la conclusion générale de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Gène → protéine → caractère : c’est ainsi que les gènes s’expriment."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p06_relier",

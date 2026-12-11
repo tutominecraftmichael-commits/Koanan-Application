@@ -46,16 +46,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "• Albinisme : un défaut de pigmentation dû à l'absence de synthèse de la mélanine par l'organisme.\nLe caractère étudié se présente sous deux phénotypes : normal et albinos.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q1",
-            "type": "mcq",
-            "prompt": "L'albinisme est dû à :",
+            "type": "fill_words",
+            "prompt": "L’albinisme est dû à l’absence de synthèse de la ___ par l’organisme.",
             "options": [
-              "Un excès de synthèse de la mélanine",
-              "L'absence de synthèse de la mélanine par l'organisme",
-              "Une infection virale",
-              "Un chromosome supplémentaire"
+              "mélanine",
+              "insuline",
+              "kératine"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La présentation de l'enquête définit l'albinisme comme un défaut de pigmentation dû à l'absence de synthèse de la mélanine."
+            "correctAnswerIndex": 0,
+            "explanation": "La mélanine est le pigment qui colore la peau, les poils et les yeux."
           }
         },
         {
@@ -88,16 +87,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "• Allèle récessif : un allèle masqué chez l'hétérozygote, qui ne s'exprime qu'à l'état homozygote.\nLes parents normaux d'enfants albinos possèdent l'allèle de l'anomalie sous une forme masquée : ils sont hétérozygotes, et l'allèle albinos est récessif devant l'allèle normal dominant.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q3",
-            "type": "mcq",
-            "prompt": "Si deux parents normaux ont un enfant albinos, on en déduit que l'allèle albinos est :",
+            "type": "true_false",
+            "prompt": "Si deux parents normaux ont un enfant albinos, l’allèle albinos est récessif et les deux parents sont hétérozygotes.",
             "options": [
-              "Dominant",
-              "Récessif, et les parents sont hétérozygotes",
-              "Absent chez les parents",
-              "Porté uniquement par la mère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'enfant albinos révèle que chaque parent portait l'allèle sous forme masquée : l'allèle albinos est récessif et les parents sont hétérozygotes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque parent porte l’allèle albinos de façon masquée et l’a transmis à l’enfant."
           }
         },
         {
@@ -109,16 +106,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Méthode de la leçon : on choisit les symboles, albinos a et normal A, le couple d'allèles étant A/a.\nLes parents II1 et II2 ont pour génotype A/a, et les enfants albinos III2, III3 et III5 ont pour génotype a/a.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel est le génotype des enfants albinos III2, III3 et III5 ?",
+            "type": "fill_words",
+            "prompt": "Un enfant albinos possède deux allèles ___.",
             "options": [
-              "Deux allèles normaux",
-              "Un allèle normal et un allèle albinos",
-              "Deux allèles albinos",
-              "Impossible à déterminer"
+              "albinos",
+              "normaux",
+              "dominants"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un phénotype récessif correspond à un génotype homozygote récessif : les enfants albinos sont a/a, leurs parents normaux étant A/a."
+            "correctAnswerIndex": 0,
+            "explanation": "L’allèle albinos étant récessif, il ne s’exprime que s’il est en double exemplaire."
           }
         },
         {
@@ -199,16 +195,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "exercises": [
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q1",
-          "type": "mcq",
-          "prompt": "L'albinisme est dû à :",
+          "type": "fill_words",
+          "prompt": "L’albinisme est dû à l’absence de synthèse de la ___ par l’organisme.",
           "options": [
-            "Un excès de synthèse de la mélanine",
-            "L'absence de synthèse de la mélanine par l'organisme",
-            "Une infection virale",
-            "Un chromosome supplémentaire"
+            "mélanine",
+            "insuline",
+            "kératine"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La présentation de l'enquête définit l'albinisme comme un défaut de pigmentation dû à l'absence de synthèse de la mélanine."
+          "correctAnswerIndex": 0,
+          "explanation": "La mélanine est le pigment qui colore la peau, les poils et les yeux."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q2",
@@ -225,29 +220,26 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q3",
-          "type": "mcq",
-          "prompt": "Si deux parents normaux ont un enfant albinos, on en déduit que l'allèle albinos est :",
+          "type": "true_false",
+          "prompt": "Si deux parents normaux ont un enfant albinos, l’allèle albinos est récessif et les deux parents sont hétérozygotes.",
           "options": [
-            "Dominant",
-            "Récessif, et les parents sont hétérozygotes",
-            "Absent chez les parents",
-            "Porté uniquement par la mère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'enfant albinos révèle que chaque parent portait l'allèle sous forme masquée : l'allèle albinos est récessif et les parents sont hétérozygotes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque parent porte l’allèle albinos de façon masquée et l’a transmis à l’enfant."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel est le génotype des enfants albinos III2, III3 et III5 ?",
+          "type": "fill_words",
+          "prompt": "Un enfant albinos possède deux allèles ___.",
           "options": [
-            "Deux allèles normaux",
-            "Un allèle normal et un allèle albinos",
-            "Deux allèles albinos",
-            "Impossible à déterminer"
+            "albinos",
+            "normaux",
+            "dominants"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un phénotype récessif correspond à un génotype homozygote récessif : les enfants albinos sont a/a, leurs parents normaux étant A/a."
+          "correctAnswerIndex": 0,
+          "explanation": "L’allèle albinos étant récessif, il ne s’exprime que s’il est en double exemplaire."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p01_q5",
@@ -329,16 +321,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "• Brachydactylie : une anomalie caractérisée par l'apparition de doigts ou d'orteils courts.\nElle se présente sous deux phénotypes dans les familles étudiées : normal et atteint.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q1",
-            "type": "mcq",
-            "prompt": "La brachydactylie se caractérise par :",
+            "type": "fill_words",
+            "prompt": "La brachydactylie se caractérise par des doigts ou des orteils ___.",
             "options": [
-              "L'absence de pigmentation",
-              "Des doigts ou des orteils courts",
-              "La confusion des couleurs rouge et verte",
-              "La présence de six orteils uniquement chez les filles"
+              "courts",
+              "longs",
+              "palmés"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La présentation de l'enquête définit la brachydactylie par des doigts ou des orteils courts."
+            "correctAnswerIndex": 0,
+            "explanation": "Brachy- veut dire « court » et -dactylie « doigts »."
           }
         },
         {
@@ -350,16 +341,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Deux indices sont relevés dans l'analyse : les enfants atteints ont au moins l'un de leurs parents atteint.\nDe plus, l'anomalie est présente dans toutes les générations de la famille.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans un arbre généalogique, quel indice suggère que l'allèle d'une anomalie comme la brachydactylie est dominant ?",
+            "type": "true_false",
+            "prompt": "Une anomalie due à un allèle dominant saute souvent des générations dans un arbre généalogique.",
             "options": [
-              "L'anomalie saute plusieurs générations",
-              "Les enfants atteints ont au moins un parent atteint et l'anomalie est présente dans toutes les générations",
-              "Seuls les garçons sont atteints",
-              "Les parents atteints ont des enfants normaux uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'analyse retient ces deux faits, qui montrent que l'allèle responsable est dominant et l'allèle normal récessif."
+            "explanation": "Faux : elle est présente à toutes les générations, et chaque enfant atteint a au moins un parent atteint."
           }
         },
         {
@@ -434,16 +423,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Dans certaines familles, une anomalie se transmet de génération en génération : la présence de six orteils à chaque pied.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans certaines familles, une anomalie héréditaire des pieds se transmet de génération en génération. Elle est caractérisée par :",
+            "type": "fill_words",
+            "prompt": "Une autre anomalie héréditaire des pieds se caractérise par la présence de ___ orteils à chaque pied.",
             "options": [
-              "L'absence de mélanine",
-              "La présence de six orteils à chaque pied",
-              "Des doigts très longs",
-              "La confusion des couleurs"
+              "six",
+              "quatre",
+              "dix"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'anomalie se reconnaît à six orteils à chaque pied, et elle se transmet de génération en génération dans la famille."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle se transmet de génération en génération dans certaines familles."
           }
         },
         {
@@ -482,29 +470,26 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "exercises": [
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q1",
-          "type": "mcq",
-          "prompt": "La brachydactylie se caractérise par :",
+          "type": "fill_words",
+          "prompt": "La brachydactylie se caractérise par des doigts ou des orteils ___.",
           "options": [
-            "L'absence de pigmentation",
-            "Des doigts ou des orteils courts",
-            "La confusion des couleurs rouge et verte",
-            "La présence de six orteils uniquement chez les filles"
+            "courts",
+            "longs",
+            "palmés"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La présentation de l'enquête définit la brachydactylie par des doigts ou des orteils courts."
+          "correctAnswerIndex": 0,
+          "explanation": "Brachy- veut dire « court » et -dactylie « doigts »."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans un arbre généalogique, quel indice suggère que l'allèle d'une anomalie comme la brachydactylie est dominant ?",
+          "type": "true_false",
+          "prompt": "Une anomalie due à un allèle dominant saute souvent des générations dans un arbre généalogique.",
           "options": [
-            "L'anomalie saute plusieurs générations",
-            "Les enfants atteints ont au moins un parent atteint et l'anomalie est présente dans toutes les générations",
-            "Seuls les garçons sont atteints",
-            "Les parents atteints ont des enfants normaux uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'analyse retient ces deux faits, qui montrent que l'allèle responsable est dominant et l'allèle normal récessif."
+          "explanation": "Faux : elle est présente à toutes les générations, et chaque enfant atteint a au moins un parent atteint."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q3",
@@ -547,16 +532,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans certaines familles, une anomalie héréditaire des pieds se transmet de génération en génération. Elle est caractérisée par :",
+          "type": "fill_words",
+          "prompt": "Une autre anomalie héréditaire des pieds se caractérise par la présence de ___ orteils à chaque pied.",
           "options": [
-            "L'absence de mélanine",
-            "La présence de six orteils à chaque pied",
-            "Des doigts très longs",
-            "La confusion des couleurs"
+            "six",
+            "quatre",
+            "dix"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'anomalie se reconnaît à six orteils à chaque pied, et elle se transmet de génération en génération dans la famille."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle se transmet de génération en génération dans certaines familles."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p02_relier",
@@ -654,16 +638,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "• Allèle O récessif : l'allèle O est masqué par A et par B chez les hétérozygotes.\nL'enfant II2 de groupe O a reçu l'allèle O de chaque parent : il est homozygote récessif.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour être de groupe O, un individu doit être :",
+            "type": "fill_words",
+            "prompt": "Pour être de groupe O, un individu doit avoir le génotype ___.",
             "options": [
-              "Hétérozygote A/O",
-              "Hétérozygote B/O",
-              "Homozygote O/O",
-              "Homozygote A/B"
+              "O/O",
+              "A/O",
+              "A/B"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'allèle O étant récessif par rapport à A et B, seul le génotype homozygote O/O donne le phénotype O."
+            "correctAnswerIndex": 0,
+            "explanation": "L’allèle O étant récessif, il ne s’exprime qu’à l’état homozygote."
           }
         },
         {
@@ -675,16 +658,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Méthode : un parent de groupe A qui a un enfant O possède forcément l'allèle O masqué, donc le génotype A/O.\nDe même, le parent de groupe B qui a un enfant O a pour génotype B/O, comme le père I2 et la fille II4 dans la leçon.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q4",
-            "type": "mcq",
-            "prompt": "Les parents I1 (groupe A) et I2 (groupe B), qui ont un enfant de groupe O, ont pour génotypes :",
+            "type": "fill_words",
+            "prompt": "Des parents de groupes A et B qui ont un enfant de groupe O ont pour génotypes A/O et ___.",
             "options": [
-              "A/A et B/B",
-              "A/O et B/O",
-              "A/B et O/O",
-              "O/O et A/B"
+              "B/O",
+              "B/B",
+              "O/O"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'enfant O a reçu O de chaque parent : les deux parents portent donc O sous forme masquée, soit A/O et B/O."
+            "correctAnswerIndex": 0,
+            "explanation": "L’enfant O/O a reçu un allèle O de chacun de ses parents."
           }
         },
         {
@@ -696,16 +678,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Piège : penser que chez un individu AB, un allèle masque l'autre comme dans une dominance classique.\nEn réalité, A et B s'expriment tous les deux : le phénotype AB est l'expression simultanée des deux allèles.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q5",
-            "type": "mcq",
-            "prompt": "Chez un individu de groupe AB, les allèles A et B :",
+            "type": "true_false",
+            "prompt": "Chez un individu de groupe AB, les allèles A et B s’expriment tous les deux.",
             "options": [
-              "S'expriment tous les deux",
-              "L'un masque complètement l'autre",
-              "Ne s'expriment ni l'un ni l'autre",
-              "Se transforment en allèle O"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le principe de la codominance : chez II1, de groupe AB, les deux allèles se sont exprimés."
+            "explanation": "Vrai : A et B sont codominants."
           }
         },
         {
@@ -791,42 +771,38 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour être de groupe O, un individu doit être :",
+          "type": "fill_words",
+          "prompt": "Pour être de groupe O, un individu doit avoir le génotype ___.",
           "options": [
-            "Hétérozygote A/O",
-            "Hétérozygote B/O",
-            "Homozygote O/O",
-            "Homozygote A/B"
+            "O/O",
+            "A/O",
+            "A/B"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'allèle O étant récessif par rapport à A et B, seul le génotype homozygote O/O donne le phénotype O."
+          "correctAnswerIndex": 0,
+          "explanation": "L’allèle O étant récessif, il ne s’exprime qu’à l’état homozygote."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q4",
-          "type": "mcq",
-          "prompt": "Les parents I1 (groupe A) et I2 (groupe B), qui ont un enfant de groupe O, ont pour génotypes :",
+          "type": "fill_words",
+          "prompt": "Des parents de groupes A et B qui ont un enfant de groupe O ont pour génotypes A/O et ___.",
           "options": [
-            "A/A et B/B",
-            "A/O et B/O",
-            "A/B et O/O",
-            "O/O et A/B"
+            "B/O",
+            "B/B",
+            "O/O"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'enfant O a reçu O de chaque parent : les deux parents portent donc O sous forme masquée, soit A/O et B/O."
+          "correctAnswerIndex": 0,
+          "explanation": "L’enfant O/O a reçu un allèle O de chacun de ses parents."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q5",
-          "type": "mcq",
-          "prompt": "Chez un individu de groupe AB, les allèles A et B :",
+          "type": "true_false",
+          "prompt": "Chez un individu de groupe AB, les allèles A et B s’expriment tous les deux.",
           "options": [
-            "S'expriment tous les deux",
-            "L'un masque complètement l'autre",
-            "Ne s'expriment ni l'un ni l'autre",
-            "Se transforment en allèle O"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le principe de la codominance : chez II1, de groupe AB, les deux allèles se sont exprimés."
+          "explanation": "Vrai : A et B sont codominants."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p03_q6",
@@ -895,16 +871,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "• Daltonisme : une anomalie caractérisée par la confusion des couleurs rouge et verte.\nLe caractère se présente sous deux phénotypes : normal et daltonien.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Le daltonisme se caractérise par :",
+            "type": "fill_words",
+            "prompt": "Le daltonisme se caractérise par la confusion des couleurs rouge et ___.",
             "options": [
-              "Des doigts courts",
-              "L'absence de mélanine",
-              "La confusion des couleurs rouge et verte",
-              "La présence de six orteils"
+              "verte",
+              "bleue",
+              "jaune"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La présentation de l'enquête définit le daltonisme par la confusion des couleurs rouge et verte."
+            "correctAnswerIndex": 0,
+            "explanation": "Le daltonien distingue mal le rouge du vert."
           }
         },
         {
@@ -937,16 +912,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "L'analyse de la famille étudiée relève un fait caractéristique : lorsqu'une femme est affectée, elle transmet l'anomalie à tous ses fils.\nC'est un indice fort d'une transmission liée au chromosome X, car le fils reçoit son chromosome X de sa mère.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour une anomalie récessive liée au chromosome X comme le daltonisme, une femme daltonienne :",
+            "type": "true_false",
+            "prompt": "Pour une anomalie récessive liée au chromosome X, comme le daltonisme, une femme atteinte ne transmet jamais l’anomalie à ses fils.",
             "options": [
-              "Elle ne transmet jamais l'anomalie",
-              "Elle transmet l'anomalie à tous ses fils",
-              "Elle la transmet uniquement à ses filles",
-              "Seules ses petites-filles sont atteintes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'analyse relève que la femme affectée transmet l'anomalie à tous ses fils, signature d'un allèle porté par le chromosome X."
+            "explanation": "Faux : elle la transmet à tous ses fils, car chacun reçoit d’elle un de ses deux X, tous deux porteurs de l’allèle."
           }
         },
         {
@@ -979,16 +952,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Piège : après l'albinisme et la brachydactylie, conclure que tout caractère est autosomique.\nLa conclusion générale oppose les deux possibilités : un caractère héréditaire peut se transmettre par un autosome ou par un hétérochromosome.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q5",
-            "type": "mcq",
-            "prompt": "Chez l'Homme, l'albinisme et la brachydactylie se transmettent par un autosome, alors que le daltonisme est lié au chromosome X. Quelle conclusion générale en tirer ?",
+            "type": "fill_words",
+            "prompt": "Chez l’Homme, un caractère héréditaire peut se transmettre par un autosome ou par un ___.",
             "options": [
-              "Uniquement par un autosome",
-              "Uniquement par un hétérochromosome",
-              "Par un autosome ou par un hétérochromosome",
-              "Jamais par les chromosomes sexuels"
+              "hétérochromosome",
+              "ribosome",
+              "plasmocyte"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les quatre cas étudiés montrent les deux modes : autosomique pour l'albinisme, la brachydactylie et ABO ; lié à X pour le daltonisme."
+            "correctAnswerIndex": 0,
+            "explanation": "Albinisme et brachydactylie : autosome ; daltonisme : hétérochromosome X."
           }
         },
         {
@@ -1048,16 +1020,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "exercises": [
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Le daltonisme se caractérise par :",
+          "type": "fill_words",
+          "prompt": "Le daltonisme se caractérise par la confusion des couleurs rouge et ___.",
           "options": [
-            "Des doigts courts",
-            "L'absence de mélanine",
-            "La confusion des couleurs rouge et verte",
-            "La présence de six orteils"
+            "verte",
+            "bleue",
+            "jaune"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La présentation de l'enquête définit le daltonisme par la confusion des couleurs rouge et verte."
+          "correctAnswerIndex": 0,
+          "explanation": "Le daltonien distingue mal le rouge du vert."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q2",
@@ -1074,16 +1045,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour une anomalie récessive liée au chromosome X comme le daltonisme, une femme daltonienne :",
+          "type": "true_false",
+          "prompt": "Pour une anomalie récessive liée au chromosome X, comme le daltonisme, une femme atteinte ne transmet jamais l’anomalie à ses fils.",
           "options": [
-            "Elle ne transmet jamais l'anomalie",
-            "Elle transmet l'anomalie à tous ses fils",
-            "Elle la transmet uniquement à ses filles",
-            "Seules ses petites-filles sont atteintes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'analyse relève que la femme affectée transmet l'anomalie à tous ses fils, signature d'un allèle porté par le chromosome X."
+          "explanation": "Faux : elle la transmet à tous ses fils, car chacun reçoit d’elle un de ses deux X, tous deux porteurs de l’allèle."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q4",
@@ -1100,16 +1069,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q5",
-          "type": "mcq",
-          "prompt": "Chez l'Homme, l'albinisme et la brachydactylie se transmettent par un autosome, alors que le daltonisme est lié au chromosome X. Quelle conclusion générale en tirer ?",
+          "type": "fill_words",
+          "prompt": "Chez l’Homme, un caractère héréditaire peut se transmettre par un autosome ou par un ___.",
           "options": [
-            "Uniquement par un autosome",
-            "Uniquement par un hétérochromosome",
-            "Par un autosome ou par un hétérochromosome",
-            "Jamais par les chromosomes sexuels"
+            "hétérochromosome",
+            "ribosome",
+            "plasmocyte"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les quatre cas étudiés montrent les deux modes : autosomique pour l'albinisme, la brachydactylie et ABO ; lié à X pour le daltonisme."
+          "correctAnswerIndex": 0,
+          "explanation": "Albinisme et brachydactylie : autosome ; daltonisme : hétérochromosome X."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p04_q6",
@@ -1178,16 +1146,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "• Pedigree : la représentation des résultats d'une enquête sur une anomalie dans une famille, sur plusieurs générations.\nChaque cas de la leçon commence par la présentation d'un tel pedigree, suivie de ses résultats.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q1",
-            "type": "mcq",
-            "prompt": "En génétique humaine, à quoi sert un pedigree ?",
+            "type": "fill_words",
+            "prompt": "Un ___ représente la transmission d’un caractère dans une famille, sur plusieurs générations.",
             "options": [
-              "Mesurer la charge virale d'un patient",
-              "Représenter la transmission d'un caractère dans une famille sur plusieurs générations",
-              "Doser les anticorps anti-VIH",
-              "Classer les groupes sanguins d'un hôpital"
+              "pedigree",
+              "caryotype",
+              "échiquier"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque enquête de la leçon repose sur des observations dans une famille, représentées par un pedigree."
+            "correctAnswerIndex": 0,
+            "explanation": "Le pedigree (arbre généalogique) ; l’échiquier sert à prévoir la descendance d’un couple."
           }
         },
         {
@@ -1220,16 +1187,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Critère de récessivité : deux parents apparemment normaux donnent naissance à un enfant atteint.\nLes parents possèdent alors l'allèle sous forme masquée : ils sont hétérozygotes, comme II1 et II2 pour l'albinisme ou les parents 1 et 2 pour le daltonisme.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q3",
-            "type": "mcq",
-            "prompt": "La configuration qui prouve la récessivité d'un allèle est :",
+            "type": "true_false",
+            "prompt": "Deux parents normaux qui ont un enfant atteint prouvent que l’allèle de l’anomalie est récessif.",
             "options": [
-              "Un parent atteint et tous les enfants atteints",
-              "Deux parents normaux qui donnent un enfant atteint",
-              "Une anomalie présente à toutes les générations",
-              "Un enfant normal de parents atteints"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la configuration de l'albinisme et du daltonisme : l'enfant atteint révèle l'allèle masqué des deux parents normaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’allèle était présent chez les parents mais masqué."
           }
         },
         {
@@ -1283,16 +1248,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "On demande souvent si deux parents d'un pedigree sont hétérozygotes, homozygotes récessifs ou homozygotes dominants.\nPour un pedigree de type albinisme, des parents normaux d'un enfant atteint sont nécessairement hétérozygotes.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q6",
-            "type": "mcq",
-            "prompt": "Des parents normaux qui ont un enfant atteint d'une anomalie récessive sont :",
+            "type": "fill_words",
+            "prompt": "Des parents normaux qui ont un enfant atteint d’une anomalie récessive sont ___.",
             "options": [
-              "Homozygotes dominants",
-              "Homozygotes récessifs",
-              "Hétérozygotes",
-              "Sans l'allèle de l'anomalie"
+              "hétérozygotes",
+              "homozygotes",
+              "malades"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ils portent l'allèle sous forme masquée tout en étant normaux : ce sont des hétérozygotes, comme II1 et II2 dans le cas de l'albinisme."
+            "correctAnswerIndex": 0,
+            "explanation": "Chacun porte un allèle normal (qui s’exprime) et un allèle de l’anomalie (masqué)."
           }
         },
         {
@@ -1331,16 +1295,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "exercises": [
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q1",
-          "type": "mcq",
-          "prompt": "En génétique humaine, à quoi sert un pedigree ?",
+          "type": "fill_words",
+          "prompt": "Un ___ représente la transmission d’un caractère dans une famille, sur plusieurs générations.",
           "options": [
-            "Mesurer la charge virale d'un patient",
-            "Représenter la transmission d'un caractère dans une famille sur plusieurs générations",
-            "Doser les anticorps anti-VIH",
-            "Classer les groupes sanguins d'un hôpital"
+            "pedigree",
+            "caryotype",
+            "échiquier"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque enquête de la leçon repose sur des observations dans une famille, représentées par un pedigree."
+          "correctAnswerIndex": 0,
+          "explanation": "Le pedigree (arbre généalogique) ; l’échiquier sert à prévoir la descendance d’un couple."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q2",
@@ -1357,16 +1320,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q3",
-          "type": "mcq",
-          "prompt": "La configuration qui prouve la récessivité d'un allèle est :",
+          "type": "true_false",
+          "prompt": "Deux parents normaux qui ont un enfant atteint prouvent que l’allèle de l’anomalie est récessif.",
           "options": [
-            "Un parent atteint et tous les enfants atteints",
-            "Deux parents normaux qui donnent un enfant atteint",
-            "Une anomalie présente à toutes les générations",
-            "Un enfant normal de parents atteints"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la configuration de l'albinisme et du daltonisme : l'enfant atteint révèle l'allèle masqué des deux parents normaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’allèle était présent chez les parents mais masqué."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q4",
@@ -1396,16 +1357,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_q6",
-          "type": "mcq",
-          "prompt": "Des parents normaux qui ont un enfant atteint d'une anomalie récessive sont :",
+          "type": "fill_words",
+          "prompt": "Des parents normaux qui ont un enfant atteint d’une anomalie récessive sont ___.",
           "options": [
-            "Homozygotes dominants",
-            "Homozygotes récessifs",
-            "Hétérozygotes",
-            "Sans l'allèle de l'anomalie"
+            "hétérozygotes",
+            "homozygotes",
+            "malades"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ils portent l'allèle sous forme masquée tout en étant normaux : ce sont des hétérozygotes, comme II1 et II2 dans le cas de l'albinisme."
+          "correctAnswerIndex": 0,
+          "explanation": "Chacun porte un allèle normal (qui s’exprime) et un allèle de l’anomalie (masqué)."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p05_relier",
@@ -1461,16 +1421,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Méthode : on écrit les génotypes des parents sous l'hypothèse testée, on place leurs gamètes en lignes et colonnes de l'échiquier.\nLe bilan donne les phénotypes attendus des filles et des garçons, en pourcentages.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q1",
-            "type": "mcq",
-            "prompt": "Un échiquier de croisement sert à :",
+            "type": "fill_words",
+            "prompt": "Un échiquier de croisement sert à prévoir les ___ de la descendance d’un couple, sous une hypothèse donnée.",
             "options": [
-              "Doser les anticorps d'un patient",
-              "Prévoir les phénotypes de la descendance d'un couple sous une hypothèse donnée",
-              "Mesurer la taille des chromosomes",
-              "Classer les follicules ovariens"
+              "phénotypes",
+              "prénoms",
+              "dates de naissance"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dans chaque cas, l'échiquier fournit le bilan des descendants attendus, comparé ensuite aux enfants réellement observés."
+            "correctAnswerIndex": 0,
+            "explanation": "On compare ensuite ces phénotypes prévus à ceux du pedigree pour valider ou rejeter l’hypothèse."
           }
         },
         {
@@ -1482,16 +1441,14 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Le bilan de l'échiquier est la prévision de l'hypothèse ; le pedigree est la réalité observée.\nS'ils se contredisent sur un individu précis, l'hypothèse du chromosome X tombe et l'allèle est autosomique.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q2",
-            "type": "mcq",
-            "prompt": "Si le bilan de l'échiquier sous l'hypothèse X contredit le pedigree, on conclut que :",
+            "type": "true_false",
+            "prompt": "Si l’échiquier construit sous l’hypothèse X contredit le pedigree, on conclut que l’allèle est porté par X.",
             "options": [
-              "Le pedigree est faux",
-              "L'allèle est porté par un autosome",
-              "L'allèle est forcément dominant",
-              "Il faut recommencer l'enquête"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le raisonnement suivi pour l'albinisme et la brachydactylie : contradiction, donc autosome."
+            "explanation": "Faux : l’hypothèse X est rejetée ; l’allèle est porté par un autosome."
           }
         },
         {
@@ -1566,16 +1523,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
           "paragraphText": "Exemple : dans un pedigree, on cherche le génotype exact d'une femme (n° 9) dont le phénotype ne suffit pas à trancher, à l'aide d'un échiquier de croisement.\nOn applique la méthode complète : mode de transmission d'abord, puis génotypes des parents, puis échiquier et lecture du génotype cherché.",
           "exercise": {
             "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q6",
-            "type": "mcq",
-            "prompt": "Pour déterminer le génotype exact d'un individu avec un échiquier, il faut d'abord connaître :",
+            "type": "fill_words",
+            "prompt": "Pour écrire le génotype exact d’un individu, il faut connaître le mode de transmission de l’allèle et les génotypes de ses ___.",
             "options": [
-              "Son groupe sanguin uniquement",
-              "Le mode de transmission de l'allèle et les génotypes de ses parents",
-              "Le nombre de ses enfants uniquement",
-              "Sa charge virale"
+              "parents",
+              "voisins",
+              "amis"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On ne peut construire l'échiquier qu'avec les gamètes des parents : il faut donc savoir si l'allèle est dominant ou récessif et quel chromosome le porte, puis écrire les génotypes des parents, et enfin lire le génotype cherché dans l'échiquier."
+            "correctAnswerIndex": 0,
+            "explanation": "L’individu reçoit un allèle de chacun de ses parents."
           }
         },
         {
@@ -1614,29 +1570,26 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
       "exercises": [
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q1",
-          "type": "mcq",
-          "prompt": "Un échiquier de croisement sert à :",
+          "type": "fill_words",
+          "prompt": "Un échiquier de croisement sert à prévoir les ___ de la descendance d’un couple, sous une hypothèse donnée.",
           "options": [
-            "Doser les anticorps d'un patient",
-            "Prévoir les phénotypes de la descendance d'un couple sous une hypothèse donnée",
-            "Mesurer la taille des chromosomes",
-            "Classer les follicules ovariens"
+            "phénotypes",
+            "prénoms",
+            "dates de naissance"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dans chaque cas, l'échiquier fournit le bilan des descendants attendus, comparé ensuite aux enfants réellement observés."
+          "correctAnswerIndex": 0,
+          "explanation": "On compare ensuite ces phénotypes prévus à ceux du pedigree pour valider ou rejeter l’hypothèse."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q2",
-          "type": "mcq",
-          "prompt": "Si le bilan de l'échiquier sous l'hypothèse X contredit le pedigree, on conclut que :",
+          "type": "true_false",
+          "prompt": "Si l’échiquier construit sous l’hypothèse X contredit le pedigree, on conclut que l’allèle est porté par X.",
           "options": [
-            "Le pedigree est faux",
-            "L'allèle est porté par un autosome",
-            "L'allèle est forcément dominant",
-            "Il faut recommencer l'enquête"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le raisonnement suivi pour l'albinisme et la brachydactylie : contradiction, donc autosome."
+          "explanation": "Faux : l’hypothèse X est rejetée ; l’allèle est porté par un autosome."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q3",
@@ -1679,16 +1632,15 @@ export const SVT_TLE_CD_L08_TRANSMISSION_CARACTERE_HEREDITAIRE: CurriculumChapte
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_q6",
-          "type": "mcq",
-          "prompt": "Pour déterminer le génotype exact d'un individu avec un échiquier, il faut d'abord connaître :",
+          "type": "fill_words",
+          "prompt": "Pour écrire le génotype exact d’un individu, il faut connaître le mode de transmission de l’allèle et les génotypes de ses ___.",
           "options": [
-            "Son groupe sanguin uniquement",
-            "Le mode de transmission de l'allèle et les génotypes de ses parents",
-            "Le nombre de ses enfants uniquement",
-            "Sa charge virale"
+            "parents",
+            "voisins",
+            "amis"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On ne peut construire l'échiquier qu'avec les gamètes des parents : il faut donc savoir si l'allèle est dominant ou récessif et quel chromosome le porte, puis écrire les génotypes des parents, et enfin lire le génotype cherché dans l'échiquier."
+          "correctAnswerIndex": 0,
+          "explanation": "L’individu reçoit un allèle de chacun de ses parents."
         },
         {
           "id": "terminale_c_svt_l08_transmission_caractere_hereditaire_p06_relier",
