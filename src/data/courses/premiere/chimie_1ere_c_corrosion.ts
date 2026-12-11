@@ -62,16 +62,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : les métaux ne résistent pas de la même façon à la corrosion.\nLes métaux nobles, comme l’or et le platine, y sont pratiquement insensibles.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q2",
-            "type": "mcq",
-            "prompt": "Les métaux pratiquement insensibles à la corrosion sont :",
+            "type": "fill_words",
+            "prompt": "Les métaux nobles, comme l’or et le ___, sont pratiquement insensibles à la corrosion.",
             "options": [
-              "Le fer et ses alliages",
-              "Les métaux nobles, comme l’or et le platine",
-              "Le zinc et le cuivre",
-              "Tous les métaux sans exception"
+              "platine",
+              "fer",
+              "zinc"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La remarque de la leçon cite l’or et le platine comme pratiquement insensibles à la corrosion."
+            "correctAnswerIndex": 0,
+            "explanation": "Le fer, lui, rouille facilement."
           }
         },
         {
@@ -83,16 +82,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "Certains métaux, comme l’aluminium et le zinc, sont protégés par une mince couche d’oxyde imperméable à la plupart des agents extérieurs.\nCes métaux ne s’oxydent qu’en surface : la couche formée bloque la poursuite de l’attaque.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q3",
-            "type": "mcq",
-            "prompt": "L’aluminium et le zinc sont protégés contre la corrosion parce que :",
+            "type": "fill_words",
+            "prompt": "L’aluminium et le zinc sont protégés par une mince couche d’___ imperméable.",
             "options": [
-              "Ils sont des métaux nobles",
-              "Ils ne réagissent jamais avec l’air",
-              "Une mince couche d’oxyde imperméable les recouvre",
-              "Ils sont toujours peints"
+              "oxyde",
+              "eau",
+              "huile"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Leur oxydation reste superficielle et la couche d’oxyde formée est imperméable : elle protège le reste du métal."
+            "correctAnswerIndex": 0,
+            "explanation": "Cette couche empêche l’air d’atteindre le métal en dessous."
           }
         },
         {
@@ -104,16 +102,14 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "Sous l’action de l’air humide, le fer rouille.\nLa rouille formée est poreuse : elle ne protège donc pas le métal, et l’attaque continue en profondeur, jusqu’à la destruction totale de la pièce.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi la rouille ne protège-t-elle pas le fer ?",
+            "type": "true_false",
+            "prompt": "La rouille ne protège pas le fer, car elle est poreuse.",
             "options": [
-              "Parce qu’elle est imperméable",
-              "Parce qu’elle est trop mince",
-              "Parce qu’elle dissout le fer instantanément",
-              "Parce qu’elle est poreuse et laisse l’attaque continuer en profondeur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Contrairement à la couche d’oxyde de l’aluminium, la rouille est poreuse : l’attaque se poursuit jusqu’à la destruction de la pièce."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle laisse passer l’air humide, et l’attaque continue en profondeur."
           }
         },
         {
@@ -207,42 +203,38 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q2",
-          "type": "mcq",
-          "prompt": "Les métaux pratiquement insensibles à la corrosion sont :",
+          "type": "fill_words",
+          "prompt": "Les métaux nobles, comme l’or et le ___, sont pratiquement insensibles à la corrosion.",
           "options": [
-            "Le fer et ses alliages",
-            "Les métaux nobles, comme l’or et le platine",
-            "Le zinc et le cuivre",
-            "Tous les métaux sans exception"
+            "platine",
+            "fer",
+            "zinc"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La remarque de la leçon cite l’or et le platine comme pratiquement insensibles à la corrosion."
+          "correctAnswerIndex": 0,
+          "explanation": "Le fer, lui, rouille facilement."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q3",
-          "type": "mcq",
-          "prompt": "L’aluminium et le zinc sont protégés contre la corrosion parce que :",
+          "type": "fill_words",
+          "prompt": "L’aluminium et le zinc sont protégés par une mince couche d’___ imperméable.",
           "options": [
-            "Ils sont des métaux nobles",
-            "Ils ne réagissent jamais avec l’air",
-            "Une mince couche d’oxyde imperméable les recouvre",
-            "Ils sont toujours peints"
+            "oxyde",
+            "eau",
+            "huile"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Leur oxydation reste superficielle et la couche d’oxyde formée est imperméable : elle protège le reste du métal."
+          "correctAnswerIndex": 0,
+          "explanation": "Cette couche empêche l’air d’atteindre le métal en dessous."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi la rouille ne protège-t-elle pas le fer ?",
+          "type": "true_false",
+          "prompt": "La rouille ne protège pas le fer, car elle est poreuse.",
           "options": [
-            "Parce qu’elle est imperméable",
-            "Parce qu’elle est trop mince",
-            "Parce qu’elle dissout le fer instantanément",
-            "Parce qu’elle est poreuse et laisse l’attaque continuer en profondeur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Contrairement à la couche d’oxyde de l’aluminium, la rouille est poreuse : l’attaque se poursuit jusqu’à la destruction de la pièce."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle laisse passer l’air humide, et l’attaque continue en profondeur."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p01_q5",
@@ -335,16 +327,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Corrosion chimique : elle est due à l’action directe des liquides et des gaz sur les parois du récipient qui les contient.\nC’est la première des deux causes présentées dans la leçon.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q1",
-            "type": "mcq",
-            "prompt": "La corrosion chimique est due à :",
+            "type": "fill_words",
+            "prompt": "La corrosion chimique est due à l’action directe des liquides et des ___ sur les parois du métal.",
             "options": [
-              "L’action directe des liquides et des gaz sur les parois",
-              "La formation d’une pile électrochimique",
-              "La présence d’une impureté métallique",
-              "La condensation de la vapeur d’eau"
+              "gaz",
+              "piles",
+              "peintures"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La définition de la leçon insiste sur l’action directe des liquides et des gaz."
+            "explanation": "La corrosion électrochimique, elle, passe par une micro-pile."
           }
         },
         {
@@ -377,16 +368,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "Quand une pile électrochimique se forme, il y a dissolution, à la borne négative, du métal le plus réducteur.\nCe type de corrosion s’applique en particulier au fer et à ses alliages ; il suffit d’une petite impureté, ou inclusion, à la surface pour que l’attaque commence.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans la pile de corrosion électrochimique, le métal qui se dissout à la borne négative est :",
+            "type": "fill_words",
+            "prompt": "Dans une pile de corrosion, le métal qui se dissout est le plus ___.",
             "options": [
-              "Le métal le moins réducteur",
-              "Le métal noble",
-              "Le métal le plus réducteur",
-              "Le métal le plus léger"
+              "réducteur",
+              "noble",
+              "léger"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est le métal le plus réducteur qui est oxydé et se dissout à la borne négative de la micro-pile."
+            "correctAnswerIndex": 0,
+            "explanation": "Il est oxydé à la borne négative de la micro-pile."
           }
         },
         {
@@ -398,16 +388,14 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "Premier exemple de la leçon : l’inclusion est un métal moins réducteur que le fer, comme le cuivre. Les couples en présence sont $Cu^{2+}$ et $Cu$, puis $Fe^{2+}$ et $Fe$.\nLe fer, plus réducteur, est oxydé : il y a dissolution du fer à la surface de contact, donc corrosion du fer. L’oxydation s’écrit $Fe \\rightarrow Fe^{2+} + 2e^-$.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q4",
-            "type": "mcq",
-            "prompt": "Avec une inclusion de cuivre, moins réducteur que le fer, quel métal est oxydé ?",
+            "type": "true_false",
+            "prompt": "Un morceau de fer contient une inclusion de cuivre, moins réducteur que le fer : c’est le cuivre qui est oxydé.",
             "options": [
-              "Le cuivre",
-              "Aucun des deux",
-              "Le zinc",
-              "Le fer"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Entre les couples du cuivre et du fer, le fer est le plus réducteur : c’est lui qui est oxydé et qui se dissout."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est le fer, plus réducteur, qui est oxydé."
           }
         },
         {
@@ -488,16 +476,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q1",
-          "type": "mcq",
-          "prompt": "La corrosion chimique est due à :",
+          "type": "fill_words",
+          "prompt": "La corrosion chimique est due à l’action directe des liquides et des ___ sur les parois du métal.",
           "options": [
-            "L’action directe des liquides et des gaz sur les parois",
-            "La formation d’une pile électrochimique",
-            "La présence d’une impureté métallique",
-            "La condensation de la vapeur d’eau"
+            "gaz",
+            "piles",
+            "peintures"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La définition de la leçon insiste sur l’action directe des liquides et des gaz."
+          "explanation": "La corrosion électrochimique, elle, passe par une micro-pile."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q2",
@@ -514,29 +501,26 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans la pile de corrosion électrochimique, le métal qui se dissout à la borne négative est :",
+          "type": "fill_words",
+          "prompt": "Dans une pile de corrosion, le métal qui se dissout est le plus ___.",
           "options": [
-            "Le métal le moins réducteur",
-            "Le métal noble",
-            "Le métal le plus réducteur",
-            "Le métal le plus léger"
+            "réducteur",
+            "noble",
+            "léger"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est le métal le plus réducteur qui est oxydé et se dissout à la borne négative de la micro-pile."
+          "correctAnswerIndex": 0,
+          "explanation": "Il est oxydé à la borne négative de la micro-pile."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q4",
-          "type": "mcq",
-          "prompt": "Avec une inclusion de cuivre, moins réducteur que le fer, quel métal est oxydé ?",
+          "type": "true_false",
+          "prompt": "Un morceau de fer contient une inclusion de cuivre, moins réducteur que le fer : c’est le cuivre qui est oxydé.",
           "options": [
-            "Le cuivre",
-            "Aucun des deux",
-            "Le zinc",
-            "Le fer"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Entre les couples du cuivre et du fer, le fer est le plus réducteur : c’est lui qui est oxydé et qui se dissout."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est le fer, plus réducteur, qui est oxydé."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p02_q5",
@@ -618,16 +602,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Aciers spéciaux : par addition de chrome, de nickel, de titane, de molybdène, on obtient des produits présentant une bonne résistance à la corrosion.\nLimite de la leçon : ces aciers spéciaux et inoxydables sont assez coûteux.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q1",
-            "type": "mcq",
-            "prompt": "Les aciers inoxydables sont obtenus par addition notamment de :",
+            "type": "fill_words",
+            "prompt": "Les aciers inoxydables sont obtenus en ajoutant notamment du chrome et du ___.",
             "options": [
-              "Chrome et nickel",
-              "Peinture et vernis",
-              "Étain fondu seulement",
-              "Acide phosphorique"
+              "nickel",
+              "plomb",
+              "soufre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon cite le chrome, le nickel, le titane et le molybdène comme additions donnant une bonne résistance, à un coût élevé."
+            "explanation": "Le chrome et le nickel rendent l’acier résistant à la rouille."
           }
         },
         {
@@ -660,16 +643,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Parkérisation : procédé de protection des pièces métalliques par phosphatation superficielle de l’acier, destinée à ralentir le processus de corrosion.\nElle se fait par l’acide phosphorique et sert notamment pour les carrosseries d’automobiles.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q3",
-            "type": "mcq",
-            "prompt": "La parkérisation est une protection par :",
+            "type": "fill_words",
+            "prompt": "La parkérisation est une ___ superficielle de l’acier.",
             "options": [
-              "Électrolyse à anode soluble",
-              "Immersion dans le zinc fondu",
-              "Phosphatation superficielle de l’acier",
-              "Addition de titane à l’acier"
+              "phosphatation",
+              "peinture",
+              "électrolyse"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la définition de la leçon : une phosphatation superficielle qui ralentit la corrosion."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est une modification chimique de la surface, par un bain d’acide phosphorique."
           }
         },
         {
@@ -702,16 +684,14 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Principe de la leçon : à chaque type de corrosion, il faut trouver la solution la plus simple et la plus économique.\n• Piège : les aciers inoxydables résistent très bien, mais leur coût élevé ne les rend pas adaptés à toutes les pièces.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel est l’inconvénient des aciers spéciaux et inoxydables signalé par la leçon ?",
+            "type": "true_false",
+            "prompt": "Les aciers inoxydables ont l’inconvénient d’être assez coûteux.",
             "options": [
-              "Ils sont assez coûteux",
-              "Ils se corrodent plus vite",
-              "Ils ne résistent pas à l’air humide",
-              "Ils exigent une anode sacrifiée"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon les dit efficaces mais coûteux : le choix d’une protection tient compte du prix."
+            "explanation": "Vrai : le chrome et le nickel ajoutés coûtent cher."
           }
         },
         {
@@ -771,16 +751,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q1",
-          "type": "mcq",
-          "prompt": "Les aciers inoxydables sont obtenus par addition notamment de :",
+          "type": "fill_words",
+          "prompt": "Les aciers inoxydables sont obtenus en ajoutant notamment du chrome et du ___.",
           "options": [
-            "Chrome et nickel",
-            "Peinture et vernis",
-            "Étain fondu seulement",
-            "Acide phosphorique"
+            "nickel",
+            "plomb",
+            "soufre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon cite le chrome, le nickel, le titane et le molybdène comme additions donnant une bonne résistance, à un coût élevé."
+          "explanation": "Le chrome et le nickel rendent l’acier résistant à la rouille."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q2",
@@ -797,16 +776,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q3",
-          "type": "mcq",
-          "prompt": "La parkérisation est une protection par :",
+          "type": "fill_words",
+          "prompt": "La parkérisation est une ___ superficielle de l’acier.",
           "options": [
-            "Électrolyse à anode soluble",
-            "Immersion dans le zinc fondu",
-            "Phosphatation superficielle de l’acier",
-            "Addition de titane à l’acier"
+            "phosphatation",
+            "peinture",
+            "électrolyse"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la définition de la leçon : une phosphatation superficielle qui ralentit la corrosion."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est une modification chimique de la surface, par un bain d’acide phosphorique."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q4",
@@ -823,16 +801,14 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel est l’inconvénient des aciers spéciaux et inoxydables signalé par la leçon ?",
+          "type": "true_false",
+          "prompt": "Les aciers inoxydables ont l’inconvénient d’être assez coûteux.",
           "options": [
-            "Ils sont assez coûteux",
-            "Ils se corrodent plus vite",
-            "Ils ne résistent pas à l’air humide",
-            "Ils exigent une anode sacrifiée"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon les dit efficaces mais coûteux : le choix d’une protection tient compte du prix."
+          "explanation": "Vrai : le chrome et le nickel ajoutés coûtent cher."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p03_q6",
@@ -910,16 +886,14 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Immersion : la pièce à protéger est plongée dans un métal liquide, plus réducteur que le fer, qui recouvre la surface.\nIl se forme une pile électrochimique qui entraîne la dissolution de ce métal protecteur plutôt que celle du fer.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans l’immersion, le métal fondu utilisé pour recouvrir la pièce doit être :",
+            "type": "true_false",
+            "prompt": "Pour protéger le fer par immersion, le métal fondu doit être moins réducteur que le fer.",
             "options": [
-              "Moins réducteur que le fer",
-              "Plus réducteur que le fer",
-              "Un métal noble",
-              "Identique au fer"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Plus réducteur que le fer, il sera oxydé à sa place si une pile se forme : c’est le principe du deuxième exemple de corrosion électrochimique."
+            "explanation": "Faux : il doit être plus réducteur que le fer (comme le zinc), pour s’oxyder à sa place."
           }
         },
         {
@@ -931,16 +905,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "On utilise soit le zinc, ce qui donne le fer galvanisé, soit l’étain, ce qui donne le fer blanc.\nCes deux noms de la vie courante désignent du fer recouvert par immersion dans un métal fondu.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q2",
-            "type": "mcq",
-            "prompt": "Le fer galvanisé est du fer recouvert de :",
+            "type": "fill_words",
+            "prompt": "Le fer galvanisé est du fer recouvert de ___.",
             "options": [
-              "Étain",
-              "Nickel",
-              "Zinc",
-              "Chrome"
+              "zinc",
+              "étain",
+              "nickel"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La galvanisation est le recouvrement par le zinc ; l’étain donne le fer blanc."
+            "correctAnswerIndex": 0,
+            "explanation": "On l’obtient en plongeant le fer dans du zinc fondu."
           }
         },
         {
@@ -1015,16 +988,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Piège : à l’anode a lieu une oxydation, à la cathode une réduction.\nDans le zincage, confondre les deux demi-équations inverse le sens du dépôt : c’est bien à la cathode, sur la pièce, que le zinc apparaît.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans une électrolyse de zincage, la pièce à protéger est placée à la cathode parce que :",
+            "type": "fill_words",
+            "prompt": "Dans le zincage électrolytique, la pièce à protéger est placée à la ___.",
             "options": [
-              "Le zinc y est oxydé",
-              "Elle doit se dissoudre",
-              "Le zinc y est réduit et s’y dépose",
-              "Les électrons y sont produits par le zinc"
+              "cathode",
+              "anode",
+              "cuve"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le dépôt se fait là où la réduction a lieu : à la cathode, les ions zinc deviennent du zinc solide sur la pièce."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Zn²⁺ y sont réduits et le zinc s’y dépose."
           }
         },
         {
@@ -1063,29 +1035,26 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans l’immersion, le métal fondu utilisé pour recouvrir la pièce doit être :",
+          "type": "true_false",
+          "prompt": "Pour protéger le fer par immersion, le métal fondu doit être moins réducteur que le fer.",
           "options": [
-            "Moins réducteur que le fer",
-            "Plus réducteur que le fer",
-            "Un métal noble",
-            "Identique au fer"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Plus réducteur que le fer, il sera oxydé à sa place si une pile se forme : c’est le principe du deuxième exemple de corrosion électrochimique."
+          "explanation": "Faux : il doit être plus réducteur que le fer (comme le zinc), pour s’oxyder à sa place."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q2",
-          "type": "mcq",
-          "prompt": "Le fer galvanisé est du fer recouvert de :",
+          "type": "fill_words",
+          "prompt": "Le fer galvanisé est du fer recouvert de ___.",
           "options": [
-            "Étain",
-            "Nickel",
-            "Zinc",
-            "Chrome"
+            "zinc",
+            "étain",
+            "nickel"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La galvanisation est le recouvrement par le zinc ; l’étain donne le fer blanc."
+          "correctAnswerIndex": 0,
+          "explanation": "On l’obtient en plongeant le fer dans du zinc fondu."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q3",
@@ -1128,16 +1097,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans une électrolyse de zincage, la pièce à protéger est placée à la cathode parce que :",
+          "type": "fill_words",
+          "prompt": "Dans le zincage électrolytique, la pièce à protéger est placée à la ___.",
           "options": [
-            "Le zinc y est oxydé",
-            "Elle doit se dissoudre",
-            "Le zinc y est réduit et s’y dépose",
-            "Les électrons y sont produits par le zinc"
+            "cathode",
+            "anode",
+            "cuve"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le dépôt se fait là où la réduction a lieu : à la cathode, les ions zinc deviennent du zinc solide sur la pièce."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Zn²⁺ y sont réduits et le zinc s’y dépose."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p04_relier",
@@ -1203,16 +1171,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Protection cathodique : on réalise une pile électrochimique dans laquelle la cathode est la pièce en fer à protéger.\nL’anode, en zinc ou en aluminium par exemple, sera sacrifiée : c’est elle qui se dissout et protège le fer.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans la protection cathodique, la pièce en fer à protéger joue le rôle de :",
+            "type": "fill_words",
+            "prompt": "Dans la protection cathodique, la pièce en fer à protéger joue le rôle de ___.",
             "options": [
-              "Cathode",
-              "Anode sacrifiée",
-              "Électrolyte",
-              "Borne qui se dissout"
+              "cathode",
+              "anode",
+              "électrolyte"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La pièce est la cathode de la pile réalisée : elle est protégée, et c’est l’anode qui est sacrifiée."
+            "explanation": "Le métal relié, plus réducteur, sert d’anode et s’oxyde à sa place."
           }
         },
         {
@@ -1287,16 +1254,14 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Anode sacrificielle : ce nom vient de son rôle.\nL’anode de zinc a été sacrifiée, c’est-à-dire oxydée, pour protéger la coque : elle disparaît à la place de la pièce protégée.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q5",
-            "type": "mcq",
-            "prompt": "On appelle ces plaques des anodes sacrificielles parce qu’elles :",
+            "type": "true_false",
+            "prompt": "Les anodes sacrificielles sont oxydées à la place de la pièce qu’elles protègent.",
             "options": [
-              "Sont jetées avant usage",
-              "Protègent sans jamais changer",
-              "Sont oxydées à la place de la pièce protégée",
-              "Sont en métal noble"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Elles se sacrifient : leur oxydation consomme l’attaque qui aurait corrodé la pièce en fer."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est pourquoi leur masse diminue et qu’on doit les remplacer."
           }
         },
         {
@@ -1308,16 +1273,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
           "paragraphText": "• Piège : une anode faite d’un métal moins réducteur que le fer ne protégerait rien ; elle ferait au contraire du fer le métal oxydé, comme une inclusion de cuivre dans une pièce de fer.\nOn relie donc le métal à protéger à un métal de potentiel plus faible, qui se corrode à sa place et que l’on change périodiquement.",
           "exercise": {
             "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q6",
-            "type": "mcq",
-            "prompt": "Le métal d’une anode sacrifiée doit être, par rapport au fer :",
+            "type": "fill_words",
+            "prompt": "Le métal d’une anode sacrifiée doit être plus ___ que le fer.",
             "options": [
-              "Moins réducteur",
-              "Plus noble",
-              "Identique",
-              "Plus réducteur"
+              "réducteur",
+              "noble",
+              "lourd"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Seul un métal plus réducteur que le fer est oxydé préférentiellement : c’est la condition de la protection cathodique."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : le zinc fixé à la coque d’un bateau."
           }
         },
         {
@@ -1356,16 +1320,15 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans la protection cathodique, la pièce en fer à protéger joue le rôle de :",
+          "type": "fill_words",
+          "prompt": "Dans la protection cathodique, la pièce en fer à protéger joue le rôle de ___.",
           "options": [
-            "Cathode",
-            "Anode sacrifiée",
-            "Électrolyte",
-            "Borne qui se dissout"
+            "cathode",
+            "anode",
+            "électrolyte"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La pièce est la cathode de la pile réalisée : elle est protégée, et c’est l’anode qui est sacrifiée."
+          "explanation": "Le métal relié, plus réducteur, sert d’anode et s’oxyde à sa place."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q2",
@@ -1408,29 +1371,26 @@ export const CHIMIE_1ERE_C_L15_CORROSION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q5",
-          "type": "mcq",
-          "prompt": "On appelle ces plaques des anodes sacrificielles parce qu’elles :",
+          "type": "true_false",
+          "prompt": "Les anodes sacrificielles sont oxydées à la place de la pièce qu’elles protègent.",
           "options": [
-            "Sont jetées avant usage",
-            "Protègent sans jamais changer",
-            "Sont oxydées à la place de la pièce protégée",
-            "Sont en métal noble"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Elles se sacrifient : leur oxydation consomme l’attaque qui aurait corrodé la pièce en fer."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est pourquoi leur masse diminue et qu’on doit les remplacer."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_q6",
-          "type": "mcq",
-          "prompt": "Le métal d’une anode sacrifiée doit être, par rapport au fer :",
+          "type": "fill_words",
+          "prompt": "Le métal d’une anode sacrifiée doit être plus ___ que le fer.",
           "options": [
-            "Moins réducteur",
-            "Plus noble",
-            "Identique",
-            "Plus réducteur"
+            "réducteur",
+            "noble",
+            "lourd"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Seul un métal plus réducteur que le fer est oxydé préférentiellement : c’est la condition de la protection cathodique."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : le zinc fixé à la coque d’un bateau."
         },
         {
           "id": "premiere_c_chimie_l15_corrosion_protection_metaux_p05_relier",

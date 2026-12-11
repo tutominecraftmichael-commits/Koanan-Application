@@ -96,16 +96,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Méthode : partir de l'alcane analogue, remplacer son « e » final par « ol ».\nOn fait précéder « ol » de l'indice de position du carbone fonctionnel quand c'est nécessaire.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour nommer un alcool, on remplace le « e » final de l'alcane analogue par :",
+            "type": "fill_words",
+            "prompt": "Pour nommer un alcool, on remplace le « e » final de l’alcane par « ___ ».",
             "options": [
-              "« al »",
-              "« ol »",
-              "« one »",
-              "« oïque »"
+              "ol",
+              "al",
+              "one"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le suffixe des alcools est « ol » : propan-1-ol, butan-2-ol."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : propane → propanol."
           }
         },
         {
@@ -117,16 +116,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "L'indice de position du carbone fonctionnel doit être le plus bas possible lors de la numérotation.\nC'est ce qui impose le sens de numérotation de la chaîne principale.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q4",
-            "type": "mcq",
-            "prompt": "Lors de la numérotation d'un alcool, l'indice du carbone fonctionnel doit être :",
+            "type": "true_false",
+            "prompt": "Dans un alcool, on numérote la chaîne pour donner au carbone fonctionnel l’indice le plus bas possible.",
             "options": [
-              "Le plus grand possible",
-              "Toujours égal à 1",
-              "Le plus bas possible",
-              "Sans importance"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On numérote la chaîne pour que le carbone fonctionnel ait l'indice le plus bas possible."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : exemple, propan-1-ol plutôt que propan-3-ol."
           }
         },
         {
@@ -138,16 +135,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Piège : dans le 2-méthylpropan-2-ol, les deux indices 2 ne jouent pas le même rôle.\nLe premier situe le groupe méthyle, le second situe le groupe hydroxyle sur le même carbone central.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans le 2-méthylpropan-2-ol, le groupe –OH est fixé sur :",
+            "type": "fill_words",
+            "prompt": "Dans le 2-méthylpropan-2-ol, le groupe –OH est fixé sur le carbone n° ___.",
             "options": [
-              "Le carbone n°1",
-              "Le groupe méthyle",
-              "Un carbone hors chaîne",
-              "Le carbone n°2"
+              "2",
+              "1",
+              "3"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'indice juste avant « ol » est celui du carbone fonctionnel : ici le carbone n°2, qui porte aussi le méthyle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le chiffre placé juste avant « ol » indique la position du groupe –OH."
           }
         },
         {
@@ -233,42 +229,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour nommer un alcool, on remplace le « e » final de l'alcane analogue par :",
+          "type": "fill_words",
+          "prompt": "Pour nommer un alcool, on remplace le « e » final de l’alcane par « ___ ».",
           "options": [
-            "« al »",
-            "« ol »",
-            "« one »",
-            "« oïque »"
+            "ol",
+            "al",
+            "one"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le suffixe des alcools est « ol » : propan-1-ol, butan-2-ol."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : propane → propanol."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q4",
-          "type": "mcq",
-          "prompt": "Lors de la numérotation d'un alcool, l'indice du carbone fonctionnel doit être :",
+          "type": "true_false",
+          "prompt": "Dans un alcool, on numérote la chaîne pour donner au carbone fonctionnel l’indice le plus bas possible.",
           "options": [
-            "Le plus grand possible",
-            "Toujours égal à 1",
-            "Le plus bas possible",
-            "Sans importance"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On numérote la chaîne pour que le carbone fonctionnel ait l'indice le plus bas possible."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : exemple, propan-1-ol plutôt que propan-3-ol."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans le 2-méthylpropan-2-ol, le groupe –OH est fixé sur :",
+          "type": "fill_words",
+          "prompt": "Dans le 2-méthylpropan-2-ol, le groupe –OH est fixé sur le carbone n° ___.",
           "options": [
-            "Le carbone n°1",
-            "Le groupe méthyle",
-            "Un carbone hors chaîne",
-            "Le carbone n°2"
+            "2",
+            "1",
+            "3"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'indice juste avant « ol » est celui du carbone fonctionnel : ici le carbone n°2, qui porte aussi le méthyle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le chiffre placé juste avant « ol » indique la position du groupe –OH."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p01_q6",
@@ -348,16 +340,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "• Éther-oxyde : composé organique dans lequel un atome d'oxygène est directement lié à deux atomes de carbone tétragonaux.\nSa formule générale est $\\mathrm{R_1-O-R_2}$.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q1",
-            "type": "mcq",
-            "prompt": "Un éther-oxyde est caractérisé par :",
+            "type": "true_false",
+            "prompt": "Un éther-oxyde possède un groupe –OH en bout de chaîne.",
             "options": [
-              "Un groupe –OH en bout de chaîne",
-              "Un groupe –COOH",
-              "Une double liaison C=O",
-              "Un atome d'oxygène directement lié à deux atomes de carbone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'oxygène pont entre deux carbones définit les éthers-oxydes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : dans un éther-oxyde, un atome d’oxygène est lié à deux atomes de carbone (C–O–C)."
           }
         },
         {
@@ -390,16 +380,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Première façon de nommer : faire suivre le mot « oxyde » des noms des deux groupes alkyles liés à l'oxygène, par ordre alphabétique.\nAinsi CH₃–CH₂–O–CH₂–CH₃, avec deux éthyles, est l'oxyde de diéthyle.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q3",
-            "type": "mcq",
-            "prompt": "Le composé CH₃–CH₂–O–CH₂–CH₃ se nomme, selon la première façon :",
+            "type": "fill_words",
+            "prompt": "Le composé CH₃–CH₂–O–CH₂–CH₃ se nomme l’oxyde de ___.",
             "options": [
-              "Oxyde de diéthyle",
-              "Éthanol",
-              "Méthoxyéthane",
-              "Oxyde de diméthyle"
+              "diéthyle",
+              "diméthyle",
+              "propyle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Deux groupes éthyle liés à l'oxygène : oxyde de diéthyle, aussi appelé éthoxyéthane."
+            "explanation": "Deux groupes éthyle sont liés à l’oxygène."
           }
         },
         {
@@ -411,16 +400,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Deuxième façon : remplacer la terminaison « yle » du plus petit groupe alkyle par « oxy », suivi du nom de l'alcane de l'autre groupe.\nL'oxyde de diéthyle devient ainsi l'éthoxyéthane.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans la deuxième façon de nommer, on remplace la terminaison « yle » du plus petit groupe alkyle par :",
+            "type": "fill_words",
+            "prompt": "Dans le second nom d’un éther-oxyde, la terminaison « yle » du plus petit groupe alkyle devient « ___ ».",
             "options": [
-              "« al »",
-              "« oxy »",
-              "« one »",
-              "« oate »"
+              "oxy",
+              "al",
+              "one"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par la deuxième méthode, « éthyle » devient « éthoxy » : l'oxyde de diéthyle s'appelle éthoxyéthane."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : CH₃–O–CH₂–CH₃ = méthoxyéthane."
           }
         },
         {
@@ -501,16 +489,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q1",
-          "type": "mcq",
-          "prompt": "Un éther-oxyde est caractérisé par :",
+          "type": "true_false",
+          "prompt": "Un éther-oxyde possède un groupe –OH en bout de chaîne.",
           "options": [
-            "Un groupe –OH en bout de chaîne",
-            "Un groupe –COOH",
-            "Une double liaison C=O",
-            "Un atome d'oxygène directement lié à deux atomes de carbone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'oxygène pont entre deux carbones définit les éthers-oxydes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : dans un éther-oxyde, un atome d’oxygène est lié à deux atomes de carbone (C–O–C)."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q2",
@@ -527,29 +513,27 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q3",
-          "type": "mcq",
-          "prompt": "Le composé CH₃–CH₂–O–CH₂–CH₃ se nomme, selon la première façon :",
+          "type": "fill_words",
+          "prompt": "Le composé CH₃–CH₂–O–CH₂–CH₃ se nomme l’oxyde de ___.",
           "options": [
-            "Oxyde de diéthyle",
-            "Éthanol",
-            "Méthoxyéthane",
-            "Oxyde de diméthyle"
+            "diéthyle",
+            "diméthyle",
+            "propyle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Deux groupes éthyle liés à l'oxygène : oxyde de diéthyle, aussi appelé éthoxyéthane."
+          "explanation": "Deux groupes éthyle sont liés à l’oxygène."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans la deuxième façon de nommer, on remplace la terminaison « yle » du plus petit groupe alkyle par :",
+          "type": "fill_words",
+          "prompt": "Dans le second nom d’un éther-oxyde, la terminaison « yle » du plus petit groupe alkyle devient « ___ ».",
           "options": [
-            "« al »",
-            "« oxy »",
-            "« one »",
-            "« oate »"
+            "oxy",
+            "al",
+            "one"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par la deuxième méthode, « éthyle » devient « éthoxy » : l'oxyde de diéthyle s'appelle éthoxyéthane."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : CH₃–O–CH₂–CH₃ = méthoxyéthane."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p02_q5",
@@ -642,16 +626,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "• Aldéhyde : composé organique possédant le groupe fonctionnel –CHO, dont le carbone, lié à l'oxygène par une double liaison, est le carbone fonctionnel.\nCe groupe est toujours en bout de chaîne.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q1",
-            "type": "mcq",
-            "prompt": "Le groupe fonctionnel d'un aldéhyde est situé :",
+            "type": "true_false",
+            "prompt": "Le groupe fonctionnel d’un aldéhyde est toujours en bout de chaîne.",
             "options": [
-              "Toujours en bout de chaîne",
-              "Au milieu de la chaîne",
-              "Sur une ramification",
-              "Hors de la chaîne"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le carbone fonctionnel d'un aldéhyde porte un hydrogène : il ne peut être qu'en extrémité de chaîne."
+            "explanation": "Vrai : c’est pourquoi son carbone porte toujours le numéro 1."
           }
         },
         {
@@ -684,16 +666,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Méthode : remplacer le « e » final de l'alcane correspondant par « al ».\nOn numérote toujours la chaîne à partir du carbone du groupe fonctionnel.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q3",
-            "type": "mcq",
-            "prompt": "Le nom d'un aldéhyde se termine par :",
+            "type": "fill_words",
+            "prompt": "Le nom d’un aldéhyde se termine par « ___ ».",
             "options": [
-              "« ol »",
-              "« one »",
-              "« oïque »",
-              "« al »"
+              "al",
+              "ol",
+              "one"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Propane devient propanal : la terminaison des aldéhydes est « al »."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : propanal."
           }
         },
         {
@@ -747,16 +728,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Le propanal est l'aldéhyde à 3 carbones.\nSa formule semi-développée est CH₃–CH₂–CHO.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q6",
-            "type": "mcq",
-            "prompt": "La formule semi-développée du propanal est :",
+            "type": "fill_words",
+            "prompt": "La formule semi-développée du propanal est ___.",
             "options": [
-              "CH₃–CO–CH₃",
-              "CH₃–CH₂–CH₂–OH",
               "CH₃–CH₂–CHO",
+              "CH₃–CO–CH₃",
               "CH₃–CH₂–COOH"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Trois carbones et un groupe –CHO terminal : CH₃–CH₂–CHO. La première formule est la propanone, une cétone."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe –CHO est en bout de chaîne."
           }
         },
         {
@@ -795,16 +775,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q1",
-          "type": "mcq",
-          "prompt": "Le groupe fonctionnel d'un aldéhyde est situé :",
+          "type": "true_false",
+          "prompt": "Le groupe fonctionnel d’un aldéhyde est toujours en bout de chaîne.",
           "options": [
-            "Toujours en bout de chaîne",
-            "Au milieu de la chaîne",
-            "Sur une ramification",
-            "Hors de la chaîne"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le carbone fonctionnel d'un aldéhyde porte un hydrogène : il ne peut être qu'en extrémité de chaîne."
+          "explanation": "Vrai : c’est pourquoi son carbone porte toujours le numéro 1."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q2",
@@ -821,16 +799,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q3",
-          "type": "mcq",
-          "prompt": "Le nom d'un aldéhyde se termine par :",
+          "type": "fill_words",
+          "prompt": "Le nom d’un aldéhyde se termine par « ___ ».",
           "options": [
-            "« ol »",
-            "« one »",
-            "« oïque »",
-            "« al »"
+            "al",
+            "ol",
+            "one"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Propane devient propanal : la terminaison des aldéhydes est « al »."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : propanal."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q4",
@@ -860,16 +837,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p03_q6",
-          "type": "mcq",
-          "prompt": "La formule semi-développée du propanal est :",
+          "type": "fill_words",
+          "prompt": "La formule semi-développée du propanal est ___.",
           "options": [
-            "CH₃–CO–CH₃",
-            "CH₃–CH₂–CH₂–OH",
             "CH₃–CH₂–CHO",
+            "CH₃–CO–CH₃",
             "CH₃–CH₂–COOH"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Trois carbones et un groupe –CHO terminal : CH₃–CH₂–CHO. La première formule est la propanone, une cétone."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe –CHO est en bout de chaîne."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p03_relier",
@@ -978,16 +954,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Méthode : remplacer le « e » final de l'alcane analogue par « one », précédé de l'indice du carbone fonctionnel.\nOn numérote pour attribuer le plus petit indice possible à ce carbone.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q3",
-            "type": "mcq",
-            "prompt": "La terminaison caractéristique des cétones est :",
+            "type": "fill_words",
+            "prompt": "Le nom d’une cétone se termine par « ___ ».",
             "options": [
-              "« al »",
-              "« ol »",
-              "« oate »",
-              "« one »"
+              "one",
+              "al",
+              "oate"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Butane devient butan-2-one : la terminaison des cétones est « one »."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : propanone, butan-2-one."
           }
         },
         {
@@ -999,16 +974,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "• Groupe carbonyle : groupe C=O commun aux aldéhydes et aux cétones.\nCes deux familles sont appelées composés carbonylés.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q4",
-            "type": "mcq",
-            "prompt": "Les aldéhydes et les cétones sont regroupés sous le nom de composés carbonylés parce qu'ils partagent :",
+            "type": "fill_words",
+            "prompt": "Aldéhydes et cétones sont des composés carbonylés : ils ont en commun le groupe ___.",
             "options": [
-              "Le groupe carboxyle",
-              "Le groupe carbonyle",
-              "Le groupe hydroxyle",
-              "La même terminaison de nom"
+              "carbonyle",
+              "carboxyle",
+              "hydroxyle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Aldéhydes et cétones ont en commun le groupe carbonyle C=O : ce sont les composés carbonylés."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe carbonyle est C=O."
           }
         },
         {
@@ -1020,16 +994,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Piège : le propanal et la propanone ont la même formule brute, $\\mathrm{C_3H_6O}$.\nOn les distingue par la place du groupe : en bout de chaîne pour l'aldéhyde, au centre pour la cétone à 3 carbones.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q5",
-            "type": "mcq",
-            "prompt": "La propanone se distingue du propanal par :",
+            "type": "true_false",
+            "prompt": "La propanone et le propanal n’ont pas la même formule brute.",
             "options": [
-              "Sa formule brute",
-              "Le nombre de ses oxygènes",
-              "La position centrale de son groupe C=O",
-              "La présence d'un groupe –OH"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Même formule brute pour les deux : seul l'emplacement du groupe carbonyle les différencie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils ont la même formule brute C₃H₆O ; seule la position du groupe C=O change."
           }
         },
         {
@@ -1115,42 +1087,38 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q3",
-          "type": "mcq",
-          "prompt": "La terminaison caractéristique des cétones est :",
+          "type": "fill_words",
+          "prompt": "Le nom d’une cétone se termine par « ___ ».",
           "options": [
-            "« al »",
-            "« ol »",
-            "« oate »",
-            "« one »"
+            "one",
+            "al",
+            "oate"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Butane devient butan-2-one : la terminaison des cétones est « one »."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : propanone, butan-2-one."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q4",
-          "type": "mcq",
-          "prompt": "Les aldéhydes et les cétones sont regroupés sous le nom de composés carbonylés parce qu'ils partagent :",
+          "type": "fill_words",
+          "prompt": "Aldéhydes et cétones sont des composés carbonylés : ils ont en commun le groupe ___.",
           "options": [
-            "Le groupe carboxyle",
-            "Le groupe carbonyle",
-            "Le groupe hydroxyle",
-            "La même terminaison de nom"
+            "carbonyle",
+            "carboxyle",
+            "hydroxyle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Aldéhydes et cétones ont en commun le groupe carbonyle C=O : ce sont les composés carbonylés."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe carbonyle est C=O."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q5",
-          "type": "mcq",
-          "prompt": "La propanone se distingue du propanal par :",
+          "type": "true_false",
+          "prompt": "La propanone et le propanal n’ont pas la même formule brute.",
           "options": [
-            "Sa formule brute",
-            "Le nombre de ses oxygènes",
-            "La position centrale de son groupe C=O",
-            "La présence d'un groupe –OH"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Même formule brute pour les deux : seul l'emplacement du groupe carbonyle les différencie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils ont la même formule brute C₃H₆O ; seule la position du groupe C=O change."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q6",
@@ -1272,16 +1240,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Méthode : faire précéder le nom du mot « acide », et remplacer le « e » final de l'alcane correspondant par « oïque ».\nOn numérote la chaîne à partir du carbone du groupe carboxyle.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q3",
-            "type": "mcq",
-            "prompt": "Le nom d'un acide carboxylique se forme avec le mot « acide » et la terminaison :",
+            "type": "fill_words",
+            "prompt": "Le nom d’un acide carboxylique est formé du mot « acide » et de la terminaison « ___ ».",
             "options": [
-              "« al »",
-              "« oïque »",
-              "« one »",
-              "« oate »"
+              "oïque",
+              "oate",
+              "al"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Propane donne « acide propanoïque » : terminaison « oïque »."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : acide éthanoïque."
           }
         },
         {
@@ -1314,16 +1281,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Piège : numéroter un acide depuis le mauvais bout déplace toutes les positions des ramifications.\nLa chaîne principale se numérote toujours à partir du carbone du groupe carboxyle.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour nommer un acide carboxylique, on numérote la chaîne principale à partir :",
+            "type": "true_false",
+            "prompt": "Pour nommer un acide carboxylique, on numérote la chaîne à partir du carbone du groupe carboxyle.",
             "options": [
-              "Du carbone le plus ramifié",
-              "De la ramification la plus proche",
-              "Du carbone du groupe carboxyle",
-              "Du milieu de la chaîne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le carbone du –COOH est obligatoirement le carbone n°1."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce carbone porte toujours le numéro 1."
           }
         },
         {
@@ -1335,16 +1300,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "L'acide propanoïque a pour formule CH₃–CH₂–COOH.\nIl compte 3 carbones, dont celui du groupe carboxyle.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q6",
-            "type": "mcq",
-            "prompt": "La formule semi-développée de l'acide propanoïque est :",
+            "type": "fill_words",
+            "prompt": "La formule semi-développée de l’acide propanoïque est ___.",
             "options": [
+              "CH₃–CH₂–COOH",
               "CH₃–CH₂–CHO",
-              "CH₃–CO–CH₃",
-              "CH₃–CH₂–CH₂–OH",
-              "CH₃–CH₂–COOH"
+              "CH₃–CO–CH₃"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le groupe –COOH en bout d'une chaîne à 2 autres carbones donne CH₃–CH₂–COOH."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe carboxyle –COOH est en bout de chaîne."
           }
         },
         {
@@ -1409,16 +1373,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q3",
-          "type": "mcq",
-          "prompt": "Le nom d'un acide carboxylique se forme avec le mot « acide » et la terminaison :",
+          "type": "fill_words",
+          "prompt": "Le nom d’un acide carboxylique est formé du mot « acide » et de la terminaison « ___ ».",
           "options": [
-            "« al »",
-            "« oïque »",
-            "« one »",
-            "« oate »"
+            "oïque",
+            "oate",
+            "al"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Propane donne « acide propanoïque » : terminaison « oïque »."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : acide éthanoïque."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q4",
@@ -1435,29 +1398,26 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour nommer un acide carboxylique, on numérote la chaîne principale à partir :",
+          "type": "true_false",
+          "prompt": "Pour nommer un acide carboxylique, on numérote la chaîne à partir du carbone du groupe carboxyle.",
           "options": [
-            "Du carbone le plus ramifié",
-            "De la ramification la plus proche",
-            "Du carbone du groupe carboxyle",
-            "Du milieu de la chaîne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le carbone du –COOH est obligatoirement le carbone n°1."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce carbone porte toujours le numéro 1."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p05_q6",
-          "type": "mcq",
-          "prompt": "La formule semi-développée de l'acide propanoïque est :",
+          "type": "fill_words",
+          "prompt": "La formule semi-développée de l’acide propanoïque est ___.",
           "options": [
+            "CH₃–CH₂–COOH",
             "CH₃–CH₂–CHO",
-            "CH₃–CO–CH₃",
-            "CH₃–CH₂–CH₂–OH",
-            "CH₃–CH₂–COOH"
+            "CH₃–CO–CH₃"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le groupe –COOH en bout d'une chaîne à 2 autres carbones donne CH₃–CH₂–COOH."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe carboxyle –COOH est en bout de chaîne."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p05_relier",
@@ -1566,16 +1526,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Le nom d'un ester comporte deux termes : le premier se termine par « oate » et dérive d'un acide carboxylique.\nLe second terme est le nom du groupe alkyle lié au deuxième oxygène.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q3",
-            "type": "mcq",
-            "prompt": "Dans le nom d'un ester, le premier terme se termine par le suffixe :",
+            "type": "true_false",
+            "prompt": "Dans le nom d’un ester, le premier terme se termine par « oïque ».",
             "options": [
-              "« oïque »",
-              "« yle »",
-              "« al »",
-              "« oate »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Éthanoate de méthyle : « oate » pour la partie issue de l'acide éthanoïque."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il se termine par « oate » (exemple : éthanoate de méthyle)."
           }
         },
         {
@@ -1587,16 +1545,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Le second terme du nom est le nom du groupe alkyle lié par simple liaison covalente au deuxième atome d'oxygène.\nDans l'éthanoate de méthyle, c'est le groupe méthyle qui est lié à cet oxygène.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q4",
-            "type": "mcq",
-            "prompt": "Dans l'éthanoate de méthyle, le groupe méthyle est :",
+            "type": "fill_words",
+            "prompt": "Dans l’éthanoate de méthyle, le groupe méthyle est lié au ___ atome d’oxygène.",
             "options": [
-              "La partie dérivant de l'acide",
-              "Le groupe alkyle lié au deuxième oxygène",
-              "Le carbone fonctionnel",
-              "Une ramification de la chaîne acide"
+              "deuxième",
+              "seul",
+              "premier"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le nom se lit dans l'ordre : partie acide d'abord (éthanoate), groupe alkyle lié au second oxygène ensuite (méthyle)."
+            "correctAnswerIndex": 0,
+            "explanation": "Ester : R–COO–R’ ; R’ (ici méthyle) est lié à l’oxygène simple."
           }
         },
         {
@@ -1629,16 +1586,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Exemple : une poudre d'arôme d'ananas est un composé de masse molaire 116 g/mol, formé à partir d'acide butanoïque et d'éthanol.\nSa formule brute est C₆H₁₂O₂ et on le nomme butanoate d'éthyle : c'est un ester.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q6",
-            "type": "mcq",
-            "prompt": "L'arôme d'ananas est un composé C₆H₁₂O₂ formé à partir d'acide butanoïque et d'éthanol. C'est :",
+            "type": "fill_words",
+            "prompt": "Formé à partir d’acide butanoïque et d’éthanol, l’arôme d’ananas est le butanoate ___.",
             "options": [
-              "Un acide carboxylique",
-              "Un alcool",
-              "Un ester : le butanoate d'éthyle",
-              "Une cétone"
+              "d’éthyle",
+              "de méthyle",
+              "de butyle"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Formé à partir d'acide butanoïque et d'éthanol, de formule C₆H₁₂O₂ : c'est un ester, le butanoate d'éthyle."
+            "correctAnswerIndex": 0,
+            "explanation": "L’acide donne « butanoate », l’alcool donne « éthyle »."
           }
         },
         {
@@ -1703,29 +1659,26 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q3",
-          "type": "mcq",
-          "prompt": "Dans le nom d'un ester, le premier terme se termine par le suffixe :",
+          "type": "true_false",
+          "prompt": "Dans le nom d’un ester, le premier terme se termine par « oïque ».",
           "options": [
-            "« oïque »",
-            "« yle »",
-            "« al »",
-            "« oate »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Éthanoate de méthyle : « oate » pour la partie issue de l'acide éthanoïque."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il se termine par « oate » (exemple : éthanoate de méthyle)."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q4",
-          "type": "mcq",
-          "prompt": "Dans l'éthanoate de méthyle, le groupe méthyle est :",
+          "type": "fill_words",
+          "prompt": "Dans l’éthanoate de méthyle, le groupe méthyle est lié au ___ atome d’oxygène.",
           "options": [
-            "La partie dérivant de l'acide",
-            "Le groupe alkyle lié au deuxième oxygène",
-            "Le carbone fonctionnel",
-            "Une ramification de la chaîne acide"
+            "deuxième",
+            "seul",
+            "premier"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le nom se lit dans l'ordre : partie acide d'abord (éthanoate), groupe alkyle lié au second oxygène ensuite (méthyle)."
+          "correctAnswerIndex": 0,
+          "explanation": "Ester : R–COO–R’ ; R’ (ici méthyle) est lié à l’oxygène simple."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q5",
@@ -1742,16 +1695,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_q6",
-          "type": "mcq",
-          "prompt": "L'arôme d'ananas est un composé C₆H₁₂O₂ formé à partir d'acide butanoïque et d'éthanol. C'est :",
+          "type": "fill_words",
+          "prompt": "Formé à partir d’acide butanoïque et d’éthanol, l’arôme d’ananas est le butanoate ___.",
           "options": [
-            "Un acide carboxylique",
-            "Un alcool",
-            "Un ester : le butanoate d'éthyle",
-            "Une cétone"
+            "d’éthyle",
+            "de méthyle",
+            "de butyle"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Formé à partir d'acide butanoïque et d'éthanol, de formule C₆H₁₂O₂ : c'est un ester, le butanoate d'éthyle."
+          "correctAnswerIndex": 0,
+          "explanation": "L’acide donne « butanoate », l’alcool donne « éthyle »."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p06_relier",
@@ -1834,16 +1786,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Les alcools et les éthers-oxydes sont des solvants, utilisés aussi en médecine comme désinfectants.\nL'éthanol est en outre utilisé comme biocarburant.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q2",
-            "type": "mcq",
-            "prompt": "Outre les boissons alcoolisées, l'éthanol est notamment utilisé comme :",
+            "type": "fill_words",
+            "prompt": "En plus des boissons alcoolisées, l’éthanol sert de ___.",
             "options": [
-              "Conservateur des corps",
-              "Produit de savonnerie",
-              "Arôme alimentaire uniquement",
-              "Biocarburant"
+              "biocarburant",
+              "conservateur des corps",
+              "savon"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'éthanol est utilisé comme biocarburant ; c'est le formol qui sert à la conservation des corps."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est le formol qui sert à conserver les corps."
           }
         },
         {
@@ -1876,16 +1827,14 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Les acides carboxyliques sont utilisés dans l'alimentation.\nExemples : l'acide citrique du citron et l'acide éthanoïque du vinaigre.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q4",
-            "type": "mcq",
-            "prompt": "L'acide éthanoïque est l'acide que l'on trouve dans :",
+            "type": "true_false",
+            "prompt": "L’acide éthanoïque est l’acide du vinaigre.",
             "options": [
-              "Le citron",
-              "Les corps gras",
-              "Le vinaigre",
-              "Les arômes d'ananas"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le vinaigre doit son acidité à l'acide éthanoïque ; l'acide du citron est l'acide citrique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le vinaigre est une solution diluée d’acide éthanoïque."
           }
         },
         {
@@ -1897,16 +1846,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "paragraphText": "Piège : réduire les esters aux seuls parfums oublie leur autre grand domaine.\nLes esters sont présents dans les arômes naturels et les corps gras, et utilisés en parfumerie et en savonnerie.",
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q5",
-            "type": "mcq",
-            "prompt": "Les esters sont utilisés dans :",
+            "type": "fill_words",
+            "prompt": "Les esters sont utilisés en parfumerie et en ___.",
             "options": [
-              "La parfumerie et la savonnerie",
-              "La médecine uniquement",
-              "La construction routière",
-              "La réfrigération"
+              "savonnerie",
+              "réfrigération",
+              "construction"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Parfumerie et savonnerie sont les deux domaines cités pour les esters."
+            "explanation": "Ils ont souvent une odeur fruitée agréable."
           }
         },
         {
@@ -1979,16 +1927,15 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q2",
-          "type": "mcq",
-          "prompt": "Outre les boissons alcoolisées, l'éthanol est notamment utilisé comme :",
+          "type": "fill_words",
+          "prompt": "En plus des boissons alcoolisées, l’éthanol sert de ___.",
           "options": [
-            "Conservateur des corps",
-            "Produit de savonnerie",
-            "Arôme alimentaire uniquement",
-            "Biocarburant"
+            "biocarburant",
+            "conservateur des corps",
+            "savon"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'éthanol est utilisé comme biocarburant ; c'est le formol qui sert à la conservation des corps."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est le formol qui sert à conserver les corps."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q3",
@@ -2005,29 +1952,26 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q4",
-          "type": "mcq",
-          "prompt": "L'acide éthanoïque est l'acide que l'on trouve dans :",
+          "type": "true_false",
+          "prompt": "L’acide éthanoïque est l’acide du vinaigre.",
           "options": [
-            "Le citron",
-            "Les corps gras",
-            "Le vinaigre",
-            "Les arômes d'ananas"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le vinaigre doit son acidité à l'acide éthanoïque ; l'acide du citron est l'acide citrique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le vinaigre est une solution diluée d’acide éthanoïque."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q5",
-          "type": "mcq",
-          "prompt": "Les esters sont utilisés dans :",
+          "type": "fill_words",
+          "prompt": "Les esters sont utilisés en parfumerie et en ___.",
           "options": [
-            "La parfumerie et la savonnerie",
-            "La médecine uniquement",
-            "La construction routière",
-            "La réfrigération"
+            "savonnerie",
+            "réfrigération",
+            "construction"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Parfumerie et savonnerie sont les deux domaines cités pour les esters."
+          "explanation": "Ils ont souvent une odeur fruitée agréable."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p07_q6",

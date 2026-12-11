@@ -75,16 +75,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "L'éthylène est le plus simple des alcènes, de formule brute $\\mathrm{C_2H_4}$.\nSa molécule est plane et, du fait de la double liaison, la rotation autour de la liaison carbone-carbone est impossible : la molécule est très rigide.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q2",
-            "type": "mcq",
-            "prompt": "Du fait de la double liaison, la molécule d'éthylène est :",
+            "type": "true_false",
+            "prompt": "Du fait de sa double liaison, la molécule d’éthylène est plane et rigide.",
             "options": [
-              "Libre de tourner autour de la liaison C–C",
-              "Plane et très rigide",
-              "Tétraédrique",
-              "Linéaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les deux carbones de la double liaison et les quatre hydrogènes sont dans un même plan, et la double liaison bloque toute rotation : la molécule est plane et rigide."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il n’y a pas de libre rotation autour de la double liaison C=C."
           }
         },
         {
@@ -96,16 +94,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Dans l'éthylène, chaque atome de carbone est lié à trois autres atomes.\nLe carbone est alors dit trigonal, avec des angles de liaison de 120°.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans l'éthylène, le carbone est dit trigonal parce qu'il est lié à :",
+            "type": "fill_words",
+            "prompt": "Dans l’éthylène, chaque carbone est lié à trois autres atomes : il est dit ___.",
             "options": [
-              "Quatre autres atomes",
-              "Deux autres atomes",
-              "Trois autres atomes",
-              "Un seul autre atome"
+              "trigonal",
+              "tétragonal",
+              "digonal"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Chaque carbone de l'éthylène est lié à trois atomes : l'autre carbone et deux hydrogènes."
+            "correctAnswerIndex": 0,
+            "explanation": "Trigonal : 3 voisins ; digonal : 2 voisins (alcynes) ; tétragonal : 4 voisins (alcanes)."
           }
         },
         {
@@ -159,16 +156,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Il existe deux alcènes à chaîne linéaire de 4 carbones.\nLa position de la double liaison change le nom : but-1-ène si elle commence au carbone n°1, but-2-ène si elle commence au carbone n°2.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q6",
-            "type": "mcq",
-            "prompt": "L'alcène CH₂=CH–CH₂–CH₃ se nomme :",
+            "type": "fill_words",
+            "prompt": "L’alcène CH₂=CH–CH₂–CH₃ se nomme le ___.",
             "options": [
-              "Le but-2-ène",
-              "Le but-1-ène",
-              "Le 3-méthylbut-1-ène",
-              "Le butane"
+              "but-1-ène",
+              "but-2-ène",
+              "butane"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La double liaison commence dès le carbone n°1 : c'est le but-1-ène."
+            "correctAnswerIndex": 0,
+            "explanation": "4 carbones, double liaison entre les carbones 1 et 2."
           }
         },
         {
@@ -220,29 +216,26 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q2",
-          "type": "mcq",
-          "prompt": "Du fait de la double liaison, la molécule d'éthylène est :",
+          "type": "true_false",
+          "prompt": "Du fait de sa double liaison, la molécule d’éthylène est plane et rigide.",
           "options": [
-            "Libre de tourner autour de la liaison C–C",
-            "Plane et très rigide",
-            "Tétraédrique",
-            "Linéaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les deux carbones de la double liaison et les quatre hydrogènes sont dans un même plan, et la double liaison bloque toute rotation : la molécule est plane et rigide."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il n’y a pas de libre rotation autour de la double liaison C=C."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans l'éthylène, le carbone est dit trigonal parce qu'il est lié à :",
+          "type": "fill_words",
+          "prompt": "Dans l’éthylène, chaque carbone est lié à trois autres atomes : il est dit ___.",
           "options": [
-            "Quatre autres atomes",
-            "Deux autres atomes",
-            "Trois autres atomes",
-            "Un seul autre atome"
+            "trigonal",
+            "tétragonal",
+            "digonal"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Chaque carbone de l'éthylène est lié à trois atomes : l'autre carbone et deux hydrogènes."
+          "correctAnswerIndex": 0,
+          "explanation": "Trigonal : 3 voisins ; digonal : 2 voisins (alcynes) ; tétragonal : 4 voisins (alcanes)."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q4",
@@ -272,16 +265,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_q6",
-          "type": "mcq",
-          "prompt": "L'alcène CH₂=CH–CH₂–CH₃ se nomme :",
+          "type": "fill_words",
+          "prompt": "L’alcène CH₂=CH–CH₂–CH₃ se nomme le ___.",
           "options": [
-            "Le but-2-ène",
-            "Le but-1-ène",
-            "Le 3-méthylbut-1-ène",
-            "Le butane"
+            "but-1-ène",
+            "but-2-ène",
+            "butane"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La double liaison commence dès le carbone n°1 : c'est le but-1-ène."
+          "correctAnswerIndex": 0,
+          "explanation": "4 carbones, double liaison entre les carbones 1 et 2."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p01_relier",
@@ -343,16 +335,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "• Isomères de position : isomères qui diffèrent par la position de la double liaison dans la chaîne carbonée.\nLe but-1-ène et le but-2-ène illustrent cette isomérie.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q1",
-            "type": "mcq",
-            "prompt": "Les isomères de position diffèrent par :",
+            "type": "fill_words",
+            "prompt": "Les isomères de position d’un alcène diffèrent par la position de la liaison ___ dans la chaîne.",
             "options": [
-              "Leur formule brute",
-              "La position de la double liaison dans la chaîne",
-              "Le nombre d'atomes de carbone",
-              "La présence d'un cycle"
+              "double",
+              "simple",
+              "triple"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le but-1-ène (CH₂=CH–CH₂–CH₃) et le but-2-ène (CH₃–CH=CH–CH₃) ont la même formule $\\mathrm{C_4H_8}$ ; seule la place de la double liaison change."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : le but-1-ène et le but-2-ène."
           }
         },
         {
@@ -385,16 +376,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Dans le (Z)-but-2-ène, les deux groupes méthyle sont du même côté de la double liaison.\nOn l'appelle aussi cis-but-2-ène.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q3",
-            "type": "mcq",
-            "prompt": "Le (Z)-but-2-ène est aussi appelé :",
+            "type": "fill_words",
+            "prompt": "Le (Z)-but-2-ène est aussi appelé ___-but-2-ène.",
             "options": [
-              "Trans-but-2-ène",
-              "Cis-but-2-ène",
-              "But-1-ène",
-              "2-méthylpropène"
+              "cis",
+              "trans",
+              "iso"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Z correspond à la disposition cis : les méthyles sont du même côté."
+            "correctAnswerIndex": 0,
+            "explanation": "Z = cis (même côté) ; E = trans (côtés opposés)."
           }
         },
         {
@@ -427,16 +417,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Piège : le but-1-ène et le but-2-ène ne sont pas des isomères Z-E l'un de l'autre.\nIls diffèrent par la place de la double liaison : ce sont des isomères de position.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q5",
-            "type": "mcq",
-            "prompt": "Le but-1-ène et le but-2-ène sont des isomères :",
+            "type": "true_false",
+            "prompt": "Le but-1-ène et le but-2-ène sont des isomères Z et E.",
             "options": [
-              "Z et E",
-              "De position",
-              "De chaîne seulement, sans rapport avec la double liaison",
-              "Ce ne sont pas des isomères"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Même formule brute $\\mathrm{C_4H_8}$, mais double liaison en position 1 ou 2 : isomérie de position."
+            "explanation": "Faux : ce sont des isomères de position (la double liaison n’est pas au même endroit)."
           }
         },
         {
@@ -496,16 +484,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q1",
-          "type": "mcq",
-          "prompt": "Les isomères de position diffèrent par :",
+          "type": "fill_words",
+          "prompt": "Les isomères de position d’un alcène diffèrent par la position de la liaison ___ dans la chaîne.",
           "options": [
-            "Leur formule brute",
-            "La position de la double liaison dans la chaîne",
-            "Le nombre d'atomes de carbone",
-            "La présence d'un cycle"
+            "double",
+            "simple",
+            "triple"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le but-1-ène (CH₂=CH–CH₂–CH₃) et le but-2-ène (CH₃–CH=CH–CH₃) ont la même formule $\\mathrm{C_4H_8}$ ; seule la place de la double liaison change."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : le but-1-ène et le but-2-ène."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q2",
@@ -522,16 +509,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q3",
-          "type": "mcq",
-          "prompt": "Le (Z)-but-2-ène est aussi appelé :",
+          "type": "fill_words",
+          "prompt": "Le (Z)-but-2-ène est aussi appelé ___-but-2-ène.",
           "options": [
-            "Trans-but-2-ène",
-            "Cis-but-2-ène",
-            "But-1-ène",
-            "2-méthylpropène"
+            "cis",
+            "trans",
+            "iso"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Z correspond à la disposition cis : les méthyles sont du même côté."
+          "correctAnswerIndex": 0,
+          "explanation": "Z = cis (même côté) ; E = trans (côtés opposés)."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q4",
@@ -548,16 +534,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q5",
-          "type": "mcq",
-          "prompt": "Le but-1-ène et le but-2-ène sont des isomères :",
+          "type": "true_false",
+          "prompt": "Le but-1-ène et le but-2-ène sont des isomères Z et E.",
           "options": [
-            "Z et E",
-            "De position",
-            "De chaîne seulement, sans rapport avec la double liaison",
-            "Ce ne sont pas des isomères"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Même formule brute $\\mathrm{C_4H_8}$, mais double liaison en position 1 ou 2 : isomérie de position."
+          "explanation": "Faux : ce sont des isomères de position (la double liaison n’est pas au même endroit)."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q6",
@@ -658,16 +642,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "L'acétylène est un gaz de formule brute $\\mathrm{C_2H_2}$.\nSa molécule est linéaire : les quatre atomes sont alignés, avec un angle de 180°.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q2",
-            "type": "mcq",
-            "prompt": "La molécule d'acétylène a une géométrie :",
+            "type": "true_false",
+            "prompt": "La molécule d’acétylène est linéaire.",
             "options": [
-              "Tétraédrique",
-              "Plane triangulaire",
-              "Coudée à 120°",
-              "Linéaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Chaque carbone de la triple liaison est digonal : ses deux liaisons sont à 180°, donc les quatre atomes de $\\mathrm{C_2H_2}$ sont alignés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ses 4 atomes sont alignés."
           }
         },
         {
@@ -700,16 +682,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "La formule brute générale des alcynes est $\\mathrm{C_nH_{2n-2}}$.\nLa triple liaison fait perdre quatre hydrogènes par rapport à l'alcane correspondant.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q4",
-            "type": "mcq",
-            "prompt": "Un alcyne comportant 4 atomes de carbone a pour formule brute :",
+            "type": "fill_words",
+            "prompt": "Un alcyne à 4 atomes de carbone a pour formule brute ___.",
             "options": [
-              "$\\mathrm{C_4H_{10}}$",
-              "$\\mathrm{C_4H_8}$",
-              "$\\mathrm{C_4H_4}$",
-              "$\\mathrm{C_4H_6}$"
+              "C₄H₆",
+              "C₄H₈",
+              "C₄H₁₀"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec $\\mathrm{C_nH_{2n-2}}$ et $n = 4$, on obtient $\\mathrm{C_4H_6}$, celle du butyne."
+            "correctAnswerIndex": 0,
+            "explanation": "Alcyne : CₙH₂ₙ₋₂, donc C₄H₆."
           }
         },
         {
@@ -721,16 +702,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Piège : garder le suffixe « ène » pour un alcyne confond les deux familles.\nLa nomenclature des alcynes remplace le suffixe « ène » par « yne », le reste des règles étant semblable.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q5",
-            "type": "mcq",
-            "prompt": "Le suffixe caractéristique des alcynes est :",
+            "type": "fill_words",
+            "prompt": "Le nom d’un alcyne se termine par le suffixe « ___ ».",
             "options": [
-              "« ane »",
-              "« ène »",
-              "« yne »",
-              "« ol »"
+              "yne",
+              "ène",
+              "ane"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Prop-1-yne, but-2-yne : le suffixe « yne » signale la triple liaison."
+            "correctAnswerIndex": 0,
+            "explanation": "ane : alcane ; ène : alcène ; yne : alcyne."
           }
         },
         {
@@ -803,16 +783,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q2",
-          "type": "mcq",
-          "prompt": "La molécule d'acétylène a une géométrie :",
+          "type": "true_false",
+          "prompt": "La molécule d’acétylène est linéaire.",
           "options": [
-            "Tétraédrique",
-            "Plane triangulaire",
-            "Coudée à 120°",
-            "Linéaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Chaque carbone de la triple liaison est digonal : ses deux liaisons sont à 180°, donc les quatre atomes de $\\mathrm{C_2H_2}$ sont alignés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ses 4 atomes sont alignés."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q3",
@@ -829,29 +807,27 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q4",
-          "type": "mcq",
-          "prompt": "Un alcyne comportant 4 atomes de carbone a pour formule brute :",
+          "type": "fill_words",
+          "prompt": "Un alcyne à 4 atomes de carbone a pour formule brute ___.",
           "options": [
-            "$\\mathrm{C_4H_{10}}$",
-            "$\\mathrm{C_4H_8}$",
-            "$\\mathrm{C_4H_4}$",
-            "$\\mathrm{C_4H_6}$"
+            "C₄H₆",
+            "C₄H₈",
+            "C₄H₁₀"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec $\\mathrm{C_nH_{2n-2}}$ et $n = 4$, on obtient $\\mathrm{C_4H_6}$, celle du butyne."
+          "correctAnswerIndex": 0,
+          "explanation": "Alcyne : CₙH₂ₙ₋₂, donc C₄H₆."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q5",
-          "type": "mcq",
-          "prompt": "Le suffixe caractéristique des alcynes est :",
+          "type": "fill_words",
+          "prompt": "Le nom d’un alcyne se termine par le suffixe « ___ ».",
           "options": [
-            "« ane »",
-            "« ène »",
-            "« yne »",
-            "« ol »"
+            "yne",
+            "ène",
+            "ane"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Prop-1-yne, but-2-yne : le suffixe « yne » signale la triple liaison."
+          "correctAnswerIndex": 0,
+          "explanation": "ane : alcane ; ène : alcène ; yne : alcyne."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p03_q6",
@@ -931,16 +907,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "• Combustion complète : combustion avec un dioxygène en quantité suffisante.\nPour les alcènes et les alcynes, les seuls produits sont l'eau et le dioxyde de carbone.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q1",
-            "type": "mcq",
-            "prompt": "La combustion complète d'un alcène produit :",
+            "type": "true_false",
+            "prompt": "La combustion complète d’un alcène produit du carbone et du monoxyde de carbone.",
             "options": [
-              "De l'eau et du dioxyde de carbone",
-              "Du carbone et du monoxyde de carbone",
-              "Un alcane et de l'eau",
-              "Du dihydrogène"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Avec assez de dioxygène, tout le carbone devient $\\mathrm{CO_2}$ et tout l'hydrogène devient $\\mathrm{H_2O}$ : ce sont les seuls produits, pour les alcènes comme pour les alcynes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle produit du dioxyde de carbone et de l’eau."
           }
         },
         {
@@ -952,16 +926,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Pour un alcène, le coefficient du dioxygène est $\\frac{3n}{2}$.\nIl se forme autant de molécules d'eau que de molécules de dioxyde de carbone, soit $n$ de chaque.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q2",
-            "type": "mcq",
-            "prompt": "Dans la combustion complète d'un alcène $\\mathrm{C_nH_{2n}}$, le nombre de molécules d'eau formées est :",
+            "type": "fill_words",
+            "prompt": "La combustion complète d’un alcène CₙH₂ₙ forme ___ molécules d’eau.",
             "options": [
-              "$n-1$",
-              "$n+1$",
-              "$n$",
-              "$2n$"
+              "n",
+              "n + 1",
+              "n − 1"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'équation générale est $\\mathrm{C_nH_{2n} + \\frac{3n}{2}\\,O_2 \\longrightarrow n\\,CO_2 + n\\,H_2O}$ : les $2n$ hydrogènes forment $n$ molécules d'eau."
+            "correctAnswerIndex": 0,
+            "explanation": "2n atomes d’hydrogène donnent n molécules H₂O."
           }
         },
         {
@@ -1036,16 +1009,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Exemple : un chalumeau soudeur est alimenté par une bouteille d'acétylène et une bouteille de dioxygène.\nLa flamme bleue produite par la combustion de l'acétylène est très chaude : elle fait fondre le métal et permet les soudures.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q6",
-            "type": "mcq",
-            "prompt": "Un chalumeau soudeur est alimenté par une bouteille d'acétylène et une bouteille de dioxygène. Sa flamme provient de la combustion :",
+            "type": "fill_words",
+            "prompt": "La flamme d’un chalumeau soudeur provient de la combustion de l’___ dans le dioxygène.",
             "options": [
-              "Du méthane dans l'air",
-              "De l'acétylène dans le dioxygène",
-              "Du propane dans le dichlore",
-              "De l'éthylène dans l'eau"
+              "acétylène",
+              "éthylène",
+              "éthane"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la combustion de l'acétylène, un alcyne, dans le dioxygène qui produit la flamme très chaude du chalumeau."
+            "correctAnswerIndex": 0,
+            "explanation": "Cette flamme très chaude permet de souder les métaux."
           }
         },
         {
@@ -1084,29 +1056,26 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q1",
-          "type": "mcq",
-          "prompt": "La combustion complète d'un alcène produit :",
+          "type": "true_false",
+          "prompt": "La combustion complète d’un alcène produit du carbone et du monoxyde de carbone.",
           "options": [
-            "De l'eau et du dioxyde de carbone",
-            "Du carbone et du monoxyde de carbone",
-            "Un alcane et de l'eau",
-            "Du dihydrogène"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Avec assez de dioxygène, tout le carbone devient $\\mathrm{CO_2}$ et tout l'hydrogène devient $\\mathrm{H_2O}$ : ce sont les seuls produits, pour les alcènes comme pour les alcynes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle produit du dioxyde de carbone et de l’eau."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q2",
-          "type": "mcq",
-          "prompt": "Dans la combustion complète d'un alcène $\\mathrm{C_nH_{2n}}$, le nombre de molécules d'eau formées est :",
+          "type": "fill_words",
+          "prompt": "La combustion complète d’un alcène CₙH₂ₙ forme ___ molécules d’eau.",
           "options": [
-            "$n-1$",
-            "$n+1$",
-            "$n$",
-            "$2n$"
+            "n",
+            "n + 1",
+            "n − 1"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'équation générale est $\\mathrm{C_nH_{2n} + \\frac{3n}{2}\\,O_2 \\longrightarrow n\\,CO_2 + n\\,H_2O}$ : les $2n$ hydrogènes forment $n$ molécules d'eau."
+          "correctAnswerIndex": 0,
+          "explanation": "2n atomes d’hydrogène donnent n molécules H₂O."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q3",
@@ -1149,16 +1118,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_q6",
-          "type": "mcq",
-          "prompt": "Un chalumeau soudeur est alimenté par une bouteille d'acétylène et une bouteille de dioxygène. Sa flamme provient de la combustion :",
+          "type": "fill_words",
+          "prompt": "La flamme d’un chalumeau soudeur provient de la combustion de l’___ dans le dioxygène.",
           "options": [
-            "Du méthane dans l'air",
-            "De l'acétylène dans le dioxygène",
-            "Du propane dans le dichlore",
-            "De l'éthylène dans l'eau"
+            "acétylène",
+            "éthylène",
+            "éthane"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la combustion de l'acétylène, un alcyne, dans le dioxygène qui produit la flamme très chaude du chalumeau."
+          "correctAnswerIndex": 0,
+          "explanation": "Cette flamme très chaude permet de souder les métaux."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p04_relier",
@@ -1246,16 +1214,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "En présence d'un catalyseur, nickel ou palladium, un alcène et le dihydrogène donnent un alcane.\nExemple de l'activité : le propène hydrogéné donne le propane.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q2",
-            "type": "mcq",
-            "prompt": "L'hydrogénation du propène en présence de nickel donne :",
+            "type": "fill_words",
+            "prompt": "En présence de nickel, l’hydrogénation du propène donne le ___.",
             "options": [
-              "Le propan-2-ol",
-              "Le 1,2-dibromopropane",
-              "Le propane",
-              "Le propyne"
+              "propane",
+              "propyne",
+              "propan-2-ol"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'addition de $\\mathrm{H_2}$ sature la double liaison : $\\mathrm{CH_2=CH-CH_3 + H_2 \\longrightarrow CH_3-CH_2-CH_3}$."
+            "correctAnswerIndex": 0,
+            "explanation": "Le dihydrogène s’additionne sur la double liaison : on obtient un alcane."
           }
         },
         {
@@ -1288,16 +1255,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Les alcènes décolorent l'eau de brome.\nCette décoloration est un test caractéristique de la double liaison.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q4",
-            "type": "mcq",
-            "prompt": "La décoloration de l'eau de brome par un hydrocarbure est un test caractéristique :",
+            "type": "true_false",
+            "prompt": "La décoloration de l’eau de brome est un test de la double liaison.",
             "options": [
-              "De la triple liaison uniquement",
-              "Des alcanes",
-              "De la double liaison",
-              "Des cyclanes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le dibrome, coloré, s'additionne sur la double liaison et donne un dérivé dibromé incolore : la décoloration signale donc une double liaison."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le dibrome s’additionne sur la double liaison, et la couleur disparaît."
           }
         },
         {
@@ -1330,16 +1295,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Exemple : on fait réagir le but-1-ène CH₂=CH–CH₂–CH₃ avec l'eau, en présence d'acide sulfurique.\nEn appliquant la même orientation que pour le propène, le groupe hydroxyle se place sur le carbone n°2.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q6",
-            "type": "mcq",
-            "prompt": "L'hydratation du but-1-ène CH₂=CH–CH₂–CH₃, en présence d'acide sulfurique, donne majoritairement :",
+            "type": "fill_words",
+            "prompt": "En présence d’acide sulfurique, l’hydratation du but-1-ène donne surtout le ___.",
             "options": [
-              "Le butan-1-ol",
-              "Le butane",
-              "Le butan-2-ol",
-              "Le but-2-ène"
+              "butan-2-ol",
+              "butan-1-ol",
+              "butane"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le groupe –OH se fixe sur le carbone le moins hydrogéné de la double liaison, ici le carbone n°2 : on obtient le butan-2-ol."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe OH se fixe surtout sur le carbone le moins hydrogéné."
           }
         },
         {
@@ -1391,16 +1355,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q2",
-          "type": "mcq",
-          "prompt": "L'hydrogénation du propène en présence de nickel donne :",
+          "type": "fill_words",
+          "prompt": "En présence de nickel, l’hydrogénation du propène donne le ___.",
           "options": [
-            "Le propan-2-ol",
-            "Le 1,2-dibromopropane",
-            "Le propane",
-            "Le propyne"
+            "propane",
+            "propyne",
+            "propan-2-ol"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'addition de $\\mathrm{H_2}$ sature la double liaison : $\\mathrm{CH_2=CH-CH_3 + H_2 \\longrightarrow CH_3-CH_2-CH_3}$."
+          "correctAnswerIndex": 0,
+          "explanation": "Le dihydrogène s’additionne sur la double liaison : on obtient un alcane."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q3",
@@ -1417,16 +1380,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q4",
-          "type": "mcq",
-          "prompt": "La décoloration de l'eau de brome par un hydrocarbure est un test caractéristique :",
+          "type": "true_false",
+          "prompt": "La décoloration de l’eau de brome est un test de la double liaison.",
           "options": [
-            "De la triple liaison uniquement",
-            "Des alcanes",
-            "De la double liaison",
-            "Des cyclanes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le dibrome, coloré, s'additionne sur la double liaison et donne un dérivé dibromé incolore : la décoloration signale donc une double liaison."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le dibrome s’additionne sur la double liaison, et la couleur disparaît."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q5",
@@ -1443,16 +1404,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_q6",
-          "type": "mcq",
-          "prompt": "L'hydratation du but-1-ène CH₂=CH–CH₂–CH₃, en présence d'acide sulfurique, donne majoritairement :",
+          "type": "fill_words",
+          "prompt": "En présence d’acide sulfurique, l’hydratation du but-1-ène donne surtout le ___.",
           "options": [
-            "Le butan-1-ol",
-            "Le butane",
-            "Le butan-2-ol",
-            "Le but-2-ène"
+            "butan-2-ol",
+            "butan-1-ol",
+            "butane"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le groupe –OH se fixe sur le carbone le moins hydrogéné de la double liaison, ici le carbone n°2 : on obtient le butan-2-ol."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe OH se fixe surtout sur le carbone le moins hydrogéné."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p05_relier",
@@ -1524,16 +1484,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "• Hydrogénation complète : addition de deux molécules de dihydrogène sur la triple liaison d'un alcyne.\nElle se fait en présence de nickel ou de platine et donne un alcane.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q1",
-            "type": "mcq",
-            "prompt": "L'hydrogénation complète d'un alcyne en présence de nickel donne :",
+            "type": "true_false",
+            "prompt": "En présence de nickel, l’hydrogénation complète d’un alcyne donne un alcène.",
             "options": [
-              "Un alcène",
-              "Un autre alcyne",
-              "Un alcool",
-              "Un alcane"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec deux molécules de $\\mathrm{H_2}$, la triple liaison est entièrement saturée : on obtient un alcane."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec le nickel, on obtient un alcane ; c’est avec le palladium qu’on s’arrête à l’alcène."
           }
         },
         {
@@ -1545,16 +1503,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Avec le palladium comme catalyseur, l'hydrogénation d'un alcyne donne un alcène.\nLa réaction s'arrête à mi-chemin : une seule molécule de dihydrogène s'est additionnée.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q2",
-            "type": "mcq",
-            "prompt": "Avec le palladium comme catalyseur, l'hydrogénation du but-2-yne donne :",
+            "type": "fill_words",
+            "prompt": "Avec le palladium comme catalyseur, l’hydrogénation du but-2-yne s’arrête au ___.",
             "options": [
-              "Le but-2-ène",
-              "Le butane",
-              "Le butan-2-ol",
-              "Le but-1-yne"
+              "but-2-ène",
+              "butane",
+              "but-1-yne"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec le palladium, une seule molécule de dihydrogène s'additionne sur la triple liaison : CH₃–C≡C–CH₃ devient CH₃–CH=CH–CH₃, le but-2-ène."
+            "explanation": "Le palladium ne permet l’addition que d’une seule molécule de H₂."
           }
         },
         {
@@ -1629,16 +1586,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "L'hydratation de l'acétylène se fait en présence d'ions mercuriques $\\mathrm{Hg^{2+}}$.\nContrairement aux alcènes, qui donnent un alcool, elle conduit ici à l'éthanal.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q6",
-            "type": "mcq",
-            "prompt": "L'hydratation de l'acétylène en présence d'ions $\\mathrm{Hg^{2+}}$ donne :",
+            "type": "fill_words",
+            "prompt": "En présence d’ions Hg²⁺, l’hydratation de l’acétylène donne l’___.",
             "options": [
-              "L'éthanol",
-              "L'éthane",
-              "L'acide éthanoïque",
-              "L'éthanal"
+              "éthanal",
+              "éthanol",
+              "éthane"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "En présence d'ions $\\mathrm{Hg^{2+}}$, l'eau s'additionne sur l'acétylène et l'énol formé se réarrange aussitôt : on obtient l'éthanal $\\mathrm{CH_3-CHO}$."
+            "correctAnswerIndex": 0,
+            "explanation": "L’éthanal (CH₃–CHO) est un aldéhyde."
           }
         },
         {
@@ -1677,29 +1633,26 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q1",
-          "type": "mcq",
-          "prompt": "L'hydrogénation complète d'un alcyne en présence de nickel donne :",
+          "type": "true_false",
+          "prompt": "En présence de nickel, l’hydrogénation complète d’un alcyne donne un alcène.",
           "options": [
-            "Un alcène",
-            "Un autre alcyne",
-            "Un alcool",
-            "Un alcane"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec deux molécules de $\\mathrm{H_2}$, la triple liaison est entièrement saturée : on obtient un alcane."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec le nickel, on obtient un alcane ; c’est avec le palladium qu’on s’arrête à l’alcène."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q2",
-          "type": "mcq",
-          "prompt": "Avec le palladium comme catalyseur, l'hydrogénation du but-2-yne donne :",
+          "type": "fill_words",
+          "prompt": "Avec le palladium comme catalyseur, l’hydrogénation du but-2-yne s’arrête au ___.",
           "options": [
-            "Le but-2-ène",
-            "Le butane",
-            "Le butan-2-ol",
-            "Le but-1-yne"
+            "but-2-ène",
+            "butane",
+            "but-1-yne"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec le palladium, une seule molécule de dihydrogène s'additionne sur la triple liaison : CH₃–C≡C–CH₃ devient CH₃–CH=CH–CH₃, le but-2-ène."
+          "explanation": "Le palladium ne permet l’addition que d’une seule molécule de H₂."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q3",
@@ -1742,16 +1695,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_q6",
-          "type": "mcq",
-          "prompt": "L'hydratation de l'acétylène en présence d'ions $\\mathrm{Hg^{2+}}$ donne :",
+          "type": "fill_words",
+          "prompt": "En présence d’ions Hg²⁺, l’hydratation de l’acétylène donne l’___.",
           "options": [
-            "L'éthanol",
-            "L'éthane",
-            "L'acide éthanoïque",
-            "L'éthanal"
+            "éthanal",
+            "éthanol",
+            "éthane"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "En présence d'ions $\\mathrm{Hg^{2+}}$, l'eau s'additionne sur l'acétylène et l'énol formé se réarrange aussitôt : on obtient l'éthanal $\\mathrm{CH_3-CHO}$."
+          "correctAnswerIndex": 0,
+          "explanation": "L’éthanal (CH₃–CHO) est un aldéhyde."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p06_relier",
@@ -1839,16 +1791,14 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "• Monomère : molécule initiale qui se répète lors d'une polymérisation.\n• Polymère : composé obtenu par l'enchaînement d'un grand nombre de monomères.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q2",
-            "type": "mcq",
-            "prompt": "Dans la polymérisation de l'éthylène, le monomère est :",
+            "type": "true_false",
+            "prompt": "Dans la polymérisation de l’éthylène, le monomère est l’éthylène.",
             "options": [
-              "Le polyéthylène",
-              "Le motif répété",
-              "L'éthylène",
-              "Le degré de polymérisation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La molécule initiale est l'éthylène ; le polyéthylène est le polymère obtenu."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le polymère obtenu est le polyéthylène."
           }
         },
         {
@@ -1860,16 +1810,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Dans le polyéthylène, le groupe $\\mathrm{CH_2-CH_2}$ qui se répète est le motif du polymère.\nLa lettre n est le degré de polymérisation : elle indique combien de motifs contient la chaîne.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q3",
-            "type": "mcq",
-            "prompt": "Dans la formule $(\\mathrm{CH_2-CH_2})_n$ du polyéthylène, la lettre n représente :",
+            "type": "fill_words",
+            "prompt": "Dans la formule (CH₂–CH₂)ₙ du polyéthylène, n est le degré de ___.",
             "options": [
-              "Le nombre d'atomes de carbone du monomère",
-              "Le degré de polymérisation",
-              "La masse du polymère",
-              "Le nombre de doubles liaisons"
+              "polymérisation",
+              "combustion",
+              "substitution"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\mathrm{CH_2-CH_2}$ est le groupe qui se répète, c'est le motif ; n compte le nombre de motifs de la chaîne, c'est le degré de polymérisation."
+            "correctAnswerIndex": 0,
+            "explanation": "n indique combien de motifs sont enchaînés."
           }
         },
         {
@@ -1902,16 +1851,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "paragraphText": "Piège : le polychlorure de vinyle ne se fait pas à partir de l'éthylène, mais du chlorure de vinyle, ou chloroéthylène $\\mathrm{CH_2=CHCl}$.\nC'est le chlore du monomère qui se retrouve dans le nom du polymère.",
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q5",
-            "type": "mcq",
-            "prompt": "Le polychlorure de vinyle (PVC) est obtenu par polymérisation :",
+            "type": "fill_words",
+            "prompt": "Le PVC est obtenu par polymérisation du chlorure de ___.",
             "options": [
-              "De l'éthylène",
-              "Du styrène",
-              "De l'acétylène",
-              "Du chlorure de vinyle"
+              "vinyle",
+              "sodium",
+              "méthyle"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le monomère est le chlorure de vinyle $\\mathrm{CH_2=CHCl}$ ; le PVC sert notamment en tuyauterie et canalisation."
+            "correctAnswerIndex": 0,
+            "explanation": "PVC = polychlorure de vinyle."
           }
         },
         {
@@ -1984,29 +1932,26 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q2",
-          "type": "mcq",
-          "prompt": "Dans la polymérisation de l'éthylène, le monomère est :",
+          "type": "true_false",
+          "prompt": "Dans la polymérisation de l’éthylène, le monomère est l’éthylène.",
           "options": [
-            "Le polyéthylène",
-            "Le motif répété",
-            "L'éthylène",
-            "Le degré de polymérisation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La molécule initiale est l'éthylène ; le polyéthylène est le polymère obtenu."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le polymère obtenu est le polyéthylène."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q3",
-          "type": "mcq",
-          "prompt": "Dans la formule $(\\mathrm{CH_2-CH_2})_n$ du polyéthylène, la lettre n représente :",
+          "type": "fill_words",
+          "prompt": "Dans la formule (CH₂–CH₂)ₙ du polyéthylène, n est le degré de ___.",
           "options": [
-            "Le nombre d'atomes de carbone du monomère",
-            "Le degré de polymérisation",
-            "La masse du polymère",
-            "Le nombre de doubles liaisons"
+            "polymérisation",
+            "combustion",
+            "substitution"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\mathrm{CH_2-CH_2}$ est le groupe qui se répète, c'est le motif ; n compte le nombre de motifs de la chaîne, c'est le degré de polymérisation."
+          "correctAnswerIndex": 0,
+          "explanation": "n indique combien de motifs sont enchaînés."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q4",
@@ -2023,16 +1968,15 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q5",
-          "type": "mcq",
-          "prompt": "Le polychlorure de vinyle (PVC) est obtenu par polymérisation :",
+          "type": "fill_words",
+          "prompt": "Le PVC est obtenu par polymérisation du chlorure de ___.",
           "options": [
-            "De l'éthylène",
-            "Du styrène",
-            "De l'acétylène",
-            "Du chlorure de vinyle"
+            "vinyle",
+            "sodium",
+            "méthyle"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le monomère est le chlorure de vinyle $\\mathrm{CH_2=CHCl}$ ; le PVC sert notamment en tuyauterie et canalisation."
+          "correctAnswerIndex": 0,
+          "explanation": "PVC = polychlorure de vinyle."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p07_q6",
