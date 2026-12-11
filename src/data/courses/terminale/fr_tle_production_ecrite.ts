@@ -87,15 +87,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "• Consigne : deuxième partie du sujet, c'est l'action que l'élève doit accomplir.\nIci : « vous étayerez cette affirmation ». Le verbe « étayerez » indique qu'il faut soutenir et appuyer l'affirmation par des idées.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q3",
-            "type": "mcq",
-            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est la consigne de ce sujet ?",
+            "type": "fill_words",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». La consigne est : « vous ___ cette affirmation ».",
             "options": [
-              "Réduire la pauvreté en Afrique",
-              "Lutter contre l'immigration clandestine",
-              "Vous étayerez cette affirmation",
-              "IMANI Ghana a écrit un texte"
+              "étayerez",
+              "réfuterez",
+              "résumerez"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Vous étayerez cette affirmation » est la consigne relevée dans l'analyse du sujet. Les deux premières propositions font partie de l'information."
           }
         },
@@ -108,16 +107,15 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Méthode d'analyse : lire le sujet en entier, puis isoler ses deux parties.\n• D'abord repérer l'affirmation citée entre guillemets : c'est l'information.\n• Ensuite repérer le verbe qui dit ce qu'il faut faire de cette affirmation : c'est la consigne.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans l'analyse d'un sujet, comment repère-t-on la consigne ?",
+            "type": "fill_words",
+            "prompt": "Dans un sujet de production écrite, la consigne est le ___ qui indique l'action à accomplir sur l'information.",
             "options": [
-              "C'est toujours le premier mot du sujet",
-              "C'est le verbe qui indique l'action à accomplir sur l'information",
-              "C'est le nom de l'auteur cité",
-              "C'est la partie entre guillemets"
+              "verbe",
+              "nom",
+              "titre"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La consigne se reconnaît au verbe d'action, ici « vous étayerez ». La partie entre guillemets est l'information."
+            "correctAnswerIndex": 0,
+            "explanation": "La consigne se reconnaît à son verbe d'action, par exemple « vous étayerez cette affirmation » ; l'affirmation citée, elle, est l'information."
           }
         },
         {
@@ -129,16 +127,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Piège : se lancer dans la rédaction en ne retenant que l'affirmation, sans appliquer la consigne.\nIci, la consigne n'est ni de discuter ni de réfuter : elle demande d'étayer l'affirmation, donc de la soutenir par un développement organisé et argumenté.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q5",
-            "type": "mcq",
-            "prompt": "Un élève rédige un développement qui réfute l'affirmation du sujet. Que faut-il en dire ?",
+            "type": "true_false",
+            "prompt": "Si le sujet demande d'étayer une affirmation, un développement qui la réfute respecte la consigne.",
             "options": [
-              "Il a bien suivi la consigne",
-              "Il a confondu l'information et le thème",
-              "Il n'a pas respecté la consigne, qui demande d'étayer l'affirmation",
-              "Il a seulement oublié le titre du devoir"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La consigne « vous étayerez cette affirmation » impose de soutenir l'affirmation. La réfuter, c'est traiter un autre sujet."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : étayer, c'est soutenir l'affirmation par des arguments ; la réfuter, c'est faire l'inverse de la consigne."
           }
         },
         {
@@ -224,42 +220,38 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q3",
-          "type": "mcq",
-          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Quelle est la consigne de ce sujet ?",
+          "type": "fill_words",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». La consigne est : « vous ___ cette affirmation ».",
           "options": [
-            "Réduire la pauvreté en Afrique",
-            "Lutter contre l'immigration clandestine",
-            "Vous étayerez cette affirmation",
-            "IMANI Ghana a écrit un texte"
+            "étayerez",
+            "réfuterez",
+            "résumerez"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Vous étayerez cette affirmation » est la consigne relevée dans l'analyse du sujet. Les deux premières propositions font partie de l'information."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans l'analyse d'un sujet, comment repère-t-on la consigne ?",
+          "type": "fill_words",
+          "prompt": "Dans un sujet de production écrite, la consigne est le ___ qui indique l'action à accomplir sur l'information.",
           "options": [
-            "C'est toujours le premier mot du sujet",
-            "C'est le verbe qui indique l'action à accomplir sur l'information",
-            "C'est le nom de l'auteur cité",
-            "C'est la partie entre guillemets"
+            "verbe",
+            "nom",
+            "titre"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La consigne se reconnaît au verbe d'action, ici « vous étayerez ». La partie entre guillemets est l'information."
+          "correctAnswerIndex": 0,
+          "explanation": "La consigne se reconnaît à son verbe d'action, par exemple « vous étayerez cette affirmation » ; l'affirmation citée, elle, est l'information."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q5",
-          "type": "mcq",
-          "prompt": "Un élève rédige un développement qui réfute l'affirmation du sujet. Que faut-il en dire ?",
+          "type": "true_false",
+          "prompt": "Si le sujet demande d'étayer une affirmation, un développement qui la réfute respecte la consigne.",
           "options": [
-            "Il a bien suivi la consigne",
-            "Il a confondu l'information et le thème",
-            "Il n'a pas respecté la consigne, qui demande d'étayer l'affirmation",
-            "Il a seulement oublié le titre du devoir"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La consigne « vous étayerez cette affirmation » impose de soutenir l'affirmation. La réfuter, c'est traiter un autre sujet."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : étayer, c'est soutenir l'affirmation par des arguments ; la réfuter, c'est faire l'inverse de la consigne."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p01_q6",
@@ -372,15 +364,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "La compréhension du sujet définit chaque mot-clé.\n• Pauvreté : état d'indigence ; dénuement.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q3",
-            "type": "mcq",
-            "prompt": "Selon l'analyse du sujet, que signifie le mot pauvreté ?",
+            "type": "fill_words",
+            "prompt": "Dans l'analyse d'un sujet sur la pauvreté en Afrique, le mot pauvreté est défini comme un état d'___, un dénuement.",
             "options": [
-              "Un exil, un exode",
-              "Ce qui peut résoudre une situation",
-              "Un état d'indigence, un dénuement",
-              "Un déplacement de population"
+              "indigence",
+              "abondance",
+              "urgence"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition donnée dans les mots-clés de la leçon. L'exil et l'exode définissent l'immigration."
           }
         },
@@ -393,15 +384,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Deux autres définitions de la leçon.\n• Moyen le plus efficace : qui peut résoudre une situation.\n• Immigration : exil ; exode, déplacement.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q4",
-            "type": "mcq",
-            "prompt": "Selon l'analyse du sujet, l'immigration, c'est :",
+            "type": "fill_words",
+            "prompt": "Dans l'analyse d'un sujet sur l'immigration clandestine, l'immigration est définie comme l'exil, l'exode, le ___.",
             "options": [
-              "Un état d'indigence",
-              "Ce qui peut résoudre une situation",
-              "Une volonté politique",
-              "L'exil, l'exode, le déplacement"
+              "déplacement",
+              "dénuement",
+              "travail"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'immigration est définie par les synonymes exil, exode et déplacement dans les mots-clés de la leçon."
           }
         },
@@ -435,16 +425,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Application : dans le sujet complet, la thèse se trouve à l'intérieur de l'information, c'est-à-dire dans l'affirmation citée après les deux points.\nC'est cette phrase, et elle seule, que le développement devra étayer.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q6",
-            "type": "mcq",
-            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Où se trouve la thèse ?",
+            "type": "true_false",
+            "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». La thèse se trouve dans l'affirmation citée, qui forme l'information du sujet.",
             "options": [
-              "Dans la consigne « vous étayerez »",
-              "Dans l'affirmation citée, qui forme l'information du sujet",
-              "Dans le nom de la revue Contrepoints",
-              "Dans la date du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La thèse est portée par l'affirmation citée : elle fait partie de l'information du sujet, que la consigne demande d'étayer."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « vous étayerez » est la consigne ; la thèse est l'affirmation d'IMANI Ghana."
           }
         },
         {
@@ -509,28 +497,26 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q3",
-          "type": "mcq",
-          "prompt": "Selon l'analyse du sujet, que signifie le mot pauvreté ?",
+          "type": "fill_words",
+          "prompt": "Dans l'analyse d'un sujet sur la pauvreté en Afrique, le mot pauvreté est défini comme un état d'___, un dénuement.",
           "options": [
-            "Un exil, un exode",
-            "Ce qui peut résoudre une situation",
-            "Un état d'indigence, un dénuement",
-            "Un déplacement de population"
+            "indigence",
+            "abondance",
+            "urgence"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition donnée dans les mots-clés de la leçon. L'exil et l'exode définissent l'immigration."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q4",
-          "type": "mcq",
-          "prompt": "Selon l'analyse du sujet, l'immigration, c'est :",
+          "type": "fill_words",
+          "prompt": "Dans l'analyse d'un sujet sur l'immigration clandestine, l'immigration est définie comme l'exil, l'exode, le ___.",
           "options": [
-            "Un état d'indigence",
-            "Ce qui peut résoudre une situation",
-            "Une volonté politique",
-            "L'exil, l'exode, le déplacement"
+            "déplacement",
+            "dénuement",
+            "travail"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'immigration est définie par les synonymes exil, exode et déplacement dans les mots-clés de la leçon."
         },
         {
@@ -548,16 +534,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_q6",
-          "type": "mcq",
-          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». Où se trouve la thèse ?",
+          "type": "true_false",
+          "prompt": "Sujet : « Dans un développement organisé et argumenté, vous étayerez cette affirmation d'IMANI Ghana : Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine ». La thèse se trouve dans l'affirmation citée, qui forme l'information du sujet.",
           "options": [
-            "Dans la consigne « vous étayerez »",
-            "Dans l'affirmation citée, qui forme l'information du sujet",
-            "Dans le nom de la revue Contrepoints",
-            "Dans la date du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La thèse est portée par l'affirmation citée : elle fait partie de l'information du sujet, que la consigne demande d'étayer."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « vous étayerez » est la consigne ; la thèse est l'affirmation d'IMANI Ghana."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p02_relier",
@@ -634,15 +618,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Au plan social, la recherche de la leçon retient trois idées.\n• Il faut former les jeunes.\n• Favoriser l'entrepreneuriat.\n• Assouplir les conditions d'embauche.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », on classe les idées en trois plans : social, économique et politique. Laquelle de ces idées appartient au plan social ?",
+            "type": "fill_words",
+            "prompt": "Pour étayer l'idée que réduire la pauvreté en Afrique freine l'immigration clandestine, « former les jeunes » est une idée du plan ___.",
             "options": [
-              "Créer des emplois",
-              "Acheter les matières premières à leur juste prix",
-              "Former les jeunes",
-              "Pratiquer la vraie démocratie"
+              "social",
+              "politique",
+              "économique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Former les jeunes est la première idée du plan social. Créer des emplois est au plan économique, et la vraie démocratie au plan politique."
           }
         },
@@ -676,15 +659,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Au plan politique, la recherche de la leçon retient deux idées.\n• Pratiquer la vraie démocratie.\n• Adopter une volonté politique d'insertion des jeunes.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces idées appartient au plan politique ?",
+            "type": "fill_words",
+            "prompt": "Pour étayer l'idée que réduire la pauvreté en Afrique freine l'immigration clandestine, « pratiquer la vraie démocratie » est une idée du plan ___.",
             "options": [
-              "Créer des emplois",
-              "Former les jeunes",
-              "Acheter les matières premières à leur juste prix",
-              "Pratiquer la vraie démocratie"
+              "politique",
+              "social",
+              "économique"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La vraie démocratie et la volonté politique d'insertion des jeunes forment le plan politique de la leçon."
           }
         },
@@ -697,16 +679,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Piège : remplir sa recherche d'idées qui décrivent un texte au lieu d'étayer l'affirmation.\nRaconter la traversée des clandestins vers les Canaries décrit l'immigration, mais ne montre pas que réduire la pauvreté lutte contre l'immigration clandestine.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelle idée est hors du sujet, car elle n'étaye pas l'affirmation ?",
+            "type": "true_false",
+            "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », raconter la traversée des clandestins entassés sur des barques est une bonne idée d'argument.",
             "options": [
-              "Former les jeunes",
-              "Raconter la traversée des clandestins entassés sur des barques de pêche",
-              "Répartir équitablement les ressources",
-              "Créer des emplois"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Cette idée décrit l'immigration sans soutenir l'affirmation. Les idées retenues doivent montrer comment la réduction de la pauvreté retient les jeunes."
+            "explanation": "Faux : ce récit est hors sujet ; il n'explique pas en quoi réduire la pauvreté freine l'immigration clandestine."
           }
         },
         {
@@ -779,15 +759,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », on classe les idées en trois plans : social, économique et politique. Laquelle de ces idées appartient au plan social ?",
+          "type": "fill_words",
+          "prompt": "Pour étayer l'idée que réduire la pauvreté en Afrique freine l'immigration clandestine, « former les jeunes » est une idée du plan ___.",
           "options": [
-            "Créer des emplois",
-            "Acheter les matières premières à leur juste prix",
-            "Former les jeunes",
-            "Pratiquer la vraie démocratie"
+            "social",
+            "politique",
+            "économique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Former les jeunes est la première idée du plan social. Créer des emplois est au plan économique, et la vraie démocratie au plan politique."
         },
         {
@@ -805,29 +784,26 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces idées appartient au plan politique ?",
+          "type": "fill_words",
+          "prompt": "Pour étayer l'idée que réduire la pauvreté en Afrique freine l'immigration clandestine, « pratiquer la vraie démocratie » est une idée du plan ___.",
           "options": [
-            "Créer des emplois",
-            "Former les jeunes",
-            "Acheter les matières premières à leur juste prix",
-            "Pratiquer la vraie démocratie"
+            "politique",
+            "social",
+            "économique"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La vraie démocratie et la volonté politique d'insertion des jeunes forment le plan politique de la leçon."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelle idée est hors du sujet, car elle n'étaye pas l'affirmation ?",
+          "type": "true_false",
+          "prompt": "Pour étayer l'affirmation « Réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine », raconter la traversée des clandestins entassés sur des barques est une bonne idée d'argument.",
           "options": [
-            "Former les jeunes",
-            "Raconter la traversée des clandestins entassés sur des barques de pêche",
-            "Répartir équitablement les ressources",
-            "Créer des emplois"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Cette idée décrit l'immigration sans soutenir l'affirmation. Les idées retenues doivent montrer comment la réduction de la pauvreté retient les jeunes."
+          "explanation": "Faux : ce récit est hors sujet ; il n'explique pas en quoi réduire la pauvreté freine l'immigration clandestine."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p03_q6",
@@ -896,16 +872,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "• Développement organisé et argumenté : texte qui présente des idées rangées en parties ordonnées pour soutenir une affirmation.\nC'est la forme de devoir demandée par le sujet dès sa première phrase.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q1",
-            "type": "mcq",
-            "prompt": "Un développement organisé et argumenté, c'est :",
+            "type": "true_false",
+            "prompt": "Un développement organisé et argumenté range les idées en parties ordonnées pour soutenir une affirmation.",
             "options": [
-              "Une liste d'idées sans ordre",
-              "Un texte dont les idées sont rangées en parties ordonnées pour soutenir une affirmation",
-              "Un résumé au quart du volume",
-              "Une suite de citations du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'organisation en parties est ce qui distingue le développement organisé d'une simple liste d'idées."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple une partie sociale, puis économique, puis politique."
           }
         },
         {
@@ -959,15 +933,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "Piège : présenter les huit idées les unes à la suite des autres, sans parties ni numérotation.\nSans organisation par plans, le travail reste une recherche d'idées : ce n'est pas encore le développement organisé et argumenté demandé par le sujet.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q4",
-            "type": "mcq",
-            "prompt": "Un élève écrit les huit idées à la suite, sans parties. Son travail est :",
+            "type": "fill_words",
+            "prompt": "Écrire toutes les idées à la suite, sans parties, c'est la recherche des idées, mais pas encore leur ___.",
             "options": [
-              "Un développement organisé et argumenté",
-              "La recherche des idées, mais pas encore leur organisation",
-              "Une bonne conclusion",
-              "Une analyse du sujet"
+              "organisation",
+              "traduction",
+              "lecture"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La recherche des idées et leur organisation sont deux étapes : sans parties numérotées par plan, l'organisation n'est pas faite."
           }
         },
@@ -1001,15 +974,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
           "paragraphText": "La production écrite suit une démarche enchaînée.\n• D'abord : analyser le sujet, c'est-à-dire ses parties, puis le comprendre grâce au thème, à la thèse et aux mots-clés.\n• Ensuite : rechercher les idées, puis les organiser en parties.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de la démarche de production écrite ?",
+            "type": "fill_words",
+            "prompt": "La première étape de la démarche de production écrite est d'___ le sujet.",
             "options": [
-              "Organiser les idées en parties",
-              "Rechercher les idées au plan économique",
-              "Rédiger le développement",
-              "Analyser le sujet"
+              "analyser",
+              "illustrer",
+              "oublier"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "On analyse d'abord le sujet ; la recherche et l'organisation des idées viennent ensuite."
           }
         },
@@ -1049,16 +1021,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q1",
-          "type": "mcq",
-          "prompt": "Un développement organisé et argumenté, c'est :",
+          "type": "true_false",
+          "prompt": "Un développement organisé et argumenté range les idées en parties ordonnées pour soutenir une affirmation.",
           "options": [
-            "Une liste d'idées sans ordre",
-            "Un texte dont les idées sont rangées en parties ordonnées pour soutenir une affirmation",
-            "Un résumé au quart du volume",
-            "Une suite de citations du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'organisation en parties est ce qui distingue le développement organisé d'une simple liste d'idées."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple une partie sociale, puis économique, puis politique."
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q2",
@@ -1088,15 +1058,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q4",
-          "type": "mcq",
-          "prompt": "Un élève écrit les huit idées à la suite, sans parties. Son travail est :",
+          "type": "fill_words",
+          "prompt": "Écrire toutes les idées à la suite, sans parties, c'est la recherche des idées, mais pas encore leur ___.",
           "options": [
-            "Un développement organisé et argumenté",
-            "La recherche des idées, mais pas encore leur organisation",
-            "Une bonne conclusion",
-            "Une analyse du sujet"
+            "organisation",
+            "traduction",
+            "lecture"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La recherche des idées et leur organisation sont deux étapes : sans parties numérotées par plan, l'organisation n'est pas faite."
         },
         {
@@ -1114,15 +1083,14 @@ export const FR_TLE_EE_L04_PRODUCTION_ECRITE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l04_production_ecrite_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de la démarche de production écrite ?",
+          "type": "fill_words",
+          "prompt": "La première étape de la démarche de production écrite est d'___ le sujet.",
           "options": [
-            "Organiser les idées en parties",
-            "Rechercher les idées au plan économique",
-            "Rédiger le développement",
-            "Analyser le sujet"
+            "analyser",
+            "illustrer",
+            "oublier"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "On analyse d'abord le sujet ; la recherche et l'organisation des idées viennent ensuite."
         },
         {

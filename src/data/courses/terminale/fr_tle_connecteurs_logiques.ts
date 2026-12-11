@@ -45,13 +45,12 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Connecteurs logiques : mots ou locutions invariables qui assurent une progression logique dans un texte.\nIls marquent un lien entre des idées, des propositions ou des paragraphes.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_q1",
-            "type": "mcq",
-            "prompt": "Les connecteurs logiques sont :",
+            "type": "fill_words",
+            "prompt": "Les connecteurs logiques sont des mots ou locutions ___ qui marquent un lien entre des idées.",
             "options": [
-              "Des mots ou locutions invariables qui marquent un lien entre des idées",
-              "Uniquement des signes de ponctuation",
-              "Des mots qui changent de forme selon le sujet",
-              "Des verbes conjugués au présent"
+              "invariables",
+              "conjugués",
+              "accordés"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : invariables, ils assurent la progression logique et marquent un lien entre idées, propositions ou paragraphes."
@@ -87,16 +86,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Les conjonctions de subordination sont internes à la phrase et se placent en tête de proposition.\nLa leçon cite : de même que, sans compter que, bien que, pour que, au cas où, pourvu que, si, alors que, parce que, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_q3",
-            "type": "mcq",
-            "prompt": "Les conjonctions de subordination se placent :",
+            "type": "true_false",
+            "prompt": "Les conjonctions de subordination se placent après le point final.",
             "options": [
-              "À la fin du paragraphe",
-              "Entre deux paragraphes uniquement",
-              "En tête de proposition, à l'intérieur de la phrase",
-              "Après le point final"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise qu'ils sont internes à la phrase et se placent en tête de proposition."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles se placent en tête de proposition, à l'intérieur de la phrase (parce que, bien que, pour que…)."
           }
         },
         {
@@ -108,15 +105,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : « Il est absent aujourd'hui car il est malade ».\nLe connecteur « car » y est une conjonction de coordination.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans « Il est absent aujourd'hui car il est malade », « car » est :",
+            "type": "fill_words",
+            "prompt": "Dans « Il est absent aujourd'hui car il est malade », « car » est une conjonction de ___.",
             "options": [
-              "Un adverbe de liaison",
-              "Une préposition",
-              "Un pronom relatif",
-              "Une conjonction de coordination"
+              "coordination",
+              "subordination",
+              "comparaison"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Car » figure dans la liste des conjonctions de coordination donnée par la leçon."
           }
         },
@@ -198,13 +194,12 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_q1",
-          "type": "mcq",
-          "prompt": "Les connecteurs logiques sont :",
+          "type": "fill_words",
+          "prompt": "Les connecteurs logiques sont des mots ou locutions ___ qui marquent un lien entre des idées.",
           "options": [
-            "Des mots ou locutions invariables qui marquent un lien entre des idées",
-            "Uniquement des signes de ponctuation",
-            "Des mots qui changent de forme selon le sujet",
-            "Des verbes conjugués au présent"
+            "invariables",
+            "conjugués",
+            "accordés"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : invariables, ils assurent la progression logique et marquent un lien entre idées, propositions ou paragraphes."
@@ -224,28 +219,25 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_q3",
-          "type": "mcq",
-          "prompt": "Les conjonctions de subordination se placent :",
+          "type": "true_false",
+          "prompt": "Les conjonctions de subordination se placent après le point final.",
           "options": [
-            "À la fin du paragraphe",
-            "Entre deux paragraphes uniquement",
-            "En tête de proposition, à l'intérieur de la phrase",
-            "Après le point final"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise qu'ils sont internes à la phrase et se placent en tête de proposition."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles se placent en tête de proposition, à l'intérieur de la phrase (parce que, bien que, pour que…)."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans « Il est absent aujourd'hui car il est malade », « car » est :",
+          "type": "fill_words",
+          "prompt": "Dans « Il est absent aujourd'hui car il est malade », « car » est une conjonction de ___.",
           "options": [
-            "Un adverbe de liaison",
-            "Une préposition",
-            "Un pronom relatif",
-            "Une conjonction de coordination"
+            "coordination",
+            "subordination",
+            "comparaison"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Car » figure dans la liste des conjonctions de coordination donnée par la leçon."
         },
         {
@@ -328,15 +320,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Adverbes de liaison et locutions adverbiales : d'abord, premièrement, d'une part, d'autre part, en somme, cependant, toutefois, néanmoins, pourtant, etc.\nIls relient les idées à l'intérieur du texte sans être des conjonctions.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q1",
-            "type": "mcq",
-            "prompt": "« Pourtant » appartient à la classe :",
+            "type": "fill_words",
+            "prompt": "« Pourtant » est un ___ de liaison.",
             "options": [
-              "Des conjonctions de coordination",
-              "Des adverbes de liaison et locutions adverbiales",
-              "Des prépositions",
-              "Des conjonctions de subordination"
+              "adverbe",
+              "pronom",
+              "verbe"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Pourtant » est cité dans la liste des adverbes de liaison et locutions adverbiales de la leçon."
           }
         },
@@ -349,15 +340,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Prépositions introduisant un groupe prépositionnel complément circonstanciel : pour, malgré + GN, sauf, grâce à, à cause de, avec, contrairement à, etc.\nElles introduisent un groupe nominal, contrairement aux conjonctions qui relient des propositions.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q2",
-            "type": "mcq",
-            "prompt": "« Malgré » suivi d'un groupe nominal est :",
+            "type": "fill_words",
+            "prompt": "Suivi d'un groupe nominal, « malgré » est une ___.",
             "options": [
-              "Une conjonction de subordination",
-              "Un adverbe de liaison",
-              "Une préposition",
-              "Une conjonction de coordination"
+              "préposition",
+              "conjonction",
+              "interjection"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon classe « malgré + GN » parmi les prépositions introduisant un groupe prépositionnel complément circonstanciel."
           }
         },
@@ -370,16 +360,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : « Je pars à cause du froid ».\nLe connecteur « à cause de » (ici « à cause du ») est une préposition qui introduit le groupe nominal « le froid ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans « Je pars à cause du froid », le connecteur est :",
+            "type": "true_false",
+            "prompt": "Dans « Je pars à cause du froid », « à cause de » est une préposition qui introduit un groupe prépositionnel.",
             "options": [
-              "Une conjonction de coordination",
-              "Une locution adverbiale",
-              "Un pronom",
-              "Une préposition introduisant un groupe prépositionnel"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« À cause de » figure dans la liste des prépositions de la leçon, avec « grâce à », « malgré » et « contrairement à »."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la locution prépositionnelle « à cause de » est suivie du groupe nominal « le froid »."
           }
         },
         {
@@ -481,42 +469,38 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q1",
-          "type": "mcq",
-          "prompt": "« Pourtant » appartient à la classe :",
+          "type": "fill_words",
+          "prompt": "« Pourtant » est un ___ de liaison.",
           "options": [
-            "Des conjonctions de coordination",
-            "Des adverbes de liaison et locutions adverbiales",
-            "Des prépositions",
-            "Des conjonctions de subordination"
+            "adverbe",
+            "pronom",
+            "verbe"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Pourtant » est cité dans la liste des adverbes de liaison et locutions adverbiales de la leçon."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q2",
-          "type": "mcq",
-          "prompt": "« Malgré » suivi d'un groupe nominal est :",
+          "type": "fill_words",
+          "prompt": "Suivi d'un groupe nominal, « malgré » est une ___.",
           "options": [
-            "Une conjonction de subordination",
-            "Un adverbe de liaison",
-            "Une préposition",
-            "Une conjonction de coordination"
+            "préposition",
+            "conjonction",
+            "interjection"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon classe « malgré + GN » parmi les prépositions introduisant un groupe prépositionnel complément circonstanciel."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans « Je pars à cause du froid », le connecteur est :",
+          "type": "true_false",
+          "prompt": "Dans « Je pars à cause du froid », « à cause de » est une préposition qui introduit un groupe prépositionnel.",
           "options": [
-            "Une conjonction de coordination",
-            "Une locution adverbiale",
-            "Un pronom",
-            "Une préposition introduisant un groupe prépositionnel"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« À cause de » figure dans la liste des prépositions de la leçon, avec « grâce à », « malgré » et « contrairement à »."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la locution prépositionnelle « à cause de » est suivie du groupe nominal « le froid »."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p02_q4",
@@ -612,15 +596,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport de cause : les connecteurs qui le marquent apportent des preuves, des justifications.\nCe sont : comme, car, parce que, étant donné que, en raison de, vu que, sous prétexte que, puisque, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_q1",
-            "type": "mcq",
-            "prompt": "Les connecteurs de cause apportent :",
+            "type": "fill_words",
+            "prompt": "Les connecteurs de cause apportent des preuves et des ___.",
             "options": [
-              "Un résultat",
-              "Des preuves et des justifications",
-              "Un ordre chronologique",
-              "Une comparaison"
+              "justifications",
+              "résultats",
+              "comparaisons"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : marquer la cause, c'est apporter des preuves et des justifications."
           }
         },
@@ -633,15 +616,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport de conséquence : les connecteurs qui l'expriment donnent les résultats d'un fait.\nCe sont : donc, de sorte que, si bien que, au point que, par conséquent, aussi, c'est pourquoi, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_q2",
-            "type": "mcq",
-            "prompt": "« Par conséquent » exprime :",
+            "type": "fill_words",
+            "prompt": "Le connecteur « par conséquent » exprime la ___.",
             "options": [
-              "La cause",
-              "L'opposition",
-              "La conséquence",
-              "Le but"
+              "conséquence",
+              "cause",
+              "condition"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Par conséquent » figure dans la liste des connecteurs de conséquence, comme dans l'exemple « Il pleut, par conséquent je ne vais pas venir »."
           }
         },
@@ -717,16 +699,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Méthode : se demander ce que la seconde idée apporte à la première.\nSi elle la justifie, choisir un connecteur de cause (parce que, puisque, car) ; si elle en donne le résultat, choisir un connecteur de conséquence (donc, si bien que, c'est pourquoi).",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces phrases relie les deux faits par un connecteur de conséquence placé après le fait « il fait froid » ?",
+            "type": "true_false",
+            "prompt": "Dans « Je mets un pull parce qu'il fait froid », « parce que » exprime la conséquence.",
             "options": [
-              "Je mets un pull parce qu'il fait froid",
-              "Il fait froid, si bien que je mets un pull",
-              "Je mets un pull bien qu'il fasse froid",
-              "Il fait froid, pourtant je mets un pull"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« Si bien que », placé après le fait « il fait froid », est un connecteur de conséquence : le pull est le résultat du froid. « Parce que » marquerait la cause, « bien que » et « pourtant » l'opposition."
+            "explanation": "Faux : « parce que » introduit la cause (il fait froid). Pour la conséquence : « Il fait froid, si bien que je mets un pull »."
           }
         },
         {
@@ -765,28 +745,26 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_q1",
-          "type": "mcq",
-          "prompt": "Les connecteurs de cause apportent :",
+          "type": "fill_words",
+          "prompt": "Les connecteurs de cause apportent des preuves et des ___.",
           "options": [
-            "Un résultat",
-            "Des preuves et des justifications",
-            "Un ordre chronologique",
-            "Une comparaison"
+            "justifications",
+            "résultats",
+            "comparaisons"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : marquer la cause, c'est apporter des preuves et des justifications."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_q2",
-          "type": "mcq",
-          "prompt": "« Par conséquent » exprime :",
+          "type": "fill_words",
+          "prompt": "Le connecteur « par conséquent » exprime la ___.",
           "options": [
-            "La cause",
-            "L'opposition",
-            "La conséquence",
-            "Le but"
+            "conséquence",
+            "cause",
+            "condition"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Par conséquent » figure dans la liste des connecteurs de conséquence, comme dans l'exemple « Il pleut, par conséquent je ne vais pas venir »."
         },
         {
@@ -830,16 +808,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces phrases relie les deux faits par un connecteur de conséquence placé après le fait « il fait froid » ?",
+          "type": "true_false",
+          "prompt": "Dans « Je mets un pull parce qu'il fait froid », « parce que » exprime la conséquence.",
           "options": [
-            "Je mets un pull parce qu'il fait froid",
-            "Il fait froid, si bien que je mets un pull",
-            "Je mets un pull bien qu'il fasse froid",
-            "Il fait froid, pourtant je mets un pull"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« Si bien que », placé après le fait « il fait froid », est un connecteur de conséquence : le pull est le résultat du froid. « Parce que » marquerait la cause, « bien que » et « pourtant » l'opposition."
+          "explanation": "Faux : « parce que » introduit la cause (il fait froid). Pour la conséquence : « Il fait froid, si bien que je mets un pull »."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p03_relier",
@@ -895,15 +871,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport d'opposition ou de concession : les connecteurs qui le marquent réfutent l'argument opposé.\nCe sont : pourtant, bien que, quoi que, tandis que, toutefois, cependant, néanmoins, en revanche, au contraire, malgré tout, certes, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Les connecteurs d'opposition servent à :",
+            "type": "fill_words",
+            "prompt": "Les connecteurs d'opposition servent à ___ l'argument opposé.",
             "options": [
-              "Donner un résultat",
-              "Réfuter l'argument opposé",
-              "Ordonner les arguments",
-              "Introduire un but"
+              "réfuter",
+              "illustrer",
+              "répéter"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la valeur donnée par la leçon : les connecteurs d'opposition réfutent l'argument opposé."
           }
         },
@@ -916,15 +891,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport d'addition : les connecteurs qui le marquent introduisent une idée ou une information nouvelle.\nCe sont : et, de même que, sans compter, ainsi que, d'ailleurs, encore, de plus, quant à, de surcroît, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q2",
-            "type": "mcq",
-            "prompt": "« De plus » marque un rapport :",
+            "type": "fill_words",
+            "prompt": "« De plus » marque un rapport d'___.",
             "options": [
-              "De cause",
-              "De but",
-              "D'addition",
-              "De comparaison"
+              "addition",
+              "opposition",
+              "explication"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« De plus » figure dans la liste des connecteurs d'addition, qui introduisent une idée ou une information nouvelle."
           }
         },
@@ -1000,16 +974,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Méthode : faire des phrases avec « malgré » et « au lieu de ».\n« Malgré » est une préposition suivie d'un groupe nominal ; il marque l'opposition entre ce qui était attendu et ce qui se produit.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces phrases emploie correctement « malgré » ?",
+            "type": "true_false",
+            "prompt": "La phrase « Malgré la pluie, la fête a eu lieu » emploie correctement « malgré ».",
             "options": [
-              "Il travaille malgré que la nuit tombe",
-              "Malgré, il est venu",
-              "Malgré la pluie, la fête a eu lieu",
-              "Il est venu malgré de la pluie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "« Malgré » est suivi du groupe nominal « la pluie » et marque l'opposition entre la pluie et la tenue de la fête."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « malgré » est une préposition suivie d'un groupe nominal ; « malgré que » est à éviter."
           }
         },
         {
@@ -1048,28 +1020,26 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Les connecteurs d'opposition servent à :",
+          "type": "fill_words",
+          "prompt": "Les connecteurs d'opposition servent à ___ l'argument opposé.",
           "options": [
-            "Donner un résultat",
-            "Réfuter l'argument opposé",
-            "Ordonner les arguments",
-            "Introduire un but"
+            "réfuter",
+            "illustrer",
+            "répéter"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la valeur donnée par la leçon : les connecteurs d'opposition réfutent l'argument opposé."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q2",
-          "type": "mcq",
-          "prompt": "« De plus » marque un rapport :",
+          "type": "fill_words",
+          "prompt": "« De plus » marque un rapport d'___.",
           "options": [
-            "De cause",
-            "De but",
-            "D'addition",
-            "De comparaison"
+            "addition",
+            "opposition",
+            "explication"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« De plus » figure dans la liste des connecteurs d'addition, qui introduisent une idée ou une information nouvelle."
         },
         {
@@ -1113,16 +1083,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces phrases emploie correctement « malgré » ?",
+          "type": "true_false",
+          "prompt": "La phrase « Malgré la pluie, la fête a eu lieu » emploie correctement « malgré ».",
           "options": [
-            "Il travaille malgré que la nuit tombe",
-            "Malgré, il est venu",
-            "Malgré la pluie, la fête a eu lieu",
-            "Il est venu malgré de la pluie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "« Malgré » est suivi du groupe nominal « la pluie » et marque l'opposition entre la pluie et la tenue de la fête."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « malgré » est une préposition suivie d'un groupe nominal ; « malgré que » est à éviter."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p04_relier",
@@ -1178,15 +1146,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport de condition ou d'hypothèse : les connecteurs qui l'introduisent indiquent une condition ou une hypothèse.\nCe sont : si, au cas où, en cas de, à condition de, pourvu que, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q1",
-            "type": "mcq",
-            "prompt": "« À condition de » introduit :",
+            "type": "fill_words",
+            "prompt": "« À condition de » introduit une ___.",
             "options": [
-              "Un but",
-              "Une condition",
-              "Une conséquence",
-              "Une opposition"
+              "condition",
+              "conséquence",
+              "comparaison"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« À condition de » figure dans la liste des connecteurs de condition ou d'hypothèse de la leçon."
           }
         },
@@ -1199,15 +1166,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport de but : les connecteurs qui l'introduisent indiquent une finalité, un objectif.\nCe sont : pour que, de peur que, de crainte que, afin que, pour, dans le but que, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q2",
-            "type": "mcq",
-            "prompt": "Les connecteurs de but indiquent :",
+            "type": "fill_words",
+            "prompt": "Les connecteurs de but indiquent une finalité, un ___.",
             "options": [
-              "Une justification",
-              "Une information nouvelle",
-              "Une finalité, un objectif",
-              "Un ordre des arguments"
+              "objectif",
+              "résultat",
+              "exemple"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : le but est une finalité, un objectif."
           }
         },
@@ -1262,16 +1228,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Piège : confondre « pourvu que » (condition) avec « pour que » (but), qui se ressemblent.\nLa leçon range « pourvu que » parmi les connecteurs de condition, dans l'exemple de la réussite au bac, et « pour que » parmi les connecteurs de but.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q5",
-            "type": "mcq",
-            "prompt": "Dans la phrase « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail », qu'exprime le connecteur « pourvu que » ?",
+            "type": "true_false",
+            "prompt": "Dans « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail », « pourvu que » exprime le but.",
             "options": [
-              "Le but",
-              "La condition",
-              "La conséquence",
-              "L'addition"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« Pourvu que » est cité à la fois dans les conjonctions de subordination et dans la liste des connecteurs de condition."
+            "explanation": "Faux : « pourvu que » exprime la condition : la réussite dépend du travail."
           }
         },
         {
@@ -1331,28 +1295,26 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q1",
-          "type": "mcq",
-          "prompt": "« À condition de » introduit :",
+          "type": "fill_words",
+          "prompt": "« À condition de » introduit une ___.",
           "options": [
-            "Un but",
-            "Une condition",
-            "Une conséquence",
-            "Une opposition"
+            "condition",
+            "conséquence",
+            "comparaison"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« À condition de » figure dans la liste des connecteurs de condition ou d'hypothèse de la leçon."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q2",
-          "type": "mcq",
-          "prompt": "Les connecteurs de but indiquent :",
+          "type": "fill_words",
+          "prompt": "Les connecteurs de but indiquent une finalité, un ___.",
           "options": [
-            "Une justification",
-            "Une information nouvelle",
-            "Une finalité, un objectif",
-            "Un ordre des arguments"
+            "objectif",
+            "résultat",
+            "exemple"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : le but est une finalité, un objectif."
         },
         {
@@ -1383,16 +1345,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q5",
-          "type": "mcq",
-          "prompt": "Dans la phrase « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail », qu'exprime le connecteur « pourvu que » ?",
+          "type": "true_false",
+          "prompt": "Dans « Tu peux réussir brillamment au bac pourvu que tu te mettes au travail », « pourvu que » exprime le but.",
           "options": [
-            "Le but",
-            "La condition",
-            "La conséquence",
-            "L'addition"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« Pourvu que » est cité à la fois dans les conjonctions de subordination et dans la liste des connecteurs de condition."
+          "explanation": "Faux : « pourvu que » exprime la condition : la réussite dépend du travail."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p05_q6",
@@ -1461,13 +1421,12 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport d'ordre : les connecteurs qui l'indiquent montrent l'ordre des arguments dans le discours.\nCe sont : d'abord, ensuite, enfin, premièrement, en premier lieu, d'une part, d'autre part.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q1",
-            "type": "mcq",
-            "prompt": "Les connecteurs d'ordre indiquent :",
+            "type": "fill_words",
+            "prompt": "Les connecteurs d'ordre indiquent l'ordre des ___ dans le discours.",
             "options": [
-              "L'ordre des arguments dans le discours",
-              "Une ressemblance entre deux faits",
-              "Une finalité",
-              "Une justification"
+              "arguments",
+              "personnages",
+              "chapitres"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la valeur donnée par la leçon : ils organisent la succession des arguments."
@@ -1482,15 +1441,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Rapport de conclusion : les connecteurs qui l'expriment résument ou introduisent une conclusion.\nCe sont : donc, ainsi, en somme, bref, en définitive, pour conclure, finalement, etc.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q2",
-            "type": "mcq",
-            "prompt": "« En définitive » est un connecteur :",
+            "type": "fill_words",
+            "prompt": "« En définitive » est un connecteur de ___.",
             "options": [
-              "D'ordre",
-              "De conclusion",
-              "De condition",
-              "D'opposition"
+              "conclusion",
+              "condition",
+              "comparaison"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« En définitive » figure dans la liste des connecteurs de conclusion, avec « en somme », « bref » et « pour conclure »."
           }
         },
@@ -1524,16 +1482,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Exemple : « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour ».\n« D'abord » annonce la première tâche, « ensuite » la seconde.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q4",
-            "type": "mcq",
-            "prompt": "Dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour », « ensuite » marque :",
+            "type": "true_false",
+            "prompt": "Dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour », « ensuite » marque la tâche qui vient après la première.",
             "options": [
-              "La fin du discours",
-              "Une conséquence",
-              "Une opposition",
-              "La tâche qui vient après la première"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« Ensuite » est un connecteur d'ordre : il place le cours du jour après la correction du devoir d'hier."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « d'abord… ensuite » sont des connecteurs d'ordre."
           }
         },
         {
@@ -1614,28 +1570,26 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q1",
-          "type": "mcq",
-          "prompt": "Les connecteurs d'ordre indiquent :",
+          "type": "fill_words",
+          "prompt": "Les connecteurs d'ordre indiquent l'ordre des ___ dans le discours.",
           "options": [
-            "L'ordre des arguments dans le discours",
-            "Une ressemblance entre deux faits",
-            "Une finalité",
-            "Une justification"
+            "arguments",
+            "personnages",
+            "chapitres"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la valeur donnée par la leçon : ils organisent la succession des arguments."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q2",
-          "type": "mcq",
-          "prompt": "« En définitive » est un connecteur :",
+          "type": "fill_words",
+          "prompt": "« En définitive » est un connecteur de ___.",
           "options": [
-            "D'ordre",
-            "De conclusion",
-            "De condition",
-            "D'opposition"
+            "conclusion",
+            "condition",
+            "comparaison"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« En définitive » figure dans la liste des connecteurs de conclusion, avec « en somme », « bref » et « pour conclure »."
         },
         {
@@ -1653,16 +1607,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q4",
-          "type": "mcq",
-          "prompt": "Dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour », « ensuite » marque :",
+          "type": "true_false",
+          "prompt": "Dans « Nous corrigerons d'abord le devoir d'hier, ensuite nous passerons au cours du jour », « ensuite » marque la tâche qui vient après la première.",
           "options": [
-            "La fin du discours",
-            "Une conséquence",
-            "Une opposition",
-            "La tâche qui vient après la première"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« Ensuite » est un connecteur d'ordre : il place le cours du jour après la correction du devoir d'hier."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « d'abord… ensuite » sont des connecteurs d'ordre."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p06_q5",
@@ -1744,15 +1696,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Connecteurs logiques explicites : connecteurs exprimés de manière explicite, c'est-à-dire de façon claire, sans non-dit.\nTous les connecteurs des listes précédentes (cause, conséquence, opposition, etc.) sont explicites.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_q1",
-            "type": "mcq",
-            "prompt": "Un connecteur explicite exprime le lien logique :",
+            "type": "fill_words",
+            "prompt": "Un connecteur ___ exprime le lien logique de façon claire, sans non-dit.",
             "options": [
-              "De façon sous-entendue",
-              "De façon claire, sans non-dit",
-              "Uniquement par la ponctuation",
-              "Uniquement par les paragraphes"
+              "explicite",
+              "implicite",
+              "invisible"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : explicite veut dire exprimé clairement, sans non-dit."
           }
         },
@@ -1765,15 +1716,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "• Connecteurs logiques implicites : liens logiques qui ne sont pas exprimés par un connecteur présent dans le texte.\nIci, c'est le contexte qui permet de déduire le lien logique.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_q2",
-            "type": "mcq",
-            "prompt": "Pour un lien logique implicite, le lecteur déduit le rapport grâce :",
+            "type": "fill_words",
+            "prompt": "Pour un lien logique implicite, le lecteur déduit le rapport grâce au ___.",
             "options": [
-              "À un connecteur écrit en toutes lettres",
-              "À la liste des conjonctions de coordination",
-              "Au contexte",
-              "À la table des matières"
+              "contexte",
+              "sommaire",
+              "titre"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon le dit : pour les connecteurs implicites, c'est le contexte qui permet de déduire le lien logique."
           }
         },
@@ -1849,16 +1799,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
           "paragraphText": "Piège : conclure qu'il n'y a aucun lien logique entre deux idées parce qu'aucun connecteur explicite ne les relie.\nLe lien peut être implicite : la ponctuation, la disposition en paragraphes ou l'énonciation le soulignent, et le contexte permet de le déduire.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_q6",
-            "type": "mcq",
-            "prompt": "Si deux idées se suivent sans connecteur explicite, le lien logique :",
+            "type": "true_false",
+            "prompt": "Si deux idées se suivent sans connecteur explicite, il n'existe aucun lien logique entre elles.",
             "options": [
-              "N'existe jamais",
-              "Est toujours une comparaison",
-              "Peut être implicite et se déduire du contexte",
-              "Doit être inventé par le lecteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon distingue les connecteurs explicites des rapports implicites, déduits du contexte."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le lien peut être implicite et se déduire du contexte (ponctuation, paragraphes, indices d'énonciation)."
           }
         },
         {
@@ -1897,28 +1845,26 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_q1",
-          "type": "mcq",
-          "prompt": "Un connecteur explicite exprime le lien logique :",
+          "type": "fill_words",
+          "prompt": "Un connecteur ___ exprime le lien logique de façon claire, sans non-dit.",
           "options": [
-            "De façon sous-entendue",
-            "De façon claire, sans non-dit",
-            "Uniquement par la ponctuation",
-            "Uniquement par les paragraphes"
+            "explicite",
+            "implicite",
+            "invisible"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : explicite veut dire exprimé clairement, sans non-dit."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_q2",
-          "type": "mcq",
-          "prompt": "Pour un lien logique implicite, le lecteur déduit le rapport grâce :",
+          "type": "fill_words",
+          "prompt": "Pour un lien logique implicite, le lecteur déduit le rapport grâce au ___.",
           "options": [
-            "À un connecteur écrit en toutes lettres",
-            "À la liste des conjonctions de coordination",
-            "Au contexte",
-            "À la table des matières"
+            "contexte",
+            "sommaire",
+            "titre"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon le dit : pour les connecteurs implicites, c'est le contexte qui permet de déduire le lien logique."
         },
         {
@@ -1962,16 +1908,14 @@ export const FR_TLE_PL_L13_CONNECTEURS_LOGIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_q6",
-          "type": "mcq",
-          "prompt": "Si deux idées se suivent sans connecteur explicite, le lien logique :",
+          "type": "true_false",
+          "prompt": "Si deux idées se suivent sans connecteur explicite, il n'existe aucun lien logique entre elles.",
           "options": [
-            "N'existe jamais",
-            "Est toujours une comparaison",
-            "Peut être implicite et se déduire du contexte",
-            "Doit être inventé par le lecteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon distingue les connecteurs explicites des rapports implicites, déduits du contexte."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le lien peut être implicite et se déduire du contexte (ponctuation, paragraphes, indices d'énonciation)."
         },
         {
           "id": "terminale_a1_francais_pl_l13_connecteurs_logiques_p07_relier",

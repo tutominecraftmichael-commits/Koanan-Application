@@ -46,13 +46,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "• Énonciation : acte par lequel un locuteur adresse un énoncé à un destinataire dans des circonstances précises.\nÉtudier l'énonciation, c'est identifier dans un texte les indices qui manifestent la présence de l'émetteur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p01_q1",
-            "type": "mcq",
-            "prompt": "L'énonciation est :",
+            "type": "fill_words",
+            "prompt": "L'énonciation est l'acte par lequel un locuteur adresse un énoncé à un ___ dans des circonstances précises.",
             "options": [
-              "L'acte par lequel un locuteur adresse un énoncé à un destinataire dans des circonstances précises",
-              "La copie fidèle d'un texte ancien",
-              "La liste des personnages d'un récit",
-              "La ponctuation d'un texte"
+              "destinataire",
+              "imprimeur",
+              "traducteur"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : un locuteur, un énoncé, un destinataire, des circonstances précises."
@@ -88,15 +87,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Ces indices sont les marques de la présence du locuteur et donc de la subjectivité du texte.\nL'auteur assume clairement ses propos, qu'il oppose à ceux tenus par d'autres personnes.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p01_q3",
-            "type": "mcq",
-            "prompt": "Les indices de personne marquent :",
+            "type": "fill_words",
+            "prompt": "Les indices de personne marquent la présence du locuteur et la ___ du texte.",
             "options": [
-              "L'objectivité totale du texte",
-              "L'absence du locuteur",
-              "La présence du locuteur et la subjectivité du texte",
-              "Uniquement le destinataire"
+              "subjectivité",
+              "objectivité",
+              "longueur"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est leur valeur d'emploi selon la leçon : présence du locuteur et subjectivité du texte."
           }
         },
@@ -130,16 +128,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Piège : relever automatiquement tout « on » comme indice de personne du locuteur.\nLa leçon ne retient que le pronom indéfini « on » impliquant le locuteur ; il faut vérifier, dans le texte, qui ce « on » désigne.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p01_q5",
-            "type": "mcq",
-            "prompt": "La leçon retient comme indice de personne :",
+            "type": "true_false",
+            "prompt": "Tout emploi du pronom « on » est un indice de personne, sans condition.",
             "options": [
-              "Tout emploi du pronom « on », sans condition",
-              "Le pronom indéfini « on » impliquant le locuteur",
-              "Uniquement le pronom « nous »",
-              "Les pronoms de troisième personne"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La précision « impliquant le locuteur » fait partie de la définition donnée par la leçon."
+            "explanation": "Faux : seul le pronom indéfini « on » qui implique le locuteur est un indice de personne."
           }
         },
         {
@@ -199,13 +195,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p01_q1",
-          "type": "mcq",
-          "prompt": "L'énonciation est :",
+          "type": "fill_words",
+          "prompt": "L'énonciation est l'acte par lequel un locuteur adresse un énoncé à un ___ dans des circonstances précises.",
           "options": [
-            "L'acte par lequel un locuteur adresse un énoncé à un destinataire dans des circonstances précises",
-            "La copie fidèle d'un texte ancien",
-            "La liste des personnages d'un récit",
-            "La ponctuation d'un texte"
+            "destinataire",
+            "imprimeur",
+            "traducteur"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : un locuteur, un énoncé, un destinataire, des circonstances précises."
@@ -225,15 +220,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p01_q3",
-          "type": "mcq",
-          "prompt": "Les indices de personne marquent :",
+          "type": "fill_words",
+          "prompt": "Les indices de personne marquent la présence du locuteur et la ___ du texte.",
           "options": [
-            "L'objectivité totale du texte",
-            "L'absence du locuteur",
-            "La présence du locuteur et la subjectivité du texte",
-            "Uniquement le destinataire"
+            "subjectivité",
+            "objectivité",
+            "longueur"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est leur valeur d'emploi selon la leçon : présence du locuteur et subjectivité du texte."
         },
         {
@@ -251,16 +245,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p01_q5",
-          "type": "mcq",
-          "prompt": "La leçon retient comme indice de personne :",
+          "type": "true_false",
+          "prompt": "Tout emploi du pronom « on » est un indice de personne, sans condition.",
           "options": [
-            "Tout emploi du pronom « on », sans condition",
-            "Le pronom indéfini « on » impliquant le locuteur",
-            "Uniquement le pronom « nous »",
-            "Les pronoms de troisième personne"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La précision « impliquant le locuteur » fait partie de la définition donnée par la leçon."
+          "explanation": "Faux : seul le pronom indéfini « on » qui implique le locuteur est un indice de personne."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p01_q6",
@@ -350,15 +342,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Avec l'impératif, le locuteur adresse à son interlocuteur un ordre, une défense ou une supplication.\nC'est une adresse directe du locuteur à son destinataire.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p02_q2",
-            "type": "mcq",
-            "prompt": "La phrase impérative peut exprimer :",
+            "type": "fill_words",
+            "prompt": "La phrase impérative peut exprimer un ordre, une défense ou une ___.",
             "options": [
-              "Un sentiment du locuteur",
-              "Un ordre, une défense ou une supplication",
-              "Une question attendant une réponse",
-              "Un fait passé"
+              "supplication",
+              "question",
+              "description"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois valeurs de l'impératif données par la leçon."
           }
         },
@@ -371,16 +362,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "La phrase exclamative traduit les sentiments du locuteur.\nElle se distingue ainsi de l'interrogation, qui exprime une question attendant une réponse.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p02_q3",
-            "type": "mcq",
-            "prompt": "La phrase exclamative traduit :",
+            "type": "true_false",
+            "prompt": "La phrase exclamative traduit les sentiments du locuteur.",
             "options": [
-              "Une défense adressée au destinataire",
-              "Le moment de l'énonciation",
-              "Les sentiments du locuteur",
-              "Une hypothèse du lecteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la valeur d'emploi de l'exclamative selon la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec les phrases impératives et interrogatives, elle marque la présence du locuteur dans son énoncé."
           }
         },
         {
@@ -392,15 +381,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "• Présent de l'indicatif : temps de base du discours, au centre du système temporel de l'énonciation.\nLes autres temps du discours sont le passé composé, l'imparfait, le plus-que-parfait, le futur et le futur antérieur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p02_q4",
-            "type": "mcq",
-            "prompt": "Le système temporel de l'énonciation est centré sur :",
+            "type": "fill_words",
+            "prompt": "Le système temporel de l'énonciation est centré sur le ___ de l'indicatif.",
             "options": [
-              "Le passé simple",
-              "L'imparfait",
-              "Le futur antérieur",
-              "Le présent de l'indicatif"
+              "présent",
+              "passé simple",
+              "futur antérieur"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon précise que le système temporel est centré sur le présent de l'indicatif, temps de base du discours."
           }
         },
@@ -495,41 +483,37 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p02_q2",
-          "type": "mcq",
-          "prompt": "La phrase impérative peut exprimer :",
+          "type": "fill_words",
+          "prompt": "La phrase impérative peut exprimer un ordre, une défense ou une ___.",
           "options": [
-            "Un sentiment du locuteur",
-            "Un ordre, une défense ou une supplication",
-            "Une question attendant une réponse",
-            "Un fait passé"
+            "supplication",
+            "question",
+            "description"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois valeurs de l'impératif données par la leçon."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p02_q3",
-          "type": "mcq",
-          "prompt": "La phrase exclamative traduit :",
+          "type": "true_false",
+          "prompt": "La phrase exclamative traduit les sentiments du locuteur.",
           "options": [
-            "Une défense adressée au destinataire",
-            "Le moment de l'énonciation",
-            "Les sentiments du locuteur",
-            "Une hypothèse du lecteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la valeur d'emploi de l'exclamative selon la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec les phrases impératives et interrogatives, elle marque la présence du locuteur dans son énoncé."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p02_q4",
-          "type": "mcq",
-          "prompt": "Le système temporel de l'énonciation est centré sur :",
+          "type": "fill_words",
+          "prompt": "Le système temporel de l'énonciation est centré sur le ___ de l'indicatif.",
           "options": [
-            "Le passé simple",
-            "L'imparfait",
-            "Le futur antérieur",
-            "Le présent de l'indicatif"
+            "présent",
+            "passé simple",
+            "futur antérieur"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon précise que le système temporel est centré sur le présent de l'indicatif, temps de base du discours."
         },
         {
@@ -612,15 +596,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "• Vocabulaire évaluatif : lexique qui permet au locuteur de porter un jugement de valeur, en termes de bon ou mauvais, sur le thème ou l'objet dont il parle.\nC'est le premier indice lexical de l'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_q1",
-            "type": "mcq",
-            "prompt": "Le vocabulaire évaluatif permet au locuteur :",
+            "type": "fill_words",
+            "prompt": "Le vocabulaire évaluatif permet au locuteur de porter un jugement de ___ sur ce dont il parle.",
             "options": [
-              "De situer le texte dans le temps",
-              "De porter un jugement de valeur sur ce dont il parle",
-              "De poser une question au lecteur",
-              "De conjuguer les verbes au présent"
+              "valeur",
+              "temps",
+              "lieu"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : un jugement de valeur, en termes de bon ou mauvais."
           }
         },
@@ -654,15 +637,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Le lexique mélioratif porte un jugement positif sur ce dont on parle.\nExemples de la leçon : « la glorifier » et « le meilleur aiguillon », associés aux vertus prêtées à la guerre par certains théoriciens.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_q3",
-            "type": "mcq",
-            "prompt": "« Le meilleur aiguillon » est un exemple de lexique :",
+            "type": "fill_words",
+            "prompt": "« Le meilleur aiguillon » est un exemple de lexique ___.",
             "options": [
-              "Dépréciatif",
-              "Affectif uniquement",
-              "Neutre",
-              "Mélioratif"
+              "mélioratif",
+              "dépréciatif",
+              "neutre"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Le meilleur aiguillon » porte un jugement positif : c'est un groupe nominal mélioratif selon la leçon."
           }
         },
@@ -675,16 +657,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Le lexique dépréciatif porte un jugement négatif sur ce dont on parle.\nExemples de la leçon : « les théories bellicistes » et « elle tend à la destruction ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p03_q4",
-            "type": "mcq",
-            "prompt": "« Les théories bellicistes » est un exemple de lexique :",
+            "type": "true_false",
+            "prompt": "« Les théories bellicistes » est un exemple de lexique mélioratif.",
             "options": [
-              "Dépréciatif",
-              "Mélioratif",
-              "Temporel",
-              "Interrogatif"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'adjectif « bellicistes » est cité par la leçon parmi les exemples de jugement négatif, donc dépréciatifs."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est un lexique dépréciatif ; « bellicistes » critique les théories favorables à la guerre."
           }
         },
         {
@@ -765,15 +745,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p03_q1",
-          "type": "mcq",
-          "prompt": "Le vocabulaire évaluatif permet au locuteur :",
+          "type": "fill_words",
+          "prompt": "Le vocabulaire évaluatif permet au locuteur de porter un jugement de ___ sur ce dont il parle.",
           "options": [
-            "De situer le texte dans le temps",
-            "De porter un jugement de valeur sur ce dont il parle",
-            "De poser une question au lecteur",
-            "De conjuguer les verbes au présent"
+            "valeur",
+            "temps",
+            "lieu"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : un jugement de valeur, en termes de bon ou mauvais."
         },
         {
@@ -791,29 +770,26 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p03_q3",
-          "type": "mcq",
-          "prompt": "« Le meilleur aiguillon » est un exemple de lexique :",
+          "type": "fill_words",
+          "prompt": "« Le meilleur aiguillon » est un exemple de lexique ___.",
           "options": [
-            "Dépréciatif",
-            "Affectif uniquement",
-            "Neutre",
-            "Mélioratif"
+            "mélioratif",
+            "dépréciatif",
+            "neutre"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Le meilleur aiguillon » porte un jugement positif : c'est un groupe nominal mélioratif selon la leçon."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p03_q4",
-          "type": "mcq",
-          "prompt": "« Les théories bellicistes » est un exemple de lexique :",
+          "type": "true_false",
+          "prompt": "« Les théories bellicistes » est un exemple de lexique mélioratif.",
           "options": [
-            "Dépréciatif",
-            "Mélioratif",
-            "Temporel",
-            "Interrogatif"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'adjectif « bellicistes » est cité par la leçon parmi les exemples de jugement négatif, donc dépréciatifs."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est un lexique dépréciatif ; « bellicistes » critique les théories favorables à la guerre."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p03_q5",
@@ -895,13 +871,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "• Vocabulaire affectif : ensemble des mots et expressions qui expriment les sentiments du locuteur par rapport à ce dont il parle.\nC'est le deuxième indice lexical, après le vocabulaire évaluatif.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_q1",
-            "type": "mcq",
-            "prompt": "Le vocabulaire affectif exprime :",
+            "type": "fill_words",
+            "prompt": "Le vocabulaire affectif exprime les ___ du locuteur.",
             "options": [
-              "Les sentiments du locuteur",
-              "Le lieu de l'énonciation",
-              "Un jugement en termes de bon ou mauvais",
-              "Le doute du locuteur"
+              "sentiments",
+              "certitudes",
+              "lieux"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : des mots et expressions qui expriment les sentiments du locuteur."
@@ -916,15 +891,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Le lexique affectif peut être un nom ou un groupe nominal, un adjectif, un verbe, une expression particulière ou une proposition.\nCe sont les mêmes supports grammaticaux que pour le vocabulaire évaluatif : c'est la valeur exprimée qui les distingue.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_q2",
-            "type": "mcq",
-            "prompt": "Le lexique affectif peut prendre la forme :",
+            "type": "fill_words",
+            "prompt": "Le lexique affectif peut prendre la forme d'un nom, d'un adjectif, d'un ___ ou d'une expression.",
             "options": [
-              "D'un signe de ponctuation seulement",
-              "D'un nom, d'un adjectif, d'un verbe ou d'une expression",
-              "D'un adverbe de temps seulement",
-              "D'un pronom personnel seulement"
+              "verbe",
+              "numéro de page",
+              "titre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon énumère : un nom ou un GN, un adjectif, un verbe, une expression particulière ou une proposition."
           }
         },
@@ -1000,16 +974,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Piège : croire qu'un exemple ne peut relever que d'une seule catégorie d'indices.\nLa phrase « Joseph de Maistre va jusqu'à la glorifier » est citée par la leçon à la fois pour le verbe évaluatif « glorifier » et comme exemple de lexique affectif : tout dépend de l'angle d'analyse, jugement de valeur ou sentiment.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans un texte de Jean Cazeneuve sur la guerre, de quels indices de l'énonciation relève la phrase « Joseph de Maistre va jusqu'à la glorifier » ?",
+            "type": "true_false",
+            "prompt": "Jean Cazeneuve, qui désapprouve la guerre, écrit : « Joseph de Maistre va jusqu'à la glorifier ». Cette phrase relève à la fois du vocabulaire évaluatif et du vocabulaire affectif.",
             "options": [
-              "Uniquement des indicateurs de temps",
-              "Du vocabulaire évaluatif et du vocabulaire affectif",
-              "Uniquement des modalisateurs",
-              "Des types de phrases"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon utilise cet exemple deux fois : verbe évaluatif « glorifier », puis exemple de lexique affectif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « glorifier » porte un jugement de valeur sur la guerre, et « va jusqu'à » trahit l'indignation de l'auteur."
           }
         },
         {
@@ -1048,28 +1020,26 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_q1",
-          "type": "mcq",
-          "prompt": "Le vocabulaire affectif exprime :",
+          "type": "fill_words",
+          "prompt": "Le vocabulaire affectif exprime les ___ du locuteur.",
           "options": [
-            "Les sentiments du locuteur",
-            "Le lieu de l'énonciation",
-            "Un jugement en termes de bon ou mauvais",
-            "Le doute du locuteur"
+            "sentiments",
+            "certitudes",
+            "lieux"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : des mots et expressions qui expriment les sentiments du locuteur."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_q2",
-          "type": "mcq",
-          "prompt": "Le lexique affectif peut prendre la forme :",
+          "type": "fill_words",
+          "prompt": "Le lexique affectif peut prendre la forme d'un nom, d'un adjectif, d'un ___ ou d'une expression.",
           "options": [
-            "D'un signe de ponctuation seulement",
-            "D'un nom, d'un adjectif, d'un verbe ou d'une expression",
-            "D'un adverbe de temps seulement",
-            "D'un pronom personnel seulement"
+            "verbe",
+            "numéro de page",
+            "titre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon énumère : un nom ou un GN, un adjectif, un verbe, une expression particulière ou une proposition."
         },
         {
@@ -1113,16 +1083,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans un texte de Jean Cazeneuve sur la guerre, de quels indices de l'énonciation relève la phrase « Joseph de Maistre va jusqu'à la glorifier » ?",
+          "type": "true_false",
+          "prompt": "Jean Cazeneuve, qui désapprouve la guerre, écrit : « Joseph de Maistre va jusqu'à la glorifier ». Cette phrase relève à la fois du vocabulaire évaluatif et du vocabulaire affectif.",
           "options": [
-            "Uniquement des indicateurs de temps",
-            "Du vocabulaire évaluatif et du vocabulaire affectif",
-            "Uniquement des modalisateurs",
-            "Des types de phrases"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon utilise cet exemple deux fois : verbe évaluatif « glorifier », puis exemple de lexique affectif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « glorifier » porte un jugement de valeur sur la guerre, et « va jusqu'à » trahit l'indignation de l'auteur."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p04_relier",
@@ -1179,13 +1147,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "• Modalisateurs : mots, expressions particulières, marques grammaticales ou ponctuations qui expriment les certitudes ou les doutes du locuteur sur son énoncé.\nIls constituent le troisième indice lexical de l'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q1",
-            "type": "mcq",
-            "prompt": "Les modalisateurs expriment :",
+            "type": "fill_words",
+            "prompt": "Les modalisateurs expriment les certitudes ou les ___ du locuteur sur son énoncé.",
             "options": [
-              "Les certitudes ou les doutes du locuteur sur son énoncé",
-              "Uniquement le lieu de l'énonciation",
-              "Les sentiments du destinataire",
-              "L'ordre des paragraphes"
+              "doutes",
+              "sentiments",
+              "ordres"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : certitudes ou doutes du locuteur sur son propre énoncé."
@@ -1200,15 +1167,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Les auxiliaires modaux pouvoir et devoir sont des modalisateurs.\nExemples de la leçon : « peut avoir » et « peut faire », tirés du texte sur la guerre.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans l'analyse de l'énonciation, comment classe-t-on les verbes « pouvoir » et « devoir » (par exemple « peut avoir », « peut faire ») ?",
+            "type": "fill_words",
+            "prompt": "« Pouvoir » et « devoir », comme dans « peut avoir », sont des auxiliaires ___.",
             "options": [
-              "Les indices de personne",
-              "Les auxiliaires modaux",
-              "Les adverbes de liaison",
-              "Les indicateurs spatio-temporels"
+              "modaux",
+              "spatiaux",
+              "de personne"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pouvoir et devoir sont les deux auxiliaires modaux cités, avec les exemples « peut avoir » et « peut faire »."
           }
         },
@@ -1263,16 +1229,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Certains modalisateurs relèvent de la ponctuation et des marques grammaticales : un mot entre guillemets, comme « les vertus », et les interrogations rhétoriques.\nLe conditionnel est aussi un modalisateur possible.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p05_q5",
-            "type": "mcq",
-            "prompt": "Parmi ces marques, laquelle est un modalisateur de ponctuation selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Un mot mis entre guillemets ne peut jamais être un modalisateur.",
             "options": [
-              "Un mot entre guillemets",
-              "Un titre en majuscules",
-              "Un alinéa",
-              "Un numéro de page"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les guillemets mettent un mot à distance, comme « les vertus » : c'est un modalisateur de ponctuation."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un mot entre guillemets est un modalisateur de ponctuation ; le locuteur prend ses distances avec ce mot."
           }
         },
         {
@@ -1332,28 +1296,26 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q1",
-          "type": "mcq",
-          "prompt": "Les modalisateurs expriment :",
+          "type": "fill_words",
+          "prompt": "Les modalisateurs expriment les certitudes ou les ___ du locuteur sur son énoncé.",
           "options": [
-            "Les certitudes ou les doutes du locuteur sur son énoncé",
-            "Uniquement le lieu de l'énonciation",
-            "Les sentiments du destinataire",
-            "L'ordre des paragraphes"
+            "doutes",
+            "sentiments",
+            "ordres"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : certitudes ou doutes du locuteur sur son propre énoncé."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans l'analyse de l'énonciation, comment classe-t-on les verbes « pouvoir » et « devoir » (par exemple « peut avoir », « peut faire ») ?",
+          "type": "fill_words",
+          "prompt": "« Pouvoir » et « devoir », comme dans « peut avoir », sont des auxiliaires ___.",
           "options": [
-            "Les indices de personne",
-            "Les auxiliaires modaux",
-            "Les adverbes de liaison",
-            "Les indicateurs spatio-temporels"
+            "modaux",
+            "spatiaux",
+            "de personne"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pouvoir et devoir sont les deux auxiliaires modaux cités, avec les exemples « peut avoir » et « peut faire »."
         },
         {
@@ -1384,16 +1346,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q5",
-          "type": "mcq",
-          "prompt": "Parmi ces marques, laquelle est un modalisateur de ponctuation selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Un mot mis entre guillemets ne peut jamais être un modalisateur.",
           "options": [
-            "Un mot entre guillemets",
-            "Un titre en majuscules",
-            "Un alinéa",
-            "Un numéro de page"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les guillemets mettent un mot à distance, comme « les vertus » : c'est un modalisateur de ponctuation."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un mot entre guillemets est un modalisateur de ponctuation ; le locuteur prend ses distances avec ce mot."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p05_q6",
@@ -1464,15 +1424,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Les activités d'évaluation des deux séances demandent le même travail en deux temps.\nIdentifier les indices de l'énonciation du texte, puis dégager leur valeur d'emploi.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour analyser l'énonciation d'un texte, que faut-il faire ?",
+            "type": "fill_words",
+            "prompt": "Analyser l'énonciation d'un texte, c'est identifier les indices de l'énonciation et dégager leur ___ d'emploi.",
             "options": [
-              "De résumer le texte en cinq lignes",
-              "D'identifier les indices de l'énonciation et de dégager leur valeur d'emploi",
-              "De changer la fin du texte",
-              "De traduire le texte"
+              "valeur",
+              "date",
+              "nombre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la consigne commune aux deux séances, pour les indices grammaticaux (Badian) comme pour les indices lexicaux (Vialatte)."
           }
         },
@@ -1527,13 +1486,12 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Dans le texte de Vialatte sur la télévision, le vocabulaire évaluatif du texte de Vialatte comprend un groupe nominal et des phrases.\n« Le défaut de la télévision » et « L'audiovisuel a des limites » sont dépréciatifs ; « Quel progrès sur l'écran ! » est mélioratif.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q4",
-            "type": "mcq",
-            "prompt": "Dans un texte de Vialatte sur la télévision, la phrase « L'audiovisuel a des limites » est :",
+            "type": "fill_words",
+            "prompt": "Dans un texte de Vialatte sur la télévision, la phrase « L'audiovisuel a des limites » est ___.",
             "options": [
-              "Dépréciatif",
-              "Mélioratif",
-              "Un modalisateur",
-              "Un indice de personne"
+              "dépréciative",
+              "méliorative",
+              "exclamative"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon classe cette phrase parmi les éléments dépréciatifs du vocabulaire évaluatif chez Vialatte."
@@ -1548,16 +1506,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
           "paragraphText": "Les modalisateurs relevés par la leçon chez Vialatte sont l'adverbe « peut-être » et le conditionnel.\nExemples de conditionnel : « on pourrait », « aurait », « empêcherait », « voudrait ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l14_enonciation_p06_q5",
-            "type": "mcq",
-            "prompt": "Chez Vialatte, la leçon relève comme modalisateurs :",
+            "type": "true_false",
+            "prompt": "L'adverbe « peut-être » et le mode conditionnel sont des modalisateurs.",
             "options": [
-              "Le passé simple et l'imparfait",
-              "L'adverbe « peut-être » et le conditionnel",
-              "Les pronoms je et tu",
-              "Les adverbes « ici » et « maintenant »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ce sont les deux familles de modalisateurs du traitement : l'adverbe « peut-être » et les formes au conditionnel."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils expriment le doute du locuteur sur la vérité de ce qu'il dit."
           }
         },
         {
@@ -1617,15 +1573,14 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour analyser l'énonciation d'un texte, que faut-il faire ?",
+          "type": "fill_words",
+          "prompt": "Analyser l'énonciation d'un texte, c'est identifier les indices de l'énonciation et dégager leur ___ d'emploi.",
           "options": [
-            "De résumer le texte en cinq lignes",
-            "D'identifier les indices de l'énonciation et de dégager leur valeur d'emploi",
-            "De changer la fin du texte",
-            "De traduire le texte"
+            "valeur",
+            "date",
+            "nombre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la consigne commune aux deux séances, pour les indices grammaticaux (Badian) comme pour les indices lexicaux (Vialatte)."
         },
         {
@@ -1656,29 +1611,26 @@ export const FR_TLE_PL_L14_ENONCIATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q4",
-          "type": "mcq",
-          "prompt": "Dans un texte de Vialatte sur la télévision, la phrase « L'audiovisuel a des limites » est :",
+          "type": "fill_words",
+          "prompt": "Dans un texte de Vialatte sur la télévision, la phrase « L'audiovisuel a des limites » est ___.",
           "options": [
-            "Dépréciatif",
-            "Mélioratif",
-            "Un modalisateur",
-            "Un indice de personne"
+            "dépréciative",
+            "méliorative",
+            "exclamative"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon classe cette phrase parmi les éléments dépréciatifs du vocabulaire évaluatif chez Vialatte."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q5",
-          "type": "mcq",
-          "prompt": "Chez Vialatte, la leçon relève comme modalisateurs :",
+          "type": "true_false",
+          "prompt": "L'adverbe « peut-être » et le mode conditionnel sont des modalisateurs.",
           "options": [
-            "Le passé simple et l'imparfait",
-            "L'adverbe « peut-être » et le conditionnel",
-            "Les pronoms je et tu",
-            "Les adverbes « ici » et « maintenant »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ce sont les deux familles de modalisateurs du traitement : l'adverbe « peut-être » et les formes au conditionnel."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils expriment le doute du locuteur sur la vérité de ce qu'il dit."
         },
         {
           "id": "terminale_a1_francais_pl_l14_enonciation_p06_q6",
