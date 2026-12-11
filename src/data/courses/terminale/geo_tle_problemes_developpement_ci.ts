@@ -46,15 +46,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Économie extravertie : économie tournée vers l'extérieur, qui produit surtout pour exporter.\nEn Côte d'Ivoire, l'essentiel de la production agricole est exporté sans transformation.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q1",
-            "type": "mcq",
-            "prompt": "Que signifie « économie extravertie » ?",
+            "type": "fill_words",
+            "prompt": "Une économie ___ est une économie tournée vers l'exportation.",
             "options": [
-              "Une économie fermée aux échanges",
-              "Une économie fondée sur l'industrie lourde",
-              "Une économie tournée vers l'exportation",
-              "Une économie sans agriculture"
+              "extravertie",
+              "fermée",
+              "autarcique",
+              "introvertie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Une économie extravertie produit d'abord pour les marchés étrangers."
           }
         },
@@ -88,16 +88,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Cours : prix d'une matière première fixé sur le marché mondial.\nLes cours du cacao, du café ou du caoutchouc montent et baissent selon l'offre et la demande mondiales.\nLe pays ne contrôle pas ces prix.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q3",
-            "type": "mcq",
-            "prompt": "Qui fixe le cours du cacao ?",
+            "type": "true_false",
+            "prompt": "Le cours du cacao est fixé par le marché mondial.",
             "options": [
-              "Le planteur seul",
-              "La mairie de chaque ville",
-              "Les instituts de recherche",
-              "Le marché mondial"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le cours se forme sur le marché international ; la Côte d'Ivoire le subit."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce n'est pas le planteur qui fixe le prix, c'est le marché mondial ; d'où la dépendance de l'économie ivoirienne."
           }
         },
         {
@@ -173,13 +171,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Pour réduire la dépendance, il faut transformer les produits sur place.\nUn produit transformé (chocolat, beurre de cacao) se vend plus cher qu'un produit brut.\nIl crée aussi des emplois industriels.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q7",
-            "type": "mcq",
-            "prompt": "Quelle mesure réduit la dépendance aux matières premières brutes ?",
+            "type": "fill_words",
+            "prompt": "Pour réduire la dépendance aux matières premières brutes, il faut transformer ___ le cacao et la noix de cajou.",
             "options": [
-              "Transformer localement le cacao et la noix de cajou",
-              "Exporter encore plus de produits bruts",
-              "Abandonner l'industrie",
-              "Importer davantage de produits finis"
+              "localement",
+              "à l'étranger",
+              "en Europe",
+              "rarement"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La transformation locale ajoute de la valeur, crée des emplois et rend le pays moins dépendant des cours."
@@ -221,15 +219,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q1",
-          "type": "mcq",
-          "prompt": "Que signifie « économie extravertie » ?",
+          "type": "fill_words",
+          "prompt": "Une économie ___ est une économie tournée vers l'exportation.",
           "options": [
-            "Une économie fermée aux échanges",
-            "Une économie fondée sur l'industrie lourde",
-            "Une économie tournée vers l'exportation",
-            "Une économie sans agriculture"
+            "extravertie",
+            "fermée",
+            "autarcique",
+            "introvertie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Une économie extravertie produit d'abord pour les marchés étrangers."
         },
         {
@@ -247,16 +245,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q3",
-          "type": "mcq",
-          "prompt": "Qui fixe le cours du cacao ?",
+          "type": "true_false",
+          "prompt": "Le cours du cacao est fixé par le marché mondial.",
           "options": [
-            "Le planteur seul",
-            "La mairie de chaque ville",
-            "Les instituts de recherche",
-            "Le marché mondial"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le cours se forme sur le marché international ; la Côte d'Ivoire le subit."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce n'est pas le planteur qui fixe le prix, c'est le marché mondial ; d'où la dépendance de l'économie ivoirienne."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q4",
@@ -299,13 +295,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p01_q7",
-          "type": "mcq",
-          "prompt": "Quelle mesure réduit la dépendance aux matières premières brutes ?",
+          "type": "fill_words",
+          "prompt": "Pour réduire la dépendance aux matières premières brutes, il faut transformer ___ le cacao et la noix de cajou.",
           "options": [
-            "Transformer localement le cacao et la noix de cajou",
-            "Exporter encore plus de produits bruts",
-            "Abandonner l'industrie",
-            "Importer davantage de produits finis"
+            "localement",
+            "à l'étranger",
+            "en Europe",
+            "rarement"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La transformation locale ajoute de la valeur, crée des emplois et rend le pays moins dépendant des cours."
@@ -363,15 +359,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Dette publique : somme que l'État doit rembourser à ses prêteurs.\n• Service de la dette : ce que l'État paie chaque année (remboursements et intérêts).\nPrévision pour 2020 : 2 132 milliards de F CFA.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le service de la dette ?",
+            "type": "fill_words",
+            "prompt": "Le service de la ___ correspond aux remboursements et aux intérêts payés chaque année.",
             "options": [
-              "Le ministère chargé des impôts",
-              "Le total des exportations",
-              "Les remboursements et intérêts payés chaque année",
-              "Une aide gratuite des pays riches"
+              "dette",
+              "douane",
+              "santé",
+              "poste"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le service de la dette correspond aux sommes versées chaque année aux créanciers."
           }
         },
@@ -447,13 +443,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "La pauvreté empêche une grande partie de la population d'épargner.\nAvec peu d'épargne, les banques prêtent peu pour investir.\nL'épargne nationale n'est donc pas la principale source de financement de l'économie.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi l'épargne nationale ivoirienne est-elle faible ?",
+            "type": "fill_words",
+            "prompt": "L'épargne nationale ivoirienne est faible à cause de la ___ d'une grande partie de la population.",
             "options": [
-              "À cause de la pauvreté d'une grande partie de la population",
-              "Parce que les Ivoiriens gagnent tous trop",
-              "Parce que les banques refusent l'argent",
-              "Parce que l'État interdit l'épargne"
+              "pauvreté",
+              "richesse",
+              "générosité",
+              "prudence"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Quand on gagne peu, on ne peut presque rien mettre de côté."
@@ -489,16 +485,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Comme l'épargne nationale et les impôts sont insuffisants, le pays dépend des capitaux étrangers.\nL'épargne nationale n'est donc PAS la principale source de financement.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_q7",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est vraie ?",
+            "type": "true_false",
+            "prompt": "L'épargne nationale est la principale source de financement du développement ivoirien.",
             "options": [
-              "L'épargne nationale est la principale source de financement",
-              "La Côte d'Ivoire doit recourir aux investissements étrangers",
-              "L'endettement excessif est un atout",
-              "Le pays n'a aucune dette extérieure"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Faute d'épargne et de recettes fiscales suffisantes, le pays fait appel aux capitaux étrangers."
+            "explanation": "Faux : l'épargne nationale est faible ; la Côte d'Ivoire doit recourir aux investissements étrangers et à l'endettement."
           }
         },
         {
@@ -537,15 +531,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le service de la dette ?",
+          "type": "fill_words",
+          "prompt": "Le service de la ___ correspond aux remboursements et aux intérêts payés chaque année.",
           "options": [
-            "Le ministère chargé des impôts",
-            "Le total des exportations",
-            "Les remboursements et intérêts payés chaque année",
-            "Une aide gratuite des pays riches"
+            "dette",
+            "douane",
+            "santé",
+            "poste"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le service de la dette correspond aux sommes versées chaque année aux créanciers."
         },
         {
@@ -589,13 +583,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi l'épargne nationale ivoirienne est-elle faible ?",
+          "type": "fill_words",
+          "prompt": "L'épargne nationale ivoirienne est faible à cause de la ___ d'une grande partie de la population.",
           "options": [
-            "À cause de la pauvreté d'une grande partie de la population",
-            "Parce que les Ivoiriens gagnent tous trop",
-            "Parce que les banques refusent l'argent",
-            "Parce que l'État interdit l'épargne"
+            "pauvreté",
+            "richesse",
+            "générosité",
+            "prudence"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Quand on gagne peu, on ne peut presque rien mettre de côté."
@@ -615,16 +609,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_q7",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est vraie ?",
+          "type": "true_false",
+          "prompt": "L'épargne nationale est la principale source de financement du développement ivoirien.",
           "options": [
-            "L'épargne nationale est la principale source de financement",
-            "La Côte d'Ivoire doit recourir aux investissements étrangers",
-            "L'endettement excessif est un atout",
-            "Le pays n'a aucune dette extérieure"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Faute d'épargne et de recettes fiscales suffisantes, le pays fait appel aux capitaux étrangers."
+          "explanation": "Faux : l'épargne nationale est faible ; la Côte d'Ivoire doit recourir aux investissements étrangers et à l'endettement."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p02_relier",
@@ -680,15 +672,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Population : 23,2 millions en 2015, 24,4 millions en 2017, 25,7 millions en 2019, plus de 26 millions en 2020.\nLe taux d'accroissement naturel dépasse 2,5 % par an.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q1",
-            "type": "mcq",
-            "prompt": "Combien d'habitants la Côte d'Ivoire compte-t-elle en 2020 ?",
+            "type": "fill_words",
+            "prompt": "En 2020, la Côte d'Ivoire compte plus de ___ millions d'habitants.",
             "options": [
-              "Environ 2,6 millions",
-              "Plus de 51 millions",
-              "Plus de 26 millions",
-              "Environ 16 millions"
+              "26",
+              "51",
+              "16",
+              "2,6"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La population dépasse 26 millions d'habitants en 2020."
           }
         },
@@ -701,15 +693,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "La croissance démographique rapide s'explique par :\n• une forte natalité ;\n• une immigration massive.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux causes de la forte croissance démographique ivoirienne ?",
+            "type": "fill_words",
+            "prompt": "La forte croissance démographique ivoirienne s'explique par une forte natalité et une forte ___.",
             "options": [
-              "Une forte mortalité et l'émigration",
-              "La baisse des naissances et le vieillissement",
-              "La guerre et la famine",
-              "Une forte natalité et une forte immigration"
+              "immigration",
+              "émigration",
+              "mortalité",
+              "urbanisation"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Beaucoup de naissances et l'arrivée de nombreux immigrés font croître la population."
           }
         },
@@ -786,16 +778,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Dans les villes : insalubrité chronique, bidonvilles qui se multiplient, pollutions diverses.\nConséquences : perturbations climatiques, maladies respiratoires et de la peau, intoxications.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces conséquences est liée aux pollutions ?",
+            "type": "true_false",
+            "prompt": "Les pollutions provoquent des maladies respiratoires et cutanées.",
             "options": [
-              "Une hausse des récoltes",
-              "Des maladies respiratoires et cutanées",
-              "Une baisse du nombre de bidonvilles",
-              "Une amélioration de la qualité de l'air"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les pollutions dégradent la santé : maladies respiratoires, maladies de la peau, intoxications."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est l'une des conséquences des problèmes environnementaux en Côte d'Ivoire."
           }
         },
         {
@@ -855,28 +845,28 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q1",
-          "type": "mcq",
-          "prompt": "Combien d'habitants la Côte d'Ivoire compte-t-elle en 2020 ?",
+          "type": "fill_words",
+          "prompt": "En 2020, la Côte d'Ivoire compte plus de ___ millions d'habitants.",
           "options": [
-            "Environ 2,6 millions",
-            "Plus de 51 millions",
-            "Plus de 26 millions",
-            "Environ 16 millions"
+            "26",
+            "51",
+            "16",
+            "2,6"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La population dépasse 26 millions d'habitants en 2020."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux causes de la forte croissance démographique ivoirienne ?",
+          "type": "fill_words",
+          "prompt": "La forte croissance démographique ivoirienne s'explique par une forte natalité et une forte ___.",
           "options": [
-            "Une forte mortalité et l'émigration",
-            "La baisse des naissances et le vieillissement",
-            "La guerre et la famine",
-            "Une forte natalité et une forte immigration"
+            "immigration",
+            "émigration",
+            "mortalité",
+            "urbanisation"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Beaucoup de naissances et l'arrivée de nombreux immigrés font croître la population."
         },
         {
@@ -920,16 +910,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces conséquences est liée aux pollutions ?",
+          "type": "true_false",
+          "prompt": "Les pollutions provoquent des maladies respiratoires et cutanées.",
           "options": [
-            "Une hausse des récoltes",
-            "Des maladies respiratoires et cutanées",
-            "Une baisse du nombre de bidonvilles",
-            "Une amélioration de la qualité de l'air"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les pollutions dégradent la santé : maladies respiratoires, maladies de la peau, intoxications."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est l'une des conséquences des problèmes environnementaux en Côte d'Ivoire."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p03_q7",
@@ -1019,15 +1007,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Le couvert forestier est passé de plus de 16 millions d'hectares en 1960 à moins de 3 millions aujourd'hui.\nLe PDF donne aussi « moins de 2 millions » dans le cours : les chiffres varient selon les sources.\nRetiens l'ordre de grandeur : plus des quatre cinquièmes de la forêt ont disparu.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel ordre de grandeur décrit le recul de la forêt ivoirienne depuis 1960 ?",
+            "type": "fill_words",
+            "prompt": "Depuis 1960, la forêt ivoirienne est passée de plus de 16 millions d'hectares à moins de ___ millions.",
             "options": [
-              "De 3 millions d'hectares à 16 millions",
-              "De 16 millions à 12 millions d'hectares",
-              "La forêt n'a pas reculé",
-              "De plus de 16 millions d'hectares à moins de 3 millions"
+              "3",
+              "12",
+              "10",
+              "8"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La forêt a perdu plus de 80 % de sa surface depuis 1960."
           }
         },
@@ -1040,16 +1028,16 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "La culture itinérante sur brûlis, les herbicides, les engrais chimiques et les produits phytosanitaires :\n• dégradent et appauvrissent les sols ;\n• polluent les nappes et les eaux de surface ;\n• font disparaître la faune et la flore.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q3",
-            "type": "mcq",
-            "prompt": "Quelle pratique agricole appauvrit les sols et détruit la végétation ?",
+            "type": "fill_words",
+            "prompt": "La culture itinérante sur ___ appauvrit les sols et détruit la végétation.",
             "options": [
-              "L'irrigation contrôlée",
-              "L'utilisation de plants sélectionnés",
-              "La culture itinérante sur brûlis",
-              "Le stockage en entrepôts"
+              "brûlis",
+              "buttes",
+              "billons",
+              "terrasses"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le brûlis détruit la végétation et épuise les sols. Les autres pratiques sont des solutions."
+            "correctAnswerIndex": 0,
+            "explanation": "Le brûlis détruit la végétation et épuise les sols ; le paysan doit ensuite défricher ailleurs."
           }
         },
         {
@@ -1082,16 +1070,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Vieillissement des vergers et de la population rurale.\n• Absence d'entrepôts de stockage.\n• Déséquilibre entre l'offre et la demande selon les saisons.\n• Pertes de récoltes « bord champ » (produits qui pourrissent faute d'acheteurs ou de routes).",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q5",
-            "type": "mcq",
-            "prompt": "Comment est la population active agricole ivoirienne ?",
+            "type": "true_false",
+            "prompt": "La population active agricole ivoirienne est très jeune et en forte hausse.",
             "options": [
-              "Vieillissante",
-              "Très jeune et en forte hausse",
-              "Uniquement composée d'étrangers",
-              "Majoritairement urbaine"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le cours signale le vieillissement des vergers et de la population rurale."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est vieillissante, car beaucoup de jeunes quittent les campagnes."
           }
         },
         {
@@ -1185,29 +1171,29 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel ordre de grandeur décrit le recul de la forêt ivoirienne depuis 1960 ?",
+          "type": "fill_words",
+          "prompt": "Depuis 1960, la forêt ivoirienne est passée de plus de 16 millions d'hectares à moins de ___ millions.",
           "options": [
-            "De 3 millions d'hectares à 16 millions",
-            "De 16 millions à 12 millions d'hectares",
-            "La forêt n'a pas reculé",
-            "De plus de 16 millions d'hectares à moins de 3 millions"
+            "3",
+            "12",
+            "10",
+            "8"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La forêt a perdu plus de 80 % de sa surface depuis 1960."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q3",
-          "type": "mcq",
-          "prompt": "Quelle pratique agricole appauvrit les sols et détruit la végétation ?",
+          "type": "fill_words",
+          "prompt": "La culture itinérante sur ___ appauvrit les sols et détruit la végétation.",
           "options": [
-            "L'irrigation contrôlée",
-            "L'utilisation de plants sélectionnés",
-            "La culture itinérante sur brûlis",
-            "Le stockage en entrepôts"
+            "brûlis",
+            "buttes",
+            "billons",
+            "terrasses"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le brûlis détruit la végétation et épuise les sols. Les autres pratiques sont des solutions."
+          "correctAnswerIndex": 0,
+          "explanation": "Le brûlis détruit la végétation et épuise les sols ; le paysan doit ensuite défricher ailleurs."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q4",
@@ -1224,16 +1210,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q5",
-          "type": "mcq",
-          "prompt": "Comment est la population active agricole ivoirienne ?",
+          "type": "true_false",
+          "prompt": "La population active agricole ivoirienne est très jeune et en forte hausse.",
           "options": [
-            "Vieillissante",
-            "Très jeune et en forte hausse",
-            "Uniquement composée d'étrangers",
-            "Majoritairement urbaine"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le cours signale le vieillissement des vergers et de la population rurale."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est vieillissante, car beaucoup de jeunes quittent les campagnes."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p04_q6",
@@ -1335,15 +1319,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Dépendance : plus de 60 % des capitaux et près de 50 % des matières premières sont importés.\n• Concurrence de l'Afrique du Nord (Maroc), de l'Asie du Sud-Est et des pays développés.\n• Libéralisation du commerce mondial par l'OMC.\n• Porosité des frontières : contrebande et contrefaçon.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle part des capitaux de l'industrie ivoirienne vient de l'étranger ?",
+            "type": "fill_words",
+            "prompt": "Plus de ___ % des capitaux de l'industrie ivoirienne viennent de l'étranger.",
             "options": [
-              "Moins de 5 %",
-              "Environ 14 %",
-              "Aucune",
-              "Plus de 60 %"
+              "60",
+              "5",
+              "14",
+              "30"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Plus de 60 % des capitaux sont importés : l'industrie dépend fortement de l'étranger."
           }
         },
@@ -1419,16 +1403,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Distribution dominée par les opérateurs étrangers.\n• Régions productrices enclavées.\n• Manque de structures de stockage et de conservation.\n• Surproduction et pénuries qui alternent.\n• Faible promotion des produits nationaux.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_q6",
-            "type": "mcq",
-            "prompt": "Par qui le commerce de distribution est-il dominé en Côte d'Ivoire ?",
+            "type": "true_false",
+            "prompt": "En Côte d'Ivoire, le commerce de distribution est dominé par les opérateurs étrangers.",
             "options": [
-              "Par les commerçants nationaux",
-              "Par l'État seul",
-              "Par les opérateurs étrangers",
-              "Par les agriculteurs"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le cours parle de « l'hégémonie des étrangers dans la distribution »."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est l'un des problèmes du secteur des services."
           }
         },
         {
@@ -1440,15 +1422,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Le tissu industriel ivoirien est dominé par l'agroalimentaire.\nNe dis pas qu'il est dominé par l'industrie lourde : elle est presque absente.\nC'est justement l'un des problèmes de l'industrialisation.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_q7",
-            "type": "mcq",
-            "prompt": "Le tissu industriel ivoirien est dominé par…",
+            "type": "fill_words",
+            "prompt": "Le tissu industriel ivoirien est dominé par les industries ___.",
             "options": [
-              "les industries lourdes",
-              "les industries agroalimentaires",
-              "l'industrie aéronautique",
-              "l'industrie automobile"
+              "agroalimentaires",
+              "lourdes",
+              "aéronautiques",
+              "automobiles"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'agroalimentaire domine ; le manque d'industries lourdes est une faiblesse."
           }
         },
@@ -1501,15 +1483,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle part des capitaux de l'industrie ivoirienne vient de l'étranger ?",
+          "type": "fill_words",
+          "prompt": "Plus de ___ % des capitaux de l'industrie ivoirienne viennent de l'étranger.",
           "options": [
-            "Moins de 5 %",
-            "Environ 14 %",
-            "Aucune",
-            "Plus de 60 %"
+            "60",
+            "5",
+            "14",
+            "30"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Plus de 60 % des capitaux sont importés : l'industrie dépend fortement de l'étranger."
         },
         {
@@ -1553,28 +1535,26 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_q6",
-          "type": "mcq",
-          "prompt": "Par qui le commerce de distribution est-il dominé en Côte d'Ivoire ?",
+          "type": "true_false",
+          "prompt": "En Côte d'Ivoire, le commerce de distribution est dominé par les opérateurs étrangers.",
           "options": [
-            "Par les commerçants nationaux",
-            "Par l'État seul",
-            "Par les opérateurs étrangers",
-            "Par les agriculteurs"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le cours parle de « l'hégémonie des étrangers dans la distribution »."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est l'un des problèmes du secteur des services."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p05_q7",
-          "type": "mcq",
-          "prompt": "Le tissu industriel ivoirien est dominé par…",
+          "type": "fill_words",
+          "prompt": "Le tissu industriel ivoirien est dominé par les industries ___.",
           "options": [
-            "les industries lourdes",
-            "les industries agroalimentaires",
-            "l'industrie aéronautique",
-            "l'industrie automobile"
+            "agroalimentaires",
+            "lourdes",
+            "aéronautiques",
+            "automobiles"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'agroalimentaire domine ; le manque d'industries lourdes est une faiblesse."
         },
         {
@@ -1630,13 +1610,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Dès l'indépendance, la Côte d'Ivoire choisit le libéralisme économique.\nL'État intervient fortement dans l'économie : c'est un capitalisme d'État.\nCe modèle permet une réelle croissance jusqu'au début des années 1980.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q1",
-            "type": "mcq",
-            "prompt": "Quel modèle a permis la croissance ivoirienne jusqu'au début des années 1980 ?",
+            "type": "fill_words",
+            "prompt": "Jusqu'au début des années 1980, la croissance ivoirienne repose sur le libéralisme avec une forte intervention de l'___.",
             "options": [
-              "Le libéralisme avec une forte intervention de l'État",
-              "Le collectivisme sans propriété privée",
-              "L'économie sans aucun rôle de l'État",
-              "L'autarcie totale"
+              "État",
+              "armée",
+              "Église",
+              "étranger"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Libéralisme + interventionnisme de l'État : c'est le capitalisme d'État."
@@ -1714,16 +1694,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "Le PDF écrit « Centre pour la Promotion et l'Investissement en Côte-Ivoire ».\nLe nom officiel est : Centre de Promotion des Investissements en Côte d'Ivoire.\nSon rôle : attirer les investisseurs et faciliter la création d'entreprises.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q5",
-            "type": "mcq",
-            "prompt": "Quel est le rôle du CEPICI ?",
+            "type": "true_false",
+            "prompt": "Le CEPICI a pour rôle de gérer le chemin de fer ivoirien.",
             "options": [
-              "Gérer le chemin de fer",
-              "Encadrer les planteurs de coton",
-              "Collecter les droits de douane",
-              "Attirer les investisseurs en Côte d'Ivoire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le CEPICI, Centre de Promotion des Investissements en Côte d'Ivoire, accueille et accompagne les investisseurs."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le CEPICI est chargé d'attirer les investisseurs en Côte d'Ivoire ; le chemin de fer est géré par la SITARAIL."
           }
         },
         {
@@ -1735,15 +1713,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• PNIA (Programme national d'investissement agricole) : programme de l'État pour relancer et moderniser le secteur agricole.\nIl s'ajoute aux PND dans la politique menée depuis 2012.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel secteur le PNIA cherche-t-il à relancer ?",
+            "type": "fill_words",
+            "prompt": "Le PNIA cherche à relancer l'___.",
             "options": [
-              "Le tourisme",
-              "Les transports aériens",
-              "L'agriculture",
-              "L'industrie automobile"
+              "agriculture",
+              "industrie",
+              "aviation",
+              "hôtellerie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le PNIA est un programme d'investissement pour le secteur agricole."
           }
         },
@@ -1804,13 +1782,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q1",
-          "type": "mcq",
-          "prompt": "Quel modèle a permis la croissance ivoirienne jusqu'au début des années 1980 ?",
+          "type": "fill_words",
+          "prompt": "Jusqu'au début des années 1980, la croissance ivoirienne repose sur le libéralisme avec une forte intervention de l'___.",
           "options": [
-            "Le libéralisme avec une forte intervention de l'État",
-            "Le collectivisme sans propriété privée",
-            "L'économie sans aucun rôle de l'État",
-            "L'autarcie totale"
+            "État",
+            "armée",
+            "Église",
+            "étranger"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Libéralisme + interventionnisme de l'État : c'est le capitalisme d'État."
@@ -1856,28 +1834,26 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q5",
-          "type": "mcq",
-          "prompt": "Quel est le rôle du CEPICI ?",
+          "type": "true_false",
+          "prompt": "Le CEPICI a pour rôle de gérer le chemin de fer ivoirien.",
           "options": [
-            "Gérer le chemin de fer",
-            "Encadrer les planteurs de coton",
-            "Collecter les droits de douane",
-            "Attirer les investisseurs en Côte d'Ivoire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le CEPICI, Centre de Promotion des Investissements en Côte d'Ivoire, accueille et accompagne les investisseurs."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le CEPICI est chargé d'attirer les investisseurs en Côte d'Ivoire ; le chemin de fer est géré par la SITARAIL."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel secteur le PNIA cherche-t-il à relancer ?",
+          "type": "fill_words",
+          "prompt": "Le PNIA cherche à relancer l'___.",
           "options": [
-            "Le tourisme",
-            "Les transports aériens",
-            "L'agriculture",
-            "L'industrie automobile"
+            "agriculture",
+            "industrie",
+            "aviation",
+            "hôtellerie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le PNIA est un programme d'investissement pour le secteur agricole."
         },
         {
@@ -1967,15 +1943,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Démographie : adapter la croissance de la population à la croissance économique (planning familial, contrôle de l'immigration).\n• Environnement : protéger les parcs et réserves, sensibiliser, lutter contre les dépôts d'ordures sauvages, assainir les villes.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q2",
-            "type": "mcq",
-            "prompt": "Quelle solution répond à la croissance démographique trop rapide ?",
+            "type": "fill_words",
+            "prompt": "Face à une croissance démographique trop rapide, on propose la régulation des ___ et le contrôle de l'immigration.",
             "options": [
-              "La construction d'aéroports",
-              "La régulation des naissances et le contrôle de l'immigration",
-              "La réforme du code minier",
-              "La promotion des produits nationaux"
+              "naissances",
+              "prix",
+              "salaires",
+              "exportations"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pour maîtriser la croissance de la population, on agit sur les naissances et l'immigration."
           }
         },
@@ -2009,13 +1985,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "paragraphText": "• Rendre les entreprises plus compétitives face à la mondialisation.\n• Diversifier et déconcentrer le tissu industriel.\n• Encourager les entrepreneurs nationaux.\n• Transformer localement le cacao, le cajou, le caoutchouc, le riz.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q4",
-            "type": "mcq",
-            "prompt": "Quelle solution répond à la concentration de l'industrie à Abidjan ?",
+            "type": "fill_words",
+            "prompt": "Face à la concentration de l'industrie à Abidjan, on propose la ___ industrielle.",
             "options": [
-              "La déconcentration industrielle",
-              "L'initiative PPTE",
-              "Le planning familial",
-              "La promotion du tourisme d'affaires"
+              "déconcentration",
+              "nationalisation",
+              "concentration",
+              "privatisation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Déconcentrer, c'est implanter des usines dans les autres régions du pays."
@@ -2052,16 +2028,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
           "konanTip": "Structurel = qui dure ; conjoncturel = lié à un moment.",
           "exercise": {
             "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q6",
-            "type": "mcq",
-            "prompt": "Lequel de ces problèmes est conjoncturel ?",
+            "type": "true_false",
+            "prompt": "Le rationnement de l'électricité est un problème conjoncturel.",
             "options": [
-              "La croissance démographique galopante",
-              "La lourde dette",
-              "Le rationnement de l'électricité",
-              "L'agriculture traditionnelle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un rationnement de l'électricité survient à une période donnée : il est conjoncturel. Les trois autres sont durables, donc structurels."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est un problème passager, lié à un moment précis ; la croissance démographique ou la dette sont des problèmes structurels."
           }
         },
         {
@@ -2134,15 +2108,15 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q2",
-          "type": "mcq",
-          "prompt": "Quelle solution répond à la croissance démographique trop rapide ?",
+          "type": "fill_words",
+          "prompt": "Face à une croissance démographique trop rapide, on propose la régulation des ___ et le contrôle de l'immigration.",
           "options": [
-            "La construction d'aéroports",
-            "La régulation des naissances et le contrôle de l'immigration",
-            "La réforme du code minier",
-            "La promotion des produits nationaux"
+            "naissances",
+            "prix",
+            "salaires",
+            "exportations"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pour maîtriser la croissance de la population, on agit sur les naissances et l'immigration."
         },
         {
@@ -2160,13 +2134,13 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q4",
-          "type": "mcq",
-          "prompt": "Quelle solution répond à la concentration de l'industrie à Abidjan ?",
+          "type": "fill_words",
+          "prompt": "Face à la concentration de l'industrie à Abidjan, on propose la ___ industrielle.",
           "options": [
-            "La déconcentration industrielle",
-            "L'initiative PPTE",
-            "Le planning familial",
-            "La promotion du tourisme d'affaires"
+            "déconcentration",
+            "nationalisation",
+            "concentration",
+            "privatisation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Déconcentrer, c'est implanter des usines dans les autres régions du pays."
@@ -2186,16 +2160,14 @@ export const GEO_TLE_L03_PROBLEMES_DEVELOPPEMENT_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q6",
-          "type": "mcq",
-          "prompt": "Lequel de ces problèmes est conjoncturel ?",
+          "type": "true_false",
+          "prompt": "Le rationnement de l'électricité est un problème conjoncturel.",
           "options": [
-            "La croissance démographique galopante",
-            "La lourde dette",
-            "Le rationnement de l'électricité",
-            "L'agriculture traditionnelle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un rationnement de l'électricité survient à une période donnée : il est conjoncturel. Les trois autres sont durables, donc structurels."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est un problème passager, lié à un moment précis ; la croissance démographique ou la dette sont des problèmes structurels."
         },
         {
           "id": "terminale_hg_geographie_l03_problemes_developpement_economique_p07_q7",

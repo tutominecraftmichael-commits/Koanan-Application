@@ -88,15 +88,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Deuxième rencontre : le 1er janvier 1942, à Washington.\n• Signataires : F. D. Roosevelt, W. Churchill et 26 nations antifascistes.\n• Décision importante : la Déclaration des Nations Unies, qui donne son nom à la future organisation.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p01_q3",
-            "type": "mcq",
-            "prompt": "Que se passe-t-il le 1er janvier 1942 à Washington ?",
+            "type": "fill_words",
+            "prompt": "Le 1er janvier 1942 à Washington, ___ nations antifascistes signent la Déclaration des Nations Unies.",
             "options": [
-              "La signature de la Charte de l'ONU",
-              "La Déclaration des Nations Unies par 26 nations antifascistes",
-              "La création du Conseil de sécurité",
-              "L'élection du premier secrétaire général"
+              "26",
+              "50",
+              "15",
+              "193"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le 1er janvier 1942, à Washington, Roosevelt, Churchill et 26 nations antifascistes adoptent la Déclaration des Nations Unies."
           }
         },
@@ -130,16 +130,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Yalta (4 au 11 février 1945) et Potsdam (juillet-août 1945) : on y résout la question du droit de véto et on prend des décisions concernant l'Allemagne.\n• Piège d'examen : ne pas confondre les deux dates de 1945 — la Charte de l'ONU est signée le 26 juin 1945 à San Francisco, mais l'ONU ne commence à fonctionner officiellement que le 24 octobre 1945.\n• Les signataires de Yalta et de Potsdam sont Truman (qui remplace Roosevelt, mort en avril 1945), Churchill et Staline.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est exacte ?",
+            "type": "true_false",
+            "prompt": "L'ONU commence à fonctionner officiellement le 24 octobre 1945.",
             "options": [
-              "L'ONU commence à fonctionner le 26 juin 1945",
-              "L'ONU commence à fonctionner officiellement le 24 octobre 1945",
-              "La Charte de l'ONU est signée le 24 octobre 1945",
-              "L'ONU est créée à Yalta en février 1945"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La Charte est signée le 26 juin 1945 à San Francisco, mais l'ONU ne commence à fonctionner officiellement que le 24 octobre 1945. Yalta ne crée pas l'ONU : on y règle la question du véto."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la Charte est signée le 26 juin 1945 à San Francisco, et l'ONU fonctionne officiellement à partir du 24 octobre 1945."
           }
         },
         {
@@ -151,13 +149,13 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Dernière rencontre : du 26 avril au 26 juin 1945, à San Francisco (États-Unis).\n• 50 États y participent, dont 4 pays africains : l'Afrique du Sud, l'Égypte, le Liberia et l'Éthiopie.\n• La Charte de l'ONU y est adoptée, puis ratifiée par les États-Unis, la Grande-Bretagne, l'URSS, la Chine et la France.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p01_q6",
-            "type": "mcq",
-            "prompt": "Combien d'États participent à la conférence de San Francisco, et combien de pays africains parmi eux ?",
+            "type": "fill_words",
+            "prompt": "La conférence de San Francisco réunit 50 États, dont ___ pays africains.",
             "options": [
-              "50 États dont 4 pays africains",
-              "26 États dont 2 pays africains",
-              "193 États dont 54 pays africains",
-              "15 États dont 5 pays africains"
+              "4",
+              "2",
+              "5",
+              "54"
             ],
             "correctAnswerIndex": 0,
             "explanation": "À San Francisco, 50 États adoptent la Charte de l'ONU, dont 4 pays africains : l'Afrique du Sud, l'Égypte, le Liberia et l'Éthiopie."
@@ -225,15 +223,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p01_q3",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il le 1er janvier 1942 à Washington ?",
+          "type": "fill_words",
+          "prompt": "Le 1er janvier 1942 à Washington, ___ nations antifascistes signent la Déclaration des Nations Unies.",
           "options": [
-            "La signature de la Charte de l'ONU",
-            "La Déclaration des Nations Unies par 26 nations antifascistes",
-            "La création du Conseil de sécurité",
-            "L'élection du premier secrétaire général"
+            "26",
+            "50",
+            "15",
+            "193"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le 1er janvier 1942, à Washington, Roosevelt, Churchill et 26 nations antifascistes adoptent la Déclaration des Nations Unies."
         },
         {
@@ -251,26 +249,24 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est exacte ?",
+          "type": "true_false",
+          "prompt": "L'ONU commence à fonctionner officiellement le 24 octobre 1945.",
           "options": [
-            "L'ONU commence à fonctionner le 26 juin 1945",
-            "L'ONU commence à fonctionner officiellement le 24 octobre 1945",
-            "La Charte de l'ONU est signée le 24 octobre 1945",
-            "L'ONU est créée à Yalta en février 1945"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La Charte est signée le 26 juin 1945 à San Francisco, mais l'ONU ne commence à fonctionner officiellement que le 24 octobre 1945. Yalta ne crée pas l'ONU : on y règle la question du véto."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la Charte est signée le 26 juin 1945 à San Francisco, et l'ONU fonctionne officiellement à partir du 24 octobre 1945."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p01_q6",
-          "type": "mcq",
-          "prompt": "Combien d'États participent à la conférence de San Francisco, et combien de pays africains parmi eux ?",
+          "type": "fill_words",
+          "prompt": "La conférence de San Francisco réunit 50 États, dont ___ pays africains.",
           "options": [
-            "50 États dont 4 pays africains",
-            "26 États dont 2 pays africains",
-            "193 États dont 54 pays africains",
-            "15 États dont 5 pays africains"
+            "4",
+            "2",
+            "5",
+            "54"
           ],
           "correctAnswerIndex": 0,
           "explanation": "À San Francisco, 50 États adoptent la Charte de l'ONU, dont 4 pays africains : l'Afrique du Sud, l'Égypte, le Liberia et l'Éthiopie."
@@ -331,15 +327,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Le principal objectif de l'ONU est de maintenir la paix et la sécurité internationale.\n• C'est la raison d'être de l'organisation, créée après l'échec de la SDN face à la Seconde Guerre mondiale.\n• Tous les autres objectifs servent ce but premier : éviter une nouvelle guerre mondiale.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est le principal objectif de l'ONU ?",
+            "type": "fill_words",
+            "prompt": "Le principal objectif de l'ONU est de maintenir la ___ et la sécurité internationale.",
             "options": [
-              "Promouvoir la coopération culturelle",
-              "Maintenir la paix et la sécurité internationale",
-              "Créer une monnaie unique",
-              "Contrôler les frontières des États"
+              "paix",
+              "croissance",
+              "monnaie",
+              "frontière"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le principal objectif de l'ONU, fixé par sa Charte, est de maintenir la paix et la sécurité internationale."
           }
         },
@@ -415,16 +411,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Piège classique à l'examen : l'égalité souveraine et la non-ingérence sont des principes, pas des objectifs.\n• Autre piège : le règlement pacifique des différends est un principe, alors que la promotion de la coopération internationale est un objectif.\n• Astuce : un objectif dit ce que l'ONU veut atteindre (la paix, les droits de l'homme, la coopération) ; un principe dit comment les États doivent se comporter (égalité, bonne foi, non-ingérence).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p02_q5",
-            "type": "mcq",
-            "prompt": "« L'égalité souveraine de tous les États membres est un objectif de l'ONU. » Cette affirmation est-elle vraie ou fausse ?",
+            "type": "true_false",
+            "prompt": "L'égalité souveraine de tous les États membres est un objectif de l'ONU.",
             "options": [
-              "Vraie, c'est un objectif",
-              "Fausse, c'est un principe",
-              "Vraie, c'est le principal objectif",
-              "Fausse, l'égalité souveraine n'existe pas à l'ONU"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Fausse : l'égalité souveraine de tous les États membres est un principe de la Charte, pas un objectif. Les objectifs sont la paix, la souveraineté des peuples, les droits de l'homme et la coopération."
+            "explanation": "Faux : c'est un principe de l'ONU, pas un objectif."
           }
         },
         {
@@ -436,13 +430,13 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• En 2010, la Côte d'Ivoire traverse une crise post-électorale après les élections présidentielles.\n• Le pays sollicite l'ONU pour superviser les élections présidentielles et certifier les résultats du scrutin.\n• Malgré la présence de l'ONU, la crise n'a pas été évitée : c'est le point de départ de la leçon, qui invite à dresser le bilan de l'organisation.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p02_q6",
-            "type": "mcq",
-            "prompt": "En 2010, pourquoi la Côte d'Ivoire sollicite-t-elle l'ONU ?",
+            "type": "fill_words",
+            "prompt": "En 2010, la Côte d'Ivoire sollicite l'ONU pour superviser les élections ___ et certifier les résultats.",
             "options": [
-              "Pour superviser les élections présidentielles et certifier les résultats",
-              "Pour obtenir un prêt du FMI",
-              "Pour adhérer au Conseil de sécurité",
-              "Pour organiser une conférence internationale"
+              "présidentielles",
+              "municipales",
+              "scolaires",
+              "syndicales"
             ],
             "correctAnswerIndex": 0,
             "explanation": "En 2010, la Côte d'Ivoire sollicite l'ONU pour superviser les élections présidentielles et certifier les résultats du scrutin, dans le cadre de la crise post-électorale."
@@ -484,15 +478,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est le principal objectif de l'ONU ?",
+          "type": "fill_words",
+          "prompt": "Le principal objectif de l'ONU est de maintenir la ___ et la sécurité internationale.",
           "options": [
-            "Promouvoir la coopération culturelle",
-            "Maintenir la paix et la sécurité internationale",
-            "Créer une monnaie unique",
-            "Contrôler les frontières des États"
+            "paix",
+            "croissance",
+            "monnaie",
+            "frontière"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le principal objectif de l'ONU, fixé par sa Charte, est de maintenir la paix et la sécurité internationale."
         },
         {
@@ -536,26 +530,24 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p02_q5",
-          "type": "mcq",
-          "prompt": "« L'égalité souveraine de tous les États membres est un objectif de l'ONU. » Cette affirmation est-elle vraie ou fausse ?",
+          "type": "true_false",
+          "prompt": "L'égalité souveraine de tous les États membres est un objectif de l'ONU.",
           "options": [
-            "Vraie, c'est un objectif",
-            "Fausse, c'est un principe",
-            "Vraie, c'est le principal objectif",
-            "Fausse, l'égalité souveraine n'existe pas à l'ONU"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Fausse : l'égalité souveraine de tous les États membres est un principe de la Charte, pas un objectif. Les objectifs sont la paix, la souveraineté des peuples, les droits de l'homme et la coopération."
+          "explanation": "Faux : c'est un principe de l'ONU, pas un objectif."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p02_q6",
-          "type": "mcq",
-          "prompt": "En 2010, pourquoi la Côte d'Ivoire sollicite-t-elle l'ONU ?",
+          "type": "fill_words",
+          "prompt": "En 2010, la Côte d'Ivoire sollicite l'ONU pour superviser les élections ___ et certifier les résultats.",
           "options": [
-            "Pour superviser les élections présidentielles et certifier les résultats",
-            "Pour obtenir un prêt du FMI",
-            "Pour adhérer au Conseil de sécurité",
-            "Pour organiser une conférence internationale"
+            "présidentielles",
+            "municipales",
+            "scolaires",
+            "syndicales"
           ],
           "correctAnswerIndex": 0,
           "explanation": "En 2010, la Côte d'Ivoire sollicite l'ONU pour superviser les élections présidentielles et certifier les résultats du scrutin, dans le cadre de la crise post-électorale."
@@ -637,15 +629,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Chaque État membre dispose d'une voix pendant les délibérations : l'égalité souveraine s'applique aussi dans le vote.\n• Les décisions prises par l'Assemblée générale n'ont aucun caractère contraignant.\n• Elle vote le budget, élit le secrétaire général, les membres et dirigeants des autres organes et institutions spécialisées, et se prononce sur l'adhésion de nouveaux membres.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p03_q2",
-            "type": "mcq",
-            "prompt": "Combien d'États membres l'Assemblée générale regroupe-t-elle, et combien de voix chaque État a-t-il ?",
+            "type": "fill_words",
+            "prompt": "L'Assemblée générale de l'ONU regroupe ___ États membres, qui ont une voix chacun.",
             "options": [
-              "54 États, une voix chacun",
-              "193 États, une voix chacun",
-              "15 États, une voix chacun",
-              "50 États, deux voix chacun"
+              "193",
+              "54",
+              "15",
+              "50"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'Assemblée générale regroupe 193 États membres et chaque État dispose d'une voix pendant les délibérations."
           }
         },
@@ -700,16 +692,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Les cinq membres permanents disposent d'un droit de véto.\n• Les décisions du Conseil de sécurité sont prises à la majorité simple en l'absence du droit de véto.\n• Piège : un seul véto suffit à bloquer une décision, même si tous les autres membres sont d'accord. C'est l'une des limites majeures de l'ONU, étudiée dans le point 6.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p03_q5",
-            "type": "mcq",
-            "prompt": "Que se passe-t-il si un membre permanent du Conseil de sécurité oppose son véto ?",
+            "type": "true_false",
+            "prompt": "Si un membre permanent du Conseil de sécurité oppose son véto, la décision est bloquée.",
             "options": [
-              "La décision est quand même adoptée à la majorité simple",
-              "La décision est bloquée",
-              "Le membre permanent est exclu du Conseil",
-              "L'Assemblée générale annule le véto"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les décisions sont prises à la majorité simple en l'absence du droit de véto : un véto d'un membre permanent bloque donc la décision."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est le droit de véto des 5 membres permanents."
           }
         },
         {
@@ -721,15 +711,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Le Secrétariat général est l'organe administratif de l'ONU.\n• Il est dirigé par un secrétaire général élu par l'Assemblée générale sur recommandation du Conseil de sécurité, pour un mandat de cinq ans renouvelable.\n• Il assure l'administration générale de l'ONU, convoque les Assemblées générales et attire l'attention de l'Assemblée générale et du Conseil de sécurité sur les situations qui nécessitent l'intervention de l'ONU.\n• Exemples de secrétaires généraux : Kofi Annan (Ghana, 1997-2006), Ban Ki-moon (Corée du Sud, 2007-2016), Antonio Guterres (Portugal, depuis janvier 2017).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p03_q6",
-            "type": "mcq",
-            "prompt": "Qui dirige le Secrétariat général, et pour quelle durée de mandat ?",
+            "type": "fill_words",
+            "prompt": "Le secrétaire général de l'ONU est élu pour ___ ans renouvelables.",
             "options": [
-              "Le président de l'Assemblée générale, pour 1 an",
-              "Le secrétaire général, élu pour 5 ans renouvelables",
-              "Le président du Conseil de sécurité, pour 2 ans",
-              "Le directeur de l'UNESCO, pour 9 ans"
+              "5",
+              "1",
+              "2",
+              "9"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le Secrétariat général est dirigé par un secrétaire général élu par l'Assemblée générale sur recommandation du Conseil de sécurité, pour un mandat de cinq ans renouvelable."
           }
         },
@@ -782,15 +772,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p03_q2",
-          "type": "mcq",
-          "prompt": "Combien d'États membres l'Assemblée générale regroupe-t-elle, et combien de voix chaque État a-t-il ?",
+          "type": "fill_words",
+          "prompt": "L'Assemblée générale de l'ONU regroupe ___ États membres, qui ont une voix chacun.",
           "options": [
-            "54 États, une voix chacun",
-            "193 États, une voix chacun",
-            "15 États, une voix chacun",
-            "50 États, deux voix chacun"
+            "193",
+            "54",
+            "15",
+            "50"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'Assemblée générale regroupe 193 États membres et chaque État dispose d'une voix pendant les délibérations."
         },
         {
@@ -821,28 +811,26 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p03_q5",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il si un membre permanent du Conseil de sécurité oppose son véto ?",
+          "type": "true_false",
+          "prompt": "Si un membre permanent du Conseil de sécurité oppose son véto, la décision est bloquée.",
           "options": [
-            "La décision est quand même adoptée à la majorité simple",
-            "La décision est bloquée",
-            "Le membre permanent est exclu du Conseil",
-            "L'Assemblée générale annule le véto"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les décisions sont prises à la majorité simple en l'absence du droit de véto : un véto d'un membre permanent bloque donc la décision."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est le droit de véto des 5 membres permanents."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p03_q6",
-          "type": "mcq",
-          "prompt": "Qui dirige le Secrétariat général, et pour quelle durée de mandat ?",
+          "type": "fill_words",
+          "prompt": "Le secrétaire général de l'ONU est élu pour ___ ans renouvelables.",
           "options": [
-            "Le président de l'Assemblée générale, pour 1 an",
-            "Le secrétaire général, élu pour 5 ans renouvelables",
-            "Le président du Conseil de sécurité, pour 2 ans",
-            "Le directeur de l'UNESCO, pour 9 ans"
+            "5",
+            "1",
+            "2",
+            "9"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le Secrétariat général est dirigé par un secrétaire général élu par l'Assemblée générale sur recommandation du Conseil de sécurité, pour un mandat de cinq ans renouvelable."
         },
         {
@@ -920,15 +908,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• La Cour internationale de justice est l'organe judiciaire de l'ONU.\n• Elle se compose de quinze juges élus par l'Assemblée générale pour un mandat de neuf ans et renouvelée par tiers tous les trois ans.\n• Elle règle les questions d'ordre juridique entre les États. Son siège est à La Haye (Pays-Bas).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p04_q2",
-            "type": "mcq",
-            "prompt": "Où siège la Cour internationale de justice, et de combien de juges est-elle composée ?",
+            "type": "fill_words",
+            "prompt": "La Cour internationale de justice siège à ___.",
             "options": [
-              "À New York, 5 juges",
-              "À La Haye, 15 juges élus pour 9 ans",
-              "À Genève, 54 juges",
-              "À Paris, 10 juges"
+              "La Haye",
+              "New York",
+              "Genève",
+              "Paris"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Cour internationale de justice siège à La Haye (Pays-Bas) et se compose de quinze juges élus pour un mandat de neuf ans."
           }
         },
@@ -984,16 +972,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Organismes à caractère technique : AIEA (Vienne, 1957, énergie atomique), OACI (Montréal, 1947, aviation civile), UPU (Berne, 1874, poste).\n• Organismes à caractère économique : FMI (Washington, 1944, Fonds monétaire international) et Banque mondiale (Washington, 1944), GATT (1947, Genève) devenu CNUCED en 1964.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p04_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces organismes est à caractère économique ?",
+            "type": "true_false",
+            "prompt": "Le FMI, créé à Washington en 1944, est un organisme à caractère social et humanitaire.",
             "options": [
-              "L'OMS",
-              "L'UNESCO",
-              "Le FMI, créé à Washington en 1944",
-              "L'OACI"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le FMI (Fonds monétaire international), créé à Washington en 1944, est un organisme à caractère économique. L'OMS et l'UNESCO sont sociaux et humanitaires, l'OACI est technique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le FMI est un organisme à caractère économique ; l'UNESCO, par exemple, est à caractère social, culturel et humanitaire."
           }
         },
         {
@@ -1005,15 +991,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Astuce de révision : retiens les sièges par association — Paris pour la culture (UNESCO), Rome pour l'alimentation (FAO), Genève pour la santé et les droits (OMS, OIT, HCR, HCDH), Vienne pour l'atome (AIEA), Washington pour l'argent (FMI, Banque mondiale).\n• Les dates à connaître : UPU 1874 (la plus ancienne), FMI et Banque mondiale 1944, FAO 1945, UNESCO et OIT 1946, OACI 1947, OMS 1948, HCR 1950, AIEA 1957, HCDH 1993.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p04_q6",
-            "type": "mcq",
-            "prompt": "Où se trouve le siège de l'UNESCO ?",
+            "type": "fill_words",
+            "prompt": "Le siège de l'UNESCO se trouve à ___.",
             "options": [
-              "À Genève",
-              "À Rome",
-              "À Paris",
-              "À Vienne"
+              "Paris",
+              "Genève",
+              "Rome",
+              "Vienne"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le siège de l'UNESCO (Organisation des Nations Unies pour l'éducation, la science et la culture) est à Paris."
           }
         },
@@ -1066,15 +1052,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p04_q2",
-          "type": "mcq",
-          "prompt": "Où siège la Cour internationale de justice, et de combien de juges est-elle composée ?",
+          "type": "fill_words",
+          "prompt": "La Cour internationale de justice siège à ___.",
           "options": [
-            "À New York, 5 juges",
-            "À La Haye, 15 juges élus pour 9 ans",
-            "À Genève, 54 juges",
-            "À Paris, 10 juges"
+            "La Haye",
+            "New York",
+            "Genève",
+            "Paris"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Cour internationale de justice siège à La Haye (Pays-Bas) et se compose de quinze juges élus pour un mandat de neuf ans."
         },
         {
@@ -1105,28 +1091,26 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p04_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces organismes est à caractère économique ?",
+          "type": "true_false",
+          "prompt": "Le FMI, créé à Washington en 1944, est un organisme à caractère social et humanitaire.",
           "options": [
-            "L'OMS",
-            "L'UNESCO",
-            "Le FMI, créé à Washington en 1944",
-            "L'OACI"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le FMI (Fonds monétaire international), créé à Washington en 1944, est un organisme à caractère économique. L'OMS et l'UNESCO sont sociaux et humanitaires, l'OACI est technique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le FMI est un organisme à caractère économique ; l'UNESCO, par exemple, est à caractère social, culturel et humanitaire."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p04_q6",
-          "type": "mcq",
-          "prompt": "Où se trouve le siège de l'UNESCO ?",
+          "type": "fill_words",
+          "prompt": "Le siège de l'UNESCO se trouve à ___.",
           "options": [
-            "À Genève",
-            "À Rome",
-            "À Paris",
-            "À Vienne"
+            "Paris",
+            "Genève",
+            "Rome",
+            "Vienne"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le siège de l'UNESCO (Organisation des Nations Unies pour l'éducation, la science et la culture) est à Paris."
         },
         {
@@ -1206,13 +1190,13 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Le règlement des conflits : les pressions du Conseil de sécurité sur les belligérants (prises de résolutions contraignantes, menace de sanction). Exemples : la Côte d'Ivoire (2002), le Liberia (2001).\n• L'envoi des forces d'interposition ou d'intervention (les casques bleus) : la Corée (1950), l'Égypte (1956), le Congo (1961), Cuba (1962), le Koweït (1990), la Côte d'Ivoire 2003.\n• L'ONU obtient le prix Nobel de la paix en 1988.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans quel pays les casques bleus sont-ils intervenus en 1950 ?",
+            "type": "fill_words",
+            "prompt": "En 1950, les casques bleus interviennent en ___.",
             "options": [
-              "En Corée",
-              "En Côte d'Ivoire",
-              "Au Koweït",
-              "Au Congo"
+              "Corée",
+              "Somalie",
+              "Bosnie",
+              "Afghanistan"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les casques bleus sont intervenus en Corée en 1950, puis en Égypte (1956), au Congo (1961), à Cuba (1962), au Koweït (1990) et en Côte d'Ivoire (2003)."
@@ -1227,15 +1211,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• La Déclaration universelle des droits de l'homme est adoptée le 10 décembre 1948.\n• Les actions pour l'indépendance des États africains, la lutte contre les tortures et l'esclavage.\n• L'institution d'un Tribunal pénal international (TPI) pour le Rwanda et le Burundi, et de la CPI, qui a jugé des responsables de violations des droits de l'homme (Slobodan Milosevic, Radovan Karadzic, Charles Taylor, Jean-Pierre Bemba).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p05_q3",
-            "type": "mcq",
-            "prompt": "Quand la Déclaration universelle des droits de l'homme est-elle adoptée ?",
+            "type": "fill_words",
+            "prompt": "La Déclaration universelle des droits de l'homme est adoptée le 10 décembre ___.",
             "options": [
-              "Le 24 octobre 1945",
-              "Le 10 décembre 1948",
-              "Le 26 juin 1945",
-              "Le 1er janvier 1942"
+              "1948",
+              "1945",
+              "1942",
+              "1950"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Déclaration universelle des droits de l'homme est adoptée le 10 décembre 1948."
           }
         },
@@ -1290,16 +1274,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• En 1988, l'ONU obtient le prix Nobel de la paix pour son action en faveur du maintien de la paix.\n• C'est la reconnaissance internationale de ses succès dans le règlement des conflits.\n• Autres succès à retenir : la lutte contre la pauvreté et le sous-développement (FMI, Banque mondiale, PNUD, ONUDI), l'éducation et la culture (UNICEF, UNESCO), la santé (OMS), la lutte contre le réchauffement climatique (conférence de Rio en 1992) et l'action humanitaire en cas de guerre, de catastrophe naturelle ou de famine.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle distinction l'ONU obtient-elle en 1988 ?",
+            "type": "true_false",
+            "prompt": "En 1988, l'ONU obtient le prix Nobel de la paix.",
             "options": [
-              "Le prix Nobel de littérature",
-              "Le prix Nobel de la paix",
-              "Le prix Nobel d'économie",
-              "Le prix Nobel de chimie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'ONU obtient le prix Nobel de la paix en 1988, en reconnaissance de son action pour le maintien de la paix."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est une reconnaissance de son action pour la paix."
           }
         },
         {
@@ -1351,28 +1333,28 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans quel pays les casques bleus sont-ils intervenus en 1950 ?",
+          "type": "fill_words",
+          "prompt": "En 1950, les casques bleus interviennent en ___.",
           "options": [
-            "En Corée",
-            "En Côte d'Ivoire",
-            "Au Koweït",
-            "Au Congo"
+            "Corée",
+            "Somalie",
+            "Bosnie",
+            "Afghanistan"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les casques bleus sont intervenus en Corée en 1950, puis en Égypte (1956), au Congo (1961), à Cuba (1962), au Koweït (1990) et en Côte d'Ivoire (2003)."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p05_q3",
-          "type": "mcq",
-          "prompt": "Quand la Déclaration universelle des droits de l'homme est-elle adoptée ?",
+          "type": "fill_words",
+          "prompt": "La Déclaration universelle des droits de l'homme est adoptée le 10 décembre ___.",
           "options": [
-            "Le 24 octobre 1945",
-            "Le 10 décembre 1948",
-            "Le 26 juin 1945",
-            "Le 1er janvier 1942"
+            "1948",
+            "1945",
+            "1942",
+            "1950"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Déclaration universelle des droits de l'homme est adoptée le 10 décembre 1948."
         },
         {
@@ -1403,16 +1385,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle distinction l'ONU obtient-elle en 1988 ?",
+          "type": "true_false",
+          "prompt": "En 1988, l'ONU obtient le prix Nobel de la paix.",
           "options": [
-            "Le prix Nobel de littérature",
-            "Le prix Nobel de la paix",
-            "Le prix Nobel d'économie",
-            "Le prix Nobel de chimie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'ONU obtient le prix Nobel de la paix en 1988, en reconnaissance de son action pour le maintien de la paix."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est une reconnaissance de son action pour la paix."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p05_relier",
@@ -1492,15 +1472,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• L'usage abusif du droit de véto par les membres permanents du Conseil de sécurité.\n• Le retard des cotisations, l'absence de pouvoir du secrétaire général, la lenteur et la passivité de l'ONU.\n• L'impuissance pendant la guerre froide, la toute-puissance des USA utilisant l'ONU à sa guise, l'importance des charges administratives, l'ampleur et les coûts des opérations de l'ONU dans le monde, le non-respect des principes de l'ONU.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p06_q2",
-            "type": "mcq",
-            "prompt": "Lequel des éléments suivants est un problème institutionnel de l'ONU ?",
+            "type": "fill_words",
+            "prompt": "Un problème institutionnel de l'ONU est l'usage abusif du droit de ___ par les membres permanents.",
             "options": [
-              "Le nombre trop élevé d'États membres",
-              "L'usage abusif du droit de véto par les membres permanents",
-              "Le siège de l'ONU à New York",
-              "Le nombre de langues officielles"
+              "véto",
+              "vote",
+              "grève",
+              "parole"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'usage abusif du droit de véto par les membres permanents du Conseil de sécurité est l'un des problèmes institutionnels majeurs de l'ONU, avec le retard des cotisations et l'absence de pouvoir du secrétaire général."
           }
         },
@@ -1513,15 +1493,15 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Les casques bleus ont connu des succès, mais aussi des échecs.\n• Échecs cités par le cours : la Somalie et la crise israélo-palestinienne.\n• La présence des casques bleus n'a pas pu empêcher le génocide des Tutsi au Rwanda en 1994.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p06_q3",
-            "type": "mcq",
-            "prompt": "Dans quels cas les casques bleus ont-ils échoué, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, les casques bleus ont échoué en ___ et dans la crise israélo-palestinienne.",
             "options": [
-              "En Corée et en Égypte",
-              "En Somalie et dans la crise israélo-palestinienne",
-              "Au Koweït et au Congo",
-              "En Côte d'Ivoire et au Liberia"
+              "Somalie",
+              "Corée",
+              "Norvège",
+              "Islande"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le cours cite la Somalie et la crise israélo-palestinienne comme des échecs des casques bleus. La Corée, l'Égypte, le Koweït et le Congo sont au contraire des exemples d'interventions réussies."
           }
         },
@@ -1576,16 +1556,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Au niveau économique : un écart de plus en plus grand entre pays riches et pays pauvres.\n• Au niveau social : la pauvreté est grandissante.\n• Au niveau humanitaire : l'insuffisance des secours de l'ONU face aux catastrophes, la famine, le réchauffement climatique, la pandémie du SIDA et le débordement avec la COVID.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p06_q6",
-            "type": "mcq",
-            "prompt": "Que constate le cours au niveau économique ?",
+            "type": "true_false",
+            "prompt": "Au niveau économique, le cours constate que l'écart entre pays riches et pays pauvres a disparu.",
             "options": [
-              "Un écart de plus en plus grand entre pays riches et pays pauvres",
-              "La disparition de la pauvreté",
-              "L'égalité économique entre tous les États",
-              "La fin des famines dans le monde"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Au niveau économique, le cours constate un écart de plus en plus grand entre pays riches et pays pauvres, et une pauvreté grandissante au niveau social."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le cours constate un écart de plus en plus grand entre pays riches et pays pauvres."
           }
         },
         {
@@ -1637,28 +1615,28 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q2",
-          "type": "mcq",
-          "prompt": "Lequel des éléments suivants est un problème institutionnel de l'ONU ?",
+          "type": "fill_words",
+          "prompt": "Un problème institutionnel de l'ONU est l'usage abusif du droit de ___ par les membres permanents.",
           "options": [
-            "Le nombre trop élevé d'États membres",
-            "L'usage abusif du droit de véto par les membres permanents",
-            "Le siège de l'ONU à New York",
-            "Le nombre de langues officielles"
+            "véto",
+            "vote",
+            "grève",
+            "parole"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'usage abusif du droit de véto par les membres permanents du Conseil de sécurité est l'un des problèmes institutionnels majeurs de l'ONU, avec le retard des cotisations et l'absence de pouvoir du secrétaire général."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q3",
-          "type": "mcq",
-          "prompt": "Dans quels cas les casques bleus ont-ils échoué, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, les casques bleus ont échoué en ___ et dans la crise israélo-palestinienne.",
           "options": [
-            "En Corée et en Égypte",
-            "En Somalie et dans la crise israélo-palestinienne",
-            "Au Koweït et au Congo",
-            "En Côte d'Ivoire et au Liberia"
+            "Somalie",
+            "Corée",
+            "Norvège",
+            "Islande"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le cours cite la Somalie et la crise israélo-palestinienne comme des échecs des casques bleus. La Corée, l'Égypte, le Koweït et le Congo sont au contraire des exemples d'interventions réussies."
         },
         {
@@ -1689,16 +1667,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_q6",
-          "type": "mcq",
-          "prompt": "Que constate le cours au niveau économique ?",
+          "type": "true_false",
+          "prompt": "Au niveau économique, le cours constate que l'écart entre pays riches et pays pauvres a disparu.",
           "options": [
-            "Un écart de plus en plus grand entre pays riches et pays pauvres",
-            "La disparition de la pauvreté",
-            "L'égalité économique entre tous les États",
-            "La fin des famines dans le monde"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Au niveau économique, le cours constate un écart de plus en plus grand entre pays riches et pays pauvres, et une pauvreté grandissante au niveau social."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le cours constate un écart de plus en plus grand entre pays riches et pays pauvres."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p06_relier",
@@ -1776,13 +1752,13 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Il est indispensable de démocratiser le fonctionnement de l'ONU.\n• Pour cela, il faut renforcer les pouvoirs de l'Assemblée générale, plus représentative des membres, et du secrétariat, plus présent sur la scène internationale.\n• Aujourd'hui, l'Assemblée générale délibère mais ses décisions n'ont aucun caractère contraignant, et le secrétaire général n'a pas de pouvoir propre.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p07_q2",
-            "type": "mcq",
-            "prompt": "Comment démocratiser le fonctionnement de l'ONU, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Pour démocratiser l'ONU, il faut renforcer les pouvoirs de l'Assemblée ___ et du secrétariat.",
             "options": [
-              "En renforçant les pouvoirs de l'Assemblée générale et du secrétariat",
-              "En supprimant l'Assemblée générale",
-              "En donnant le véto à tous les États",
-              "En réduisant le nombre d'États membres"
+              "générale",
+              "nationale",
+              "constituante",
+              "plénière"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Il faut démocratiser le fonctionnement de l'ONU en renforçant les pouvoirs de l'Assemblée générale, plus représentative des membres, et du secrétariat, plus présent sur la scène internationale."
@@ -1797,13 +1773,13 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Il est souhaitable de mettre l'accent sur les missions de prévention des conflits.\n• Il faut s'ingérer dans les crises pour la protection des populations civiles.\n• Il faut aussi initier de grands projets de développement pour les pays pauvres.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p07_q3",
-            "type": "mcq",
-            "prompt": "Sur quoi faut-il mettre l'accent, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, il faut mettre l'accent sur la ___ des conflits et la protection des populations civiles.",
             "options": [
-              "Sur les missions de prévention des conflits et la protection des populations civiles",
-              "Sur l'augmentation des cotisations",
-              "Sur la création de nouvelles institutions",
-              "Sur la réduction du nombre de casques bleus"
+              "prévention",
+              "multiplication",
+              "déclaration",
+              "poursuite"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Il faut mettre l'accent sur les missions de prévention des conflits, s'ingérer dans les crises pour la protection des populations civiles et initier de grands projets de développement pour les pays pauvres."
@@ -1839,16 +1815,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
           "paragraphText": "• Piège d'examen : face aux limites de l'ONU, certains disent qu'elle « aurait suffisamment montré ses limites et devait disparaître ».\n• La position du cours n'est pas la disparition : malgré ses limites, l'ONU a des succès réels (maintien de la paix, droits de l'homme, aide humanitaire) et doit être réformée, pas supprimée.\n• Pour argumenter : cite les succès (casques bleus, DUDH 1948, Nobel de la paix 1988, aide humanitaire) puis les limites (véto, Rwanda 1994, pauvreté persistante) et conclus par la réforme.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l01_onu_p07_q5",
-            "type": "mcq",
-            "prompt": "Que réponds-tu à l'opinion selon laquelle « l'ONU aurait suffisamment montré ses limites et devait disparaître » ?",
+            "type": "true_false",
+            "prompt": "Malgré ses limites, l'ONU a des succès réels et doit être réformée, pas supprimée.",
             "options": [
-              "On est d'accord : l'ONU n'a servi à rien",
-              "On n'est pas d'accord : malgré ses limites, l'ONU a des succès réels et doit être réformée, pas supprimée",
-              "On est d'accord : les casques bleus n'ont jamais rien fait",
-              "On n'est pas d'accord : l'ONU n'a aucune limite"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le cours ne conclut pas à la disparition de l'ONU : malgré ses limites, elle a des succès certains (paix, droits de l'homme, aide humanitaire) et des voix s'élèvent pour demander des réformes structurelles profondes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : son bilan est mitigé, mais ses succès justifient une réforme plutôt qu'une disparition."
           }
         },
         {
@@ -1921,26 +1895,26 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p07_q2",
-          "type": "mcq",
-          "prompt": "Comment démocratiser le fonctionnement de l'ONU, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Pour démocratiser l'ONU, il faut renforcer les pouvoirs de l'Assemblée ___ et du secrétariat.",
           "options": [
-            "En renforçant les pouvoirs de l'Assemblée générale et du secrétariat",
-            "En supprimant l'Assemblée générale",
-            "En donnant le véto à tous les États",
-            "En réduisant le nombre d'États membres"
+            "générale",
+            "nationale",
+            "constituante",
+            "plénière"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Il faut démocratiser le fonctionnement de l'ONU en renforçant les pouvoirs de l'Assemblée générale, plus représentative des membres, et du secrétariat, plus présent sur la scène internationale."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p07_q3",
-          "type": "mcq",
-          "prompt": "Sur quoi faut-il mettre l'accent, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, il faut mettre l'accent sur la ___ des conflits et la protection des populations civiles.",
           "options": [
-            "Sur les missions de prévention des conflits et la protection des populations civiles",
-            "Sur l'augmentation des cotisations",
-            "Sur la création de nouvelles institutions",
-            "Sur la réduction du nombre de casques bleus"
+            "prévention",
+            "multiplication",
+            "déclaration",
+            "poursuite"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Il faut mettre l'accent sur les missions de prévention des conflits, s'ingérer dans les crises pour la protection des populations civiles et initier de grands projets de développement pour les pays pauvres."
@@ -1960,16 +1934,14 @@ export const HIST_TLE_T1_L01_ONU: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p07_q5",
-          "type": "mcq",
-          "prompt": "Que réponds-tu à l'opinion selon laquelle « l'ONU aurait suffisamment montré ses limites et devait disparaître » ?",
+          "type": "true_false",
+          "prompt": "Malgré ses limites, l'ONU a des succès réels et doit être réformée, pas supprimée.",
           "options": [
-            "On est d'accord : l'ONU n'a servi à rien",
-            "On n'est pas d'accord : malgré ses limites, l'ONU a des succès réels et doit être réformée, pas supprimée",
-            "On est d'accord : les casques bleus n'ont jamais rien fait",
-            "On n'est pas d'accord : l'ONU n'a aucune limite"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le cours ne conclut pas à la disparition de l'ONU : malgré ses limites, elle a des succès certains (paix, droits de l'homme, aide humanitaire) et des voix s'élèvent pour demander des réformes structurelles profondes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : son bilan est mitigé, mais ses succès justifient une réforme plutôt qu'une disparition."
         },
         {
           "id": "terminale_hg_histoire_t1_l01_onu_p07_q6",

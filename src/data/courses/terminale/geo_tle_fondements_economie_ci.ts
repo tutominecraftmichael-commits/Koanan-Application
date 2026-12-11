@@ -70,15 +70,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Retiens « 322 462 » comme une suite : 3-2-2, puis 4-6-2.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la superficie de la Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "La superficie de la Côte d'Ivoire est de ___ km².",
             "options": [
-              "32 246 km²",
-              "322 462 km²",
-              "3 224 620 km²",
-              "522 462 km²"
+              "322 462",
+              "32 246",
+              "3 224 620",
+              "522 462"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Côte d'Ivoire couvre 322 462 km². L'Afrique mesure environ 30 millions de km² : 1 % représente donc environ 300 000 km², ce qui confirme l'ordre de grandeur."
           }
         },
@@ -113,13 +113,13 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Sur la carte « Relief, hydrographie », les plus hautes altitudes sont à l'ouest : le mont Nimba (1 752 m) est le point culminant du pays.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_q4",
-            "type": "mcq",
-            "prompt": "Où se situent les montagnes de la Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, les montagnes se situent à l'___.",
             "options": [
-              "À l'ouest",
-              "Au nord",
-              "À l'est",
-              "Au sud"
+              "ouest",
+              "est",
+              "extrême nord",
+              "extrême sud"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les montagnes ivoiriennes se trouvent à l'ouest du pays (région de Man). Le sud est occupé par les plaines, et le reste du territoire par les plateaux."
@@ -177,16 +177,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "Erreur fréquente : lier la monotonie du relief à la richesse du sous-sol.\n• Relief : la forme de la surface (plaines, plateaux, montagnes).\n• Sous-sol : ce qui est sous la terre (or, manganèse, pétrole...).\nCe sont deux atouts différents, à présenter séparément.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_q7",
-            "type": "mcq",
-            "prompt": "Vrai ou faux : « La monotonie du relief signifie que la Côte d'Ivoire a un sous-sol riche. »",
+            "type": "true_false",
+            "prompt": "La monotonie du relief signifie que la Côte d'Ivoire a un sous-sol riche.",
             "options": [
               "Vrai",
-              "Faux",
-              "Seulement à l'ouest",
-              "Seulement au sud"
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est faux. La monotonie décrit la surface du sol, alors que la richesse minière dépend du sous-sol. Le pays a bien un sous-sol riche, mais ce n'est pas une conséquence de son relief."
+            "explanation": "Faux : la forme du relief ne dit rien du sous-sol. Le relief plat facilite surtout l'installation des hommes, l'agriculture et la construction des routes."
           }
         },
         {
@@ -238,15 +236,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la superficie de la Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "La superficie de la Côte d'Ivoire est de ___ km².",
           "options": [
-            "32 246 km²",
-            "322 462 km²",
-            "3 224 620 km²",
-            "522 462 km²"
+            "322 462",
+            "32 246",
+            "3 224 620",
+            "522 462"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Côte d'Ivoire couvre 322 462 km². L'Afrique mesure environ 30 millions de km² : 1 % représente donc environ 300 000 km², ce qui confirme l'ordre de grandeur."
         },
         {
@@ -264,13 +262,13 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_q4",
-          "type": "mcq",
-          "prompt": "Où se situent les montagnes de la Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, les montagnes se situent à l'___.",
           "options": [
-            "À l'ouest",
-            "Au nord",
-            "À l'est",
-            "Au sud"
+            "ouest",
+            "est",
+            "extrême nord",
+            "extrême sud"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les montagnes ivoiriennes se trouvent à l'ouest du pays (région de Man). Le sud est occupé par les plaines, et le reste du territoire par les plateaux."
@@ -303,16 +301,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_q7",
-          "type": "mcq",
-          "prompt": "Vrai ou faux : « La monotonie du relief signifie que la Côte d'Ivoire a un sous-sol riche. »",
+          "type": "true_false",
+          "prompt": "La monotonie du relief signifie que la Côte d'Ivoire a un sous-sol riche.",
           "options": [
             "Vrai",
-            "Faux",
-            "Seulement à l'ouest",
-            "Seulement au sud"
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est faux. La monotonie décrit la surface du sol, alors que la richesse minière dépend du sous-sol. Le pays a bien un sous-sol riche, mais ce n'est pas une conséquence de son relief."
+          "explanation": "Faux : la forme du relief ne dit rien du sous-sol. Le relief plat facilite surtout l'installation des hommes, l'agriculture et la construction des routes."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p01_relier",
@@ -392,15 +388,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Attiéen vient du pays attié, au sud-est : pense au sud forestier.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel autre nom porte le climat subéquatorial de Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, le climat subéquatorial est aussi appelé climat ___.",
             "options": [
-              "Le climat baouléen",
-              "Le climat attiéen",
-              "Le climat soudanais",
-              "Le climat sahélien"
+              "attiéen",
+              "baouléen",
+              "soudanais",
+              "sahélien"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le climat subéquatorial est aussi appelé climat attiéen. Le climat baouléen est celui du centre, le climat soudanais celui du nord, et le climat sahélien ne concerne pas la Côte d'Ivoire."
           }
         },
@@ -435,16 +431,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Transition : le centre fait le passage entre la forêt du sud et la savane du nord.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q4",
-            "type": "mcq",
-            "prompt": "Quelle région de la Côte d'Ivoire a un climat baouléen ?",
+            "type": "true_false",
+            "prompt": "Le climat baouléen est celui du centre de la Côte d'Ivoire, autour de Bouaké.",
             "options": [
-              "Le centre, autour de Bouaké",
-              "Le littoral, autour d'Abidjan",
-              "L'extrême nord, autour de Korhogo",
-              "L'ouest montagneux, autour de Man"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le climat baouléen, ou climat de transition, couvre le centre du pays, comme Bouaké. Le littoral et l'ouest montagneux ont un climat subéquatorial, et le nord un climat soudanais."
+            "explanation": "Vrai : le climat baouléen (tropical humide) est celui du centre ; le sud a le climat attiéen et le nord le climat soudanais."
           }
         },
         {
@@ -500,13 +494,13 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Au BAC, chaque zone climatique a des atouts : cite-les toujours, même pour le nord.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q7",
-            "type": "mcq",
-            "prompt": "À quelles industries le coton du nord sert-il de matière première ?",
+            "type": "fill_words",
+            "prompt": "Le coton du nord de la Côte d'Ivoire sert de matière première aux industries ___.",
             "options": [
-              "Aux industries textiles",
-              "Aux scieries",
-              "Aux industries cosmétiques du cacao",
-              "À la pétrochimie"
+              "textiles",
+              "cosmétiques",
+              "pétrochimiques",
+              "sidérurgiques"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La fibre de coton sert à fabriquer des fils et des tissus : c'est la matière première des industries textiles. Les scieries travaillent le bois, et la pétrochimie transforme le pétrole."
@@ -582,15 +576,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel autre nom porte le climat subéquatorial de Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, le climat subéquatorial est aussi appelé climat ___.",
           "options": [
-            "Le climat baouléen",
-            "Le climat attiéen",
-            "Le climat soudanais",
-            "Le climat sahélien"
+            "attiéen",
+            "baouléen",
+            "soudanais",
+            "sahélien"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le climat subéquatorial est aussi appelé climat attiéen. Le climat baouléen est celui du centre, le climat soudanais celui du nord, et le climat sahélien ne concerne pas la Côte d'Ivoire."
         },
         {
@@ -608,16 +602,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q4",
-          "type": "mcq",
-          "prompt": "Quelle région de la Côte d'Ivoire a un climat baouléen ?",
+          "type": "true_false",
+          "prompt": "Le climat baouléen est celui du centre de la Côte d'Ivoire, autour de Bouaké.",
           "options": [
-            "Le centre, autour de Bouaké",
-            "Le littoral, autour d'Abidjan",
-            "L'extrême nord, autour de Korhogo",
-            "L'ouest montagneux, autour de Man"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le climat baouléen, ou climat de transition, couvre le centre du pays, comme Bouaké. Le littoral et l'ouest montagneux ont un climat subéquatorial, et le nord un climat soudanais."
+          "explanation": "Vrai : le climat baouléen (tropical humide) est celui du centre ; le sud a le climat attiéen et le nord le climat soudanais."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q5",
@@ -647,13 +639,13 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p02_q7",
-          "type": "mcq",
-          "prompt": "À quelles industries le coton du nord sert-il de matière première ?",
+          "type": "fill_words",
+          "prompt": "Le coton du nord de la Côte d'Ivoire sert de matière première aux industries ___.",
           "options": [
-            "Aux industries textiles",
-            "Aux scieries",
-            "Aux industries cosmétiques du cacao",
-            "À la pétrochimie"
+            "textiles",
+            "cosmétiques",
+            "pétrochimiques",
+            "sidérurgiques"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La fibre de coton sert à fabriquer des fils et des tissus : c'est la matière première des industries textiles. Les scieries travaillent le bois, et la pétrochimie transforme le pétrole."
@@ -733,15 +725,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Retiens les 4 grands fleuves d'ouest en est : Cavally, Sassandra, Bandama, Comoé.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_q1",
-            "type": "mcq",
-            "prompt": "Combien la Côte d'Ivoire compte-t-elle de grands fleuves ?",
+            "type": "fill_words",
+            "prompt": "La Côte d'Ivoire compte ___ grands fleuves.",
             "options": [
-              "2",
               "4",
+              "2",
               "6",
               "10"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le pays compte 4 grands fleuves : le Cavally, le Sassandra, le Bandama et le Comoé. Les autres cours d'eau sont des petits fleuves côtiers ou des affluents de la Volta et du Niger."
           }
         },
@@ -776,15 +768,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "Erreur fréquente : placer Ayamé sur le Comoé, parce que les deux sont à l'est.\nEn réalité, Ayamé 1 et 2 sont construits sur la Bia, un fleuve du sud-est.\nAutre confusion : Buyo et Soubré sont sur le Sassandra, à l'ouest, pas sur le Bandama.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_q3",
-            "type": "mcq",
-            "prompt": "Sur quel fleuve les barrages d'Ayamé 1 et 2 sont-ils construits ?",
+            "type": "fill_words",
+            "prompt": "Les barrages d'Ayamé 1 et 2 sont construits sur le fleuve ___.",
             "options": [
-              "Le Comoé",
-              "Le Sassandra",
-              "Le Cavally",
-              "La Bia"
+              "Bia",
+              "Comoé",
+              "Sassandra",
+              "Cavally"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Ayamé 1 et 2 sont sur la Bia. Le Comoé, bien qu'à l'est lui aussi, ne porte aucun des 6 barrages du cours ; le Sassandra porte Buyo et Soubré."
           }
         },
@@ -866,16 +858,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "Piège classique : croire que le réseau hydrographique se limite aux fleuves.\nIl comprend aussi des lagunes, à l'est, et de nombreux lacs.\nParmi ces lacs, 6 sont des lacs de barrages hydroélectriques.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_q7",
-            "type": "mcq",
-            "prompt": "Vrai ou faux : « Le réseau hydrographique ivoirien comprend aussi des lacs. »",
+            "type": "true_false",
+            "prompt": "Le réseau hydrographique ivoirien comprend aussi des lacs, dont 6 lacs de barrage.",
             "options": [
-              "Vrai : il compte aussi des lacs, dont 6 de barrages",
-              "Faux : il ne comprend que des fleuves",
-              "Faux : il ne compte que des lacs naturels",
-              "Faux : ses lacs sont seulement au nord"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'affirmation est vraie. En plus des fleuves et des lagunes, le pays compte de nombreux lacs de retenue, dont 6 lacs de barrages : Kossou, Taabo, Buyo, Soubré, Ayamé 1 et 2."
+            "explanation": "Vrai : en plus des fleuves et des lagunes, il compte des lacs, dont 6 de barrage comme Kossou, Taabo ou Buyo."
           }
         },
         {
@@ -914,15 +904,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_q1",
-          "type": "mcq",
-          "prompt": "Combien la Côte d'Ivoire compte-t-elle de grands fleuves ?",
+          "type": "fill_words",
+          "prompt": "La Côte d'Ivoire compte ___ grands fleuves.",
           "options": [
-            "2",
             "4",
+            "2",
             "6",
             "10"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le pays compte 4 grands fleuves : le Cavally, le Sassandra, le Bandama et le Comoé. Les autres cours d'eau sont des petits fleuves côtiers ou des affluents de la Volta et du Niger."
         },
         {
@@ -940,15 +930,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_q3",
-          "type": "mcq",
-          "prompt": "Sur quel fleuve les barrages d'Ayamé 1 et 2 sont-ils construits ?",
+          "type": "fill_words",
+          "prompt": "Les barrages d'Ayamé 1 et 2 sont construits sur le fleuve ___.",
           "options": [
-            "Le Comoé",
-            "Le Sassandra",
-            "Le Cavally",
-            "La Bia"
+            "Bia",
+            "Comoé",
+            "Sassandra",
+            "Cavally"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Ayamé 1 et 2 sont sur la Bia. Le Comoé, bien qu'à l'est lui aussi, ne porte aucun des 6 barrages du cours ; le Sassandra porte Buyo et Soubré."
         },
         {
@@ -992,16 +982,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_q7",
-          "type": "mcq",
-          "prompt": "Vrai ou faux : « Le réseau hydrographique ivoirien comprend aussi des lacs. »",
+          "type": "true_false",
+          "prompt": "Le réseau hydrographique ivoirien comprend aussi des lacs, dont 6 lacs de barrage.",
           "options": [
-            "Vrai : il compte aussi des lacs, dont 6 de barrages",
-            "Faux : il ne comprend que des fleuves",
-            "Faux : il ne compte que des lacs naturels",
-            "Faux : ses lacs sont seulement au nord"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'affirmation est vraie. En plus des fleuves et des lagunes, le pays compte de nombreux lacs de retenue, dont 6 lacs de barrages : Kossou, Taabo, Buyo, Soubré, Ayamé 1 et 2."
+          "explanation": "Vrai : en plus des fleuves et des lagunes, il compte des lacs, dont 6 de barrage comme Kossou, Taabo ou Buyo."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p03_relier",
@@ -1082,16 +1070,16 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Retiens le trio des grandes mines d'or : Ity, Bonikro, Tongon.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces localités est connue pour sa mine d'or ?",
+            "type": "fill_words",
+            "prompt": "La mine d'or d'___ est l'une des plus connues de Côte d'Ivoire.",
             "options": [
               "Ity",
-              "Jacqueville",
-              "Grand-Lahou",
-              "San-Pédro"
+              "Abidjan",
+              "Assinie",
+              "Anyama"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La mine d'Ity, près de Zouan-Hounien, est une grande mine d'or. Jacqueville est connue pour le pétrole et le gaz, Grand-Lahou pour le manganèse et San-Pédro pour le fer."
+            "explanation": "La mine d'Ity, près de Zouan-Hounien, dans l'ouest du pays, est une grande mine d'or."
           }
         },
         {
@@ -1125,16 +1113,16 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "Les richesses du sous-sol sont exploitées de deux manières.\n• Exploitation industrielle : de grandes mines équipées de machines (Ity, Tongon...).\n• Orpaillage : l'exploitation artisanale de l'or, avec des outils simples.\nCes deux formes procurent des revenus au pays.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q4",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on l'exploitation artisanale de l'or ?",
+            "type": "fill_words",
+            "prompt": "L'exploitation artisanale de l'or s'appelle l'___.",
             "options": [
-              "L'orpaillage",
-              "La cueillette",
-              "Le cuirassement",
-              "La privatisation"
+              "orpaillage",
+              "irrigation",
+              "élevage",
+              "exportation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'orpaillage désigne l'exploitation artisanale de l'or. La cueillette concerne les produits végétaux (noix de karité), le cuirassement est un durcissement des sols, et la privatisation est une réforme économique."
+            "explanation": "L'orpaillage désigne l'exploitation artisanale de l'or, souvent pratiquée à la main par des villageois."
           }
         },
         {
@@ -1189,16 +1177,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "On ne trouve pas d'aluminium dans le sol.\n• Bauxite : le minerai extrait du sous-sol (Divo, Bénéné près de Bongouanou, Toumodi, Bondoukou, Sinfra).\n• Aluminium : le métal fabriqué à partir de la bauxite, dans une usine.\nOn dit « la bauxite » : c'est un nom féminin.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q7",
-            "type": "mcq",
-            "prompt": "Quel minerai faut-il extraire pour fabriquer de l'aluminium ?",
+            "type": "true_false",
+            "prompt": "Pour fabriquer de l'aluminium, il faut extraire du manganèse.",
             "options": [
-              "Le manganèse",
-              "Le nickel",
-              "Le cuivre",
-              "La bauxite"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'aluminium est un métal fabriqué à partir de la bauxite. Le manganèse, le nickel et le cuivre sont d'autres minerais, qui ne donnent pas d'aluminium."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'aluminium se fabrique à partir de la bauxite."
           }
         },
         {
@@ -1272,16 +1258,16 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces localités est connue pour sa mine d'or ?",
+          "type": "fill_words",
+          "prompt": "La mine d'or d'___ est l'une des plus connues de Côte d'Ivoire.",
           "options": [
             "Ity",
-            "Jacqueville",
-            "Grand-Lahou",
-            "San-Pédro"
+            "Abidjan",
+            "Assinie",
+            "Anyama"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La mine d'Ity, près de Zouan-Hounien, est une grande mine d'or. Jacqueville est connue pour le pétrole et le gaz, Grand-Lahou pour le manganèse et San-Pédro pour le fer."
+          "explanation": "La mine d'Ity, près de Zouan-Hounien, dans l'ouest du pays, est une grande mine d'or."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q3",
@@ -1298,16 +1284,16 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q4",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on l'exploitation artisanale de l'or ?",
+          "type": "fill_words",
+          "prompt": "L'exploitation artisanale de l'or s'appelle l'___.",
           "options": [
-            "L'orpaillage",
-            "La cueillette",
-            "Le cuirassement",
-            "La privatisation"
+            "orpaillage",
+            "irrigation",
+            "élevage",
+            "exportation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'orpaillage désigne l'exploitation artisanale de l'or. La cueillette concerne les produits végétaux (noix de karité), le cuirassement est un durcissement des sols, et la privatisation est une réforme économique."
+          "explanation": "L'orpaillage désigne l'exploitation artisanale de l'or, souvent pratiquée à la main par des villageois."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q5",
@@ -1337,16 +1323,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q7",
-          "type": "mcq",
-          "prompt": "Quel minerai faut-il extraire pour fabriquer de l'aluminium ?",
+          "type": "true_false",
+          "prompt": "Pour fabriquer de l'aluminium, il faut extraire du manganèse.",
           "options": [
-            "Le manganèse",
-            "Le nickel",
-            "Le cuivre",
-            "La bauxite"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'aluminium est un métal fabriqué à partir de la bauxite. Le manganèse, le nickel et le cuivre sont d'autres minerais, qui ne donnent pas d'aluminium."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'aluminium se fabrique à partir de la bauxite."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p04_q8",
@@ -1418,15 +1402,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Le RGPH 2021 a compté environ 29,4 millions d'habitants : la croissance continue.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q1",
-            "type": "mcq",
-            "prompt": "Entre 1960 et 2020, la population ivoirienne a été multipliée par…",
+            "type": "fill_words",
+            "prompt": "Entre 1960 et 2020, la population ivoirienne a été multipliée par environ ___.",
             "options": [
-              "environ 2",
-              "environ 3",
-              "environ 7",
-              "environ 26"
+              "7",
+              "2",
+              "3",
+              "26"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On divise la population de 2020 par celle de 1960 : 26,5 millions ÷ 3,8 millions ≈ 7. Le nombre 26 correspond à la population de 2020 en millions, et non au coefficient multiplicateur."
           }
         },
@@ -1482,16 +1466,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "• Population jeune : une population où les jeunes sont très nombreux.\nEn Côte d'Ivoire, 45 % des habitants ont moins de 15 ans.\nCela fait presque un habitant sur deux.\nCette jeunesse est un espoir pour l'avenir du pays.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle part de la population ivoirienne a moins de 15 ans ?",
+            "type": "true_false",
+            "prompt": "Environ 45 % de la population ivoirienne a moins de 15 ans.",
             "options": [
-              "15 %",
-              "45 %",
-              "25 %",
-              "75 %"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "D'après le cours, 45 % des habitants ont moins de 15 ans, soit presque un sur deux. Le nombre 15 correspond à l'âge, et non au pourcentage."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est une population très jeune, atout pour la main-d'œuvre, mais charge pour l'école et l'emploi."
           }
         },
         {
@@ -1504,16 +1486,16 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Au BAC, une copie qui oublie la charge est incomplète. Pense toujours à nuancer.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle charge la jeunesse de la population impose-t-elle à l'État ?",
+            "type": "fill_words",
+            "prompt": "La jeunesse de la population impose à l'État ivoirien la scolarisation et l'___ des jeunes.",
             "options": [
-              "L'exploitation du pétrole",
-              "La construction de barrages",
-              "La scolarisation et l'emploi des jeunes",
-              "La protection des lagunes"
+              "emploi",
+              "exil",
+              "isolement",
+              "abandon"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Avec 45 % de moins de 15 ans, l'État doit construire des écoles, former les jeunes, puis leur offrir un emploi et un logement. Le pétrole, les barrages et les lagunes ne sont pas liés à la structure par âge de la population."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec 45 % de moins de 15 ans, l'État doit construire des écoles, former les jeunes, puis leur offrir un emploi."
           }
         },
         {
@@ -1616,15 +1598,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q1",
-          "type": "mcq",
-          "prompt": "Entre 1960 et 2020, la population ivoirienne a été multipliée par…",
+          "type": "fill_words",
+          "prompt": "Entre 1960 et 2020, la population ivoirienne a été multipliée par environ ___.",
           "options": [
-            "environ 2",
-            "environ 3",
-            "environ 7",
-            "environ 26"
+            "7",
+            "2",
+            "3",
+            "26"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On divise la population de 2020 par celle de 1960 : 26,5 millions ÷ 3,8 millions ≈ 7. Le nombre 26 correspond à la population de 2020 en millions, et non au coefficient multiplicateur."
         },
         {
@@ -1655,29 +1637,27 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle part de la population ivoirienne a moins de 15 ans ?",
+          "type": "true_false",
+          "prompt": "Environ 45 % de la population ivoirienne a moins de 15 ans.",
           "options": [
-            "15 %",
-            "45 %",
-            "25 %",
-            "75 %"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "D'après le cours, 45 % des habitants ont moins de 15 ans, soit presque un sur deux. Le nombre 15 correspond à l'âge, et non au pourcentage."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est une population très jeune, atout pour la main-d'œuvre, mais charge pour l'école et l'emploi."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle charge la jeunesse de la population impose-t-elle à l'État ?",
+          "type": "fill_words",
+          "prompt": "La jeunesse de la population impose à l'État ivoirien la scolarisation et l'___ des jeunes.",
           "options": [
-            "L'exploitation du pétrole",
-            "La construction de barrages",
-            "La scolarisation et l'emploi des jeunes",
-            "La protection des lagunes"
+            "emploi",
+            "exil",
+            "isolement",
+            "abandon"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Avec 45 % de moins de 15 ans, l'État doit construire des écoles, former les jeunes, puis leur offrir un emploi et un logement. Le pétrole, les barrages et les lagunes ne sont pas liés à la structure par âge de la population."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec 45 % de moins de 15 ans, l'État doit construire des écoles, former les jeunes, puis leur offrir un emploi."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p05_q6",
@@ -1818,13 +1798,13 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Quinquennal vient du latin « quinque », qui veut dire cinq. Décennal vient de « decem », dix.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q3",
-            "type": "mcq",
-            "prompt": "Combien d'années couvre un plan quinquennal ?",
+            "type": "fill_words",
+            "prompt": "Un plan quinquennal couvre ___ ans.",
             "options": [
-              "5 ans",
-              "10 ans",
-              "4 ans",
-              "15 ans"
+              "5",
+              "10",
+              "4",
+              "15"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Un plan quinquennal dure 5 ans, par exemple 1971-1975 ou 1981-1985. Le plan de 10 ans est le plan décennal."
@@ -1883,16 +1863,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Une affirmation n'est vraie que si elle est entièrement vraie.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q6",
-            "type": "mcq",
-            "prompt": "Vrai ou faux : « L'ouverture de la Côte d'Ivoire sur l'extérieur permet seulement d'attirer la main-d'œuvre étrangère. »",
+            "type": "true_false",
+            "prompt": "L'ouverture de la Côte d'Ivoire sur l'extérieur permet seulement d'attirer la main-d'œuvre étrangère.",
             "options": [
               "Vrai",
-              "Faux",
-              "Vrai avant 1980 seulement",
-              "Vrai après 1990 seulement"
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est faux : l'ouverture attire aussi des capitaux étrangers et permet d'exporter les produits ivoiriens. Le mot « seulement » rend l'affirmation fausse."
+            "explanation": "Faux : elle apporte aussi des capitaux, une main-d'œuvre qualifiée et des débouchés pour exporter ses produits."
           }
         },
         {
@@ -1905,16 +1883,16 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Retiens la chronologie : libéralisme dirigé de 1960 à 1980, puis crise des années 1980, puis réformes.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q7",
-            "type": "mcq",
-            "prompt": "Quel événement a conduit l'État ivoirien à réorienter sa politique économique ?",
+            "type": "fill_words",
+            "prompt": "C'est la crise économique des années ___ qui a conduit l'État ivoirien à réorienter sa politique économique.",
             "options": [
-              "La crise économique des années 1980",
-              "L'indépendance de 1960",
-              "Le lancement du plan quinquennal 1971-1975",
-              "Le recensement (RGPH) de 2014"
+              "1980",
+              "1960",
+              "1990",
+              "2010"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Après une période de croissance entre 1960 et 1980, la crise économique des années 1980 pousse l'État à changer de politique économique. Les autres événements ne sont pas liés à ce changement."
+            "explanation": "Après la croissance des années 1960-1980, la crise des années 1980 pousse l'État à changer de politique : PAS, puis privatisation."
           }
         },
         {
@@ -1979,13 +1957,13 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q3",
-          "type": "mcq",
-          "prompt": "Combien d'années couvre un plan quinquennal ?",
+          "type": "fill_words",
+          "prompt": "Un plan quinquennal couvre ___ ans.",
           "options": [
-            "5 ans",
-            "10 ans",
-            "4 ans",
-            "15 ans"
+            "5",
+            "10",
+            "4",
+            "15"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Un plan quinquennal dure 5 ans, par exemple 1971-1975 ou 1981-1985. Le plan de 10 ans est le plan décennal."
@@ -2018,29 +1996,27 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q6",
-          "type": "mcq",
-          "prompt": "Vrai ou faux : « L'ouverture de la Côte d'Ivoire sur l'extérieur permet seulement d'attirer la main-d'œuvre étrangère. »",
+          "type": "true_false",
+          "prompt": "L'ouverture de la Côte d'Ivoire sur l'extérieur permet seulement d'attirer la main-d'œuvre étrangère.",
           "options": [
             "Vrai",
-            "Faux",
-            "Vrai avant 1980 seulement",
-            "Vrai après 1990 seulement"
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est faux : l'ouverture attire aussi des capitaux étrangers et permet d'exporter les produits ivoiriens. Le mot « seulement » rend l'affirmation fausse."
+          "explanation": "Faux : elle apporte aussi des capitaux, une main-d'œuvre qualifiée et des débouchés pour exporter ses produits."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_q7",
-          "type": "mcq",
-          "prompt": "Quel événement a conduit l'État ivoirien à réorienter sa politique économique ?",
+          "type": "fill_words",
+          "prompt": "C'est la crise économique des années ___ qui a conduit l'État ivoirien à réorienter sa politique économique.",
           "options": [
-            "La crise économique des années 1980",
-            "L'indépendance de 1960",
-            "Le lancement du plan quinquennal 1971-1975",
-            "Le recensement (RGPH) de 2014"
+            "1980",
+            "1960",
+            "1990",
+            "2010"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Après une période de croissance entre 1960 et 1980, la crise économique des années 1980 pousse l'État à changer de politique économique. Les autres événements ne sont pas liés à ce changement."
+          "explanation": "Après la croissance des années 1960-1980, la crise des années 1980 pousse l'État à changer de politique : PAS, puis privatisation."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p06_relier",
@@ -2098,15 +2074,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Retiens le duo : PAS = FMI + Banque mondiale, dès 1981.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q1",
-            "type": "mcq",
-            "prompt": "Avec quelles institutions la Côte d'Ivoire a-t-elle signé des programmes d'ajustement structurel (PAS) ?",
+            "type": "fill_words",
+            "prompt": "La Côte d'Ivoire a signé des programmes d'ajustement structurel (PAS) avec le FMI et la ___.",
             "options": [
-              "L'ONU et l'UNESCO",
-              "Le FMI et la Banque mondiale",
-              "La CEDEAO seule",
-              "L'Union africaine"
+              "Banque mondiale",
+              "CEDEAO",
+              "Union africaine",
+              "BCEAO"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les PAS sont conclus à partir de 1981 avec le FMI (Fonds monétaire international) et la Banque mondiale, pour relancer une économie en crise."
           }
         },
@@ -2120,15 +2096,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Ne confonds pas les dates : 1981 = premiers PAS ; 1990 = début de la privatisation.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q2",
-            "type": "mcq",
-            "prompt": "En quelle année commence le programme de privatisation en Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "Le programme de privatisation commence en Côte d'Ivoire en ___.",
             "options": [
+              "1990",
               "1960",
               "1981",
-              "2020",
-              "1990"
+              "2020"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La privatisation commence en 1990. L'année 1981 correspond aux premiers PAS, et 1960 à l'indépendance."
           }
         },
@@ -2206,16 +2182,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "Un mot absolu comme « seul » ou « toujours » rend souvent l'affirmation fausse.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q6",
-            "type": "mcq",
-            "prompt": "Parmi ces affirmations, laquelle est vraie ?",
+            "type": "true_false",
+            "prompt": "Après son désengagement, l'État ivoirien joue le rôle d'arbitre entre les acteurs économiques.",
             "options": [
-              "L'impôt est la seule source de financement des secteurs régaliens de l'État.",
-              "Les PAS ont permis, dès leur adoption, une croissance saine et durable.",
-              "L'État joue désormais le rôle d'arbitre entre les acteurs économiques.",
-              "L'ouverture sur l'extérieur permet seulement d'attirer la main-d'œuvre étrangère."
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'État est devenu arbitre entre les acteurs économiques. Les trois autres affirmations sont fausses : l'État emprunte aussi, les PAS visaient la croissance sans l'assurer tout de suite, et l'ouverture apporte aussi capitaux et débouchés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'État laisse la production au privé, garde les secteurs sociaux (écoles, hôpitaux) et arbitre entre les acteurs."
           }
         },
         {
@@ -2276,28 +2250,28 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q1",
-          "type": "mcq",
-          "prompt": "Avec quelles institutions la Côte d'Ivoire a-t-elle signé des programmes d'ajustement structurel (PAS) ?",
+          "type": "fill_words",
+          "prompt": "La Côte d'Ivoire a signé des programmes d'ajustement structurel (PAS) avec le FMI et la ___.",
           "options": [
-            "L'ONU et l'UNESCO",
-            "Le FMI et la Banque mondiale",
-            "La CEDEAO seule",
-            "L'Union africaine"
+            "Banque mondiale",
+            "CEDEAO",
+            "Union africaine",
+            "BCEAO"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les PAS sont conclus à partir de 1981 avec le FMI (Fonds monétaire international) et la Banque mondiale, pour relancer une économie en crise."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q2",
-          "type": "mcq",
-          "prompt": "En quelle année commence le programme de privatisation en Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "Le programme de privatisation commence en Côte d'Ivoire en ___.",
           "options": [
+            "1990",
             "1960",
             "1981",
-            "2020",
-            "1990"
+            "2020"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La privatisation commence en 1990. L'année 1981 correspond aux premiers PAS, et 1960 à l'indépendance."
         },
         {
@@ -2341,16 +2315,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q6",
-          "type": "mcq",
-          "prompt": "Parmi ces affirmations, laquelle est vraie ?",
+          "type": "true_false",
+          "prompt": "Après son désengagement, l'État ivoirien joue le rôle d'arbitre entre les acteurs économiques.",
           "options": [
-            "L'impôt est la seule source de financement des secteurs régaliens de l'État.",
-            "Les PAS ont permis, dès leur adoption, une croissance saine et durable.",
-            "L'État joue désormais le rôle d'arbitre entre les acteurs économiques.",
-            "L'ouverture sur l'extérieur permet seulement d'attirer la main-d'œuvre étrangère."
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'État est devenu arbitre entre les acteurs économiques. Les trois autres affirmations sont fausses : l'État emprunte aussi, les PAS visaient la croissance sans l'assurer tout de suite, et l'ouverture apporte aussi capitaux et débouchés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'État laisse la production au privé, garde les secteurs sociaux (écoles, hôpitaux) et arbitre entre les acteurs."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p07_q7",
@@ -2482,15 +2454,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "La puissance économique ivoirienne ne repose pas seulement sur la nature.\n• Fondements humains : une population jeune et nombreuse, une main-d'œuvre abondante.\n• Fondements politiques : le choix du libéralisme, l'ouverture sur l'extérieur, les réformes.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_q4",
-            "type": "mcq",
-            "prompt": "Quel argument montre que d'autres atouts que la nature expliquent le développement ivoirien ?",
+            "type": "fill_words",
+            "prompt": "Le choix du ___ et l'ouverture sur l'extérieur montrent que d'autres atouts que la nature expliquent le développement ivoirien.",
             "options": [
-              "La forêt dense du sud",
-              "Les grands fleuves du pays",
-              "Le choix du libéralisme et l'ouverture sur l'extérieur",
-              "Le relief plat"
+              "libéralisme",
+              "socialisme",
+              "communisme",
+              "collectivisme"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le libéralisme et l'ouverture sont des choix politiques. La forêt, les fleuves et le relief sont des fondements naturels."
           }
         },
@@ -2546,16 +2518,14 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "paragraphText": "Le système économique ivoirien repose sur le capitalisme (le libéralisme).\nL'État n'a pas nationalisé les entreprises : il a créé des sociétés d'État, puis il les a privatisées à partir de 1990.\nLe pétrole et le gaz sont des ressources énergétiques, pas des ressources minières.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est vraie ?",
+            "type": "true_false",
+            "prompt": "En 1960, la Côte d'Ivoire a choisi une économie collectiviste.",
             "options": [
-              "Le système économique ivoirien repose sur le capitalisme.",
-              "Depuis 1990, l'État nationalise les grandes entreprises.",
-              "Le pétrole est classé parmi les ressources minières du pays.",
-              "La Côte d'Ivoire a choisi une économie collectiviste en 1960."
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La Côte d'Ivoire a choisi le capitalisme libéral dès 1960. Depuis 1990, l'État privatise au lieu de nationaliser, et le pétrole fait partie des ressources énergétiques."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle a choisi le libéralisme (capitalisme), d'abord guidé par l'État."
           }
         },
         {
@@ -2568,15 +2538,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
           "konanTip": "« Libéralisme » + « État très présent » = libéralisme dirigé, ou capitalisme d'État.",
           "exercise": {
             "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_q8",
-            "type": "mcq",
-            "prompt": "Quel système économique se caractérise par une forte intervention de l'État dans l'économie ?",
+            "type": "fill_words",
+            "prompt": "Le capitalisme d'État, ou libéralisme ___, se caractérise par une forte intervention de l'État dans l'économie.",
             "options": [
-              "Le libéralisme pur",
-              "La privatisation",
-              "Le capitalisme d'État (libéralisme dirigé)",
-              "L'économie de marché sans État"
+              "dirigé",
+              "pur",
+              "sauvage",
+              "total"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le capitalisme d'État, pratiqué de 1960 à 1980, associe libre entreprise et forte présence de l'État (plans, sociétés d'État). Le libéralisme pur limite au contraire le rôle de l'État."
           }
         },
@@ -2655,15 +2625,15 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_q4",
-          "type": "mcq",
-          "prompt": "Quel argument montre que d'autres atouts que la nature expliquent le développement ivoirien ?",
+          "type": "fill_words",
+          "prompt": "Le choix du ___ et l'ouverture sur l'extérieur montrent que d'autres atouts que la nature expliquent le développement ivoirien.",
           "options": [
-            "La forêt dense du sud",
-            "Les grands fleuves du pays",
-            "Le choix du libéralisme et l'ouverture sur l'extérieur",
-            "Le relief plat"
+            "libéralisme",
+            "socialisme",
+            "communisme",
+            "collectivisme"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le libéralisme et l'ouverture sont des choix politiques. La forêt, les fleuves et le relief sont des fondements naturels."
         },
         {
@@ -2694,28 +2664,26 @@ export const GEO_TLE_L01_FONDEMENTS_ECONOMIE_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est vraie ?",
+          "type": "true_false",
+          "prompt": "En 1960, la Côte d'Ivoire a choisi une économie collectiviste.",
           "options": [
-            "Le système économique ivoirien repose sur le capitalisme.",
-            "Depuis 1990, l'État nationalise les grandes entreprises.",
-            "Le pétrole est classé parmi les ressources minières du pays.",
-            "La Côte d'Ivoire a choisi une économie collectiviste en 1960."
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La Côte d'Ivoire a choisi le capitalisme libéral dès 1960. Depuis 1990, l'État privatise au lieu de nationaliser, et le pétrole fait partie des ressources énergétiques."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle a choisi le libéralisme (capitalisme), d'abord guidé par l'État."
         },
         {
           "id": "terminale_hg_geographie_l01_fondements_developpement_economique_p08_q8",
-          "type": "mcq",
-          "prompt": "Quel système économique se caractérise par une forte intervention de l'État dans l'économie ?",
+          "type": "fill_words",
+          "prompt": "Le capitalisme d'État, ou libéralisme ___, se caractérise par une forte intervention de l'État dans l'économie.",
           "options": [
-            "Le libéralisme pur",
-            "La privatisation",
-            "Le capitalisme d'État (libéralisme dirigé)",
-            "L'économie de marché sans État"
+            "dirigé",
+            "pur",
+            "sauvage",
+            "total"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le capitalisme d'État, pratiqué de 1960 à 1980, associe libre entreprise et forte présence de l'État (plans, sociétés d'État). Le libéralisme pur limite au contraire le rôle de l'État."
         },
         {

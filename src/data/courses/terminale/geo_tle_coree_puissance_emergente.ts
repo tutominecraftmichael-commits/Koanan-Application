@@ -89,13 +89,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Pour caractériser un pays émergent, on identifie ses secteurs d'activités économiques.\n• Le secteur primaire regroupe l'agriculture, l'élevage et la pêche.\n• Le livre demande aussi de recueillir des données économiques sur la Corée du Sud et d'analyser l'évolution de ses indicateurs économiques.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q3",
-            "type": "mcq",
-            "prompt": "Que regroupe le secteur primaire ?",
+            "type": "fill_words",
+            "prompt": "Le secteur ___ regroupe l'agriculture, l'élevage et la pêche.",
             "options": [
-              "L'agriculture, l'élevage et la pêche",
-              "L'industrie et les services",
-              "Les banques et le commerce",
-              "Les transports et les télécommunications"
+              "primaire",
+              "secondaire",
+              "tertiaire",
+              "quaternaire"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le secteur primaire regroupe l'agriculture, l'élevage et la pêche : ce sont les activités citées dans le livre pour ce secteur."
@@ -131,16 +131,14 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Pourtant dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain.\n• Piège d'examen : ne pas croire que l'émergence coréenne repose sur des richesses naturelles : elle repose sur le capital humain.\n• L'éducation est au centre du modèle coréen, dans son organisation patriarcale et conservatrice.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q5",
-            "type": "mcq",
-            "prompt": "Dépourvue de quoi la Corée du Sud a-t-elle fait le choix d'optimiser son capital humain ?",
+            "type": "true_false",
+            "prompt": "Dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain.",
             "options": [
-              "De ressources naturelles",
-              "De capital humain",
-              "De ressources humaines",
-              "De modèle coréen"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte du livre est explicite : « Pourtant dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain. »"
+            "explanation": "Vrai : sans richesses naturelles, elle a misé sur les compétences de sa population."
           }
         },
         {
@@ -153,13 +151,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "konanTip": "Retiens les trois idées du modèle coréen : des Coréens compétents et forts, un travail tourné vers la renaissance de la nation, et le respect du groupe et de la hiérarchie.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui est au centre du modèle coréen ?",
+            "type": "fill_words",
+            "prompt": "Au centre du modèle de développement coréen se trouve l'___.",
             "options": [
-              "L'éducation",
-              "L'agriculture",
-              "La pêche",
-              "Le tourisme"
+              "éducation",
+              "agriculture",
+              "élevage",
+              "aquaculture"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le texte du livre est explicite : « L'éducation est au centre du modèle coréen » et elle a largement contribué à son développement économique."
@@ -227,13 +225,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q3",
-          "type": "mcq",
-          "prompt": "Que regroupe le secteur primaire ?",
+          "type": "fill_words",
+          "prompt": "Le secteur ___ regroupe l'agriculture, l'élevage et la pêche.",
           "options": [
-            "L'agriculture, l'élevage et la pêche",
-            "L'industrie et les services",
-            "Les banques et le commerce",
-            "Les transports et les télécommunications"
+            "primaire",
+            "secondaire",
+            "tertiaire",
+            "quaternaire"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le secteur primaire regroupe l'agriculture, l'élevage et la pêche : ce sont les activités citées dans le livre pour ce secteur."
@@ -253,26 +251,24 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q5",
-          "type": "mcq",
-          "prompt": "Dépourvue de quoi la Corée du Sud a-t-elle fait le choix d'optimiser son capital humain ?",
+          "type": "true_false",
+          "prompt": "Dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain.",
           "options": [
-            "De ressources naturelles",
-            "De capital humain",
-            "De ressources humaines",
-            "De modèle coréen"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte du livre est explicite : « Pourtant dépourvue de ressources naturelles, la Corée du Sud a fait le choix d'optimiser son capital humain. »"
+          "explanation": "Vrai : sans richesses naturelles, elle a misé sur les compétences de sa population."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p01_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui est au centre du modèle coréen ?",
+          "type": "fill_words",
+          "prompt": "Au centre du modèle de développement coréen se trouve l'___.",
           "options": [
-            "L'éducation",
-            "L'agriculture",
-            "La pêche",
-            "Le tourisme"
+            "éducation",
+            "agriculture",
+            "élevage",
+            "aquaculture"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte du livre est explicite : « L'éducation est au centre du modèle coréen » et elle a largement contribué à son développement économique."
@@ -331,13 +327,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Le processus de développement de la Corée du Sud s'est appuyé sur une stratégie de promotion de l'industrialisation par les exportations.\n• Cette stratégie s'appuie aussi sur le contrôle des importations et sur une monnaie fortement sous-évaluée.\n• L'industrie performante qui en résulte est le moteur de l'émergence coréenne.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q1",
-            "type": "mcq",
-            "prompt": "Sur quoi s'est appuyée la stratégie de développement de la Corée du Sud ?",
+            "type": "fill_words",
+            "prompt": "La stratégie de développement de la Corée du Sud s'appuie sur la promotion de l'industrialisation par les ___.",
             "options": [
-              "Sur la promotion de l'industrialisation par les exportations",
-              "Sur la promotion de l'agriculture par les importations",
-              "Sur la fermeture totale aux échanges extérieurs",
-              "Sur l'exploitation des ressources naturelles"
+              "exportations",
+              "importations",
+              "emprunts",
+              "dons"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le texte du livre est explicite : stratégie de promotion de l'industrialisation par les exportations, contrôle des importations et monnaie fortement sous-évaluée."
@@ -373,13 +369,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• La Corée du Sud est le premier producteur mondial de semi-conducteurs.\n• Elle détient aussi 40 % du marché mondial des écrans à cristaux liquides.\n• Ces deux positions montrent sa domination dans l'électronique.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q3",
-            "type": "mcq",
-            "prompt": "De quoi la Corée du Sud est-elle le premier producteur mondial ?",
+            "type": "fill_words",
+            "prompt": "La Corée du Sud est le premier producteur mondial de ___.",
             "options": [
-              "De semi-conducteurs",
-              "D'automobiles",
-              "De pétrole",
-              "De cacao"
+              "semi-conducteurs",
+              "pétrole",
+              "cacao",
+              "coton"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le livre est explicite : la Corée du Sud est le premier producteur mondial de semi-conducteurs."
@@ -394,16 +390,14 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• La Corée du Sud est un pionnier en matière de technologie de l'information et de la communication.\n• Dès 2005, elle a eu un rôle pionnier dans la télévision mobile personnelle (TMP), avec des millions d'utilisateurs.\n• Les TIC représentent environ 16 % du PIB en 2008.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q4",
-            "type": "mcq",
-            "prompt": "Quelle part du PIB les TIC représentaient-elles en 2008 ?",
+            "type": "true_false",
+            "prompt": "En 2008, les TIC représentaient environ 35,9 % du PIB sud-coréen.",
             "options": [
-              "Environ 16 %",
-              "Environ 35,9 %",
-              "Environ 24,8 %",
-              "Environ 40 %"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le livre donne environ 16 % du PIB en 2008 pour les TIC."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les TIC représentaient environ 16 % du PIB ; 35,9 % est la part de l'industrie."
           }
         },
         {
@@ -486,13 +480,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q1",
-          "type": "mcq",
-          "prompt": "Sur quoi s'est appuyée la stratégie de développement de la Corée du Sud ?",
+          "type": "fill_words",
+          "prompt": "La stratégie de développement de la Corée du Sud s'appuie sur la promotion de l'industrialisation par les ___.",
           "options": [
-            "Sur la promotion de l'industrialisation par les exportations",
-            "Sur la promotion de l'agriculture par les importations",
-            "Sur la fermeture totale aux échanges extérieurs",
-            "Sur l'exploitation des ressources naturelles"
+            "exportations",
+            "importations",
+            "emprunts",
+            "dons"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte du livre est explicite : stratégie de promotion de l'industrialisation par les exportations, contrôle des importations et monnaie fortement sous-évaluée."
@@ -512,29 +506,27 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q3",
-          "type": "mcq",
-          "prompt": "De quoi la Corée du Sud est-elle le premier producteur mondial ?",
+          "type": "fill_words",
+          "prompt": "La Corée du Sud est le premier producteur mondial de ___.",
           "options": [
-            "De semi-conducteurs",
-            "D'automobiles",
-            "De pétrole",
-            "De cacao"
+            "semi-conducteurs",
+            "pétrole",
+            "cacao",
+            "coton"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre est explicite : la Corée du Sud est le premier producteur mondial de semi-conducteurs."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q4",
-          "type": "mcq",
-          "prompt": "Quelle part du PIB les TIC représentaient-elles en 2008 ?",
+          "type": "true_false",
+          "prompt": "En 2008, les TIC représentaient environ 35,9 % du PIB sud-coréen.",
           "options": [
-            "Environ 16 %",
-            "Environ 35,9 %",
-            "Environ 24,8 %",
-            "Environ 40 %"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le livre donne environ 16 % du PIB en 2008 pour les TIC."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les TIC représentaient environ 16 % du PIB ; 35,9 % est la part de l'industrie."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p02_q5",
@@ -637,13 +629,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Grâce à son dynamisme économique, la Corée du Sud a un taux de chômage structurellement faible.\n• Il est d'environ 3,4 %.\n• Un chômage faible ne signifie pas l'absence d'inégalités : le livre relève que les inégalités sociales se creusent.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q2",
-            "type": "mcq",
-            "prompt": "Quel est le taux de chômage de la Corée du Sud ?",
+            "type": "fill_words",
+            "prompt": "Le taux de chômage de la Corée du Sud est d'environ ___ %.",
             "options": [
-              "Environ 3,4 %",
-              "Environ 35,9 %",
-              "Environ 16 %",
-              "Environ 24,8 %"
+              "3,4",
+              "16",
+              "24,8",
+              "35,9"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le livre donne un taux de chômage structurellement faible, d'environ 3,4 %."
@@ -658,13 +650,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Le revenu par habitant est passé de 100 USD en 1963 à 30 000 USD aujourd'hui.\n• Cette multiplication par 300 mesure l'ampleur de l'émergence coréenne.\n• Elle va de pair avec la croissance supérieure à la moyenne de l'OCDE.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q3",
-            "type": "mcq",
-            "prompt": "Le revenu par habitant est passé de 100 USD en 1963 à combien aujourd'hui ?",
+            "type": "fill_words",
+            "prompt": "Le revenu par habitant sud-coréen est passé de 100 USD en 1963 à environ ___ USD aujourd'hui.",
             "options": [
-              "30 000 USD",
-              "3 000 USD",
-              "300 000 USD",
-              "100 000 USD"
+              "30 000",
+              "3 000",
+              "300 000",
+              "1 000"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le livre donne 100 USD en 1963 et 30 000 USD aujourd'hui."
@@ -721,16 +713,14 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• La Corée du Sud est fortement intégrée au commerce et aux finances internationales.\n• Elle est par conséquent extrêmement vulnérable aux influences extérieures.\n• Le livre relève aussi que, malgré la baisse du taux de chômage, les inégalités sociales se creusent et les liens sociaux se détériorent.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q6",
-            "type": "mcq",
-            "prompt": "Que dit le cours de la dépendance de la croissance sud-coréenne aux exportations ?",
+            "type": "true_false",
+            "prompt": "La croissance sud-coréenne dépend fortement des exportations, car le pays est très intégré au commerce international.",
             "options": [
-              "Elle en dépend fortement, le pays étant très intégré au commerce international",
-              "Elle n'en dépend pas du tout",
-              "Elle dépend uniquement du marché intérieur",
-              "Elle dépend uniquement des importations"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre dit que la Corée du Sud est fortement intégrée au commerce et aux finances internationales et extrêmement vulnérable aux influences extérieures : sa croissance dépend donc fortement de ses exportations."
+            "explanation": "Vrai : c'est une force, mais aussi une limite du modèle, car le pays dépend de la demande mondiale."
           }
         },
         {
@@ -782,26 +772,26 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q2",
-          "type": "mcq",
-          "prompt": "Quel est le taux de chômage de la Corée du Sud ?",
+          "type": "fill_words",
+          "prompt": "Le taux de chômage de la Corée du Sud est d'environ ___ %.",
           "options": [
-            "Environ 3,4 %",
-            "Environ 35,9 %",
-            "Environ 16 %",
-            "Environ 24,8 %"
+            "3,4",
+            "16",
+            "24,8",
+            "35,9"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre donne un taux de chômage structurellement faible, d'environ 3,4 %."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q3",
-          "type": "mcq",
-          "prompt": "Le revenu par habitant est passé de 100 USD en 1963 à combien aujourd'hui ?",
+          "type": "fill_words",
+          "prompt": "Le revenu par habitant sud-coréen est passé de 100 USD en 1963 à environ ___ USD aujourd'hui.",
           "options": [
-            "30 000 USD",
-            "3 000 USD",
-            "300 000 USD",
-            "100 000 USD"
+            "30 000",
+            "3 000",
+            "300 000",
+            "1 000"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre donne 100 USD en 1963 et 30 000 USD aujourd'hui."
@@ -834,16 +824,14 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_q6",
-          "type": "mcq",
-          "prompt": "Que dit le cours de la dépendance de la croissance sud-coréenne aux exportations ?",
+          "type": "true_false",
+          "prompt": "La croissance sud-coréenne dépend fortement des exportations, car le pays est très intégré au commerce international.",
           "options": [
-            "Elle en dépend fortement, le pays étant très intégré au commerce international",
-            "Elle n'en dépend pas du tout",
-            "Elle dépend uniquement du marché intérieur",
-            "Elle dépend uniquement des importations"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre dit que la Corée du Sud est fortement intégrée au commerce et aux finances internationales et extrêmement vulnérable aux influences extérieures : sa croissance dépend donc fortement de ses exportations."
+          "explanation": "Vrai : c'est une force, mais aussi une limite du modèle, car le pays dépend de la demande mondiale."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p03_relier",
@@ -920,13 +908,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Plus de 80 % des PME font état de pénurie de main-d'œuvre.\n• La recommandation associée est d'accroître l'offre de service de l'enseignement professionnel et d'améliorer sa qualité.\n• Le gouvernement entend par ailleurs faire des PME le fer de lance de l'innovation.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q2",
-            "type": "mcq",
-            "prompt": "Quelle proportion des PME fait état de pénurie de main-d'œuvre ?",
+            "type": "fill_words",
+            "prompt": "Plus de ___ % des PME sud-coréennes font état de pénurie de main-d'œuvre.",
             "options": [
-              "Plus de 80 %",
-              "Environ 50 %",
-              "Environ 35,9 %",
-              "Moins de 20 %"
+              "80",
+              "50",
+              "20",
+              "10"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le livre donne plus de 80 % des PME en pénurie de main-d'œuvre."
@@ -962,13 +950,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• La concentration du pouvoir et de la richesse dans les grands conglomérats a généré de la corruption.\n• La recommandation associée est de punir les dirigeants d'entreprises reconnus coupables de corruption.\n• Cette concentration du pouvoir est l'une des limites du modèle sud-coréen.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q4",
-            "type": "mcq",
-            "prompt": "Que recommande le livre face à la concentration du pouvoir dans les grands conglomérats ?",
+            "type": "fill_words",
+            "prompt": "Face à la concentration du pouvoir dans les grands conglomérats, le livre recommande de punir les dirigeants d'entreprises coupables de ___.",
             "options": [
-              "Punir les dirigeants d'entreprises reconnus coupables de corruption",
-              "Revaloriser la pension de base",
-              "Accroître l'offre de service de l'enseignement professionnel",
-              "Réduire les dépenses publiques"
+              "corruption",
+              "chômage",
+              "pauvreté",
+              "retard"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le livre associe à la concentration du pouvoir dans les conglomérats la recommandation de punir les dirigeants d'entreprises reconnus coupables de corruption."
@@ -1004,16 +992,14 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
           "paragraphText": "• Jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance.\n• Un changement d'orientation est envisagé : les PME deviennent le fer de lance de l'innovation.\n• C'est ce changement de cap que le livre demande d'apprécier parmi les politiques mises en place pour résoudre les problèmes de développement.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q6",
-            "type": "mcq",
-            "prompt": "Jusqu'ici, qu'avait privilégiée la politique économique régionale sud-coréenne ?",
+            "type": "true_false",
+            "prompt": "Jusqu'ici, la politique économique régionale sud-coréenne avait surtout privilégié les PME.",
             "options": [
-              "Les grandes entreprises et l'expansion par les pôles de croissance",
-              "Les PME et les dispositifs d'aide",
-              "L'agriculture et la pêche",
-              "Les importations et la monnaie forte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le texte du livre est explicite : jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle avait privilégié les grandes entreprises et l'expansion par les pôles de croissance."
           }
         },
         {
@@ -1065,13 +1051,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q2",
-          "type": "mcq",
-          "prompt": "Quelle proportion des PME fait état de pénurie de main-d'œuvre ?",
+          "type": "fill_words",
+          "prompt": "Plus de ___ % des PME sud-coréennes font état de pénurie de main-d'œuvre.",
           "options": [
-            "Plus de 80 %",
-            "Environ 50 %",
-            "Environ 35,9 %",
-            "Moins de 20 %"
+            "80",
+            "50",
+            "20",
+            "10"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre donne plus de 80 % des PME en pénurie de main-d'œuvre."
@@ -1091,13 +1077,13 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q4",
-          "type": "mcq",
-          "prompt": "Que recommande le livre face à la concentration du pouvoir dans les grands conglomérats ?",
+          "type": "fill_words",
+          "prompt": "Face à la concentration du pouvoir dans les grands conglomérats, le livre recommande de punir les dirigeants d'entreprises coupables de ___.",
           "options": [
-            "Punir les dirigeants d'entreprises reconnus coupables de corruption",
-            "Revaloriser la pension de base",
-            "Accroître l'offre de service de l'enseignement professionnel",
-            "Réduire les dépenses publiques"
+            "corruption",
+            "chômage",
+            "pauvreté",
+            "retard"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre associe à la concentration du pouvoir dans les conglomérats la recommandation de punir les dirigeants d'entreprises reconnus coupables de corruption."
@@ -1117,16 +1103,14 @@ export const GEO_TLE_T3_L05_COREE_PUISSANCE_EMERGENTE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_q6",
-          "type": "mcq",
-          "prompt": "Jusqu'ici, qu'avait privilégiée la politique économique régionale sud-coréenne ?",
+          "type": "true_false",
+          "prompt": "Jusqu'ici, la politique économique régionale sud-coréenne avait surtout privilégié les PME.",
           "options": [
-            "Les grandes entreprises et l'expansion par les pôles de croissance",
-            "Les PME et les dispositifs d'aide",
-            "L'agriculture et la pêche",
-            "Les importations et la monnaie forte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le texte du livre est explicite : jusqu'ici, la politique économique régionale a privilégié les grandes entreprises et l'expansion par les pôles de croissance."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle avait privilégié les grandes entreprises et l'expansion par les pôles de croissance."
         },
         {
           "id": "terminale_hg_geographie_t3_l05_coree_puissance_emergente_p04_relier",

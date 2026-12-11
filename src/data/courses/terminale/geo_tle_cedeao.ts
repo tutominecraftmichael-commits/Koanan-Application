@@ -89,15 +89,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "La CEDEAO naît le 28 mai 1975 à Lagos, au Nigeria.\nL'idée avait été relancée en 1972 par les chefs d'État du Nigeria et du Togo.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q3",
-            "type": "mcq",
-            "prompt": "Quand et où la CEDEAO a-t-elle été créée ?",
+            "type": "fill_words",
+            "prompt": "La CEDEAO a été créée le 28 mai 1975 à ___.",
             "options": [
-              "Le 25 mars 1957 à Rome",
-              "En 1963 à Addis-Abeba",
-              "Le 28 mai 1957 à Abidjan",
-              "Le 28 mai 1975 à Lagos"
+              "Lagos",
+              "Abidjan",
+              "Abuja",
+              "Dakar"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La CEDEAO est créée le 28 mai 1975 à Lagos. 1957 est la date du traité de Rome (Europe)."
           }
         },
@@ -110,16 +110,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "Le PDF attribue l'idée, en 1968, au « président du Liberia William Tolbert ».\nEn 1968, le président du Liberia était William Tubman ; Tolbert ne le devient qu'en 1971.\nRetiens surtout que l'idée vient du Liberia et qu'elle aboutit en 1975.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q4",
-            "type": "mcq",
-            "prompt": "De quel pays vient l'idée d'une union de l'Afrique de l'Ouest ?",
+            "type": "true_false",
+            "prompt": "L'idée d'une union de l'Afrique de l'Ouest vient du Liberia.",
             "options": [
-              "Du Maroc",
-              "Du Liberia",
-              "De la France",
-              "De l'Afrique du Sud"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'idée a été lancée par le Liberia, puis relancée par le Nigeria et le Togo en 1972."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'idée est lancée par le Liberia, avant la création de la CEDEAO en 1975 à Lagos."
           }
         },
         {
@@ -152,15 +150,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Lusophone : qui parle portugais.\nLes deux pays lusophones de la CEDEAO sont le Cap-Vert et la Guinée-Bissau, anciennes colonies portugaises.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q6",
-            "type": "mcq",
-            "prompt": "Quels sont les pays lusophones de la CEDEAO ?",
+            "type": "fill_words",
+            "prompt": "Les pays lusophones de la CEDEAO sont le Cap-Vert et la ___.",
             "options": [
-              "Le Ghana et le Nigeria",
-              "Le Sénégal et la Gambie",
-              "La Guinée et le Mali",
-              "Le Cap-Vert et la Guinée-Bissau"
+              "Guinée-Bissau",
+              "Gambie",
+              "Guinée",
+              "Sierra Leone"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le Cap-Vert et la Guinée-Bissau parlent portugais."
           }
         },
@@ -248,29 +246,27 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q3",
-          "type": "mcq",
-          "prompt": "Quand et où la CEDEAO a-t-elle été créée ?",
+          "type": "fill_words",
+          "prompt": "La CEDEAO a été créée le 28 mai 1975 à ___.",
           "options": [
-            "Le 25 mars 1957 à Rome",
-            "En 1963 à Addis-Abeba",
-            "Le 28 mai 1957 à Abidjan",
-            "Le 28 mai 1975 à Lagos"
+            "Lagos",
+            "Abidjan",
+            "Abuja",
+            "Dakar"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La CEDEAO est créée le 28 mai 1975 à Lagos. 1957 est la date du traité de Rome (Europe)."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q4",
-          "type": "mcq",
-          "prompt": "De quel pays vient l'idée d'une union de l'Afrique de l'Ouest ?",
+          "type": "true_false",
+          "prompt": "L'idée d'une union de l'Afrique de l'Ouest vient du Liberia.",
           "options": [
-            "Du Maroc",
-            "Du Liberia",
-            "De la France",
-            "De l'Afrique du Sud"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'idée a été lancée par le Liberia, puis relancée par le Nigeria et le Togo en 1972."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'idée est lancée par le Liberia, avant la création de la CEDEAO en 1975 à Lagos."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q5",
@@ -287,15 +283,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p01_q6",
-          "type": "mcq",
-          "prompt": "Quels sont les pays lusophones de la CEDEAO ?",
+          "type": "fill_words",
+          "prompt": "Les pays lusophones de la CEDEAO sont le Cap-Vert et la ___.",
           "options": [
-            "Le Ghana et le Nigeria",
-            "Le Sénégal et la Gambie",
-            "La Guinée et le Mali",
-            "Le Cap-Vert et la Guinée-Bissau"
+            "Guinée-Bissau",
+            "Gambie",
+            "Guinée",
+            "Sierra Leone"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le Cap-Vert et la Guinée-Bissau parlent portugais."
         },
         {
@@ -364,15 +360,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Intégration sous-régionale : rapprochement progressif des économies de pays voisins jusqu'à former un seul grand espace économique.\nC'est l'objectif principal de la CEDEAO.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'objectif principal de la CEDEAO ?",
+            "type": "fill_words",
+            "prompt": "L'objectif principal de la CEDEAO est l'intégration ___.",
             "options": [
-              "La conquête militaire de nouveaux territoires",
-              "L'adhésion à l'Union européenne",
-              "L'intégration sous-régionale",
-              "La suppression des États membres"
+              "sous-régionale",
+              "militaire",
+              "européenne",
+              "coloniale"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La CEDEAO veut intégrer les économies de ses membres dans une union économique."
           }
         },
@@ -427,15 +423,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "La CEDEAO veut créer une monnaie commune, appelée ECO.\nAujourd'hui, plusieurs monnaies coexistent (franc CFA, naira, cedi…), ce qui complique les échanges.\nLa mise en place de l'ECO prend du retard.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q4",
-            "type": "mcq",
-            "prompt": "Comment s'appelle le projet de monnaie commune de la CEDEAO ?",
+            "type": "fill_words",
+            "prompt": "Le projet de monnaie commune de la CEDEAO s'appelle l'___.",
             "options": [
-              "L'euro",
-              "L'ECO",
-              "Le naira",
-              "Le dollar ouest-africain"
+              "ECO",
+              "euro",
+              "ECOMOG",
+              "UEMOA"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'ECO est la future monnaie commune de la CEDEAO, encore en préparation."
           }
         },
@@ -469,16 +465,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Égalité et interdépendance des États.\n• Non-agression entre les États.\n• Démocratie dans chaque État.\n• Règlement pacifique des différends.\n• Non-ingérence dans les affaires intérieures, sauf intervention demandée par l'État ou décidée par la Conférence des chefs d'État.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q6",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est un principe de la CEDEAO ?",
+            "type": "true_false",
+            "prompt": "La création d'une monnaie commune est un principe de la CEDEAO.",
             "options": [
-              "La non-agression entre les États membres",
-              "La création d'une monnaie commune",
-              "La construction de routes",
-              "L'harmonisation des politiques agricoles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La non-agression est une règle de conduite : c'est un principe. Les trois autres sont des objectifs."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est un objectif. Les principes sont, par exemple, la non-agression, le règlement pacifique des différends et l'égalité des États membres."
           }
         },
         {
@@ -539,15 +533,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'objectif principal de la CEDEAO ?",
+          "type": "fill_words",
+          "prompt": "L'objectif principal de la CEDEAO est l'intégration ___.",
           "options": [
-            "La conquête militaire de nouveaux territoires",
-            "L'adhésion à l'Union européenne",
-            "L'intégration sous-régionale",
-            "La suppression des États membres"
+            "sous-régionale",
+            "militaire",
+            "européenne",
+            "coloniale"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La CEDEAO veut intégrer les économies de ses membres dans une union économique."
         },
         {
@@ -578,15 +572,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q4",
-          "type": "mcq",
-          "prompt": "Comment s'appelle le projet de monnaie commune de la CEDEAO ?",
+          "type": "fill_words",
+          "prompt": "Le projet de monnaie commune de la CEDEAO s'appelle l'___.",
           "options": [
-            "L'euro",
-            "L'ECO",
-            "Le naira",
-            "Le dollar ouest-africain"
+            "ECO",
+            "euro",
+            "ECOMOG",
+            "UEMOA"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'ECO est la future monnaie commune de la CEDEAO, encore en préparation."
         },
         {
@@ -604,16 +598,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q6",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est un principe de la CEDEAO ?",
+          "type": "true_false",
+          "prompt": "La création d'une monnaie commune est un principe de la CEDEAO.",
           "options": [
-            "La non-agression entre les États membres",
-            "La création d'une monnaie commune",
-            "La construction de routes",
-            "L'harmonisation des politiques agricoles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La non-agression est une règle de conduite : c'est un principe. Les trois autres sont des objectifs."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est un objectif. Les principes sont, par exemple, la non-agression, le règlement pacifique des différends et l'égalité des États membres."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p02_q7",
@@ -724,15 +716,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Commission : elle assure l'administration quotidienne de la CEDEAO.\nSon président est nommé par la Conférence des chefs d'État pour 4 ans.\nExemple : l'Ivoirien Jean-Claude Brou l'a présidée de 2018 à 2022.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel organe assure l'administration quotidienne de la CEDEAO ?",
+            "type": "fill_words",
+            "prompt": "L'administration quotidienne de la CEDEAO est assurée par la ___.",
             "options": [
-              "La Conférence des chefs d'État",
-              "La Cour de justice",
-              "La Commission",
-              "Le Conseil économique et social"
+              "Commission",
+              "Cour de justice",
+              "Conférence",
+              "BIDC"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La Commission gère le fonctionnement de tous les jours ; la Conférence décide des grandes orientations."
           }
         },
@@ -745,15 +737,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Le Parlement de la Communauté : composé de députés des États membres, il examine les questions communes, notamment les droits de l'homme.\n• La Cour de justice (siège à Abuja) : elle veille au respect des traités et règle les différends. Les citoyens victimes de violations des droits de l'homme peuvent la saisir.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q4",
-            "type": "mcq",
-            "prompt": "Où siège la Cour de justice de la CEDEAO ?",
+            "type": "fill_words",
+            "prompt": "La Cour de justice de la CEDEAO siège à ___, au Nigeria.",
             "options": [
-              "À Lomé, au Togo",
-              "À Abidjan, en Côte d'Ivoire",
-              "À Dakar, au Sénégal",
-              "À Abuja, au Nigeria"
+              "Abuja",
+              "Lagos",
+              "Kano",
+              "Ibadan"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La Cour de justice siège à Abuja. La BIDC siège à Lomé."
           }
         },
@@ -766,16 +758,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• BIDC (Banque d'investissement et de développement de la CEDEAO) : elle finance des projets de développement et compense les pays touchés par l'implantation d'entreprises communes.\nSon siège est à Lomé, au Togo.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de la BIDC ?",
+            "type": "true_false",
+            "prompt": "La BIDC a pour rôle de financer des projets de développement dans l'espace CEDEAO.",
             "options": [
-              "Financer des projets de développement",
-              "Juger les coups d'État",
-              "Organiser les élections",
-              "Gérer la Coupe d'Afrique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La BIDC est la banque de la CEDEAO : elle finance les projets."
+            "explanation": "Vrai : la BIDC est la banque d'investissement et de développement de la CEDEAO."
           }
         },
         {
@@ -882,42 +872,40 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel organe assure l'administration quotidienne de la CEDEAO ?",
+          "type": "fill_words",
+          "prompt": "L'administration quotidienne de la CEDEAO est assurée par la ___.",
           "options": [
-            "La Conférence des chefs d'État",
-            "La Cour de justice",
-            "La Commission",
-            "Le Conseil économique et social"
+            "Commission",
+            "Cour de justice",
+            "Conférence",
+            "BIDC"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La Commission gère le fonctionnement de tous les jours ; la Conférence décide des grandes orientations."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q4",
-          "type": "mcq",
-          "prompt": "Où siège la Cour de justice de la CEDEAO ?",
+          "type": "fill_words",
+          "prompt": "La Cour de justice de la CEDEAO siège à ___, au Nigeria.",
           "options": [
-            "À Lomé, au Togo",
-            "À Abidjan, en Côte d'Ivoire",
-            "À Dakar, au Sénégal",
-            "À Abuja, au Nigeria"
+            "Abuja",
+            "Lagos",
+            "Kano",
+            "Ibadan"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La Cour de justice siège à Abuja. La BIDC siège à Lomé."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de la BIDC ?",
+          "type": "true_false",
+          "prompt": "La BIDC a pour rôle de financer des projets de développement dans l'espace CEDEAO.",
           "options": [
-            "Financer des projets de développement",
-            "Juger les coups d'État",
-            "Organiser les élections",
-            "Gérer la Coupe d'Afrique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La BIDC est la banque de la CEDEAO : elle finance les projets."
+          "explanation": "Vrai : la BIDC est la banque d'investissement et de développement de la CEDEAO."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p03_q6",
@@ -999,13 +987,13 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Or : Mali, Burkina Faso, Ghana, Côte d'Ivoire.\n• Uranium : Niger.\n• Diamant : Liberia, Sierra Leone.\n• Fer : Guinée, Liberia.\n• Phosphate : Sénégal, Togo.\n• Pétrole et gaz : Nigeria, Ghana, Côte d'Ivoire.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q1",
-            "type": "mcq",
-            "prompt": "Quel pays de l'espace CEDEAO est connu pour son uranium ?",
+            "type": "fill_words",
+            "prompt": "Dans l'espace CEDEAO, le ___ est connu pour son uranium.",
             "options": [
-              "Le Niger",
-              "Le Cap-Vert",
-              "La Gambie",
-              "Le Togo"
+              "Niger",
+              "Cap-Vert",
+              "Togo",
+              "Ghana"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le Niger est un grand producteur d'uranium. Le Togo est connu pour son phosphate."
@@ -1020,15 +1008,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "L'Afrique de l'Ouest est devenue la première région productrice d'or d'Afrique, devant l'Afrique du Sud.\nElle fournit aussi environ 10 % du manganèse et 7 % de l'uranium mondiaux.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour quel minerai l'Afrique de l'Ouest est-elle la première région d'Afrique ?",
+            "type": "fill_words",
+            "prompt": "L'Afrique de l'Ouest est la première région d'Afrique pour la production d'___.",
             "options": [
-              "Le cuivre",
-              "Le charbon",
-              "L'argent",
-              "L'or"
+              "or",
+              "argent",
+              "étain",
+              "ivoire"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'Afrique de l'Ouest est passée devant l'Afrique du Sud pour la production d'or."
           }
         },
@@ -1062,16 +1050,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "Du sud au nord : climat subéquatorial, tropical, puis sahélien.\nCette diversité permet des cultures commerciales et vivrières variées.\nL'agriculture emploie 75 % de la population rurale ; le secteur primaire domine dans la plupart des pays.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q4",
-            "type": "mcq",
-            "prompt": "Quels climats trouve-t-on dans l'espace CEDEAO ?",
+            "type": "true_false",
+            "prompt": "L'espace CEDEAO connaît uniquement un climat désertique.",
             "options": [
-              "Polaire et continental",
-              "Méditerranéen et océanique uniquement",
-              "Subéquatorial, tropical et sahélien",
-              "Uniquement désertique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Du golfe de Guinée au Sahel, on passe du climat subéquatorial au climat sahélien."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on y trouve des climats subéquatorial, tropical et sahélien."
           }
         },
         {
@@ -1173,28 +1159,28 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q1",
-          "type": "mcq",
-          "prompt": "Quel pays de l'espace CEDEAO est connu pour son uranium ?",
+          "type": "fill_words",
+          "prompt": "Dans l'espace CEDEAO, le ___ est connu pour son uranium.",
           "options": [
-            "Le Niger",
-            "Le Cap-Vert",
-            "La Gambie",
-            "Le Togo"
+            "Niger",
+            "Cap-Vert",
+            "Togo",
+            "Ghana"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le Niger est un grand producteur d'uranium. Le Togo est connu pour son phosphate."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour quel minerai l'Afrique de l'Ouest est-elle la première région d'Afrique ?",
+          "type": "fill_words",
+          "prompt": "L'Afrique de l'Ouest est la première région d'Afrique pour la production d'___.",
           "options": [
-            "Le cuivre",
-            "Le charbon",
-            "L'argent",
-            "L'or"
+            "or",
+            "argent",
+            "étain",
+            "ivoire"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'Afrique de l'Ouest est passée devant l'Afrique du Sud pour la production d'or."
         },
         {
@@ -1212,16 +1198,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q4",
-          "type": "mcq",
-          "prompt": "Quels climats trouve-t-on dans l'espace CEDEAO ?",
+          "type": "true_false",
+          "prompt": "L'espace CEDEAO connaît uniquement un climat désertique.",
           "options": [
-            "Polaire et continental",
-            "Méditerranéen et océanique uniquement",
-            "Subéquatorial, tropical et sahélien",
-            "Uniquement désertique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Du golfe de Guinée au Sahel, on passe du climat subéquatorial au climat sahélien."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on y trouve des climats subéquatorial, tropical et sahélien."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p04_q5",
@@ -1336,15 +1320,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• ECOMOG : force militaire d'interposition de la CEDEAO, chargée de rétablir la paix.\nElle est intervenue au Liberia, en Sierra Leone, en Guinée-Bissau ; une force de la CEDEAO a aussi été déployée en Côte d'Ivoire.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'ECOMOG ?",
+            "type": "fill_words",
+            "prompt": "L'___ est la force militaire d'interposition de la CEDEAO.",
             "options": [
-              "La banque de la CEDEAO",
-              "Le projet de monnaie commune",
-              "Une compétition de football",
-              "La force militaire d'interposition de la CEDEAO"
+              "ECOMOG",
+              "ECOBANK",
+              "ECO",
+              "OTAN"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'ECOMOG intervient pour séparer les belligérants et rétablir la paix."
           }
         },
@@ -1420,15 +1404,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Compétitions sportives (football) et culturelles (Miss CEDEAO).\n• Projet de « ceinture verte » : planter des arbres pour freiner l'avancée du désert.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q6",
-            "type": "mcq",
-            "prompt": "À quoi sert le projet de « ceinture verte » ?",
+            "type": "fill_words",
+            "prompt": "Le projet de « ceinture ___ » vise à freiner l'avancée du désert en plantant des arbres.",
             "options": [
-              "À construire une autoroute côtière",
-              "À protéger les frontières contre les terroristes",
-              "À freiner l'avancée du désert en plantant des arbres",
-              "À créer une monnaie commune"
+              "verte",
+              "bleue",
+              "rouge",
+              "noire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La ceinture verte est un projet environnemental contre la désertification."
           }
         },
@@ -1441,16 +1425,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "En 2013-2014, le virus Ebola frappe la Guinée, la Sierra Leone et le Liberia.\nLes chefs d'État de la CEDEAO se mobilisent ensemble.\nC'est un exemple de solidarité régionale.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q7",
-            "type": "mcq",
-            "prompt": "Que montre la mobilisation de la CEDEAO contre Ebola en 2013-2014 ?",
+            "type": "true_false",
+            "prompt": "La mobilisation de la CEDEAO contre Ebola en 2013-2014 montre la solidarité entre les États membres.",
             "options": [
-              "La fin de la CEDEAO",
-              "La solidarité entre les États membres",
-              "L'absence de coopération",
-              "Une guerre entre États membres"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Face à l'épidémie, les États ont agi ensemble : c'est la solidarité régionale."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : face à l'épidémie, les États membres se sont entraidés."
           }
         },
         {
@@ -1502,15 +1484,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'ECOMOG ?",
+          "type": "fill_words",
+          "prompt": "L'___ est la force militaire d'interposition de la CEDEAO.",
           "options": [
-            "La banque de la CEDEAO",
-            "Le projet de monnaie commune",
-            "Une compétition de football",
-            "La force militaire d'interposition de la CEDEAO"
+            "ECOMOG",
+            "ECOBANK",
+            "ECO",
+            "OTAN"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'ECOMOG intervient pour séparer les belligérants et rétablir la paix."
         },
         {
@@ -1554,29 +1536,27 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q6",
-          "type": "mcq",
-          "prompt": "À quoi sert le projet de « ceinture verte » ?",
+          "type": "fill_words",
+          "prompt": "Le projet de « ceinture ___ » vise à freiner l'avancée du désert en plantant des arbres.",
           "options": [
-            "À construire une autoroute côtière",
-            "À protéger les frontières contre les terroristes",
-            "À freiner l'avancée du désert en plantant des arbres",
-            "À créer une monnaie commune"
+            "verte",
+            "bleue",
+            "rouge",
+            "noire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La ceinture verte est un projet environnemental contre la désertification."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p05_q7",
-          "type": "mcq",
-          "prompt": "Que montre la mobilisation de la CEDEAO contre Ebola en 2013-2014 ?",
+          "type": "true_false",
+          "prompt": "La mobilisation de la CEDEAO contre Ebola en 2013-2014 montre la solidarité entre les États membres.",
           "options": [
-            "La fin de la CEDEAO",
-            "La solidarité entre les États membres",
-            "L'absence de coopération",
-            "Une guerre entre États membres"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Face à l'épidémie, les États ont agi ensemble : c'est la solidarité régionale."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : face à l'épidémie, les États membres se sont entraidés."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p05_relier",
@@ -1653,13 +1633,13 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "• Côte d'Ivoire, décembre 1999 : le général Robert Guéï.\n• Guinée, décembre 2008 : le capitaine Moussa Dadis Camara.\n• Burkina Faso, septembre 2015 : le général Diendéré.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q2",
-            "type": "mcq",
-            "prompt": "Quel coup d'État a eu lieu en Côte d'Ivoire en décembre 1999 ?",
+            "type": "fill_words",
+            "prompt": "En décembre 1999, la Côte d'Ivoire connaît le coup d'État du général Robert ___.",
             "options": [
-              "Celui du général Robert Guéï",
-              "Celui du capitaine Dadis Camara",
-              "Celui du général Diendéré",
-              "Il n'y en a pas eu"
+              "Guéï",
+              "Diendéré",
+              "Camara",
+              "Konaté"
             ],
             "correctAnswerIndex": 0,
             "explanation": "En décembre 1999, le général Robert Guéï prend le pouvoir en Côte d'Ivoire."
@@ -1674,15 +1654,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "Les mouvements terroristes progressent au Mali, au Burkina Faso, au Niger et au Nigeria.\nL'ECOMOG se montre peu efficace face à eux.\nDes forces extérieures sont appelées (G5 Sahel).",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelle menace progresse dans plusieurs pays de l'espace CEDEAO ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est une menace qui progresse dans plusieurs pays de l'espace CEDEAO.",
             "options": [
-              "La neige",
-              "Le terrorisme",
-              "L'inflation zéro",
-              "Le vieillissement de la population"
+              "terrorisme",
+              "tourisme",
+              "commerce",
+              "reboisement"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le terrorisme frappe surtout le Sahel et le nord du Nigeria, et l'ECOMOG peine à y répondre."
           }
         },
@@ -1716,16 +1696,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "Le commerce entre pays de la CEDEAO n'atteint qu'environ 11 % de leurs échanges.\nL'essentiel du commerce se fait avec des pays extérieurs à la région.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q5",
-            "type": "mcq",
-            "prompt": "Que montre le chiffre d'environ 11 % d'échanges entre pays de la CEDEAO ?",
+            "type": "true_false",
+            "prompt": "Avec environ 11 % d'échanges entre eux, les pays de la CEDEAO commercent surtout entre eux.",
             "options": [
-              "Que l'intégration économique est achevée",
-              "Que les pays membres ne commercent qu'entre eux",
-              "Que la CEDEAO n'a pas de frontières",
-              "Que les pays membres commercent surtout avec l'extérieur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec seulement 11 % d'échanges internes, l'intégration économique reste faible."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : 11 % seulement de leurs échanges se font entre eux ; ils commercent surtout avec l'extérieur."
           }
         },
         {
@@ -1819,28 +1797,28 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q2",
-          "type": "mcq",
-          "prompt": "Quel coup d'État a eu lieu en Côte d'Ivoire en décembre 1999 ?",
+          "type": "fill_words",
+          "prompt": "En décembre 1999, la Côte d'Ivoire connaît le coup d'État du général Robert ___.",
           "options": [
-            "Celui du général Robert Guéï",
-            "Celui du capitaine Dadis Camara",
-            "Celui du général Diendéré",
-            "Il n'y en a pas eu"
+            "Guéï",
+            "Diendéré",
+            "Camara",
+            "Konaté"
           ],
           "correctAnswerIndex": 0,
           "explanation": "En décembre 1999, le général Robert Guéï prend le pouvoir en Côte d'Ivoire."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelle menace progresse dans plusieurs pays de l'espace CEDEAO ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est une menace qui progresse dans plusieurs pays de l'espace CEDEAO.",
           "options": [
-            "La neige",
-            "Le terrorisme",
-            "L'inflation zéro",
-            "Le vieillissement de la population"
+            "terrorisme",
+            "tourisme",
+            "commerce",
+            "reboisement"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le terrorisme frappe surtout le Sahel et le nord du Nigeria, et l'ECOMOG peine à y répondre."
         },
         {
@@ -1858,16 +1836,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q5",
-          "type": "mcq",
-          "prompt": "Que montre le chiffre d'environ 11 % d'échanges entre pays de la CEDEAO ?",
+          "type": "true_false",
+          "prompt": "Avec environ 11 % d'échanges entre eux, les pays de la CEDEAO commercent surtout entre eux.",
           "options": [
-            "Que l'intégration économique est achevée",
-            "Que les pays membres ne commercent qu'entre eux",
-            "Que la CEDEAO n'a pas de frontières",
-            "Que les pays membres commercent surtout avec l'extérieur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec seulement 11 % d'échanges internes, l'intégration économique reste faible."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : 11 % seulement de leurs échanges se font entre eux ; ils commercent surtout avec l'extérieur."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p06_q6",
@@ -1990,16 +1966,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "« La CEDEAO a dénié toute légitimité aux putschistes et fermé les frontières avec le Mali. »\nExplication : elle ne reconnaît pas le pouvoir militaire et isole le pays en arrêtant les échanges et les transferts d'argent.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q3",
-            "type": "mcq",
-            "prompt": "Que signifie « la CEDEAO a dénié toute légitimité aux putschistes » ?",
+            "type": "true_false",
+            "prompt": "« La CEDEAO a dénié toute légitimité aux putschistes » signifie qu'elle ne reconnaît pas le pouvoir des militaires qui l'ont pris par la force.",
             "options": [
-              "Elle soutient les militaires au pouvoir",
-              "Elle ne reconnaît pas le pouvoir des militaires qui ont pris le pouvoir par la force",
-              "Elle approuve le coup d'État",
-              "Elle organise une fête au Mali"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un pouvoir pris par un coup d'État n'est pas reconnu comme légitime par la CEDEAO."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dénier la légitimité, c'est refuser de reconnaître un pouvoir pris par un coup d'État."
           }
         },
         {
@@ -2032,15 +2006,15 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "« L'intégration est-elle possible avec des conflits armés permanents ? »\nArgument clé : sans paix, pas d'échanges, pas d'investissements, pas de libre circulation.\nLa paix est donc une condition de l'intégration économique.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi les conflits armés freinent-ils l'intégration économique ?",
+            "type": "fill_words",
+            "prompt": "Les conflits armés freinent l'intégration car ils empêchent les échanges, la circulation et les ___.",
             "options": [
-              "Ils augmentent toujours le commerce régional",
-              "Ils renforcent la monnaie commune",
-              "Ils n'ont aucun effet sur l'économie",
-              "Ils empêchent les échanges, la circulation et les investissements"
+              "investissements",
+              "frontières",
+              "impôts",
+              "élections"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'insécurité fait fuir les investisseurs et bloque les routes et les échanges."
           }
         },
@@ -2053,16 +2027,16 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
           "paragraphText": "« Dans la région se côtoient une richesse naturelle et une pauvreté sociale élevée. »\n• Richesse : or, pétrole, uranium, terres agricoles.\n• Pauvreté : faibles revenus de la majorité, écarts importants entre élites et masses.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q6",
-            "type": "mcq",
-            "prompt": "Quel exemple illustre « une richesse naturelle » de la région ?",
+            "type": "fill_words",
+            "prompt": "L'or du Ghana et du ___ est un exemple de richesse naturelle de l'Afrique de l'Ouest.",
             "options": [
-              "Le chômage des jeunes",
-              "L'immigration clandestine",
-              "L'or du Ghana et du Mali",
-              "L'analphabétisme"
+              "Mali",
+              "Cap-Vert",
+              "Gambie",
+              "Togo"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'or est une richesse naturelle ; les trois autres illustrent la pauvreté sociale."
+            "correctAnswerIndex": 0,
+            "explanation": "Le Ghana et le Mali sont de grands producteurs d'or : c'est une richesse naturelle de la région."
           }
         },
         {
@@ -2127,16 +2101,14 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q3",
-          "type": "mcq",
-          "prompt": "Que signifie « la CEDEAO a dénié toute légitimité aux putschistes » ?",
+          "type": "true_false",
+          "prompt": "« La CEDEAO a dénié toute légitimité aux putschistes » signifie qu'elle ne reconnaît pas le pouvoir des militaires qui l'ont pris par la force.",
           "options": [
-            "Elle soutient les militaires au pouvoir",
-            "Elle ne reconnaît pas le pouvoir des militaires qui ont pris le pouvoir par la force",
-            "Elle approuve le coup d'État",
-            "Elle organise une fête au Mali"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un pouvoir pris par un coup d'État n'est pas reconnu comme légitime par la CEDEAO."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dénier la légitimité, c'est refuser de reconnaître un pouvoir pris par un coup d'État."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q4",
@@ -2153,29 +2125,29 @@ export const GEO_TLE_T3_L01_CEDEAO: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi les conflits armés freinent-ils l'intégration économique ?",
+          "type": "fill_words",
+          "prompt": "Les conflits armés freinent l'intégration car ils empêchent les échanges, la circulation et les ___.",
           "options": [
-            "Ils augmentent toujours le commerce régional",
-            "Ils renforcent la monnaie commune",
-            "Ils n'ont aucun effet sur l'économie",
-            "Ils empêchent les échanges, la circulation et les investissements"
+            "investissements",
+            "frontières",
+            "impôts",
+            "élections"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'insécurité fait fuir les investisseurs et bloque les routes et les échanges."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p07_q6",
-          "type": "mcq",
-          "prompt": "Quel exemple illustre « une richesse naturelle » de la région ?",
+          "type": "fill_words",
+          "prompt": "L'or du Ghana et du ___ est un exemple de richesse naturelle de l'Afrique de l'Ouest.",
           "options": [
-            "Le chômage des jeunes",
-            "L'immigration clandestine",
-            "L'or du Ghana et du Mali",
-            "L'analphabétisme"
+            "Mali",
+            "Cap-Vert",
+            "Gambie",
+            "Togo"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'or est une richesse naturelle ; les trois autres illustrent la pauvreté sociale."
+          "correctAnswerIndex": 0,
+          "explanation": "Le Ghana et le Mali sont de grands producteurs d'or : c'est une richesse naturelle de la région."
         },
         {
           "id": "terminale_hg_geographie_t3_l01_cedeao_p07_relier",

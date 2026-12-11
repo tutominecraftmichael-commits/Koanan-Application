@@ -47,15 +47,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "L'Organisation de l'unité africaine (OUA) est créée le 25 mai 1963 à Addis-Abeba (Éthiopie).\nElle veut unir des États africains jeunes, morcelés et fragiles.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q1",
-            "type": "mcq",
-            "prompt": "Quand et où l'OUA est-elle créée ?",
+            "type": "fill_words",
+            "prompt": "L'OUA est créée le 25 mai 1963 à ___.",
             "options": [
-              "Le 9 juillet 2002 à Durban",
-              "Le 28 mai 1975 à Lagos",
-              "Le 25 mai 1963 à Addis-Abeba",
-              "En septembre 1999 à Syrte"
+              "Addis-Abeba",
+              "Durban",
+              "Syrte",
+              "Lagos"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "OUA : 25 mai 1963, Addis-Abeba. Durban 2002 : UA ; Lagos 1975 : CEDEAO."
           }
         },
@@ -111,16 +111,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "konanTip": "Syrte décide ; Durban crée.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est juste ?",
+            "type": "true_false",
+            "prompt": "Le sommet de Syrte, en 1999, crée officiellement l'Union africaine.",
             "options": [
-              "Le sommet de Syrte crée officiellement l'UA",
-              "L'UA a été officiellement créée en juillet 2002",
-              "L'UA a été créée en 1963",
-              "L'UA remplace la CEDEAO"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'UA est lancée à Durban en juillet 2002 ; Syrte n'a fait que décider sa création."
+            "explanation": "Faux : Syrte (1999) lance l'idée ; l'UA est créée officiellement au sommet de Durban, le 9 juillet 2002."
           }
         },
         {
@@ -153,15 +151,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Panafricanisme : idée selon laquelle les peuples africains doivent s'unir pour être plus forts.\nL'OUA puis l'UA sont nées de cet idéal d'« unité africaine ».",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q6",
-            "type": "mcq",
-            "prompt": "Quel idéal est à l'origine de l'OUA et de l'UA ?",
+            "type": "fill_words",
+            "prompt": "L'idéal à l'origine de l'OUA et de l'UA est le ___.",
             "options": [
-              "Le colonialisme",
-              "Le communisme",
-              "L'isolement des États",
-              "Le panafricanisme"
+              "panafricanisme",
+              "colonialisme",
+              "communisme",
+              "capitalisme"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le panafricanisme vise l'unité et la solidarité des peuples africains."
           }
         },
@@ -201,15 +199,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q1",
-          "type": "mcq",
-          "prompt": "Quand et où l'OUA est-elle créée ?",
+          "type": "fill_words",
+          "prompt": "L'OUA est créée le 25 mai 1963 à ___.",
           "options": [
-            "Le 9 juillet 2002 à Durban",
-            "Le 28 mai 1975 à Lagos",
-            "Le 25 mai 1963 à Addis-Abeba",
-            "En septembre 1999 à Syrte"
+            "Addis-Abeba",
+            "Durban",
+            "Syrte",
+            "Lagos"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "OUA : 25 mai 1963, Addis-Abeba. Durban 2002 : UA ; Lagos 1975 : CEDEAO."
         },
         {
@@ -240,16 +238,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est juste ?",
+          "type": "true_false",
+          "prompt": "Le sommet de Syrte, en 1999, crée officiellement l'Union africaine.",
           "options": [
-            "Le sommet de Syrte crée officiellement l'UA",
-            "L'UA a été officiellement créée en juillet 2002",
-            "L'UA a été créée en 1963",
-            "L'UA remplace la CEDEAO"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'UA est lancée à Durban en juillet 2002 ; Syrte n'a fait que décider sa création."
+          "explanation": "Faux : Syrte (1999) lance l'idée ; l'UA est créée officiellement au sommet de Durban, le 9 juillet 2002."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q5",
@@ -266,15 +262,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p01_q6",
-          "type": "mcq",
-          "prompt": "Quel idéal est à l'origine de l'OUA et de l'UA ?",
+          "type": "fill_words",
+          "prompt": "L'idéal à l'origine de l'OUA et de l'UA est le ___.",
           "options": [
-            "Le colonialisme",
-            "Le communisme",
-            "L'isolement des États",
-            "Le panafricanisme"
+            "panafricanisme",
+            "colonialisme",
+            "communisme",
+            "capitalisme"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le panafricanisme vise l'unité et la solidarité des peuples africains."
         },
         {
@@ -351,15 +347,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Promouvoir la démocratie, la bonne gouvernance et les droits de l'homme.\n• Défendre des positions communes dans les négociations internationales.\n• Promouvoir un développement durable et la recherche scientifique.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces objectifs concerne la vie politique des États ?",
+            "type": "fill_words",
+            "prompt": "Dans la vie politique des États, l'UA veut promouvoir la démocratie et la bonne ___.",
             "options": [
-              "Promouvoir la recherche scientifique",
-              "Développer l'économie durable",
-              "Promouvoir la démocratie et la bonne gouvernance",
-              "Construire des routes"
+              "gouvernance",
+              "conquête",
+              "monarchie",
+              "censure"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Démocratie, bonne gouvernance et droits de l'homme visent la vie politique."
           }
         },
@@ -393,16 +389,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Règlement pacifique des conflits.\n• Égalité et souveraineté des États.\n• Non-ingérence dans les affaires internes.\n• Rejet des changements anticonstitutionnels de gouvernement (coups d'État).\n• Interdiction du recours à la force entre États.\n• Respect des frontières héritées de la colonisation.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est un principe de l'UA ?",
+            "type": "true_false",
+            "prompt": "Le rejet des coups d'État est un principe de l'Union africaine.",
             "options": [
-              "La conquête de nouveaux territoires",
-              "La modification libre des frontières",
-              "Le rejet des coups d'État",
-              "Le recours à la force entre États"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'UA condamne les changements anticonstitutionnels de gouvernement."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'UA rejette les changements de pouvoir anticonstitutionnels."
           }
         },
         {
@@ -436,13 +430,13 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "L'UA impose le respect des frontières héritées de la colonisation.\nObjectif : éviter les guerres entre États qui voudraient redessiner les frontières.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi l'UA impose-t-elle le respect des frontières héritées de la colonisation ?",
+            "type": "fill_words",
+            "prompt": "L'UA impose le respect des frontières héritées de la colonisation pour éviter des ___ entre États.",
             "options": [
-              "Pour éviter des guerres entre États",
-              "Pour agrandir certains pays",
-              "Pour revenir aux royaumes précoloniaux",
-              "Pour supprimer les frontières"
+              "guerres",
+              "échanges",
+              "mariages",
+              "alliances"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Remettre en cause les frontières risquerait de provoquer des conflits partout en Afrique."
@@ -497,15 +491,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces objectifs concerne la vie politique des États ?",
+          "type": "fill_words",
+          "prompt": "Dans la vie politique des États, l'UA veut promouvoir la démocratie et la bonne ___.",
           "options": [
-            "Promouvoir la recherche scientifique",
-            "Développer l'économie durable",
-            "Promouvoir la démocratie et la bonne gouvernance",
-            "Construire des routes"
+            "gouvernance",
+            "conquête",
+            "monarchie",
+            "censure"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Démocratie, bonne gouvernance et droits de l'homme visent la vie politique."
         },
         {
@@ -523,16 +517,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est un principe de l'UA ?",
+          "type": "true_false",
+          "prompt": "Le rejet des coups d'État est un principe de l'Union africaine.",
           "options": [
-            "La conquête de nouveaux territoires",
-            "La modification libre des frontières",
-            "Le rejet des coups d'État",
-            "Le recours à la force entre États"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'UA condamne les changements anticonstitutionnels de gouvernement."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'UA rejette les changements de pouvoir anticonstitutionnels."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q5",
@@ -549,13 +541,13 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p02_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi l'UA impose-t-elle le respect des frontières héritées de la colonisation ?",
+          "type": "fill_words",
+          "prompt": "L'UA impose le respect des frontières héritées de la colonisation pour éviter des ___ entre États.",
           "options": [
-            "Pour éviter des guerres entre États",
-            "Pour agrandir certains pays",
-            "Pour revenir aux royaumes précoloniaux",
-            "Pour supprimer les frontières"
+            "guerres",
+            "échanges",
+            "mariages",
+            "alliances"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Remettre en cause les frontières risquerait de provoquer des conflits partout en Afrique."
@@ -613,13 +605,13 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Conférence de l'Union : organe suprême de l'UA, qui réunit les chefs d'État et de gouvernement.\nElle se réunit au moins une fois par an, définit les politiques communes, adopte le budget et nomme les responsables des autres organes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'organe suprême de l'Union africaine ?",
+            "type": "fill_words",
+            "prompt": "L'organe suprême de l'Union africaine est la ___ de l'Union.",
             "options": [
-              "La Conférence de l'Union",
-              "La Commission",
-              "Le Parlement panafricain",
-              "Le Conseil de paix et de sécurité"
+              "Conférence",
+              "Commission",
+              "Cour",
+              "Banque"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La Conférence des chefs d'État est l'organe suprême."
@@ -634,16 +626,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "La présidence de la Conférence est assurée pendant un an par un chef d'État élu par ses pairs.\nExemples : Idriss Déby (Tchad) en 2016, Paul Kagame (Rwanda) en 2018.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour combien de temps le président de la Conférence de l'Union est-il élu ?",
+            "type": "true_false",
+            "prompt": "Le président de la Conférence de l'Union est élu pour cinq ans.",
             "options": [
-              "Cinq ans",
-              "Un an",
-              "Dix ans",
-              "À vie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La présidence de la Conférence change chaque année."
+            "explanation": "Faux : il est élu pour un an (présidence tournante)."
           }
         },
         {
@@ -718,15 +708,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Le Parlement panafricain réunit 5 représentants par pays, désignés par les parlements nationaux.\nIl siège en Afrique du Sud (Midrand).\nIl doit à terme avoir un vrai pouvoir législatif et associer les peuples à l'intégration.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q6",
-            "type": "mcq",
-            "prompt": "Où siège le Parlement panafricain ?",
+            "type": "fill_words",
+            "prompt": "Le Parlement panafricain siège en ___.",
             "options": [
-              "En Éthiopie",
-              "Au Nigeria",
-              "En Côte d'Ivoire",
-              "En Afrique du Sud"
+              "Afrique du Sud",
+              "Éthiopie",
+              "Égypte",
+              "Ouganda"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le Parlement panafricain siège à Midrand, en Afrique du Sud."
           }
         },
@@ -766,29 +756,27 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'organe suprême de l'Union africaine ?",
+          "type": "fill_words",
+          "prompt": "L'organe suprême de l'Union africaine est la ___ de l'Union.",
           "options": [
-            "La Conférence de l'Union",
-            "La Commission",
-            "Le Parlement panafricain",
-            "Le Conseil de paix et de sécurité"
+            "Conférence",
+            "Commission",
+            "Cour",
+            "Banque"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La Conférence des chefs d'État est l'organe suprême."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour combien de temps le président de la Conférence de l'Union est-il élu ?",
+          "type": "true_false",
+          "prompt": "Le président de la Conférence de l'Union est élu pour cinq ans.",
           "options": [
-            "Cinq ans",
-            "Un an",
-            "Dix ans",
-            "À vie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La présidence de la Conférence change chaque année."
+          "explanation": "Faux : il est élu pour un an (présidence tournante)."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q3",
@@ -831,15 +819,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p03_q6",
-          "type": "mcq",
-          "prompt": "Où siège le Parlement panafricain ?",
+          "type": "fill_words",
+          "prompt": "Le Parlement panafricain siège en ___.",
           "options": [
-            "En Éthiopie",
-            "Au Nigeria",
-            "En Côte d'Ivoire",
-            "En Afrique du Sud"
+            "Afrique du Sud",
+            "Éthiopie",
+            "Égypte",
+            "Ouganda"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le Parlement panafricain siège à Midrand, en Afrique du Sud."
         },
         {
@@ -917,15 +905,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Les comités techniques spécialisés :\n• préparent les projets et programmes de l'Union pour le Conseil exécutif ;\n• suivent et évaluent l'application des décisions.\nIls jouent un rôle de conseil et d'appui.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel est le rôle des comités techniques spécialisés ?",
+            "type": "fill_words",
+            "prompt": "Les comités techniques spécialisés de l'UA préparent les ___ et suivent l'application des décisions.",
             "options": [
-              "Élire les chefs d'État",
-              "Préparer les programmes et suivre l'application des décisions",
-              "Juger les crimes contre l'humanité",
-              "Commander les armées africaines"
+              "programmes",
+              "élections",
+              "guerres",
+              "procès"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les comités techniques conseillent et suivent la mise en œuvre."
           }
         },
@@ -980,15 +968,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• ECOSOCC (Conseil économique, social et culturel) : organe consultatif qui donne des avis sur les questions économiques, sociales et culturelles.\nIl associe la société civile africaine.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la nature de l'ECOSOCC ?",
+            "type": "fill_words",
+            "prompt": "L'ECOSOCC est un organe ___ de l'Union africaine.",
             "options": [
-              "Un organe judiciaire",
-              "L'organe suprême de décision",
-              "Une banque",
-              "Un organe consultatif"
+              "consultatif",
+              "judiciaire",
+              "financier",
+              "militaire"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'ECOSOCC donne des avis ; il ne décide pas."
           }
         },
@@ -1001,16 +989,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Commission africaine des droits de l'homme et des peuples (quasi judiciaire).\n• Cour africaine des droits de l'homme et des peuples.\n• Commission de l'UA pour le droit international.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q6",
-            "type": "mcq",
-            "prompt": "Lequel de ces organes est judiciaire ?",
+            "type": "true_false",
+            "prompt": "La Cour africaine des droits de l'homme et des peuples est un organe judiciaire de l'UA.",
             "options": [
-              "Le Fonds monétaire africain",
-              "La Commission de l'Union",
-              "La Cour africaine des droits de l'homme et des peuples",
-              "Le Comité des représentants permanents"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La Cour africaine juge les violations des droits de l'homme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est l'organe judiciaire de l'Union africaine."
           }
         },
         {
@@ -1062,15 +1048,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel est le rôle des comités techniques spécialisés ?",
+          "type": "fill_words",
+          "prompt": "Les comités techniques spécialisés de l'UA préparent les ___ et suivent l'application des décisions.",
           "options": [
-            "Élire les chefs d'État",
-            "Préparer les programmes et suivre l'application des décisions",
-            "Juger les crimes contre l'humanité",
-            "Commander les armées africaines"
+            "programmes",
+            "élections",
+            "guerres",
+            "procès"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les comités techniques conseillent et suivent la mise en œuvre."
         },
         {
@@ -1101,29 +1087,27 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la nature de l'ECOSOCC ?",
+          "type": "fill_words",
+          "prompt": "L'ECOSOCC est un organe ___ de l'Union africaine.",
           "options": [
-            "Un organe judiciaire",
-            "L'organe suprême de décision",
-            "Une banque",
-            "Un organe consultatif"
+            "consultatif",
+            "judiciaire",
+            "financier",
+            "militaire"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'ECOSOCC donne des avis ; il ne décide pas."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_q6",
-          "type": "mcq",
-          "prompt": "Lequel de ces organes est judiciaire ?",
+          "type": "true_false",
+          "prompt": "La Cour africaine des droits de l'homme et des peuples est un organe judiciaire de l'UA.",
           "options": [
-            "Le Fonds monétaire africain",
-            "La Commission de l'Union",
-            "La Cour africaine des droits de l'homme et des peuples",
-            "Le Comité des représentants permanents"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La Cour africaine juge les violations des droits de l'homme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est l'organe judiciaire de l'Union africaine."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p04_relier",
@@ -1178,15 +1162,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Grâce au Conseil de paix et de sécurité, l'UA est intervenue :\n• dans la crise politico-militaire ivoirienne ;\n• au Darfour (Soudan) et en Somalie ;\n• pour désarmer d'anciennes milices au Congo.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans quelle région l'UA a-t-elle déployé des soldats ?",
+            "type": "fill_words",
+            "prompt": "L'Union africaine a déployé des soldats au ___.",
             "options": [
-              "Au Groenland",
-              "En Amérique du Sud",
-              "Au Darfour",
-              "En Europe de l'Est"
+              "Darfour",
+              "Portugal",
+              "Japon",
+              "Mexique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'UA a déployé des soldats au Darfour et en Somalie."
           }
         },
@@ -1241,16 +1225,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• NEPAD (Nouveau partenariat pour le développement de l'Afrique) : programme africain de développement lancé en 2001.\nL'UA l'a adopté et intégré à ses actions.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le NEPAD ?",
+            "type": "true_false",
+            "prompt": "Le NEPAD est une force militaire africaine.",
             "options": [
-              "Une force militaire africaine",
-              "Un programme africain de développement adopté par l'UA",
-              "Le parlement de l'UA",
-              "Une monnaie africaine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le NEPAD est le grand programme de développement repris par l'UA."
+            "explanation": "Faux : le NEPAD est un programme africain de développement adopté par l'UA."
           }
         },
         {
@@ -1283,15 +1265,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• ZLECAf (Zone de libre-échange continentale africaine) : grand marché commun africain voulu par l'UA.\nL'accord est entré en vigueur en 2019 et les premiers échanges ont commencé en janvier 2021.\nSon but : augmenter le commerce entre pays africains, encore faible.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q6",
-            "type": "mcq",
-            "prompt": "Quel est le but de la ZLECAf ?",
+            "type": "fill_words",
+            "prompt": "La ZLECAf vise à augmenter le ___ entre pays africains.",
             "options": [
-              "Créer une armée africaine",
-              "Fermer les frontières africaines",
-              "Remplacer l'UA",
-              "Augmenter le commerce entre pays africains"
+              "commerce",
+              "conflit",
+              "chômage",
+              "isolement"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La ZLECAf veut développer les échanges à l'intérieur du continent."
           }
         },
@@ -1331,15 +1313,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans quelle région l'UA a-t-elle déployé des soldats ?",
+          "type": "fill_words",
+          "prompt": "L'Union africaine a déployé des soldats au ___.",
           "options": [
-            "Au Groenland",
-            "En Amérique du Sud",
-            "Au Darfour",
-            "En Europe de l'Est"
+            "Darfour",
+            "Portugal",
+            "Japon",
+            "Mexique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'UA a déployé des soldats au Darfour et en Somalie."
         },
         {
@@ -1370,16 +1352,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le NEPAD ?",
+          "type": "true_false",
+          "prompt": "Le NEPAD est une force militaire africaine.",
           "options": [
-            "Une force militaire africaine",
-            "Un programme africain de développement adopté par l'UA",
-            "Le parlement de l'UA",
-            "Une monnaie africaine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le NEPAD est le grand programme de développement repris par l'UA."
+          "explanation": "Faux : le NEPAD est un programme africain de développement adopté par l'UA."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q5",
@@ -1396,15 +1376,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p05_q6",
-          "type": "mcq",
-          "prompt": "Quel est le but de la ZLECAf ?",
+          "type": "fill_words",
+          "prompt": "La ZLECAf vise à augmenter le ___ entre pays africains.",
           "options": [
-            "Créer une armée africaine",
-            "Fermer les frontières africaines",
-            "Remplacer l'UA",
-            "Augmenter le commerce entre pays africains"
+            "commerce",
+            "conflit",
+            "chômage",
+            "isolement"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La ZLECAf veut développer les échanges à l'intérieur du continent."
         },
         {
@@ -1503,15 +1483,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Une grande partie du budget de l'UA vient de l'extérieur du continent.\nLe PDF donne deux chiffres différents (95 % dans le cours, 80 % dans un exercice) : retiens que la dépendance est très forte.\nExemple : le siège de l'UA à Addis-Abeba a été construit et offert par la Chine.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q3",
-            "type": "mcq",
-            "prompt": "Qui a financé la construction du siège de l'UA à Addis-Abeba ?",
+            "type": "fill_words",
+            "prompt": "Le siège de l'UA à Addis-Abeba a été construit grâce à un financement de la ___.",
             "options": [
-              "La France",
-              "Les États-Unis",
-              "L'Afrique du Sud",
-              "La Chine"
+              "Chine",
+              "France",
+              "Russie",
+              "Turquie"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le siège, inauguré en 2012, a été offert par la Chine : symbole de la dépendance de l'UA."
           }
         },
@@ -1524,16 +1504,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Beaucoup d'États ne paient pas leur cotisation à temps.\nEn 2012, seulement 17 pays étaient à jour.\nPour devenir autonome, l'UA a décidé en 2016 une taxe de 0,2 % sur certaines importations de chaque pays (réforme portée ensuite par Paul Kagame).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q4",
-            "type": "mcq",
-            "prompt": "Quelle solution l'UA a-t-elle choisie pour mieux se financer ?",
+            "type": "true_false",
+            "prompt": "Pour mieux se financer, l'UA a choisi une taxe sur les importations de chaque pays.",
             "options": [
-              "Un emprunt auprès de la CEDEAO",
-              "La suppression de son budget",
-              "Une taxe sur les importations de chaque pays",
-              "La vente de son siège"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une petite taxe sur les importations doit financer l'UA avec de l'argent africain."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : cette taxe doit réduire la dépendance de l'UA aux financements extérieurs."
           }
         },
         {
@@ -1545,15 +1523,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Les échanges entre pays africains ne représentent qu'environ 12 % de leur commerce.\n• Plusieurs monnaies circulent et la monnaie unique est retardée.\n• Pauvreté, corruption, mauvaise gouvernance et endettement persistent.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle part du commerce des pays africains se fait entre eux selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, environ ___ % du commerce des pays africains se fait entre eux.",
             "options": [
-              "Environ 90 %",
-              "Environ 12 %",
-              "Environ 50 %",
-              "Environ 75 %"
+              "12",
+              "90",
+              "50",
+              "75"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Seulement 12 % environ : l'intégration économique reste faible."
           }
         },
@@ -1640,41 +1618,39 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q3",
-          "type": "mcq",
-          "prompt": "Qui a financé la construction du siège de l'UA à Addis-Abeba ?",
+          "type": "fill_words",
+          "prompt": "Le siège de l'UA à Addis-Abeba a été construit grâce à un financement de la ___.",
           "options": [
-            "La France",
-            "Les États-Unis",
-            "L'Afrique du Sud",
-            "La Chine"
+            "Chine",
+            "France",
+            "Russie",
+            "Turquie"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le siège, inauguré en 2012, a été offert par la Chine : symbole de la dépendance de l'UA."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q4",
-          "type": "mcq",
-          "prompt": "Quelle solution l'UA a-t-elle choisie pour mieux se financer ?",
+          "type": "true_false",
+          "prompt": "Pour mieux se financer, l'UA a choisi une taxe sur les importations de chaque pays.",
           "options": [
-            "Un emprunt auprès de la CEDEAO",
-            "La suppression de son budget",
-            "Une taxe sur les importations de chaque pays",
-            "La vente de son siège"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une petite taxe sur les importations doit financer l'UA avec de l'argent africain."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : cette taxe doit réduire la dépendance de l'UA aux financements extérieurs."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle part du commerce des pays africains se fait entre eux selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, environ ___ % du commerce des pays africains se fait entre eux.",
           "options": [
-            "Environ 90 %",
-            "Environ 12 %",
-            "Environ 50 %",
-            "Environ 75 %"
+            "12",
+            "90",
+            "50",
+            "75"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Seulement 12 % environ : l'intégration économique reste faible."
         },
         {
@@ -1764,16 +1740,14 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "• Endogène : qui vient de l'intérieur (ici, des États et des dirigeants africains).\n• Exogène : qui vient de l'extérieur (ici, des puissances et des bailleurs étrangers).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces problèmes est d'origine endogène ?",
+            "type": "true_false",
+            "prompt": "Les coups d'État menés par des militaires africains sont un problème d'origine exogène.",
             "options": [
-              "La dépendance aux bailleurs étrangers",
-              "Les coups d'État menés par des militaires africains",
-              "Le siège construit par la Chine",
-              "L'influence des puissances extérieures"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les coups d'État viennent de l'intérieur des États africains : ils sont endogènes."
+            "explanation": "Faux : ils sont d'origine endogène (interne à l'Afrique) ; la dépendance aux bailleurs étrangers, elle, est exogène."
           }
         },
         {
@@ -1785,15 +1759,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Arguments :\n• les crises et guerres se répètent (Somalie, Sahel) ;\n• le terrorisme progresse ;\n• l'UA dépend de l'extérieur pour se financer.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_q3",
-            "type": "mcq",
-            "prompt": "Quel argument justifie que l'UA « n'est pas à la hauteur » ?",
+            "type": "fill_words",
+            "prompt": "On dit que l'UA « n'est pas à la hauteur », car les guerres et le ___ persistent malgré son action.",
             "options": [
-              "Elle a rétabli la paix aux Comores",
-              "Elle a adopté le NEPAD",
-              "Les guerres et le terrorisme persistent malgré son action",
-              "Elle condamne les coups d'État"
+              "terrorisme",
+              "commerce",
+              "tourisme",
+              "développement"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La persistance des conflits montre les limites de l'UA."
           }
         },
@@ -1806,15 +1780,15 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
           "paragraphText": "Comment rendre l'UA plus efficace ?\n• financer l'UA avec des ressources africaines (taxe sur les importations) ;\n• agir rapidement dans les crises ;\n• respecter la démocratie et les décisions communes ;\n• développer le commerce africain (ZLECAf).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_q4",
-            "type": "mcq",
-            "prompt": "Quelle solution aide l'UA à ne plus « tout attendre de l'extérieur » ?",
+            "type": "fill_words",
+            "prompt": "Pour ne plus « tout attendre de l'extérieur », l'UA doit se financer avec des ressources ___.",
             "options": [
-              "Demander plus d'aide étrangère",
-              "Supprimer le Conseil de paix et de sécurité",
-              "Interdire le commerce entre pays africains",
-              "Se financer avec des ressources africaines"
+              "africaines",
+              "étrangères",
+              "européennes",
+              "chinoises"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Un financement africain rendrait l'UA plus autonome."
           }
         },
@@ -1888,41 +1862,39 @@ export const HIST_TLE_T2_L04_UNION_AFRICAINE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces problèmes est d'origine endogène ?",
+          "type": "true_false",
+          "prompt": "Les coups d'État menés par des militaires africains sont un problème d'origine exogène.",
           "options": [
-            "La dépendance aux bailleurs étrangers",
-            "Les coups d'État menés par des militaires africains",
-            "Le siège construit par la Chine",
-            "L'influence des puissances extérieures"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les coups d'État viennent de l'intérieur des États africains : ils sont endogènes."
+          "explanation": "Faux : ils sont d'origine endogène (interne à l'Afrique) ; la dépendance aux bailleurs étrangers, elle, est exogène."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_q3",
-          "type": "mcq",
-          "prompt": "Quel argument justifie que l'UA « n'est pas à la hauteur » ?",
+          "type": "fill_words",
+          "prompt": "On dit que l'UA « n'est pas à la hauteur », car les guerres et le ___ persistent malgré son action.",
           "options": [
-            "Elle a rétabli la paix aux Comores",
-            "Elle a adopté le NEPAD",
-            "Les guerres et le terrorisme persistent malgré son action",
-            "Elle condamne les coups d'État"
+            "terrorisme",
+            "commerce",
+            "tourisme",
+            "développement"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La persistance des conflits montre les limites de l'UA."
         },
         {
           "id": "terminale_hg_histoire_t2_l04_union_africaine_p07_q4",
-          "type": "mcq",
-          "prompt": "Quelle solution aide l'UA à ne plus « tout attendre de l'extérieur » ?",
+          "type": "fill_words",
+          "prompt": "Pour ne plus « tout attendre de l'extérieur », l'UA doit se financer avec des ressources ___.",
           "options": [
-            "Demander plus d'aide étrangère",
-            "Supprimer le Conseil de paix et de sécurité",
-            "Interdire le commerce entre pays africains",
-            "Se financer avec des ressources africaines"
+            "africaines",
+            "étrangères",
+            "européennes",
+            "chinoises"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Un financement africain rendrait l'UA plus autonome."
         },
         {

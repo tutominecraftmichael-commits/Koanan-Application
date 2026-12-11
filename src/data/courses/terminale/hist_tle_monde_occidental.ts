@@ -45,15 +45,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Monde occidental : ensemble des pays riches et industrialisés qui partagent la démocratie libérale et le capitalisme.\nIl se caractérise par un haut niveau de vie.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_q1",
-            "type": "mcq",
-            "prompt": "Quel système économique caractérise le monde occidental ?",
+            "type": "fill_words",
+            "prompt": "Le monde occidental est caractérisé par le capitalisme ___.",
             "options": [
-              "Le communisme",
-              "L'économie de troc",
-              "Le capitalisme libéral",
-              "Le féodalisme"
+              "libéral",
+              "d'État",
+              "collectiviste",
+              "féodal"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le monde occidental est capitaliste ; il s'opposait au monde socialiste pendant la guerre froide."
           }
         },
@@ -109,16 +109,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Pendant la guerre froide (1947-1991), le monde occidental capitaliste, mené par les États-Unis, s'opposait au monde socialiste, mené par l'URSS.\nLe monde occidental défend la liberté individuelle et l'économie de marché.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_q4",
-            "type": "mcq",
-            "prompt": "À quel monde s'opposait le monde occidental pendant la guerre froide ?",
+            "type": "true_false",
+            "prompt": "Pendant la guerre froide, le monde occidental s'opposait au monde socialiste.",
             "options": [
-              "Au monde musulman",
-              "Au monde socialiste",
-              "Au monde africain",
-              "Au monde asiatique dans son ensemble"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La guerre froide opposait le bloc capitaliste (occidental) au bloc socialiste."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le bloc occidental, capitaliste et libéral, s'opposait au bloc socialiste dirigé par l'URSS."
           }
         },
         {
@@ -130,15 +128,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Tout cet espace est pénétré d'idées libérales :\n• liberté de l'individu ;\n• institutions démocratiques ;\n• liberté d'entreprendre.\nCes valeurs se diffusent dans le monde par les médias et Internet.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_q5",
-            "type": "mcq",
-            "prompt": "Par quoi les valeurs occidentales se diffusent-elles dans le monde ?",
+            "type": "fill_words",
+            "prompt": "Les valeurs occidentales se diffusent dans le monde par les médias, le cinéma et ___.",
             "options": [
-              "Par l'interdiction des échanges",
-              "Par les médias, le cinéma et Internet",
-              "Par le seul commerce de l'or",
-              "Par l'isolement des pays occidentaux"
+              "Internet",
+              "l'isolement",
+              "le troc",
+              "la censure"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Radio, télévision, cinéma, publicité et Internet diffusent les valeurs occidentales."
           }
         },
@@ -199,15 +197,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_q1",
-          "type": "mcq",
-          "prompt": "Quel système économique caractérise le monde occidental ?",
+          "type": "fill_words",
+          "prompt": "Le monde occidental est caractérisé par le capitalisme ___.",
           "options": [
-            "Le communisme",
-            "L'économie de troc",
-            "Le capitalisme libéral",
-            "Le féodalisme"
+            "libéral",
+            "d'État",
+            "collectiviste",
+            "féodal"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le monde occidental est capitaliste ; il s'opposait au monde socialiste pendant la guerre froide."
         },
         {
@@ -238,28 +236,26 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_q4",
-          "type": "mcq",
-          "prompt": "À quel monde s'opposait le monde occidental pendant la guerre froide ?",
+          "type": "true_false",
+          "prompt": "Pendant la guerre froide, le monde occidental s'opposait au monde socialiste.",
           "options": [
-            "Au monde musulman",
-            "Au monde socialiste",
-            "Au monde africain",
-            "Au monde asiatique dans son ensemble"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La guerre froide opposait le bloc capitaliste (occidental) au bloc socialiste."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le bloc occidental, capitaliste et libéral, s'opposait au bloc socialiste dirigé par l'URSS."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p01_q5",
-          "type": "mcq",
-          "prompt": "Par quoi les valeurs occidentales se diffusent-elles dans le monde ?",
+          "type": "fill_words",
+          "prompt": "Les valeurs occidentales se diffusent dans le monde par les médias, le cinéma et ___.",
           "options": [
-            "Par l'interdiction des échanges",
-            "Par les médias, le cinéma et Internet",
-            "Par le seul commerce de l'or",
-            "Par l'isolement des pays occidentaux"
+            "Internet",
+            "l'isolement",
+            "le troc",
+            "la censure"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Radio, télévision, cinéma, publicité et Internet diffusent les valeurs occidentales."
         },
         {
@@ -329,13 +325,13 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Démocratie : régime politique où le pouvoir appartient au peuple (du grec dêmos, « peuple », et kratos, « pouvoir »).\nElle repose sur l'égalité des citoyens devant la loi et sur la liberté.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le mot « démocratie » ?",
+            "type": "fill_words",
+            "prompt": "Le mot « démocratie » signifie le pouvoir du ___.",
             "options": [
-              "Le pouvoir du peuple",
-              "Le pouvoir d'un seul homme",
-              "Le pouvoir des riches",
-              "Le pouvoir des prêtres"
+              "peuple",
+              "roi",
+              "clergé",
+              "chef"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Démocratie vient du grec : dêmos (peuple) et kratos (pouvoir)."
@@ -350,15 +346,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "La démocratie naît à Athènes à la fin du VIe siècle avant J.-C., après l'époque des tyrans.\nC'est Clisthène, un homme politique grec, qui remplace la tyrannie par cette nouvelle organisation de la cité.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel homme politique grec met en place la démocratie à Athènes ?",
+            "type": "fill_words",
+            "prompt": "La démocratie est mise en place à Athènes par ___.",
             "options": [
+              "Clisthène",
               "Jules César",
               "John Locke",
-              "Clisthène",
-              "Jean-Jacques Rousseau"
+              "Rousseau"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Clisthène fonde la démocratie athénienne à la fin du VIe siècle avant J.-C."
           }
         },
@@ -371,16 +367,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Le droit civil romain est la base du droit européen.\nIl inspire encore la justice, le statut des personnes, la propriété, le mariage et l'héritage.\nRome a aussi légué l'idée d'un État souverain, supérieur aux autres collectivités.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel héritage le monde occidental doit-il surtout à Rome ?",
+            "type": "true_false",
+            "prompt": "Le monde occidental doit surtout à Rome la démocratie.",
             "options": [
-              "La démocratie athénienne",
-              "Le monothéisme",
-              "Le capitalisme industriel",
-              "Le droit civil et le sens de l'État"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le droit romain est la base du droit européen ; la démocratie vient de la Grèce."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la démocratie vient de la Grèce (Athènes) ; Rome a surtout légué le droit civil et le sens de l'État."
           }
         },
         {
@@ -482,42 +476,40 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le mot « démocratie » ?",
+          "type": "fill_words",
+          "prompt": "Le mot « démocratie » signifie le pouvoir du ___.",
           "options": [
-            "Le pouvoir du peuple",
-            "Le pouvoir d'un seul homme",
-            "Le pouvoir des riches",
-            "Le pouvoir des prêtres"
+            "peuple",
+            "roi",
+            "clergé",
+            "chef"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Démocratie vient du grec : dêmos (peuple) et kratos (pouvoir)."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel homme politique grec met en place la démocratie à Athènes ?",
+          "type": "fill_words",
+          "prompt": "La démocratie est mise en place à Athènes par ___.",
           "options": [
+            "Clisthène",
             "Jules César",
             "John Locke",
-            "Clisthène",
-            "Jean-Jacques Rousseau"
+            "Rousseau"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Clisthène fonde la démocratie athénienne à la fin du VIe siècle avant J.-C."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel héritage le monde occidental doit-il surtout à Rome ?",
+          "type": "true_false",
+          "prompt": "Le monde occidental doit surtout à Rome la démocratie.",
           "options": [
-            "La démocratie athénienne",
-            "Le monothéisme",
-            "Le capitalisme industriel",
-            "Le droit civil et le sens de l'État"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le droit romain est la base du droit européen ; la démocratie vient de la Grèce."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la démocratie vient de la Grèce (Athènes) ; Rome a surtout légué le droit civil et le sens de l'État."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p02_q4",
@@ -612,16 +604,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Au XVIIe siècle, les révolutions anglaises limitent le pouvoir du roi.\nLa monarchie devient tempérée : le Parlement devient le centre de la décision politique.\nAux XVIIIe et XIXe siècles, l'Angleterre évolue vers le parlementarisme.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q1",
-            "type": "mcq",
-            "prompt": "Que limitent les révolutions anglaises du XVIIe siècle ?",
+            "type": "true_false",
+            "prompt": "Les révolutions anglaises du XVIIe siècle limitent le pouvoir du roi.",
             "options": [
-              "Le pouvoir du roi",
-              "Le pouvoir du Parlement",
-              "Les droits du peuple",
-              "Le commerce maritime"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le roi perd une partie de ses pouvoirs au profit du Parlement."
+            "explanation": "Vrai : elles renforcent le Parlement face au roi et ouvrent la voie à la monarchie parlementaire."
           }
         },
         {
@@ -633,15 +623,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Le PDF parle d'une « déclaration des droits de 1690 (John Locke) ».\nPrécision : la Déclaration des droits (Bill of Rights) date de 1689 ; c'est le Traité du gouvernement civil de John Locke qui paraît en 1690.\nPour Locke, la souveraineté appartient au peuple, pas au roi.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q2",
-            "type": "mcq",
-            "prompt": "Selon John Locke, à qui appartient la souveraineté ?",
+            "type": "fill_words",
+            "prompt": "Selon John Locke, la souveraineté appartient au ___.",
             "options": [
-              "Au roi",
-              "Au peuple",
-              "À l'Église",
-              "À l'armée"
+              "peuple",
+              "roi",
+              "clergé",
+              "chef de guerre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Locke, le pouvoir vient du peuple, pas du monarque."
           }
         },
@@ -675,15 +665,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "La Révolution française de 1789 est un laboratoire des idées libérales et démocratiques.\nElle proclame la Déclaration des droits de l'homme et du citoyen (DDHC).",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q4",
-            "type": "mcq",
-            "prompt": "Quel texte la Révolution française proclame-t-elle en 1789 ?",
+            "type": "fill_words",
+            "prompt": "En 1789, la Révolution française proclame la Déclaration des droits de l'___ et du citoyen.",
             "options": [
-              "Le Bill of Rights",
-              "La Constitution des États-Unis",
-              "Le traité de Rome",
-              "La Déclaration des droits de l'homme et du citoyen"
+              "homme",
+              "enfant",
+              "État",
+              "Église"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La DDHC de 1789 affirme la liberté et l'égalité des droits."
           }
         },
@@ -765,28 +755,26 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q1",
-          "type": "mcq",
-          "prompt": "Que limitent les révolutions anglaises du XVIIe siècle ?",
+          "type": "true_false",
+          "prompt": "Les révolutions anglaises du XVIIe siècle limitent le pouvoir du roi.",
           "options": [
-            "Le pouvoir du roi",
-            "Le pouvoir du Parlement",
-            "Les droits du peuple",
-            "Le commerce maritime"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le roi perd une partie de ses pouvoirs au profit du Parlement."
+          "explanation": "Vrai : elles renforcent le Parlement face au roi et ouvrent la voie à la monarchie parlementaire."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q2",
-          "type": "mcq",
-          "prompt": "Selon John Locke, à qui appartient la souveraineté ?",
+          "type": "fill_words",
+          "prompt": "Selon John Locke, la souveraineté appartient au ___.",
           "options": [
-            "Au roi",
-            "Au peuple",
-            "À l'Église",
-            "À l'armée"
+            "peuple",
+            "roi",
+            "clergé",
+            "chef de guerre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Locke, le pouvoir vient du peuple, pas du monarque."
         },
         {
@@ -804,15 +792,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p03_q4",
-          "type": "mcq",
-          "prompt": "Quel texte la Révolution française proclame-t-elle en 1789 ?",
+          "type": "fill_words",
+          "prompt": "En 1789, la Révolution française proclame la Déclaration des droits de l'___ et du citoyen.",
           "options": [
-            "Le Bill of Rights",
-            "La Constitution des États-Unis",
-            "Le traité de Rome",
-            "La Déclaration des droits de l'homme et du citoyen"
+            "homme",
+            "enfant",
+            "État",
+            "Église"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La DDHC de 1789 affirme la liberté et l'égalité des droits."
         },
         {
@@ -916,15 +904,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Suffrage universel : droit de vote accordé à tous les citoyens adultes.\n• Direct : les citoyens élisent eux-mêmes le dirigeant (président français).\n• Indirect : ils élisent des grands électeurs qui choisissent le dirigeant (président américain).\nLe vote est secret pour garantir la liberté.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_q2",
-            "type": "mcq",
-            "prompt": "Comment le président des États-Unis est-il élu ?",
+            "type": "fill_words",
+            "prompt": "Le président des États-Unis est élu au suffrage universel ___.",
             "options": [
-              "Au suffrage universel direct",
-              "Au suffrage universel indirect",
-              "Par le roi",
-              "Par tirage au sort"
+              "indirect",
+              "direct",
+              "censitaire",
+              "restreint"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Aux États-Unis, les citoyens élisent des grands électeurs qui choisissent le président."
           }
         },
@@ -937,15 +925,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Pluralisme politique : existence de plusieurs partis politiques en concurrence.\nIl découle de la liberté de pensée et d'association.\nLes partis représentent des idées différentes.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le pluralisme politique ?",
+            "type": "fill_words",
+            "prompt": "Le pluralisme politique, c'est l'existence de plusieurs ___ politiques.",
             "options": [
-              "L'existence d'un parti unique",
-              "L'existence de plusieurs partis politiques",
-              "L'absence d'élections",
-              "La fusion de tous les pouvoirs"
+              "partis",
+              "rois",
+              "tribunaux",
+              "journaux"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Plusieurs partis, plusieurs choix pour les électeurs : c'est le pluralisme."
           }
         },
@@ -1021,16 +1009,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Dans une démocratie, aucun dirigeant ne détient tous les pouvoirs.\nUn régime où le président concentre tous les pouvoirs est une dictature, pas une démocratie.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est fausse ?",
+            "type": "true_false",
+            "prompt": "Dans une démocratie libérale, le président détient tous les pouvoirs.",
             "options": [
-              "La constitution fixe l'organisation de l'État",
-              "La démocratie libérale sépare les pouvoirs",
-              "La démocratie est un système où le président détient tous les pouvoirs",
-              "Le mot démocratie désigne le pouvoir du peuple"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La démocratie repose justement sur la séparation des pouvoirs."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la démocratie libérale sépare les pouvoirs (exécutif, législatif, judiciaire) pour éviter les abus."
           }
         },
         {
@@ -1082,28 +1068,28 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_q2",
-          "type": "mcq",
-          "prompt": "Comment le président des États-Unis est-il élu ?",
+          "type": "fill_words",
+          "prompt": "Le président des États-Unis est élu au suffrage universel ___.",
           "options": [
-            "Au suffrage universel direct",
-            "Au suffrage universel indirect",
-            "Par le roi",
-            "Par tirage au sort"
+            "indirect",
+            "direct",
+            "censitaire",
+            "restreint"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Aux États-Unis, les citoyens élisent des grands électeurs qui choisissent le président."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le pluralisme politique ?",
+          "type": "fill_words",
+          "prompt": "Le pluralisme politique, c'est l'existence de plusieurs ___ politiques.",
           "options": [
-            "L'existence d'un parti unique",
-            "L'existence de plusieurs partis politiques",
-            "L'absence d'élections",
-            "La fusion de tous les pouvoirs"
+            "partis",
+            "rois",
+            "tribunaux",
+            "journaux"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Plusieurs partis, plusieurs choix pour les électeurs : c'est le pluralisme."
         },
         {
@@ -1147,16 +1133,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est fausse ?",
+          "type": "true_false",
+          "prompt": "Dans une démocratie libérale, le président détient tous les pouvoirs.",
           "options": [
-            "La constitution fixe l'organisation de l'État",
-            "La démocratie libérale sépare les pouvoirs",
-            "La démocratie est un système où le président détient tous les pouvoirs",
-            "Le mot démocratie désigne le pouvoir du peuple"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La démocratie repose justement sur la séparation des pouvoirs."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la démocratie libérale sépare les pouvoirs (exécutif, législatif, judiciaire) pour éviter les abus."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p04_relier",
@@ -1212,13 +1196,13 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Régime présidentiel : régime où un président élu dirige l'exécutif ; le Parlement ne peut pas le renverser et il ne peut pas dissoudre le Parlement.\nExemple : les États-Unis, dont la constitution institue un régime présidentiel.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel pays est l'exemple type du régime présidentiel ?",
+            "type": "fill_words",
+            "prompt": "Le pays type du régime présidentiel est ___.",
             "options": [
-              "Les États-Unis",
-              "Le Royaume-Uni",
-              "L'Italie",
-              "Le Japon"
+              "les États-Unis",
+              "le Royaume-Uni",
+              "l'Italie",
+              "le Japon"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La constitution américaine institue un régime présidentiel."
@@ -1254,16 +1238,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Monarchie parlementaire : un roi (ou un empereur) est chef de l'État mais « règne sans gouverner » ; le pouvoir réel appartient au gouvernement et au Parlement.\nExemples : le Royaume-Uni, l'Espagne, le Japon.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q3",
-            "type": "mcq",
-            "prompt": "Quel pays est une monarchie parlementaire ?",
+            "type": "true_false",
+            "prompt": "L'Espagne est une monarchie parlementaire.",
             "options": [
-              "Les États-Unis",
-              "L'Espagne",
-              "L'Italie",
-              "L'Allemagne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'Espagne a un roi qui règne sans gouverner."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le roi règne, mais le gouvernement est responsable devant le Parlement."
           }
         },
         {
@@ -1317,13 +1299,13 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Lobby (groupe de pression) : groupe organisé qui défend des intérêts particuliers auprès des responsables politiques.\nExemple : le lobby des armes aux États-Unis s'oppose à la limitation du port d'arme.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un lobby ?",
+            "type": "fill_words",
+            "prompt": "Un ___ est un groupe de pression qui défend des intérêts particuliers.",
             "options": [
-              "Un groupe de pression qui défend des intérêts particuliers",
-              "Un parti politique au pouvoir",
-              "Un tribunal",
-              "Une élection présidentielle"
+              "lobby",
+              "tribunal",
+              "parlement",
+              "référendum"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Un lobby cherche à influencer les décisions pour défendre ses intérêts."
@@ -1365,13 +1347,13 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel pays est l'exemple type du régime présidentiel ?",
+          "type": "fill_words",
+          "prompt": "Le pays type du régime présidentiel est ___.",
           "options": [
-            "Les États-Unis",
-            "Le Royaume-Uni",
-            "L'Italie",
-            "Le Japon"
+            "les États-Unis",
+            "le Royaume-Uni",
+            "l'Italie",
+            "le Japon"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La constitution américaine institue un régime présidentiel."
@@ -1391,16 +1373,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q3",
-          "type": "mcq",
-          "prompt": "Quel pays est une monarchie parlementaire ?",
+          "type": "true_false",
+          "prompt": "L'Espagne est une monarchie parlementaire.",
           "options": [
-            "Les États-Unis",
-            "L'Espagne",
-            "L'Italie",
-            "L'Allemagne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'Espagne a un roi qui règne sans gouverner."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le roi règne, mais le gouvernement est responsable devant le Parlement."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q4",
@@ -1430,13 +1410,13 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p05_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un lobby ?",
+          "type": "fill_words",
+          "prompt": "Un ___ est un groupe de pression qui défend des intérêts particuliers.",
           "options": [
-            "Un groupe de pression qui défend des intérêts particuliers",
-            "Un parti politique au pouvoir",
-            "Un tribunal",
-            "Une élection présidentielle"
+            "lobby",
+            "tribunal",
+            "parlement",
+            "référendum"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Un lobby cherche à influencer les décisions pour défendre ses intérêts."
@@ -1515,16 +1495,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "• Loi de l'offre et de la demande (loi du marché) : quand un produit est rare et très demandé, son prix monte ; quand il est abondant et peu demandé, son prix baisse.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_q2",
-            "type": "mcq",
-            "prompt": "Selon la loi du marché, que devient le prix d'un produit rare et très demandé ?",
+            "type": "true_false",
+            "prompt": "Selon la loi du marché, le prix d'un produit rare et très demandé baisse.",
             "options": [
-              "Il baisse",
-              "Il reste toujours le même",
-              "Il devient gratuit",
-              "Il monte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une forte demande face à une offre faible fait monter le prix."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : quand un produit est rare et très demandé, son prix monte."
           }
         },
         {
@@ -1536,15 +1514,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Dans le capitalisme libéral, l'entrepreneur est propriétaire des moyens de production (usines, machines, capitaux).\nIl verse un salaire à l'ouvrier ; ce salaire dépend du marché.\nCe système, efficace pour produire en masse, a enrichi les pays occidentaux.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_q3",
-            "type": "mcq",
-            "prompt": "Qui possède les moyens de production dans le capitalisme libéral ?",
+            "type": "fill_words",
+            "prompt": "Dans le capitalisme libéral, les moyens de production appartiennent à l'entrepreneur ___.",
             "options": [
-              "L'État uniquement",
-              "Les ouvriers collectivement",
-              "L'entrepreneur privé",
-              "L'Église"
+              "privé",
+              "public",
+              "religieux",
+              "militaire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La propriété privée des moyens de production est le cœur du capitalisme."
           }
         },
@@ -1557,15 +1535,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Après 1945, la croissance transforme la société :\n• les villes grandissent ;\n• la consommation de masse se développe ;\n• l'éducation, les loisirs et le sport deviennent prioritaires.\nMais on observe aussi la montée de la délinquance et de la violence.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces traits caractérise la société occidentale d'après-guerre ?",
+            "type": "fill_words",
+            "prompt": "La société occidentale d'après-guerre se caractérise par la consommation de ___.",
             "options": [
-              "Le recul des villes",
-              "La consommation de masse",
-              "La disparition des loisirs",
-              "La fin de l'école"
+              "masse",
+              "subsistance",
+              "survie",
+              "troc"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La société de consommation est un trait majeur de l'Occident d'après-guerre."
           }
         },
@@ -1660,41 +1638,39 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_q2",
-          "type": "mcq",
-          "prompt": "Selon la loi du marché, que devient le prix d'un produit rare et très demandé ?",
+          "type": "true_false",
+          "prompt": "Selon la loi du marché, le prix d'un produit rare et très demandé baisse.",
           "options": [
-            "Il baisse",
-            "Il reste toujours le même",
-            "Il devient gratuit",
-            "Il monte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une forte demande face à une offre faible fait monter le prix."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : quand un produit est rare et très demandé, son prix monte."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_q3",
-          "type": "mcq",
-          "prompt": "Qui possède les moyens de production dans le capitalisme libéral ?",
+          "type": "fill_words",
+          "prompt": "Dans le capitalisme libéral, les moyens de production appartiennent à l'entrepreneur ___.",
           "options": [
-            "L'État uniquement",
-            "Les ouvriers collectivement",
-            "L'entrepreneur privé",
-            "L'Église"
+            "privé",
+            "public",
+            "religieux",
+            "militaire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La propriété privée des moyens de production est le cœur du capitalisme."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p06_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces traits caractérise la société occidentale d'après-guerre ?",
+          "type": "fill_words",
+          "prompt": "La société occidentale d'après-guerre se caractérise par la consommation de ___.",
           "options": [
-            "Le recul des villes",
-            "La consommation de masse",
-            "La disparition des loisirs",
-            "La fin de l'école"
+            "masse",
+            "subsistance",
+            "survie",
+            "troc"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La société de consommation est un trait majeur de l'Occident d'après-guerre."
         },
         {
@@ -1797,15 +1773,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Exemples d'emprunts au monde occidental :\n• techniques (téléphone, informatique, Internet) ;\n• genre de vie (consommation, ville) ;\n• distractions (cinéma, football) ;\n• vêtements (jean, costume).",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_q2",
-            "type": "mcq",
-            "prompt": "Quel exemple illustre « l'emprunt » du genre de vie occidental ?",
+            "type": "fill_words",
+            "prompt": "Le port du ___ et du costume dans le monde entier illustre l'emprunt du genre de vie occidental.",
             "options": [
-              "Le respect des traditions locales",
-              "Les langues africaines",
-              "Le port du jean et du costume dans le monde entier",
-              "La cuisine traditionnelle"
+              "jean",
+              "pagne",
+              "boubou",
+              "kimono"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les vêtements occidentaux sont adoptés presque partout."
           }
         },
@@ -1818,16 +1794,14 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "Arguments de nuance :\n• chaque peuple conserve sa culture et ses croyances ;\n• d'autres sociétés émergent et influencent le monde (Chine, Inde, Corée du Sud) ;\n• la conclusion du cours note que l'Occident influence de moins en moins le reste du monde.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_q3",
-            "type": "mcq",
-            "prompt": "Quel argument nuance l'idée d'une supériorité occidentale ?",
+            "type": "true_false",
+            "prompt": "L'idée d'une supériorité occidentale est nuancée par l'émergence d'autres sociétés qui influencent à leur tour le monde.",
             "options": [
-              "Tout le monde parle anglais",
-              "L'Occident a inventé toutes les techniques",
-              "Aucune autre culture n'existe",
-              "D'autres sociétés émergent et influencent à leur tour le monde"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'émergence d'autres puissances relativise l'influence occidentale."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la Chine, l'Inde ou d'autres sociétés influencent aussi le monde aujourd'hui."
           }
         },
         {
@@ -1839,15 +1813,15 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
           "paragraphText": "En 2018-2019, en France, les manifestations des « gilets jaunes » donnent lieu à des violences.\nExplication : la liberté de manifester peut dériver en violences : c'est une limite de la démocratie libérale.\nNuance : les jeunes démocraties africaines n'ont pas le monopole de ces tensions.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_q4",
-            "type": "mcq",
-            "prompt": "Que montrent les violences des « gilets jaunes » en France ?",
+            "type": "fill_words",
+            "prompt": "Les violences des « gilets ___ » en France montrent que la liberté peut dériver en violences, même dans une vieille démocratie.",
             "options": [
-              "Que la France n'est pas une démocratie",
-              "Que la liberté de manifester est interdite en Occident",
-              "Que la liberté peut dériver en violences, même dans une vieille démocratie",
-              "Que l'Afrique n'a pas de démocratie"
+              "jaunes",
+              "rouges",
+              "verts",
+              "bleus"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les dérives de la liberté sont une limite de la démocratie libérale, y compris en Occident."
           }
         },
@@ -1921,41 +1895,39 @@ export const HIST_TLE_T3_L01_MONDE_OCCIDENTAL: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_q2",
-          "type": "mcq",
-          "prompt": "Quel exemple illustre « l'emprunt » du genre de vie occidental ?",
+          "type": "fill_words",
+          "prompt": "Le port du ___ et du costume dans le monde entier illustre l'emprunt du genre de vie occidental.",
           "options": [
-            "Le respect des traditions locales",
-            "Les langues africaines",
-            "Le port du jean et du costume dans le monde entier",
-            "La cuisine traditionnelle"
+            "jean",
+            "pagne",
+            "boubou",
+            "kimono"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les vêtements occidentaux sont adoptés presque partout."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_q3",
-          "type": "mcq",
-          "prompt": "Quel argument nuance l'idée d'une supériorité occidentale ?",
+          "type": "true_false",
+          "prompt": "L'idée d'une supériorité occidentale est nuancée par l'émergence d'autres sociétés qui influencent à leur tour le monde.",
           "options": [
-            "Tout le monde parle anglais",
-            "L'Occident a inventé toutes les techniques",
-            "Aucune autre culture n'existe",
-            "D'autres sociétés émergent et influencent à leur tour le monde"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'émergence d'autres puissances relativise l'influence occidentale."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la Chine, l'Inde ou d'autres sociétés influencent aussi le monde aujourd'hui."
         },
         {
           "id": "terminale_hg_histoire_t3_l01_croyances_valeurs_monde_occidental_p07_q4",
-          "type": "mcq",
-          "prompt": "Que montrent les violences des « gilets jaunes » en France ?",
+          "type": "fill_words",
+          "prompt": "Les violences des « gilets ___ » en France montrent que la liberté peut dériver en violences, même dans une vieille démocratie.",
           "options": [
-            "Que la France n'est pas une démocratie",
-            "Que la liberté de manifester est interdite en Occident",
-            "Que la liberté peut dériver en violences, même dans une vieille démocratie",
-            "Que l'Afrique n'a pas de démocratie"
+            "jaunes",
+            "rouges",
+            "verts",
+            "bleus"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les dérives de la liberté sont une limite de la démocratie libérale, y compris en Occident."
         },
         {

@@ -101,13 +101,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "L'accession de la Côte d'Ivoire à l'indépendance se fait en trois phases :\n• 1944-1947 : la phase de l'espoir ;\n• 1947-1950 : la phase de la lutte ;\n• 1950-1960 : la phase de la collaboration.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle phase correspond aux années 1947-1950 ?",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, les années 1947-1950 correspondent à la phase de la ___.",
             "options": [
-              "La phase de la lutte",
-              "La phase de l'espoir",
-              "La phase de la collaboration",
-              "La phase de l'indépendance totale"
+              "lutte",
+              "collaboration",
+              "paix",
+              "conquête"
             ],
             "correctAnswerIndex": 0,
             "explanation": "1944-1947 : espoir ; 1947-1950 : lutte ; 1950-1960 : collaboration."
@@ -164,15 +164,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Suppression progressive du travail forcé et du code de l'indigénat.\n• Possibilité de créer des associations, des syndicats et des partis.\n• Représentation des Africains dans les assemblées françaises.\n• Accès des Africains à tous les emplois.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces mesures est recommandée à Brazzaville ?",
+            "type": "fill_words",
+            "prompt": "La conférence de Brazzaville recommande la suppression progressive du travail ___.",
             "options": [
-              "L'indépendance immédiate des colonies",
-              "La suppression progressive du travail forcé",
-              "La création de l'armée ivoirienne",
-              "Le départ de tous les colons"
+              "forcé",
+              "agricole",
+              "salarié",
+              "artisanal"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Brazzaville veut assouplir le système colonial, pas y mettre fin."
           }
         },
@@ -207,16 +207,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "konanTip": "Brazzaville = réformes, pas indépendance.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q7",
-            "type": "mcq",
-            "prompt": "Quelle affirmation sur la conférence de Brazzaville est juste ?",
+            "type": "true_false",
+            "prompt": "La conférence de Brazzaville (1944) accorde l'indépendance à la Côte d'Ivoire.",
             "options": [
-              "Elle réforme la colonisation sans envisager l'indépendance",
-              "Elle accorde l'indépendance à la Côte d'Ivoire",
-              "Elle est dirigée par Houphouët-Boigny",
-              "Elle a lieu en 1960"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les réformes de 1944 visent à garder l'Empire, pas à le dissoudre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle réforme la colonisation pour garder les colonies, sans envisager l'indépendance."
           }
         },
         {
@@ -268,13 +266,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle phase correspond aux années 1947-1950 ?",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, les années 1947-1950 correspondent à la phase de la ___.",
           "options": [
-            "La phase de la lutte",
-            "La phase de l'espoir",
-            "La phase de la collaboration",
-            "La phase de l'indépendance totale"
+            "lutte",
+            "collaboration",
+            "paix",
+            "conquête"
           ],
           "correctAnswerIndex": 0,
           "explanation": "1944-1947 : espoir ; 1947-1950 : lutte ; 1950-1960 : collaboration."
@@ -307,15 +305,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces mesures est recommandée à Brazzaville ?",
+          "type": "fill_words",
+          "prompt": "La conférence de Brazzaville recommande la suppression progressive du travail ___.",
           "options": [
-            "L'indépendance immédiate des colonies",
-            "La suppression progressive du travail forcé",
-            "La création de l'armée ivoirienne",
-            "Le départ de tous les colons"
+            "forcé",
+            "agricole",
+            "salarié",
+            "artisanal"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Brazzaville veut assouplir le système colonial, pas y mettre fin."
         },
         {
@@ -333,16 +331,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_q7",
-          "type": "mcq",
-          "prompt": "Quelle affirmation sur la conférence de Brazzaville est juste ?",
+          "type": "true_false",
+          "prompt": "La conférence de Brazzaville (1944) accorde l'indépendance à la Côte d'Ivoire.",
           "options": [
-            "Elle réforme la colonisation sans envisager l'indépendance",
-            "Elle accorde l'indépendance à la Côte d'Ivoire",
-            "Elle est dirigée par Houphouët-Boigny",
-            "Elle a lieu en 1960"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les réformes de 1944 visent à garder l'Empire, pas à le dissoudre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle réforme la colonisation pour garder les colonies, sans envisager l'indépendance."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p01_relier",
@@ -398,15 +394,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "André Latrille est gouverneur de la Côte d'Ivoire depuis août 1943.\nIl applique sincèrement les recommandations de Brazzaville.\nLes colons le jugent trop favorable aux Africains et le traitent de « communiste ».",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel gouverneur applique en Côte d'Ivoire les recommandations de Brazzaville ?",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, le gouverneur André ___ applique les recommandations de Brazzaville.",
             "options": [
-              "Laurent Péchoux",
-              "Gaston Defferre",
-              "André Latrille",
-              "François Mitterrand"
+              "Latrille",
+              "Péchoux",
+              "Defferre",
+              "Mitterrand"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Latrille applique l'esprit de Brazzaville ; Péchoux, son successeur, réprimera le PDCI."
           }
         },
@@ -419,16 +415,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• SAA (Syndicat agricole africain) : syndicat créé en 1944 par des planteurs africains, dirigé par Félix Houphouët-Boigny.\nIl défend les planteurs face aux colons, qui étaient avantagés (prix, main-d'œuvre).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q2",
-            "type": "mcq",
-            "prompt": "Qui le Syndicat agricole africain défend-il ?",
+            "type": "true_false",
+            "prompt": "Le Syndicat agricole africain (SAA) défend les planteurs africains.",
             "options": [
-              "Les colons européens",
-              "Les fonctionnaires français",
-              "Les commerçants libanais",
-              "Les planteurs africains"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le SAA défend les planteurs africains, désavantagés face aux colons."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le SAA défend les planteurs africains face aux privilèges des colons."
           }
         },
         {
@@ -482,13 +476,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Le Parti démocratique de Côte d'Ivoire (PDCI) est créé le 9 avril 1946.\nD'autres partis apparaissent aussi en 1946 (Parti progressiste, Mouvement républicain populaire…).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q5",
-            "type": "mcq",
-            "prompt": "Quand le PDCI est-il créé ?",
+            "type": "fill_words",
+            "prompt": "Le PDCI est créé le 9 avril ___.",
             "options": [
-              "Le 9 avril 1946",
-              "Le 7 août 1960",
-              "Le 18 octobre 1946",
-              "Le 8 février 1944"
+              "1946",
+              "1944",
+              "1958",
+              "1960"
             ],
             "correctAnswerIndex": 0,
             "explanation": "PDCI : 9 avril 1946. 18 octobre 1946 : RDA ; 8 février 1944 : fin de Brazzaville ; 7 août 1960 : indépendance."
@@ -551,29 +545,27 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel gouverneur applique en Côte d'Ivoire les recommandations de Brazzaville ?",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, le gouverneur André ___ applique les recommandations de Brazzaville.",
           "options": [
-            "Laurent Péchoux",
-            "Gaston Defferre",
-            "André Latrille",
-            "François Mitterrand"
+            "Latrille",
+            "Péchoux",
+            "Defferre",
+            "Mitterrand"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Latrille applique l'esprit de Brazzaville ; Péchoux, son successeur, réprimera le PDCI."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q2",
-          "type": "mcq",
-          "prompt": "Qui le Syndicat agricole africain défend-il ?",
+          "type": "true_false",
+          "prompt": "Le Syndicat agricole africain (SAA) défend les planteurs africains.",
           "options": [
-            "Les colons européens",
-            "Les fonctionnaires français",
-            "Les commerçants libanais",
-            "Les planteurs africains"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le SAA défend les planteurs africains, désavantagés face aux colons."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le SAA défend les planteurs africains face aux privilèges des colons."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q3",
@@ -603,13 +595,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p02_q5",
-          "type": "mcq",
-          "prompt": "Quand le PDCI est-il créé ?",
+          "type": "fill_words",
+          "prompt": "Le PDCI est créé le 9 avril ___.",
           "options": [
-            "Le 9 avril 1946",
-            "Le 7 août 1960",
-            "Le 18 octobre 1946",
-            "Le 8 février 1944"
+            "1946",
+            "1944",
+            "1958",
+            "1960"
           ],
           "correctAnswerIndex": 0,
           "explanation": "PDCI : 9 avril 1946. 18 octobre 1946 : RDA ; 8 février 1944 : fin de Brazzaville ; 7 août 1960 : indépendance."
@@ -701,15 +693,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Le 7 mai 1946, la loi Lamine Guèye (député du Sénégal) accorde la citoyenneté française aux habitants des colonies.\nLes « indigènes » deviennent des citoyens.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q2",
-            "type": "mcq",
-            "prompt": "Qu'accorde la loi Lamine Guèye du 7 mai 1946 ?",
+            "type": "fill_words",
+            "prompt": "La loi Lamine Guèye du 7 mai 1946 accorde la ___ française aux colonisés.",
             "options": [
-              "L'indépendance du Sénégal",
-              "La suppression du travail forcé",
-              "La citoyenneté française aux colonisés",
-              "La création du RDA"
+              "citoyenneté",
+              "monnaie",
+              "langue",
+              "armée"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Elle fait des colonisés des citoyens français."
           }
         },
@@ -764,15 +756,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• RDA (Rassemblement démocratique africain) : mouvement anticolonial créé à Bamako le 18 octobre 1946 pour unir les leaders d'Afrique noire française.\nIl a des sections dans chaque territoire : le PDCI devient le PDCI-RDA.\nSon président est Félix Houphouët-Boigny.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q5",
-            "type": "mcq",
-            "prompt": "Où et quand le RDA est-il créé ?",
+            "type": "fill_words",
+            "prompt": "Le RDA est créé à ___ le 18 octobre 1946.",
             "options": [
-              "À Abidjan, le 9 avril 1946",
-              "À Brazzaville, en février 1944",
-              "À Dakar, en 1960",
-              "À Bamako, le 18 octobre 1946"
+              "Bamako",
+              "Abidjan",
+              "Dakar",
+              "Brazzaville"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le RDA naît au congrès de Bamako, le 18 octobre 1946."
           }
         },
@@ -785,16 +777,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Le PDF donne Fily Dabo Sissoko comme secrétaire général du RDA.\nEn réalité, Fily Dabo Sissoko n'a pas rejoint le RDA ; le secrétaire général était Gabriel d'Arboussier.\nRetiens surtout : président du RDA, Houphouët-Boigny.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q6",
-            "type": "mcq",
-            "prompt": "Qui est le premier président du RDA ?",
+            "type": "true_false",
+            "prompt": "Le premier président du RDA est Léopold Sédar Senghor.",
             "options": [
-              "Félix Houphouët-Boigny",
-              "Léopold Sédar Senghor",
-              "Sékou Touré",
-              "Lamine Guèye"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Houphouët-Boigny préside le RDA dès sa création en 1946."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le premier président du RDA est Félix Houphouët-Boigny."
           }
         },
         {
@@ -846,15 +836,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q2",
-          "type": "mcq",
-          "prompt": "Qu'accorde la loi Lamine Guèye du 7 mai 1946 ?",
+          "type": "fill_words",
+          "prompt": "La loi Lamine Guèye du 7 mai 1946 accorde la ___ française aux colonisés.",
           "options": [
-            "L'indépendance du Sénégal",
-            "La suppression du travail forcé",
-            "La citoyenneté française aux colonisés",
-            "La création du RDA"
+            "citoyenneté",
+            "monnaie",
+            "langue",
+            "armée"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Elle fait des colonisés des citoyens français."
         },
         {
@@ -885,29 +875,27 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q5",
-          "type": "mcq",
-          "prompt": "Où et quand le RDA est-il créé ?",
+          "type": "fill_words",
+          "prompt": "Le RDA est créé à ___ le 18 octobre 1946.",
           "options": [
-            "À Abidjan, le 9 avril 1946",
-            "À Brazzaville, en février 1944",
-            "À Dakar, en 1960",
-            "À Bamako, le 18 octobre 1946"
+            "Bamako",
+            "Abidjan",
+            "Dakar",
+            "Brazzaville"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le RDA naît au congrès de Bamako, le 18 octobre 1946."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_q6",
-          "type": "mcq",
-          "prompt": "Qui est le premier président du RDA ?",
+          "type": "true_false",
+          "prompt": "Le premier président du RDA est Léopold Sédar Senghor.",
           "options": [
-            "Félix Houphouët-Boigny",
-            "Léopold Sédar Senghor",
-            "Sékou Touré",
-            "Lamine Guèye"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Houphouët-Boigny préside le RDA dès sa création en 1946."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le premier président du RDA est Félix Houphouët-Boigny."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p03_relier",
@@ -963,15 +951,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Apparentement : alliance d'un groupe de députés avec un parti au Parlement.\nLe RDA s'apparente au Parti communiste français (PCF), qui soutient sa lutte (financement, formation, votes).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q1",
-            "type": "mcq",
-            "prompt": "À quel parti français le RDA s'apparente-t-il ?",
+            "type": "fill_words",
+            "prompt": "Pendant la phase de la lutte, le RDA s'apparente au Parti ___ français.",
             "options": [
-              "À l'UDSR de Mitterrand",
-              "Au Parti communiste français",
-              "Au Mouvement républicain populaire",
-              "À la SFIO"
+              "communiste",
+              "socialiste",
+              "républicain",
+              "radical"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'apparentement lie le RDA au PCF ; il s'alliera à l'UDSR seulement après 1950."
           }
         },
@@ -1026,15 +1014,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Profitant d'incidents à Abengourou, l'administration remplace Latrille, jugé trop favorable aux Noirs, par Laurent Péchoux.\nSa mission : réprimer le PDCI-RDA, accusé d'être communiste.\nIl soutient des partis rivaux, comme le Bloc démocratique éburnéen (BDE) d'Étienne Djaument (1948).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la mission du gouverneur Laurent Péchoux ?",
+            "type": "fill_words",
+            "prompt": "La mission du gouverneur Laurent Péchoux est de ___ le PDCI-RDA.",
             "options": [
-              "Appliquer les recommandations de Brazzaville",
-              "Préparer l'indépendance",
-              "Créer le Syndicat agricole africain",
-              "Réprimer le PDCI-RDA"
+              "réprimer",
+              "soutenir",
+              "financer",
+              "créer"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Péchoux arrive pour briser le PDCI-RDA."
           }
         },
@@ -1047,16 +1035,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Après les incidents de Treichville (6 février 1949), des dirigeants du PDCI sont arrêtés, dont Jean-Baptiste Mockey et Bernard Dadié.\nIls sont emprisonnés à Grand-Bassam.\nEn décembre 1949, les femmes marchent sur la prison de Grand-Bassam pour exiger leur libération.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi les femmes marchent-elles sur Grand-Bassam en 1949 ?",
+            "type": "true_false",
+            "prompt": "En 1949, les femmes marchent sur Grand-Bassam pour exiger la libération des dirigeants du PDCI emprisonnés.",
             "options": [
-              "Pour fêter l'indépendance",
-              "Pour soutenir le gouverneur Péchoux",
-              "Pour exiger la libération des dirigeants du PDCI emprisonnés",
-              "Pour demander la création du RDA"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La marche des femmes réclame la libération des dirigeants emprisonnés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est l'un des grands moments de la phase de la lutte (1947-1950)."
           }
         },
         {
@@ -1116,15 +1102,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q1",
-          "type": "mcq",
-          "prompt": "À quel parti français le RDA s'apparente-t-il ?",
+          "type": "fill_words",
+          "prompt": "Pendant la phase de la lutte, le RDA s'apparente au Parti ___ français.",
           "options": [
-            "À l'UDSR de Mitterrand",
-            "Au Parti communiste français",
-            "Au Mouvement républicain populaire",
-            "À la SFIO"
+            "communiste",
+            "socialiste",
+            "républicain",
+            "radical"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'apparentement lie le RDA au PCF ; il s'alliera à l'UDSR seulement après 1950."
         },
         {
@@ -1155,29 +1141,27 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la mission du gouverneur Laurent Péchoux ?",
+          "type": "fill_words",
+          "prompt": "La mission du gouverneur Laurent Péchoux est de ___ le PDCI-RDA.",
           "options": [
-            "Appliquer les recommandations de Brazzaville",
-            "Préparer l'indépendance",
-            "Créer le Syndicat agricole africain",
-            "Réprimer le PDCI-RDA"
+            "réprimer",
+            "soutenir",
+            "financer",
+            "créer"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Péchoux arrive pour briser le PDCI-RDA."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi les femmes marchent-elles sur Grand-Bassam en 1949 ?",
+          "type": "true_false",
+          "prompt": "En 1949, les femmes marchent sur Grand-Bassam pour exiger la libération des dirigeants du PDCI emprisonnés.",
           "options": [
-            "Pour fêter l'indépendance",
-            "Pour soutenir le gouverneur Péchoux",
-            "Pour exiger la libération des dirigeants du PDCI emprisonnés",
-            "Pour demander la création du RDA"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La marche des femmes réclame la libération des dirigeants emprisonnés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est l'un des grands moments de la phase de la lutte (1947-1950)."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p04_q6",
@@ -1246,16 +1230,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Désapparentement : rupture de l'alliance parlementaire entre le RDA et le Parti communiste français.\nIl est annoncé en octobre 1950.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le « désapparentement » du RDA ?",
+            "type": "true_false",
+            "prompt": "Le « désapparentement » du RDA désigne son alliance avec le Parti communiste.",
             "options": [
-              "La rupture de son alliance avec le Parti communiste",
-              "Son alliance avec le Parti communiste",
-              "La dissolution du PDCI",
-              "L'indépendance de la Côte d'Ivoire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le RDA rompt avec le PCF : c'est le désapparentement."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est l'inverse, la rupture de son alliance avec le Parti communiste, en 1950."
           }
         },
         {
@@ -1267,15 +1249,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "En 1950, René Pleven devient président du Conseil en France et nomme François Mitterrand ministre de la France d'outre-mer.\nMitterrand convainc Houphouët-Boigny de quitter le PCF pour s'allier à son parti, l'UDSR.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_q2",
-            "type": "mcq",
-            "prompt": "À quel parti le RDA s'allie-t-il après avoir quitté le PCF ?",
+            "type": "fill_words",
+            "prompt": "Après avoir quitté le PCF, le RDA s'allie à l'UDSR de François ___.",
             "options": [
-              "La SFIO de Guy Mollet",
-              "Le BDE d'Étienne Djaument",
-              "Le MRP",
-              "L'UDSR de François Mitterrand"
+              "Mitterrand",
+              "Mollet",
+              "Defferre",
+              "Pleven"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le RDA rejoint l'UDSR (Union démocratique et socialiste de la Résistance)."
           }
         },
@@ -1309,15 +1291,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Aux élections législatives de 1956, le PDCI en Côte d'Ivoire et le RDA en Afrique remportent la majorité des sièges africains au Parlement français.\nHouphouët-Boigny devient ministre dans le gouvernement de Guy Mollet.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_q4",
-            "type": "mcq",
-            "prompt": "Dans quel gouvernement Houphouët-Boigny devient-il ministre en 1956 ?",
+            "type": "fill_words",
+            "prompt": "En 1956, Houphouët-Boigny devient ministre dans le gouvernement de Guy ___.",
             "options": [
-              "Celui de Charles de Gaulle",
-              "Celui de Guy Mollet",
-              "Celui de René Pleven",
-              "Celui de Gaston Defferre"
+              "Mollet",
+              "Mitterrand",
+              "Defferre",
+              "Pleven"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "En 1956, il entre au gouvernement Guy Mollet."
           }
         },
@@ -1399,28 +1381,26 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le « désapparentement » du RDA ?",
+          "type": "true_false",
+          "prompt": "Le « désapparentement » du RDA désigne son alliance avec le Parti communiste.",
           "options": [
-            "La rupture de son alliance avec le Parti communiste",
-            "Son alliance avec le Parti communiste",
-            "La dissolution du PDCI",
-            "L'indépendance de la Côte d'Ivoire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le RDA rompt avec le PCF : c'est le désapparentement."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est l'inverse, la rupture de son alliance avec le Parti communiste, en 1950."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_q2",
-          "type": "mcq",
-          "prompt": "À quel parti le RDA s'allie-t-il après avoir quitté le PCF ?",
+          "type": "fill_words",
+          "prompt": "Après avoir quitté le PCF, le RDA s'allie à l'UDSR de François ___.",
           "options": [
-            "La SFIO de Guy Mollet",
-            "Le BDE d'Étienne Djaument",
-            "Le MRP",
-            "L'UDSR de François Mitterrand"
+            "Mitterrand",
+            "Mollet",
+            "Defferre",
+            "Pleven"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le RDA rejoint l'UDSR (Union démocratique et socialiste de la Résistance)."
         },
         {
@@ -1438,15 +1418,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p05_q4",
-          "type": "mcq",
-          "prompt": "Dans quel gouvernement Houphouët-Boigny devient-il ministre en 1956 ?",
+          "type": "fill_words",
+          "prompt": "En 1956, Houphouët-Boigny devient ministre dans le gouvernement de Guy ___.",
           "options": [
-            "Celui de Charles de Gaulle",
-            "Celui de Guy Mollet",
-            "Celui de René Pleven",
-            "Celui de Gaston Defferre"
+            "Mollet",
+            "Mitterrand",
+            "Defferre",
+            "Pleven"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "En 1956, il entre au gouvernement Guy Mollet."
         },
         {
@@ -1529,15 +1509,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Loi-cadre (23 juin 1956) : loi préparée par Gaston Defferre, ministre de la France d'outre-mer, qui donne aux colonies une autonomie politique et administrative.\n(Le PDF le présente à tort comme « ministre de l'administration territoriale ».)",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q1",
-            "type": "mcq",
-            "prompt": "Qui prépare la loi-cadre de 1956 ?",
+            "type": "fill_words",
+            "prompt": "La loi-cadre de 1956 est préparée par Gaston ___.",
             "options": [
-              "Charles de Gaulle",
-              "François Mitterrand",
-              "Gaston Defferre",
-              "Laurent Péchoux"
+              "Defferre",
+              "Mollet",
+              "Péchoux",
+              "Latrille"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La loi-cadre porte le nom de Gaston Defferre, ministre de la France d'outre-mer."
           }
         },
@@ -1592,16 +1572,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Au référendum du 28 septembre 1958, toutes les colonies disent oui, sauf la Guinée de Sékou Touré.\nLe PDF écrit que la Guinée devient indépendante le 28 septembre : c'est la date du référendum.\nL'indépendance de la Guinée est proclamée le 2 octobre 1958 ; la France lui coupe toute aide.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q4",
-            "type": "mcq",
-            "prompt": "Quel territoire vote « non » à la Communauté en 1958 ?",
+            "type": "true_false",
+            "prompt": "En 1958, la Guinée de Sékou Touré vote « non » à la Communauté.",
             "options": [
-              "La Côte d'Ivoire",
-              "La Guinée de Sékou Touré",
-              "Le Sénégal",
-              "Le Dahomey"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Seule la Guinée refuse ; elle devient indépendante dès 1958."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la Guinée refuse la Communauté et devient indépendante dès 1958 ; la Côte d'Ivoire vote « oui »."
           }
         },
         {
@@ -1634,13 +1612,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Entre janvier et août 1960, les colonies françaises deviennent indépendantes.\nLa Côte d'Ivoire proclame son indépendance le 7 août 1960.\nFélix Houphouët-Boigny, Premier ministre depuis 1959, devient le premier président.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q6",
-            "type": "mcq",
-            "prompt": "Quand la Côte d'Ivoire devient-elle indépendante ?",
+            "type": "fill_words",
+            "prompt": "La Côte d'Ivoire devient indépendante le 7 août ___.",
             "options": [
-              "Le 7 août 1960",
-              "Le 9 avril 1946",
-              "Le 28 septembre 1958",
-              "Le 23 juin 1956"
+              "1960",
+              "1958",
+              "1956",
+              "1946"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Indépendance : 7 août 1960, avec Houphouët-Boigny comme premier président."
@@ -1682,15 +1660,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q1",
-          "type": "mcq",
-          "prompt": "Qui prépare la loi-cadre de 1956 ?",
+          "type": "fill_words",
+          "prompt": "La loi-cadre de 1956 est préparée par Gaston ___.",
           "options": [
-            "Charles de Gaulle",
-            "François Mitterrand",
-            "Gaston Defferre",
-            "Laurent Péchoux"
+            "Defferre",
+            "Mollet",
+            "Péchoux",
+            "Latrille"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La loi-cadre porte le nom de Gaston Defferre, ministre de la France d'outre-mer."
         },
         {
@@ -1721,16 +1699,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q4",
-          "type": "mcq",
-          "prompt": "Quel territoire vote « non » à la Communauté en 1958 ?",
+          "type": "true_false",
+          "prompt": "En 1958, la Guinée de Sékou Touré vote « non » à la Communauté.",
           "options": [
-            "La Côte d'Ivoire",
-            "La Guinée de Sékou Touré",
-            "Le Sénégal",
-            "Le Dahomey"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Seule la Guinée refuse ; elle devient indépendante dès 1958."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la Guinée refuse la Communauté et devient indépendante dès 1958 ; la Côte d'Ivoire vote « oui »."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q5",
@@ -1747,13 +1723,13 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p06_q6",
-          "type": "mcq",
-          "prompt": "Quand la Côte d'Ivoire devient-elle indépendante ?",
+          "type": "fill_words",
+          "prompt": "La Côte d'Ivoire devient indépendante le 7 août ___.",
           "options": [
-            "Le 7 août 1960",
-            "Le 9 avril 1946",
-            "Le 28 septembre 1958",
-            "Le 23 juin 1956"
+            "1960",
+            "1958",
+            "1956",
+            "1946"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Indépendance : 7 août 1960, avec Houphouët-Boigny comme premier président."
@@ -1832,16 +1808,16 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "Les réformes qui ont mené à l'indépendance :\n• fin du travail forcé (1946) et citoyenneté (1946) ;\n• loi-cadre (1956) ;\n• Communauté (1958).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q2",
-            "type": "mcq",
-            "prompt": "Quel argument illustre le mieux « le point de départ de plusieurs réformes » ?",
+            "type": "fill_words",
+            "prompt": "La loi-cadre de 1956 et la ___ de 1958 sont le point de départ de plusieurs réformes.",
             "options": [
-              "Le boycott des magasins des colons",
-              "La marche des femmes sur Grand-Bassam",
-              "La loi-cadre de 1956 et la Communauté de 1958",
-              "Les incidents de Treichville"
+              "Communauté",
+              "Conférence",
+              "Charte",
+              "Convention"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La loi-cadre et la Communauté sont des réformes ; les autres sont des formes de lutte."
+            "correctAnswerIndex": 0,
+            "explanation": "La loi-cadre (1956) donne une autonomie interne aux territoires ; la Communauté (1958) leur donne plus de pouvoirs : deux réformes qui mènent à l'indépendance de 1960."
           }
         },
         {
@@ -1895,15 +1871,15 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "« En janvier 1950, des troubles se déclenchèrent, qui furent réprimés dans le sang. »\nExplication : les incidents de Bouaflé, Séguéla et Dimbokro ; l'administration tire sur les militants ; bilan de 52 morts.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q5",
-            "type": "mcq",
-            "prompt": "Quels lieux sont associés aux troubles de janvier 1950 ?",
+            "type": "fill_words",
+            "prompt": "Les troubles de janvier 1950 sont associés à Bouaflé, Séguéla et ___.",
             "options": [
-              "Bamako, Dakar et Conakry",
-              "Brazzaville et Alger",
-              "Paris et Lyon",
-              "Bouaflé, Séguéla et Dimbokro"
+              "Dimbokro",
+              "Bamako",
+              "Dakar",
+              "Alger"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les troubles de janvier 1950 touchent Bouaflé, Séguéla et Dimbokro."
           }
         },
@@ -1916,16 +1892,14 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Balkanisation : division d'un grand ensemble en petits États séparés.\nCertains historiens pensent qu'Houphouët-Boigny, territorialiste, a favorisé cette division de l'Afrique occidentale française, car la Côte d'Ivoire refusait la tutelle de Dakar.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q6",
-            "type": "mcq",
-            "prompt": "Que signifie « balkanisation » ?",
+            "type": "true_false",
+            "prompt": "La « balkanisation » désigne l'union de plusieurs États en une fédération.",
             "options": [
-              "La division d'un grand ensemble en petits États séparés",
-              "L'union de plusieurs États en une fédération",
-              "La création d'un parti unique",
-              "L'adhésion à l'Union française"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La balkanisation morcelle un grand ensemble ; c'est l'inverse du fédéralisme de Senghor."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est la division d'un grand ensemble en petits États séparés."
           }
         },
         {
@@ -1977,16 +1951,16 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q2",
-          "type": "mcq",
-          "prompt": "Quel argument illustre le mieux « le point de départ de plusieurs réformes » ?",
+          "type": "fill_words",
+          "prompt": "La loi-cadre de 1956 et la ___ de 1958 sont le point de départ de plusieurs réformes.",
           "options": [
-            "Le boycott des magasins des colons",
-            "La marche des femmes sur Grand-Bassam",
-            "La loi-cadre de 1956 et la Communauté de 1958",
-            "Les incidents de Treichville"
+            "Communauté",
+            "Conférence",
+            "Charte",
+            "Convention"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La loi-cadre et la Communauté sont des réformes ; les autres sont des formes de lutte."
+          "correctAnswerIndex": 0,
+          "explanation": "La loi-cadre (1956) donne une autonomie interne aux territoires ; la Communauté (1958) leur donne plus de pouvoirs : deux réformes qui mènent à l'indépendance de 1960."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q3",
@@ -2016,29 +1990,27 @@ export const HIST_TLE_T2_L02_ACCESSION_CI_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q5",
-          "type": "mcq",
-          "prompt": "Quels lieux sont associés aux troubles de janvier 1950 ?",
+          "type": "fill_words",
+          "prompt": "Les troubles de janvier 1950 sont associés à Bouaflé, Séguéla et ___.",
           "options": [
-            "Bamako, Dakar et Conakry",
-            "Brazzaville et Alger",
-            "Paris et Lyon",
-            "Bouaflé, Séguéla et Dimbokro"
+            "Dimbokro",
+            "Bamako",
+            "Dakar",
+            "Alger"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les troubles de janvier 1950 touchent Bouaflé, Séguéla et Dimbokro."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_q6",
-          "type": "mcq",
-          "prompt": "Que signifie « balkanisation » ?",
+          "type": "true_false",
+          "prompt": "La « balkanisation » désigne l'union de plusieurs États en une fédération.",
           "options": [
-            "La division d'un grand ensemble en petits États séparés",
-            "L'union de plusieurs États en une fédération",
-            "La création d'un parti unique",
-            "L'adhésion à l'Union française"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La balkanisation morcelle un grand ensemble ; c'est l'inverse du fédéralisme de Senghor."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est la division d'un grand ensemble en petits États séparés."
         },
         {
           "id": "terminale_hg_histoire_t2_l02_accession_ci_independance_p07_relier",

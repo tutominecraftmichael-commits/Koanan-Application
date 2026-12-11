@@ -88,13 +88,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• À la fin de la Seconde Guerre mondiale, les puissances impérialistes d'Europe sont ébranlées et affaiblies.\n• Dans leurs empires coloniaux, des mouvements à caractère nationaliste naissent et se radicalisent progressivement.\n• Cet élan de liberté s'accentue dans le monde et particulièrement en Afrique.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q3",
-            "type": "mcq",
-            "prompt": "Quand le nationalisme africain se développe-t-il surtout ?",
+            "type": "fill_words",
+            "prompt": "Le nationalisme africain se développe surtout après ___, à la fin de la Seconde Guerre mondiale.",
             "options": [
-              "Après 1945, à la fin de la Seconde Guerre mondiale",
-              "Avant la Première Guerre mondiale",
-              "Au XIXe siècle, pendant la conquête coloniale",
-              "En 1960, après les indépendances"
+              "1945",
+              "1918",
+              "1960",
+              "1900"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours situe le développement du nationalisme africain après 1945 : les puissances impérialistes sont affaiblies et les mouvements nationalistes naissent et se radicalisent."
@@ -130,16 +130,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les premiers mouvements nationalistes africains ont obtenu des acquis importants : l'abolition du code de l'indigénat, la suppression du travail forcé, la liberté de réunion et d'association.\n• Ils ont aussi obtenu des réformes politiques : l'Union française en 1946, la loi-cadre en 1956.\n• Piège d'examen : l'affirmation « Les premiers mouvements nationalistes africains n'ont rien obtenu des pays colonisateurs » est fausse.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q5",
-            "type": "mcq",
-            "prompt": "Que faut-il répondre à l'affirmation : « Les premiers mouvements nationalistes africains n'ont rien obtenu des pays colonisateurs » ?",
+            "type": "true_false",
+            "prompt": "Les premiers mouvements nationalistes africains n'ont rien obtenu des pays colonisateurs.",
             "options": [
-              "Faux : ils ont obtenu l'abolition du travail forcé, la liberté d'association et bien d'autres acquis",
-              "Vrai : ils n'ont rien obtenu",
-              "Faux : ils ont obtenu l'indépendance immédiate",
-              "Vrai : les colonisateurs n'ont rien concédé avant 1960"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les premiers mouvements nationalistes ont obtenu des acquis sociaux (abolition du code de l'indigénat, suppression du travail forcé, libertés de réunion et d'association) et politiques (Union française, loi-cadre)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils ont obtenu l'abolition du travail forcé, la liberté d'association et bien d'autres acquis."
           }
         },
         {
@@ -151,13 +149,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Animés par les intellectuels de la diaspora avant le second conflit mondial, le nationalisme africain se développe après 1945.\n• Il contribue à la création des mouvements de libération nationale et à la dislocation progressive des empires coloniaux.\n• Les intellectuels de la diaspora sont donc parmi les premiers animateurs du nationalisme africain.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q6",
-            "type": "mcq",
-            "prompt": "Qui anime le nationalisme africain avant le second conflit mondial ?",
+            "type": "fill_words",
+            "prompt": "Avant la Seconde Guerre mondiale, le nationalisme africain est animé par les intellectuels de la ___.",
             "options": [
-              "Les intellectuels de la diaspora",
-              "Les administrateurs coloniaux",
-              "Les missionnaires européens",
-              "Les chefs traditionnels"
+              "diaspora",
+              "brousse",
+              "chefferie",
+              "mission"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le livre indique que le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
@@ -225,13 +223,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q3",
-          "type": "mcq",
-          "prompt": "Quand le nationalisme africain se développe-t-il surtout ?",
+          "type": "fill_words",
+          "prompt": "Le nationalisme africain se développe surtout après ___, à la fin de la Seconde Guerre mondiale.",
           "options": [
-            "Après 1945, à la fin de la Seconde Guerre mondiale",
-            "Avant la Première Guerre mondiale",
-            "Au XIXe siècle, pendant la conquête coloniale",
-            "En 1960, après les indépendances"
+            "1945",
+            "1918",
+            "1960",
+            "1900"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours situe le développement du nationalisme africain après 1945 : les puissances impérialistes sont affaiblies et les mouvements nationalistes naissent et se radicalisent."
@@ -251,26 +249,24 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q5",
-          "type": "mcq",
-          "prompt": "Que faut-il répondre à l'affirmation : « Les premiers mouvements nationalistes africains n'ont rien obtenu des pays colonisateurs » ?",
+          "type": "true_false",
+          "prompt": "Les premiers mouvements nationalistes africains n'ont rien obtenu des pays colonisateurs.",
           "options": [
-            "Faux : ils ont obtenu l'abolition du travail forcé, la liberté d'association et bien d'autres acquis",
-            "Vrai : ils n'ont rien obtenu",
-            "Faux : ils ont obtenu l'indépendance immédiate",
-            "Vrai : les colonisateurs n'ont rien concédé avant 1960"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les premiers mouvements nationalistes ont obtenu des acquis sociaux (abolition du code de l'indigénat, suppression du travail forcé, libertés de réunion et d'association) et politiques (Union française, loi-cadre)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils ont obtenu l'abolition du travail forcé, la liberté d'association et bien d'autres acquis."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p01_q6",
-          "type": "mcq",
-          "prompt": "Qui anime le nationalisme africain avant le second conflit mondial ?",
+          "type": "fill_words",
+          "prompt": "Avant la Seconde Guerre mondiale, le nationalisme africain est animé par les intellectuels de la ___.",
           "options": [
-            "Les intellectuels de la diaspora",
-            "Les administrateurs coloniaux",
-            "Les missionnaires européens",
-            "Les chefs traditionnels"
+            "diaspora",
+            "brousse",
+            "chefferie",
+            "mission"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le livre indique que le nationalisme africain est animé par les intellectuels de la diaspora avant le second conflit mondial."
@@ -352,13 +348,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• La défaite de la France en 1940 et les victoires japonaises en Asie affaiblissent les puissances coloniales.\n• « L'homme blanc » est démystifié : les vicissitudes de la guerre ont fait perdre à l'Europe le capital de crainte que sa force avait amassé auprès des peuples coloniaux.\n• Les colonies ont levé des troupes et fourni des fournitures pour l'effort de guerre, avec des promesses de liberté non tenues.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q2",
-            "type": "mcq",
-            "prompt": "Qu'a révélé la défaite de la France en 1940 aux colonisés ?",
+            "type": "fill_words",
+            "prompt": "La défaite de la France en 1940 montre aux colonisés que l'homme blanc n'est pas ___.",
             "options": [
-              "Que l'homme blanc n'était pas invincible (démystification)",
-              "Que la France était la plus forte puissance du monde",
-              "Que la colonisation était définitive",
-              "Que les colonies n'avaient aucun rôle à jouer"
+              "invincible",
+              "riche",
+              "instruit",
+              "croyant"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La défaite de la France en 1940 et les victoires japonaises en Asie démystifient « l'homme blanc » : l'Occident ne détient plus le monopole technique et militaire qui assurait sa domination."
@@ -394,16 +390,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Le mouvement des non-alignés est la manifestation de la solidarité entre colonisés.\n• Il se concrétise à la conférence de Bandung, en avril 1955.\n• À Bandung, les pays participants déclarent que le colonialisme est un mal auquel il doit être mis fin rapidement par des actions fortes, sur le plan politique et syndical comme sur le plan religieux et culturel.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q4",
-            "type": "mcq",
-            "prompt": "Quand et où se tient la conférence de Bandung ?",
+            "type": "true_false",
+            "prompt": "La conférence de Bandung se tient en avril 1955.",
             "options": [
-              "En avril 1955, à Bandung",
-              "En 1945, à San Francisco",
-              "En 1960, à Accra",
-              "En 1946, à Paris"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La conférence de Bandung se tient en avril 1955 : c'est la manifestation de la solidarité entre les peuples colonisés."
+            "explanation": "Vrai : à Bandung, les pays d'Asie et d'Afrique condamnent le colonialisme."
           }
         },
         {
@@ -436,13 +430,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les acteurs de la montée des nationalismes et leurs raisons : les États-Unis (souvenir du passé colonial et constitution de 1787), l'URSS (principes du marxisme), l'ONU (tribune internationale anticolonialiste), les Églises (liberté et égalité des hommes devant Dieu), les non-alignés (solidarité entre peuples encore sous le joug colonial).\n• Ces acteurs et ces raisons relèvent des facteurs externes de la montée des nationalismes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q6",
-            "type": "mcq",
-            "prompt": "Quelle raison pousse l'URSS à soutenir l'anticolonialisme ?",
+            "type": "fill_words",
+            "prompt": "L'URSS soutient l'anticolonialisme au nom des principes du ___.",
             "options": [
-              "Les principes du marxisme qui prônent l'égalité des classes et des hommes",
-              "Le souvenir de son passé de colonisation",
-              "Sa constitution de 1787",
-              "Sa volonté de coloniser l'Afrique"
+              "marxisme",
+              "libéralisme",
+              "capitalisme",
+              "colonialisme"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'URSS soutient l'anticolonialisme en vertu des principes du marxisme, qui prônent l'égalité des classes et des hommes."
@@ -497,13 +491,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q2",
-          "type": "mcq",
-          "prompt": "Qu'a révélé la défaite de la France en 1940 aux colonisés ?",
+          "type": "fill_words",
+          "prompt": "La défaite de la France en 1940 montre aux colonisés que l'homme blanc n'est pas ___.",
           "options": [
-            "Que l'homme blanc n'était pas invincible (démystification)",
-            "Que la France était la plus forte puissance du monde",
-            "Que la colonisation était définitive",
-            "Que les colonies n'avaient aucun rôle à jouer"
+            "invincible",
+            "riche",
+            "instruit",
+            "croyant"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La défaite de la France en 1940 et les victoires japonaises en Asie démystifient « l'homme blanc » : l'Occident ne détient plus le monopole technique et militaire qui assurait sa domination."
@@ -523,16 +517,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q4",
-          "type": "mcq",
-          "prompt": "Quand et où se tient la conférence de Bandung ?",
+          "type": "true_false",
+          "prompt": "La conférence de Bandung se tient en avril 1955.",
           "options": [
-            "En avril 1955, à Bandung",
-            "En 1945, à San Francisco",
-            "En 1960, à Accra",
-            "En 1946, à Paris"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La conférence de Bandung se tient en avril 1955 : c'est la manifestation de la solidarité entre les peuples colonisés."
+          "explanation": "Vrai : à Bandung, les pays d'Asie et d'Afrique condamnent le colonialisme."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q5",
@@ -549,13 +541,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p02_q6",
-          "type": "mcq",
-          "prompt": "Quelle raison pousse l'URSS à soutenir l'anticolonialisme ?",
+          "type": "fill_words",
+          "prompt": "L'URSS soutient l'anticolonialisme au nom des principes du ___.",
           "options": [
-            "Les principes du marxisme qui prônent l'égalité des classes et des hommes",
-            "Le souvenir de son passé de colonisation",
-            "Sa constitution de 1787",
-            "Sa volonté de coloniser l'Afrique"
+            "marxisme",
+            "libéralisme",
+            "capitalisme",
+            "colonialisme"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'URSS soutient l'anticolonialisme en vertu des principes du marxisme, qui prônent l'égalité des classes et des hommes."
@@ -634,13 +626,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les cultures d'exportation, comme le café et le cacao, font naître une bourgeoisie locale (bourgeoisies administratives et commerciales).\n• La croissance démographique, l'urbanisation galopante, l'exode rural et le chômage urbain transforment les sociétés africaines.\n• Ces bouleversements créent une nouvelle classe de riches paysans dans les campagnes et des mécontentements dans les villes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q2",
-            "type": "mcq",
-            "prompt": "Quelles cultures d'exportation favorisent la naissance d'une bourgeoisie locale ?",
+            "type": "fill_words",
+            "prompt": "Les cultures du café et du ___ favorisent la naissance d'une bourgeoisie locale en Afrique.",
             "options": [
-              "Le café et le cacao",
-              "Le blé et le maïs",
-              "Le riz et le manioc",
-              "Le coton et l'arachide"
+              "cacao",
+              "blé",
+              "riz",
+              "maïs"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours cite les cultures d'exportation, café et cacao, qui font naître une bourgeoisie locale."
@@ -676,13 +668,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les colonies ont levé des troupes et fourni des fournitures pour l'effort de guerre, avec des promesses de liberté non tenues.\n• Les engagements non tenus radicalisent les nationalistes.\n• Les anciens combattants, révoltés contre le système colonial, démystifient « l'homme blanc ».",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q4",
-            "type": "mcq",
-            "prompt": "Que promettent les métropoles aux colonies pendant les guerres ?",
+            "type": "fill_words",
+            "prompt": "Pendant les guerres, les métropoles promettent aux colonies la ___, en échange de leur effort de guerre.",
             "options": [
-              "La liberté, en échange de leur effort de guerre (promesse non tenue)",
-              "L'indépendance immédiate",
-              "La suppression de toutes les taxes",
-              "L'égalité complète avec les citoyens de la métropole"
+              "liberté",
+              "conquête",
+              "guerre",
+              "soumission"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les métropoles promettent la liberté en échange de l'effort de guerre des colonies, mais les engagements ne sont pas tenus, ce qui radicalise les nationalistes."
@@ -697,16 +689,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Facteurs exogènes : l'anticolonialisme américain, l'ONU, la deuxième guerre mondiale.\n• Facteurs endogènes : les frustrations liées au système colonial, les élites africaines, la bourgeoisie agricole africaine.\n• Piège d'examen : ne pas confondre les deux catégories — un facteur exogène vient de l'extérieur (grandes puissances, ONU, guerre mondiale), un facteur endogène naît à l'intérieur des colonies.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces facteurs est exogène ?",
+            "type": "true_false",
+            "prompt": "Les élites africaines sont un facteur exogène de la montée des nationalismes.",
             "options": [
-              "Les élites africaines",
-              "La bourgeoisie agricole africaine",
-              "L'anticolonialisme américain",
-              "Les frustrations liées au système colonial"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'anticolonialisme américain est un facteur exogène (il vient de l'extérieur) ; les élites africaines, la bourgeoisie agricole et les frustrations coloniales sont des facteurs endogènes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles sont un facteur interne (endogène) ; un facteur exogène vient de l'extérieur, comme l'anticolonialisme américain."
           }
         },
         {
@@ -779,13 +769,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q2",
-          "type": "mcq",
-          "prompt": "Quelles cultures d'exportation favorisent la naissance d'une bourgeoisie locale ?",
+          "type": "fill_words",
+          "prompt": "Les cultures du café et du ___ favorisent la naissance d'une bourgeoisie locale en Afrique.",
           "options": [
-            "Le café et le cacao",
-            "Le blé et le maïs",
-            "Le riz et le manioc",
-            "Le coton et l'arachide"
+            "cacao",
+            "blé",
+            "riz",
+            "maïs"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours cite les cultures d'exportation, café et cacao, qui font naître une bourgeoisie locale."
@@ -805,29 +795,27 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q4",
-          "type": "mcq",
-          "prompt": "Que promettent les métropoles aux colonies pendant les guerres ?",
+          "type": "fill_words",
+          "prompt": "Pendant les guerres, les métropoles promettent aux colonies la ___, en échange de leur effort de guerre.",
           "options": [
-            "La liberté, en échange de leur effort de guerre (promesse non tenue)",
-            "L'indépendance immédiate",
-            "La suppression de toutes les taxes",
-            "L'égalité complète avec les citoyens de la métropole"
+            "liberté",
+            "conquête",
+            "guerre",
+            "soumission"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les métropoles promettent la liberté en échange de l'effort de guerre des colonies, mais les engagements ne sont pas tenus, ce qui radicalise les nationalistes."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces facteurs est exogène ?",
+          "type": "true_false",
+          "prompt": "Les élites africaines sont un facteur exogène de la montée des nationalismes.",
           "options": [
-            "Les élites africaines",
-            "La bourgeoisie agricole africaine",
-            "L'anticolonialisme américain",
-            "Les frustrations liées au système colonial"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'anticolonialisme américain est un facteur exogène (il vient de l'extérieur) ; les élites africaines, la bourgeoisie agricole et les frustrations coloniales sont des facteurs endogènes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles sont un facteur interne (endogène) ; un facteur exogène vient de l'extérieur, comme l'anticolonialisme américain."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p03_q6",
@@ -899,13 +887,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les partis politiques sont le CPP de Kwame Nkrumah au Ghana, le PDCI-RDA de Félix Houphouët-Boigny en Côte d'Ivoire et le FLN en Algérie.\n• Leurs actions sont la sensibilisation des populations par les meetings, la désobéissance civile, le boycott et les grèves.\n• Les partis politiques africains jouent un rôle très important et complémentaire pour sortir l'Afrique du joug colonial.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q1",
-            "type": "mcq",
-            "prompt": "Quel parti Kwame Nkrumah dirige-t-il au Ghana ?",
+            "type": "fill_words",
+            "prompt": "Au Ghana, Kwame Nkrumah dirige le ___.",
             "options": [
-              "Le CPP",
-              "Le PDCI-RDA",
-              "Le FLN",
-              "Le SAA"
+              "CPP",
+              "PDCI-RDA",
+              "FLN",
+              "SAA"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Kwame Nkrumah dirige le CPP (Convention People's Party) au Ghana."
@@ -962,16 +950,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les étudiants se sont organisés en associations (FEANF, UEAO) pour condamner la colonisation.\n• Ils publient des articles de journaux et défendent les intérêts des étudiants.\n• Les mouvements estudiantins ont été des catalyseurs de l'éveil des nationalismes en Afrique.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q4",
-            "type": "mcq",
-            "prompt": "Comment le livre qualifie-t-il les mouvements estudiantins ?",
+            "type": "true_false",
+            "prompt": "Selon le livre, les mouvements estudiantins sont des catalyseurs de l'éveil des nationalismes en Afrique.",
             "options": [
-              "Des catalyseurs de l'éveil des nationalismes en Afrique",
-              "Des soutiens aux élites africaines",
-              "Des appuis pour l'administration coloniale",
-              "Des adversaires des partis politiques"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le livre qualifie les mouvements estudiantins de catalyseurs de l'éveil des nationalismes en Afrique."
+            "explanation": "Vrai : les étudiants accélèrent la prise de conscience nationaliste."
           }
         },
         {
@@ -983,16 +969,16 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• La naissance et la radicalisation des mouvements nationalistes vont amorcer des processus irréversibles de décolonisation en Afrique.\n• Piège d'examen : le livre propose la formulation « des processus irréversibles de colonisation en Afrique » — il faut lire « décolonisation », pas « colonisation ».\n• Les différents mouvements vont jouer des rôles très importants mais surtout complémentaires pour sortir l'Afrique du joug colonial.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q5",
-            "type": "mcq",
-            "prompt": "L'affirmation « La naissance des mouvements nationalistes va amorcer des processus irréversibles de colonisation en Afrique » est-elle juste ?",
+            "type": "fill_words",
+            "prompt": "La naissance des mouvements nationalistes amorce des processus irréversibles de ___ en Afrique.",
             "options": [
-              "Non, elle amorce la décolonisation",
-              "Oui, elle amorce la colonisation",
-              "Non, elle amorce la recolonisation",
-              "Oui, mais seulement après 1960"
+              "décolonisation",
+              "colonisation",
+              "recolonisation",
+              "conquête"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La naissance des mouvements nationalistes amorce la décolonisation de l'Afrique, pas sa colonisation : il faut lire « décolonisation » dans l'affirmation du livre."
+            "explanation": "Les mouvements nationalistes amorcent la décolonisation : un processus qui conduit aux indépendances."
           }
         },
         {
@@ -1052,13 +1038,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q1",
-          "type": "mcq",
-          "prompt": "Quel parti Kwame Nkrumah dirige-t-il au Ghana ?",
+          "type": "fill_words",
+          "prompt": "Au Ghana, Kwame Nkrumah dirige le ___.",
           "options": [
-            "Le CPP",
-            "Le PDCI-RDA",
-            "Le FLN",
-            "Le SAA"
+            "CPP",
+            "PDCI-RDA",
+            "FLN",
+            "SAA"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Kwame Nkrumah dirige le CPP (Convention People's Party) au Ghana."
@@ -1091,29 +1077,27 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q4",
-          "type": "mcq",
-          "prompt": "Comment le livre qualifie-t-il les mouvements estudiantins ?",
+          "type": "true_false",
+          "prompt": "Selon le livre, les mouvements estudiantins sont des catalyseurs de l'éveil des nationalismes en Afrique.",
           "options": [
-            "Des catalyseurs de l'éveil des nationalismes en Afrique",
-            "Des soutiens aux élites africaines",
-            "Des appuis pour l'administration coloniale",
-            "Des adversaires des partis politiques"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le livre qualifie les mouvements estudiantins de catalyseurs de l'éveil des nationalismes en Afrique."
+          "explanation": "Vrai : les étudiants accélèrent la prise de conscience nationaliste."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q5",
-          "type": "mcq",
-          "prompt": "L'affirmation « La naissance des mouvements nationalistes va amorcer des processus irréversibles de colonisation en Afrique » est-elle juste ?",
+          "type": "fill_words",
+          "prompt": "La naissance des mouvements nationalistes amorce des processus irréversibles de ___ en Afrique.",
           "options": [
-            "Non, elle amorce la décolonisation",
-            "Oui, elle amorce la colonisation",
-            "Non, elle amorce la recolonisation",
-            "Oui, mais seulement après 1960"
+            "décolonisation",
+            "colonisation",
+            "recolonisation",
+            "conquête"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La naissance des mouvements nationalistes amorce la décolonisation de l'Afrique, pas sa colonisation : il faut lire « décolonisation » dans l'affirmation du livre."
+          "explanation": "Les mouvements nationalistes amorcent la décolonisation : un processus qui conduit aux indépendances."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p04_q6",
@@ -1205,13 +1189,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Le kimbanguisme est un mouvement religieux fondé par Simon Kimbangu, au Congo belge.\n• Il fait partie des mouvements messianiques, comme le harrisme.\n• Les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q2",
-            "type": "mcq",
-            "prompt": "Qui fonde le kimbanguisme et où ?",
+            "type": "fill_words",
+            "prompt": "Le kimbanguisme est fondé par Simon Kimbangu, au Congo ___.",
             "options": [
-              "Simon Kimbangu, au Congo belge",
-              "William Wade Harris, au Liberia",
-              "Kwame Nkrumah, au Ghana",
-              "Sékou Touré, en Guinée"
+              "belge",
+              "français",
+              "portugais",
+              "allemand"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le kimbanguisme est fondé par Simon Kimbangu, au Congo belge."
@@ -1226,13 +1210,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• La négritude est un mouvement culturel porté par les écrivains Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire.\n• Elle valorise la culture et l'homme noir, par la production littéraire.\n• La promotion de la négritude fait partie des manifestations de l'éveil nationaliste.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q3",
-            "type": "mcq",
-            "prompt": "Qui sont les écrivains de la négritude cités dans le cours ?",
+            "type": "fill_words",
+            "prompt": "Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire sont les écrivains de la ___.",
             "options": [
-              "Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire",
-              "William Wade Harris et Simon Kimbangu",
-              "Kwame Nkrumah et Sékou Touré",
-              "Félix Houphouët-Boigny et Ferhat Abbas"
+              "négritude",
+              "Renaissance",
+              "Pléiade",
+              "Résistance"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours cite Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire comme les écrivains de la négritude."
@@ -1289,16 +1273,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes.\n• Le harrisme et le kimbanguisme en sont les exemples cités dans le cours.\n• Le développement des messianismes est l'une des origines du nationalisme africain.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q6",
-            "type": "mcq",
-            "prompt": "Que font les messianismes ?",
+            "type": "true_false",
+            "prompt": "Les messianismes interdisent la Bible dans leurs cultes.",
             "options": [
-              "Ils utilisent la Bible et introduisent des pratiques africaines dans les cultes",
-              "Ils interdisent la Bible dans les cultes",
-              "Ils prônent la soumission aux colons",
-              "Ils rejettent toute pratique africaine"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le livre indique que les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils utilisent la Bible et introduisent des pratiques africaines dans les cultes."
           }
         },
         {
@@ -1350,26 +1332,26 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q2",
-          "type": "mcq",
-          "prompt": "Qui fonde le kimbanguisme et où ?",
+          "type": "fill_words",
+          "prompt": "Le kimbanguisme est fondé par Simon Kimbangu, au Congo ___.",
           "options": [
-            "Simon Kimbangu, au Congo belge",
-            "William Wade Harris, au Liberia",
-            "Kwame Nkrumah, au Ghana",
-            "Sékou Touré, en Guinée"
+            "belge",
+            "français",
+            "portugais",
+            "allemand"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le kimbanguisme est fondé par Simon Kimbangu, au Congo belge."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q3",
-          "type": "mcq",
-          "prompt": "Qui sont les écrivains de la négritude cités dans le cours ?",
+          "type": "fill_words",
+          "prompt": "Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire sont les écrivains de la ___.",
           "options": [
-            "Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire",
-            "William Wade Harris et Simon Kimbangu",
-            "Kwame Nkrumah et Sékou Touré",
-            "Félix Houphouët-Boigny et Ferhat Abbas"
+            "négritude",
+            "Renaissance",
+            "Pléiade",
+            "Résistance"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours cite Léon Gontran Damas, Léopold Sédar Senghor et Aimé Césaire comme les écrivains de la négritude."
@@ -1402,16 +1384,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_q6",
-          "type": "mcq",
-          "prompt": "Que font les messianismes ?",
+          "type": "true_false",
+          "prompt": "Les messianismes interdisent la Bible dans leurs cultes.",
           "options": [
-            "Ils utilisent la Bible et introduisent des pratiques africaines dans les cultes",
-            "Ils interdisent la Bible dans les cultes",
-            "Ils prônent la soumission aux colons",
-            "Ils rejettent toute pratique africaine"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le livre indique que les messianismes utilisent la Bible et introduisent des pratiques africaines dans les cultes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils utilisent la Bible et introduisent des pratiques africaines dans les cultes."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p05_relier",
@@ -1467,16 +1447,16 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• La loi du 20 février 1946 abolit le code de l'indigénat.\n• La suppression du travail forcé intervient avec la loi Houphouët-Boigny, votée le 5 avril 1946.\n• Le 11 avril 1946, c'est la liberté de réunion ; le 16 avril, la liberté d'association.\n• Les conditions de vie s'améliorent, la mortalité baisse et les ressources financières augmentent : ces acquis renforcent l'aspiration à la souveraineté nationale.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q1",
-            "type": "mcq",
-            "prompt": "Quelle loi abolit le code de l'indigénat ?",
+            "type": "fill_words",
+            "prompt": "Le code de l'indigénat est aboli par la loi du 20 février ___.",
             "options": [
-              "La loi du 20 février 1946",
-              "La loi Houphouët-Boigny du 5 avril 1946",
-              "La loi-cadre du 23 juin 1956",
-              "La constitution du 13 octobre 1946"
+              "1946",
+              "1956",
+              "1960",
+              "1944"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La loi du 20 février 1946 abolit le code de l'indigénat (la loi du 5 avril 1946 supprime le travail forcé)."
+            "explanation": "La loi du 20 février 1946 abolit le code de l'indigénat ; la même année, la loi Houphouët-Boigny supprime le travail forcé."
           }
         },
         {
@@ -1509,13 +1489,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• La nouvelle constitution française du 13 octobre 1946 institue l'Union française et supprime « l'empire colonial ».\n• La loi-cadre du 23 juin 1956 généralise le suffrage universel et l'autonomie financière.\n• Le plus grand acquis est l'accession à l'indépendance, difficile mais progressive.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q3",
-            "type": "mcq",
-            "prompt": "Que généralise la loi-cadre du 23 juin 1956 ?",
+            "type": "fill_words",
+            "prompt": "La loi-cadre du 23 juin 1956 généralise le suffrage ___ et l'autonomie financière.",
             "options": [
-              "Le suffrage universel et l'autonomie financière",
-              "Le travail forcé et le code de l'indigénat",
-              "La liberté de réunion et d'association",
-              "L'Union française"
+              "universel",
+              "censitaire",
+              "indirect",
+              "restreint"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La loi-cadre du 23 juin 1956 généralise le suffrage universel et l'autonomie financière."
@@ -1551,16 +1531,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
           "paragraphText": "• Parmi les résultats négatifs de l'éveil nationaliste : l'arrestation des leaders nationalistes, leur déportation et les poursuites et emprisonnements.\n• Ces répressions montrent que la décolonisation n'a pas été octroyée sans lutte.\n• Piège d'examen : ne pas confondre les résultats positifs (acquis) et les résultats négatifs (répressions).",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces résultats de l'éveil nationaliste est négatif ?",
+            "type": "true_false",
+            "prompt": "L'arrestation des leaders nationalistes est un résultat négatif de l'éveil nationaliste.",
             "options": [
-              "L'arrestation des leaders nationalistes",
-              "L'abolition du travail forcé",
-              "La loi-cadre de 1956",
-              "L'indépendance"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'arrestation des leaders nationalistes est un résultat négatif de l'éveil nationaliste ; l'abolition du travail forcé, la loi-cadre et l'indépendance sont des résultats positifs."
+            "explanation": "Vrai : les leaders ont été arrêtés, poursuivis, parfois déportés ; l'abolition du travail forcé est, elle, un résultat positif."
           }
         },
         {
@@ -1620,16 +1598,16 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q1",
-          "type": "mcq",
-          "prompt": "Quelle loi abolit le code de l'indigénat ?",
+          "type": "fill_words",
+          "prompt": "Le code de l'indigénat est aboli par la loi du 20 février ___.",
           "options": [
-            "La loi du 20 février 1946",
-            "La loi Houphouët-Boigny du 5 avril 1946",
-            "La loi-cadre du 23 juin 1956",
-            "La constitution du 13 octobre 1946"
+            "1946",
+            "1956",
+            "1960",
+            "1944"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La loi du 20 février 1946 abolit le code de l'indigénat (la loi du 5 avril 1946 supprime le travail forcé)."
+          "explanation": "La loi du 20 février 1946 abolit le code de l'indigénat ; la même année, la loi Houphouët-Boigny supprime le travail forcé."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q2",
@@ -1646,13 +1624,13 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q3",
-          "type": "mcq",
-          "prompt": "Que généralise la loi-cadre du 23 juin 1956 ?",
+          "type": "fill_words",
+          "prompt": "La loi-cadre du 23 juin 1956 généralise le suffrage ___ et l'autonomie financière.",
           "options": [
-            "Le suffrage universel et l'autonomie financière",
-            "Le travail forcé et le code de l'indigénat",
-            "La liberté de réunion et d'association",
-            "L'Union française"
+            "universel",
+            "censitaire",
+            "indirect",
+            "restreint"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La loi-cadre du 23 juin 1956 généralise le suffrage universel et l'autonomie financière."
@@ -1672,16 +1650,14 @@ export const HIST_TLE_T2_L01_NATIONALISMES_AFRIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces résultats de l'éveil nationaliste est négatif ?",
+          "type": "true_false",
+          "prompt": "L'arrestation des leaders nationalistes est un résultat négatif de l'éveil nationaliste.",
           "options": [
-            "L'arrestation des leaders nationalistes",
-            "L'abolition du travail forcé",
-            "La loi-cadre de 1956",
-            "L'indépendance"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'arrestation des leaders nationalistes est un résultat négatif de l'éveil nationaliste ; l'abolition du travail forcé, la loi-cadre et l'indépendance sont des résultats positifs."
+          "explanation": "Vrai : les leaders ont été arrêtés, poursuivis, parfois déportés ; l'abolition du travail forcé est, elle, un résultat positif."
         },
         {
           "id": "terminale_hg_histoire_t2_l01_nationalismes_afrique_p06_q6",

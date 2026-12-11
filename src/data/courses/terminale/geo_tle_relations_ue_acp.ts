@@ -67,13 +67,13 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• 1951 : CECA (Communauté européenne du charbon et de l'acier).\n• 1957 : CEE (Communauté économique européenne), créée par le traité de Rome.\n• 1992 : Union européenne, par le traité de Maastricht (Pays-Bas).",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel traité crée l'Union européenne en 1992 ?",
+            "type": "fill_words",
+            "prompt": "L'Union européenne est créée en 1992 par le traité de ___.",
             "options": [
-              "Le traité de Maastricht",
-              "Le traité de Rome",
-              "L'accord de Cotonou",
-              "La convention de Lomé"
+              "Maastricht",
+              "Rome",
+              "Cotonou",
+              "Lomé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Maastricht (1992) crée l'UE. Le traité de Rome (1957) avait créé la CEE."
@@ -88,16 +88,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Le PDF écrit « 27 États membres depuis décembre 2019 ».\nEn réalité, le Royaume-Uni est sorti de l'UE le 31 janvier 2020 (Brexit).\nL'UE compte donc 27 membres depuis le 1er février 2020.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q3",
-            "type": "mcq",
-            "prompt": "Combien d'États membres l'Union européenne compte-t-elle depuis 2020 ?",
+            "type": "true_false",
+            "prompt": "Depuis 2020, l'Union européenne compte 28 États membres.",
             "options": [
-              "28",
-              "15",
-              "6",
-              "27"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Après le départ du Royaume-Uni (31 janvier 2020), l'UE compte 27 États."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : depuis le départ du Royaume-Uni en 2020, elle compte 27 États membres."
           }
         },
         {
@@ -130,15 +128,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• Automobile : Volkswagen, BMW, Mercedes (Allemagne) ; Renault, Peugeot (France) ; Fiat (Italie).\n• Pharmacie et chimie : Bayer, BASF, Sanofi.\n• Aéronautique et espace : Airbus, Ariane.\n• Luxe et agroalimentaire : Chanel, Dior, Danone.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces firmes est un constructeur aéronautique européen ?",
+            "type": "fill_words",
+            "prompt": "Le grand constructeur aéronautique européen s'appelle ___.",
             "options": [
-              "Danone",
               "Airbus",
+              "Danone",
               "Sanofi",
               "Volkswagen"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Airbus fabrique des avions. Danone est agroalimentaire, Sanofi pharmaceutique et Volkswagen automobile."
           }
         },
@@ -212,29 +210,27 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel traité crée l'Union européenne en 1992 ?",
+          "type": "fill_words",
+          "prompt": "L'Union européenne est créée en 1992 par le traité de ___.",
           "options": [
-            "Le traité de Maastricht",
-            "Le traité de Rome",
-            "L'accord de Cotonou",
-            "La convention de Lomé"
+            "Maastricht",
+            "Rome",
+            "Cotonou",
+            "Lomé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Maastricht (1992) crée l'UE. Le traité de Rome (1957) avait créé la CEE."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q3",
-          "type": "mcq",
-          "prompt": "Combien d'États membres l'Union européenne compte-t-elle depuis 2020 ?",
+          "type": "true_false",
+          "prompt": "Depuis 2020, l'Union européenne compte 28 États membres.",
           "options": [
-            "28",
-            "15",
-            "6",
-            "27"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Après le départ du Royaume-Uni (31 janvier 2020), l'UE compte 27 États."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : depuis le départ du Royaume-Uni en 2020, elle compte 27 États membres."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q4",
@@ -251,15 +247,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p01_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces firmes est un constructeur aéronautique européen ?",
+          "type": "fill_words",
+          "prompt": "Le grand constructeur aéronautique européen s'appelle ___.",
           "options": [
-            "Danone",
             "Airbus",
+            "Danone",
             "Sanofi",
             "Volkswagen"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Airbus fabrique des avions. Danone est agroalimentaire, Sanofi pharmaceutique et Volkswagen automobile."
         },
         {
@@ -330,13 +326,13 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• ACP : pays d'Afrique, des Caraïbes et du Pacifique.\nCe sont surtout d'anciennes colonies européennes, liées à l'Europe par des accords de coopération.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le sigle ACP ?",
+            "type": "fill_words",
+            "prompt": "Le sigle ACP signifie Afrique, ___, Pacifique.",
             "options": [
-              "Afrique, Caraïbes, Pacifique",
-              "Afrique, Chine, Pacifique",
-              "Asie, Caraïbes, Pacifique",
-              "Afrique centrale et périphérique"
+              "Caraïbes",
+              "Chine",
+              "Asie",
+              "Amérique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "ACP = Afrique, Caraïbes, Pacifique. Aucun pays d'Asie continentale n'en fait partie."
@@ -372,15 +368,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "En 1975, l'accord de Georgetown (Guyana) institue le groupe ACP.\nLa même année est signée la première convention de Lomé.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel accord institue le groupe ACP en 1975 ?",
+            "type": "fill_words",
+            "prompt": "Le groupe ACP est institué en 1975 par l'accord de ___.",
             "options": [
-              "L'accord d'Arusha",
-              "Le traité de Rome",
-              "L'accord de Cotonou",
-              "L'accord de Georgetown"
+              "Georgetown",
+              "Arusha",
+              "Cotonou",
+              "Rome"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'accord de Georgetown (Guyana), en 1975, crée officiellement le groupe ACP."
           }
         },
@@ -456,16 +452,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Aucun pays du continent asiatique ne fait partie de la coopération UE-ACP.\nLe Pacifique ACP regroupe des États insulaires (Fidji, Samoa, Tonga…), pas l'Asie continentale.\nPrécision : depuis 2020, le groupe ACP s'appelle l'OEACP (Organisation des États ACP).",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est vraie ?",
+            "type": "true_false",
+            "prompt": "Aucun pays du continent asiatique ne fait partie du groupe ACP.",
             "options": [
-              "Aucun pays du continent asiatique ne fait partie des ACP",
-              "La Chine fait partie du groupe ACP",
-              "Le groupe ACP compte 28 États",
-              "La population des ACP est inférieure à 10 millions"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les ACP regroupent l'Afrique, les Caraïbes et des îles du Pacifique, plus d'un milliard d'habitants."
+            "explanation": "Vrai : le groupe ACP réunit des pays d'Afrique, des Caraïbes et du Pacifique, mais aucun pays d'Asie."
           }
         },
         {
@@ -504,13 +498,13 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le sigle ACP ?",
+          "type": "fill_words",
+          "prompt": "Le sigle ACP signifie Afrique, ___, Pacifique.",
           "options": [
-            "Afrique, Caraïbes, Pacifique",
-            "Afrique, Chine, Pacifique",
-            "Asie, Caraïbes, Pacifique",
-            "Afrique centrale et périphérique"
+            "Caraïbes",
+            "Chine",
+            "Asie",
+            "Amérique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "ACP = Afrique, Caraïbes, Pacifique. Aucun pays d'Asie continentale n'en fait partie."
@@ -530,15 +524,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel accord institue le groupe ACP en 1975 ?",
+          "type": "fill_words",
+          "prompt": "Le groupe ACP est institué en 1975 par l'accord de ___.",
           "options": [
-            "L'accord d'Arusha",
-            "Le traité de Rome",
-            "L'accord de Cotonou",
-            "L'accord de Georgetown"
+            "Georgetown",
+            "Arusha",
+            "Cotonou",
+            "Rome"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'accord de Georgetown (Guyana), en 1975, crée officiellement le groupe ACP."
         },
         {
@@ -582,16 +576,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est vraie ?",
+          "type": "true_false",
+          "prompt": "Aucun pays du continent asiatique ne fait partie du groupe ACP.",
           "options": [
-            "Aucun pays du continent asiatique ne fait partie des ACP",
-            "La Chine fait partie du groupe ACP",
-            "Le groupe ACP compte 28 États",
-            "La population des ACP est inférieure à 10 millions"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les ACP regroupent l'Afrique, les Caraïbes et des îles du Pacifique, plus d'un milliard d'habitants."
+          "explanation": "Vrai : le groupe ACP réunit des pays d'Afrique, des Caraïbes et du Pacifique, mais aucun pays d'Asie."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p02_relier",
@@ -709,15 +701,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Les Européens veulent maintenir leur influence culturelle et politique :\n• la Francophonie pour les pays francophones ;\n• le Commonwealth pour les pays anglophones.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_q4",
-            "type": "mcq",
-            "prompt": "Quelle organisation regroupe les pays anglophones liés au Royaume-Uni ?",
+            "type": "fill_words",
+            "prompt": "Le ___ regroupe les pays anglophones liés au Royaume-Uni.",
             "options": [
-              "La Francophonie",
-              "La CEDEAO",
-              "Le Commonwealth",
-              "L'OPEP"
+              "Commonwealth",
+              "Benelux",
+              "Maghreb",
+              "Sahel"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le Commonwealth réunit le Royaume-Uni et ses anciennes colonies ; la Francophonie réunit les pays francophones."
           }
         },
@@ -730,15 +722,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Objectifs : promouvoir le développement des ACP, approfondir les relations dans la solidarité et l'intérêt mutuel.\nPrincipes : l'égalité des partenaires et le droit de chaque État à déterminer ses choix.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est un principe de la coopération UE-ACP ?",
+            "type": "fill_words",
+            "prompt": "L'___ des partenaires est un principe de la coopération UE-ACP.",
             "options": [
-              "La domination de l'UE sur les ACP",
-              "L'interdiction des exportations ACP",
-              "L'obligation d'adopter l'euro",
-              "L'égalité des partenaires"
+              "égalité",
+              "inégalité",
+              "obéissance",
+              "isolement"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Sur le papier, les partenaires sont égaux et chaque État reste libre de ses choix."
           }
         },
@@ -772,16 +764,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "L'Assemblée parlementaire paritaire réunit autant de représentants européens qu'ACP.\nMais elle est seulement consultative : elle débat et adresse des recommandations au Conseil des ministres, qui décide.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_q7",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de l'Assemblée parlementaire paritaire ?",
+            "type": "true_false",
+            "prompt": "L'Assemblée parlementaire paritaire est l'organe de décision de la coopération ACP-UE.",
             "options": [
-              "Le rôle de décision",
-              "Un rôle consultatif",
-              "Le rôle exécutif",
-              "Le rôle de banque"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Elle donne des avis ; c'est le Conseil des ministres qui décide."
+            "explanation": "Faux : elle a un rôle consultatif ; l'organe de décision est le Conseil des ministres ACP-UE."
           }
         },
         {
@@ -859,28 +849,28 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_q4",
-          "type": "mcq",
-          "prompt": "Quelle organisation regroupe les pays anglophones liés au Royaume-Uni ?",
+          "type": "fill_words",
+          "prompt": "Le ___ regroupe les pays anglophones liés au Royaume-Uni.",
           "options": [
-            "La Francophonie",
-            "La CEDEAO",
-            "Le Commonwealth",
-            "L'OPEP"
+            "Commonwealth",
+            "Benelux",
+            "Maghreb",
+            "Sahel"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le Commonwealth réunit le Royaume-Uni et ses anciennes colonies ; la Francophonie réunit les pays francophones."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est un principe de la coopération UE-ACP ?",
+          "type": "fill_words",
+          "prompt": "L'___ des partenaires est un principe de la coopération UE-ACP.",
           "options": [
-            "La domination de l'UE sur les ACP",
-            "L'interdiction des exportations ACP",
-            "L'obligation d'adopter l'euro",
-            "L'égalité des partenaires"
+            "égalité",
+            "inégalité",
+            "obéissance",
+            "isolement"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Sur le papier, les partenaires sont égaux et chaque État reste libre de ses choix."
         },
         {
@@ -898,16 +888,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_q7",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de l'Assemblée parlementaire paritaire ?",
+          "type": "true_false",
+          "prompt": "L'Assemblée parlementaire paritaire est l'organe de décision de la coopération ACP-UE.",
           "options": [
-            "Le rôle de décision",
-            "Un rôle consultatif",
-            "Le rôle exécutif",
-            "Le rôle de banque"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Elle donne des avis ; c'est le Conseil des ministres qui décide."
+          "explanation": "Faux : elle a un rôle consultatif ; l'organe de décision est le Conseil des ministres ACP-UE."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p03_relier",
@@ -962,16 +950,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• FED (Fonds européen de développement) : fonds créé par la 1re convention d'association (1958-1962) pour financer les équipements de base des pays associés.\nCette aide n'est pas remboursable.\nIl est renouvelé à chaque convention (2e FED, 3e FED…).",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la particularité de l'aide du FED ?",
+            "type": "true_false",
+            "prompt": "L'aide du FED aux pays ACP n'est pas remboursable.",
             "options": [
-              "Elle doit être remboursée avec de forts intérêts",
-              "Elle n'est pas remboursable",
-              "Elle est réservée aux pays européens",
-              "Elle sert uniquement à acheter des armes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le FED accorde des dons pour financer routes, écoles, puits, hôpitaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le Fonds européen de développement accorde des dons, et non des prêts."
           }
         },
         {
@@ -1025,15 +1011,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• STABEX : système de stabilisation des recettes d'exportation des produits agricoles des ACP.\nCréé par Lomé I (1975), il compense les pertes de recettes quand les prix chutent ou quand la récolte est mauvaise.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q4",
-            "type": "mcq",
-            "prompt": "À quoi sert le STABEX ?",
+            "type": "fill_words",
+            "prompt": "Le ___ compense les pertes de recettes agricoles d'exportation des ACP.",
             "options": [
-              "À financer l'armée européenne",
-              "À fixer le prix de l'or",
-              "À compenser les pertes de recettes agricoles des ACP",
-              "À supprimer les exportations de cacao"
+              "STABEX",
+              "SYSMIN",
+              "FED",
+              "CDE"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le STABEX verse une compensation quand les recettes d'un produit agricole s'effondrent."
           }
         },
@@ -1067,13 +1053,13 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• Lomé II (1980-1985) : création du SYSMIN, qui stabilise les recettes des produits miniers.\n• Lomé III (1985-1990) : développement autonome des ACP, droits de l'homme, coopération culturelle, aide aux réfugiés et aux victimes de sécheresse.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q6",
-            "type": "mcq",
-            "prompt": "Quel système crée la convention de Lomé II ?",
+            "type": "fill_words",
+            "prompt": "La convention de Lomé II crée le ___, pour les produits miniers.",
             "options": [
-              "Le SYSMIN",
-              "Le STABEX",
-              "Le FED",
-              "Les APE"
+              "SYSMIN",
+              "STABEX",
+              "FED",
+              "CDE"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Lomé II crée le SYSMIN pour les produits miniers ; le STABEX date de Lomé I."
@@ -1136,16 +1122,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la particularité de l'aide du FED ?",
+          "type": "true_false",
+          "prompt": "L'aide du FED aux pays ACP n'est pas remboursable.",
           "options": [
-            "Elle doit être remboursée avec de forts intérêts",
-            "Elle n'est pas remboursable",
-            "Elle est réservée aux pays européens",
-            "Elle sert uniquement à acheter des armes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le FED accorde des dons pour financer routes, écoles, puits, hôpitaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le Fonds européen de développement accorde des dons, et non des prêts."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q2",
@@ -1175,15 +1159,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q4",
-          "type": "mcq",
-          "prompt": "À quoi sert le STABEX ?",
+          "type": "fill_words",
+          "prompt": "Le ___ compense les pertes de recettes agricoles d'exportation des ACP.",
           "options": [
-            "À financer l'armée européenne",
-            "À fixer le prix de l'or",
-            "À compenser les pertes de recettes agricoles des ACP",
-            "À supprimer les exportations de cacao"
+            "STABEX",
+            "SYSMIN",
+            "FED",
+            "CDE"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le STABEX verse une compensation quand les recettes d'un produit agricole s'effondrent."
         },
         {
@@ -1201,13 +1185,13 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p04_q6",
-          "type": "mcq",
-          "prompt": "Quel système crée la convention de Lomé II ?",
+          "type": "fill_words",
+          "prompt": "La convention de Lomé II crée le ___, pour les produits miniers.",
           "options": [
-            "Le SYSMIN",
-            "Le STABEX",
-            "Le FED",
-            "Les APE"
+            "SYSMIN",
+            "STABEX",
+            "FED",
+            "CDE"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Lomé II crée le SYSMIN pour les produits miniers ; le STABEX date de Lomé I."
@@ -1278,15 +1262,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "L'accord de Cotonou (Bénin) est signé le 23 juin 2000 entre l'UE et les ACP.\nIl est conclu pour 20 ans, avec une clause de révision tous les 5 ans.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q1",
-            "type": "mcq",
-            "prompt": "Pour quelle durée l'accord de Cotonou est-il signé en 2000 ?",
+            "type": "fill_words",
+            "prompt": "L'accord de Cotonou est signé en 2000 pour une durée de ___ ans.",
             "options": [
-              "5 ans",
-              "20 ans",
-              "10 ans",
-              "50 ans"
+              "20",
+              "5",
+              "10",
+              "50"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Signé pour 20 ans (2000-2020), il est révisable tous les 5 ans."
           }
         },
@@ -1299,16 +1283,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• Éradiquer la pauvreté.\n• Respecter les droits de l'homme, la démocratie et l'État de droit.\n• Bonne gouvernance.\n• Associer la société civile et le secteur privé.\n• Consolider la paix et prévenir les conflits.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle est l'une des priorités de l'accord de Cotonou ?",
+            "type": "true_false",
+            "prompt": "L'une des priorités de l'accord de Cotonou est le rattachement des pays ACP à l'euro.",
             "options": [
-              "La création des EAMA",
-              "L'éradication de la pauvreté",
-              "La création du STABEX",
-              "Le rattachement des ACP à l'euro"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Cotonou place la lutte contre la pauvreté et la bonne gouvernance au premier plan."
+            "explanation": "Faux : l'une de ses priorités est l'éradication de la pauvreté."
           }
         },
         {
@@ -1384,15 +1366,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "L'accord de Cotonou devait finir en 2020 ; il a été prolongé.\nLe 15 novembre 2023, l'UE et les pays ACP ont signé l'accord de Samoa, qui lui succède.\nEntre-temps, en 2020, le groupe ACP est devenu l'OEACP (Organisation des États d'Afrique, des Caraïbes et du Pacifique).",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q6",
-            "type": "mcq",
-            "prompt": "Quel accord a succédé à l'accord de Cotonou en 2023 ?",
+            "type": "fill_words",
+            "prompt": "En 2023, l'accord de ___ a succédé à l'accord de Cotonou.",
             "options": [
-              "La convention de Lomé V",
-              "Le traité de Rome",
-              "L'accord de Georgetown",
-              "L'accord de Samoa"
+              "Samoa",
+              "Lomé",
+              "Georgetown",
+              "Rome"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'accord de Samoa, signé le 15 novembre 2023, prend la suite de Cotonou."
           }
         },
@@ -1432,29 +1414,27 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q1",
-          "type": "mcq",
-          "prompt": "Pour quelle durée l'accord de Cotonou est-il signé en 2000 ?",
+          "type": "fill_words",
+          "prompt": "L'accord de Cotonou est signé en 2000 pour une durée de ___ ans.",
           "options": [
-            "5 ans",
-            "20 ans",
-            "10 ans",
-            "50 ans"
+            "20",
+            "5",
+            "10",
+            "50"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Signé pour 20 ans (2000-2020), il est révisable tous les 5 ans."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle est l'une des priorités de l'accord de Cotonou ?",
+          "type": "true_false",
+          "prompt": "L'une des priorités de l'accord de Cotonou est le rattachement des pays ACP à l'euro.",
           "options": [
-            "La création des EAMA",
-            "L'éradication de la pauvreté",
-            "La création du STABEX",
-            "Le rattachement des ACP à l'euro"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Cotonou place la lutte contre la pauvreté et la bonne gouvernance au premier plan."
+          "explanation": "Faux : l'une de ses priorités est l'éradication de la pauvreté."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q3",
@@ -1497,15 +1477,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p05_q6",
-          "type": "mcq",
-          "prompt": "Quel accord a succédé à l'accord de Cotonou en 2023 ?",
+          "type": "fill_words",
+          "prompt": "En 2023, l'accord de ___ a succédé à l'accord de Cotonou.",
           "options": [
-            "La convention de Lomé V",
-            "Le traité de Rome",
-            "L'accord de Georgetown",
-            "L'accord de Samoa"
+            "Samoa",
+            "Lomé",
+            "Georgetown",
+            "Rome"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'accord de Samoa, signé le 15 novembre 2023, prend la suite de Cotonou."
         },
         {
@@ -1561,15 +1541,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• Nombreux projets financés par le FED et la BEI (écoles, routes, eau potable, hôpitaux).\n• Bourses d'études pour former des cadres.\n• Dons non remboursables, prêts spéciaux, subventions.\n• Soutien aux secteurs clés par le STABEX et le SYSMIN.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q1",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est un acquis pour les ACP ?",
+            "type": "fill_words",
+            "prompt": "Parmi les acquis de la coopération pour les ACP figurent des ___ d'études pour former leurs cadres.",
             "options": [
-              "Des matières premières à bas prix pour l'Europe",
-              "L'endettement excessif",
-              "Des bourses d'études pour former leurs cadres",
-              "La détérioration des termes de l'échange"
+              "bourses",
+              "dettes",
+              "taxes",
+              "amendes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les bourses d'études profitent aux ACP. Les matières premières à bas prix profitent à l'UE."
           }
         },
@@ -1624,16 +1604,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "• Asymétrique : déséquilibré, où l'un des partenaires est beaucoup plus fort que l'autre.\nL'aide et les préférences viennent toutes de l'UE : les ACP restent dépendants.\nCertains y voient un reste de relations néocoloniales.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi qualifie-t-on la relation UE-ACP d'« asymétrique » ?",
+            "type": "true_false",
+            "prompt": "La relation UE-ACP est dite asymétrique car l'aide vient de l'UE et place les ACP en situation de dépendance.",
             "options": [
-              "Parce que l'aide vient de l'UE et place les ACP en situation de dépendance",
-              "Parce que les ACP financent l'Europe",
-              "Parce que les deux partenaires sont parfaitement égaux",
-              "Parce qu'elle concerne seulement l'Asie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'Europe donne, les ACP reçoivent : ce déséquilibre crée une dépendance."
+            "explanation": "Vrai : les deux partenaires ne sont pas à égalité ; les ACP dépendent de l'aide et du marché européens."
           }
         },
         {
@@ -1666,15 +1644,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Un exercice du PDF écrit que le traité de Rome a été signé « le 25 mars 1975 ».\nLa bonne date est le 25 mars 1957 : c'est lui qui crée la CEE et ouvre la coopération avec les pays associés.\n1975 est l'année de Lomé I et de la création du groupe ACP.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q6",
-            "type": "mcq",
-            "prompt": "Quand le traité de Rome a-t-il été signé ?",
+            "type": "fill_words",
+            "prompt": "Le traité de Rome est signé le 25 mars ___.",
             "options": [
-              "Le 25 mars 1975",
-              "Le 23 juin 2000",
-              "Le 25 mars 1957",
-              "Le 28 février 1975"
+              "1957",
+              "1975",
+              "1992",
+              "2000"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Traité de Rome : 1957. Lomé I : 28 février 1975. Cotonou : 23 juin 2000."
           }
         },
@@ -1714,15 +1692,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q1",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est un acquis pour les ACP ?",
+          "type": "fill_words",
+          "prompt": "Parmi les acquis de la coopération pour les ACP figurent des ___ d'études pour former leurs cadres.",
           "options": [
-            "Des matières premières à bas prix pour l'Europe",
-            "L'endettement excessif",
-            "Des bourses d'études pour former leurs cadres",
-            "La détérioration des termes de l'échange"
+            "bourses",
+            "dettes",
+            "taxes",
+            "amendes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les bourses d'études profitent aux ACP. Les matières premières à bas prix profitent à l'UE."
         },
         {
@@ -1753,16 +1731,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi qualifie-t-on la relation UE-ACP d'« asymétrique » ?",
+          "type": "true_false",
+          "prompt": "La relation UE-ACP est dite asymétrique car l'aide vient de l'UE et place les ACP en situation de dépendance.",
           "options": [
-            "Parce que l'aide vient de l'UE et place les ACP en situation de dépendance",
-            "Parce que les ACP financent l'Europe",
-            "Parce que les deux partenaires sont parfaitement égaux",
-            "Parce qu'elle concerne seulement l'Asie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'Europe donne, les ACP reçoivent : ce déséquilibre crée une dépendance."
+          "explanation": "Vrai : les deux partenaires ne sont pas à égalité ; les ACP dépendent de l'aide et du marché européens."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q5",
@@ -1779,15 +1755,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p06_q6",
-          "type": "mcq",
-          "prompt": "Quand le traité de Rome a-t-il été signé ?",
+          "type": "fill_words",
+          "prompt": "Le traité de Rome est signé le 25 mars ___.",
           "options": [
-            "Le 25 mars 1975",
-            "Le 23 juin 2000",
-            "Le 25 mars 1957",
-            "Le 28 février 1975"
+            "1957",
+            "1975",
+            "1992",
+            "2000"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Traité de Rome : 1957. Lomé I : 28 février 1975. Cotonou : 23 juin 2000."
         },
         {
@@ -1906,13 +1882,13 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "« L'accord de Cotonou a relayé les conventions de Lomé. »\nExplication : en 2000, Cotonou prend la suite de Lomé IV (1990-2000) et poursuit l'aide au développement, en y ajoutant la bonne gouvernance et les APE.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « l'accord de Cotonou a relayé les conventions de Lomé » ?",
+            "type": "fill_words",
+            "prompt": "En 2000, l'accord de Cotonou a pris la suite des conventions de ___.",
             "options": [
-              "Cotonou a pris la suite de Lomé en 2000 et a poursuivi l'aide au développement",
-              "Cotonou a créé les conventions de Lomé",
-              "Cotonou a supprimé toute coopération",
-              "Cotonou est plus ancien que Lomé"
+              "Lomé",
+              "Rome",
+              "Maastricht",
+              "Samoa"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Cotonou succède à Lomé IV, terminée en 2000."
@@ -1927,16 +1903,14 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Selon le négociateur des ACP Robert Dussey (2018), le commerce entre ACP et UE est « largement déséquilibré au profit de l'Europe ».\nArgument : les ACP vendent des produits bruts bon marché et achètent des produits industriels chers.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi le commerce UE-ACP profite-t-il davantage à l'Europe ?",
+            "type": "true_false",
+            "prompt": "Le commerce UE-ACP profite davantage aux ACP, qui vendent des produits industriels chers à l'Europe.",
             "options": [
-              "Les ACP vendent surtout des avions à l'Europe",
-              "Les ACP vendent des produits bruts bon marché et achètent des produits industriels chers",
-              "L'Europe n'achète rien aux ACP",
-              "Les prix des matières premières montent toujours"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'échange de produits bruts contre des produits manufacturés favorise le partenaire industrialisé."
+            "explanation": "Faux : il profite davantage à l'Europe, car les ACP vendent surtout des produits bruts bon marché et achètent des produits industriels chers."
           }
         },
         {
@@ -1948,15 +1922,15 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
           "paragraphText": "Situation : un spécialiste craint que la Chine prenne la place de l'Europe auprès des ACP.\nArguments : la Chine investit beaucoup en Afrique (routes, ports, stades) et achète ses matières premières.\nL'Europe doit donc renouveler son partenariat.",
           "exercise": {
             "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi certains craignent-ils que la Chine prenne la place de l'Europe auprès des ACP ?",
+            "type": "fill_words",
+            "prompt": "Certains craignent que la ___ prenne la place de l'Europe auprès des ACP, car elle y investit massivement.",
             "options": [
-              "Parce qu'elle fait partie du groupe ACP",
-              "Parce qu'elle investit massivement et achète beaucoup de matières premières aux ACP",
-              "Parce qu'elle a signé la convention de Lomé",
-              "Parce qu'elle a créé le FED"
+              "Chine",
+              "Suisse",
+              "Norvège",
+              "Islande"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Chine est devenue un grand partenaire commercial et financier de l'Afrique."
           }
         },
@@ -2035,41 +2009,39 @@ export const GEO_TLE_T3_L02_RELATIONS_UE_ACP: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « l'accord de Cotonou a relayé les conventions de Lomé » ?",
+          "type": "fill_words",
+          "prompt": "En 2000, l'accord de Cotonou a pris la suite des conventions de ___.",
           "options": [
-            "Cotonou a pris la suite de Lomé en 2000 et a poursuivi l'aide au développement",
-            "Cotonou a créé les conventions de Lomé",
-            "Cotonou a supprimé toute coopération",
-            "Cotonou est plus ancien que Lomé"
+            "Lomé",
+            "Rome",
+            "Maastricht",
+            "Samoa"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Cotonou succède à Lomé IV, terminée en 2000."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi le commerce UE-ACP profite-t-il davantage à l'Europe ?",
+          "type": "true_false",
+          "prompt": "Le commerce UE-ACP profite davantage aux ACP, qui vendent des produits industriels chers à l'Europe.",
           "options": [
-            "Les ACP vendent surtout des avions à l'Europe",
-            "Les ACP vendent des produits bruts bon marché et achètent des produits industriels chers",
-            "L'Europe n'achète rien aux ACP",
-            "Les prix des matières premières montent toujours"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'échange de produits bruts contre des produits manufacturés favorise le partenaire industrialisé."
+          "explanation": "Faux : il profite davantage à l'Europe, car les ACP vendent surtout des produits bruts bon marché et achètent des produits industriels chers."
         },
         {
           "id": "terminale_hg_geographie_t3_l02_relations_ue_acp_p07_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi certains craignent-ils que la Chine prenne la place de l'Europe auprès des ACP ?",
+          "type": "fill_words",
+          "prompt": "Certains craignent que la ___ prenne la place de l'Europe auprès des ACP, car elle y investit massivement.",
           "options": [
-            "Parce qu'elle fait partie du groupe ACP",
-            "Parce qu'elle investit massivement et achète beaucoup de matières premières aux ACP",
-            "Parce qu'elle a signé la convention de Lomé",
-            "Parce qu'elle a créé le FED"
+            "Chine",
+            "Suisse",
+            "Norvège",
+            "Islande"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Chine est devenue un grand partenaire commercial et financier de l'Afrique."
         },
         {

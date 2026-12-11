@@ -109,13 +109,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Harry Truman, président des États-Unis depuis 1945, veut aider les peuples « libres » pour arrêter l'expansion du communisme.\n• La doctrine Truman est énoncée le 12 mars 1947 : par une politique de fermeté, empêcher les Soviétiques de s'étendre au-delà de la zone déjà contrôlée par eux en 1947, en accordant une aide économique, financière et militaire à tout peuple qui résiste à des tentatives d'asservissement.\n• Elle est appliquée à la Grèce et à la Turquie, confrontées à une guerre civile entre monarchistes et communistes, qui se solde par l'écrasement des communistes.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q4",
-            "type": "mcq",
-            "prompt": "Quand la doctrine Truman est-elle énoncée ?",
+            "type": "fill_words",
+            "prompt": "La doctrine Truman est énoncée le 12 mars ___.",
             "options": [
-              "Le 12 mars 1947",
-              "Le 5 juin 1947",
-              "Le 4 avril 1949",
-              "Le 14 mai 1955"
+              "1947",
+              "1949",
+              "1955",
+              "1945"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La doctrine Truman est énoncée le 12 mars 1947 (le 5 juin 1947 est la date du plan Marshall)."
@@ -130,13 +130,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Le 5 juin 1947, dans un discours prononcé à l'université Harvard de Cambridge (Massachusetts), le secrétaire d'État George C. Marshall propose un plan d'aide économique et financière à tous les pays d'Europe et à l'URSS, conditionné par une coopération européenne plus étroite.\n• Son but est d'« endiguer » l'essor du communisme, estimé lié aux problèmes économiques et à la pauvreté.\n• Staline refuse le plan Marshall et oblige les pays occupés par l'Armée rouge à le suivre. Mais 16 pays acceptent l'aide américaine, et l'Organisation européenne de coopération économique (OECE), créée le 16 avril 1948 pour répartir cette aide, marque la naissance de l'Europe occidentale.\n• Piège d'examen : ne pas confondre la doctrine Truman (12 mars 1947, aide aux peuples libres) et le plan Marshall (5 juin 1947, aide économique à l'Europe).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q5",
-            "type": "mcq",
-            "prompt": "Qui propose le plan Marshall et quand ?",
+            "type": "fill_words",
+            "prompt": "Le plan Marshall est proposé le 5 juin 1947 par George C. Marshall, à l'université ___.",
             "options": [
-              "George C. Marshall, le 5 juin 1947, à l'université Harvard",
-              "Harry Truman, le 12 mars 1947, devant le Congrès",
-              "Andreï Jdanov, en septembre 1947, à Szklarska Poreba",
-              "Winston Churchill, en 1946, à Fulton"
+              "Harvard",
+              "Yale",
+              "Oxford",
+              "Princeton"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le plan Marshall est proposé le 5 juin 1947 par le secrétaire d'État George C. Marshall, dans un discours à l'université Harvard."
@@ -151,16 +151,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Andreï Jdanov est l'idéologue et le troisième secrétaire du Parti communiste de l'Union soviétique (PCUS), le bras droit de Staline.\n• La doctrine Jdanov est présentée par Andreï Jdanov aux délégués de 9 partis communistes réunis du 22 au 27 septembre 1947 à Szklarska Poreba (Pologne).\n• Selon lui, la division du monde en deux camps est un fait irréversible : il préconise la mobilisation de tous les pays anti-impérialistes derrière l'URSS et invite tous les partis communistes frères d'Europe à s'emparer du pouvoir dans leur pays.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q6",
-            "type": "mcq",
-            "prompt": "Quelle doctrine est une initiative soviétique ?",
+            "type": "true_false",
+            "prompt": "La doctrine Jdanov est une initiative américaine.",
             "options": [
-              "La doctrine Truman",
-              "Le plan Marshall",
-              "La doctrine Jdanov",
-              "La doctrine de la coexistence pacifique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La doctrine Jdanov, présentée en septembre 1947 à Szklarska Poreba, est la riposte soviétique à la doctrine Truman et au plan Marshall."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la doctrine Jdanov est soviétique ; elle répond à la doctrine Truman et au plan Marshall, américains."
           }
         },
         {
@@ -238,42 +236,40 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q4",
-          "type": "mcq",
-          "prompt": "Quand la doctrine Truman est-elle énoncée ?",
+          "type": "fill_words",
+          "prompt": "La doctrine Truman est énoncée le 12 mars ___.",
           "options": [
-            "Le 12 mars 1947",
-            "Le 5 juin 1947",
-            "Le 4 avril 1949",
-            "Le 14 mai 1955"
+            "1947",
+            "1949",
+            "1955",
+            "1945"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La doctrine Truman est énoncée le 12 mars 1947 (le 5 juin 1947 est la date du plan Marshall)."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q5",
-          "type": "mcq",
-          "prompt": "Qui propose le plan Marshall et quand ?",
+          "type": "fill_words",
+          "prompt": "Le plan Marshall est proposé le 5 juin 1947 par George C. Marshall, à l'université ___.",
           "options": [
-            "George C. Marshall, le 5 juin 1947, à l'université Harvard",
-            "Harry Truman, le 12 mars 1947, devant le Congrès",
-            "Andreï Jdanov, en septembre 1947, à Szklarska Poreba",
-            "Winston Churchill, en 1946, à Fulton"
+            "Harvard",
+            "Yale",
+            "Oxford",
+            "Princeton"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le plan Marshall est proposé le 5 juin 1947 par le secrétaire d'État George C. Marshall, dans un discours à l'université Harvard."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_q6",
-          "type": "mcq",
-          "prompt": "Quelle doctrine est une initiative soviétique ?",
+          "type": "true_false",
+          "prompt": "La doctrine Jdanov est une initiative américaine.",
           "options": [
-            "La doctrine Truman",
-            "Le plan Marshall",
-            "La doctrine Jdanov",
-            "La doctrine de la coexistence pacifique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La doctrine Jdanov, présentée en septembre 1947 à Szklarska Poreba, est la riposte soviétique à la doctrine Truman et au plan Marshall."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la doctrine Jdanov est soviétique ; elle répond à la doctrine Truman et au plan Marshall, américains."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p01_relier",
@@ -330,13 +326,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• L'OTAN est la principale organisation militaire du bloc de l'Ouest.\n• Le traité de l'Atlantique Nord, ou traité de Washington, est signé le 4 avril 1949 pour souder militairement le bloc occidental de part et d'autre de l'Atlantique Nord.\n• Il place l'Europe et l'Amérique du Nord sous le parapluie nucléaire des États-Unis.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q1",
-            "type": "mcq",
-            "prompt": "Quand le traité de l'Atlantique Nord est-il signé ?",
+            "type": "fill_words",
+            "prompt": "Le traité de l'Atlantique Nord est signé le 4 avril ___.",
             "options": [
-              "Le 4 avril 1949",
-              "Le 14 mai 1955",
-              "Le 25 janvier 1949",
-              "Le 5 juin 1947"
+              "1949",
+              "1955",
+              "1947",
+              "1952"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le traité de Washington, qui crée l'OTAN, est signé le 4 avril 1949."
@@ -352,16 +348,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "konanTip": "Le cours annonce 13 pays fondateurs de l'OTAN mais n'en nomme que neuf : coquille du cours, reproduite telle quelle.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q2",
-            "type": "mcq",
-            "prompt": "Quels pays rejoignent l'OTAN en 1952 ?",
+            "type": "true_false",
+            "prompt": "La Grèce et la Turquie rejoignent l'OTAN en 1952.",
             "options": [
-              "La Grèce et la Turquie",
-              "L'Allemagne de l'Ouest et l'Espagne",
-              "La Pologne et la Hongrie",
-              "Le Canada et l'Islande"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours donne la Grèce et la Turquie en 1952, l'Allemagne de l'Ouest en 1955 et l'Espagne en 1982."
+            "explanation": "Vrai : l'OTAN s'élargit à la Grèce et à la Turquie en 1952."
           }
         },
         {
@@ -415,13 +409,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Le Conseil d'Aide Économique Mutuelle (CAEM), plus connu sous sa désignation anglaise de COMECON, est créé le 25 janvier 1949, à la suite d'une conférence économique tenue à Moscou entre des représentants de l'URSS, de la Pologne, de la Hongrie, de la Tchécoslovaquie, de la Bulgarie et de la Roumanie.\n• Sa création peut être vue comme une réaction au plan Marshall : elle provoque une dépendance économique accrue des pays satellites d'Europe de l'Est envers l'Union soviétique, entre autres par l'obligation de l'usage du « rouble transférable » dans les transactions inter-États.\n• Piège d'examen : ne pas confondre le CAEM (organisation économique du bloc de l'Est) et l'OTAN (organisation militaire du bloc de l'Ouest).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle est l'organisation économique du bloc de l'Est ?",
+            "type": "fill_words",
+            "prompt": "L'organisation économique du bloc de l'Est est le ___ (COMECON).",
             "options": [
-              "Le CAEM (COMECON)",
-              "L'OTAN",
-              "L'OCDE",
-              "L'OECE"
+              "CAEM",
+              "OECE",
+              "OCDE",
+              "Benelux"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le CAEM (COMECON), créé le 25 janvier 1949 à Moscou, est l'organisation économique du bloc de l'Est."
@@ -484,29 +478,27 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q1",
-          "type": "mcq",
-          "prompt": "Quand le traité de l'Atlantique Nord est-il signé ?",
+          "type": "fill_words",
+          "prompt": "Le traité de l'Atlantique Nord est signé le 4 avril ___.",
           "options": [
-            "Le 4 avril 1949",
-            "Le 14 mai 1955",
-            "Le 25 janvier 1949",
-            "Le 5 juin 1947"
+            "1949",
+            "1955",
+            "1947",
+            "1952"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le traité de Washington, qui crée l'OTAN, est signé le 4 avril 1949."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q2",
-          "type": "mcq",
-          "prompt": "Quels pays rejoignent l'OTAN en 1952 ?",
+          "type": "true_false",
+          "prompt": "La Grèce et la Turquie rejoignent l'OTAN en 1952.",
           "options": [
-            "La Grèce et la Turquie",
-            "L'Allemagne de l'Ouest et l'Espagne",
-            "La Pologne et la Hongrie",
-            "Le Canada et l'Islande"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours donne la Grèce et la Turquie en 1952, l'Allemagne de l'Ouest en 1955 et l'Espagne en 1982."
+          "explanation": "Vrai : l'OTAN s'élargit à la Grèce et à la Turquie en 1952."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q3",
@@ -536,13 +528,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle est l'organisation économique du bloc de l'Est ?",
+          "type": "fill_words",
+          "prompt": "L'organisation économique du bloc de l'Est est le ___ (COMECON).",
           "options": [
-            "Le CAEM (COMECON)",
-            "L'OTAN",
-            "L'OCDE",
-            "L'OECE"
+            "CAEM",
+            "OECE",
+            "OCDE",
+            "Benelux"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le CAEM (COMECON), créé le 25 janvier 1949 à Moscou, est l'organisation économique du bloc de l'Est."
@@ -614,13 +606,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• L'Allemagne vaincue est divisée, ainsi que sa capitale Berlin, en quatre zones occupées par les États-Unis, la Grande-Bretagne, la France à l'Ouest et l'URSS à l'Est.\n• Les trois Occidentaux se réunissent à Londres en février 1948 et décident de fusionner leurs zones et de les doter d'une nouvelle monnaie commune, le Deutschemark.\n• Pour Staline, ces résolutions sont une provocation et une violation des accords de Yalta et de Potsdam : les Soviétiques ripostent par le blocus de Berlin.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le pont aérien ?",
+            "type": "fill_words",
+            "prompt": "Pendant le blocus soviétique, Berlin-Ouest est ravitaillé par un pont ___.",
             "options": [
-              "Le ravitaillement de Berlin-Ouest par avion pendant le blocus soviétique",
-              "Le bombardement de Berlin par l'aviation américaine",
-              "Le transport des troupes soviétiques vers Berlin",
-              "La ligne aérienne entre Paris et Moscou"
+              "aérien",
+              "maritime",
+              "ferroviaire",
+              "routier"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pendant le blocus de Berlin, les États-Unis ravitaillent Berlin-Ouest grâce à un gigantesque pont aérien."
@@ -700,16 +692,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• La conférence de Paris est prévue pour le 16 mai 1960, mais un incident intervient le 1er mai 1960 : un avion espion américain U-2 est abattu dans l'espace aérien soviétique et son pilote est retenu prisonnier. Khrouchtchev exige des excuses publiques et les quatre Grands se séparent sans accord.\n• Dans la nuit du 12 au 13 août 1961, un mur est construit en plein Berlin, séparant physiquement la ville en Berlin-Est et Berlin-Ouest pendant plus de vingt-huit ans.\n• « Mur de la honte » pour les Allemands de l'Ouest et officiellement appelé par le gouvernement est-allemand « mur de protection antifasciste », son objectif est de mettre fin à l'exode des habitants de la RDA vers la RFA.\n• Piège d'examen : le mur de Berlin n'est pas la conséquence de la première crise de Berlin, mais de la deuxième.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q5",
-            "type": "mcq",
-            "prompt": "De quelle crise la construction du mur de Berlin est-elle la conséquence ?",
+            "type": "true_false",
+            "prompt": "La construction du mur de Berlin est la conséquence de la crise des fusées à Cuba.",
             "options": [
-              "De la première crise de Berlin",
-              "De la deuxième crise de Berlin",
-              "De la crise des fusées à Cuba",
-              "De la guerre du Vietnam"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le mur de Berlin, construit dans la nuit du 12 au 13 août 1961, est la conséquence de la deuxième crise de Berlin, pas de la première."
+            "explanation": "Faux : le mur (1961) est la conséquence de la deuxième crise de Berlin ; la crise de Cuba date de 1962."
           }
         },
         {
@@ -721,13 +711,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Après avoir renversé la dictature du colonel Fulgencio Batista, Fidel Castro prend le pouvoir le 1er janvier 1959. Il entreprend une réforme agraire et nationalise les entreprises, puis se rapproche de l'URSS.\n• Le 17 avril 1961, le débarquement de 1 500 exilés cubains anti-castristes, soutenus par les États-Unis via la CIA, dans la Baie des Cochons est un fiasco total.\n• Le 22 octobre 1962, après avoir fourni les preuves de l'installation de missiles offensifs sur l'île de Cuba, le président Kennedy décrète un embargo rigoureux sur tout équipement militaire offensif acheminé vers Cuba : c'est le blocus américain de Cuba.\n• Le 28 octobre, Khrouchtchev ordonne le démantèlement des 42 rampes de lancement de fusées déjà construites à Cuba. Dans cette crise, le secrétaire général de l'ONU, U Thant, a joué un rôle efficace en tant que médiateur.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q6",
-            "type": "mcq",
-            "prompt": "Qui joue le rôle de médiateur dans la crise des fusées à Cuba ?",
+            "type": "fill_words",
+            "prompt": "Dans la crise des fusées à Cuba, le médiateur est U Thant, secrétaire général de l'___.",
             "options": [
-              "U Thant, secrétaire général de l'ONU",
-              "Fidel Castro, président de Cuba",
-              "Nikita Khrouchtchev, dirigeant de l'URSS",
-              "John Fitzgerald Kennedy, président des États-Unis"
+              "ONU",
+              "OTAN",
+              "OUA",
+              "UNESCO"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours indique que le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
@@ -769,13 +759,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le pont aérien ?",
+          "type": "fill_words",
+          "prompt": "Pendant le blocus soviétique, Berlin-Ouest est ravitaillé par un pont ___.",
           "options": [
-            "Le ravitaillement de Berlin-Ouest par avion pendant le blocus soviétique",
-            "Le bombardement de Berlin par l'aviation américaine",
-            "Le transport des troupes soviétiques vers Berlin",
-            "La ligne aérienne entre Paris et Moscou"
+            "aérien",
+            "maritime",
+            "ferroviaire",
+            "routier"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pendant le blocus de Berlin, les États-Unis ravitaillent Berlin-Ouest grâce à un gigantesque pont aérien."
@@ -821,26 +811,24 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q5",
-          "type": "mcq",
-          "prompt": "De quelle crise la construction du mur de Berlin est-elle la conséquence ?",
+          "type": "true_false",
+          "prompt": "La construction du mur de Berlin est la conséquence de la crise des fusées à Cuba.",
           "options": [
-            "De la première crise de Berlin",
-            "De la deuxième crise de Berlin",
-            "De la crise des fusées à Cuba",
-            "De la guerre du Vietnam"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le mur de Berlin, construit dans la nuit du 12 au 13 août 1961, est la conséquence de la deuxième crise de Berlin, pas de la première."
+          "explanation": "Faux : le mur (1961) est la conséquence de la deuxième crise de Berlin ; la crise de Cuba date de 1962."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p03_q6",
-          "type": "mcq",
-          "prompt": "Qui joue le rôle de médiateur dans la crise des fusées à Cuba ?",
+          "type": "fill_words",
+          "prompt": "Dans la crise des fusées à Cuba, le médiateur est U Thant, secrétaire général de l'___.",
           "options": [
-            "U Thant, secrétaire général de l'ONU",
-            "Fidel Castro, président de Cuba",
-            "Nikita Khrouchtchev, dirigeant de l'URSS",
-            "John Fitzgerald Kennedy, président des États-Unis"
+            "ONU",
+            "OTAN",
+            "OUA",
+            "UNESCO"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours indique que le secrétaire général de l'ONU, U Thant, a joué un rôle efficace de médiateur dans la crise de Cuba."
@@ -900,13 +888,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• La notion de « coexistence pacifique » signifie que chacun des camps accepte l'existence de l'autre.\n• Elle est élaborée au XXe congrès du Parti communiste d'Union soviétique (PCUS) en février 1956.\n• Elle intègre la détente, une période d'apaisement des relations internationales s'étendant du début des années 1960 à la fin des années 1970.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q1",
-            "type": "mcq",
-            "prompt": "Où la notion de coexistence pacifique est-elle élaborée ?",
+            "type": "fill_words",
+            "prompt": "La notion de coexistence pacifique est élaborée au XXe congrès du PCUS, en février ___.",
             "options": [
-              "Au XXe congrès du PCUS, en février 1956",
-              "À la conférence de Yalta, en février 1945",
-              "À la conférence de San Francisco, en juin 1945",
-              "Au sommet de Moscou, en mai 1988"
+              "1956",
+              "1945",
+              "1962",
+              "1988"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La notion de coexistence pacifique est élaborée au XXe congrès du PCUS en février 1956."
@@ -943,16 +931,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Dans le camp occidental, c'est la volonté française d'« indépendance nationale » qui ébranle la cohésion de l'alliance atlantique : De Gaulle refuse l'adhésion du Royaume-Uni au Marché commun (qu'il considère comme le « cheval de Troie » des Américains), condamne l'intervention américaine au Vietnam à Phnom-Penh en septembre 1966, reconnaît la Chine populaire en 1964, voyage en URSS en été 1966, quitte l'OTAN et développe une « force de frappe » autonome.\n• Dans le camp socialiste, l'hégémonie de l'URSS est contestée : schisme sino-soviétique (la Chine obtient sa propre arme atomique en 1964), l'Albanie quitte le Pacte de Varsovie en 1968, révolte hongroise de 1956, crise tchécoslovaque de 1968 (Alexandre Dubček tente le « socialisme à visage humain », le Printemps de Prague, arrêté par l'intervention des troupes du Pacte de Varsovie en août 1968).",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q3",
-            "type": "mcq",
-            "prompt": "Que tente Alexandre Dubček en Tchécoslovaquie en 1968 ?",
+            "type": "true_false",
+            "prompt": "En 1968, Alexandre Dubček tente en Tchécoslovaquie un « socialisme à visage humain » : c'est le Printemps de Prague.",
             "options": [
-              "Un « socialisme à visage humain » (Printemps de Prague)",
-              "L'adhésion de la Tchécoslovaquie à l'OTAN",
-              "La sortie du Pacte de Varsovie",
-              "La réunification avec l'Allemagne"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Alexandre Dubček tente d'instaurer en Tchécoslovaquie un « socialisme à visage humain » : c'est le Printemps de Prague, arrêté par l'intervention des troupes du Pacte de Varsovie en août 1968."
+            "explanation": "Vrai : cette expérience est écrasée par les troupes du Pacte de Varsovie en août 1968."
           }
         },
         {
@@ -1007,13 +993,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "konanTip": "Le cours écrit que la Chine est admise au Conseil de sécurité de l'ONU en octobre 1969 et que Nixon est à Moscou en 1969 : les dates habituellement retenues sont octobre 1971 pour la Chine et mai 1972 pour la visite de Nixon à Moscou.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q6",
-            "type": "mcq",
-            "prompt": "Que fait Nixon en février 1972 ?",
+            "type": "fill_words",
+            "prompt": "En février 1972, le président américain Nixon se rend à ___.",
             "options": [
-              "Il se rend à Pékin",
-              "Il signe les accords SALT 1",
-              "Il se rend à Moscou",
-              "Il retire les troupes du Vietnam"
+              "Pékin",
+              "Moscou",
+              "Hanoï",
+              "Berlin"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Nixon se rend à Pékin en février 1972, dans le cadre de sa « diplomatie triangulaire » entre Washington, Pékin et Moscou."
@@ -1055,13 +1041,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q1",
-          "type": "mcq",
-          "prompt": "Où la notion de coexistence pacifique est-elle élaborée ?",
+          "type": "fill_words",
+          "prompt": "La notion de coexistence pacifique est élaborée au XXe congrès du PCUS, en février ___.",
           "options": [
-            "Au XXe congrès du PCUS, en février 1956",
-            "À la conférence de Yalta, en février 1945",
-            "À la conférence de San Francisco, en juin 1945",
-            "Au sommet de Moscou, en mai 1988"
+            "1956",
+            "1945",
+            "1962",
+            "1988"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La notion de coexistence pacifique est élaborée au XXe congrès du PCUS en février 1956."
@@ -1081,16 +1067,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q3",
-          "type": "mcq",
-          "prompt": "Que tente Alexandre Dubček en Tchécoslovaquie en 1968 ?",
+          "type": "true_false",
+          "prompt": "En 1968, Alexandre Dubček tente en Tchécoslovaquie un « socialisme à visage humain » : c'est le Printemps de Prague.",
           "options": [
-            "Un « socialisme à visage humain » (Printemps de Prague)",
-            "L'adhésion de la Tchécoslovaquie à l'OTAN",
-            "La sortie du Pacte de Varsovie",
-            "La réunification avec l'Allemagne"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Alexandre Dubček tente d'instaurer en Tchécoslovaquie un « socialisme à visage humain » : c'est le Printemps de Prague, arrêté par l'intervention des troupes du Pacte de Varsovie en août 1968."
+          "explanation": "Vrai : cette expérience est écrasée par les troupes du Pacte de Varsovie en août 1968."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q4",
@@ -1120,13 +1104,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p04_q6",
-          "type": "mcq",
-          "prompt": "Que fait Nixon en février 1972 ?",
+          "type": "fill_words",
+          "prompt": "En février 1972, le président américain Nixon se rend à ___.",
           "options": [
-            "Il se rend à Pékin",
-            "Il signe les accords SALT 1",
-            "Il se rend à Moscou",
-            "Il retire les troupes du Vietnam"
+            "Pékin",
+            "Moscou",
+            "Hanoï",
+            "Berlin"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Nixon se rend à Pékin en février 1972, dans le cadre de sa « diplomatie triangulaire » entre Washington, Pékin et Moscou."
@@ -1188,13 +1172,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• L'Indochine est composée du Laos, du Cambodge et du Vietnam (Tonkin, Annam, Cochinchine). Après 8 ans de guerre, l'armée française subit le désastre de Dien Bien Phu en 1954.\n• Le 21 juillet 1954, les accords de Genève mettent fin à la guerre : ils décident la reconnaissance de l'indépendance totale du Vietnam, la coupure provisoire du pays en deux parties de part et d'autre du 17e parallèle (le Nord sous la tutelle du Viêtminh, le Sud sous celle de l'empereur Bao Daï) jusqu'à une réunification par des élections libres dans un délai de 2 ans, soit en 1955 — élections qui n'auront jamais lieu.\n• Le Laos et le Cambodge obtiennent leur pleine indépendance.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q1",
-            "type": "mcq",
-            "prompt": "Que décident les accords de Genève du 21 juillet 1954 ?",
+            "type": "fill_words",
+            "prompt": "Les accords de Genève de 1954 coupent provisoirement le Vietnam en deux, de part et d'autre du ___ parallèle.",
             "options": [
-              "La coupure provisoire du Vietnam en deux parties de part et d'autre du 17e parallèle",
-              "La réunification immédiate du Vietnam",
-              "L'indépendance de l'Algérie",
-              "La création du FNL"
+              "17e",
+              "38e",
+              "20e",
+              "12e"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les accords de Genève coupent provisoirement le Vietnam en deux au 17e parallèle, en attendant des élections libres en 1955 qui n'auront jamais lieu."
@@ -1251,16 +1235,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Conformément à sa promesse de campagne électorale (discours de Guam, juillet 1969) et face à l'enlisement du conflit, Richard Nixon permet les négociations qui l'amènent à « vietnamiser » la guerre : le retrait progressif des soldats américains, qui passent de 543 000 combattants en avril 1969 à 325 000 en mai 1971 et à 69 000 au 1er mai 1972.\n• Au Laos, à partir de 1963, le parti communiste (Pathet Lao) est en lutte contre le gouvernement de tendance pro-américaine ; l'aviation américaine y intervient pour bombarder la « piste Hô Chi Minh ».\n• Au Cambodge, Norodom Sihanouk accepte en 1966 que son pays devienne une voie d'approvisionnement des forces communistes ; en mai 1970, les troupes américaines interviennent au Cambodge, ce qui favorise le renversement de Sihanouk par le général Lon Nol et le déclenchement d'une guerre par les Khmers Rouges.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la « vietnamisation » ?",
+            "type": "true_false",
+            "prompt": "La « vietnamisation » désigne l'envoi de 545 000 soldats américains au Vietnam.",
             "options": [
-              "La politique de désengagement américain de Nixon (retrait progressif des soldats)",
-              "L'envoi de 545 000 soldats américains au Vietnam",
-              "La réunification du Vietnam par les communistes",
-              "L'intervention américaine au Cambodge"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La vietnamisation est la politique de Nixon : retirer progressivement les soldats américains (de 543 000 en avril 1969 à 69 000 au 1er mai 1972) tout en poursuivant la guerre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est la politique de désengagement de Nixon, le retrait progressif des soldats américains."
           }
         },
         {
@@ -1293,13 +1275,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• La guerre s'est terminée par la victoire des communistes et la réunification du pays : le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon ; en 1976, une assemblée nationale unique adopte une nouvelle constitution et ratifie la réunification. Le communisme s'instaure aussi au Cambodge et au Laos.\n• Sur le plan humain, la guerre a été une hécatombe : 250 000 morts vietnamiens contre 56 000 morts du côté américain.\n• Sur le plan économique, le pays est ruiné : 7 millions de bombes larguées sur le Vietnam, sols et eaux minés, milieux naturels pollués par 75 millions de litres d'herbicide et de défoliant.\n• Pour les États-Unis, la guerre a été coûteuse (coût direct et indirect respectivement de 140 et 900 milliards de dollars) et a provoqué la crise morale la plus grave de son histoire.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q6",
-            "type": "mcq",
-            "prompt": "Quand Saïgon tombe-t-elle ?",
+            "type": "fill_words",
+            "prompt": "Saïgon tombe le 30 avril ___.",
             "options": [
-              "Le 30 avril 1975",
-              "Le 31 janvier 1968",
-              "Le 28 janvier 1973",
-              "Le 21 juillet 1954"
+              "1975",
+              "1973",
+              "1968",
+              "1954"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon ; la réunification est ratifiée en 1976."
@@ -1341,13 +1323,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q1",
-          "type": "mcq",
-          "prompt": "Que décident les accords de Genève du 21 juillet 1954 ?",
+          "type": "fill_words",
+          "prompt": "Les accords de Genève de 1954 coupent provisoirement le Vietnam en deux, de part et d'autre du ___ parallèle.",
           "options": [
-            "La coupure provisoire du Vietnam en deux parties de part et d'autre du 17e parallèle",
-            "La réunification immédiate du Vietnam",
-            "L'indépendance de l'Algérie",
-            "La création du FNL"
+            "17e",
+            "38e",
+            "20e",
+            "12e"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les accords de Genève coupent provisoirement le Vietnam en deux au 17e parallèle, en attendant des élections libres en 1955 qui n'auront jamais lieu."
@@ -1380,16 +1362,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la « vietnamisation » ?",
+          "type": "true_false",
+          "prompt": "La « vietnamisation » désigne l'envoi de 545 000 soldats américains au Vietnam.",
           "options": [
-            "La politique de désengagement américain de Nixon (retrait progressif des soldats)",
-            "L'envoi de 545 000 soldats américains au Vietnam",
-            "La réunification du Vietnam par les communistes",
-            "L'intervention américaine au Cambodge"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La vietnamisation est la politique de Nixon : retirer progressivement les soldats américains (de 543 000 en avril 1969 à 69 000 au 1er mai 1972) tout en poursuivant la guerre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est la politique de désengagement de Nixon, le retrait progressif des soldats américains."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q5",
@@ -1406,13 +1386,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p05_q6",
-          "type": "mcq",
-          "prompt": "Quand Saïgon tombe-t-elle ?",
+          "type": "fill_words",
+          "prompt": "Saïgon tombe le 30 avril ___.",
           "options": [
-            "Le 30 avril 1975",
-            "Le 31 janvier 1968",
-            "Le 28 janvier 1973",
-            "Le 21 juillet 1954"
+            "1975",
+            "1973",
+            "1968",
+            "1954"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le 30 avril 1975, les troupes nord-vietnamiennes s'emparent de Saïgon ; la réunification est ratifiée en 1976."
@@ -1494,13 +1474,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• La perestroïka s'accompagne de la glasnost, ou transparence.\n• La glasnost est destinée à lutter contre les blocages du système politique. Elle implique la suppression de la censure, le rétablissement de la vérité historique, la démocratisation de la vie politique et une réforme des institutions.\n• Cette politique appliquée à l'intérieur de l'URSS aura aussi une influence sur les pays communistes de l'Europe, qui connaîtront des bouleversements.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la glasnost ?",
+            "type": "fill_words",
+            "prompt": "En URSS, la ___ désigne la transparence : fin de la censure et démocratisation de la vie politique.",
             "options": [
-              "La transparence : fin de la censure et démocratisation de la vie politique",
-              "La restructuration économique du système soviétique",
-              "La collectivisation des terres aux paysans",
-              "La création du Pacte de Varsovie"
+              "glasnost",
+              "perestroïka",
+              "détente",
+              "vietnamisation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La glasnost (transparence) lutte contre les blocages du système politique : suppression de la censure, vérité historique, démocratisation de la vie politique."
@@ -1536,13 +1516,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• L'Armée rouge assiste sans sortir de ses casernes aux grands bouleversements socio-politiques de l'Europe de l'Est : abandon du système économique du bloc de l'Est au profit du libéralisme, abolition du rôle dirigeant du Parti communiste, introduction du pluralisme politique.\n• La Pologne, la Tchécoslovaquie, la Roumanie, la Hongrie et la République démocratique allemande cessent d'être, les unes après les autres, des démocraties populaires.\n• Le 9 novembre 1989, le mur de Berlin est démantelé et la réunification de la RDA et de la RFA est faite en octobre 1990. Ainsi, un demi-siècle après sa constitution, le rideau de fer s'effondre.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q4",
-            "type": "mcq",
-            "prompt": "Quand le mur de Berlin est-il démantelé ?",
+            "type": "fill_words",
+            "prompt": "Le mur de Berlin est démantelé le 9 novembre ___.",
             "options": [
-              "Le 9 novembre 1989",
-              "Le 9 novembre 1991",
-              "Le 3 octobre 1990",
-              "Le 25 décembre 1991"
+              "1989",
+              "1991",
+              "1990",
+              "1961"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le mur de Berlin est démantelé le 9 novembre 1989 (le livre d'exercices écrit par erreur « le 9 novembre 1991 ») ; la réunification est faite en octobre 1990."
@@ -1557,16 +1537,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Du 18 au 23 août 1991, pendant que Gorbatchev est en vacances en Crimée, les conservateurs tentent un putsch qui se solde par un échec grâce à la grande mobilisation de la population sous la houlette de Boris Eltsine, président de la Fédération de Russie.\n• Boris Eltsine profite de l'occasion pour interdire le PCUS et reconnaît l'indépendance des républiques baltes.\n• Piège d'examen : les réformes de Gorbatchev n'avaient pas pour objectif l'éclatement de l'URSS — elles visaient à sauver le pays et à vivifier le communisme.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q5",
-            "type": "mcq",
-            "prompt": "Quel est l'objectif des réformes de Gorbatchev ?",
+            "type": "true_false",
+            "prompt": "Les réformes de Gorbatchev visent à sauver le pays et à vivifier le communisme.",
             "options": [
-              "Sauver le pays et vivifier le communisme",
-              "Éclater l'URSS",
-              "Restaurer le stalinisme",
-              "Créer le Pacte de Varsovie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Gorbatchev engage une réforme radicale pour sauver le pays et vivifier le communisme : l'éclatement de l'URSS est la conséquence imprévue de ses réformes, pas leur objectif."
+            "explanation": "Vrai : Gorbatchev veut réformer le système, pas le détruire ; mais les réformes conduisent à l'éclatement de l'URSS en 1991."
           }
         },
         {
@@ -1640,13 +1618,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la glasnost ?",
+          "type": "fill_words",
+          "prompt": "En URSS, la ___ désigne la transparence : fin de la censure et démocratisation de la vie politique.",
           "options": [
-            "La transparence : fin de la censure et démocratisation de la vie politique",
-            "La restructuration économique du système soviétique",
-            "La collectivisation des terres aux paysans",
-            "La création du Pacte de Varsovie"
+            "glasnost",
+            "perestroïka",
+            "détente",
+            "vietnamisation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La glasnost (transparence) lutte contre les blocages du système politique : suppression de la censure, vérité historique, démocratisation de la vie politique."
@@ -1666,29 +1644,27 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q4",
-          "type": "mcq",
-          "prompt": "Quand le mur de Berlin est-il démantelé ?",
+          "type": "fill_words",
+          "prompt": "Le mur de Berlin est démantelé le 9 novembre ___.",
           "options": [
-            "Le 9 novembre 1989",
-            "Le 9 novembre 1991",
-            "Le 3 octobre 1990",
-            "Le 25 décembre 1991"
+            "1989",
+            "1991",
+            "1990",
+            "1961"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le mur de Berlin est démantelé le 9 novembre 1989 (le livre d'exercices écrit par erreur « le 9 novembre 1991 ») ; la réunification est faite en octobre 1990."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q5",
-          "type": "mcq",
-          "prompt": "Quel est l'objectif des réformes de Gorbatchev ?",
+          "type": "true_false",
+          "prompt": "Les réformes de Gorbatchev visent à sauver le pays et à vivifier le communisme.",
           "options": [
-            "Sauver le pays et vivifier le communisme",
-            "Éclater l'URSS",
-            "Restaurer le stalinisme",
-            "Créer le Pacte de Varsovie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Gorbatchev engage une réforme radicale pour sauver le pays et vivifier le communisme : l'éclatement de l'URSS est la conséquence imprévue de ses réformes, pas leur objectif."
+          "explanation": "Vrai : Gorbatchev veut réformer le système, pas le détruire ; mais les réformes conduisent à l'éclatement de l'URSS en 1991."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p06_q6",
@@ -1757,15 +1733,15 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Après l'éclatement et la disparition de l'URSS, le monde devient unipolaire.\n• La disparition de l'URSS consacre l'avènement d'une « hyperpuissance » : les États-Unis.\n• Ces derniers se considèrent désormais comme les « gendarmes du monde » et tentent d'imposer leur paix au reste du monde.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q1",
-            "type": "mcq",
-            "prompt": "L'éclatement et la disparition de l'URSS consacrent la naissance d'un monde :",
+            "type": "fill_words",
+            "prompt": "L'éclatement de l'URSS consacre la naissance d'un monde ___ dominé par les États-Unis.",
             "options": [
-              "Multipolaire dominé par plusieurs puissances",
-              "Unipolaire dominé par les États-Unis",
-              "Bipolaire dominé par la Chine et les États-Unis",
-              "Bipolaire dominé par l'URSS et les États-Unis"
+              "unipolaire",
+              "bipolaire",
+              "multipolaire",
+              "tripolaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Après la disparition de l'URSS, le monde devient unipolaire, dominé par les États-Unis, seule hyperpuissance."
           }
         },
@@ -1800,13 +1776,13 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• La guerre froide, commencée en 1947, prend fin en 1991 avec l'effondrement du bloc oriental.\n• La désagrégation de l'URSS marque la fin du monde bipolaire et consacre la naissance d'un monde unipolaire dominé par les États-Unis.\n• Cependant, cette domination américaine est de plus en plus contestée moins de deux décennies après la dislocation du bloc de l'Est.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q3",
-            "type": "mcq",
-            "prompt": "Quand la guerre froide prend-elle fin, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, la guerre froide prend fin en ___, avec l'effondrement du bloc oriental.",
             "options": [
-              "En 1991, avec l'effondrement du bloc oriental",
-              "En 1989, avec la chute du mur de Berlin",
-              "En 1947, avec la rupture entre les Alliés",
-              "En 1962, avec la crise de Cuba"
+              "1991",
+              "1989",
+              "1962",
+              "1947"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La guerre froide, commencée en 1947, prend fin en 1991 avec l'effondrement du bloc oriental."
@@ -1821,16 +1797,14 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
           "paragraphText": "• Parmi ces affirmations sur la fin de la guerre froide, trois sont justes : « Après l'éclatement et la disparition de l'URSS le monde devient unipolaire », « La guerre froide commencée en 1947 prend fin en 1991 avec l'effondrement du bloc oriental » et « Le 9 novembre 1989, le mur de Berlin est démantelé et la réunification de la RDA et de la RFA est faite en octobre 1990 ».\n• En revanche, « La glasnost est une politique de restructuration économique » est fausse : la restructuration économique, c'est la perestroïka.\n• De même, « La perestroïka ou transparence est destinée à lutter contre les blocages du système politique » est fausse : la transparence, c'est la glasnost ; la perestroïka lutte contre les blocages du système économique.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur la fin de la guerre froide est fausse ?",
+            "type": "true_false",
+            "prompt": "La glasnost est une politique de restructuration économique.",
             "options": [
-              "« Après l'éclatement de l'URSS le monde devient unipolaire »",
-              "« La guerre froide commencée en 1947 prend fin en 1991 »",
-              "« La glasnost est une politique de restructuration économique »",
-              "« Le 9 novembre 1989, le mur de Berlin est démantelé »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La glasnost est la transparence (lutte contre les blocages du système politique) ; la restructuration économique, c'est la perestroïka."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la glasnost est la transparence (fin de la censure) ; la restructuration économique, c'est la perestroïka."
           }
         },
         {
@@ -1911,15 +1885,15 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q1",
-          "type": "mcq",
-          "prompt": "L'éclatement et la disparition de l'URSS consacrent la naissance d'un monde :",
+          "type": "fill_words",
+          "prompt": "L'éclatement de l'URSS consacre la naissance d'un monde ___ dominé par les États-Unis.",
           "options": [
-            "Multipolaire dominé par plusieurs puissances",
-            "Unipolaire dominé par les États-Unis",
-            "Bipolaire dominé par la Chine et les États-Unis",
-            "Bipolaire dominé par l'URSS et les États-Unis"
+            "unipolaire",
+            "bipolaire",
+            "multipolaire",
+            "tripolaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Après la disparition de l'URSS, le monde devient unipolaire, dominé par les États-Unis, seule hyperpuissance."
         },
         {
@@ -1937,29 +1911,27 @@ export const HIST_TLE_T1_L02_BIPOLARISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q3",
-          "type": "mcq",
-          "prompt": "Quand la guerre froide prend-elle fin, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, la guerre froide prend fin en ___, avec l'effondrement du bloc oriental.",
           "options": [
-            "En 1991, avec l'effondrement du bloc oriental",
-            "En 1989, avec la chute du mur de Berlin",
-            "En 1947, avec la rupture entre les Alliés",
-            "En 1962, avec la crise de Cuba"
+            "1991",
+            "1989",
+            "1962",
+            "1947"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La guerre froide, commencée en 1947, prend fin en 1991 avec l'effondrement du bloc oriental."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur la fin de la guerre froide est fausse ?",
+          "type": "true_false",
+          "prompt": "La glasnost est une politique de restructuration économique.",
           "options": [
-            "« Après l'éclatement de l'URSS le monde devient unipolaire »",
-            "« La guerre froide commencée en 1947 prend fin en 1991 »",
-            "« La glasnost est une politique de restructuration économique »",
-            "« Le 9 novembre 1989, le mur de Berlin est démantelé »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La glasnost est la transparence (lutte contre les blocages du système politique) ; la restructuration économique, c'est la perestroïka."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la glasnost est la transparence (fin de la censure) ; la restructuration économique, c'est la perestroïka."
         },
         {
           "id": "terminale_hg_histoire_t1_l02_bipolarisation_p07_q5",

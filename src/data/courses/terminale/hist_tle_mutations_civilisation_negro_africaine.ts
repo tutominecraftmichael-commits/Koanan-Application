@@ -46,15 +46,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Civilisation négro-africaine : ensemble des caractères propres aux peuples d'Afrique noire (au sud du Sahara) : institutions politiques, techniques, économie, croyances religieuses.\nElle ne concerne pas toute l'Afrique : l'Afrique du Nord relève d'autres civilisations.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q1",
-            "type": "mcq",
-            "prompt": "Où se situe la civilisation négro-africaine ?",
+            "type": "fill_words",
+            "prompt": "La civilisation négro-africaine se situe en Afrique noire, au sud du ___.",
             "options": [
-              "Dans toute l'Afrique, y compris l'Afrique du Nord",
-              "En Europe de l'Ouest",
-              "En Afrique noire, au sud du Sahara",
-              "En Asie"
+              "Sahara",
+              "Congo",
+              "Zambèze",
+              "Nil"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La civilisation négro-africaine est celle des peuples d'Afrique subsaharienne."
           }
         },
@@ -88,16 +88,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Exemples en Afrique de l'Ouest :\n• l'empire du Ghana, l'empire du Mali, l'empire de Samory ;\n• les royaumes mossi, ashanti, du Dahomey.\nCertains reposent sur l'islam : sultanats et émirats autour du lac Tchad (émirat de Kano).",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces exemples est une société étatique précoloniale ?",
+            "type": "true_false",
+            "prompt": "Le royaume ashanti est un exemple de société étatique précoloniale.",
             "options": [
-              "Les chefferies krou",
-              "Une classe d'âge ébrié",
-              "Un lignage",
-              "Le royaume ashanti"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'Ashanti était un royaume ; les chefferies krou sont des sociétés sans État."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il avait un souverain aux pouvoirs politiques, militaires et religieux ; les chefferies krou, elles, sont des sociétés sans État."
           }
         },
         {
@@ -151,15 +149,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Chez les Akan (Baoulé, Agni, Ashanti…), la Reine-Mère occupe une place essentielle.\nAvec le conseil des notables, elle conseille et limite le pouvoir du roi.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q6",
-            "type": "mcq",
-            "prompt": "Chez quel peuple la Reine-Mère tempère-t-elle le pouvoir du roi ?",
+            "type": "fill_words",
+            "prompt": "Chez les ___, la Reine-Mère tempère le pouvoir du roi.",
             "options": [
-              "Chez les Krou",
-              "Chez les Peuls",
-              "Chez les Pygmées",
-              "Chez les Akan"
+              "Akan",
+              "Krou",
+              "Peuls",
+              "Pygmées"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La Reine-Mère est une figure clé des royaumes akan."
           }
         },
@@ -199,15 +197,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q1",
-          "type": "mcq",
-          "prompt": "Où se situe la civilisation négro-africaine ?",
+          "type": "fill_words",
+          "prompt": "La civilisation négro-africaine se situe en Afrique noire, au sud du ___.",
           "options": [
-            "Dans toute l'Afrique, y compris l'Afrique du Nord",
-            "En Europe de l'Ouest",
-            "En Afrique noire, au sud du Sahara",
-            "En Asie"
+            "Sahara",
+            "Congo",
+            "Zambèze",
+            "Nil"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La civilisation négro-africaine est celle des peuples d'Afrique subsaharienne."
         },
         {
@@ -225,16 +223,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces exemples est une société étatique précoloniale ?",
+          "type": "true_false",
+          "prompt": "Le royaume ashanti est un exemple de société étatique précoloniale.",
           "options": [
-            "Les chefferies krou",
-            "Une classe d'âge ébrié",
-            "Un lignage",
-            "Le royaume ashanti"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'Ashanti était un royaume ; les chefferies krou sont des sociétés sans État."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il avait un souverain aux pouvoirs politiques, militaires et religieux ; les chefferies krou, elles, sont des sociétés sans État."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q4",
@@ -264,15 +260,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p01_q6",
-          "type": "mcq",
-          "prompt": "Chez quel peuple la Reine-Mère tempère-t-elle le pouvoir du roi ?",
+          "type": "fill_words",
+          "prompt": "Chez les ___, la Reine-Mère tempère le pouvoir du roi.",
           "options": [
-            "Chez les Krou",
-            "Chez les Peuls",
-            "Chez les Pygmées",
-            "Chez les Akan"
+            "Akan",
+            "Krou",
+            "Peuls",
+            "Pygmées"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La Reine-Mère est une figure clé des royaumes akan."
         },
         {
@@ -328,13 +324,13 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Chefferie : organisation politique dirigée par un chef, aidé d'un conseil des notables.\nC'est la forme des sociétés sans État, par exemple chez les Krou de Côte d'Ivoire.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q1",
-            "type": "mcq",
-            "prompt": "Qui aide le chef à diriger une chefferie ?",
+            "type": "fill_words",
+            "prompt": "Dans une chefferie, le chef est aidé par un conseil des ___.",
             "options": [
-              "Un conseil des notables",
-              "Un empereur",
-              "Un gouverneur colonial",
-              "Un parlement élu"
+              "notables",
+              "ministres",
+              "députés",
+              "gouverneurs"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le chef gouverne avec un conseil des notables."
@@ -370,15 +366,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Lignage : ensemble de personnes qui descendent d'un même ancêtre.\n• Clan (ou tribu) : groupement de familles sur un territoire, avec sa langue, sa culture et son organisation.\n• Village : agglomération rurale de plusieurs familles ayant des traits communs.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un lignage ?",
+            "type": "fill_words",
+            "prompt": "Un ___ est un ensemble de personnes issues d'un même ancêtre.",
             "options": [
-              "Un empire",
-              "Une caste de forgerons",
-              "Une classe d'âge",
-              "Un ensemble de personnes issues d'un même ancêtre"
+              "lignage",
+              "royaume",
+              "village",
+              "marché"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le lignage regroupe les descendants d'un ancêtre commun."
           }
         },
@@ -412,16 +408,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Une « société sans État » n'est pas une société sans organisation.\nElle a un chef, un conseil, des règles et parfois un partage du pouvoir très démocratique.\nIl n'y a simplement pas de pouvoir central fort comme dans un royaume.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q5",
-            "type": "mcq",
-            "prompt": "Que signifie « société sans État » ?",
+            "type": "true_false",
+            "prompt": "Une société sans État est une société sans aucune règle.",
             "options": [
-              "Une société sans aucune règle",
-              "Une société organisée sans pouvoir central fort",
-              "Une société colonisée",
-              "Une société sans chef"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les chefferies ont des règles et des chefs, mais pas d'État centralisé."
+            "explanation": "Faux : c'est une société organisée, avec des règles, mais sans pouvoir central fort (chefferie, lignage, classes d'âge)."
           }
         },
         {
@@ -481,13 +475,13 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q1",
-          "type": "mcq",
-          "prompt": "Qui aide le chef à diriger une chefferie ?",
+          "type": "fill_words",
+          "prompt": "Dans une chefferie, le chef est aidé par un conseil des ___.",
           "options": [
-            "Un conseil des notables",
-            "Un empereur",
-            "Un gouverneur colonial",
-            "Un parlement élu"
+            "notables",
+            "ministres",
+            "députés",
+            "gouverneurs"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le chef gouverne avec un conseil des notables."
@@ -507,15 +501,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un lignage ?",
+          "type": "fill_words",
+          "prompt": "Un ___ est un ensemble de personnes issues d'un même ancêtre.",
           "options": [
-            "Un empire",
-            "Une caste de forgerons",
-            "Une classe d'âge",
-            "Un ensemble de personnes issues d'un même ancêtre"
+            "lignage",
+            "royaume",
+            "village",
+            "marché"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le lignage regroupe les descendants d'un ancêtre commun."
         },
         {
@@ -533,16 +527,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q5",
-          "type": "mcq",
-          "prompt": "Que signifie « société sans État » ?",
+          "type": "true_false",
+          "prompt": "Une société sans État est une société sans aucune règle.",
           "options": [
-            "Une société sans aucune règle",
-            "Une société organisée sans pouvoir central fort",
-            "Une société colonisée",
-            "Une société sans chef"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les chefferies ont des règles et des chefs, mais pas d'État centralisé."
+          "explanation": "Faux : c'est une société organisée, avec des règles, mais sans pouvoir central fort (chefferie, lignage, classes d'âge)."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p02_q6",
@@ -632,15 +624,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Cultures : céréales ou tubercules selon le climat et les habitudes.\n• La terre appartient en général à la collectivité villageoise.\n• Techniques : culture sur brûlis et jachère.\n• Outils : houe, machette, hache.\nLes rendements sont donc faibles.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q2",
-            "type": "mcq",
-            "prompt": "À qui appartient en général la terre dans l'Afrique précoloniale ?",
+            "type": "fill_words",
+            "prompt": "Dans l'Afrique précoloniale, la terre appartient en général à la ___ villageoise.",
             "options": [
-              "À un propriétaire privé",
-              "À la collectivité villageoise",
-              "À l'État colonial",
-              "Aux commerçants étrangers"
+              "collectivité",
+              "mission",
+              "banque",
+              "colonie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La terre est un bien collectif ; la propriété privée viendra avec la colonisation."
           }
         },
@@ -653,15 +645,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Élevage dans les savanes : pasteurs peuls (Afrique de l'Ouest), Masaï (Kenya).\n• Cueillette, chasse et pêche exploitent les dons de la nature.\n• La chasse donne parfois des confréries initiatiques : les dozos d'Afrique de l'Ouest.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q3",
-            "type": "mcq",
-            "prompt": "Quelle confrérie de chasseurs existe en Afrique de l'Ouest ?",
+            "type": "fill_words",
+            "prompt": "En Afrique de l'Ouest, les ___ forment une confrérie de chasseurs.",
             "options": [
-              "Les griots",
-              "Les notables",
-              "Les dozos",
-              "Les Masaï"
+              "dozos",
+              "griots",
+              "notables",
+              "Masaï"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les dozos sont des chasseurs initiés d'Afrique de l'Ouest."
           }
         },
@@ -695,16 +687,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Troc : échange direct d'un bien contre un autre, sans monnaie.\nC'est la forme d'échange la plus courante.\nDes monnaies existaient aussi : cauris (coquillages) et poudre d'or.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le troc ?",
+            "type": "true_false",
+            "prompt": "Le troc est l'échange direct d'un bien contre un autre.",
             "options": [
-              "Le paiement en francs CFA",
-              "Un impôt colonial",
-              "L'échange direct d'un bien contre un autre",
-              "Un prêt bancaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le troc échange des marchandises sans monnaie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans l'économie précoloniale, on échangeait souvent des biens sans monnaie."
           }
         },
         {
@@ -777,28 +767,28 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q2",
-          "type": "mcq",
-          "prompt": "À qui appartient en général la terre dans l'Afrique précoloniale ?",
+          "type": "fill_words",
+          "prompt": "Dans l'Afrique précoloniale, la terre appartient en général à la ___ villageoise.",
           "options": [
-            "À un propriétaire privé",
-            "À la collectivité villageoise",
-            "À l'État colonial",
-            "Aux commerçants étrangers"
+            "collectivité",
+            "mission",
+            "banque",
+            "colonie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La terre est un bien collectif ; la propriété privée viendra avec la colonisation."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q3",
-          "type": "mcq",
-          "prompt": "Quelle confrérie de chasseurs existe en Afrique de l'Ouest ?",
+          "type": "fill_words",
+          "prompt": "En Afrique de l'Ouest, les ___ forment une confrérie de chasseurs.",
           "options": [
-            "Les griots",
-            "Les notables",
-            "Les dozos",
-            "Les Masaï"
+            "dozos",
+            "griots",
+            "notables",
+            "Masaï"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les dozos sont des chasseurs initiés d'Afrique de l'Ouest."
         },
         {
@@ -816,16 +806,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le troc ?",
+          "type": "true_false",
+          "prompt": "Le troc est l'échange direct d'un bien contre un autre.",
           "options": [
-            "Le paiement en francs CFA",
-            "Un impôt colonial",
-            "L'échange direct d'un bien contre un autre",
-            "Un prêt bancaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le troc échange des marchandises sans monnaie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans l'économie précoloniale, on échangeait souvent des biens sans monnaie."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p03_q6",
@@ -914,15 +902,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Dot : biens symboliques offerts par la famille du fiancé (ou par l'une des familles) pour sceller le mariage.\nLe mariage unit deux familles ou deux clans : il a un caractère collectif.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_q2",
-            "type": "mcq",
-            "prompt": "Que scelle la dot dans le mariage traditionnel ?",
+            "type": "fill_words",
+            "prompt": "Dans le mariage traditionnel, la ___ scelle l'union entre deux familles ou deux clans.",
             "options": [
-              "Un contrat de travail",
-              "L'union entre deux familles ou deux clans",
-              "Une dette envers le roi",
-              "Un achat de terre"
+              "dot",
+              "taxe",
+              "terre",
+              "dette"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La dot scelle l'alliance entre deux groupes familiaux."
           }
         },
@@ -956,16 +944,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Gérontocratie : pouvoir exercé par les anciens.\nLes hommes adultes initiés possèdent la connaissance et le pouvoir ; les jeunes non initiés doivent leur obéir.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « gérontocratie » ?",
+            "type": "true_false",
+            "prompt": "La gérontocratie est le pouvoir des jeunes.",
             "options": [
-              "Le pouvoir des anciens",
-              "Le pouvoir des jeunes",
-              "Le pouvoir des femmes",
-              "Le pouvoir des étrangers"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Dans la gérontocratie, ce sont les anciens qui détiennent savoir et pouvoir."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la gérontocratie est le pouvoir des anciens."
           }
         },
         {
@@ -977,15 +963,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Certaines sociétés organisent une initiation : des épreuves physiques et mystiques font passer les jeunes dans le monde des adultes.\nExemple : le Poro chez les Sénoufo de Côte d'Ivoire.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_q5",
-            "type": "mcq",
-            "prompt": "Chez quel peuple de Côte d'Ivoire l'initiation s'appelle-t-elle le Poro ?",
+            "type": "fill_words",
+            "prompt": "Chez les ___ de Côte d'Ivoire, l'initiation s'appelle le Poro.",
             "options": [
-              "Chez les Bété",
-              "Chez les Ébrié",
-              "Chez les Baoulé",
-              "Chez les Sénoufo"
+              "Sénoufo",
+              "Bété",
+              "Ébrié",
+              "Baoulé"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le Poro est l'initiation des Sénoufo, dans le nord de la Côte d'Ivoire."
           }
         },
@@ -1059,15 +1045,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_q2",
-          "type": "mcq",
-          "prompt": "Que scelle la dot dans le mariage traditionnel ?",
+          "type": "fill_words",
+          "prompt": "Dans le mariage traditionnel, la ___ scelle l'union entre deux familles ou deux clans.",
           "options": [
-            "Un contrat de travail",
-            "L'union entre deux familles ou deux clans",
-            "Une dette envers le roi",
-            "Un achat de terre"
+            "dot",
+            "taxe",
+            "terre",
+            "dette"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La dot scelle l'alliance entre deux groupes familiaux."
         },
         {
@@ -1085,28 +1071,26 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « gérontocratie » ?",
+          "type": "true_false",
+          "prompt": "La gérontocratie est le pouvoir des jeunes.",
           "options": [
-            "Le pouvoir des anciens",
-            "Le pouvoir des jeunes",
-            "Le pouvoir des femmes",
-            "Le pouvoir des étrangers"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Dans la gérontocratie, ce sont les anciens qui détiennent savoir et pouvoir."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la gérontocratie est le pouvoir des anciens."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p04_q5",
-          "type": "mcq",
-          "prompt": "Chez quel peuple de Côte d'Ivoire l'initiation s'appelle-t-elle le Poro ?",
+          "type": "fill_words",
+          "prompt": "Chez les ___ de Côte d'Ivoire, l'initiation s'appelle le Poro.",
           "options": [
-            "Chez les Bété",
-            "Chez les Ébrié",
-            "Chez les Baoulé",
-            "Chez les Sénoufo"
+            "Sénoufo",
+            "Bété",
+            "Ébrié",
+            "Baoulé"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le Poro est l'initiation des Sénoufo, dans le nord de la Côte d'Ivoire."
         },
         {
@@ -1217,15 +1201,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Les Africains reconnaissent un Dieu suprême, créateur de l'univers :\n• Gnamien chez les Baoulé ;\n• Lagô chez les Bété ;\n• Kolotchôlô chez les Sénoufo.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q3",
-            "type": "mcq",
-            "prompt": "Comment s'appelle le Dieu suprême chez les Baoulé ?",
+            "type": "fill_words",
+            "prompt": "Chez les Baoulé, le Dieu suprême s'appelle ___.",
             "options": [
+              "Gnamien",
               "Lagô",
               "Kolotchôlô",
-              "Poro",
-              "Gnamien"
+              "Poro"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Gnamien (Baoulé), Lagô (Bété), Kolotchôlô (Sénoufo). Le Poro est une initiation."
           }
         },
@@ -1238,16 +1222,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Animisme : religion traditionnelle de l'Afrique noire, qui croit à une force vitale présente dans tous les êtres et la nature.\nLes génies et les ancêtres, honorés par des sacrifices, sont des intermédiaires entre les hommes et Dieu.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q4",
-            "type": "mcq",
-            "prompt": "Quel rôle jouent les ancêtres et les génies dans l'animisme ?",
+            "type": "true_false",
+            "prompt": "Dans l'animisme, les ancêtres et les génies sont des intermédiaires entre les hommes et Dieu.",
             "options": [
-              "Ils remplacent totalement Dieu",
-              "Ils sont des intermédiaires entre les hommes et Dieu",
-              "Ils n'ont aucun rôle",
-              "Ils sont des rois vivants"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ancêtres et génies transmettent les prières des hommes au Dieu suprême."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les croyances traditionnelles reconnaissent un Dieu suprême créateur ; ancêtres et génies servent d'intermédiaires."
           }
         },
         {
@@ -1281,15 +1263,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Les ancêtres restent présents dans la vie de la communauté.\nOn les honore par des sacrifices et des libations.\nIls protègent la famille et transmettent les demandes à Dieu.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q6",
-            "type": "mcq",
-            "prompt": "Comment honore-t-on les ancêtres dans la religion traditionnelle ?",
+            "type": "fill_words",
+            "prompt": "Dans la religion traditionnelle, on honore les ancêtres par des sacrifices et des ___.",
             "options": [
-              "Par des élections",
-              "Par l'école occidentale",
-              "Par le paiement d'un impôt",
-              "Par des sacrifices et des libations"
+              "libations",
+              "élections",
+              "impôts",
+              "amendes"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Sacrifices et libations entretiennent le lien avec les ancêtres."
           }
         },
@@ -1355,29 +1337,27 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q3",
-          "type": "mcq",
-          "prompt": "Comment s'appelle le Dieu suprême chez les Baoulé ?",
+          "type": "fill_words",
+          "prompt": "Chez les Baoulé, le Dieu suprême s'appelle ___.",
           "options": [
+            "Gnamien",
             "Lagô",
             "Kolotchôlô",
-            "Poro",
-            "Gnamien"
+            "Poro"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Gnamien (Baoulé), Lagô (Bété), Kolotchôlô (Sénoufo). Le Poro est une initiation."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q4",
-          "type": "mcq",
-          "prompt": "Quel rôle jouent les ancêtres et les génies dans l'animisme ?",
+          "type": "true_false",
+          "prompt": "Dans l'animisme, les ancêtres et les génies sont des intermédiaires entre les hommes et Dieu.",
           "options": [
-            "Ils remplacent totalement Dieu",
-            "Ils sont des intermédiaires entre les hommes et Dieu",
-            "Ils n'ont aucun rôle",
-            "Ils sont des rois vivants"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ancêtres et génies transmettent les prières des hommes au Dieu suprême."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les croyances traditionnelles reconnaissent un Dieu suprême créateur ; ancêtres et génies servent d'intermédiaires."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q5",
@@ -1394,15 +1374,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p05_q6",
-          "type": "mcq",
-          "prompt": "Comment honore-t-on les ancêtres dans la religion traditionnelle ?",
+          "type": "fill_words",
+          "prompt": "Dans la religion traditionnelle, on honore les ancêtres par des sacrifices et des ___.",
           "options": [
-            "Par des élections",
-            "Par l'école occidentale",
-            "Par le paiement d'un impôt",
-            "Par des sacrifices et des libations"
+            "libations",
+            "élections",
+            "impôts",
+            "amendes"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Sacrifices et libations entretiennent le lien avec les ancêtres."
         },
         {
@@ -1459,13 +1439,13 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Les contacts avec le reste du monde, surtout aux XVIIIe et XIXe siècles, puis la colonisation, transforment profondément la civilisation négro-africaine.\nLa colonisation est le facteur principal des mutations.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q1",
-            "type": "mcq",
-            "prompt": "Quel est le facteur principal des mutations de la société négro-africaine ?",
+            "type": "fill_words",
+            "prompt": "Le facteur principal des mutations de la société négro-africaine est la ___.",
             "options": [
-              "La colonisation",
-              "Le climat",
-              "La préhistoire",
-              "L'arbre à palabres"
+              "colonisation",
+              "préhistoire",
+              "sécheresse",
+              "palabre"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La colonisation a bouleversé les structures et les valeurs traditionnelles."
@@ -1480,16 +1460,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Autrefois, le savoir était l'affaire des anciens.\nL'école occidentale donne le savoir aux jeunes et impose le savoir occidental.\nLes anciens perdent une partie de leur prestige.\nMais l'école n'a pas encore assez transmis la culture traditionnelle.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q2",
-            "type": "mcq",
-            "prompt": "Quelle conséquence l'école occidentale a-t-elle sur l'autorité des anciens ?",
+            "type": "true_false",
+            "prompt": "L'école occidentale renforce l'autorité des anciens.",
             "options": [
-              "Elle la renforce",
-              "Elle n'a aucun effet",
-              "Elle l'affaiblit, car le savoir passe aux jeunes scolarisés",
-              "Elle supprime les jeunes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le savoir scolaire des jeunes concurrence le savoir traditionnel des anciens."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle l'affaiblit, car le savoir passe aux jeunes scolarisés."
           }
         },
         {
@@ -1543,15 +1521,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Le christianisme introduit de nouvelles valeurs, comme la monogamie.\nLes missions chrétiennes ouvrent des écoles et des centres de santé.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle valeur nouvelle le christianisme introduit-il ?",
+            "type": "fill_words",
+            "prompt": "Le christianisme introduit en Afrique une valeur nouvelle : la ___.",
             "options": [
-              "La polygamie",
-              "La monogamie",
-              "Le culte des ancêtres",
-              "La gérontocratie"
+              "monogamie",
+              "polygamie",
+              "gérontocratie",
+              "dot"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le christianisme prône le mariage avec une seule épouse."
           }
         },
@@ -1612,29 +1590,27 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q1",
-          "type": "mcq",
-          "prompt": "Quel est le facteur principal des mutations de la société négro-africaine ?",
+          "type": "fill_words",
+          "prompt": "Le facteur principal des mutations de la société négro-africaine est la ___.",
           "options": [
-            "La colonisation",
-            "Le climat",
-            "La préhistoire",
-            "L'arbre à palabres"
+            "colonisation",
+            "préhistoire",
+            "sécheresse",
+            "palabre"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La colonisation a bouleversé les structures et les valeurs traditionnelles."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q2",
-          "type": "mcq",
-          "prompt": "Quelle conséquence l'école occidentale a-t-elle sur l'autorité des anciens ?",
+          "type": "true_false",
+          "prompt": "L'école occidentale renforce l'autorité des anciens.",
           "options": [
-            "Elle la renforce",
-            "Elle n'a aucun effet",
-            "Elle l'affaiblit, car le savoir passe aux jeunes scolarisés",
-            "Elle supprime les jeunes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le savoir scolaire des jeunes concurrence le savoir traditionnel des anciens."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle l'affaiblit, car le savoir passe aux jeunes scolarisés."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q3",
@@ -1664,15 +1640,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle valeur nouvelle le christianisme introduit-il ?",
+          "type": "fill_words",
+          "prompt": "Le christianisme introduit en Afrique une valeur nouvelle : la ___.",
           "options": [
-            "La polygamie",
-            "La monogamie",
-            "Le culte des ancêtres",
-            "La gérontocratie"
+            "monogamie",
+            "polygamie",
+            "gérontocratie",
+            "dot"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le christianisme prône le mariage avec une seule épouse."
         },
         {
@@ -1743,13 +1719,13 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Création d'États modernes aux frontières artificielles, tracées selon les intérêts des colonisateurs.\n• Institutions copiées sur la métropole : présidence, gouvernement, assemblée nationale, justice.\n• Partis politiques et élections.\n• Affaiblissement de l'autorité des chefs traditionnels.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q1",
-            "type": "mcq",
-            "prompt": "Pourquoi dit-on que les frontières africaines sont « artificielles » ?",
+            "type": "fill_words",
+            "prompt": "Les frontières africaines sont dites « ___ », car elles ont été tracées selon les intérêts des colonisateurs.",
             "options": [
-              "Elles ont été tracées selon les intérêts des colonisateurs, sans tenir compte des peuples",
-              "Elles suivent toujours les limites des anciens royaumes",
-              "Elles ont été choisies par les peuples africains",
-              "Elles n'existent pas"
+              "artificielles",
+              "naturelles",
+              "ethniques",
+              "anciennes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les frontières coloniales coupent souvent des peuples en deux, source de conflits."
@@ -1785,15 +1761,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Les castes reculent au profit de classes socioprofessionnelles (fonctionnaires, ouvriers, commerçants).\n• Mariage civil et recul du mariage traditionnel.\n• Famille nucléaire (parents et enfants) au lieu de la grande famille.\n• Émancipation de la femme par l'école et le travail.\n• Recul de la solidarité traditionnelle.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une famille nucléaire ?",
+            "type": "fill_words",
+            "prompt": "Une famille ___ est réduite aux parents et à leurs enfants.",
             "options": [
-              "Une grande famille de plusieurs générations",
-              "Un clan entier",
-              "Une famille réduite aux parents et à leurs enfants",
-              "Une classe d'âge"
+              "nucléaire",
+              "élargie",
+              "royale",
+              "clanique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La famille nucléaire remplace peu à peu la grande famille élargie."
           }
         },
@@ -1806,16 +1782,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "• Syncrétisme religieux : mélange d'éléments de religions différentes (chrétienne et africaine).\nExemples : le harrisme (prophète William Wadé Harris, en Côte d'Ivoire) et le kimbanguisme (Simon Kimbangu, au Congo).",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces mouvements est un exemple de syncrétisme religieux ?",
+            "type": "true_false",
+            "prompt": "Le harrisme est un exemple de syncrétisme religieux.",
             "options": [
-              "Le Poro",
-              "La gérontocratie",
-              "Le troc",
-              "Le harrisme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le harrisme mêle christianisme et traditions africaines."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le harrisme mêle christianisme et éléments des croyances africaines."
           }
         },
         {
@@ -1896,13 +1870,13 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
       "exercises": [
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q1",
-          "type": "mcq",
-          "prompt": "Pourquoi dit-on que les frontières africaines sont « artificielles » ?",
+          "type": "fill_words",
+          "prompt": "Les frontières africaines sont dites « ___ », car elles ont été tracées selon les intérêts des colonisateurs.",
           "options": [
-            "Elles ont été tracées selon les intérêts des colonisateurs, sans tenir compte des peuples",
-            "Elles suivent toujours les limites des anciens royaumes",
-            "Elles ont été choisies par les peuples africains",
-            "Elles n'existent pas"
+            "artificielles",
+            "naturelles",
+            "ethniques",
+            "anciennes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les frontières coloniales coupent souvent des peuples en deux, source de conflits."
@@ -1922,29 +1896,27 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une famille nucléaire ?",
+          "type": "fill_words",
+          "prompt": "Une famille ___ est réduite aux parents et à leurs enfants.",
           "options": [
-            "Une grande famille de plusieurs générations",
-            "Un clan entier",
-            "Une famille réduite aux parents et à leurs enfants",
-            "Une classe d'âge"
+            "nucléaire",
+            "élargie",
+            "royale",
+            "clanique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La famille nucléaire remplace peu à peu la grande famille élargie."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces mouvements est un exemple de syncrétisme religieux ?",
+          "type": "true_false",
+          "prompt": "Le harrisme est un exemple de syncrétisme religieux.",
           "options": [
-            "Le Poro",
-            "La gérontocratie",
-            "Le troc",
-            "Le harrisme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le harrisme mêle christianisme et traditions africaines."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le harrisme mêle christianisme et éléments des croyances africaines."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p07_q5",
@@ -2046,16 +2018,16 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Apports positifs de l'Occident :\n• l'école et l'alphabétisation ;\n• la médecine moderne et les hôpitaux ;\n• les techniques (transport, communication) ;\n• l'émancipation de la femme.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_q2",
-            "type": "mcq",
-            "prompt": "Quel apport occidental illustre « des apports qui enrichissent » ?",
+            "type": "fill_words",
+            "prompt": "Parmi les apports occidentaux qui enrichissent les sociétés africaines, on cite l'école et la ___ moderne.",
             "options": [
-              "La perte des langues locales",
-              "L'école et la médecine moderne",
-              "Le recul de la solidarité",
-              "Les frontières artificielles"
+              "médecine",
+              "colonisation",
+              "censure",
+              "solitude"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'école et la santé sont des apports positifs ; les autres sont des effets négatifs."
+            "correctAnswerIndex": 0,
+            "explanation": "L'école et la médecine moderne sont des apports positifs ; la perte des langues locales ou le recul de la solidarité sont, eux, des effets négatifs."
           }
         },
         {
@@ -2067,15 +2039,15 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "« La civilisation nègre a été corrompue par la colonisation. »\nExplication : le colon a présenté la culture africaine comme primitive ; beaucoup d'Africains ont délaissé leurs langues, leurs croyances et leurs coutumes (acculturation).",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_q3",
-            "type": "mcq",
-            "prompt": "Que désigne l'acculturation ?",
+            "type": "fill_words",
+            "prompt": "L'___ est l'abandon de sa propre culture au profit d'une culture étrangère.",
             "options": [
-              "Le renforcement de la culture traditionnelle",
-              "L'abandon de sa propre culture au profit d'une culture étrangère",
-              "L'invention de l'écriture",
-              "Le commerce transsaharien"
+              "acculturation",
+              "alphabétisation",
+              "initiation",
+              "urbanisation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'acculturation, c'est perdre sa culture en adoptant celle d'un autre peuple."
           }
         },
@@ -2109,16 +2081,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
           "paragraphText": "Selon Leo Frobenius (1936), les navigateurs des XVe-XVIIe siècles ont trouvé en Afrique des villes bien aménagées, des champs, des tissus, de grands États bien ordonnés.\nArgument : l'Afrique précoloniale était civilisée, contrairement aux préjugés coloniaux.",
           "exercise": {
             "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_q5",
-            "type": "mcq",
-            "prompt": "Que montre le témoignage des navigateurs cité par Frobenius ?",
+            "type": "true_false",
+            "prompt": "Le témoignage des navigateurs cité par Frobenius montre que l'Afrique précoloniale n'avait aucune organisation.",
             "options": [
-              "Que l'Afrique n'avait aucune organisation",
-              "Que les Africains ne savaient pas tisser",
-              "Que l'Afrique était déserte",
-              "Que l'Afrique précoloniale avait des civilisations organisées et prospères"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le texte réfute l'idée coloniale d'une Afrique « primitive »."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il montre au contraire que l'Afrique précoloniale avait des civilisations organisées et prospères."
           }
         },
         {
@@ -2170,28 +2140,28 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_q2",
-          "type": "mcq",
-          "prompt": "Quel apport occidental illustre « des apports qui enrichissent » ?",
+          "type": "fill_words",
+          "prompt": "Parmi les apports occidentaux qui enrichissent les sociétés africaines, on cite l'école et la ___ moderne.",
           "options": [
-            "La perte des langues locales",
-            "L'école et la médecine moderne",
-            "Le recul de la solidarité",
-            "Les frontières artificielles"
+            "médecine",
+            "colonisation",
+            "censure",
+            "solitude"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'école et la santé sont des apports positifs ; les autres sont des effets négatifs."
+          "correctAnswerIndex": 0,
+          "explanation": "L'école et la médecine moderne sont des apports positifs ; la perte des langues locales ou le recul de la solidarité sont, eux, des effets négatifs."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_q3",
-          "type": "mcq",
-          "prompt": "Que désigne l'acculturation ?",
+          "type": "fill_words",
+          "prompt": "L'___ est l'abandon de sa propre culture au profit d'une culture étrangère.",
           "options": [
-            "Le renforcement de la culture traditionnelle",
-            "L'abandon de sa propre culture au profit d'une culture étrangère",
-            "L'invention de l'écriture",
-            "Le commerce transsaharien"
+            "acculturation",
+            "alphabétisation",
+            "initiation",
+            "urbanisation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'acculturation, c'est perdre sa culture en adoptant celle d'un autre peuple."
         },
         {
@@ -2209,16 +2179,14 @@ export const HIST_TLE_T3_L02_MUTATIONS_CIVILISATION_NEGRO_AFRICAINE: CurriculumC
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_q5",
-          "type": "mcq",
-          "prompt": "Que montre le témoignage des navigateurs cité par Frobenius ?",
+          "type": "true_false",
+          "prompt": "Le témoignage des navigateurs cité par Frobenius montre que l'Afrique précoloniale n'avait aucune organisation.",
           "options": [
-            "Que l'Afrique n'avait aucune organisation",
-            "Que les Africains ne savaient pas tisser",
-            "Que l'Afrique était déserte",
-            "Que l'Afrique précoloniale avait des civilisations organisées et prospères"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le texte réfute l'idée coloniale d'une Afrique « primitive »."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il montre au contraire que l'Afrique précoloniale avait des civilisations organisées et prospères."
         },
         {
           "id": "terminale_hg_histoire_t3_l02_mutations_civilisation_negro_africaine_p08_relier",
