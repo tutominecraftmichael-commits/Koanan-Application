@@ -96,16 +96,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Carbone fonctionnel : le carbone qui porte le groupe hydroxyle –OH.\nC'est lui qui détermine la position du groupe dans le nom et la classe de l'alcool.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p01_q3",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on le carbone qui porte le groupe hydroxyle d'un alcool ?",
+            "type": "fill_words",
+            "prompt": "Le carbone qui porte le groupe hydroxyle d’un alcool est le carbone ___.",
             "options": [
-              "Le carbone principal",
-              "Le carbone fonctionnel",
-              "Le carbone central",
-              "Le carbone actif"
+              "fonctionnel",
+              "central",
+              "principal"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le carbone porteur du groupe –OH est appelé carbone fonctionnel, car il porte la fonction alcool."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est lui qui détermine la classe de l’alcool."
           }
         },
         {
@@ -117,16 +116,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Pour nommer un alcool : on part du nom de l'alcane correspondant, on remplace son « e » final par le suffixe « ol », précédé de l'indice de position du groupe –OH.\nExemple : CH₃–CH₂–OH est l'éthanol.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel est le nom de l'alcool CH₃–CH₂–OH ?",
+            "type": "fill_words",
+            "prompt": "L’alcool CH₃–CH₂–OH est l’___.",
             "options": [
-              "Le méthanal",
-              "Le propanol",
-              "Le méthanol",
-              "L'éthanol"
+              "éthanol",
+              "éthanal",
+              "éthane"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La chaîne compte 2 carbones (éthane) et porte un groupe –OH : c'est l'éthanol."
+            "correctAnswerIndex": 0,
+            "explanation": "2 carbones et le suffixe « ol »."
           }
         },
         {
@@ -159,16 +157,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Polyols (ou polyalcools) : alcools présentant plusieurs groupes hydroxyle dans leur structure.\nExemples : le glycol (éthane-1,2-diol) et le glycérol (propane-1,2,3-triol).",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p01_q6",
-            "type": "mcq",
-            "prompt": "Le glycérol est un polyol parce qu'il possède :",
+            "type": "true_false",
+            "prompt": "Le glycérol est un polyol, car il possède plusieurs groupes hydroxyle.",
             "options": [
-              "Un groupe carbonyle",
-              "Plusieurs groupes hydroxyle",
-              "Une très longue chaîne carbonée",
-              "Un atome de chlore"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un polyol est un alcool qui présente plusieurs groupes –OH dans sa structure, comme le glycol et le glycérol."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il en possède trois."
           }
         },
         {
@@ -233,29 +229,27 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p01_q3",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on le carbone qui porte le groupe hydroxyle d'un alcool ?",
+          "type": "fill_words",
+          "prompt": "Le carbone qui porte le groupe hydroxyle d’un alcool est le carbone ___.",
           "options": [
-            "Le carbone principal",
-            "Le carbone fonctionnel",
-            "Le carbone central",
-            "Le carbone actif"
+            "fonctionnel",
+            "central",
+            "principal"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le carbone porteur du groupe –OH est appelé carbone fonctionnel, car il porte la fonction alcool."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est lui qui détermine la classe de l’alcool."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel est le nom de l'alcool CH₃–CH₂–OH ?",
+          "type": "fill_words",
+          "prompt": "L’alcool CH₃–CH₂–OH est l’___.",
           "options": [
-            "Le méthanal",
-            "Le propanol",
-            "Le méthanol",
-            "L'éthanol"
+            "éthanol",
+            "éthanal",
+            "éthane"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La chaîne compte 2 carbones (éthane) et porte un groupe –OH : c'est l'éthanol."
+          "correctAnswerIndex": 0,
+          "explanation": "2 carbones et le suffixe « ol »."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p01_q5",
@@ -272,16 +266,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p01_q6",
-          "type": "mcq",
-          "prompt": "Le glycérol est un polyol parce qu'il possède :",
+          "type": "true_false",
+          "prompt": "Le glycérol est un polyol, car il possède plusieurs groupes hydroxyle.",
           "options": [
-            "Un groupe carbonyle",
-            "Plusieurs groupes hydroxyle",
-            "Une très longue chaîne carbonée",
-            "Un atome de chlore"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un polyol est un alcool qui présente plusieurs groupes –OH dans sa structure, comme le glycol et le glycérol."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il en possède trois."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p01_relier",
@@ -374,16 +366,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Alcool secondaire : le carbone fonctionnel porte deux groupements alkyles (et un seul atome d'hydrogène).\nExemple : le propan-2-ol, dont le –OH est au milieu de la chaîne.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p02_q2",
-            "type": "mcq",
-            "prompt": "Le propan-2-ol est un alcool :",
+            "type": "true_false",
+            "prompt": "Le propan-2-ol est un alcool primaire.",
             "options": [
-              "Primaire",
-              "Secondaire",
-              "Tertiaire",
-              "C'est un polyol"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans le propan-2-ol, le carbone fonctionnel (le carbone n°2) porte deux groupements méthyle : c'est un alcool secondaire."
+            "explanation": "Faux : son carbone fonctionnel porte deux groupements alkyles, c’est un alcool secondaire."
           }
         },
         {
@@ -395,16 +385,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Alcool tertiaire : le carbone fonctionnel porte trois groupements alkyles (et aucun atome d'hydrogène).\nExemple : le 2-méthylpropan-2-ol.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p02_q3",
-            "type": "mcq",
-            "prompt": "Le 2-méthylpropan-2-ol est un alcool :",
+            "type": "fill_words",
+            "prompt": "Le 2-méthylpropan-2-ol est un alcool ___.",
             "options": [
-              "Tertiaire",
-              "Secondaire",
-              "Primaire",
-              "Ce n'est pas un alcool"
+              "tertiaire",
+              "secondaire",
+              "primaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Son carbone fonctionnel porte trois groupements alkyles (trois méthyles) : c'est un alcool tertiaire."
+            "explanation": "Son carbone fonctionnel porte trois groupements méthyle."
           }
         },
         {
@@ -416,16 +405,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Méthode : repérer le carbone fonctionnel (celui du –OH), puis compter les groupements alkyles qu'il porte.\nUn groupement → primaire ; deux → secondaire ; trois → tertiaire.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour déterminer la classe d'un alcool, il faut compter :",
+            "type": "fill_words",
+            "prompt": "Pour trouver la classe d’un alcool, on compte les groupements ___ portés par le carbone fonctionnel.",
             "options": [
-              "Le nombre total d'atomes de carbone de la molécule",
-              "Le nombre d'atomes d'hydrogène de la molécule",
-              "Le nombre de groupes –OH de la molécule",
-              "Le nombre de groupements alkyles portés par le carbone fonctionnel"
+              "alkyles",
+              "hydroxyle",
+              "carbonyle"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les trois classes se distinguent par le nombre de groupements alkyles que porte le carbone fonctionnel."
+            "correctAnswerIndex": 0,
+            "explanation": "1 : primaire ; 2 : secondaire ; 3 : tertiaire."
           }
         },
         {
@@ -519,42 +507,38 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p02_q2",
-          "type": "mcq",
-          "prompt": "Le propan-2-ol est un alcool :",
+          "type": "true_false",
+          "prompt": "Le propan-2-ol est un alcool primaire.",
           "options": [
-            "Primaire",
-            "Secondaire",
-            "Tertiaire",
-            "C'est un polyol"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans le propan-2-ol, le carbone fonctionnel (le carbone n°2) porte deux groupements méthyle : c'est un alcool secondaire."
+          "explanation": "Faux : son carbone fonctionnel porte deux groupements alkyles, c’est un alcool secondaire."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p02_q3",
-          "type": "mcq",
-          "prompt": "Le 2-méthylpropan-2-ol est un alcool :",
+          "type": "fill_words",
+          "prompt": "Le 2-méthylpropan-2-ol est un alcool ___.",
           "options": [
-            "Tertiaire",
-            "Secondaire",
-            "Primaire",
-            "Ce n'est pas un alcool"
+            "tertiaire",
+            "secondaire",
+            "primaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Son carbone fonctionnel porte trois groupements alkyles (trois méthyles) : c'est un alcool tertiaire."
+          "explanation": "Son carbone fonctionnel porte trois groupements méthyle."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour déterminer la classe d'un alcool, il faut compter :",
+          "type": "fill_words",
+          "prompt": "Pour trouver la classe d’un alcool, on compte les groupements ___ portés par le carbone fonctionnel.",
           "options": [
-            "Le nombre total d'atomes de carbone de la molécule",
-            "Le nombre d'atomes d'hydrogène de la molécule",
-            "Le nombre de groupes –OH de la molécule",
-            "Le nombre de groupements alkyles portés par le carbone fonctionnel"
+            "alkyles",
+            "hydroxyle",
+            "carbonyle"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les trois classes se distinguent par le nombre de groupements alkyles que porte le carbone fonctionnel."
+          "correctAnswerIndex": 0,
+          "explanation": "1 : primaire ; 2 : secondaire ; 3 : tertiaire."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p02_q5",
@@ -668,16 +652,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Sucre fermentescible : sucre qui peut fermenter sous l'action des levures et produire de l'alcool (glucose, saccharose, fructose).\n• Sucre non fermentescible : sucre qui ne fermente pas sous l'action des levures (lactose du lait, amidon, sorbitol).",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p03_q2",
-            "type": "mcq",
-            "prompt": "Parmi les sucres suivants, lequel est fermentescible ?",
+            "type": "true_false",
+            "prompt": "Le glucose est un sucre fermentescible.",
             "options": [
-              "Le lactose",
-              "L'amidon",
-              "Le glucose",
-              "Le sorbitol"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le glucose, le saccharose et le fructose sont fermentescibles ; le lactose, l'amidon et le sorbitol ne fermentent pas sous l'action des levures."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sa fermentation par des enzymes donne de l’éthanol."
           }
         },
         {
@@ -710,16 +692,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Règle de Markovnikov : lors de l'addition d'un composé du type H–X sur une double liaison carbone-carbone, l'atome d'hydrogène du composé s'attache à l'atome de carbone de la double liaison qui porte le plus d'atomes d'hydrogène.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p03_q4",
-            "type": "mcq",
-            "prompt": "D'après la règle de Markovnikov, lors d'une addition H–X sur une double liaison C=C, l'atome d'hydrogène se fixe sur le carbone :",
+            "type": "fill_words",
+            "prompt": "D’après la règle de Markovnikov, l’hydrogène de H–X se fixe sur le carbone qui porte le plus d’atomes d’___.",
             "options": [
-              "Le moins hydrogéné",
-              "Le plus éloigné de la double liaison",
-              "Qui porte un groupement méthyle",
-              "Qui porte le plus d'atomes d'hydrogène"
+              "hydrogène",
+              "oxygène",
+              "azote"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est l'énoncé même de la règle : l'hydrogène va sur le carbone de la double liaison le plus hydrogéné."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe X (ou OH) se fixe sur l’autre carbone, le moins hydrogéné."
           }
         },
         {
@@ -731,16 +712,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Piège : croire que l'hydratation du propène donne surtout du propan-1-ol.\nEn appliquant Markovnikov, le –OH se place sur le carbone central : le produit majoritaire est le propan-2-ol.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p03_q5",
-            "type": "mcq",
-            "prompt": "Le produit majoritaire de l'hydratation du propène est :",
+            "type": "fill_words",
+            "prompt": "Le produit majoritaire de l’hydratation du propène est le ___.",
             "options": [
-              "Le propan-1-ol",
-              "Le propanal",
-              "Le propan-2-ol",
-              "La propanone"
+              "propan-2-ol",
+              "propan-1-ol",
+              "propanal"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "D'après la règle de Markovnikov, l'hydrogène se fixe sur le carbone le plus hydrogéné et le –OH sur le carbone n°2 : on obtient majoritairement le propan-2-ol."
+            "correctAnswerIndex": 0,
+            "explanation": "Règle de Markovnikov : OH se fixe sur le carbone central."
           }
         },
         {
@@ -813,16 +793,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q2",
-          "type": "mcq",
-          "prompt": "Parmi les sucres suivants, lequel est fermentescible ?",
+          "type": "true_false",
+          "prompt": "Le glucose est un sucre fermentescible.",
           "options": [
-            "Le lactose",
-            "L'amidon",
-            "Le glucose",
-            "Le sorbitol"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le glucose, le saccharose et le fructose sont fermentescibles ; le lactose, l'amidon et le sorbitol ne fermentent pas sous l'action des levures."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sa fermentation par des enzymes donne de l’éthanol."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q3",
@@ -839,29 +817,27 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q4",
-          "type": "mcq",
-          "prompt": "D'après la règle de Markovnikov, lors d'une addition H–X sur une double liaison C=C, l'atome d'hydrogène se fixe sur le carbone :",
+          "type": "fill_words",
+          "prompt": "D’après la règle de Markovnikov, l’hydrogène de H–X se fixe sur le carbone qui porte le plus d’atomes d’___.",
           "options": [
-            "Le moins hydrogéné",
-            "Le plus éloigné de la double liaison",
-            "Qui porte un groupement méthyle",
-            "Qui porte le plus d'atomes d'hydrogène"
+            "hydrogène",
+            "oxygène",
+            "azote"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est l'énoncé même de la règle : l'hydrogène va sur le carbone de la double liaison le plus hydrogéné."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe X (ou OH) se fixe sur l’autre carbone, le moins hydrogéné."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q5",
-          "type": "mcq",
-          "prompt": "Le produit majoritaire de l'hydratation du propène est :",
+          "type": "fill_words",
+          "prompt": "Le produit majoritaire de l’hydratation du propène est le ___.",
           "options": [
-            "Le propan-1-ol",
-            "Le propanal",
-            "Le propan-2-ol",
-            "La propanone"
+            "propan-2-ol",
+            "propan-1-ol",
+            "propanal"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "D'après la règle de Markovnikov, l'hydrogène se fixe sur le carbone le plus hydrogéné et le –OH sur le carbone n°2 : on obtient majoritairement le propan-2-ol."
+          "correctAnswerIndex": 0,
+          "explanation": "Règle de Markovnikov : OH se fixe sur le carbone central."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p03_q6",
@@ -946,16 +922,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "L'alcool réagit avec le sodium pour donner l'ion alcoolate RO⁻ (et l'ion sodium Na⁺).\nLa réaction s'accompagne d'un dégagement de dihydrogène.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p04_q1",
-            "type": "mcq",
-            "prompt": "La réaction d'un alcool avec le sodium donne :",
+            "type": "fill_words",
+            "prompt": "Un alcool réagit avec le sodium en donnant un ion alcoolate et du ___.",
             "options": [
-              "Un alcène et de l'eau",
-              "Un éther-oxyde et du dihydrogène",
-              "Un ion alcoolate et du dihydrogène",
-              "Un acide carboxylique"
+              "dihydrogène",
+              "dioxygène",
+              "dichlore"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'alcool réagit avec le sodium pour donner l'ion alcoolate RO⁻ et l'ion Na⁺, avec un dégagement de dihydrogène : 2 R–OH + 2 Na → 2 (RO⁻ + Na⁺) + H₂."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : 2 C₂H₅OH + 2 Na → 2 C₂H₅O⁻ + 2 Na⁺ + H₂."
           }
         },
         {
@@ -967,16 +942,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "• Déshydratation intramoléculaire : élimination d'une molécule d'eau au sein d'une même molécule d'alcool ; elle conduit à un alcène.\nElle se fait en milieu acide (sulfurique), en présence d'alumine.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p04_q2",
-            "type": "mcq",
-            "prompt": "La déshydratation intramoléculaire d'un alcool conduit à :",
+            "type": "true_false",
+            "prompt": "La déshydratation intramoléculaire d’un alcool donne un éther-oxyde.",
             "options": [
-              "Un alcène",
-              "Un éther-oxyde",
-              "Un alcoolate",
-              "Un acide carboxylique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'élimination de l'eau au sein de la molécule crée une double liaison : on obtient un alcène."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle donne un alcène ; c’est la déshydratation intermoléculaire qui donne un éther-oxyde."
           }
         },
         {
@@ -1051,16 +1024,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Exemple : on fait agir du sodium solide sur l'éthanol.\nOn obtient de l'éthanolate de sodium et un dégagement de dihydrogène.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p04_q6",
-            "type": "mcq",
-            "prompt": "Le produit organique de l'action du sodium sur l'éthanol est :",
+            "type": "fill_words",
+            "prompt": "L’action du sodium sur l’éthanol donne l’___ de sodium.",
             "options": [
-              "L'éthanal",
-              "L'acide éthanoïque",
-              "L'éthanolate de sodium",
-              "L'oxyde de diéthyle"
+              "éthanolate",
+              "éthanoate",
+              "oxyde"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le sodium transforme l'éthanol en son alcoolate, l'éthanolate de sodium, avec dégagement de dihydrogène."
+            "correctAnswerIndex": 0,
+            "explanation": "L’éthanoate dérive de l’acide éthanoïque, pas de l’éthanol."
           }
         },
         {
@@ -1099,29 +1071,26 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q1",
-          "type": "mcq",
-          "prompt": "La réaction d'un alcool avec le sodium donne :",
+          "type": "fill_words",
+          "prompt": "Un alcool réagit avec le sodium en donnant un ion alcoolate et du ___.",
           "options": [
-            "Un alcène et de l'eau",
-            "Un éther-oxyde et du dihydrogène",
-            "Un ion alcoolate et du dihydrogène",
-            "Un acide carboxylique"
+            "dihydrogène",
+            "dioxygène",
+            "dichlore"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'alcool réagit avec le sodium pour donner l'ion alcoolate RO⁻ et l'ion Na⁺, avec un dégagement de dihydrogène : 2 R–OH + 2 Na → 2 (RO⁻ + Na⁺) + H₂."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : 2 C₂H₅OH + 2 Na → 2 C₂H₅O⁻ + 2 Na⁺ + H₂."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q2",
-          "type": "mcq",
-          "prompt": "La déshydratation intramoléculaire d'un alcool conduit à :",
+          "type": "true_false",
+          "prompt": "La déshydratation intramoléculaire d’un alcool donne un éther-oxyde.",
           "options": [
-            "Un alcène",
-            "Un éther-oxyde",
-            "Un alcoolate",
-            "Un acide carboxylique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'élimination de l'eau au sein de la molécule crée une double liaison : on obtient un alcène."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle donne un alcène ; c’est la déshydratation intermoléculaire qui donne un éther-oxyde."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q3",
@@ -1164,16 +1133,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_q6",
-          "type": "mcq",
-          "prompt": "Le produit organique de l'action du sodium sur l'éthanol est :",
+          "type": "fill_words",
+          "prompt": "L’action du sodium sur l’éthanol donne l’___ de sodium.",
           "options": [
-            "L'éthanal",
-            "L'acide éthanoïque",
-            "L'éthanolate de sodium",
-            "L'oxyde de diéthyle"
+            "éthanolate",
+            "éthanoate",
+            "oxyde"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le sodium transforme l'éthanol en son alcoolate, l'éthanolate de sodium, avec dégagement de dihydrogène."
+          "correctAnswerIndex": 0,
+          "explanation": "L’éthanoate dérive de l’acide éthanoïque, pas de l’éthanol."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p04_relier",
@@ -1240,16 +1208,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Un alcool primaire s'oxyde pour donner un aldéhyde si l'oxydant est en défaut.\nExemple : l'éthanol donne l'éthanal avec le dichromate de potassium en défaut.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p05_q1",
-            "type": "mcq",
-            "prompt": "L'oxydation ménagée d'un alcool primaire par un oxydant en défaut donne :",
+            "type": "fill_words",
+            "prompt": "Avec un oxydant en défaut, l’oxydation ménagée d’un alcool primaire donne un ___.",
             "options": [
-              "Un acide carboxylique",
-              "Un aldéhyde",
-              "Une cétone",
-              "Un éther-oxyde"
+              "aldéhyde",
+              "acide carboxylique",
+              "éther-oxyde"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec un oxydant en défaut, l'alcool primaire s'arrête au stade aldéhyde."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec un oxydant en excès, on va jusqu’à l’acide carboxylique."
           }
         },
         {
@@ -1282,16 +1249,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Les alcools secondaires sont oxydables en cétone.\nExemple : le propan-2-ol donne la propanone par oxydation au dichromate de potassium.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p05_q3",
-            "type": "mcq",
-            "prompt": "L'oxydation ménagée du propan-2-ol donne :",
+            "type": "fill_words",
+            "prompt": "L’oxydation ménagée du propan-2-ol donne la ___.",
             "options": [
-              "La propanone",
-              "Le propanal",
-              "L'acide propanoïque",
-              "Le propène"
+              "propanone",
+              "butanone",
+              "pentanone"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un alcool secondaire s'oxyde en cétone : le propan-2-ol donne la propanone."
+            "explanation": "Un alcool secondaire donne une cétone ayant le même nombre de carbones."
           }
         },
         {
@@ -1303,16 +1269,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Piège : les alcools tertiaires ne sont pas oxydables, car leur carbone fonctionnel ne porte aucun atome d'hydrogène.\nSoumis à un oxydant ménagé, un alcool tertiaire ne donne ni aldéhyde, ni cétone, ni acide.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p05_q4",
-            "type": "mcq",
-            "prompt": "Le 2-méthylpropan-2-ol, soumis à un oxydant ménagé, donne :",
+            "type": "true_false",
+            "prompt": "Le 2-méthylpropan-2-ol ne subit pas d’oxydation ménagée.",
             "options": [
-              "Un aldéhyde",
-              "Une cétone",
-              "Un acide carboxylique",
-              "Aucun produit : il n'est pas oxydable"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les alcools tertiaires ne sont pas oxydables : leur carbone fonctionnel ne porte aucun atome d'hydrogène."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est un alcool tertiaire."
           }
         },
         {
@@ -1393,16 +1357,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q1",
-          "type": "mcq",
-          "prompt": "L'oxydation ménagée d'un alcool primaire par un oxydant en défaut donne :",
+          "type": "fill_words",
+          "prompt": "Avec un oxydant en défaut, l’oxydation ménagée d’un alcool primaire donne un ___.",
           "options": [
-            "Un acide carboxylique",
-            "Un aldéhyde",
-            "Une cétone",
-            "Un éther-oxyde"
+            "aldéhyde",
+            "acide carboxylique",
+            "éther-oxyde"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec un oxydant en défaut, l'alcool primaire s'arrête au stade aldéhyde."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec un oxydant en excès, on va jusqu’à l’acide carboxylique."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q2",
@@ -1419,29 +1382,26 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q3",
-          "type": "mcq",
-          "prompt": "L'oxydation ménagée du propan-2-ol donne :",
+          "type": "fill_words",
+          "prompt": "L’oxydation ménagée du propan-2-ol donne la ___.",
           "options": [
-            "La propanone",
-            "Le propanal",
-            "L'acide propanoïque",
-            "Le propène"
+            "propanone",
+            "butanone",
+            "pentanone"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un alcool secondaire s'oxyde en cétone : le propan-2-ol donne la propanone."
+          "explanation": "Un alcool secondaire donne une cétone ayant le même nombre de carbones."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q4",
-          "type": "mcq",
-          "prompt": "Le 2-méthylpropan-2-ol, soumis à un oxydant ménagé, donne :",
+          "type": "true_false",
+          "prompt": "Le 2-méthylpropan-2-ol ne subit pas d’oxydation ménagée.",
           "options": [
-            "Un aldéhyde",
-            "Une cétone",
-            "Un acide carboxylique",
-            "Aucun produit : il n'est pas oxydable"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les alcools tertiaires ne sont pas oxydables : leur carbone fonctionnel ne porte aucun atome d'hydrogène."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est un alcool tertiaire."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p05_q5",
@@ -1530,16 +1490,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "La masse molaire d'un alcool vaut $M = 14n + 18$.\nEn résolvant cette équation, on obtient le nombre n d'atomes de carbone, donc la formule brute.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q1",
-            "type": "mcq",
-            "prompt": "Un alcool a une masse molaire de $74\\ \\mathrm{g/mol}$. Combien d'atomes de carbone contient sa molécule ?",
+            "type": "fill_words",
+            "prompt": "Un alcool saturé de masse molaire 74 g/mol (M = 14n + 18) possède ___ atomes de carbone.",
             "options": [
-              "3 atomes de carbone",
-              "4 atomes de carbone",
-              "5 atomes de carbone",
-              "6 atomes de carbone"
+              "4",
+              "3",
+              "5"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On résout $14n + 18 = 74$, soit $14n = 56$ et $n = 4$ : la formule brute est $\\mathrm{C_4H_{10}O}$."
+            "correctAnswerIndex": 0,
+            "explanation": "14n + 18 = 74, donc n = 4."
           }
         },
         {
@@ -1593,16 +1552,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Méthode : si l'oxydation en excès d'un alcool inconnu donne un acide carboxylique, alors cet alcool est nécessairement primaire.\nOn élimine ainsi les isomères secondaires et tertiaires.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q4",
-            "type": "mcq",
-            "prompt": "L'oxydation en excès de l'alcool A donne un acide carboxylique. On en déduit que A est :",
+            "type": "true_false",
+            "prompt": "Un alcool A s’oxyde en acide carboxylique avec un oxydant en excès : A est un alcool secondaire.",
             "options": [
-              "Un alcool primaire",
-              "Un alcool secondaire",
-              "Un alcool tertiaire",
-              "Un polyol"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Seul un alcool primaire peut être oxydé jusqu'à l'acide carboxylique : un alcool secondaire donne une cétone, et un alcool tertiaire n'est pas oxydable."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : seul un alcool primaire peut donner un acide carboxylique."
           }
         },
         {
@@ -1635,16 +1592,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "paragraphText": "Exemple : l'oxydation du 2-méthylpropan-1-ol par l'ion permanganate en milieu acide a pour équation-bilan $\\mathrm{5\\,CH_3-CH(CH_3)-CH_2-OH + 4\\,MnO_4^- + 12\\,H_3O^+ \\longrightarrow 5\\,CH_3-CH(CH_3)-COOH + 4\\,Mn^{2+} + 23\\,H_2O}$.\nL'ion permanganate y est réduit en ion manganèse Mn²⁺.",
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans l'oxydation d'un alcool par le permanganate de potassium en milieu acide, l'ion permanganate MnO₄⁻ est réduit en :",
+            "type": "fill_words",
+            "prompt": "Quand le permanganate oxyde un alcool en milieu acide, l’ion MnO₄⁻ devient ___.",
             "options": [
-              "MnO₂",
-              "Mn³⁺",
               "Mn²⁺",
-              "Mn métallique"
+              "MnO₂",
+              "Mn"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le couple mis en jeu est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
+            "correctAnswerIndex": 0,
+            "explanation": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O."
           }
         },
         {
@@ -1683,16 +1639,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q1",
-          "type": "mcq",
-          "prompt": "Un alcool a une masse molaire de $74\\ \\mathrm{g/mol}$. Combien d'atomes de carbone contient sa molécule ?",
+          "type": "fill_words",
+          "prompt": "Un alcool saturé de masse molaire 74 g/mol (M = 14n + 18) possède ___ atomes de carbone.",
           "options": [
-            "3 atomes de carbone",
-            "4 atomes de carbone",
-            "5 atomes de carbone",
-            "6 atomes de carbone"
+            "4",
+            "3",
+            "5"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On résout $14n + 18 = 74$, soit $14n = 56$ et $n = 4$ : la formule brute est $\\mathrm{C_4H_{10}O}$."
+          "correctAnswerIndex": 0,
+          "explanation": "14n + 18 = 74, donc n = 4."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q2",
@@ -1722,16 +1677,14 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q4",
-          "type": "mcq",
-          "prompt": "L'oxydation en excès de l'alcool A donne un acide carboxylique. On en déduit que A est :",
+          "type": "true_false",
+          "prompt": "Un alcool A s’oxyde en acide carboxylique avec un oxydant en excès : A est un alcool secondaire.",
           "options": [
-            "Un alcool primaire",
-            "Un alcool secondaire",
-            "Un alcool tertiaire",
-            "Un polyol"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Seul un alcool primaire peut être oxydé jusqu'à l'acide carboxylique : un alcool secondaire donne une cétone, et un alcool tertiaire n'est pas oxydable."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : seul un alcool primaire peut donner un acide carboxylique."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q5",
@@ -1748,16 +1701,15 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans l'oxydation d'un alcool par le permanganate de potassium en milieu acide, l'ion permanganate MnO₄⁻ est réduit en :",
+          "type": "fill_words",
+          "prompt": "Quand le permanganate oxyde un alcool en milieu acide, l’ion MnO₄⁻ devient ___.",
           "options": [
-            "MnO₂",
-            "Mn³⁺",
             "Mn²⁺",
-            "Mn métallique"
+            "MnO₂",
+            "Mn"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le couple mis en jeu est MnO₄⁻/Mn²⁺ : en milieu acide, le permanganate est réduit en ion manganèse Mn²⁺."
+          "correctAnswerIndex": 0,
+          "explanation": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_relier",

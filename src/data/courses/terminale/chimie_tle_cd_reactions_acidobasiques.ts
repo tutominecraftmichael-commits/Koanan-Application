@@ -49,16 +49,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Lors du mélange des solutions de HCl et de NaOH, le thermomètre montre une élévation de température (de 20 °C à 34 °C).\nLa réaction entre un acide fort et une base forte est donc exothermique.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q1",
-            "type": "mcq",
-            "prompt": "La réaction entre un acide fort et une base forte est :",
+            "type": "true_false",
+            "prompt": "La réaction entre un acide fort et une base forte est totale et exothermique.",
             "options": [
-              "Totale et exothermique",
-              "Totale et endothermique",
-              "Limitée et exothermique",
-              "Limitée et athermique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La température s'élève (réaction exothermique) et le réactif en défaut disparaît complètement (réaction totale)."
+            "explanation": "Vrai : le mélange s’échauffe et la réaction est totale."
           }
         },
         {
@@ -91,16 +89,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "En solution, l'acide chlorhydrique est présent sous forme d'ions H₃O⁺ et la soude sous forme d'ions OH⁻ (Na⁺ et Cl⁻ sont spectateurs).\nL'équation-bilan s'écrit donc : H₃O⁺ + OH⁻ → 2 H₂O.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q3",
-            "type": "mcq",
-            "prompt": "L'équation-bilan de la réaction entre l'acide chlorhydrique et la soude s'écrit :",
+            "type": "fill_words",
+            "prompt": "La réaction entre l’acide chlorhydrique et la soude s’écrit : H₃O⁺ + OH⁻ → 2 ___.",
             "options": [
-              "HCl + NaOH → NaCl + H₂O",
-              "H⁺ + OH⁻ → H₂O seulement",
-              "H₃O⁺ + OH⁻ → 2 H₂O",
-              "Na⁺ + Cl⁻ → NaCl"
+              "H₂O",
+              "H₂",
+              "O₂"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On écrit la réaction entre les espèces réellement présentes : H₃O⁺ et OH⁻ ; Na⁺ et Cl⁻ sont spectateurs. D'où H₃O⁺ + OH⁻ → 2 H₂O."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Na⁺ et Cl⁻ n’y participent pas."
           }
         },
         {
@@ -112,16 +109,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Piège : faire réagir Na⁺ et Cl⁻ dans l'équation-bilan.\nCes ions sont présents avant et après la réaction sans être modifiés : ce sont des ions spectateurs, ils n'apparaissent pas dans l'équation.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans la réaction HCl + NaOH en solution, les ions spectateurs sont :",
+            "type": "fill_words",
+            "prompt": "Dans la réaction entre l’acide chlorhydrique et la soude, les ions spectateurs sont Na⁺ et ___.",
             "options": [
-              "H₃O⁺ et OH⁻",
-              "H₃O⁺ et Cl⁻",
-              "OH⁻ et Na⁺",
-              "Na⁺ et Cl⁻"
+              "Cl⁻",
+              "OH⁻",
+              "H₃O⁺"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Na⁺ et Cl⁻ se retrouvent inchangés dans la composition du mélange à l'équivalence ; seuls H₃O⁺ et OH⁻ réagissent."
+            "correctAnswerIndex": 0,
+            "explanation": "H₃O⁺ et OH⁻ réagissent ; Na⁺ et Cl⁻ restent inchangés."
           }
         },
         {
@@ -202,16 +198,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q1",
-          "type": "mcq",
-          "prompt": "La réaction entre un acide fort et une base forte est :",
+          "type": "true_false",
+          "prompt": "La réaction entre un acide fort et une base forte est totale et exothermique.",
           "options": [
-            "Totale et exothermique",
-            "Totale et endothermique",
-            "Limitée et exothermique",
-            "Limitée et athermique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La température s'élève (réaction exothermique) et le réactif en défaut disparaît complètement (réaction totale)."
+          "explanation": "Vrai : le mélange s’échauffe et la réaction est totale."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q2",
@@ -228,29 +222,27 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q3",
-          "type": "mcq",
-          "prompt": "L'équation-bilan de la réaction entre l'acide chlorhydrique et la soude s'écrit :",
+          "type": "fill_words",
+          "prompt": "La réaction entre l’acide chlorhydrique et la soude s’écrit : H₃O⁺ + OH⁻ → 2 ___.",
           "options": [
-            "HCl + NaOH → NaCl + H₂O",
-            "H⁺ + OH⁻ → H₂O seulement",
-            "H₃O⁺ + OH⁻ → 2 H₂O",
-            "Na⁺ + Cl⁻ → NaCl"
+            "H₂O",
+            "H₂",
+            "O₂"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On écrit la réaction entre les espèces réellement présentes : H₃O⁺ et OH⁻ ; Na⁺ et Cl⁻ sont spectateurs. D'où H₃O⁺ + OH⁻ → 2 H₂O."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Na⁺ et Cl⁻ n’y participent pas."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans la réaction HCl + NaOH en solution, les ions spectateurs sont :",
+          "type": "fill_words",
+          "prompt": "Dans la réaction entre l’acide chlorhydrique et la soude, les ions spectateurs sont Na⁺ et ___.",
           "options": [
-            "H₃O⁺ et OH⁻",
-            "H₃O⁺ et Cl⁻",
-            "OH⁻ et Na⁺",
-            "Na⁺ et Cl⁻"
+            "Cl⁻",
+            "OH⁻",
+            "H₃O⁺"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Na⁺ et Cl⁻ se retrouvent inchangés dans la composition du mélange à l'équivalence ; seuls H₃O⁺ et OH⁻ réagissent."
+          "correctAnswerIndex": 0,
+          "explanation": "H₃O⁺ et OH⁻ réagissent ; Na⁺ et Cl⁻ restent inchangés."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p01_q5",
@@ -364,16 +356,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "À l'équivalence, n(H₃O⁺) introduite égale n(OH⁻) ajoutée.\nComme n = C × V pour chaque solution, on obtient la relation d'équivalence Ca·Va = Cb·VbE.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q2",
-            "type": "mcq",
-            "prompt": "À l'équivalence d'un dosage acide fort/base forte, on a la relation :",
+            "type": "fill_words",
+            "prompt": "À l’équivalence d’un dosage acide fort / base forte : Ca·Va = Cb·___.",
             "options": [
-              "Ca·Va = Cb·VbE",
-              "Ca + Va = Cb + VbE",
-              "Ca/Va = Cb/VbE",
-              "Ca·VbE = Cb·Va dans tous les cas"
+              "VbE",
+              "Va",
+              "Ca"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "À l'équivalence, n(acide) = n(base), et n = C × V : Ca·Va = Cb·VbE."
+            "explanation": "Les quantités d’acide et de base sont égales à l’équivalence."
           }
         },
         {
@@ -427,16 +418,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "À l'équivalence, [H₃O⁺] = [OH⁻] = √Ke = 10⁻⁷ mol/L, donc pHE = 7 à 25 °C.\nOn obtient une solution neutre de chlorure de sodium : le pH à l'équivalence d'un dosage fort/fort est neutre.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q5",
-            "type": "mcq",
-            "prompt": "À l'équivalence du dosage d'un acide fort par une base forte (25 °C), le mélange est :",
+            "type": "true_false",
+            "prompt": "À 25 °C, le mélange obtenu à l’équivalence d’un dosage d’acide fort par une base forte est basique.",
             "options": [
-              "Acide",
-              "Basique",
-              "Neutre, de pH 7",
-              "Une solution tampon"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le sel formé (NaCl) est neutre et [H₃O⁺] = [OH⁻] : pHE = 7 à 25 °C."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est neutre, de pH 7 (solution de chlorure de sodium par exemple)."
           }
         },
         {
@@ -448,16 +437,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "À l'équivalence de l'exemple, les ions présents sont Na⁺, Cl⁻, H₃O⁺ et OH⁻, avec [Na⁺] = [Cl⁻] = 5 × 10⁻³ mol/L.\nLes concentrations de H₃O⁺ et OH⁻ sont, elles, de 10⁻⁷ mol/L seulement.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q6",
-            "type": "mcq",
-            "prompt": "On dose 20 mL d'acide chlorhydrique (10⁻² mol/L) par la soude à 10⁻² mol/L ; l'équivalence est atteinte pour VbE = 20 mL. À l'équivalence, [Na⁺] et [Cl⁻] valent :",
+            "type": "fill_words",
+            "prompt": "20 mL d’acide chlorhydrique à 10⁻² mol/L sont dosés par la soude à 10⁻² mol/L ; VbE = 20 mL. À l’équivalence, [Na⁺] = [Cl⁻] = ___ mol/L.",
             "options": [
-              "10⁻⁷ mol/L",
-              "10⁻² mol/L",
-              "0 mol/L",
-              "5 × 10⁻³ mol/L"
+              "5 × 10⁻³",
+              "10⁻²",
+              "10⁻⁷"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "[Cl⁻] = Ca·Va/(Va + VbE) = 10⁻² × 20 / 40 = 5 × 10⁻³ mol/L, et [Na⁺] a la même valeur."
+            "correctAnswerIndex": 0,
+            "explanation": "10⁻² × 20 mL réparti dans 40 mL : 5 × 10⁻³ mol/L."
           }
         },
         {
@@ -509,16 +497,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q2",
-          "type": "mcq",
-          "prompt": "À l'équivalence d'un dosage acide fort/base forte, on a la relation :",
+          "type": "fill_words",
+          "prompt": "À l’équivalence d’un dosage acide fort / base forte : Ca·Va = Cb·___.",
           "options": [
-            "Ca·Va = Cb·VbE",
-            "Ca + Va = Cb + VbE",
-            "Ca/Va = Cb/VbE",
-            "Ca·VbE = Cb·Va dans tous les cas"
+            "VbE",
+            "Va",
+            "Ca"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "À l'équivalence, n(acide) = n(base), et n = C × V : Ca·Va = Cb·VbE."
+          "explanation": "Les quantités d’acide et de base sont égales à l’équivalence."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q3",
@@ -548,29 +535,26 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q5",
-          "type": "mcq",
-          "prompt": "À l'équivalence du dosage d'un acide fort par une base forte (25 °C), le mélange est :",
+          "type": "true_false",
+          "prompt": "À 25 °C, le mélange obtenu à l’équivalence d’un dosage d’acide fort par une base forte est basique.",
           "options": [
-            "Acide",
-            "Basique",
-            "Neutre, de pH 7",
-            "Une solution tampon"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le sel formé (NaCl) est neutre et [H₃O⁺] = [OH⁻] : pHE = 7 à 25 °C."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est neutre, de pH 7 (solution de chlorure de sodium par exemple)."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_q6",
-          "type": "mcq",
-          "prompt": "On dose 20 mL d'acide chlorhydrique (10⁻² mol/L) par la soude à 10⁻² mol/L ; l'équivalence est atteinte pour VbE = 20 mL. À l'équivalence, [Na⁺] et [Cl⁻] valent :",
+          "type": "fill_words",
+          "prompt": "20 mL d’acide chlorhydrique à 10⁻² mol/L sont dosés par la soude à 10⁻² mol/L ; VbE = 20 mL. À l’équivalence, [Na⁺] = [Cl⁻] = ___ mol/L.",
           "options": [
-            "10⁻⁷ mol/L",
-            "10⁻² mol/L",
-            "0 mol/L",
-            "5 × 10⁻³ mol/L"
+            "5 × 10⁻³",
+            "10⁻²",
+            "10⁻⁷"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "[Cl⁻] = Ca·Va/(Va + VbE) = 10⁻² × 20 / 40 = 5 × 10⁻³ mol/L, et [Na⁺] a la même valeur."
+          "correctAnswerIndex": 0,
+          "explanation": "10⁻² × 20 mL réparti dans 40 mL : 5 × 10⁻³ mol/L."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p02_relier",
@@ -637,16 +621,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Le mélange d'acide éthanoïque et de soude s'accompagne d'une élévation de température.\nOn conclut que la réaction entre un acide faible et une base forte est exothermique et totale.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q1",
-            "type": "mcq",
-            "prompt": "La réaction entre un acide faible et une base forte est :",
+            "type": "true_false",
+            "prompt": "La réaction entre un acide faible et une base forte est totale.",
             "options": [
-              "Limitée et exothermique",
-              "Totale et exothermique",
-              "Totale et endothermique",
-              "Limitée et athermique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les ions OH⁻ introduits réagissent en totalité avec l'acide faible, avec dégagement de chaleur : la réaction est totale et exothermique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle est totale et exothermique, comme la réaction fort / fort."
           }
         },
         {
@@ -658,16 +640,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "La quantité de CH₃COOH disparue égale celle des OH⁻ introduits et disparus.\nLa réaction se déroule donc entre l'acide éthanoïque et l'ion hydroxyde : CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q2",
-            "type": "mcq",
-            "prompt": "L'équation-bilan de la réaction entre l'acide éthanoïque et la soude est :",
+            "type": "fill_words",
+            "prompt": "La réaction entre l’acide éthanoïque et la soude s’écrit : CH₃COOH + OH⁻ → CH₃COO⁻ + ___.",
             "options": [
-              "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O",
-              "CH₃COOH + Na⁺ → CH₃COONa + H⁺",
-              "CH₃COOH + H₂O → CH₃COO⁻ + H₃O⁺",
-              "CH₃COOH + OH⁻ ⇌ CH₃COO⁻ + H₂O (équilibre)"
+              "H₂O",
+              "H₃O⁺",
+              "H₂"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La réaction avec une base forte est totale : on écrit une flèche simple, entre l'acide et l'ion OH⁻ (Na⁺ est spectateur)."
+            "explanation": "La réaction est totale : on écrit une simple flèche."
           }
         },
         {
@@ -742,16 +723,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Récapitulatif : fort/fort → pH neutre (7) ; acide fort sur base faible → pH acide (< 7).\nEt pour un acide faible sur une base forte → pH basique (> 7), comme le 8,7 de l'acide éthanoïque.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q6",
-            "type": "mcq",
-            "prompt": "Lorsqu'on fait réagir un acide fort sur une base faible, le pH à l'équivalence est :",
+            "type": "fill_words",
+            "prompt": "Quand un acide fort réagit sur une base faible, le pH à l’équivalence est ___ à 7 (à 25 °C).",
             "options": [
-              "Acide (inférieur à 7 à 25 °C)",
-              "Neutre (égal à 7)",
-              "Basique (supérieur à 7)",
-              "Toujours égal au pKa"
+              "inférieur",
+              "supérieur",
+              "égal"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "À l'équivalence, il reste l'acide conjugué de la base faible (par exemple NH₄⁺), d'où un mélange acide."
+            "explanation": "Le mélange contient l’acide conjugué de la base faible : il est acide."
           }
         },
         {
@@ -790,29 +770,26 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q1",
-          "type": "mcq",
-          "prompt": "La réaction entre un acide faible et une base forte est :",
+          "type": "true_false",
+          "prompt": "La réaction entre un acide faible et une base forte est totale.",
           "options": [
-            "Limitée et exothermique",
-            "Totale et exothermique",
-            "Totale et endothermique",
-            "Limitée et athermique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les ions OH⁻ introduits réagissent en totalité avec l'acide faible, avec dégagement de chaleur : la réaction est totale et exothermique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle est totale et exothermique, comme la réaction fort / fort."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q2",
-          "type": "mcq",
-          "prompt": "L'équation-bilan de la réaction entre l'acide éthanoïque et la soude est :",
+          "type": "fill_words",
+          "prompt": "La réaction entre l’acide éthanoïque et la soude s’écrit : CH₃COOH + OH⁻ → CH₃COO⁻ + ___.",
           "options": [
-            "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O",
-            "CH₃COOH + Na⁺ → CH₃COONa + H⁺",
-            "CH₃COOH + H₂O → CH₃COO⁻ + H₃O⁺",
-            "CH₃COOH + OH⁻ ⇌ CH₃COO⁻ + H₂O (équilibre)"
+            "H₂O",
+            "H₃O⁺",
+            "H₂"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La réaction avec une base forte est totale : on écrit une flèche simple, entre l'acide et l'ion OH⁻ (Na⁺ est spectateur)."
+          "explanation": "La réaction est totale : on écrit une simple flèche."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q3",
@@ -855,16 +832,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_q6",
-          "type": "mcq",
-          "prompt": "Lorsqu'on fait réagir un acide fort sur une base faible, le pH à l'équivalence est :",
+          "type": "fill_words",
+          "prompt": "Quand un acide fort réagit sur une base faible, le pH à l’équivalence est ___ à 7 (à 25 °C).",
           "options": [
-            "Acide (inférieur à 7 à 25 °C)",
-            "Neutre (égal à 7)",
-            "Basique (supérieur à 7)",
-            "Toujours égal au pKa"
+            "inférieur",
+            "supérieur",
+            "égal"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "À l'équivalence, il reste l'acide conjugué de la base faible (par exemple NH₄⁺), d'où un mélange acide."
+          "explanation": "Le mélange contient l’acide conjugué de la base faible : il est acide."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p03_relier",
@@ -931,16 +907,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "• Demi-équivalence : point atteint quand le volume de base versé vaut la moitié du volume équivalent, VbF = VbE/2.\nDans l'exemple, VbE = 22,2 mL donne VbF = 11,1 mL.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Si le volume équivalent d'un dosage vaut 22,2 mL, le volume à la demi-équivalence vaut :",
+            "type": "fill_words",
+            "prompt": "Si le volume équivalent d’un dosage vaut 22,2 mL, le volume à la demi-équivalence vaut ___ mL.",
             "options": [
-              "11,1 mL",
-              "22,2 mL",
-              "44,4 mL",
-              "5,55 mL"
+              "11,1",
+              "44,4",
+              "5,55"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "VbF = VbE/2 = 22,2 / 2 = 11,1 mL."
+            "explanation": "C’est la moitié du volume équivalent."
           }
         },
         {
@@ -973,16 +948,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "En comparant les courbes pour Ca = Cb = 10⁻¹, 10⁻² et 10⁻³ mol/L, on constate trois effets.\nLe point d'équivalence change, le point de demi-équivalence reste le même, et le saut de pH augmente avec la concentration.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q3",
-            "type": "mcq",
-            "prompt": "Quand la concentration des solutions augmente, le saut de pH au voisinage de l'équivalence :",
+            "type": "fill_words",
+            "prompt": "Quand la concentration des solutions augmente, le saut de pH au voisinage de l’équivalence ___.",
             "options": [
-              "Diminue",
-              "Disparaît",
-              "Augmente",
-              "Ne change jamais"
+              "augmente",
+              "diminue",
+              "disparaît"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Plus les solutions sont concentrées, plus le saut de pH est grand ; en solution très diluée, il devient à peine visible."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec des solutions plus diluées, le saut est moins marqué."
           }
         },
         {
@@ -994,16 +968,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Piège : croire que tout change avec la concentration.\nLe point de demi-équivalence reste le même (pH = pKa), car le pKa ne dépend que du couple et de la température.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q4",
-            "type": "mcq",
-            "prompt": "Quand on change les concentrations du dosage, le point de demi-équivalence :",
+            "type": "true_false",
+            "prompt": "Quand on change les concentrations d’un dosage, le pH à la demi-équivalence change aussi.",
             "options": [
-              "Se déplace vers les pH acides",
-              "Se déplace vers les pH basiques",
-              "Disparaît",
-              "Reste le même : pH = pKa"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "À la demi-équivalence, pH = pKa, qui ne dépend que du couple : seuls le point d'équivalence et le saut de pH changent avec les concentrations."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il reste égal au pKa du couple."
           }
         },
         {
@@ -1084,16 +1056,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Si le volume équivalent d'un dosage vaut 22,2 mL, le volume à la demi-équivalence vaut :",
+          "type": "fill_words",
+          "prompt": "Si le volume équivalent d’un dosage vaut 22,2 mL, le volume à la demi-équivalence vaut ___ mL.",
           "options": [
-            "11,1 mL",
-            "22,2 mL",
-            "44,4 mL",
-            "5,55 mL"
+            "11,1",
+            "44,4",
+            "5,55"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "VbF = VbE/2 = 22,2 / 2 = 11,1 mL."
+          "explanation": "C’est la moitié du volume équivalent."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q2",
@@ -1110,29 +1081,26 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q3",
-          "type": "mcq",
-          "prompt": "Quand la concentration des solutions augmente, le saut de pH au voisinage de l'équivalence :",
+          "type": "fill_words",
+          "prompt": "Quand la concentration des solutions augmente, le saut de pH au voisinage de l’équivalence ___.",
           "options": [
-            "Diminue",
-            "Disparaît",
-            "Augmente",
-            "Ne change jamais"
+            "augmente",
+            "diminue",
+            "disparaît"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Plus les solutions sont concentrées, plus le saut de pH est grand ; en solution très diluée, il devient à peine visible."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec des solutions plus diluées, le saut est moins marqué."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q4",
-          "type": "mcq",
-          "prompt": "Quand on change les concentrations du dosage, le point de demi-équivalence :",
+          "type": "true_false",
+          "prompt": "Quand on change les concentrations d’un dosage, le pH à la demi-équivalence change aussi.",
           "options": [
-            "Se déplace vers les pH acides",
-            "Se déplace vers les pH basiques",
-            "Disparaît",
-            "Reste le même : pH = pKa"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "À la demi-équivalence, pH = pKa, qui ne dépend que du couple : seuls le point d'équivalence et le saut de pH changent avec les concentrations."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il reste égal au pKa du couple."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q5",
@@ -1241,16 +1209,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Comme [Acide] = [Base conjuguée], la relation pH = pKa + log([B]/[A]) donne pH = pKa.\nPour le tampon éthanoïque de l'expérience, pKa = 4,8 et le pH mesuré est bien 4,8.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q2",
-            "type": "mcq",
-            "prompt": "Le pH d'une solution tampon est égal :",
+            "type": "fill_words",
+            "prompt": "Le pH d’une solution tampon est égal au ___ du couple acide/base présent.",
             "options": [
-              "À 7",
-              "Au pKa du couple acide/base en présence",
-              "Au pH de l'acide pur",
-              "À 14 − pKa"
+              "pKa",
+              "Ka",
+              "pKe"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "[Acide] = [Base conjuguée] donne pH = pKa + log 1 = pKa."
+            "correctAnswerIndex": 0,
+            "explanation": "Le mélange est équimolaire : [B] = [A], donc pH = pKa."
           }
         },
         {
@@ -1283,16 +1250,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Avec quelques gouttes d'acide chlorhydrique, le pH descend seulement à 4,7 ; avec quelques cm³ d'eau, il passe à 4,82.\nLe pH d'un tampon varie donc peu aussi lors d'une dilution modérée.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur une solution tampon est correcte ?",
+            "type": "true_false",
+            "prompt": "Le pH d’une solution tampon varie peu lors d’une dilution modérée ou d’un ajout modéré d’acide ou de base.",
             "options": [
-              "Son pH chute fortement quand on la dilue",
-              "Son pH est toujours égal à 7",
-              "Elle ne contient que des espèces fortes",
-              "Son pH varie peu lors d'une dilution modérée ou d'un ajout modéré d'acide ou de base"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une solution tampon résiste aux variations de pH : son pH varie peu lors d'une dilution modérée ou d'un ajout modéré d'acide ou de base."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est l’effet tampon."
           }
         },
         {
@@ -1325,16 +1290,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Exemple : le point F (demi-équivalence) du dosage de l'ammoniac par l'acide chlorhydrique correspond à une solution tampon.\nSes propriétés : pH quasi constant lors d'ajouts modérés ou d'une dilution modérée.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q6",
-            "type": "mcq",
-            "prompt": "Au point de demi-équivalence F d'un dosage impliquant un couple faible, la solution obtenue est :",
+            "type": "fill_words",
+            "prompt": "Au point de demi-équivalence d’un dosage impliquant un couple faible, on obtient une solution ___.",
             "options": [
-              "Une solution neutre",
-              "Une solution tampon",
-              "Un acide fort",
-              "Un précipité"
+              "tampon",
+              "neutre",
+              "saturée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À la demi-équivalence, [acide] = [base conjuguée] : c'est la définition même d'une solution tampon."
+            "correctAnswerIndex": 0,
+            "explanation": "L’acide faible et sa base conjuguée y sont en quantités égales."
           }
         },
         {
@@ -1386,16 +1350,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q2",
-          "type": "mcq",
-          "prompt": "Le pH d'une solution tampon est égal :",
+          "type": "fill_words",
+          "prompt": "Le pH d’une solution tampon est égal au ___ du couple acide/base présent.",
           "options": [
-            "À 7",
-            "Au pKa du couple acide/base en présence",
-            "Au pH de l'acide pur",
-            "À 14 − pKa"
+            "pKa",
+            "Ka",
+            "pKe"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "[Acide] = [Base conjuguée] donne pH = pKa + log 1 = pKa."
+          "correctAnswerIndex": 0,
+          "explanation": "Le mélange est équimolaire : [B] = [A], donc pH = pKa."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q3",
@@ -1412,16 +1375,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur une solution tampon est correcte ?",
+          "type": "true_false",
+          "prompt": "Le pH d’une solution tampon varie peu lors d’une dilution modérée ou d’un ajout modéré d’acide ou de base.",
           "options": [
-            "Son pH chute fortement quand on la dilue",
-            "Son pH est toujours égal à 7",
-            "Elle ne contient que des espèces fortes",
-            "Son pH varie peu lors d'une dilution modérée ou d'un ajout modéré d'acide ou de base"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une solution tampon résiste aux variations de pH : son pH varie peu lors d'une dilution modérée ou d'un ajout modéré d'acide ou de base."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est l’effet tampon."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q5",
@@ -1438,16 +1399,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_q6",
-          "type": "mcq",
-          "prompt": "Au point de demi-équivalence F d'un dosage impliquant un couple faible, la solution obtenue est :",
+          "type": "fill_words",
+          "prompt": "Au point de demi-équivalence d’un dosage impliquant un couple faible, on obtient une solution ___.",
           "options": [
-            "Une solution neutre",
-            "Une solution tampon",
-            "Un acide fort",
-            "Un précipité"
+            "tampon",
+            "neutre",
+            "saturée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À la demi-équivalence, [acide] = [base conjuguée] : c'est la définition même d'une solution tampon."
+          "correctAnswerIndex": 0,
+          "explanation": "L’acide faible et sa base conjuguée y sont en quantités égales."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p05_relier",
@@ -1514,16 +1474,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "On ajoute une base forte à un acide faible jusqu'à la demi-équivalence : n(OH⁻) = n(acide)/2.\nExemple : pour 20 mL d'acide éthanoïque à 0,1 mol/L, il faut Vb = 2 mL de soude à 0,5 mol/L pour un tampon de pH = 4,8 (le pKa du couple).",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour préparer un tampon par la méthode 1, la quantité de base forte ajoutée doit être :",
+            "type": "fill_words",
+            "prompt": "Pour préparer un tampon en ajoutant une base forte à un acide faible, la quantité de base forte vaut ___ de celle de l’acide.",
             "options": [
-              "Égale à celle de l'acide faible",
-              "La moitié de celle de l'acide faible (demi-équivalence)",
-              "Le double de celle de l'acide faible",
-              "Nulle"
+              "la moitié",
+              "le double",
+              "le tiers"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On se place à la demi-équivalence : n(OH⁻) = n(acide)/2, soit Cb·Vb = Ca·Va/2."
+            "correctAnswerIndex": 0,
+            "explanation": "On s’arrête à la demi-équivalence."
           }
         },
         {
@@ -1535,16 +1494,15 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "On ajoute un acide fort à une base faible jusqu'à la demi-équivalence : n(H₃O⁺) = n(base)/2.\nExemple : Va = 10 mL d'acide chlorhydrique à 0,4 mol/L dans 40 mL d'ammoniac à 0,2 mol/L donnent un tampon de pH = 9,2.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q2",
-            "type": "mcq",
-            "prompt": "Pour préparer un tampon de pH 9,2, on ajoute de l'acide chlorhydrique à 0,4 mol/L à 40 mL d'ammoniac à 0,2 mol/L, jusqu'à la demi-équivalence. Le volume d'acide à ajouter vaut :",
+            "type": "fill_words",
+            "prompt": "On ajoute de l’acide chlorhydrique à 0,4 mol/L à 40 mL d’ammoniac à 0,2 mol/L jusqu’à la demi-équivalence : il faut ___ d’acide.",
             "options": [
-              "40 mL",
-              "20 mL",
               "10 mL",
-              "5 mL"
+              "20 mL",
+              "40 mL"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Va = Cb·Vb/(2·Ca) = 0,2 × 40 / (2 × 0,4) = 10 mL : la moitié de l'ammoniac est convertie en NH₄⁺."
+            "correctAnswerIndex": 0,
+            "explanation": "8 mmol d’ammoniac ; la moitié, 4 mmol, est apportée par 4 / 0,4 = 10 mL."
           }
         },
         {
@@ -1577,16 +1535,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "paragraphText": "Piège illustré par la méthode 3 : si les concentrations sont différentes, les volumes à mélanger ne sont pas égaux.\nCe qui doit être égal, ce sont les quantités de matière : Ca·Va = Cb·Vb.",
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q4",
-            "type": "mcq",
-            "prompt": "Un mélange équimolaire d'un acide et de sa base conjuguée signifie que :",
+            "type": "true_false",
+            "prompt": "Un mélange équimolaire d’un acide et de sa base conjuguée contient toujours des volumes égaux des deux solutions.",
             "options": [
-              "Les quantités de matière des deux espèces sont égales",
-              "Les volumes sont toujours égaux",
-              "Les concentrations sont toujours égales",
-              "Le pH vaut 7"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Équimolaire porte sur les quantités de matière ; avec des concentrations différentes, les volumes diffèrent (750 mL contre 250 mL dans l'exemple)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ce sont les quantités de matière qui sont égales, pas forcément les volumes."
           }
         },
         {
@@ -1667,29 +1623,27 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour préparer un tampon par la méthode 1, la quantité de base forte ajoutée doit être :",
+          "type": "fill_words",
+          "prompt": "Pour préparer un tampon en ajoutant une base forte à un acide faible, la quantité de base forte vaut ___ de celle de l’acide.",
           "options": [
-            "Égale à celle de l'acide faible",
-            "La moitié de celle de l'acide faible (demi-équivalence)",
-            "Le double de celle de l'acide faible",
-            "Nulle"
+            "la moitié",
+            "le double",
+            "le tiers"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On se place à la demi-équivalence : n(OH⁻) = n(acide)/2, soit Cb·Vb = Ca·Va/2."
+          "correctAnswerIndex": 0,
+          "explanation": "On s’arrête à la demi-équivalence."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q2",
-          "type": "mcq",
-          "prompt": "Pour préparer un tampon de pH 9,2, on ajoute de l'acide chlorhydrique à 0,4 mol/L à 40 mL d'ammoniac à 0,2 mol/L, jusqu'à la demi-équivalence. Le volume d'acide à ajouter vaut :",
+          "type": "fill_words",
+          "prompt": "On ajoute de l’acide chlorhydrique à 0,4 mol/L à 40 mL d’ammoniac à 0,2 mol/L jusqu’à la demi-équivalence : il faut ___ d’acide.",
           "options": [
-            "40 mL",
-            "20 mL",
             "10 mL",
-            "5 mL"
+            "20 mL",
+            "40 mL"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Va = Cb·Vb/(2·Ca) = 0,2 × 40 / (2 × 0,4) = 10 mL : la moitié de l'ammoniac est convertie en NH₄⁺."
+          "correctAnswerIndex": 0,
+          "explanation": "8 mmol d’ammoniac ; la moitié, 4 mmol, est apportée par 4 / 0,4 = 10 mL."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q3",
@@ -1706,16 +1660,14 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q4",
-          "type": "mcq",
-          "prompt": "Un mélange équimolaire d'un acide et de sa base conjuguée signifie que :",
+          "type": "true_false",
+          "prompt": "Un mélange équimolaire d’un acide et de sa base conjuguée contient toujours des volumes égaux des deux solutions.",
           "options": [
-            "Les quantités de matière des deux espèces sont égales",
-            "Les volumes sont toujours égaux",
-            "Les concentrations sont toujours égales",
-            "Le pH vaut 7"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Équimolaire porte sur les quantités de matière ; avec des concentrations différentes, les volumes diffèrent (750 mL contre 250 mL dans l'exemple)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ce sont les quantités de matière qui sont égales, pas forcément les volumes."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q5",
