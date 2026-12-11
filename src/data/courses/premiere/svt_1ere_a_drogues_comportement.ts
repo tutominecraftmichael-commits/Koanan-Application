@@ -43,16 +43,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "• Drogues psychostimulantes : drogues à effets excitateurs qui stimulent la vigilance et l'éveil et provoquent une hyperactivité motrice et intellectuelle.\nL'exemple type de la leçon est la cocaïne ; on cite aussi le crack, la caféine et les amphétamines.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q1",
-            "type": "mcq",
-            "prompt": "La cocaïne appartient au groupe des drogues :",
+            "type": "fill_words",
+            "prompt": "La cocaïne appartient au groupe des drogues ___, à effets excitateurs.",
             "options": [
-              "Psychodépresseurs",
-              "Perturbateurs uniquement",
-              "Stupéfiants calmants",
-              "Psychostimulants (effets excitateurs)"
+              "psychostimulantes",
+              "psychodépressives",
+              "perturbatrices"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Analyse de la partie I : la cocaïne est l'exemple des drogues à effets excitateurs."
+            "correctAnswerIndex": 0,
+            "explanation": "La cocaïne est une drogue psychostimulante : elle a des effets excitateurs (euphorie, sentiment de puissance, excitation)."
           }
         },
         {
@@ -64,16 +63,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "• Drogues psychodépressives : calmants, somnifères ou antidouleurs qui entraînent torpeur et quiétude et une baisse d'activité motrice et intellectuelle.\nL'exemple type est l'opium ; on cite aussi la morphine, l'héroïne et l'alcool.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q2",
-            "type": "mcq",
-            "prompt": "L'opium est l'exemple type des drogues :",
+            "type": "true_false",
+            "prompt": "L’opium est l’exemple type des drogues psychodépressives, à effets inhibiteurs.",
             "options": [
-              "Psychostimulantes",
-              "Psychodépressives (effets inhibiteurs)",
-              "À effets mixtes",
-              "Sans effet sur le comportement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse de la partie I : l'opium illustre les drogues à effets inhibiteurs."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la cocaïne, elle, est psychostimulante, et le cannabis a des effets mixtes (perturbateurs)."
           }
         },
         {
@@ -106,16 +103,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Le cannabis est consommé sous différentes formes.\nLa marijuana correspond aux feuilles, tiges et sommités fleuries séchées ; le haschisch est la résine compressée des sommités fleuries ; l'huile est une préparation plus concentrée obtenue par distillation de la résine.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q4",
-            "type": "mcq",
-            "prompt": "Le haschisch est :",
+            "type": "fill_words",
+            "prompt": "Le ___ est la résine compressée obtenue à partir des sommités fleuries du cannabis.",
             "options": [
-              "La résine compressée obtenue à partir des sommités fleuries",
-              "La feuille séchée du cannabis",
-              "Une huile distillée de coca",
-              "Un extrait de pavot"
+              "haschisch",
+              "LSD",
+              "opium"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Présentation du cannabis dans le texte de la partie I."
+            "explanation": "Le haschisch est la résine compressée tirée des sommités fleuries du cannabis ; la feuille séchée, elle, est l’herbe de cannabis."
           }
         },
         {
@@ -196,29 +192,26 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q1",
-          "type": "mcq",
-          "prompt": "La cocaïne appartient au groupe des drogues :",
+          "type": "fill_words",
+          "prompt": "La cocaïne appartient au groupe des drogues ___, à effets excitateurs.",
           "options": [
-            "Psychodépresseurs",
-            "Perturbateurs uniquement",
-            "Stupéfiants calmants",
-            "Psychostimulants (effets excitateurs)"
+            "psychostimulantes",
+            "psychodépressives",
+            "perturbatrices"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Analyse de la partie I : la cocaïne est l'exemple des drogues à effets excitateurs."
+          "correctAnswerIndex": 0,
+          "explanation": "La cocaïne est une drogue psychostimulante : elle a des effets excitateurs (euphorie, sentiment de puissance, excitation)."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q2",
-          "type": "mcq",
-          "prompt": "L'opium est l'exemple type des drogues :",
+          "type": "true_false",
+          "prompt": "L’opium est l’exemple type des drogues psychodépressives, à effets inhibiteurs.",
           "options": [
-            "Psychostimulantes",
-            "Psychodépressives (effets inhibiteurs)",
-            "À effets mixtes",
-            "Sans effet sur le comportement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse de la partie I : l'opium illustre les drogues à effets inhibiteurs."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la cocaïne, elle, est psychostimulante, et le cannabis a des effets mixtes (perturbateurs)."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q3",
@@ -235,16 +228,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q4",
-          "type": "mcq",
-          "prompt": "Le haschisch est :",
+          "type": "fill_words",
+          "prompt": "Le ___ est la résine compressée obtenue à partir des sommités fleuries du cannabis.",
           "options": [
-            "La résine compressée obtenue à partir des sommités fleuries",
-            "La feuille séchée du cannabis",
-            "Une huile distillée de coca",
-            "Un extrait de pavot"
+            "haschisch",
+            "LSD",
+            "opium"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Présentation du cannabis dans le texte de la partie I."
+          "explanation": "Le haschisch est la résine compressée tirée des sommités fleuries du cannabis ; la feuille séchée, elle, est l’herbe de cannabis."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p01_q5",
@@ -325,15 +317,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire, du langage et de l'expression orale et écrite.\nLes sédatifs agissent notamment à son niveau et les drogues perturbent le traitement de ces informations.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q1",
-            "type": "mcq",
-            "prompt": "Le cortex cérébral est le siège :",
+            "type": "fill_words",
+            "prompt": "Le ___ cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage.",
             "options": [
-              "De l'équilibre uniquement",
-              "De la réflexion, du raisonnement, de la mémoire et du langage",
-              "De la digestion",
-              "De la production d'hormones uniquement"
+              "cortex",
+              "thalamus",
+              "bulbe"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
           }
         },
@@ -346,16 +337,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Le système limbique intervient dans le comportement affectif, les fonctions du plaisir, de la récompense et les réactions émotionnelles.\nIl est la cible des drogues dites tranquillisantes, comme les opiacées (l'opium).",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q2",
-            "type": "mcq",
-            "prompt": "Les tranquillisants comme les opiacées agissent principalement au niveau :",
+            "type": "true_false",
+            "prompt": "Les tranquillisants comme les opiacés agissent principalement au niveau du cervelet.",
             "options": [
-              "Du cervelet",
-              "De la moelle épinière uniquement",
-              "Des muscles",
-              "Du système limbique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le système limbique, centre du plaisir et des émotions, est la cible des tranquillisants comme les opiacées."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils agissent principalement au niveau du système limbique."
           }
         },
         {
@@ -409,16 +398,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Le cervelet est le siège de l'équilibre et de la coordination des mouvements.\nIl est sensible au cannabis et à l'alcool : ces drogues entraînent une rupture de la coordination motrice et le toxicomane a une attitude titubante.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q5",
-            "type": "mcq",
-            "prompt": "Une attitude titubante après consommation de cannabis ou d'alcool s'explique par l'action sur :",
+            "type": "fill_words",
+            "prompt": "La démarche titubante après consommation d’alcool ou de cannabis s’explique par l’action sur le ___, siège de l’équilibre.",
             "options": [
-              "Le cortex cérébral uniquement",
-              "Le mésencéphale",
-              "Le thalamus uniquement",
-              "Le cervelet, siège de l'équilibre et de la coordination"
+              "cervelet",
+              "thalamus",
+              "cortex"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
+            "correctAnswerIndex": 0,
+            "explanation": "Le cervelet est le siège de l’équilibre et de la coordination des mouvements : quand l’alcool ou le cannabis agit sur lui, la démarche devient titubante."
           }
         },
         {
@@ -478,29 +466,26 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q1",
-          "type": "mcq",
-          "prompt": "Le cortex cérébral est le siège :",
+          "type": "fill_words",
+          "prompt": "Le ___ cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage.",
           "options": [
-            "De l'équilibre uniquement",
-            "De la réflexion, du raisonnement, de la mémoire et du langage",
-            "De la digestion",
-            "De la production d'hormones uniquement"
+            "cortex",
+            "thalamus",
+            "bulbe"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q2",
-          "type": "mcq",
-          "prompt": "Les tranquillisants comme les opiacées agissent principalement au niveau :",
+          "type": "true_false",
+          "prompt": "Les tranquillisants comme les opiacés agissent principalement au niveau du cervelet.",
           "options": [
-            "Du cervelet",
-            "De la moelle épinière uniquement",
-            "Des muscles",
-            "Du système limbique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le système limbique, centre du plaisir et des émotions, est la cible des tranquillisants comme les opiacées."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils agissent principalement au niveau du système limbique."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q3",
@@ -530,16 +515,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q5",
-          "type": "mcq",
-          "prompt": "Une attitude titubante après consommation de cannabis ou d'alcool s'explique par l'action sur :",
+          "type": "fill_words",
+          "prompt": "La démarche titubante après consommation d’alcool ou de cannabis s’explique par l’action sur le ___, siège de l’équilibre.",
           "options": [
-            "Le cortex cérébral uniquement",
-            "Le mésencéphale",
-            "Le thalamus uniquement",
-            "Le cervelet, siège de l'équilibre et de la coordination"
+            "cervelet",
+            "thalamus",
+            "cortex"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le cortex cérébral est le siège de la réflexion, du raisonnement, de la mémoire et du langage."
+          "correctAnswerIndex": 0,
+          "explanation": "Le cervelet est le siège de l’équilibre et de la coordination des mouvements : quand l’alcool ou le cannabis agit sur lui, la démarche devient titubante."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p02_q6",
@@ -629,15 +613,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "La présence d'amphétamine accélère la libération de dopamine dans la fente synaptique.\nLa dopamine est ici un neuromédiateur, c'est-à-dire un médiateur chimique de la transmission nerveuse.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q2",
-            "type": "mcq",
-            "prompt": "L'amphétamine provoque :",
+            "type": "fill_words",
+            "prompt": "L’amphétamine accélère la libération de ___ dans la fente synaptique.",
             "options": [
-              "Le blocage de toute libération de neuromédiateur",
-              "La destruction des neurones",
-              "La recapture immédiate de la dopamine",
-              "L'accélération de la libération de dopamine dans la fente synaptique"
+              "dopamine",
+              "insuline",
+              "substance P"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'amphétamine accélère la libération de dopamine dans la fente synaptique."
           }
         },
@@ -650,13 +633,12 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "La cocaïne se fixe sur la membrane pré-synaptique.\nElle empêche ainsi la recapture du neuromédiateur, qui reste concentré dans la fente synaptique.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q3",
-            "type": "mcq",
-            "prompt": "La cocaïne agit en :",
+            "type": "fill_words",
+            "prompt": "La cocaïne se fixe sur la membrane présynaptique et empêche la ___ du neuromédiateur.",
             "options": [
-              "Se fixant sur la membrane pré-synaptique et empêchant la recapture du neuromédiateur",
-              "Bloquant la libération de tout neuromédiateur",
-              "Se fixant uniquement sur les récepteurs post-synaptiques",
-              "Détruisant la fente synaptique"
+              "recapture",
+              "libération",
+              "synthèse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La cocaïne se fixe sur la membrane pré-synaptique et empêche la recapture du neuromédiateur."
@@ -671,16 +653,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Quand la recapture est inhibée, le neuromédiateur reste en forte concentration dans la fente synaptique.\nLa membrane post-synaptique est alors continuellement excitée et le drogué est dans un état d'excitation physique et psychique.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q4",
-            "type": "mcq",
-            "prompt": "La non-recapture du neuromédiateur entraîne :",
+            "type": "true_false",
+            "prompt": "La non-recapture du neuromédiateur entraîne une excitation continue de la membrane postsynaptique.",
             "options": [
-              "L'arrêt de toute excitation",
-              "Un sommeil immédiat",
-              "Une excitation continue de la membrane post-synaptique",
-              "La suppression de la douleur uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la partie III pour les drogues excitatrices."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le neuromédiateur reste dans la fente synaptique et continue de stimuler les récepteurs."
           }
         },
         {
@@ -774,42 +754,38 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q2",
-          "type": "mcq",
-          "prompt": "L'amphétamine provoque :",
+          "type": "fill_words",
+          "prompt": "L’amphétamine accélère la libération de ___ dans la fente synaptique.",
           "options": [
-            "Le blocage de toute libération de neuromédiateur",
-            "La destruction des neurones",
-            "La recapture immédiate de la dopamine",
-            "L'accélération de la libération de dopamine dans la fente synaptique"
+            "dopamine",
+            "insuline",
+            "substance P"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'amphétamine accélère la libération de dopamine dans la fente synaptique."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q3",
-          "type": "mcq",
-          "prompt": "La cocaïne agit en :",
+          "type": "fill_words",
+          "prompt": "La cocaïne se fixe sur la membrane présynaptique et empêche la ___ du neuromédiateur.",
           "options": [
-            "Se fixant sur la membrane pré-synaptique et empêchant la recapture du neuromédiateur",
-            "Bloquant la libération de tout neuromédiateur",
-            "Se fixant uniquement sur les récepteurs post-synaptiques",
-            "Détruisant la fente synaptique"
+            "recapture",
+            "libération",
+            "synthèse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La cocaïne se fixe sur la membrane pré-synaptique et empêche la recapture du neuromédiateur."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q4",
-          "type": "mcq",
-          "prompt": "La non-recapture du neuromédiateur entraîne :",
+          "type": "true_false",
+          "prompt": "La non-recapture du neuromédiateur entraîne une excitation continue de la membrane postsynaptique.",
           "options": [
-            "L'arrêt de toute excitation",
-            "Un sommeil immédiat",
-            "Une excitation continue de la membrane post-synaptique",
-            "La suppression de la douleur uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la partie III pour les drogues excitatrices."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le neuromédiateur reste dans la fente synaptique et continue de stimuler les récepteurs."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p03_q5",
@@ -890,16 +866,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Les opiacées (opium, morphine) se fixent sur la membrane présynaptique.\nElles bloquent la libération de la substance P, neurotransmetteur et neuro-modulateur, d'où la suppression de la douleur : c'est l'effet analgésique.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q1",
-            "type": "mcq",
-            "prompt": "Les opiacées suppriment la douleur en :",
+            "type": "fill_words",
+            "prompt": "Les opiacés suppriment la douleur en bloquant la libération de la substance ___ au niveau présynaptique.",
             "options": [
-              "Accélérant la libération de dopamine",
-              "Empêchant la recapture de la dopamine",
-              "Bloquant la libération de la substance P au niveau présynaptique",
-              "Stimulant le cervelet"
+              "P",
+              "grise",
+              "blanche"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la partie III pour les drogues inhibitrices."
+            "correctAnswerIndex": 0,
+            "explanation": "Les opiacés bloquent, au niveau présynaptique, la libération de la substance P, le neuromédiateur de la douleur : le message douloureux n’est plus transmis."
           }
         },
         {
@@ -911,16 +886,14 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "Deuxième mode d'inhibition : la drogue se fixe sur les récepteurs de la membrane post-synaptique.\nElle empêche ainsi la fixation du neurotransmetteur et l'influx nerveux n'est pas transmis.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q2",
-            "type": "mcq",
-            "prompt": "Quand une drogue inhibitrice occupe les récepteurs post-synaptiques, il en résulte :",
+            "type": "true_false",
+            "prompt": "Quand une drogue inhibitrice occupe les récepteurs postsynaptiques, l’influx nerveux est transmis plus fortement.",
             "options": [
-              "La non-transmission de l'influx nerveux à la membrane post-synaptique",
-              "Une excitation intense",
-              "Une libération massive de dopamine",
-              "Une recapture accélérée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Interprétation de la partie III pour les drogues inhibitrices."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’influx nerveux n’est plus transmis à la membrane postsynaptique."
           }
         },
         {
@@ -953,16 +926,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
           "paragraphText": "• Toxicomanie : intoxication chronique de l'organisme par des drogues ou des médicaments.\nElle entraîne chez les sujets un état de dépendance ou d'accoutumance physique et psychique.",
           "exercise": {
             "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q4",
-            "type": "mcq",
-            "prompt": "La toxicomanie est :",
+            "type": "fill_words",
+            "prompt": "Une intoxication chronique entraînant une dépendance physique et psychique s’appelle la ___.",
             "options": [
-              "Une intoxication aiguë unique sans suite",
-              "Une maladie des os",
-              "Une intoxication chronique entraînant dépendance ou accoutumance physique et psychique",
-              "Un simple goût pour les médicaments"
+              "toxicomanie",
+              "digestion",
+              "anesthésie"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Conclusion générale de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "La toxicomanie est une intoxication chronique : la personne devient dépendante de la drogue, physiquement et psychiquement."
           }
         },
         {
@@ -1043,29 +1015,26 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q1",
-          "type": "mcq",
-          "prompt": "Les opiacées suppriment la douleur en :",
+          "type": "fill_words",
+          "prompt": "Les opiacés suppriment la douleur en bloquant la libération de la substance ___ au niveau présynaptique.",
           "options": [
-            "Accélérant la libération de dopamine",
-            "Empêchant la recapture de la dopamine",
-            "Bloquant la libération de la substance P au niveau présynaptique",
-            "Stimulant le cervelet"
+            "P",
+            "grise",
+            "blanche"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la partie III pour les drogues inhibitrices."
+          "correctAnswerIndex": 0,
+          "explanation": "Les opiacés bloquent, au niveau présynaptique, la libération de la substance P, le neuromédiateur de la douleur : le message douloureux n’est plus transmis."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q2",
-          "type": "mcq",
-          "prompt": "Quand une drogue inhibitrice occupe les récepteurs post-synaptiques, il en résulte :",
+          "type": "true_false",
+          "prompt": "Quand une drogue inhibitrice occupe les récepteurs postsynaptiques, l’influx nerveux est transmis plus fortement.",
           "options": [
-            "La non-transmission de l'influx nerveux à la membrane post-synaptique",
-            "Une excitation intense",
-            "Une libération massive de dopamine",
-            "Une recapture accélérée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Interprétation de la partie III pour les drogues inhibitrices."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’influx nerveux n’est plus transmis à la membrane postsynaptique."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q3",
@@ -1082,16 +1051,15 @@ export const SVT_1ERE_A_L02_DROGUES_COMPORTEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q4",
-          "type": "mcq",
-          "prompt": "La toxicomanie est :",
+          "type": "fill_words",
+          "prompt": "Une intoxication chronique entraînant une dépendance physique et psychique s’appelle la ___.",
           "options": [
-            "Une intoxication aiguë unique sans suite",
-            "Une maladie des os",
-            "Une intoxication chronique entraînant dépendance ou accoutumance physique et psychique",
-            "Un simple goût pour les médicaments"
+            "toxicomanie",
+            "digestion",
+            "anesthésie"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Conclusion générale de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "La toxicomanie est une intoxication chronique : la personne devient dépendante de la drogue, physiquement et psychiquement."
         },
         {
           "id": "premiere_a1_svt_l02_effets_drogues_comportement_p04_q5",

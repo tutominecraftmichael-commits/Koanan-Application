@@ -41,16 +41,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Après le passage d’un tsunami formé au large des côtes à la suite d’un tremblement de terre, les dégâts sont considérables.\nLorsque le séisme se déroule dans les terres sous-marines, il provoque un raz de marée ou tsunami.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q1",
-            "type": "mcq",
-            "prompt": "Un tsunami, selon la leçon, est provoqué par :",
+            "type": "fill_words",
+            "prompt": "Un tsunami est provoqué par un ___ qui se produit sous la mer.",
             "options": [
-              "Un séisme qui se déroule dans les terres sous-marines",
-              "Une éruption de cendres uniquement",
-              "Une pluie intense",
-              "Un glissement de terrain en montagne seulement"
+              "séisme",
+              "orage",
+              "cyclone"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon rattache le raz de marée ou tsunami au séisme sous-marin."
+            "explanation": "Un séisme sous-marin soulève brutalement une grande masse d’eau, qui forme des vagues géantes : c’est le tsunami."
           }
         },
         {
@@ -83,16 +82,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Le volcanisme provoque le rejet des cendres.\nCe rejet entraîne l’engloutissement des habitations, l’incinération de la végétation et des animaux, l’intoxication des hommes et des animaux et la perturbation de la navigation aérienne.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q3",
-            "type": "mcq",
-            "prompt": "Le rejet des cendres volcaniques entraîne notamment :",
+            "type": "fill_words",
+            "prompt": "Le rejet de ___ volcaniques peut intoxiquer les hommes et les animaux et perturber la navigation aérienne.",
             "options": [
-              "La formation d’un tsunami",
-              "L’intoxication des hommes et des animaux et la perturbation de la navigation aérienne",
-              "La fissuration par les ondes uniquement",
-              "Une baisse de la magnitude"
+              "cendres",
+              "pluies",
+              "neiges"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Effets des cendres listés dans la leçon : engloutissement, incinération, intoxication, perturbation aérienne."
+            "correctAnswerIndex": 0,
+            "explanation": "Les cendres volcaniques envahissent l’air : elles sont toxiques et dangereuses pour les moteurs d’avion."
           }
         },
         {
@@ -125,16 +123,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Le séisme et le volcanisme entraînent des déformations sur la structure externe de la Terre.\nLes mouvements internes de la terre se manifestent donc en déformant sa surface externe.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q5",
-            "type": "mcq",
-            "prompt": "La conclusion de cette partie est que les mouvements internes de la terre se manifestent :",
+            "type": "true_false",
+            "prompt": "Les mouvements internes de la Terre se manifestent en déformant sa surface, par les séismes et le volcanisme.",
             "options": [
-              "Sans aucun effet visible",
-              "En déformant sa surface externe, par les séismes et le volcanisme",
-              "Uniquement en profondeur",
-              "Par le climat"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la leçon pour la première hypothèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : séismes et volcans sont les manifestations visibles de l’activité interne du globe."
           }
         },
         {
@@ -173,16 +169,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q1",
-          "type": "mcq",
-          "prompt": "Un tsunami, selon la leçon, est provoqué par :",
+          "type": "fill_words",
+          "prompt": "Un tsunami est provoqué par un ___ qui se produit sous la mer.",
           "options": [
-            "Un séisme qui se déroule dans les terres sous-marines",
-            "Une éruption de cendres uniquement",
-            "Une pluie intense",
-            "Un glissement de terrain en montagne seulement"
+            "séisme",
+            "orage",
+            "cyclone"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon rattache le raz de marée ou tsunami au séisme sous-marin."
+          "explanation": "Un séisme sous-marin soulève brutalement une grande masse d’eau, qui forme des vagues géantes : c’est le tsunami."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q2",
@@ -199,16 +194,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q3",
-          "type": "mcq",
-          "prompt": "Le rejet des cendres volcaniques entraîne notamment :",
+          "type": "fill_words",
+          "prompt": "Le rejet de ___ volcaniques peut intoxiquer les hommes et les animaux et perturber la navigation aérienne.",
           "options": [
-            "La formation d’un tsunami",
-            "L’intoxication des hommes et des animaux et la perturbation de la navigation aérienne",
-            "La fissuration par les ondes uniquement",
-            "Une baisse de la magnitude"
+            "cendres",
+            "pluies",
+            "neiges"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Effets des cendres listés dans la leçon : engloutissement, incinération, intoxication, perturbation aérienne."
+          "correctAnswerIndex": 0,
+          "explanation": "Les cendres volcaniques envahissent l’air : elles sont toxiques et dangereuses pour les moteurs d’avion."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q4",
@@ -225,16 +219,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_q5",
-          "type": "mcq",
-          "prompt": "La conclusion de cette partie est que les mouvements internes de la terre se manifestent :",
+          "type": "true_false",
+          "prompt": "Les mouvements internes de la Terre se manifestent en déformant sa surface, par les séismes et le volcanisme.",
           "options": [
-            "Sans aucun effet visible",
-            "En déformant sa surface externe, par les séismes et le volcanisme",
-            "Uniquement en profondeur",
-            "Par le climat"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la leçon pour la première hypothèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : séismes et volcans sont les manifestations visibles de l’activité interne du globe."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p01_relier",
@@ -311,16 +303,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Il faut utiliser trois sismographes : un horizontal orienté nord-sud, un horizontal orienté est-ouest et un vertical.\nEux seuls permettent de connaître les mouvements du sol en grandeur et en direction.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour enregistrer complètement les mouvements du sol, il faut :",
+            "type": "true_false",
+            "prompt": "Un seul sismographe suffit pour enregistrer complètement les mouvements du sol.",
             "options": [
-              "Un seul sismographe",
-              "Trois sismographes : nord-sud, est-ouest et vertical",
-              "Un sismographe sous-marin uniquement",
-              "Douze sismographes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte de la leçon exige trois sismographes selon les trois coordonnées."
+            "explanation": "Faux : il en faut trois, orientés nord-sud, est-ouest et vertical."
           }
         },
         {
@@ -332,16 +322,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "• Sismogramme : enregistrement constitué d’une série d’oscillations d’amplitudes différentes, en trois parties.\nPetites amplitudes pour les ondes P, amplitudes moyennes pour les ondes S, grandes amplitudes pour les ondes L.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q3",
-            "type": "mcq",
-            "prompt": "Sur un sismogramme, les premières oscillations enregistrées, de petites amplitudes, correspondent :",
+            "type": "fill_words",
+            "prompt": "Sur un sismogramme, les premières oscillations, de petite amplitude, correspondent aux ondes ___.",
             "options": [
-              "Aux ondes L",
-              "Aux ondes S",
-              "Aux ondes primaires ou ondes P",
-              "Aux cendres volcaniques"
+              "P",
+              "S",
+              "L"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Analyse de la leçon : la première partie du sismogramme représente les ondes P."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ondes P, les plus rapides, arrivent les premières ; viennent ensuite les ondes S, puis les ondes L, de grande amplitude."
           }
         },
         {
@@ -353,16 +342,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "La deuxième partie du sismogramme, d’amplitude moyenne, est enregistrée secondairement : ce sont les ondes S.\nLa troisième partie, de grandes amplitudes, représente les ondes lentes qui apparaissent en dernière position : les ondes L.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q4",
-            "type": "mcq",
-            "prompt": "Les ondes qui apparaissent en dernière position, avec de grandes amplitudes, sont :",
+            "type": "fill_words",
+            "prompt": "Sur un sismogramme, les ondes qui arrivent en dernier, avec de grandes amplitudes, sont les ondes ___.",
             "options": [
-              "Les ondes P",
-              "Les ondes S",
-              "Les ondes L, ondes lentes",
-              "Les ondes du tsunami"
+              "L",
+              "P",
+              "S"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La troisième partie du sismogramme correspond aux ondes L."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ondes L se propagent en surface : ce sont les plus lentes, mais elles ont de grandes amplitudes."
           }
         },
         {
@@ -435,42 +423,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour enregistrer complètement les mouvements du sol, il faut :",
+          "type": "true_false",
+          "prompt": "Un seul sismographe suffit pour enregistrer complètement les mouvements du sol.",
           "options": [
-            "Un seul sismographe",
-            "Trois sismographes : nord-sud, est-ouest et vertical",
-            "Un sismographe sous-marin uniquement",
-            "Douze sismographes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte de la leçon exige trois sismographes selon les trois coordonnées."
+          "explanation": "Faux : il en faut trois, orientés nord-sud, est-ouest et vertical."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q3",
-          "type": "mcq",
-          "prompt": "Sur un sismogramme, les premières oscillations enregistrées, de petites amplitudes, correspondent :",
+          "type": "fill_words",
+          "prompt": "Sur un sismogramme, les premières oscillations, de petite amplitude, correspondent aux ondes ___.",
           "options": [
-            "Aux ondes L",
-            "Aux ondes S",
-            "Aux ondes primaires ou ondes P",
-            "Aux cendres volcaniques"
+            "P",
+            "S",
+            "L"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Analyse de la leçon : la première partie du sismogramme représente les ondes P."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ondes P, les plus rapides, arrivent les premières ; viennent ensuite les ondes S, puis les ondes L, de grande amplitude."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q4",
-          "type": "mcq",
-          "prompt": "Les ondes qui apparaissent en dernière position, avec de grandes amplitudes, sont :",
+          "type": "fill_words",
+          "prompt": "Sur un sismogramme, les ondes qui arrivent en dernier, avec de grandes amplitudes, sont les ondes ___.",
           "options": [
-            "Les ondes P",
-            "Les ondes S",
-            "Les ondes L, ondes lentes",
-            "Les ondes du tsunami"
+            "L",
+            "P",
+            "S"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La troisième partie du sismogramme correspond aux ondes L."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ondes L se propagent en surface : ce sont les plus lentes, mais elles ont de grandes amplitudes."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p02_q5",
@@ -581,16 +565,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Les ondes P sont responsables du grondement sourd que l’on peut entendre au début d’un tremblement de terre.\nC’est cohérent avec leur arrivée en premier.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_q3",
-            "type": "mcq",
-            "prompt": "Le grondement sourd entendu au début d’un tremblement de terre est dû :",
+            "type": "fill_words",
+            "prompt": "Le grondement sourd entendu au début d’un tremblement de terre est dû aux ondes ___.",
             "options": [
-              "Aux ondes L",
-              "Aux cendres volcaniques",
-              "Aux ondes P",
-              "Aux ondes S uniquement"
+              "P",
+              "S",
+              "L"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon attribue ce grondement aux ondes P."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ondes P, ondes de compression, arrivent les premières et peuvent se transmettre à l’air sous forme de son."
           }
         },
         {
@@ -602,16 +585,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Les ondes S sont des ondes transversales de cisaillement par rapport à la direction de propagation.\nElles ne sont transmises que par les solides, car les liquides n’offrent aucune résistance aux cisaillements.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_q4",
-            "type": "mcq",
-            "prompt": "Les ondes S ne sont transmises que par les solides parce que :",
+            "type": "fill_words",
+            "prompt": "Les ondes S ne traversent que les solides, car les liquides n’offrent aucune résistance aux ___.",
             "options": [
-              "Les fluides les amplifient trop",
-              "Les liquides n’offrent aucune résistance aux cisaillements",
-              "Elles sont trop rapides",
-              "Elles se propagent en surface"
+              "cisaillements",
+              "compressions",
+              "vibrations"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Explication de la leçon : pas de résistance au cisaillement dans les liquides."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ondes S déforment le milieu par cisaillement ; un liquide ne résiste pas au cisaillement, donc il ne les transmet pas."
           }
         },
         {
@@ -623,16 +605,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Les ondes L se propagent dans les couches superficielles du globe : ce sont les ondes de surface, qui entraînent des mouvements complexes de torsion du sol.\nLes ondes S et les ondes L sont les plus destructrices.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_q5",
-            "type": "mcq",
-            "prompt": "Les ondes les plus destructrices, selon la leçon, sont :",
+            "type": "true_false",
+            "prompt": "Les ondes S et les ondes L sont les ondes sismiques les plus destructrices.",
             "options": [
-              "Uniquement les ondes P",
-              "Les ondes S et les ondes L",
-              "Aucune onde",
-              "Les ondes P et les ondes L seulement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon désigne les ondes S et les ondes L comme les plus destructrices."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce sont elles qui provoquent les plus fortes secousses en surface."
           }
         },
         {
@@ -697,42 +677,38 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_q3",
-          "type": "mcq",
-          "prompt": "Le grondement sourd entendu au début d’un tremblement de terre est dû :",
+          "type": "fill_words",
+          "prompt": "Le grondement sourd entendu au début d’un tremblement de terre est dû aux ondes ___.",
           "options": [
-            "Aux ondes L",
-            "Aux cendres volcaniques",
-            "Aux ondes P",
-            "Aux ondes S uniquement"
+            "P",
+            "S",
+            "L"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon attribue ce grondement aux ondes P."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ondes P, ondes de compression, arrivent les premières et peuvent se transmettre à l’air sous forme de son."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_q4",
-          "type": "mcq",
-          "prompt": "Les ondes S ne sont transmises que par les solides parce que :",
+          "type": "fill_words",
+          "prompt": "Les ondes S ne traversent que les solides, car les liquides n’offrent aucune résistance aux ___.",
           "options": [
-            "Les fluides les amplifient trop",
-            "Les liquides n’offrent aucune résistance aux cisaillements",
-            "Elles sont trop rapides",
-            "Elles se propagent en surface"
+            "cisaillements",
+            "compressions",
+            "vibrations"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Explication de la leçon : pas de résistance au cisaillement dans les liquides."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ondes S déforment le milieu par cisaillement ; un liquide ne résiste pas au cisaillement, donc il ne les transmet pas."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_q5",
-          "type": "mcq",
-          "prompt": "Les ondes les plus destructrices, selon la leçon, sont :",
+          "type": "true_false",
+          "prompt": "Les ondes S et les ondes L sont les ondes sismiques les plus destructrices.",
           "options": [
-            "Uniquement les ondes P",
-            "Les ondes S et les ondes L",
-            "Aucune onde",
-            "Les ondes P et les ondes L seulement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon désigne les ondes S et les ondes L comme les plus destructrices."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce sont elles qui provoquent les plus fortes secousses en surface."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p03_relier",
@@ -788,16 +764,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "• Foyer ou hypocentre : lieu où le séisme prend naissance, par rupture brutale des roches, à l’intérieur de la Terre.\nC’est de là que partent les ondes sismiques.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q1",
-            "type": "mcq",
-            "prompt": "Le foyer d’un séisme est :",
+            "type": "fill_words",
+            "prompt": "Le lieu, en profondeur, où le séisme prend naissance par rupture brutale des roches est le ___.",
             "options": [
-              "La zone de surface la plus touchée",
-              "Le lieu, en profondeur, où le séisme prend naissance par rupture brutale des roches",
-              "L’appareil enregistreur",
-              "Le centre du volcan"
+              "foyer",
+              "épicentre",
+              "sismographe"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définitions de la leçon : le foyer ou hypocentre est en profondeur."
+            "correctAnswerIndex": 0,
+            "explanation": "Le foyer est en profondeur ; l’épicentre est la zone de la surface située à sa verticale."
           }
         },
         {
@@ -830,16 +805,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "• Magnitude : quantité d’énergie dégagée au foyer d’un séisme.\nElle est exprimée sur l’échelle de Richter, et plus elle est élevée, plus le séisme est destructeur.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q3",
-            "type": "mcq",
-            "prompt": "La magnitude d’un séisme mesure :",
+            "type": "fill_words",
+            "prompt": "La magnitude d’un séisme mesure la quantité d’___ dégagée au foyer.",
             "options": [
-              "La durée du sismogramme",
-              "La quantité d’énergie dégagée au foyer, exprimée sur l’échelle de Richter",
-              "La profondeur de l’épicentre",
-              "La force d’un volcan"
+              "énergie",
+              "eau",
+              "air"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition de la leçon : la magnitude est l’énergie au foyer, sur l’échelle de Richter."
+            "correctAnswerIndex": 0,
+            "explanation": "La magnitude, exprimée sur l’échelle de Richter, mesure l’énergie libérée au foyer."
           }
         },
         {
@@ -872,16 +846,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Piège fréquent : placer l’épicentre en profondeur ou le foyer en surface.\nRetiens : foyer égale profondeur, épicentre égale surface à la verticale du foyer.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q5",
-            "type": "mcq",
-            "prompt": "L’affirmation juste est :",
+            "type": "true_false",
+            "prompt": "L’épicentre d’un séisme est situé en profondeur, et le foyer en surface.",
             "options": [
-              "L’épicentre est en profondeur et le foyer en surface",
-              "Le foyer est en profondeur et l’épicentre est en surface, à sa verticale",
-              "Foyer et épicentre sont deux ondes",
-              "La magnitude se mesure à l’épicentre seulement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon oppose nettement le foyer profond et l’épicentre de surface."
+            "explanation": "Faux : c’est l’inverse ; le foyer est en profondeur et l’épicentre est en surface, à sa verticale."
           }
         },
         {
@@ -920,16 +892,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q1",
-          "type": "mcq",
-          "prompt": "Le foyer d’un séisme est :",
+          "type": "fill_words",
+          "prompt": "Le lieu, en profondeur, où le séisme prend naissance par rupture brutale des roches est le ___.",
           "options": [
-            "La zone de surface la plus touchée",
-            "Le lieu, en profondeur, où le séisme prend naissance par rupture brutale des roches",
-            "L’appareil enregistreur",
-            "Le centre du volcan"
+            "foyer",
+            "épicentre",
+            "sismographe"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définitions de la leçon : le foyer ou hypocentre est en profondeur."
+          "correctAnswerIndex": 0,
+          "explanation": "Le foyer est en profondeur ; l’épicentre est la zone de la surface située à sa verticale."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q2",
@@ -946,16 +917,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q3",
-          "type": "mcq",
-          "prompt": "La magnitude d’un séisme mesure :",
+          "type": "fill_words",
+          "prompt": "La magnitude d’un séisme mesure la quantité d’___ dégagée au foyer.",
           "options": [
-            "La durée du sismogramme",
-            "La quantité d’énergie dégagée au foyer, exprimée sur l’échelle de Richter",
-            "La profondeur de l’épicentre",
-            "La force d’un volcan"
+            "énergie",
+            "eau",
+            "air"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition de la leçon : la magnitude est l’énergie au foyer, sur l’échelle de Richter."
+          "correctAnswerIndex": 0,
+          "explanation": "La magnitude, exprimée sur l’échelle de Richter, mesure l’énergie libérée au foyer."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q4",
@@ -972,16 +942,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_q5",
-          "type": "mcq",
-          "prompt": "L’affirmation juste est :",
+          "type": "true_false",
+          "prompt": "L’épicentre d’un séisme est situé en profondeur, et le foyer en surface.",
           "options": [
-            "L’épicentre est en profondeur et le foyer en surface",
-            "Le foyer est en profondeur et l’épicentre est en surface, à sa verticale",
-            "Foyer et épicentre sont deux ondes",
-            "La magnitude se mesure à l’épicentre seulement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon oppose nettement le foyer profond et l’épicentre de surface."
+          "explanation": "Faux : c’est l’inverse ; le foyer est en profondeur et l’épicentre est en surface, à sa verticale."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p04_relier",
@@ -1058,16 +1026,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "• Discontinuité : limite entre deux couches terrestres de propriétés différentes.\nLes trois discontinuités de la leçon sont le Moho, la discontinuité de Gutenberg et la discontinuité de Lehmann.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q2",
-            "type": "mcq",
-            "prompt": "Une discontinuité est :",
+            "type": "fill_words",
+            "prompt": "La limite entre deux couches terrestres de propriétés différentes s’appelle une ___.",
             "options": [
-              "Une onde très rapide",
-              "La limite entre deux couches terrestres de propriétés différentes",
-              "Le foyer d’un séisme",
-              "Une couche de lave"
+              "discontinuité",
+              "faille",
+              "magnitude"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition donnée dans l’interprétation de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Les discontinuités (Moho, Gutenberg, Lehmann) se repèrent par des changements brusques de la vitesse des ondes sismiques."
           }
         },
         {
@@ -1100,16 +1067,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Les trois discontinuités délimitent quatre couches concentriques : la croûte, le manteau, le noyau externe et la graine ou noyau interne.\nLa terre est donc constituée de couches concentriques de propriétés différentes.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q4",
-            "type": "mcq",
-            "prompt": "Les quatre couches délimitées par les discontinuités sont :",
+            "type": "fill_words",
+            "prompt": "Les quatre couches du globe sont la croûte, le manteau, le noyau externe et la ___.",
             "options": [
-              "Croûte, manteau, noyau externe et graine",
-              "Croûte, épicentre, foyer et magma",
-              "Moho, Gutenberg, Lehmann et Richter",
-              "Lithosphère seule et océans"
+              "graine",
+              "lithosphère",
+              "lave"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Liste de la leçon : croûte, manteau, noyau externe et graine."
+            "explanation": "La graine est le noyau interne, solide, au centre de la Terre."
           }
         },
         {
@@ -1121,16 +1087,14 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
           "paragraphText": "Les ondes S ne se propagent pas dans le noyau externe parce que c’est un milieu liquide.\nLeur vitesse y tombe à zéro, ce qui révèle la nature liquide de cette couche.",
           "exercise": {
             "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q5",
-            "type": "mcq",
-            "prompt": "Les ondes S disparaissent dans le noyau externe parce que :",
+            "type": "true_false",
+            "prompt": "Les ondes S disparaissent dans le noyau externe, car c’est un milieu liquide.",
             "options": [
-              "Il est trop froid",
-              "C’est un milieu liquide, qui ne transmet pas les ondes de cisaillement",
-              "Il est constitué de cendres",
-              "Les sismographes y sont absents"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Explication de la leçon : le noyau externe est liquide, donc sans propagation des ondes S."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un liquide ne transmet pas les ondes de cisaillement."
           }
         },
         {
@@ -1182,16 +1146,15 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q2",
-          "type": "mcq",
-          "prompt": "Une discontinuité est :",
+          "type": "fill_words",
+          "prompt": "La limite entre deux couches terrestres de propriétés différentes s’appelle une ___.",
           "options": [
-            "Une onde très rapide",
-            "La limite entre deux couches terrestres de propriétés différentes",
-            "Le foyer d’un séisme",
-            "Une couche de lave"
+            "discontinuité",
+            "faille",
+            "magnitude"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition donnée dans l’interprétation de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Les discontinuités (Moho, Gutenberg, Lehmann) se repèrent par des changements brusques de la vitesse des ondes sismiques."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q3",
@@ -1208,29 +1171,26 @@ export const SVT_1ERE_D_L06_ACTIVITES_INTERNES_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q4",
-          "type": "mcq",
-          "prompt": "Les quatre couches délimitées par les discontinuités sont :",
+          "type": "fill_words",
+          "prompt": "Les quatre couches du globe sont la croûte, le manteau, le noyau externe et la ___.",
           "options": [
-            "Croûte, manteau, noyau externe et graine",
-            "Croûte, épicentre, foyer et magma",
-            "Moho, Gutenberg, Lehmann et Richter",
-            "Lithosphère seule et océans"
+            "graine",
+            "lithosphère",
+            "lave"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Liste de la leçon : croûte, manteau, noyau externe et graine."
+          "explanation": "La graine est le noyau interne, solide, au centre de la Terre."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_q5",
-          "type": "mcq",
-          "prompt": "Les ondes S disparaissent dans le noyau externe parce que :",
+          "type": "true_false",
+          "prompt": "Les ondes S disparaissent dans le noyau externe, car c’est un milieu liquide.",
           "options": [
-            "Il est trop froid",
-            "C’est un milieu liquide, qui ne transmet pas les ondes de cisaillement",
-            "Il est constitué de cendres",
-            "Les sismographes y sont absents"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Explication de la leçon : le noyau externe est liquide, donc sans propagation des ondes S."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un liquide ne transmet pas les ondes de cisaillement."
         },
         {
           "id": "premiere_d_svt_l06_activites_internes_globe_terrestre_p05_relier",

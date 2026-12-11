@@ -42,16 +42,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "• Caractère héréditaire : caractère transmis par les chromosomes, de génération en génération.\nDans une famille, les enfants ressemblent plus ou moins à leurs parents, mais ici les enfants albinos ne ressemblent à aucun parent pour ce caractère.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q1",
-            "type": "mcq",
-            "prompt": "Un caractère héréditaire est un caractère :",
+            "type": "true_false",
+            "prompt": "Un caractère héréditaire est transmis par les chromosomes de génération en génération.",
             "options": [
-              "Transmis par les chromosomes de génération en génération",
-              "Acquis par l'alimentation",
-              "Provoqué par un microbe",
-              "Présent uniquement chez les parents"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Introduction du contenu du cours, partie I."
+            "explanation": "Vrai : la couleur des yeux en est un exemple."
           }
         },
         {
@@ -84,16 +82,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "La drépanocytose fait partie des maladies héréditaires.\nC'est un groupe de maladies provoquant la déformation ou la dégradation des globules rouges.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q3",
-            "type": "mcq",
-            "prompt": "La drépanocytose provoque :",
+            "type": "fill_words",
+            "prompt": "La drépanocytose provoque la déformation ou la dégradation des ___.",
             "options": [
-              "Une dégénérescence des cellules nerveuses",
-              "La déformation ou la dégradation des globules rouges",
-              "Une anomalie de la coagulation uniquement",
-              "Des lésions des poumons uniquement"
+              "globules rouges",
+              "neurones",
+              "os"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de cette maladie héréditaire."
+            "correctAnswerIndex": 0,
+            "explanation": "La drépanocytose est une maladie héréditaire qui déforme ou dégrade les globules rouges."
           }
         },
         {
@@ -105,16 +102,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "L'hémophilie fait partie des maladies héréditaires.\nC'est un trouble qui se caractérise par une anomalie du processus de coagulation du sang.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q4",
-            "type": "mcq",
-            "prompt": "L'hémophilie se caractérise par :",
+            "type": "fill_words",
+            "prompt": "L’hémophilie est une anomalie du processus de ___ du sang.",
             "options": [
-              "Une déficience intellectuelle",
-              "Une dégénérescence musculaire",
-              "Une déformation des globules rouges",
-              "Une anomalie du processus de coagulation du sang"
+              "coagulation",
+              "digestion",
+              "respiration"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est la définition de cette maladie héréditaire."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hémophilie est une maladie héréditaire due à une anomalie de la coagulation : le sang coagule mal."
           }
         },
         {
@@ -195,16 +191,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q1",
-          "type": "mcq",
-          "prompt": "Un caractère héréditaire est un caractère :",
+          "type": "true_false",
+          "prompt": "Un caractère héréditaire est transmis par les chromosomes de génération en génération.",
           "options": [
-            "Transmis par les chromosomes de génération en génération",
-            "Acquis par l'alimentation",
-            "Provoqué par un microbe",
-            "Présent uniquement chez les parents"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Introduction du contenu du cours, partie I."
+          "explanation": "Vrai : la couleur des yeux en est un exemple."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q2",
@@ -221,29 +215,27 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q3",
-          "type": "mcq",
-          "prompt": "La drépanocytose provoque :",
+          "type": "fill_words",
+          "prompt": "La drépanocytose provoque la déformation ou la dégradation des ___.",
           "options": [
-            "Une dégénérescence des cellules nerveuses",
-            "La déformation ou la dégradation des globules rouges",
-            "Une anomalie de la coagulation uniquement",
-            "Des lésions des poumons uniquement"
+            "globules rouges",
+            "neurones",
+            "os"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de cette maladie héréditaire."
+          "correctAnswerIndex": 0,
+          "explanation": "La drépanocytose est une maladie héréditaire qui déforme ou dégrade les globules rouges."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q4",
-          "type": "mcq",
-          "prompt": "L'hémophilie se caractérise par :",
+          "type": "fill_words",
+          "prompt": "L’hémophilie est une anomalie du processus de ___ du sang.",
           "options": [
-            "Une déficience intellectuelle",
-            "Une dégénérescence musculaire",
-            "Une déformation des globules rouges",
-            "Une anomalie du processus de coagulation du sang"
+            "coagulation",
+            "digestion",
+            "respiration"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est la définition de cette maladie héréditaire."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hémophilie est une maladie héréditaire due à une anomalie de la coagulation : le sang coagule mal."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p01_q5",
@@ -367,16 +359,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "Le couple II1 et II2, d'apparence normale, a des enfants albinos.\nLes parents possèdent donc l'allèle de l'albinisme sous forme masquée : ils sont forcément hétérozygotes, et l'allèle de l'albinisme est récessif.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q3",
-            "type": "mcq",
-            "prompt": "Si deux parents d'apparence normale ont des enfants atteints, on conclut que l'allèle de la maladie est :",
+            "type": "fill_words",
+            "prompt": "Si deux parents d’apparence normale ont des enfants atteints, l’allèle de la maladie est ___.",
             "options": [
-              "Dominant",
-              "Récessif, les parents le portant sous forme masquée",
-              "Absent chez les parents",
-              "Porté uniquement par la mère"
+              "récessif",
+              "dominant",
+              "absent"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation du pédigrée : récessivité ou dominance."
+            "correctAnswerIndex": 0,
+            "explanation": "Des parents sains qui ont un enfant malade portent l’allèle de la maladie sans l’exprimer : cet allèle est donc récessif."
           }
         },
         {
@@ -388,16 +379,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "La leçon choisit ses symboles avant tout échiquier.\nNormal : A ; albinos : a ; le couple d'allèles est donc A et a, A étant dominant et a récessif.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q4",
-            "type": "mcq",
-            "prompt": "L'albinisme est dû à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
+            "type": "true_false",
+            "prompt": "Pour l’albinisme, récessif, on note l’allèle normal a et l’allèle albinos A.",
             "options": [
-              "Normal S, malade A",
-              "Normal a, albinos A",
-              "Normal D, daltonien d",
-              "Normal A (dominant), albinos a (récessif)"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Choix des symboles dans l'interprétation du pédigrée."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’allèle dominant s’écrit en majuscule ; on note donc l’allèle normal A et l’allèle albinos a."
           }
         },
         {
@@ -430,16 +419,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "Les garçons III2 et III4, albinos, ont le génotype a/a et le phénotype [a].\nLes enfants normaux III1 et III5 sont A/a ou A/A, de phénotype [A].",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q6",
-            "type": "mcq",
-            "prompt": "Un enfant albinos de ce pédigrée a pour génotype :",
+            "type": "fill_words",
+            "prompt": "Avec l’allèle normal A dominant et l’allèle albinos a récessif, un enfant albinos porte ___.",
             "options": [
-              "Homozygote dominant A//A",
-              "Hétérozygote A//a obligatoirement",
-              "Homozygote récessif a//a",
-              "Hétérozygote A//a ou homozygote A//A indifféremment"
+              "deux allèles récessifs a",
+              "deux allèles dominants A",
+              "un allèle A et un allèle a"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Tableau des génotypes : III2 et III4 sont a/a, phénotype [a]."
+            "correctAnswerIndex": 0,
+            "explanation": "Un allèle récessif ne s’exprime que s’il est présent en double : l’enfant albinos est donc homozygote a//a."
           }
         },
         {
@@ -504,29 +492,26 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q3",
-          "type": "mcq",
-          "prompt": "Si deux parents d'apparence normale ont des enfants atteints, on conclut que l'allèle de la maladie est :",
+          "type": "fill_words",
+          "prompt": "Si deux parents d’apparence normale ont des enfants atteints, l’allèle de la maladie est ___.",
           "options": [
-            "Dominant",
-            "Récessif, les parents le portant sous forme masquée",
-            "Absent chez les parents",
-            "Porté uniquement par la mère"
+            "récessif",
+            "dominant",
+            "absent"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation du pédigrée : récessivité ou dominance."
+          "correctAnswerIndex": 0,
+          "explanation": "Des parents sains qui ont un enfant malade portent l’allèle de la maladie sans l’exprimer : cet allèle est donc récessif."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q4",
-          "type": "mcq",
-          "prompt": "L'albinisme est dû à un allèle récessif, l'allèle normal étant dominant. Quels symboles choisit-on pour écrire les génotypes ?",
+          "type": "true_false",
+          "prompt": "Pour l’albinisme, récessif, on note l’allèle normal a et l’allèle albinos A.",
           "options": [
-            "Normal S, malade A",
-            "Normal a, albinos A",
-            "Normal D, daltonien d",
-            "Normal A (dominant), albinos a (récessif)"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Choix des symboles dans l'interprétation du pédigrée."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’allèle dominant s’écrit en majuscule ; on note donc l’allèle normal A et l’allèle albinos a."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q5",
@@ -543,16 +528,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_q6",
-          "type": "mcq",
-          "prompt": "Un enfant albinos de ce pédigrée a pour génotype :",
+          "type": "fill_words",
+          "prompt": "Avec l’allèle normal A dominant et l’allèle albinos a récessif, un enfant albinos porte ___.",
           "options": [
-            "Homozygote dominant A//A",
-            "Hétérozygote A//a obligatoirement",
-            "Homozygote récessif a//a",
-            "Hétérozygote A//a ou homozygote A//A indifféremment"
+            "deux allèles récessifs a",
+            "deux allèles dominants A",
+            "un allèle A et un allèle a"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Tableau des génotypes : III2 et III4 sont a/a, phénotype [a]."
+          "correctAnswerIndex": 0,
+          "explanation": "Un allèle récessif ne s’exprime que s’il est présent en double : l’enfant albinos est donc homozygote a//a."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p02_relier",
@@ -608,16 +592,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "Pour le déterminisme génétique, on suppose que l'allèle est porté par le chromosome sexuel X.\nDans cette hypothèse, le chromosome Y est considéré comme génétiquement inerte.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q1",
-            "type": "mcq",
-            "prompt": "Dans l'hypothèse testée, le chromosome Y est considéré comme :",
+            "type": "fill_words",
+            "prompt": "Dans l’hypothèse d’un gène porté par le chromosome X, le chromosome Y est considéré comme génétiquement ___.",
             "options": [
-              "Portant l'allèle dominant",
-              "Identique au chromosome X",
-              "Un autosome",
-              "Génétiquement inerte"
+              "inerte",
+              "dominant",
+              "récessif"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Démarche du déterminisme génétique dans la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans l’hypothèse d’un gène porté par X, on considère que le chromosome Y ne porte pas ce gène : il est génétiquement inerte pour ce caractère."
           }
         },
         {
@@ -629,16 +612,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "La vérification suit un ordre fixe : phénotypes, génotypes, gamètes formés avec leurs proportions, puis échiquier.\nOn écrit les phénotypes des parents, leurs génotypes et les gamètes produits, puis on établit un échiquier avec génotypes, phénotypes et proportions des descendants.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans la vérification, après les phénotypes et les génotypes, on établit :",
+            "type": "true_false",
+            "prompt": "Pour vérifier une hypothèse, on établit, après les phénotypes et les génotypes, les gamètes formés puis l’échiquier de croisement.",
             "options": [
-              "Uniquement la conclusion",
-              "Les gamètes formés puis l'échiquier de croisement",
-              "Un nouveau pédigrée",
-              "La liste des maladies héréditaires"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Phénotypes, génotypes, gamètes, puis échiquier de croisement : l'ordre est toujours le même."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on compare ensuite les résultats théoriques de l’échiquier à la descendance observée."
           }
         },
         {
@@ -692,16 +673,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "Le caractère albinos n'est pas lié aux chromosomes sexuels.\nIl est porté par des autosomes, ce qui explique qu'il touche les individus des deux sexes.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q5",
-            "type": "mcq",
-            "prompt": "La conclusion du déterminisme pour l'albinisme est :",
+            "type": "fill_words",
+            "prompt": "Pour l’albinisme, le caractère est porté par des ___.",
             "options": [
-              "Caractère porté par des autosomes",
-              "Allèle porté par le chromosome Y",
-              "Allèle porté par le chromosome sexuel X",
-              "Caractère non héréditaire"
+              "autosomes",
+              "gonosomes",
+              "chromosomes Y"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Phrase de conclusion de la vérification, partie II."
+            "explanation": "L’hypothèse d’un gène porté par X est réfutée : le gène de l’albinisme est porté par un autosome, et le caractère touche les deux sexes."
           }
         },
         {
@@ -761,29 +741,26 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q1",
-          "type": "mcq",
-          "prompt": "Dans l'hypothèse testée, le chromosome Y est considéré comme :",
+          "type": "fill_words",
+          "prompt": "Dans l’hypothèse d’un gène porté par le chromosome X, le chromosome Y est considéré comme génétiquement ___.",
           "options": [
-            "Portant l'allèle dominant",
-            "Identique au chromosome X",
-            "Un autosome",
-            "Génétiquement inerte"
+            "inerte",
+            "dominant",
+            "récessif"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Démarche du déterminisme génétique dans la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans l’hypothèse d’un gène porté par X, on considère que le chromosome Y ne porte pas ce gène : il est génétiquement inerte pour ce caractère."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans la vérification, après les phénotypes et les génotypes, on établit :",
+          "type": "true_false",
+          "prompt": "Pour vérifier une hypothèse, on établit, après les phénotypes et les génotypes, les gamètes formés puis l’échiquier de croisement.",
           "options": [
-            "Uniquement la conclusion",
-            "Les gamètes formés puis l'échiquier de croisement",
-            "Un nouveau pédigrée",
-            "La liste des maladies héréditaires"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Phénotypes, génotypes, gamètes, puis échiquier de croisement : l'ordre est toujours le même."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on compare ensuite les résultats théoriques de l’échiquier à la descendance observée."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q3",
@@ -813,16 +790,15 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q5",
-          "type": "mcq",
-          "prompt": "La conclusion du déterminisme pour l'albinisme est :",
+          "type": "fill_words",
+          "prompt": "Pour l’albinisme, le caractère est porté par des ___.",
           "options": [
-            "Caractère porté par des autosomes",
-            "Allèle porté par le chromosome Y",
-            "Allèle porté par le chromosome sexuel X",
-            "Caractère non héréditaire"
+            "autosomes",
+            "gonosomes",
+            "chromosomes Y"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Phrase de conclusion de la vérification, partie II."
+          "explanation": "L’hypothèse d’un gène porté par X est réfutée : le gène de l’albinisme est porté par un autosome, et le caractère touche les deux sexes."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p03_q6",
@@ -913,15 +889,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "• Allèle : une des formes possibles d'un gène.\n• Locus : la position d'un allèle, l'emplacement d'un gène sur un chromosome, le même sur les deux chromosomes homologues.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q2",
-            "type": "mcq",
-            "prompt": "L'emplacement d'un gène sur un chromosome s'appelle :",
+            "type": "fill_words",
+            "prompt": "L’emplacement d’un gène sur un chromosome s’appelle le ___.",
             "options": [
-              "Le génotype",
-              "Le phénotype",
-              "L'allèle",
-              "Le locus"
+              "locus",
+              "phénotype",
+              "génotype"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le locus est l'emplacement d'un gène sur un chromosome."
           }
         },
@@ -955,13 +930,12 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "Un individu est homozygote si ses deux allèles sont identiques.\nIl est hétérozygote si les allèles sont différents ; affirmer qu'un homozygote a deux allèles différents est donc faux.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q4",
-            "type": "mcq",
-            "prompt": "Un individu hétérozygote est un individu dont :",
+            "type": "fill_words",
+            "prompt": "Un individu dont les deux allèles sont différents est dit ___.",
             "options": [
-              "Les deux allèles sont différents",
-              "Les deux allèles sont identiques",
-              "Le génotype est invisible",
-              "Les chromosomes sont absents"
+              "hétérozygote",
+              "homozygote",
+              "haploïde"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Hétérozygote : deux allèles différents ; homozygote : deux allèles identiques."
@@ -997,16 +971,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
           "paragraphText": "Les individus apparemment sains ont les deux types d'hémoglobine A et S en quantités presque égales.\nIls sont hétérozygotes de génotype A/S et de phénotype [AS] : les deux allèles s'expriment, mais ces personnes transmettent la maladie.",
           "exercise": {
             "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q6",
-            "type": "mcq",
-            "prompt": "Les personnes de phénotype [AS] pour la drépanocytose sont :",
+            "type": "true_false",
+            "prompt": "Les personnes de phénotype [AS] pour la drépanocytose sont homozygotes S/S et malades.",
             "options": [
-              "Homozygotes S/S malades",
-              "Hétérozygotes A/S, apparemment saines mais transmettant la maladie",
-              "Homozygotes A/A sans aucun allèle S",
-              "Des individus sans hémoglobine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les porteurs [AS] ont les deux hémoglobines : ils semblent sains mais peuvent transmettre l'allèle S."
+            "explanation": "Faux : elles sont hétérozygotes A/S, apparemment saines, mais peuvent transmettre la maladie."
           }
         },
         {
@@ -1058,15 +1030,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q2",
-          "type": "mcq",
-          "prompt": "L'emplacement d'un gène sur un chromosome s'appelle :",
+          "type": "fill_words",
+          "prompt": "L’emplacement d’un gène sur un chromosome s’appelle le ___.",
           "options": [
-            "Le génotype",
-            "Le phénotype",
-            "L'allèle",
-            "Le locus"
+            "locus",
+            "phénotype",
+            "génotype"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le locus est l'emplacement d'un gène sur un chromosome."
         },
         {
@@ -1084,13 +1055,12 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q4",
-          "type": "mcq",
-          "prompt": "Un individu hétérozygote est un individu dont :",
+          "type": "fill_words",
+          "prompt": "Un individu dont les deux allèles sont différents est dit ___.",
           "options": [
-            "Les deux allèles sont différents",
-            "Les deux allèles sont identiques",
-            "Le génotype est invisible",
-            "Les chromosomes sont absents"
+            "hétérozygote",
+            "homozygote",
+            "haploïde"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Hétérozygote : deux allèles différents ; homozygote : deux allèles identiques."
@@ -1110,16 +1080,14 @@ export const SVT_1ERE_A_L06_TRANSMISSION_AUTOSOMES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_q6",
-          "type": "mcq",
-          "prompt": "Les personnes de phénotype [AS] pour la drépanocytose sont :",
+          "type": "true_false",
+          "prompt": "Les personnes de phénotype [AS] pour la drépanocytose sont homozygotes S/S et malades.",
           "options": [
-            "Homozygotes S/S malades",
-            "Hétérozygotes A/S, apparemment saines mais transmettant la maladie",
-            "Homozygotes A/A sans aucun allèle S",
-            "Des individus sans hémoglobine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les porteurs [AS] ont les deux hémoglobines : ils semblent sains mais peuvent transmettre l'allèle S."
+          "explanation": "Faux : elles sont hétérozygotes A/S, apparemment saines, mais peuvent transmettre la maladie."
         },
         {
           "id": "premiere_a1_svt_l06_transmission_caractere_autosomes_p04_relier",

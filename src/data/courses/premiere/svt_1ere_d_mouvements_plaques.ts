@@ -41,16 +41,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Séismes et volcans : phénomènes localisés dans les mêmes zones de la surface du globe.\nOn les trouve notamment autour de l’océan Pacifique, dans la zone axiale des océans Atlantique et Indien et au sud de l’Europe.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q1",
-            "type": "mcq",
-            "prompt": "Les séismes et les volcans sont localisés :",
+            "type": "true_false",
+            "prompt": "Les séismes et les volcans sont localisés dans les mêmes zones de la surface du globe.",
             "options": [
-              "Dans les mêmes zones de la surface du globe",
-              "Dans des zones totalement différentes",
-              "Uniquement au centre des continents",
-              "Uniquement sous les océans"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’analyse de la carte montre que séismes et volcans se trouvent dans les mêmes zones."
+            "explanation": "Vrai : ces zones instables correspondent aux limites des plaques lithosphériques."
           }
         },
         {
@@ -83,16 +81,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Plaque lithosphérique : vaste surface rigide, stable et mobile de la lithosphère délimitée par une zone active et instable.\nLes zones instables à fortes activités sismiques et volcaniques subdivisent la lithosphère en ces vastes zones stables.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q3",
-            "type": "mcq",
-            "prompt": "Une plaque lithosphérique est :",
+            "type": "fill_words",
+            "prompt": "Une plaque lithosphérique est une vaste surface rigide, stable et ___, délimitée par une zone active et instable.",
             "options": [
-              "Une zone instable à forte activité sismique",
-              "Une vaste surface rigide, stable et mobile délimitée par une zone active et instable",
-              "Un fragment de dorsale océanique",
-              "Une couche liquide du manteau"
+              "mobile",
+              "liquide",
+              "immobile"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la définition donnée dans la leçon après l’étude des principales plaques."
+            "correctAnswerIndex": 0,
+            "explanation": "Les plaques sont rigides et se déplacent ; leurs limites sont des zones instables, à forte activité sismique et volcanique."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "Les principales plaques lithosphériques sont : la plaque eurasiatique, la plaque africaine, la plaque australo-indienne, la plaque sud-américaine, la plaque nord-américaine, la plaque pacifique et la plaque antarctique.\nOn a aussi des plaques mineures : les plaques Nazca, des Antilles, arabique, des Cocos et des Philippines.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q4",
-            "type": "mcq",
-            "prompt": "Parmi ces plaques lithosphériques, laquelle est une plaque mineure ?",
+            "type": "fill_words",
+            "prompt": "La plaque ___ est une plaque mineure.",
             "options": [
-              "La plaque africaine",
-              "La plaque pacifique",
-              "La plaque eurasiatique",
-              "La plaque Nazca"
+              "Nazca",
+              "africaine",
+              "pacifique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les plaques mineures citées sont Nazca, des Antilles, arabique, des Cocos et des Philippines."
+            "correctAnswerIndex": 0,
+            "explanation": "Les plaques africaine, pacifique et eurasiatique sont des plaques majeures ; la plaque Nazca est une plaque mineure."
           }
         },
         {
@@ -194,16 +190,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q1",
-          "type": "mcq",
-          "prompt": "Les séismes et les volcans sont localisés :",
+          "type": "true_false",
+          "prompt": "Les séismes et les volcans sont localisés dans les mêmes zones de la surface du globe.",
           "options": [
-            "Dans les mêmes zones de la surface du globe",
-            "Dans des zones totalement différentes",
-            "Uniquement au centre des continents",
-            "Uniquement sous les océans"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’analyse de la carte montre que séismes et volcans se trouvent dans les mêmes zones."
+          "explanation": "Vrai : ces zones instables correspondent aux limites des plaques lithosphériques."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q2",
@@ -220,29 +214,27 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q3",
-          "type": "mcq",
-          "prompt": "Une plaque lithosphérique est :",
+          "type": "fill_words",
+          "prompt": "Une plaque lithosphérique est une vaste surface rigide, stable et ___, délimitée par une zone active et instable.",
           "options": [
-            "Une zone instable à forte activité sismique",
-            "Une vaste surface rigide, stable et mobile délimitée par une zone active et instable",
-            "Un fragment de dorsale océanique",
-            "Une couche liquide du manteau"
+            "mobile",
+            "liquide",
+            "immobile"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la définition donnée dans la leçon après l’étude des principales plaques."
+          "correctAnswerIndex": 0,
+          "explanation": "Les plaques sont rigides et se déplacent ; leurs limites sont des zones instables, à forte activité sismique et volcanique."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q4",
-          "type": "mcq",
-          "prompt": "Parmi ces plaques lithosphériques, laquelle est une plaque mineure ?",
+          "type": "fill_words",
+          "prompt": "La plaque ___ est une plaque mineure.",
           "options": [
-            "La plaque africaine",
-            "La plaque pacifique",
-            "La plaque eurasiatique",
-            "La plaque Nazca"
+            "Nazca",
+            "africaine",
+            "pacifique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les plaques mineures citées sont Nazca, des Antilles, arabique, des Cocos et des Philippines."
+          "correctAnswerIndex": 0,
+          "explanation": "Les plaques africaine, pacifique et eurasiatique sont des plaques majeures ; la plaque Nazca est une plaque mineure."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p01_q5",
@@ -325,16 +317,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Dorsale médio-océanique : chaîne de montagnes des fonds océaniques dont le centre est occupé par un rift ou fossé océanique.\nDe part et d’autre de la dorsale, on trouve successivement une plaine abyssale, un talus et un plateau continental.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q1",
-            "type": "mcq",
-            "prompt": "Le centre de la dorsale médio-océanique est occupé par :",
+            "type": "fill_words",
+            "prompt": "Le centre de la dorsale médio-océanique est occupé par un ___, ou fossé océanique.",
             "options": [
-              "Une plaine abyssale",
-              "Un plateau continental",
-              "Une fosse de subduction uniquement",
-              "Un rift ou fossé océanique"
+              "rift",
+              "talus",
+              "plateau"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon décrit la dorsale comme une chaîne de montagnes dont le centre est occupé par un rift."
+            "correctAnswerIndex": 0,
+            "explanation": "Le rift est le fossé central de la dorsale, où se forme la nouvelle croûte océanique."
           }
         },
         {
@@ -388,16 +379,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "Par rapport au rift, on note une symétrie des âges du plancher océanique.\nPlus on s’éloigne du rift, plus le plancher est âgé, ce qui indique qu’il est renouvelé au niveau du rift.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q4",
-            "type": "mcq",
-            "prompt": "Plus on s’éloigne du rift de la dorsale, plus le plancher océanique est :",
+            "type": "true_false",
+            "prompt": "Plus on s’éloigne du rift de la dorsale, plus le plancher océanique est jeune.",
             "options": [
-              "Jeune",
-              "Minéralisé",
-              "Épais en sédiments uniquement",
-              "Âgé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La symétrie des âges par rapport au rift montre que le plancher le plus âgé est le plus éloigné du rift."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est de plus en plus âgé, car la croûte se forme au rift puis s’en éloigne."
           }
         },
         {
@@ -409,16 +398,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Accrétion : formation répétée d’une nouvelle croûte océanique au niveau du rift, par émission d’un magma basaltique qui se consolide, puis apparition d’une nouvelle fissure.\nLe magma émis subit une cristallisation fractionnée dans le fond océanique.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q5",
-            "type": "mcq",
-            "prompt": "L’accrétion correspond à :",
+            "type": "fill_words",
+            "prompt": "La création répétée d’une nouvelle croûte océanique au niveau du rift s’appelle l’___.",
             "options": [
-              "La création répétée d’une nouvelle croûte océanique au niveau du rift",
-              "La disparition de la croûte dans une fosse",
-              "L’érosion des continents",
-              "La formation d’une croûte continentale"
+              "accrétion",
+              "érosion",
+              "obduction"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le mécanisme décrit dans l’interprétation de la partie II."
+            "explanation": "L’accrétion produit sans cesse de la croûte neuve au rift, ce qui entraîne l’expansion des fonds océaniques."
           }
         },
         {
@@ -478,16 +466,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q1",
-          "type": "mcq",
-          "prompt": "Le centre de la dorsale médio-océanique est occupé par :",
+          "type": "fill_words",
+          "prompt": "Le centre de la dorsale médio-océanique est occupé par un ___, ou fossé océanique.",
           "options": [
-            "Une plaine abyssale",
-            "Un plateau continental",
-            "Une fosse de subduction uniquement",
-            "Un rift ou fossé océanique"
+            "rift",
+            "talus",
+            "plateau"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon décrit la dorsale comme une chaîne de montagnes dont le centre est occupé par un rift."
+          "correctAnswerIndex": 0,
+          "explanation": "Le rift est le fossé central de la dorsale, où se forme la nouvelle croûte océanique."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q2",
@@ -517,29 +504,26 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q4",
-          "type": "mcq",
-          "prompt": "Plus on s’éloigne du rift de la dorsale, plus le plancher océanique est :",
+          "type": "true_false",
+          "prompt": "Plus on s’éloigne du rift de la dorsale, plus le plancher océanique est jeune.",
           "options": [
-            "Jeune",
-            "Minéralisé",
-            "Épais en sédiments uniquement",
-            "Âgé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La symétrie des âges par rapport au rift montre que le plancher le plus âgé est le plus éloigné du rift."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est de plus en plus âgé, car la croûte se forme au rift puis s’en éloigne."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q5",
-          "type": "mcq",
-          "prompt": "L’accrétion correspond à :",
+          "type": "fill_words",
+          "prompt": "La création répétée d’une nouvelle croûte océanique au niveau du rift s’appelle l’___.",
           "options": [
-            "La création répétée d’une nouvelle croûte océanique au niveau du rift",
-            "La disparition de la croûte dans une fosse",
-            "L’érosion des continents",
-            "La formation d’une croûte continentale"
+            "accrétion",
+            "érosion",
+            "obduction"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le mécanisme décrit dans l’interprétation de la partie II."
+          "explanation": "L’accrétion produit sans cesse de la croûte neuve au rift, ce qui entraîne l’expansion des fonds océaniques."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p02_q6",
@@ -630,16 +614,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Courant de convection : transfert d’énergie (chaleur) d’une zone chaude vers une zone froide dans un fluide, liquide ou gaz.\nLe mouvement des grains de riz est dû à celui des molécules d’eau animées de ces courants.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q2",
-            "type": "mcq",
-            "prompt": "Un mouvement de convection est un transfert d’énergie :",
+            "type": "fill_words",
+            "prompt": "Un mouvement de convection transfère l’énergie d’une zone chaude vers une zone ___, dans un fluide.",
             "options": [
-              "D’une zone froide vers une zone chaude, dans un solide",
-              "Sans transfert de chaleur",
-              "D’une zone chaude vers une zone froide, dans un fluide",
-              "Uniquement dans le vide"
+              "froide",
+              "plus chaude",
+              "vide"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la définition donnée dans l’interprétation de l’expérience."
+            "correctAnswerIndex": 0,
+            "explanation": "La matière chauffée monte, se refroidit puis redescend : ce mouvement circulaire est la convection."
           }
         },
         {
@@ -651,16 +634,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "L’énergie interne du globe terrestre est libérée par la désintégration des éléments radioactifs du manteau.\nLa leçon cite l’uranium, le thorium et le potassium radioactif.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q3",
-            "type": "mcq",
-            "prompt": "L’énergie interne du globe est libérée par la désintégration :",
+            "type": "true_false",
+            "prompt": "L’énergie interne du globe est libérée par la désintégration d’éléments radioactifs du manteau, comme l’uranium et le thorium.",
             "options": [
-              "Des sédiments océaniques",
-              "D’éléments radioactifs du manteau comme l’uranium, le thorium et le potassium radioactif",
-              "Du magma des volcans uniquement",
-              "De l’eau des océans"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ce sont les éléments radioactifs cités dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : cette énergie est le moteur de la tectonique des plaques."
           }
         },
         {
@@ -672,16 +653,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "L’intérieur du globe étant chaud et sa surface froide, l’énergie interne provoque des mouvements ou courants de convection du manteau, précisément de l’asthénosphère.\nCes courants font déplacer les plaques lithosphériques : on dit qu’ils sont des forces tectoniques.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q4",
-            "type": "mcq",
-            "prompt": "Les courants de convection qui font déplacer les plaques se produisent précisément dans :",
+            "type": "fill_words",
+            "prompt": "Les courants de convection qui font déplacer les plaques se produisent dans l’___.",
             "options": [
-              "La croûte océanique",
-              "Les dorsales elles-mêmes",
-              "L’atmosphère",
-              "L’asthénosphère"
+              "asthénosphère",
+              "atmosphère",
+              "hydrosphère"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon localise ces courants dans le manteau, précisément dans l’asthénosphère."
+            "correctAnswerIndex": 0,
+            "explanation": "L’asthénosphère, partie visqueuse du manteau supérieur, est animée de courants de convection qui entraînent les plaques."
           }
         },
         {
@@ -775,42 +755,38 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q2",
-          "type": "mcq",
-          "prompt": "Un mouvement de convection est un transfert d’énergie :",
+          "type": "fill_words",
+          "prompt": "Un mouvement de convection transfère l’énergie d’une zone chaude vers une zone ___, dans un fluide.",
           "options": [
-            "D’une zone froide vers une zone chaude, dans un solide",
-            "Sans transfert de chaleur",
-            "D’une zone chaude vers une zone froide, dans un fluide",
-            "Uniquement dans le vide"
+            "froide",
+            "plus chaude",
+            "vide"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la définition donnée dans l’interprétation de l’expérience."
+          "correctAnswerIndex": 0,
+          "explanation": "La matière chauffée monte, se refroidit puis redescend : ce mouvement circulaire est la convection."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q3",
-          "type": "mcq",
-          "prompt": "L’énergie interne du globe est libérée par la désintégration :",
+          "type": "true_false",
+          "prompt": "L’énergie interne du globe est libérée par la désintégration d’éléments radioactifs du manteau, comme l’uranium et le thorium.",
           "options": [
-            "Des sédiments océaniques",
-            "D’éléments radioactifs du manteau comme l’uranium, le thorium et le potassium radioactif",
-            "Du magma des volcans uniquement",
-            "De l’eau des océans"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ce sont les éléments radioactifs cités dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : cette énergie est le moteur de la tectonique des plaques."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q4",
-          "type": "mcq",
-          "prompt": "Les courants de convection qui font déplacer les plaques se produisent précisément dans :",
+          "type": "fill_words",
+          "prompt": "Les courants de convection qui font déplacer les plaques se produisent dans l’___.",
           "options": [
-            "La croûte océanique",
-            "Les dorsales elles-mêmes",
-            "L’atmosphère",
-            "L’asthénosphère"
+            "asthénosphère",
+            "atmosphère",
+            "hydrosphère"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon localise ces courants dans le manteau, précisément dans l’asthénosphère."
+          "correctAnswerIndex": 0,
+          "explanation": "L’asthénosphère, partie visqueuse du manteau supérieur, est animée de courants de convection qui entraînent les plaques."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p03_q5",
@@ -893,16 +869,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Convergence : mouvement qui rapproche deux plaques lithosphériques.\n• Divergence : mouvement qui sépare deux plaques lithosphériques.\n• Décrochement : mouvement qui fait déplacer horizontalement deux plaques l’une par rapport à l’autre.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q1",
-            "type": "mcq",
-            "prompt": "Le mouvement de divergence entre deux plaques correspond à :",
+            "type": "true_false",
+            "prompt": "Le mouvement de divergence entre deux plaques correspond à leur rapprochement.",
             "options": [
-              "Leur rapprochement",
-              "Leur déplacement horizontal l’une par rapport à l’autre",
-              "L’enfoncement de l’une sous l’autre",
-              "Leur séparation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La divergence sépare deux plaques : elle conduit à la formation de dorsales océaniques et à l’ouverture des océans."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la divergence est la séparation de deux plaques ; elle forme des dorsales et ouvre des océans."
           }
         },
         {
@@ -935,16 +909,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Subduction : enfoncement d’une plaque océanique sous une autre plaque, continentale ou océanique.\nLa zone d’affrontement est appelée zone de subduction.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q3",
-            "type": "mcq",
-            "prompt": "La subduction correspond à :",
+            "type": "fill_words",
+            "prompt": "L’enfoncement d’une plaque océanique sous une autre plaque s’appelle la ___.",
             "options": [
-              "La remontée d’une plaque océanique sur un continent",
-              "L’enfoncement d’une plaque océanique sous une autre plaque",
-              "L’affrontement de deux plaques de même densité sans enfoncement",
-              "La séparation de deux plaques"
+              "subduction",
+              "collision",
+              "divergence"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La subduction est l’enfoncement d’une plaque océanique sous une autre plaque."
+            "correctAnswerIndex": 0,
+            "explanation": "La subduction forme des fosses océaniques ; elle s’accompagne de séismes et de volcans."
           }
         },
         {
@@ -977,16 +950,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
           "paragraphText": "• Obduction : un fragment de lithosphère océanique chevauche une plaque continentale au lieu de s’enfoncer sous elle, formant des chaînes de montagnes d’obduction.\n• Collision : deux plaques de même densité s’affrontent, formant des chaînes de montagnes de collision.",
           "exercise": {
             "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q5",
-            "type": "mcq",
-            "prompt": "La collision se produit lorsque :",
+            "type": "fill_words",
+            "prompt": "La ___ se produit lorsque deux plaques de même densité s’affrontent.",
             "options": [
-              "Deux plaques de même densité s’affrontent",
-              "Une plaque océanique s’enfonce sous un continent",
-              "Deux plaques s’écartent",
-              "Deux plaques glissent horizontalement"
+              "collision",
+              "subduction",
+              "divergence"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la collision donnée dans la leçon."
+            "explanation": "Aucune des deux plaques ne s’enfonce : elles se plissent et forment une chaîne de montagnes, comme l’Himalaya."
           }
         },
         {
@@ -1046,16 +1018,14 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q1",
-          "type": "mcq",
-          "prompt": "Le mouvement de divergence entre deux plaques correspond à :",
+          "type": "true_false",
+          "prompt": "Le mouvement de divergence entre deux plaques correspond à leur rapprochement.",
           "options": [
-            "Leur rapprochement",
-            "Leur déplacement horizontal l’une par rapport à l’autre",
-            "L’enfoncement de l’une sous l’autre",
-            "Leur séparation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La divergence sépare deux plaques : elle conduit à la formation de dorsales océaniques et à l’ouverture des océans."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la divergence est la séparation de deux plaques ; elle forme des dorsales et ouvre des océans."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q2",
@@ -1072,16 +1042,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q3",
-          "type": "mcq",
-          "prompt": "La subduction correspond à :",
+          "type": "fill_words",
+          "prompt": "L’enfoncement d’une plaque océanique sous une autre plaque s’appelle la ___.",
           "options": [
-            "La remontée d’une plaque océanique sur un continent",
-            "L’enfoncement d’une plaque océanique sous une autre plaque",
-            "L’affrontement de deux plaques de même densité sans enfoncement",
-            "La séparation de deux plaques"
+            "subduction",
+            "collision",
+            "divergence"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La subduction est l’enfoncement d’une plaque océanique sous une autre plaque."
+          "correctAnswerIndex": 0,
+          "explanation": "La subduction forme des fosses océaniques ; elle s’accompagne de séismes et de volcans."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q4",
@@ -1098,16 +1067,15 @@ export const SVT_1ERE_D_L07_MOUVEMENTS_PLAQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q5",
-          "type": "mcq",
-          "prompt": "La collision se produit lorsque :",
+          "type": "fill_words",
+          "prompt": "La ___ se produit lorsque deux plaques de même densité s’affrontent.",
           "options": [
-            "Deux plaques de même densité s’affrontent",
-            "Une plaque océanique s’enfonce sous un continent",
-            "Deux plaques s’écartent",
-            "Deux plaques glissent horizontalement"
+            "collision",
+            "subduction",
+            "divergence"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la collision donnée dans la leçon."
+          "explanation": "Aucune des deux plaques ne s’enfonce : elles se plissent et forment une chaîne de montagnes, comme l’Himalaya."
         },
         {
           "id": "premiere_d_svt_l07_mouvements_plaques_lithospheriques_p04_q6",

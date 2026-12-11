@@ -42,13 +42,12 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Dans le foie, les nutriments sont stockés sous forme de glycogène.\nLe foie est le premier organe de stockage.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans le foie, les nutriments sont stockés sous forme :",
+            "type": "fill_words",
+            "prompt": "Dans le foie, les nutriments sont stockés sous forme de ___.",
             "options": [
-              "De glycogène",
-              "De triglycérides uniquement",
-              "D'insuline",
-              "D'acides aminés libres uniquement"
+              "glycogène",
+              "triglycérides",
+              "insuline"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
@@ -63,16 +62,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Dans les muscles, la forme de stockage est la même que dans le foie.\nC'est le glycogène, réserve directement mobilisable pour l'effort.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans les muscles, les nutriments sont stockés sous forme :",
+            "type": "true_false",
+            "prompt": "Dans les muscles, les nutriments sont stockés sous forme de glycogène.",
             "options": [
-              "De triglycérides",
-              "De glucose libre uniquement",
-              "De glycogène",
-              "De glucagon"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le foie stocke aussi du glycogène, tandis que les tissus adipeux stockent des triglycérides."
           }
         },
         {
@@ -84,16 +81,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Dans les tissus adipeux, les nutriments sont stockés sous forme de triglycérides.\nLes triglycérides correspondent aux graisses de réserve de l'organisme.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans les tissus adipeux, les nutriments sont stockés sous forme :",
+            "type": "fill_words",
+            "prompt": "Dans les tissus adipeux, les nutriments sont stockés sous forme de ___.",
             "options": [
-              "De glycogène",
-              "De triglycérides (graisses)",
-              "D'ATP uniquement",
-              "De protéines musculaires"
+              "triglycérides",
+              "glycogène",
+              "glucagon"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
+            "correctAnswerIndex": 0,
+            "explanation": "Les tissus adipeux stockent les nutriments sous forme de triglycérides (graisses) ; le foie et les muscles les stockent sous forme de glycogène."
           }
         },
         {
@@ -195,42 +191,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans le foie, les nutriments sont stockés sous forme :",
+          "type": "fill_words",
+          "prompt": "Dans le foie, les nutriments sont stockés sous forme de ___.",
           "options": [
-            "De glycogène",
-            "De triglycérides uniquement",
-            "D'insuline",
-            "D'acides aminés libres uniquement"
+            "glycogène",
+            "triglycérides",
+            "insuline"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans les muscles, les nutriments sont stockés sous forme :",
+          "type": "true_false",
+          "prompt": "Dans les muscles, les nutriments sont stockés sous forme de glycogène.",
           "options": [
-            "De triglycérides",
-            "De glucose libre uniquement",
-            "De glycogène",
-            "De glucagon"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le foie stocke aussi du glycogène, tandis que les tissus adipeux stockent des triglycérides."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans les tissus adipeux, les nutriments sont stockés sous forme :",
+          "type": "fill_words",
+          "prompt": "Dans les tissus adipeux, les nutriments sont stockés sous forme de ___.",
           "options": [
-            "De glycogène",
-            "De triglycérides (graisses)",
-            "D'ATP uniquement",
-            "De protéines musculaires"
+            "triglycérides",
+            "glycogène",
+            "glucagon"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le foie et les muscles stockent les nutriments sous forme de glycogène."
+          "correctAnswerIndex": 0,
+          "explanation": "Les tissus adipeux stockent les nutriments sous forme de triglycérides (graisses) ; le foie et les muscles les stockent sous forme de glycogène."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p01_q4",
@@ -366,16 +358,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Les tissus adipeux reçoivent les acides gras et le glycérol issus de la transformation des lipides.\nIls les stockent sous forme de triglycérides, c'est-à-dire de graisses.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q3",
-            "type": "mcq",
-            "prompt": "Les acides gras et le glycérol sont stockés :",
+            "type": "fill_words",
+            "prompt": "Les acides gras et le glycérol sont stockés dans les tissus ___, sous forme de triglycérides.",
             "options": [
-              "Dans le foie, sous forme de glycogène",
-              "Dans les tissus adipeux, sous forme de triglycérides",
-              "Dans les muscles, sous forme de glycogène",
-              "Dans le sang, sans stockage"
+              "adipeux",
+              "osseux",
+              "nerveux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse des résultats de la partie I."
+            "correctAnswerIndex": 0,
+            "explanation": "Les acides gras et le glycérol, issus de la digestion des lipides, sont stockés dans les tissus adipeux sous forme de triglycérides."
           }
         },
         {
@@ -387,16 +378,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Le glucose n'est pas réservé au seul glycogène.\nUne partie du glucose est stockée dans les tissus adipeux sous forme de triglycérides, avec les produits des lipides.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q4",
-            "type": "mcq",
-            "prompt": "Une partie du glucose est stockée :",
+            "type": "true_false",
+            "prompt": "Le glucose n’est jamais stocké dans les tissus adipeux.",
             "options": [
-              "Uniquement dans le foie",
-              "Dans le pancréas",
-              "Nulle part, il est toujours utilisé immédiatement",
-              "Dans les tissus adipeux, sous forme de triglycérides"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Analyse des résultats de la partie I."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une partie du glucose est stockée dans les tissus adipeux, sous forme de triglycérides."
           }
         },
         {
@@ -408,16 +397,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Chaque nutriment stocké vient de la digestion d'une catégorie d'aliments.\nLe glucose provient de la digestion des glucides, les acides aminés de la digestion des protides, et les acides gras et le glycérol de la transformation des lipides.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q5",
-            "type": "mcq",
-            "prompt": "Les acides aminés stockés proviennent de la digestion :",
+            "type": "fill_words",
+            "prompt": "Les acides aminés stockés proviennent de la digestion des ___.",
             "options": [
-              "Des protides",
-              "Des glucides",
-              "Des lipides",
-              "De l'eau"
+              "protides",
+              "glucides",
+              "lipides"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Analyse des résultats de la partie I."
+            "explanation": "La digestion des protides (protéines) libère des acides aminés."
           }
         },
         {
@@ -503,42 +491,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q3",
-          "type": "mcq",
-          "prompt": "Les acides gras et le glycérol sont stockés :",
+          "type": "fill_words",
+          "prompt": "Les acides gras et le glycérol sont stockés dans les tissus ___, sous forme de triglycérides.",
           "options": [
-            "Dans le foie, sous forme de glycogène",
-            "Dans les tissus adipeux, sous forme de triglycérides",
-            "Dans les muscles, sous forme de glycogène",
-            "Dans le sang, sans stockage"
+            "adipeux",
+            "osseux",
+            "nerveux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse des résultats de la partie I."
+          "correctAnswerIndex": 0,
+          "explanation": "Les acides gras et le glycérol, issus de la digestion des lipides, sont stockés dans les tissus adipeux sous forme de triglycérides."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q4",
-          "type": "mcq",
-          "prompt": "Une partie du glucose est stockée :",
+          "type": "true_false",
+          "prompt": "Le glucose n’est jamais stocké dans les tissus adipeux.",
           "options": [
-            "Uniquement dans le foie",
-            "Dans le pancréas",
-            "Nulle part, il est toujours utilisé immédiatement",
-            "Dans les tissus adipeux, sous forme de triglycérides"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Analyse des résultats de la partie I."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une partie du glucose est stockée dans les tissus adipeux, sous forme de triglycérides."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q5",
-          "type": "mcq",
-          "prompt": "Les acides aminés stockés proviennent de la digestion :",
+          "type": "fill_words",
+          "prompt": "Les acides aminés stockés proviennent de la digestion des ___.",
           "options": [
-            "Des protides",
-            "Des glucides",
-            "Des lipides",
-            "De l'eau"
+            "protides",
+            "glucides",
+            "lipides"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Analyse des résultats de la partie I."
+          "explanation": "La digestion des protides (protéines) libère des acides aminés."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p02_q6",
@@ -607,16 +591,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "• Pancréatectomie : ablation totale du pancréas.\nCette première expérience sert à observer ce qui se passe sans pancréas.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q1",
-            "type": "mcq",
-            "prompt": "La pancréatectomie est :",
+            "type": "fill_words",
+            "prompt": "L’ablation totale du pancréas s’appelle la ___.",
             "options": [
-              "Une greffe de pancréas",
-              "Une injection d'extraits pancréatiques",
-              "Une prise de sang",
-              "L'ablation totale du pancréas"
+              "pancréatectomie",
+              "greffe",
+              "glycémie"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Présentation des expériences de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "« Pancréat- » (pancréas) + « -ectomie » (ablation) : la pancréatectomie est l’ablation du pancréas."
           }
         },
         {
@@ -628,16 +611,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "L'ablation totale du pancréas entraîne une augmentation de la glycémie.\nCela montre que le pancréas intervient dans la régulation de la glycémie.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q2",
-            "type": "mcq",
-            "prompt": "Après l'ablation totale du pancréas, la glycémie :",
+            "type": "fill_words",
+            "prompt": "Après l’ablation totale du pancréas, la glycémie ___.",
             "options": [
-              "Diminue fortement",
-              "Augmente",
-              "Reste rigoureusement normale",
-              "Devient nulle"
+              "augmente",
+              "diminue",
+              "reste normale"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultats et analyse des expériences de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans pancréas, il n’y a plus d’insuline : le glucose n’est plus stocké et la glycémie augmente."
           }
         },
         {
@@ -649,16 +631,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "La greffe d'un morceau de son propre pancréas, n'importe où sous la peau, ramène la glycémie à la normale.\nLe lieu de la greffe importe peu : l'action passe donc par le sang, pas par un conduit.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q3",
-            "type": "mcq",
-            "prompt": "La greffe d'un fragment de pancréas sous la peau entraîne :",
+            "type": "true_false",
+            "prompt": "Chez un chien privé de pancréas, la greffe d’un fragment de pancréas sous la peau rétablit une glycémie normale.",
             "options": [
-              "Une glycémie encore plus élevée",
-              "La disparition du glucose sanguin",
-              "Une glycémie normale",
-              "Aucun effet"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Expérience 2 du tableau de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le pancréas agit donc grâce à des substances déversées dans le sang, les hormones."
           }
         },
         {
@@ -760,42 +740,38 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q1",
-          "type": "mcq",
-          "prompt": "La pancréatectomie est :",
+          "type": "fill_words",
+          "prompt": "L’ablation totale du pancréas s’appelle la ___.",
           "options": [
-            "Une greffe de pancréas",
-            "Une injection d'extraits pancréatiques",
-            "Une prise de sang",
-            "L'ablation totale du pancréas"
+            "pancréatectomie",
+            "greffe",
+            "glycémie"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Présentation des expériences de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "« Pancréat- » (pancréas) + « -ectomie » (ablation) : la pancréatectomie est l’ablation du pancréas."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q2",
-          "type": "mcq",
-          "prompt": "Après l'ablation totale du pancréas, la glycémie :",
+          "type": "fill_words",
+          "prompt": "Après l’ablation totale du pancréas, la glycémie ___.",
           "options": [
-            "Diminue fortement",
-            "Augmente",
-            "Reste rigoureusement normale",
-            "Devient nulle"
+            "augmente",
+            "diminue",
+            "reste normale"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultats et analyse des expériences de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans pancréas, il n’y a plus d’insuline : le glucose n’est plus stocké et la glycémie augmente."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q3",
-          "type": "mcq",
-          "prompt": "La greffe d'un fragment de pancréas sous la peau entraîne :",
+          "type": "true_false",
+          "prompt": "Chez un chien privé de pancréas, la greffe d’un fragment de pancréas sous la peau rétablit une glycémie normale.",
           "options": [
-            "Une glycémie encore plus élevée",
-            "La disparition du glucose sanguin",
-            "Une glycémie normale",
-            "Aucun effet"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Expérience 2 du tableau de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le pancréas agit donc grâce à des substances déversées dans le sang, les hormones."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p03_q4",
@@ -890,16 +866,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "La glycémie est le taux de glucose dans le sang.\nLa leçon donne sa valeur normale pour un Homme : 1 gramme par litre.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q1",
-            "type": "mcq",
-            "prompt": "La glycémie normale chez l'Homme est de :",
+            "type": "fill_words",
+            "prompt": "La glycémie normale chez l’Homme est d’environ ___ par litre.",
             "options": [
-              "0,1 gramme par litre",
-              "1 gramme par litre",
-              "3,8 grammes par litre en permanence",
-              "10 grammes par litre"
+              "1 gramme",
+              "0,1 gramme",
+              "10 grammes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Chez l’Homme, la glycémie normale est d’environ 1 gramme de glucose par litre de sang."
           }
         },
         {
@@ -953,13 +928,12 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que les cellules alpha produisent l'insuline est faux.\nLes cellules alpha produisent le glucagon et les cellules bêta produisent l'insuline.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q4",
-            "type": "mcq",
-            "prompt": "Les cellules alpha des îlots de Langerhans produisent :",
+            "type": "fill_words",
+            "prompt": "Les cellules alpha des îlots de Langerhans produisent le ___.",
             "options": [
-              "Le glucagon",
-              "L'insuline",
-              "Le glycogène",
-              "Aucune hormone"
+              "glucagon",
+              "glycogène",
+              "cortisol"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les cellules alpha produisent le glucagon ; ce sont les cellules bêta qui produisent l'insuline."
@@ -974,16 +948,14 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
           "paragraphText": "En l'absence d'insuline, le glucose ne peut être stocké.\nIl en résulte une augmentation exagérée de la glycémie : on parle de diabète.",
           "exercise": {
             "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q5",
-            "type": "mcq",
-            "prompt": "En l'absence d'insuline, il se produit :",
+            "type": "true_false",
+            "prompt": "En l’absence d’insuline, la glycémie baisse fortement : c’est le diabète.",
             "options": [
-              "Un stockage excessif du glucose",
-              "Une hypoglycémie permanente",
-              "La disparition du glucose sanguin",
-              "Une augmentation exagérée de la glycémie : le diabète"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Interprétation de la partie II."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : sans insuline, la glycémie augmente exagérément ; c’est cette hyperglycémie qui caractérise le diabète."
           }
         },
         {
@@ -1043,16 +1015,15 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q1",
-          "type": "mcq",
-          "prompt": "La glycémie normale chez l'Homme est de :",
+          "type": "fill_words",
+          "prompt": "La glycémie normale chez l’Homme est d’environ ___ par litre.",
           "options": [
-            "0,1 gramme par litre",
-            "1 gramme par litre",
-            "3,8 grammes par litre en permanence",
-            "10 grammes par litre"
+            "1 gramme",
+            "0,1 gramme",
+            "10 grammes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Chez l’Homme, la glycémie normale est d’environ 1 gramme de glucose par litre de sang."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q2",
@@ -1082,29 +1053,26 @@ export const SVT_1ERE_A_L09_MISE_EN_RESERVE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q4",
-          "type": "mcq",
-          "prompt": "Les cellules alpha des îlots de Langerhans produisent :",
+          "type": "fill_words",
+          "prompt": "Les cellules alpha des îlots de Langerhans produisent le ___.",
           "options": [
-            "Le glucagon",
-            "L'insuline",
-            "Le glycogène",
-            "Aucune hormone"
+            "glucagon",
+            "glycogène",
+            "cortisol"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les cellules alpha produisent le glucagon ; ce sont les cellules bêta qui produisent l'insuline."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q5",
-          "type": "mcq",
-          "prompt": "En l'absence d'insuline, il se produit :",
+          "type": "true_false",
+          "prompt": "En l’absence d’insuline, la glycémie baisse fortement : c’est le diabète.",
           "options": [
-            "Un stockage excessif du glucose",
-            "Une hypoglycémie permanente",
-            "La disparition du glucose sanguin",
-            "Une augmentation exagérée de la glycémie : le diabète"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Interprétation de la partie II."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : sans insuline, la glycémie augmente exagérément ; c’est cette hyperglycémie qui caractérise le diabète."
         },
         {
           "id": "premiere_a1_svt_l09_mise_en_reserve_nutriments_p04_q6",

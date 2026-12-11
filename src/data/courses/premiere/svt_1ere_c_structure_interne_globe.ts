@@ -41,16 +41,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Séisme et volcan : manifestations des activités internes du globe terrestre.\nLeurs conséquences s’observent à l’œil nu : bâtiments détruits, fissures, coulées de laves.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q1",
-            "type": "mcq",
-            "prompt": "Les activités internes du globe se manifestent notamment par :",
+            "type": "true_false",
+            "prompt": "Les activités internes du globe se manifestent notamment par les séismes et les volcans.",
             "options": [
-              "Les séismes et les volcans",
-              "Uniquement la pluie et le vent",
-              "La seule érosion des rivières",
-              "La rotation de la Lune"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les séismes et les volcans sont les manifestations visibles de l’activité interne de la Terre."
+            "explanation": "Vrai : ces manifestations peuvent causer des pertes en vies humaines, animales et végétales."
           }
         },
         {
@@ -83,16 +81,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "Au cours de l’éruption volcanique, trois types de produits sont rejetés.\nCe sont les produits solides, les produits liquides et les produits gazeux.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q3",
-            "type": "mcq",
-            "prompt": "Les fumerolles rejetées par un volcan sont des produits :",
+            "type": "fill_words",
+            "prompt": "Les fumerolles rejetées par un volcan sont des produits ___.",
             "options": [
-              "Minéraux cristallisés",
-              "Gazeux",
-              "Solides",
-              "Liquides"
+              "gazeux",
+              "liquides",
+              "solides"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les fumerolles sont des produits gazeux ; les cendres et bombes sont solides, les coulées de laves liquides."
+            "correctAnswerIndex": 0,
+            "explanation": "Les fumerolles sont des gaz qui s’échappent du volcan ; les coulées de lave sont les produits liquides."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Coulée de laves : produit liquide rejeté lors d’une éruption volcanique.\nLes bombes volcaniques et les cendres sont, elles, des produits solides.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q4",
-            "type": "mcq",
-            "prompt": "Les coulées de laves correspondent aux produits :",
+            "type": "fill_words",
+            "prompt": "Les coulées de lave correspondent aux produits ___ d’un volcan.",
             "options": [
-              "Gazeux",
-              "Solides",
-              "Aqueux de pluie",
-              "Liquides"
+              "liquides",
+              "gazeux",
+              "solides"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La coulée de laves est un produit liquide de l’éruption."
+            "correctAnswerIndex": 0,
+            "explanation": "La lave est de la roche fondue qui s’écoule à l’état liquide, puis se solidifie en refroidissant."
           }
         },
         {
@@ -194,16 +190,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q1",
-          "type": "mcq",
-          "prompt": "Les activités internes du globe se manifestent notamment par :",
+          "type": "true_false",
+          "prompt": "Les activités internes du globe se manifestent notamment par les séismes et les volcans.",
           "options": [
-            "Les séismes et les volcans",
-            "Uniquement la pluie et le vent",
-            "La seule érosion des rivières",
-            "La rotation de la Lune"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les séismes et les volcans sont les manifestations visibles de l’activité interne de la Terre."
+          "explanation": "Vrai : ces manifestations peuvent causer des pertes en vies humaines, animales et végétales."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q2",
@@ -220,29 +214,27 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q3",
-          "type": "mcq",
-          "prompt": "Les fumerolles rejetées par un volcan sont des produits :",
+          "type": "fill_words",
+          "prompt": "Les fumerolles rejetées par un volcan sont des produits ___.",
           "options": [
-            "Minéraux cristallisés",
-            "Gazeux",
-            "Solides",
-            "Liquides"
+            "gazeux",
+            "liquides",
+            "solides"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les fumerolles sont des produits gazeux ; les cendres et bombes sont solides, les coulées de laves liquides."
+          "correctAnswerIndex": 0,
+          "explanation": "Les fumerolles sont des gaz qui s’échappent du volcan ; les coulées de lave sont les produits liquides."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q4",
-          "type": "mcq",
-          "prompt": "Les coulées de laves correspondent aux produits :",
+          "type": "fill_words",
+          "prompt": "Les coulées de lave correspondent aux produits ___ d’un volcan.",
           "options": [
-            "Gazeux",
-            "Solides",
-            "Aqueux de pluie",
-            "Liquides"
+            "liquides",
+            "gazeux",
+            "solides"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La coulée de laves est un produit liquide de l’éruption."
+          "correctAnswerIndex": 0,
+          "explanation": "La lave est de la roche fondue qui s’écoule à l’état liquide, puis se solidifie en refroidissant."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p01_q5",
@@ -324,16 +316,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Sismogramme : enregistrement des ondes émises par un séisme, obtenu avec un sismographe.\nIl présente les ondes P, S et L, d’amplitudes et de durées différentes.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q1",
-            "type": "mcq",
-            "prompt": "Le sismogramme est :",
+            "type": "fill_words",
+            "prompt": "L’enregistrement des ondes émises par un séisme s’appelle un ___.",
             "options": [
-              "La définition d’une faille",
-              "Une force d’extension",
-              "La rupture d’une roche",
-              "L’enregistrement des ondes émises par un séisme"
+              "sismogramme",
+              "hodographe",
+              "épicentre"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le sismogramme est l’enregistrement des ondes émises par un séisme."
+            "correctAnswerIndex": 0,
+            "explanation": "Le sismographe enregistre les ondes sismiques ; le document obtenu est le sismogramme."
           }
         },
         {
@@ -345,16 +336,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "L’onde P est la première enregistrée et la plus rapide.\nElle se propage dans les solides et les liquides et déplace les particules dans le même sens que sa propagation : c’est une onde de compression.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q2",
-            "type": "mcq",
-            "prompt": "L’onde P se propage :",
+            "type": "true_false",
+            "prompt": "L’onde P se propage uniquement dans les milieux solides.",
             "options": [
-              "Uniquement dans les liquides",
-              "Dans les milieux solides et liquides",
-              "Uniquement en surface",
-              "Uniquement dans les solides"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les ondes P, ondes de compression, se propagent dans les milieux solides et liquides."
+            "explanation": "Faux : l’onde P se propage dans les solides et dans les liquides ; c’est l’onde S qui ne traverse pas les liquides."
           }
         },
         {
@@ -429,16 +418,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "Exemple de mesure : l’intensité ou l’énergie libérée par un séisme est la magnitude.\nElle se calcule en fonction de l’amplitude maximale des secousses et se mesure à partir de l’échelle de Richter.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q6",
-            "type": "mcq",
-            "prompt": "La magnitude d’un séisme se mesure à partir de :",
+            "type": "fill_words",
+            "prompt": "La magnitude d’un séisme se mesure sur l’échelle de ___.",
             "options": [
-              "Le nombre d’habitations détruites",
-              "L’échelle des températures",
-              "La profondeur du foyer seule",
-              "L’échelle de Richter"
+              "Richter",
+              "Celsius",
+              "Mohs"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La magnitude se mesure à partir de l’échelle de Richter."
+            "correctAnswerIndex": 0,
+            "explanation": "L’échelle de Richter mesure la magnitude, c’est-à-dire l’énergie libérée par le séisme."
           }
         },
         {
@@ -477,29 +465,26 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q1",
-          "type": "mcq",
-          "prompt": "Le sismogramme est :",
+          "type": "fill_words",
+          "prompt": "L’enregistrement des ondes émises par un séisme s’appelle un ___.",
           "options": [
-            "La définition d’une faille",
-            "Une force d’extension",
-            "La rupture d’une roche",
-            "L’enregistrement des ondes émises par un séisme"
+            "sismogramme",
+            "hodographe",
+            "épicentre"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le sismogramme est l’enregistrement des ondes émises par un séisme."
+          "correctAnswerIndex": 0,
+          "explanation": "Le sismographe enregistre les ondes sismiques ; le document obtenu est le sismogramme."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q2",
-          "type": "mcq",
-          "prompt": "L’onde P se propage :",
+          "type": "true_false",
+          "prompt": "L’onde P se propage uniquement dans les milieux solides.",
           "options": [
-            "Uniquement dans les liquides",
-            "Dans les milieux solides et liquides",
-            "Uniquement en surface",
-            "Uniquement dans les solides"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les ondes P, ondes de compression, se propagent dans les milieux solides et liquides."
+          "explanation": "Faux : l’onde P se propage dans les solides et dans les liquides ; c’est l’onde S qui ne traverse pas les liquides."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q3",
@@ -542,16 +527,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_q6",
-          "type": "mcq",
-          "prompt": "La magnitude d’un séisme se mesure à partir de :",
+          "type": "fill_words",
+          "prompt": "La magnitude d’un séisme se mesure sur l’échelle de ___.",
           "options": [
-            "Le nombre d’habitations détruites",
-            "L’échelle des températures",
-            "La profondeur du foyer seule",
-            "L’échelle de Richter"
+            "Richter",
+            "Celsius",
+            "Mohs"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La magnitude se mesure à partir de l’échelle de Richter."
+          "correctAnswerIndex": 0,
+          "explanation": "L’échelle de Richter mesure la magnitude, c’est-à-dire l’énergie libérée par le séisme."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p02_relier",
@@ -628,16 +612,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "L’hodographe de l’onde L est une droite.\nSa vitesse de propagation est donc constante.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q2",
-            "type": "mcq",
-            "prompt": "Si l’hodographe est une droite, la vitesse est :",
+            "type": "fill_words",
+            "prompt": "Si l’hodographe d’une onde est une droite, sa vitesse est ___.",
             "options": [
-              "Constante",
-              "Décroissante",
-              "Nulle",
-              "Croissante"
+              "constante",
+              "croissante",
+              "nulle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’analyse de l’expérience 1 associe hodographe droit et vitesse constante pour l’onde L."
+            "explanation": "Une droite signifie que la distance parcourue est proportionnelle au temps : la vitesse ne change pas."
           }
         },
         {
@@ -670,16 +653,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Milieu homogène : milieu qui a les mêmes propriétés physiques.\n• Milieu hétérogène : milieu qui n’a pas les mêmes propriétés physiques.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q4",
-            "type": "mcq",
-            "prompt": "La constance de la vitesse des ondes L s’explique parce qu’elles se propagent dans :",
+            "type": "true_false",
+            "prompt": "Les ondes L ont une vitesse constante, car elles se propagent dans un milieu homogène.",
             "options": [
-              "Un milieu liquide",
-              "Un milieu homogène",
-              "Le noyau interne",
-              "Un milieu vide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation indique que les couches superficielles, homogènes, donnent une vitesse constante aux ondes L."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elles se propagent dans les couches superficielles du globe, qui sont homogènes."
           }
         },
         {
@@ -691,16 +672,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "Piège : la vitesse des ondes n’est pas une constante universelle.\nElle dépend de la nature du milieu traversé et augmente dans des milieux de plus en plus denses.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q5",
-            "type": "mcq",
-            "prompt": "L’augmentation des vitesses de P et S montre que les milieux traversés sont :",
+            "type": "fill_words",
+            "prompt": "L’augmentation des vitesses des ondes P et S montre que les milieux traversés sont de plus en plus ___.",
             "options": [
-              "De plus en plus denses",
-              "Toujours liquides",
-              "Sans aucune propriété physique",
-              "De moins en moins denses"
+              "denses",
+              "liquides",
+              "légers"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’interprétation conclut que des vitesses croissantes signalent des milieux de plus en plus denses."
+            "explanation": "Les ondes P et S vont de plus en plus vite en profondeur, car elles traversent des roches de plus en plus denses."
           }
         },
         {
@@ -773,16 +753,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q2",
-          "type": "mcq",
-          "prompt": "Si l’hodographe est une droite, la vitesse est :",
+          "type": "fill_words",
+          "prompt": "Si l’hodographe d’une onde est une droite, sa vitesse est ___.",
           "options": [
-            "Constante",
-            "Décroissante",
-            "Nulle",
-            "Croissante"
+            "constante",
+            "croissante",
+            "nulle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’analyse de l’expérience 1 associe hodographe droit et vitesse constante pour l’onde L."
+          "explanation": "Une droite signifie que la distance parcourue est proportionnelle au temps : la vitesse ne change pas."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q3",
@@ -799,29 +778,26 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q4",
-          "type": "mcq",
-          "prompt": "La constance de la vitesse des ondes L s’explique parce qu’elles se propagent dans :",
+          "type": "true_false",
+          "prompt": "Les ondes L ont une vitesse constante, car elles se propagent dans un milieu homogène.",
           "options": [
-            "Un milieu liquide",
-            "Un milieu homogène",
-            "Le noyau interne",
-            "Un milieu vide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation indique que les couches superficielles, homogènes, donnent une vitesse constante aux ondes L."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elles se propagent dans les couches superficielles du globe, qui sont homogènes."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q5",
-          "type": "mcq",
-          "prompt": "L’augmentation des vitesses de P et S montre que les milieux traversés sont :",
+          "type": "fill_words",
+          "prompt": "L’augmentation des vitesses des ondes P et S montre que les milieux traversés sont de plus en plus ___.",
           "options": [
-            "De plus en plus denses",
-            "Toujours liquides",
-            "Sans aucune propriété physique",
-            "De moins en moins denses"
+            "denses",
+            "liquides",
+            "légers"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’interprétation conclut que des vitesses croissantes signalent des milieux de plus en plus denses."
+          "explanation": "Les ondes P et S vont de plus en plus vite en profondeur, car elles traversent des roches de plus en plus denses."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p03_q6",
@@ -890,16 +866,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Croûte ou écorce terrestre : première couche traversée par les ondes, de plus en plus dense de 0 à 70 km.\nElle mesure 70 km sous les continents et 6 à 7 km sous les océans.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q1",
-            "type": "mcq",
-            "prompt": "L’épaisseur de la croûte sous les océans est de :",
+            "type": "fill_words",
+            "prompt": "Sous les océans, la croûte a une épaisseur de ___.",
             "options": [
-              "70 km",
               "6 à 7 km",
-              "2900 km",
-              "5100 km"
+              "70 km",
+              "2 900 km"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation donne 70 km sous les continents et 6 à 7 km sous les océans."
+            "correctAnswerIndex": 0,
+            "explanation": "La croûte océanique est mince : 6 à 7 km seulement."
           }
         },
         {
@@ -932,16 +907,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Discontinuité de Mohorovicic : limite entre la croûte terrestre et le manteau, à 70 km de profondeur.\nElle est révélée par la chute brutale de vitesse.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q3",
-            "type": "mcq",
-            "prompt": "La discontinuité de Mohorovicic sépare :",
+            "type": "fill_words",
+            "prompt": "La discontinuité de ___ sépare la croûte et le manteau.",
             "options": [
-              "Le manteau supérieur et l’asthénosphère seulement",
-              "Le noyau externe et le noyau interne",
-              "La croûte et le manteau",
-              "Les deux hémisphères"
+              "Mohorovicic",
+              "Gutenberg",
+              "Lehmann"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La discontinuité de Mohorovicic sépare la croûte du manteau."
+            "correctAnswerIndex": 0,
+            "explanation": "La discontinuité de Mohorovicic (le « Moho ») sépare la croûte du manteau ; celle de Gutenberg sépare le manteau du noyau."
           }
         },
         {
@@ -953,16 +927,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "Le manteau supérieur va de 70 km à 750 km.\nUne petite partie supérieure du manteau supérieur forme avec la croûte la lithosphère, et sa partie inférieure visqueuse est l’asthénosphère.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q4",
-            "type": "mcq",
-            "prompt": "La lithosphère est formée par :",
+            "type": "true_false",
+            "prompt": "La lithosphère est formée uniquement par la croûte.",
             "options": [
-              "La croûte et une petite partie supérieure du manteau supérieur",
-              "Le noyau et le manteau inférieur",
-              "La croûte seule sans manteau",
-              "Uniquement l’asthénosphère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La lithosphère réunit la croûte et une petite partie supérieure du manteau supérieur."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle comprend la croûte et une petite partie supérieure du manteau supérieur."
           }
         },
         {
@@ -1043,16 +1015,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q1",
-          "type": "mcq",
-          "prompt": "L’épaisseur de la croûte sous les océans est de :",
+          "type": "fill_words",
+          "prompt": "Sous les océans, la croûte a une épaisseur de ___.",
           "options": [
-            "70 km",
             "6 à 7 km",
-            "2900 km",
-            "5100 km"
+            "70 km",
+            "2 900 km"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation donne 70 km sous les continents et 6 à 7 km sous les océans."
+          "correctAnswerIndex": 0,
+          "explanation": "La croûte océanique est mince : 6 à 7 km seulement."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q2",
@@ -1069,29 +1040,26 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q3",
-          "type": "mcq",
-          "prompt": "La discontinuité de Mohorovicic sépare :",
+          "type": "fill_words",
+          "prompt": "La discontinuité de ___ sépare la croûte et le manteau.",
           "options": [
-            "Le manteau supérieur et l’asthénosphère seulement",
-            "Le noyau externe et le noyau interne",
-            "La croûte et le manteau",
-            "Les deux hémisphères"
+            "Mohorovicic",
+            "Gutenberg",
+            "Lehmann"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La discontinuité de Mohorovicic sépare la croûte du manteau."
+          "correctAnswerIndex": 0,
+          "explanation": "La discontinuité de Mohorovicic (le « Moho ») sépare la croûte du manteau ; celle de Gutenberg sépare le manteau du noyau."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q4",
-          "type": "mcq",
-          "prompt": "La lithosphère est formée par :",
+          "type": "true_false",
+          "prompt": "La lithosphère est formée uniquement par la croûte.",
           "options": [
-            "La croûte et une petite partie supérieure du manteau supérieur",
-            "Le noyau et le manteau inférieur",
-            "La croûte seule sans manteau",
-            "Uniquement l’asthénosphère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La lithosphère réunit la croûte et une petite partie supérieure du manteau supérieur."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle comprend la croûte et une petite partie supérieure du manteau supérieur."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p04_q5",
@@ -1173,16 +1141,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Discontinuité de Gutenberg : limite à 2900 km de profondeur entre le manteau et le noyau.\nElle est marquée par une chute brutale des vitesses.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q1",
-            "type": "mcq",
-            "prompt": "La discontinuité de Gutenberg se situe à :",
+            "type": "fill_words",
+            "prompt": "La discontinuité de Gutenberg se situe à ___ de profondeur.",
             "options": [
-              "2900 km",
+              "2 900 km",
               "70 km",
-              "750 km",
-              "5100 km"
+              "5 100 km"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La discontinuité de Gutenberg se situe à 2900 km, au passage du manteau au noyau."
+            "explanation": "À 2 900 km, la discontinuité de Gutenberg sépare le manteau du noyau externe."
           }
         },
         {
@@ -1215,16 +1182,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "• Noyau externe : couche de 2900 km à 5100 km où la vitesse des ondes P augmente progressivement.\nLes ondes S n’y sont plus transmises : il est liquide.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q3",
-            "type": "mcq",
-            "prompt": "Le noyau externe est :",
+            "type": "fill_words",
+            "prompt": "Le noyau externe du globe est ___.",
             "options": [
-              "Homogène et froid",
-              "Liquide",
-              "Solide",
-              "Gazeux"
+              "liquide",
+              "solide",
+              "gazeux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les ondes S ne traversent pas les liquides : leur disparition montre que le noyau externe est liquide."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ondes S, qui ne traversent pas les liquides, disparaissent à 2 900 km : le noyau externe est donc liquide."
           }
         },
         {
@@ -1257,16 +1223,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
           "paragraphText": "Piège : tout le noyau n’est pas liquide.\nDans le noyau interne, les ondes S réapparaissent, signe d’un milieu solide, et les vitesses restent constantes car la couche est homogène.",
           "exercise": {
             "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q5",
-            "type": "mcq",
-            "prompt": "La réapparition des ondes S dans le noyau interne indique qu’il est :",
+            "type": "true_false",
+            "prompt": "La réapparition des ondes S dans le noyau interne indique qu’il est solide.",
             "options": [
-              "Gazeux",
-              "Vide",
-              "Solide",
-              "Liquide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les ondes S réapparaissent dans le noyau interne, ou graine : il est solide."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce noyau interne solide est aussi appelé la graine."
           }
         },
         {
@@ -1326,16 +1290,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q1",
-          "type": "mcq",
-          "prompt": "La discontinuité de Gutenberg se situe à :",
+          "type": "fill_words",
+          "prompt": "La discontinuité de Gutenberg se situe à ___ de profondeur.",
           "options": [
-            "2900 km",
+            "2 900 km",
             "70 km",
-            "750 km",
-            "5100 km"
+            "5 100 km"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La discontinuité de Gutenberg se situe à 2900 km, au passage du manteau au noyau."
+          "explanation": "À 2 900 km, la discontinuité de Gutenberg sépare le manteau du noyau externe."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q2",
@@ -1352,16 +1315,15 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q3",
-          "type": "mcq",
-          "prompt": "Le noyau externe est :",
+          "type": "fill_words",
+          "prompt": "Le noyau externe du globe est ___.",
           "options": [
-            "Homogène et froid",
-            "Liquide",
-            "Solide",
-            "Gazeux"
+            "liquide",
+            "solide",
+            "gazeux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les ondes S ne traversent pas les liquides : leur disparition montre que le noyau externe est liquide."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ondes S, qui ne traversent pas les liquides, disparaissent à 2 900 km : le noyau externe est donc liquide."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q4",
@@ -1378,16 +1340,14 @@ export const SVT_1ERE_C_L01_STRUCTURE_INTERNE_GLOBE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q5",
-          "type": "mcq",
-          "prompt": "La réapparition des ondes S dans le noyau interne indique qu’il est :",
+          "type": "true_false",
+          "prompt": "La réapparition des ondes S dans le noyau interne indique qu’il est solide.",
           "options": [
-            "Gazeux",
-            "Vide",
-            "Solide",
-            "Liquide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les ondes S réapparaissent dans le noyau interne, ou graine : il est solide."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce noyau interne solide est aussi appelé la graine."
         },
         {
           "id": "premiere_c_svt_l01_structure_interne_globe_terrestre_p05_q6",

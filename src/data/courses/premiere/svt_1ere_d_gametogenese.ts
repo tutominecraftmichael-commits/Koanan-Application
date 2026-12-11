@@ -42,16 +42,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Les phases de la spermatogenèse sont : la phase de multiplication, la phase d’accroissement, la phase de maturation et la phase de différenciation.\nElle se déroule de façon continue à partir de la puberté.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p01_q1",
-            "type": "mcq",
-            "prompt": "La spermatogenèse comporte :",
+            "type": "true_false",
+            "prompt": "La spermatogenèse comporte quatre phases : multiplication, accroissement, maturation et différenciation.",
             "options": [
-              "Trois phases, de façon discontinue",
-              "Quatre phases : multiplication, accroissement, maturation et différenciation",
-              "Deux phases seulement",
-              "Une seule mitose"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultats de la leçon : quatre phases pour la spermatogenèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ovogenèse, elle, n’en comporte que trois, car elle n’a pas de phase de différenciation."
           }
         },
         {
@@ -63,16 +61,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Au cours de la phase de multiplication, les spermatogonies à 2n chromosomes, à la périphérie de chaque tube séminifère, se divisent par mitose.\nChacune donne deux spermatogonies, puis plusieurs spermatogonies filles.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p01_q2",
-            "type": "mcq",
-            "prompt": "Pendant la multiplication, les spermatogonies se divisent par :",
+            "type": "fill_words",
+            "prompt": "Pendant la phase de multiplication, les spermatogonies se divisent par ___.",
             "options": [
-              "Méiose",
-              "Mitose",
-              "Fécondation",
-              "Bourgeonnement du corps jaune"
+              "mitose",
+              "méiose",
+              "bourgeonnement"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que les spermatogonies se divisent par mitose pendant la multiplication."
+            "correctAnswerIndex": 0,
+            "explanation": "La multiplication se fait par mitoses : les spermatogonies restent diploïdes."
           }
         },
         {
@@ -126,16 +123,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "La spermatogenèse se déroule de façon continue à partir de la puberté.\nC’est une différence majeure avec l’ovogenèse, qui est discontinue.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p01_q5",
-            "type": "mcq",
-            "prompt": "La spermatogenèse se déroule :",
+            "type": "fill_words",
+            "prompt": "Chez le mâle, la spermatogenèse se déroule de façon ___ à partir de la puberté.",
             "options": [
-              "De façon discontinue, avant la naissance",
-              "De façon continue à partir de la puberté",
-              "Uniquement pendant la vie embryonnaire",
-              "Par cycles de vingt-huit jours"
+              "continue",
+              "discontinue",
+              "saisonnière"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse de la leçon : la spermatogenèse est continue à partir de la puberté."
+            "correctAnswerIndex": 0,
+            "explanation": "La production de spermatozoïdes ne s’arrête pas : elle est continue à partir de la puberté."
           }
         },
         {
@@ -174,29 +170,26 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l03_gametogenese_p01_q1",
-          "type": "mcq",
-          "prompt": "La spermatogenèse comporte :",
+          "type": "true_false",
+          "prompt": "La spermatogenèse comporte quatre phases : multiplication, accroissement, maturation et différenciation.",
           "options": [
-            "Trois phases, de façon discontinue",
-            "Quatre phases : multiplication, accroissement, maturation et différenciation",
-            "Deux phases seulement",
-            "Une seule mitose"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultats de la leçon : quatre phases pour la spermatogenèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ovogenèse, elle, n’en comporte que trois, car elle n’a pas de phase de différenciation."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p01_q2",
-          "type": "mcq",
-          "prompt": "Pendant la multiplication, les spermatogonies se divisent par :",
+          "type": "fill_words",
+          "prompt": "Pendant la phase de multiplication, les spermatogonies se divisent par ___.",
           "options": [
-            "Méiose",
-            "Mitose",
-            "Fécondation",
-            "Bourgeonnement du corps jaune"
+            "mitose",
+            "méiose",
+            "bourgeonnement"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que les spermatogonies se divisent par mitose pendant la multiplication."
+          "correctAnswerIndex": 0,
+          "explanation": "La multiplication se fait par mitoses : les spermatogonies restent diploïdes."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p01_q3",
@@ -226,16 +219,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p01_q5",
-          "type": "mcq",
-          "prompt": "La spermatogenèse se déroule :",
+          "type": "fill_words",
+          "prompt": "Chez le mâle, la spermatogenèse se déroule de façon ___ à partir de la puberté.",
           "options": [
-            "De façon discontinue, avant la naissance",
-            "De façon continue à partir de la puberté",
-            "Uniquement pendant la vie embryonnaire",
-            "Par cycles de vingt-huit jours"
+            "continue",
+            "discontinue",
+            "saisonnière"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse de la leçon : la spermatogenèse est continue à partir de la puberté."
+          "correctAnswerIndex": 0,
+          "explanation": "La production de spermatozoïdes ne s’arrête pas : elle est continue à partir de la puberté."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p01_relier",
@@ -312,16 +304,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "L’ovogenèse commence dans l’ovaire embryonnaire, avant la naissance, puis s’arrête avant la naissance.\nAprès une longue période de repos, elle reprend à partir de la puberté.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p02_q2",
-            "type": "mcq",
-            "prompt": "L’ovogenèse commence :",
+            "type": "fill_words",
+            "prompt": "L’ovogenèse commence dans l’ovaire ___, avant la naissance.",
             "options": [
-              "À la puberté seulement",
-              "Dans l’ovaire embryonnaire, avant la naissance, puis reprend à la puberté après un repos",
-              "À la ménopause",
-              "Après la fécondation"
+              "embryonnaire",
+              "adulte",
+              "ménopausé"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon décrit un début embryonnaire, un arrêt avant la naissance et une reprise à la puberté."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ovogenèse débute avant la naissance, s’interrompt par une longue période de repos, puis reprend à la puberté."
           }
         },
         {
@@ -333,16 +324,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Durant l’accroissement, chaque ovogonie fille subit un important accroissement de volume par accumulation de réserves nutritives.\nElle devient un ovocyte de premier ordre ou ovocyte I, entouré de cellules folliculaires dans un follicule primordial.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p02_q3",
-            "type": "mcq",
-            "prompt": "Pendant l’accroissement, l’ovogonie fille devient un ovocyte I grâce à :",
+            "type": "fill_words",
+            "prompt": "Pendant l’accroissement, l’ovogonie accumule des réserves ___ et devient un ovocyte I.",
             "options": [
-              "Une division réductionnelle",
-              "L’accumulation de réserves nutritives, avec un important accroissement de volume",
-              "Un crossing-over",
-              "Une fécondation"
+              "nutritives",
+              "gazeuses",
+              "radioactives"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation de la leçon attribue l’accroissement à l’accumulation de réserves nutritives."
+            "correctAnswerIndex": 0,
+            "explanation": "En accumulant des réserves nutritives, l’ovogonie augmente beaucoup de volume et devient un ovocyte I."
           }
         },
         {
@@ -375,16 +365,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer la continuité à l’ovogenèse.\nLa spermatogenèse est continue depuis la puberté ; l’ovogenèse est discontinue, avec un stock formé avant la naissance.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p02_q5",
-            "type": "mcq",
-            "prompt": "Le déroulement discontinu, avec période de repos, caractérise :",
+            "type": "true_false",
+            "prompt": "Le déroulement discontinu, avec une période de repos, caractérise la spermatogenèse.",
             "options": [
-              "La spermatogenèse",
-              "La spermiogenèse",
-              "L’ovogenèse",
-              "La multiplication des spermatogonies"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Conclusion de la leçon : l’ovogenèse se déroule de façon discontinue, la spermatogenèse de façon continue."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il caractérise l’ovogenèse ; la spermatogenèse est continue à partir de la puberté."
           }
         },
         {
@@ -436,29 +424,27 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p02_q2",
-          "type": "mcq",
-          "prompt": "L’ovogenèse commence :",
+          "type": "fill_words",
+          "prompt": "L’ovogenèse commence dans l’ovaire ___, avant la naissance.",
           "options": [
-            "À la puberté seulement",
-            "Dans l’ovaire embryonnaire, avant la naissance, puis reprend à la puberté après un repos",
-            "À la ménopause",
-            "Après la fécondation"
+            "embryonnaire",
+            "adulte",
+            "ménopausé"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon décrit un début embryonnaire, un arrêt avant la naissance et une reprise à la puberté."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ovogenèse débute avant la naissance, s’interrompt par une longue période de repos, puis reprend à la puberté."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p02_q3",
-          "type": "mcq",
-          "prompt": "Pendant l’accroissement, l’ovogonie fille devient un ovocyte I grâce à :",
+          "type": "fill_words",
+          "prompt": "Pendant l’accroissement, l’ovogonie accumule des réserves ___ et devient un ovocyte I.",
           "options": [
-            "Une division réductionnelle",
-            "L’accumulation de réserves nutritives, avec un important accroissement de volume",
-            "Un crossing-over",
-            "Une fécondation"
+            "nutritives",
+            "gazeuses",
+            "radioactives"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation de la leçon attribue l’accroissement à l’accumulation de réserves nutritives."
+          "correctAnswerIndex": 0,
+          "explanation": "En accumulant des réserves nutritives, l’ovogonie augmente beaucoup de volume et devient un ovocyte I."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p02_q4",
@@ -475,16 +461,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p02_q5",
-          "type": "mcq",
-          "prompt": "Le déroulement discontinu, avec période de repos, caractérise :",
+          "type": "true_false",
+          "prompt": "Le déroulement discontinu, avec une période de repos, caractérise la spermatogenèse.",
           "options": [
-            "La spermatogenèse",
-            "La spermiogenèse",
-            "L’ovogenèse",
-            "La multiplication des spermatogonies"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Conclusion de la leçon : l’ovogenèse se déroule de façon discontinue, la spermatogenèse de façon continue."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il caractérise l’ovogenèse ; la spermatogenèse est continue à partir de la puberté."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p02_relier",
@@ -561,16 +545,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "On obtient quatre spermatides haploïdes à partir d’un spermatocyte I diploïde grâce à la méiose.\nLes quatre spermatides, de taille égale, donneront quatre spermatozoïdes.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p03_q2",
-            "type": "mcq",
-            "prompt": "À partir d’un spermatocyte I, la méiose donne :",
+            "type": "true_false",
+            "prompt": "À partir d’un spermatocyte I, la méiose donne quatre spermatides haploïdes de taille égale.",
             "options": [
-              "Un seul spermatozoïde",
-              "Deux spermatides",
-              "Quatre spermatides haploïdes de taille égale",
-              "Quatre spermatogonies diploïdes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Résultat de la leçon : quatre spermatides à partir d’un spermatocyte I."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chez la femelle, au contraire, on n’obtient qu’un ovule et des globules polaires."
           }
         },
         {
@@ -582,16 +564,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "À partir d’un ovocyte I diploïde, grâce à la méiose, on obtient un ovule haploïde et deux globules polaires haploïdes.\nLes divisions sont inégales : seule la grosse cellule poursuit utilement la gamétogenèse.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p03_q3",
-            "type": "mcq",
-            "prompt": "À partir d’un ovocyte I, la méiose donne :",
+            "type": "fill_words",
+            "prompt": "À partir d’un ovocyte I, la méiose donne un ovule et deux globules ___.",
             "options": [
-              "Quatre ovules égaux",
-              "Un ovule et deux globules polaires",
-              "Deux ovules et un globule",
-              "Un ovocyte II diploïde"
+              "polaires",
+              "rouges",
+              "blancs"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultat de la leçon pour l’ovogenèse : un ovule et deux globules polaires."
+            "correctAnswerIndex": 0,
+            "explanation": "Les divisions de l’ovogenèse sont inégales : un seul ovule, gros et riche en réserves, et deux petits globules polaires."
           }
         },
         {
@@ -603,16 +584,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "À partir de cellules diploïdes, la méiose permet d’obtenir des cellules haploïdes appelées gamètes.\nLa première division est dite réductionnelle parce qu’elle réduit de moitié le nombre de chromosomes.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p03_q4",
-            "type": "mcq",
-            "prompt": "La division réductionnelle est ainsi appelée parce qu’elle :",
+            "type": "fill_words",
+            "prompt": "La première division de la méiose est dite ___, car elle réduit de moitié le nombre de chromosomes.",
             "options": [
-              "Double le nombre de chromosomes",
-              "Réduit de moitié le nombre de chromosomes, du stade diploïde au stade haploïde",
-              "Conserve exactement le même nombre",
-              "Supprime tous les chromosomes"
+              "réductionnelle",
+              "équationnelle",
+              "conforme"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation de la leçon : la première division réduit le nombre de chromosomes de moitié."
+            "correctAnswerIndex": 0,
+            "explanation": "La division réductionnelle fait passer du stade diploïde (2n) au stade haploïde (n) ; la division équationnelle, ensuite, conserve n chromosomes."
           }
         },
         {
@@ -685,42 +665,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p03_q2",
-          "type": "mcq",
-          "prompt": "À partir d’un spermatocyte I, la méiose donne :",
+          "type": "true_false",
+          "prompt": "À partir d’un spermatocyte I, la méiose donne quatre spermatides haploïdes de taille égale.",
           "options": [
-            "Un seul spermatozoïde",
-            "Deux spermatides",
-            "Quatre spermatides haploïdes de taille égale",
-            "Quatre spermatogonies diploïdes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Résultat de la leçon : quatre spermatides à partir d’un spermatocyte I."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chez la femelle, au contraire, on n’obtient qu’un ovule et des globules polaires."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p03_q3",
-          "type": "mcq",
-          "prompt": "À partir d’un ovocyte I, la méiose donne :",
+          "type": "fill_words",
+          "prompt": "À partir d’un ovocyte I, la méiose donne un ovule et deux globules ___.",
           "options": [
-            "Quatre ovules égaux",
-            "Un ovule et deux globules polaires",
-            "Deux ovules et un globule",
-            "Un ovocyte II diploïde"
+            "polaires",
+            "rouges",
+            "blancs"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultat de la leçon pour l’ovogenèse : un ovule et deux globules polaires."
+          "correctAnswerIndex": 0,
+          "explanation": "Les divisions de l’ovogenèse sont inégales : un seul ovule, gros et riche en réserves, et deux petits globules polaires."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p03_q4",
-          "type": "mcq",
-          "prompt": "La division réductionnelle est ainsi appelée parce qu’elle :",
+          "type": "fill_words",
+          "prompt": "La première division de la méiose est dite ___, car elle réduit de moitié le nombre de chromosomes.",
           "options": [
-            "Double le nombre de chromosomes",
-            "Réduit de moitié le nombre de chromosomes, du stade diploïde au stade haploïde",
-            "Conserve exactement le même nombre",
-            "Supprime tous les chromosomes"
+            "réductionnelle",
+            "équationnelle",
+            "conforme"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation de la leçon : la première division réduit le nombre de chromosomes de moitié."
+          "correctAnswerIndex": 0,
+          "explanation": "La division réductionnelle fait passer du stade diploïde (2n) au stade haploïde (n) ; la division équationnelle, ensuite, conserve n chromosomes."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p03_q5",
@@ -790,16 +766,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "En prophase de première division, les chromosomes homologues s’apparient sur toute leur longueur.\nOn obtient des paires d’homologues appelées bivalents.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p04_q1",
-            "type": "mcq",
-            "prompt": "En prophase de première division, les chromosomes homologues :",
+            "type": "fill_words",
+            "prompt": "En prophase de première division, les chromosomes homologues s’apparient pour former des ___.",
             "options": [
-              "Se séparent immédiatement",
-              "S’apparient sur toute leur longueur pour former des bivalents",
-              "Disparaissent",
-              "Se placent sur le plan équatorial"
+              "bivalents",
+              "gamètes",
+              "centromères"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la leçon : appariement des homologues en bivalents en prophase I."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque bivalent est formé de deux chromosomes homologues appariés sur toute leur longueur."
           }
         },
         {
@@ -832,16 +807,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "En anaphase de première division, les deux chromosomes homologues de chaque bivalent se séparent et migrent chacun vers un pôle.\nIl n’y a pas division des centromères : chaque chromosome reste à deux chromatides.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p04_q3",
-            "type": "mcq",
-            "prompt": "En anaphase de première division, il y a :",
+            "type": "true_false",
+            "prompt": "En anaphase de première division, les centromères se clivent et les chromatides sœurs se séparent.",
             "options": [
-              "Clivage de tous les centromères",
-              "Séparation des chromosomes homologues, sans division des centromères",
-              "Fécondation des gamètes",
-              "Formation des globules polaires seulement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon précise : migration des homologues sans division des centromères."
+            "explanation": "Faux : en anaphase I, ce sont les chromosomes homologues qui se séparent, sans division des centromères."
           }
         },
         {
@@ -853,16 +826,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "À l’anaphase de deuxième division, le clivage de tous les centromères conduit à la formation de chromosomes fils constitués chacun d’une seule chromatide.\nLes deux chromatides d’un même chromosome s’éloignent et montent aux pôles.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p04_q4",
-            "type": "mcq",
-            "prompt": "Le clivage des centromères a lieu :",
+            "type": "fill_words",
+            "prompt": "Le clivage des centromères a lieu en anaphase de la ___ division de la méiose.",
             "options": [
-              "En prophase de première division",
-              "En métaphase de première division",
-              "En anaphase de deuxième division",
-              "Pendant la fécondation"
+              "deuxième",
+              "première",
+              "troisième"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est en anaphase II que les centromères se clivent, selon la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "À l’anaphase I, les homologues se séparent sans clivage des centromères ; à l’anaphase II, les centromères se clivent et les chromatides sœurs se séparent."
           }
         },
         {
@@ -922,16 +894,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l03_gametogenese_p04_q1",
-          "type": "mcq",
-          "prompt": "En prophase de première division, les chromosomes homologues :",
+          "type": "fill_words",
+          "prompt": "En prophase de première division, les chromosomes homologues s’apparient pour former des ___.",
           "options": [
-            "Se séparent immédiatement",
-            "S’apparient sur toute leur longueur pour former des bivalents",
-            "Disparaissent",
-            "Se placent sur le plan équatorial"
+            "bivalents",
+            "gamètes",
+            "centromères"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la leçon : appariement des homologues en bivalents en prophase I."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque bivalent est formé de deux chromosomes homologues appariés sur toute leur longueur."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p04_q2",
@@ -948,29 +919,26 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p04_q3",
-          "type": "mcq",
-          "prompt": "En anaphase de première division, il y a :",
+          "type": "true_false",
+          "prompt": "En anaphase de première division, les centromères se clivent et les chromatides sœurs se séparent.",
           "options": [
-            "Clivage de tous les centromères",
-            "Séparation des chromosomes homologues, sans division des centromères",
-            "Fécondation des gamètes",
-            "Formation des globules polaires seulement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon précise : migration des homologues sans division des centromères."
+          "explanation": "Faux : en anaphase I, ce sont les chromosomes homologues qui se séparent, sans division des centromères."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p04_q4",
-          "type": "mcq",
-          "prompt": "Le clivage des centromères a lieu :",
+          "type": "fill_words",
+          "prompt": "Le clivage des centromères a lieu en anaphase de la ___ division de la méiose.",
           "options": [
-            "En prophase de première division",
-            "En métaphase de première division",
-            "En anaphase de deuxième division",
-            "Pendant la fécondation"
+            "deuxième",
+            "première",
+            "troisième"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est en anaphase II que les centromères se clivent, selon la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "À l’anaphase I, les homologues se séparent sans clivage des centromères ; à l’anaphase II, les centromères se clivent et les chromatides sœurs se séparent."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p04_q5",
@@ -1059,16 +1027,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Le brassage interchromosomique a lieu à la métaphase de première division de méiose.\nIl se caractérise par la combinaison aléatoire des chromosomes d’origine paternelle et d’origine maternelle.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p05_q2",
-            "type": "mcq",
-            "prompt": "Le brassage interchromosomique se caractérise par :",
+            "type": "true_false",
+            "prompt": "Le brassage interchromosomique résulte de la combinaison aléatoire des chromosomes d’origine paternelle et maternelle.",
             "options": [
-              "L’échange de fragments entre homologues",
-              "La combinaison aléatoire des chromosomes d’origine paternelle et maternelle",
-              "La perte d’un chromosome",
-              "La duplication de l’ADN"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon le définit par la combinaison aléatoire des chromosomes parentaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il a lieu lors de la disposition au hasard des paires de chromosomes en métaphase I."
           }
         },
         {
@@ -1080,16 +1046,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Le brassage intrachromosomique est dû aux échanges de segments de chromatides entre chromosomes homologues.\nIl est la conséquence du crossing-over : contact puis échange de fragments entre homologues d’origine parentale différente.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p05_q3",
-            "type": "mcq",
-            "prompt": "Le brassage intrachromosomique est la conséquence :",
+            "type": "fill_words",
+            "prompt": "Le brassage intrachromosomique est la conséquence du ___.",
             "options": [
-              "De la fécondation",
-              "Du crossing-over, échange de segments entre chromosomes homologues",
-              "De la non-disjonction",
-              "De la spermiogenèse"
+              "crossing-over",
+              "clonage",
+              "bourgeonnement"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon attribue le brassage intrachromosomique au crossing-over."
+            "correctAnswerIndex": 0,
+            "explanation": "Le crossing-over échange des segments entre chromosomes homologues et crée de nouvelles combinaisons d’allèles."
           }
         },
         {
@@ -1101,16 +1066,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "L’individu issu d’une union entre gamètes parentaux produit lui-même, en plus des gamètes parentaux, des gamètes recombinés.\nCe sont les gamètes remaniés par les brassages.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p05_q4",
-            "type": "mcq",
-            "prompt": "En plus des gamètes parentaux, un individu produit :",
+            "type": "fill_words",
+            "prompt": "En plus des gamètes parentaux, un individu produit des gamètes ___.",
             "options": [
-              "Uniquement des cellules diploïdes",
-              "Des gamètes recombinés",
-              "Des globules polaires uniquement",
-              "Aucun gamète nouveau"
+              "recombinés",
+              "diploïdes",
+              "sans chromosomes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le crossing-over (brassage intrachromosomique) produit des gamètes recombinés en plus des gamètes parentaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Grâce aux brassages, certains gamètes portent de nouvelles combinaisons d’allèles : ce sont des gamètes recombinés."
           }
         },
         {
@@ -1183,42 +1147,38 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p05_q2",
-          "type": "mcq",
-          "prompt": "Le brassage interchromosomique se caractérise par :",
+          "type": "true_false",
+          "prompt": "Le brassage interchromosomique résulte de la combinaison aléatoire des chromosomes d’origine paternelle et maternelle.",
           "options": [
-            "L’échange de fragments entre homologues",
-            "La combinaison aléatoire des chromosomes d’origine paternelle et maternelle",
-            "La perte d’un chromosome",
-            "La duplication de l’ADN"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon le définit par la combinaison aléatoire des chromosomes parentaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il a lieu lors de la disposition au hasard des paires de chromosomes en métaphase I."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p05_q3",
-          "type": "mcq",
-          "prompt": "Le brassage intrachromosomique est la conséquence :",
+          "type": "fill_words",
+          "prompt": "Le brassage intrachromosomique est la conséquence du ___.",
           "options": [
-            "De la fécondation",
-            "Du crossing-over, échange de segments entre chromosomes homologues",
-            "De la non-disjonction",
-            "De la spermiogenèse"
+            "crossing-over",
+            "clonage",
+            "bourgeonnement"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon attribue le brassage intrachromosomique au crossing-over."
+          "correctAnswerIndex": 0,
+          "explanation": "Le crossing-over échange des segments entre chromosomes homologues et crée de nouvelles combinaisons d’allèles."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p05_q4",
-          "type": "mcq",
-          "prompt": "En plus des gamètes parentaux, un individu produit :",
+          "type": "fill_words",
+          "prompt": "En plus des gamètes parentaux, un individu produit des gamètes ___.",
           "options": [
-            "Uniquement des cellules diploïdes",
-            "Des gamètes recombinés",
-            "Des globules polaires uniquement",
-            "Aucun gamète nouveau"
+            "recombinés",
+            "diploïdes",
+            "sans chromosomes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le crossing-over (brassage intrachromosomique) produit des gamètes recombinés en plus des gamètes parentaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Grâce aux brassages, certains gamètes portent de nouvelles combinaisons d’allèles : ce sont des gamètes recombinés."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p05_q5",
@@ -1308,16 +1268,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Les anomalies de nombre sont dues soit à la non-disjonction des chromosomes homologues lors de la division réductionnelle, soit à la non-disjonction des chromatides sœurs lors de la division équationnelle.\nElles touchent autosomes et hétérochromosomes.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p06_q2",
-            "type": "mcq",
-            "prompt": "Les aberrations de nombre des chromosomes sont dues à :",
+            "type": "fill_words",
+            "prompt": "Les aberrations de nombre des chromosomes sont dues à la non-___ des homologues ou des chromatides pendant la méiose.",
             "options": [
-              "Un crossing-over normal",
-              "La non-disjonction des homologues ou des chromatides sœurs pendant la méiose",
-              "La fécondation",
-              "L’accumulation de réserves"
+              "disjonction",
+              "fécondation",
+              "réplication"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon attribue les anomalies de nombre à la non-disjonction pendant la méiose."
+            "correctAnswerIndex": 0,
+            "explanation": "Lors d’une non-disjonction, deux chromosomes qui devraient se séparer partent vers le même pôle : un gamète en reçoit un de trop, l’autre un de moins."
           }
         },
         {
@@ -1329,16 +1288,15 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : la trisomie 21 ou syndrome de Down, ou mongolisme.\nLe caryotype de l’individu affecté montre trois exemplaires du chromosome 21 au lieu de deux.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p06_q3",
-            "type": "mcq",
-            "prompt": "La trisomie 21 se reconnaît à :",
+            "type": "fill_words",
+            "prompt": "La trisomie 21 se reconnaît à la présence de ___ exemplaires du chromosome 21.",
             "options": [
-              "Un chromosome 21 en moins",
-              "Trois exemplaires du chromosome 21 au lieu de deux",
-              "Un chromosome 5 raccourci",
-              "La présence de trois chromosomes X"
+              "trois",
+              "deux",
+              "quatre"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le caryotype montre trois exemplaires du chromosome 21, d’après la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Normalement, il y a deux chromosomes 21 ; dans la trisomie 21, il y en a trois."
           }
         },
         {
@@ -1371,16 +1329,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Délétion : perte d’un fragment plus ou moins important d’un chromosome ; celle du bras court du chromosome 5 entraîne la maladie du cri du chat.\n• Translocation : transfert d’un fragment de chromosome, ou d’un chromosome entier, sur le même chromosome ou sur un autre chromosome.",
           "exercise": {
             "id": "premiere_d_svt_l03_gametogenese_p06_q5",
-            "type": "mcq",
-            "prompt": "La maladie du cri du chat est due à :",
+            "type": "true_false",
+            "prompt": "La maladie du cri du chat est due à une trisomie 18.",
             "options": [
-              "Une trisomie 18",
-              "La délétion du bras court du chromosome 5",
-              "Un triplo-X",
-              "Un crossing-over normal"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon cite la délétion du bras court du chromosome 5 comme cause de la maladie du cri du chat."
+            "explanation": "Faux : elle est due à la délétion (perte) du bras court du chromosome 5."
           }
         },
         {
@@ -1432,29 +1388,27 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q2",
-          "type": "mcq",
-          "prompt": "Les aberrations de nombre des chromosomes sont dues à :",
+          "type": "fill_words",
+          "prompt": "Les aberrations de nombre des chromosomes sont dues à la non-___ des homologues ou des chromatides pendant la méiose.",
           "options": [
-            "Un crossing-over normal",
-            "La non-disjonction des homologues ou des chromatides sœurs pendant la méiose",
-            "La fécondation",
-            "L’accumulation de réserves"
+            "disjonction",
+            "fécondation",
+            "réplication"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon attribue les anomalies de nombre à la non-disjonction pendant la méiose."
+          "correctAnswerIndex": 0,
+          "explanation": "Lors d’une non-disjonction, deux chromosomes qui devraient se séparer partent vers le même pôle : un gamète en reçoit un de trop, l’autre un de moins."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q3",
-          "type": "mcq",
-          "prompt": "La trisomie 21 se reconnaît à :",
+          "type": "fill_words",
+          "prompt": "La trisomie 21 se reconnaît à la présence de ___ exemplaires du chromosome 21.",
           "options": [
-            "Un chromosome 21 en moins",
-            "Trois exemplaires du chromosome 21 au lieu de deux",
-            "Un chromosome 5 raccourci",
-            "La présence de trois chromosomes X"
+            "trois",
+            "deux",
+            "quatre"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le caryotype montre trois exemplaires du chromosome 21, d’après la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Normalement, il y a deux chromosomes 21 ; dans la trisomie 21, il y en a trois."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q4",
@@ -1471,16 +1425,14 @@ export const SVT_1ERE_D_L03_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_q5",
-          "type": "mcq",
-          "prompt": "La maladie du cri du chat est due à :",
+          "type": "true_false",
+          "prompt": "La maladie du cri du chat est due à une trisomie 18.",
           "options": [
-            "Une trisomie 18",
-            "La délétion du bras court du chromosome 5",
-            "Un triplo-X",
-            "Un crossing-over normal"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon cite la délétion du bras court du chromosome 5 comme cause de la maladie du cri du chat."
+          "explanation": "Faux : elle est due à la délétion (perte) du bras court du chromosome 5."
         },
         {
           "id": "premiere_d_svt_l03_gametogenese_p06_relier",

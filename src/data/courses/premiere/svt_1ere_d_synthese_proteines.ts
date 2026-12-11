@@ -41,16 +41,14 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• ADN : acide désoxyribonucléique, constitué par deux brins complémentaires.\nIl est localisé dans le noyau de la cellule.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p01_q1",
-            "type": "mcq",
-            "prompt": "L’ADN est :",
+            "type": "true_false",
+            "prompt": "L’ADN est formé de deux brins complémentaires et se trouve dans le noyau.",
             "options": [
-              "Monocaténaire, dans le cytoplasme",
-              "Bicaténaire, constitué de deux brins complémentaires, localisé dans le noyau",
-              "Composé d’acides aminés",
-              "Un type de ribosome"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultats de la leçon : l’ADN a deux brins complémentaires et se trouve dans le noyau."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ADN est bicaténaire ; l’ARN, lui, n’a qu’un seul brin."
           }
         },
         {
@@ -62,16 +60,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• ARN : acide ribonucléique, constitué par un seul brin.\nOn distingue l’ARN messager, l’ARN de transfert et l’ARN ribosomial.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p01_q2",
-            "type": "mcq",
-            "prompt": "L’ARN est constitué :",
+            "type": "fill_words",
+            "prompt": "L’ARN existe en trois types : messager, de transfert et ___.",
             "options": [
-              "De deux brins complémentaires",
-              "D’un seul brin, et il existe en trois types : messager, de transfert et ribosomial",
-              "Uniquement d’uracile",
-              "De protéines"
+              "ribosomial",
+              "nucléaire",
+              "peptidique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon décrit l’ARN comme monocaténaire, en trois types."
+            "correctAnswerIndex": 0,
+            "explanation": "ARN messager, ARN de transfert et ARN ribosomial : les trois participent à la synthèse des protéines."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Ribosome : acteur de la synthèse, composé de deux sous-unités, une petite et une grande.\nC’est au niveau du ribosome, dans le cytoplasme, que la protéine est synthétisée.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p01_q4",
-            "type": "mcq",
-            "prompt": "Le ribosome est composé :",
+            "type": "fill_words",
+            "prompt": "Le ribosome est formé de deux sous-unités : une petite et une ___.",
             "options": [
-              "D’un seul brin d’ARN",
-              "De deux sous-unités, une petite et une grande",
-              "De deux chromosomes",
-              "D’ADN uniquement"
+              "grande",
+              "moyenne",
+              "minuscule"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultat de la leçon : le ribosome a une petite et une grande sous-unité."
+            "correctAnswerIndex": 0,
+            "explanation": "La petite et la grande sous-unité s’assemblent sur l’ARN messager pour le lire."
           }
         },
         {
@@ -173,29 +169,26 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p01_q1",
-          "type": "mcq",
-          "prompt": "L’ADN est :",
+          "type": "true_false",
+          "prompt": "L’ADN est formé de deux brins complémentaires et se trouve dans le noyau.",
           "options": [
-            "Monocaténaire, dans le cytoplasme",
-            "Bicaténaire, constitué de deux brins complémentaires, localisé dans le noyau",
-            "Composé d’acides aminés",
-            "Un type de ribosome"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultats de la leçon : l’ADN a deux brins complémentaires et se trouve dans le noyau."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ADN est bicaténaire ; l’ARN, lui, n’a qu’un seul brin."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p01_q2",
-          "type": "mcq",
-          "prompt": "L’ARN est constitué :",
+          "type": "fill_words",
+          "prompt": "L’ARN existe en trois types : messager, de transfert et ___.",
           "options": [
-            "De deux brins complémentaires",
-            "D’un seul brin, et il existe en trois types : messager, de transfert et ribosomial",
-            "Uniquement d’uracile",
-            "De protéines"
+            "ribosomial",
+            "nucléaire",
+            "peptidique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon décrit l’ARN comme monocaténaire, en trois types."
+          "correctAnswerIndex": 0,
+          "explanation": "ARN messager, ARN de transfert et ARN ribosomial : les trois participent à la synthèse des protéines."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p01_q3",
@@ -212,16 +205,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p01_q4",
-          "type": "mcq",
-          "prompt": "Le ribosome est composé :",
+          "type": "fill_words",
+          "prompt": "Le ribosome est formé de deux sous-unités : une petite et une ___.",
           "options": [
-            "D’un seul brin d’ARN",
-            "De deux sous-unités, une petite et une grande",
-            "De deux chromosomes",
-            "D’ADN uniquement"
+            "grande",
+            "moyenne",
+            "minuscule"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultat de la leçon : le ribosome a une petite et une grande sous-unité."
+          "correctAnswerIndex": 0,
+          "explanation": "La petite et la grande sous-unité s’assemblent sur l’ARN messager pour le lire."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p01_q5",
@@ -290,16 +282,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Codon : triplet de bases de l’ARN messager, formé de trois des quatre lettres U, C, G et A.\nLe code génétique établit la correspondance entre ces codons et les acides aminés.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p02_q1",
-            "type": "mcq",
-            "prompt": "Un codon est :",
+            "type": "fill_words",
+            "prompt": "Un codon est un ___ de nucléotides de l’ARN messager.",
             "options": [
-              "Une protéine entière",
-              "Un triplet de nucléotides de l’ARN messager",
-              "Un chromosome",
-              "Un acide aminé seul"
+              "triplet",
+              "couple",
+              "brin entier"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définitions de la leçon : le codon est un triplet de bases de l’ARNm."
+            "correctAnswerIndex": 0,
+            "explanation": "Un codon = trois nucléotides qui se suivent sur l’ARN messager."
           }
         },
         {
@@ -311,16 +302,14 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le code génétique comporte soixante-quatre codons, dont soixante et un désignent un acide aminé défini.\nLes trois autres ne correspondent à aucun acide aminé.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p02_q2",
-            "type": "mcq",
-            "prompt": "Sur les soixante-quatre codons du code génétique, ceux qui désignent un acide aminé sont au nombre de :",
+            "type": "true_false",
+            "prompt": "Les 64 codons du code génétique désignent tous un acide aminé.",
             "options": [
-              "Trois",
-              "Vingt",
-              "Soixante et un",
-              "Soixante-quatre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la leçon : soixante et un codons désignent un acide aminé."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : 61 codons désignent un acide aminé ; les 3 autres (UAA, UAG, UGA) sont des codons stop."
           }
         },
         {
@@ -332,16 +321,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Codons stop ou codons non-sens : triplets de bases n’ayant aucune correspondance en acide aminé.\nCe sont les codons UAA, UAG et UGA ; ils permettent d’arrêter la synthèse de la protéine.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p02_q3",
-            "type": "mcq",
-            "prompt": "Les codons stop sont :",
+            "type": "fill_words",
+            "prompt": "Les trois codons stop sont UAA, UAG et ___.",
             "options": [
-              "AUG, UAA et UGA",
-              "UAA, UAG et UGA",
-              "UUU, CCC et GGG",
-              "AUG uniquement"
+              "UGA",
+              "AUG",
+              "UUU"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon liste UAA, UAG et UGA comme codons non-sens."
+            "correctAnswerIndex": 0,
+            "explanation": "UAA, UAG et UGA arrêtent la traduction ; AUG, lui, est le codon initiateur."
           }
         },
         {
@@ -422,42 +410,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p02_q1",
-          "type": "mcq",
-          "prompt": "Un codon est :",
+          "type": "fill_words",
+          "prompt": "Un codon est un ___ de nucléotides de l’ARN messager.",
           "options": [
-            "Une protéine entière",
-            "Un triplet de nucléotides de l’ARN messager",
-            "Un chromosome",
-            "Un acide aminé seul"
+            "triplet",
+            "couple",
+            "brin entier"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définitions de la leçon : le codon est un triplet de bases de l’ARNm."
+          "correctAnswerIndex": 0,
+          "explanation": "Un codon = trois nucléotides qui se suivent sur l’ARN messager."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p02_q2",
-          "type": "mcq",
-          "prompt": "Sur les soixante-quatre codons du code génétique, ceux qui désignent un acide aminé sont au nombre de :",
+          "type": "true_false",
+          "prompt": "Les 64 codons du code génétique désignent tous un acide aminé.",
           "options": [
-            "Trois",
-            "Vingt",
-            "Soixante et un",
-            "Soixante-quatre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la leçon : soixante et un codons désignent un acide aminé."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : 61 codons désignent un acide aminé ; les 3 autres (UAA, UAG, UGA) sont des codons stop."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p02_q3",
-          "type": "mcq",
-          "prompt": "Les codons stop sont :",
+          "type": "fill_words",
+          "prompt": "Les trois codons stop sont UAA, UAG et ___.",
           "options": [
-            "AUG, UAA et UGA",
-            "UAA, UAG et UGA",
-            "UUU, CCC et GGG",
-            "AUG uniquement"
+            "UGA",
+            "AUG",
+            "UUU"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon liste UAA, UAG et UGA comme codons non-sens."
+          "correctAnswerIndex": 0,
+          "explanation": "UAA, UAG et UGA arrêtent la traduction ; AUG, lui, est le codon initiateur."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p02_q4",
@@ -561,16 +545,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Gène : morceau de l’ADN qui correspond à une information génétique particulière et qui code pour une protéine unique.\nC’est une très petite portion de chromosome ; un gène est un segment d’ADN programmant un caractère phénotypique.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p03_q2",
-            "type": "mcq",
-            "prompt": "Un gène est :",
+            "type": "fill_words",
+            "prompt": "Un gène est un segment d’___ qui code pour une protéine unique.",
             "options": [
-              "Une protéine complète",
-              "Un segment d’ADN codant pour une protéine unique, programmant un caractère",
-              "Un ribosome spécialisé",
-              "Un codon stop"
+              "ADN",
+              "acide aminé",
+              "ARN de transfert"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit le gène comme la portion d’ADN codant une protéine unique."
+            "correctAnswerIndex": 0,
+            "explanation": "Le gène est une portion d’ADN ; sa protéine programme un caractère."
           }
         },
         {
@@ -603,16 +586,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le brin d’ADN servant de matrice est appelé brin codant, brin transcrit ou brin informatif.\nL’autre brin de l’ADN est le brin non transcrit.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p03_q4",
-            "type": "mcq",
-            "prompt": "Le brin d’ADN qui sert de matrice à la transcription est appelé :",
+            "type": "fill_words",
+            "prompt": "Le brin d’ADN qui sert de matrice à la transcription est appelé brin ___.",
             "options": [
-              "Brin non transcrit",
-              "Brin codant, brin transcrit ou brin informatif",
-              "Anticodon",
-              "Brin d’ARNt"
+              "transcrit",
+              "non transcrit",
+              "double"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Terminologie de la leçon pour le brin matrice de la transcription."
+            "correctAnswerIndex": 0,
+            "explanation": "Le brin transcrit (ou codant, ou informatif) est copié en ARN messager."
           }
         },
         {
@@ -624,16 +606,14 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Dans la synthèse des protéines, la transcription précède la traduction.\nL’ARN messager doit d’abord être formé dans le noyau, puis sortir vers le cytoplasme où il sera traduit.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans la synthèse des protéines, l’ordre correct est :",
+            "type": "true_false",
+            "prompt": "La transcription se déroule dans le noyau, puis la traduction dans le cytoplasme.",
             "options": [
-              "Traduction puis transcription",
-              "Transcription dans le noyau, puis traduction dans le cytoplasme",
-              "Traduction dans le noyau, puis transcription au ribosome",
-              "Transcription au ribosome directement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La transcription précède la traduction : l’ARN messager est formé dans le noyau avant d’être traduit dans le cytoplasme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ARN messager formé dans le noyau passe dans le cytoplasme, où il est traduit par les ribosomes."
           }
         },
         {
@@ -685,16 +665,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p03_q2",
-          "type": "mcq",
-          "prompt": "Un gène est :",
+          "type": "fill_words",
+          "prompt": "Un gène est un segment d’___ qui code pour une protéine unique.",
           "options": [
-            "Une protéine complète",
-            "Un segment d’ADN codant pour une protéine unique, programmant un caractère",
-            "Un ribosome spécialisé",
-            "Un codon stop"
+            "ADN",
+            "acide aminé",
+            "ARN de transfert"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit le gène comme la portion d’ADN codant une protéine unique."
+          "correctAnswerIndex": 0,
+          "explanation": "Le gène est une portion d’ADN ; sa protéine programme un caractère."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p03_q3",
@@ -711,29 +690,26 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p03_q4",
-          "type": "mcq",
-          "prompt": "Le brin d’ADN qui sert de matrice à la transcription est appelé :",
+          "type": "fill_words",
+          "prompt": "Le brin d’ADN qui sert de matrice à la transcription est appelé brin ___.",
           "options": [
-            "Brin non transcrit",
-            "Brin codant, brin transcrit ou brin informatif",
-            "Anticodon",
-            "Brin d’ARNt"
+            "transcrit",
+            "non transcrit",
+            "double"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Terminologie de la leçon pour le brin matrice de la transcription."
+          "correctAnswerIndex": 0,
+          "explanation": "Le brin transcrit (ou codant, ou informatif) est copié en ARN messager."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans la synthèse des protéines, l’ordre correct est :",
+          "type": "true_false",
+          "prompt": "La transcription se déroule dans le noyau, puis la traduction dans le cytoplasme.",
           "options": [
-            "Traduction puis transcription",
-            "Transcription dans le noyau, puis traduction dans le cytoplasme",
-            "Traduction dans le noyau, puis transcription au ribosome",
-            "Transcription au ribosome directement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La transcription précède la traduction : l’ARN messager est formé dans le noyau avant d’être traduit dans le cytoplasme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ARN messager formé dans le noyau passe dans le cytoplasme, où il est traduit par les ribosomes."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p03_relier",
@@ -789,16 +765,14 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La traduction se fait dans le cytoplasme à partir de l’ARN messager.\nElle fait intervenir les ARN de transfert et les ribosomes, en trois étapes : initiation, élongation et terminaison.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p04_q1",
-            "type": "mcq",
-            "prompt": "La traduction se déroule :",
+            "type": "true_false",
+            "prompt": "La traduction de l’ARN messager en protéine se déroule dans le noyau.",
             "options": [
-              "Dans le noyau uniquement",
-              "Dans le cytoplasme, au niveau du ribosome, à partir de l’ARN messager",
-              "Dans le brin d’ADN",
-              "Sans aucun acteur"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse de la leçon : la synthèse de la protéine se fait dans le cytoplasme au niveau du ribosome."
+            "explanation": "Faux : la traduction se déroule dans le cytoplasme, au niveau des ribosomes."
           }
         },
         {
@@ -810,16 +784,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le premier codon est toujours AUG, codon initiateur correspondant à la méthionine.\nL’ARN de transfert qui le reconnaît porte la méthionine et un anticodon complémentaire ; il se positionne sur le site P du ribosome.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p04_q2",
-            "type": "mcq",
-            "prompt": "À l’initiation, le premier ARN de transfert se positionne :",
+            "type": "fill_words",
+            "prompt": "À l’initiation, le premier ARN de transfert, porteur de la méthionine, se place sur le site ___ du ribosome.",
             "options": [
-              "Au site A, avec un codon stop",
-              "Sur le site P du ribosome, avec la méthionine et un anticodon complémentaire de AUG",
-              "Dans le noyau",
-              "Sur l’ADN directement"
+              "P",
+              "A",
+              "E"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Description de l’initiation dans la leçon : site P, méthionine, anticodon complémentaire de AUG."
+            "correctAnswerIndex": 0,
+            "explanation": "Le premier ARN de transfert occupe le site P ; son anticodon est complémentaire du codon AUG."
           }
         },
         {
@@ -831,16 +804,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Anticodon : triplet de bases complémentaires aux codons, porté par l’ARN de transfert.\nC’est lui qui reconnaît le codon de l’ARN messager pendant la traduction.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p04_q3",
-            "type": "mcq",
-            "prompt": "L’anticodon est une séquence de trois nucléotides portée par :",
+            "type": "fill_words",
+            "prompt": "L’anticodon, séquence de trois nucléotides, est porté par l’ARN ___.",
             "options": [
-              "L’ARN ribosomial",
-              "L’ARN messager",
-              "L’ARN de transfert",
-              "Le brin transcrit de l’ADN"
+              "de transfert",
+              "messager",
+              "ribosomial"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’anticodon est porté par l’ARN de transfert ; il s’apparie au codon de l’ARN messager."
+            "correctAnswerIndex": 0,
+            "explanation": "L’anticodon de l’ARN de transfert s’apparie au codon de l’ARN messager."
           }
         },
         {
@@ -921,42 +893,38 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p04_q1",
-          "type": "mcq",
-          "prompt": "La traduction se déroule :",
+          "type": "true_false",
+          "prompt": "La traduction de l’ARN messager en protéine se déroule dans le noyau.",
           "options": [
-            "Dans le noyau uniquement",
-            "Dans le cytoplasme, au niveau du ribosome, à partir de l’ARN messager",
-            "Dans le brin d’ADN",
-            "Sans aucun acteur"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse de la leçon : la synthèse de la protéine se fait dans le cytoplasme au niveau du ribosome."
+          "explanation": "Faux : la traduction se déroule dans le cytoplasme, au niveau des ribosomes."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p04_q2",
-          "type": "mcq",
-          "prompt": "À l’initiation, le premier ARN de transfert se positionne :",
+          "type": "fill_words",
+          "prompt": "À l’initiation, le premier ARN de transfert, porteur de la méthionine, se place sur le site ___ du ribosome.",
           "options": [
-            "Au site A, avec un codon stop",
-            "Sur le site P du ribosome, avec la méthionine et un anticodon complémentaire de AUG",
-            "Dans le noyau",
-            "Sur l’ADN directement"
+            "P",
+            "A",
+            "E"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Description de l’initiation dans la leçon : site P, méthionine, anticodon complémentaire de AUG."
+          "correctAnswerIndex": 0,
+          "explanation": "Le premier ARN de transfert occupe le site P ; son anticodon est complémentaire du codon AUG."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p04_q3",
-          "type": "mcq",
-          "prompt": "L’anticodon est une séquence de trois nucléotides portée par :",
+          "type": "fill_words",
+          "prompt": "L’anticodon, séquence de trois nucléotides, est porté par l’ARN ___.",
           "options": [
-            "L’ARN ribosomial",
-            "L’ARN messager",
-            "L’ARN de transfert",
-            "Le brin transcrit de l’ADN"
+            "de transfert",
+            "messager",
+            "ribosomial"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’anticodon est porté par l’ARN de transfert ; il s’apparie au codon de l’ARN messager."
+          "correctAnswerIndex": 0,
+          "explanation": "L’anticodon de l’ARN de transfert s’apparie au codon de l’ARN messager."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p04_q4",
@@ -1039,16 +1007,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La biosynthèse des protéines se déroule en deux grandes étapes : la transcription et la traduction.\nLa transcription a lieu dans le noyau, la traduction dans le cytoplasme.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p05_q1",
-            "type": "mcq",
-            "prompt": "Le mécanisme de la synthèse des protéines comprend :",
+            "type": "fill_words",
+            "prompt": "La synthèse des protéines comprend la transcription, puis la ___.",
             "options": [
-              "La méiose et la mitose",
-              "La transcription puis la traduction",
-              "La duplication et la fécondation",
-              "L’initiation seulement"
+              "traduction",
+              "méiose",
+              "fécondation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse de la leçon : deux grandes étapes, transcription et traduction."
+            "correctAnswerIndex": 0,
+            "explanation": "Transcription : ADN → ARN messager ; traduction : ARN messager → protéine."
           }
         },
         {
@@ -1060,16 +1027,15 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Protéine : grosse molécule dont les sous-unités sont des acides aminés.\nElle est assemblée au ribosome selon l’ordre des codons de l’ARN messager.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p05_q2",
-            "type": "mcq",
-            "prompt": "Une protéine est une grosse molécule dont les sous-unités sont :",
+            "type": "fill_words",
+            "prompt": "Une protéine est une grosse molécule dont les sous-unités sont des acides ___.",
             "options": [
-              "Des glucoses",
-              "Des acides gras",
-              "Des acides aminés",
-              "Des nucléotides"
+              "aminés",
+              "gras",
+              "nucléiques"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les protéines sont des chaînes d’acides aminés ; les nucléotides sont les sous-unités des acides nucléiques."
+            "correctAnswerIndex": 0,
+            "explanation": "Les acides aminés, reliés par des liaisons peptidiques, forment la chaîne de la protéine."
           }
         },
         {
@@ -1102,16 +1068,14 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "L’ARN est constitué des bases adénine, uracile, cytosine et guanine.\nLa thymine est la base de l’ADN qui est remplacée par l’uracile dans l’ARN.",
           "exercise": {
             "id": "premiere_d_svt_l05_synthese_proteines_p05_q4",
-            "type": "mcq",
-            "prompt": "Parmi les bases suivantes, celle qui n’appartient pas à l’ARN est :",
+            "type": "true_false",
+            "prompt": "La thymine est une base qu’on ne trouve pas dans l’ARN.",
             "options": [
-              "Adénine",
-              "Uracile",
-              "Thymine",
-              "Guanine"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’ARN contient l’uracile à la place de la thymine."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans l’ARN, l’uracile prend la place de la thymine."
           }
         },
         {
@@ -1171,29 +1135,27 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q1",
-          "type": "mcq",
-          "prompt": "Le mécanisme de la synthèse des protéines comprend :",
+          "type": "fill_words",
+          "prompt": "La synthèse des protéines comprend la transcription, puis la ___.",
           "options": [
-            "La méiose et la mitose",
-            "La transcription puis la traduction",
-            "La duplication et la fécondation",
-            "L’initiation seulement"
+            "traduction",
+            "méiose",
+            "fécondation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse de la leçon : deux grandes étapes, transcription et traduction."
+          "correctAnswerIndex": 0,
+          "explanation": "Transcription : ADN → ARN messager ; traduction : ARN messager → protéine."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q2",
-          "type": "mcq",
-          "prompt": "Une protéine est une grosse molécule dont les sous-unités sont :",
+          "type": "fill_words",
+          "prompt": "Une protéine est une grosse molécule dont les sous-unités sont des acides ___.",
           "options": [
-            "Des glucoses",
-            "Des acides gras",
-            "Des acides aminés",
-            "Des nucléotides"
+            "aminés",
+            "gras",
+            "nucléiques"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les protéines sont des chaînes d’acides aminés ; les nucléotides sont les sous-unités des acides nucléiques."
+          "correctAnswerIndex": 0,
+          "explanation": "Les acides aminés, reliés par des liaisons peptidiques, forment la chaîne de la protéine."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q3",
@@ -1210,16 +1172,14 @@ export const SVT_1ERE_D_L05_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q4",
-          "type": "mcq",
-          "prompt": "Parmi les bases suivantes, celle qui n’appartient pas à l’ARN est :",
+          "type": "true_false",
+          "prompt": "La thymine est une base qu’on ne trouve pas dans l’ARN.",
           "options": [
-            "Adénine",
-            "Uracile",
-            "Thymine",
-            "Guanine"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’ARN contient l’uracile à la place de la thymine."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans l’ARN, l’uracile prend la place de la thymine."
         },
         {
           "id": "premiere_d_svt_l05_synthese_proteines_p05_q5",

@@ -41,16 +41,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "• Point de compensation lumineux : éclairement pour lequel la quantité de dioxygène produite pendant la photosynthèse égale la quantité de dioxygène consommée pendant la respiration.\nL’intensité photosynthétique mesurée est alors nulle.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p01_q1",
-            "type": "mcq",
-            "prompt": "Au point de compensation lumineux, la quantité de dioxygène produite par la photosynthèse est :",
+            "type": "true_false",
+            "prompt": "Au point de compensation lumineux, la photosynthèse produit autant de dioxygène que la respiration en consomme.",
             "options": [
-              "Égale à celle consommée par la respiration",
-              "Très supérieure à celle consommée par la respiration",
-              "Nulle ainsi que la respiration",
-              "Remplacée par du dioxyde de carbone"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition du point de compensation donnée dans l’interprétation."
+            "explanation": "Vrai : les échanges gazeux de la plante sont alors nuls ; en dessous, la respiration l’emporte."
           }
         },
         {
@@ -83,16 +81,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "À partir du point de compensation, l’intensité photosynthétique augmente progressivement avec l’éclairement.\nLa leçon l’explique par le fait que la lumière stimule la photosynthèse, jusqu’à un maximum propre à chaque plante.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p01_q3",
-            "type": "mcq",
-            "prompt": "Quand l’éclairement augmente au-delà du point de compensation, l’intensité photosynthétique :",
+            "type": "fill_words",
+            "prompt": "Au-delà du point de compensation, l’intensité photosynthétique augmente progressivement jusqu’à un ___.",
             "options": [
-              "Diminue immédiatement",
-              "Augmente progressivement jusqu’à un maximum",
-              "Reste nulle",
-              "Devient négative"
+              "maximum",
+              "minimum",
+              "arrêt total"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse et l’interprétation des courbes chez la tomate et la fougère."
+            "correctAnswerIndex": 0,
+            "explanation": "Plus l’éclairement augmente, plus la photosynthèse s’accélère, jusqu’à atteindre un maximum."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "• Plante sciaphile : plante d’ombre, comme la fougère, dont le maximum photosynthétique est atteint à un éclairement plus faible.\n• Plante héliophile : plante de lumière, comme la tomate, dont le maximum est atteint à un éclairement plus important.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p01_q4",
-            "type": "mcq",
-            "prompt": "La fougère est une plante sciaphile, c’est-à-dire :",
+            "type": "fill_words",
+            "prompt": "La fougère, qui vit à l’ombre, est une plante ___.",
             "options": [
-              "Une plante de lumière",
-              "Une plante sans chlorophylle",
-              "Une plante aquatique",
-              "Une plante d’ombre"
+              "sciaphile",
+              "héliophile",
+              "aquatique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon oppose la fougère, plante d’ombre ou sciaphile, à la tomate, plante de lumière ou héliophile."
+            "correctAnswerIndex": 0,
+            "explanation": "Une plante sciaphile est une plante d’ombre ; une plante héliophile est une plante de lumière."
           }
         },
         {
@@ -173,16 +169,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p01_q1",
-          "type": "mcq",
-          "prompt": "Au point de compensation lumineux, la quantité de dioxygène produite par la photosynthèse est :",
+          "type": "true_false",
+          "prompt": "Au point de compensation lumineux, la photosynthèse produit autant de dioxygène que la respiration en consomme.",
           "options": [
-            "Égale à celle consommée par la respiration",
-            "Très supérieure à celle consommée par la respiration",
-            "Nulle ainsi que la respiration",
-            "Remplacée par du dioxyde de carbone"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition du point de compensation donnée dans l’interprétation."
+          "explanation": "Vrai : les échanges gazeux de la plante sont alors nuls ; en dessous, la respiration l’emporte."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p01_q2",
@@ -199,29 +193,27 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p01_q3",
-          "type": "mcq",
-          "prompt": "Quand l’éclairement augmente au-delà du point de compensation, l’intensité photosynthétique :",
+          "type": "fill_words",
+          "prompt": "Au-delà du point de compensation, l’intensité photosynthétique augmente progressivement jusqu’à un ___.",
           "options": [
-            "Diminue immédiatement",
-            "Augmente progressivement jusqu’à un maximum",
-            "Reste nulle",
-            "Devient négative"
+            "maximum",
+            "minimum",
+            "arrêt total"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse et l’interprétation des courbes chez la tomate et la fougère."
+          "correctAnswerIndex": 0,
+          "explanation": "Plus l’éclairement augmente, plus la photosynthèse s’accélère, jusqu’à atteindre un maximum."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p01_q4",
-          "type": "mcq",
-          "prompt": "La fougère est une plante sciaphile, c’est-à-dire :",
+          "type": "fill_words",
+          "prompt": "La fougère, qui vit à l’ombre, est une plante ___.",
           "options": [
-            "Une plante de lumière",
-            "Une plante sans chlorophylle",
-            "Une plante aquatique",
-            "Une plante d’ombre"
+            "sciaphile",
+            "héliophile",
+            "aquatique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon oppose la fougère, plante d’ombre ou sciaphile, à la tomate, plante de lumière ou héliophile."
+          "correctAnswerIndex": 0,
+          "explanation": "Une plante sciaphile est une plante d’ombre ; une plante héliophile est une plante de lumière."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p01_q5",
@@ -311,16 +303,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "Le ralentissement du dégagement de dioxygène avant le maximum est dû à une saturation des structures responsables de la photosynthèse.\nAu-delà du maximum, le dégagement de dioxygène reste constant malgré l’augmentation du dioxyde de carbone.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p02_q2",
-            "type": "mcq",
-            "prompt": "Le ralentissement observé sur la courbe du dioxyde de carbone est dû à :",
+            "type": "fill_words",
+            "prompt": "Le plafonnement de la courbe quand le dioxyde de carbone augmente est dû à une ___ des structures de la photosynthèse.",
             "options": [
-              "La disparition de la lumière",
-              "L’arrêt de la respiration",
-              "La dénaturation immédiate des enzymes",
-              "Une saturation des structures responsables de la photosynthèse"
+              "saturation",
+              "disparition",
+              "multiplication"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est l’explication donnée dans l’interprétation de l’expérience sur le dioxyde de carbone."
+            "correctAnswerIndex": 0,
+            "explanation": "Les chloroplastes travaillent à leur rythme maximal : un surplus de dioxyde de carbone n’augmente plus la photosynthèse."
           }
         },
         {
@@ -353,16 +344,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "À 0 degré, l’intensité photosynthétique est nulle.\nLa leçon l’explique par le fait qu’à cette température, les enzymes permettant la photosynthèse sont inhibées.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p02_q4",
-            "type": "mcq",
-            "prompt": "À 0 degré, l’intensité photosynthétique est nulle parce que les enzymes :",
+            "type": "true_false",
+            "prompt": "À 0 degré, l’intensité photosynthétique est nulle parce que les enzymes sont dénaturées par la chaleur.",
             "options": [
-              "Sont dénaturées par la chaleur",
-              "Sont inhibées",
-              "Sont saturées de substrat",
-              "Ont disparu de la feuille"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation du premier point de la courbe de température."
+            "explanation": "Faux : à 0 degré, les enzymes sont inhibées par le froid ; elles ne sont dénaturées qu’aux températures élevées."
           }
         },
         {
@@ -374,16 +363,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "Piège : l’inhibition par le froid ne doit pas être confondue avec la dénaturation par la chaleur.\nAu-delà de l’optimum, l’intensité diminue jusqu’à s’annuler car les enzymes sont dénaturées par la chaleur.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p02_q5",
-            "type": "mcq",
-            "prompt": "Aux températures élevées, l’intensité photosynthétique s’annule parce que les enzymes sont :",
+            "type": "fill_words",
+            "prompt": "Aux températures élevées, la photosynthèse s’annule, car ses enzymes sont ___ par la chaleur.",
             "options": [
-              "Inhibées par le froid",
-              "Stimulées au maximum",
-              "Transformées en chlorophylle",
-              "Dénaturées par la chaleur"
+              "dénaturées",
+              "fabriquées",
+              "stimulées"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est l’interprétation de la fin de la courbe de température."
+            "correctAnswerIndex": 0,
+            "explanation": "La chaleur excessive détruit la structure des enzymes : elles sont dénaturées et ne fonctionnent plus."
           }
         },
         {
@@ -435,16 +423,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p02_q2",
-          "type": "mcq",
-          "prompt": "Le ralentissement observé sur la courbe du dioxyde de carbone est dû à :",
+          "type": "fill_words",
+          "prompt": "Le plafonnement de la courbe quand le dioxyde de carbone augmente est dû à une ___ des structures de la photosynthèse.",
           "options": [
-            "La disparition de la lumière",
-            "L’arrêt de la respiration",
-            "La dénaturation immédiate des enzymes",
-            "Une saturation des structures responsables de la photosynthèse"
+            "saturation",
+            "disparition",
+            "multiplication"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est l’explication donnée dans l’interprétation de l’expérience sur le dioxyde de carbone."
+          "correctAnswerIndex": 0,
+          "explanation": "Les chloroplastes travaillent à leur rythme maximal : un surplus de dioxyde de carbone n’augmente plus la photosynthèse."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p02_q3",
@@ -461,29 +448,26 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p02_q4",
-          "type": "mcq",
-          "prompt": "À 0 degré, l’intensité photosynthétique est nulle parce que les enzymes :",
+          "type": "true_false",
+          "prompt": "À 0 degré, l’intensité photosynthétique est nulle parce que les enzymes sont dénaturées par la chaleur.",
           "options": [
-            "Sont dénaturées par la chaleur",
-            "Sont inhibées",
-            "Sont saturées de substrat",
-            "Ont disparu de la feuille"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation du premier point de la courbe de température."
+          "explanation": "Faux : à 0 degré, les enzymes sont inhibées par le froid ; elles ne sont dénaturées qu’aux températures élevées."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p02_q5",
-          "type": "mcq",
-          "prompt": "Aux températures élevées, l’intensité photosynthétique s’annule parce que les enzymes sont :",
+          "type": "fill_words",
+          "prompt": "Aux températures élevées, la photosynthèse s’annule, car ses enzymes sont ___ par la chaleur.",
           "options": [
-            "Inhibées par le froid",
-            "Stimulées au maximum",
-            "Transformées en chlorophylle",
-            "Dénaturées par la chaleur"
+            "dénaturées",
+            "fabriquées",
+            "stimulées"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est l’interprétation de la fin de la courbe de température."
+          "correctAnswerIndex": 0,
+          "explanation": "La chaleur excessive détruit la structure des enzymes : elles sont dénaturées et ne fonctionnent plus."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p02_relier",
@@ -560,16 +544,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "Les chloroplastes renferment la chlorophylle au niveau de ses thylakoïdes.\nC’est donc dans ces structures internes que se trouvent les pigments qui captent la lumière.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le chloroplaste, la chlorophylle est localisée au niveau :",
+            "type": "fill_words",
+            "prompt": "Dans le chloroplaste, la chlorophylle est localisée dans les membranes des ___.",
             "options": [
-              "Du stroma uniquement",
-              "De la membrane externe uniquement",
-              "Des thylakoïdes",
-              "Des ribosomes"
+              "thylakoïdes",
+              "ribosomes",
+              "noyaux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la localisation donnée dans la conclusion partielle de la partie II-1."
+            "correctAnswerIndex": 0,
+            "explanation": "Les thylakoïdes sont des sacs aplatis dans le chloroplaste ; leurs membranes portent la chlorophylle."
           }
         },
         {
@@ -581,16 +564,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "On broie des feuilles bien vertes dans de l’acétone, en présence de sulfate de sodium anhydre pour la déshydratation et de carbonate de calcium pour la neutralisation des acides organiques.\nOn obtient une solution bien verte, que l’on filtre : c’est la chlorophylle brute.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p03_q3",
-            "type": "mcq",
-            "prompt": "L’extraction de la chlorophylle se fait en broyant les feuilles dans :",
+            "type": "fill_words",
+            "prompt": "Pour extraire la chlorophylle, on broie des feuilles dans de l’___.",
             "options": [
-              "De l’acétone",
-              "De l’eau iodée",
-              "De la liqueur de Fehling",
-              "De l’eau distillée pure"
+              "acétone",
+              "eau iodée",
+              "eau de chaux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la manipulation décrite dans la partie II-2 de la leçon."
+            "explanation": "L’acétone dissout les pigments de la chlorophylle ; on obtient une solution de chlorophylle brute."
           }
         },
         {
@@ -623,16 +605,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "La chlorophylle brute contient la chlorophylle a et la chlorophylle b, de couleur verte.\nElle contient aussi les xanthophylles, de couleur jaune, et le carotène, de couleur jaune orangé : la chlorophylle est donc un ensemble de pigments.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p03_q5",
-            "type": "mcq",
-            "prompt": "Le carotène, séparé par chromatographie, est de couleur :",
+            "type": "true_false",
+            "prompt": "Séparé par chromatographie, le carotène apparaît de couleur jaune orangé.",
             "options": [
-              "Verte",
-              "Jaune orangé",
-              "Jaune",
-              "Bleue"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon distingue chlorophylle a et b vertes, xanthophylles jaunes et carotène jaune orangé."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les pigments se séparent selon leur solubilité dans le solvant et leur affinité pour le support."
           }
         },
         {
@@ -684,29 +664,27 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le chloroplaste, la chlorophylle est localisée au niveau :",
+          "type": "fill_words",
+          "prompt": "Dans le chloroplaste, la chlorophylle est localisée dans les membranes des ___.",
           "options": [
-            "Du stroma uniquement",
-            "De la membrane externe uniquement",
-            "Des thylakoïdes",
-            "Des ribosomes"
+            "thylakoïdes",
+            "ribosomes",
+            "noyaux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la localisation donnée dans la conclusion partielle de la partie II-1."
+          "correctAnswerIndex": 0,
+          "explanation": "Les thylakoïdes sont des sacs aplatis dans le chloroplaste ; leurs membranes portent la chlorophylle."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p03_q3",
-          "type": "mcq",
-          "prompt": "L’extraction de la chlorophylle se fait en broyant les feuilles dans :",
+          "type": "fill_words",
+          "prompt": "Pour extraire la chlorophylle, on broie des feuilles dans de l’___.",
           "options": [
-            "De l’acétone",
-            "De l’eau iodée",
-            "De la liqueur de Fehling",
-            "De l’eau distillée pure"
+            "acétone",
+            "eau iodée",
+            "eau de chaux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la manipulation décrite dans la partie II-2 de la leçon."
+          "explanation": "L’acétone dissout les pigments de la chlorophylle ; on obtient une solution de chlorophylle brute."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p03_q4",
@@ -723,16 +701,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p03_q5",
-          "type": "mcq",
-          "prompt": "Le carotène, séparé par chromatographie, est de couleur :",
+          "type": "true_false",
+          "prompt": "Séparé par chromatographie, le carotène apparaît de couleur jaune orangé.",
           "options": [
-            "Verte",
-            "Jaune orangé",
-            "Jaune",
-            "Bleue"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon distingue chlorophylle a et b vertes, xanthophylles jaunes et carotène jaune orangé."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les pigments se séparent selon leur solubilité dans le solvant et leur affinité pour le support."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p03_relier",
@@ -788,16 +764,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "Après éclairement, ébullition et décoloration à l’alcool bouillant, la partie verte de la feuille panachée se colore en bleu violacé à l’eau iodée.\nLa partie non verte ne se colore pas en bleu violacé.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p04_q1",
-            "type": "mcq",
-            "prompt": "À l’eau iodée, la partie verte de la feuille panachée devient :",
+            "type": "fill_words",
+            "prompt": "À l’eau iodée, la partie verte d’une feuille panachée éclairée se colore en ___, signe de la présence d’amidon.",
             "options": [
-              "Jaune orangé",
-              "Rouge brique",
-              "Incolore",
-              "Bleu violacé"
+              "bleu violacé",
+              "jaune orangé",
+              "rouge brique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La coloration bleu violacé révèle l’amidon formé dans la partie verte."
+            "correctAnswerIndex": 0,
+            "explanation": "L’eau iodée colore l’amidon en bleu violacé ; la partie sans chlorophylle reste sans amidon."
           }
         },
         {
@@ -809,16 +784,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "L’amidon, matière organique, n’est produit que dans la partie verte de la feuille.\nLa différence entre les deux parties est la présence de chlorophylle dans la partie verte.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p04_q2",
-            "type": "mcq",
-            "prompt": "L’expérience de la feuille panachée montre que la production d’amidon exige :",
+            "type": "true_false",
+            "prompt": "L’expérience de la feuille panachée montre que l’amidon se forme aussi dans les parties sans chlorophylle.",
             "options": [
-              "L’absence de lumière",
-              "La présence d’acétone",
-              "La présence de chlorophylle",
-              "Un chauffage prolongé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la leçon : la chlorophylle de la partie verte capte la lumière et permet la production de l’amidon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : seule la partie verte produit de l’amidon ; la production d’amidon exige la présence de chlorophylle."
           }
         },
         {
@@ -830,16 +803,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "• Spectre d’émission de la lumière blanche : ensemble des radiations obtenues par décomposition de la lumière blanche par un prisme, en sept couleurs du violet au rouge.\nCes radiations ont des longueurs d’onde différentes et sont porteuses d’énergie.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p04_q3",
-            "type": "mcq",
-            "prompt": "Le spectre d’émission de la lumière blanche est obtenu par décomposition de la lumière par :",
+            "type": "fill_words",
+            "prompt": "On décompose la lumière blanche en un spectre à l’aide d’un ___.",
             "options": [
-              "Un prisme",
-              "Une solution de chlorophylle",
-              "Une bande de papier",
-              "Un microscope"
+              "prisme",
+              "microscope",
+              "thermomètre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le dispositif de la première expérience de la partie III-1."
+            "explanation": "Le prisme sépare la lumière blanche en ses différentes radiations colorées."
           }
         },
         {
@@ -920,42 +892,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p04_q1",
-          "type": "mcq",
-          "prompt": "À l’eau iodée, la partie verte de la feuille panachée devient :",
+          "type": "fill_words",
+          "prompt": "À l’eau iodée, la partie verte d’une feuille panachée éclairée se colore en ___, signe de la présence d’amidon.",
           "options": [
-            "Jaune orangé",
-            "Rouge brique",
-            "Incolore",
-            "Bleu violacé"
+            "bleu violacé",
+            "jaune orangé",
+            "rouge brique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La coloration bleu violacé révèle l’amidon formé dans la partie verte."
+          "correctAnswerIndex": 0,
+          "explanation": "L’eau iodée colore l’amidon en bleu violacé ; la partie sans chlorophylle reste sans amidon."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p04_q2",
-          "type": "mcq",
-          "prompt": "L’expérience de la feuille panachée montre que la production d’amidon exige :",
+          "type": "true_false",
+          "prompt": "L’expérience de la feuille panachée montre que l’amidon se forme aussi dans les parties sans chlorophylle.",
           "options": [
-            "L’absence de lumière",
-            "La présence d’acétone",
-            "La présence de chlorophylle",
-            "Un chauffage prolongé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la leçon : la chlorophylle de la partie verte capte la lumière et permet la production de l’amidon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : seule la partie verte produit de l’amidon ; la production d’amidon exige la présence de chlorophylle."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p04_q3",
-          "type": "mcq",
-          "prompt": "Le spectre d’émission de la lumière blanche est obtenu par décomposition de la lumière par :",
+          "type": "fill_words",
+          "prompt": "On décompose la lumière blanche en un spectre à l’aide d’un ___.",
           "options": [
-            "Un prisme",
-            "Une solution de chlorophylle",
-            "Une bande de papier",
-            "Un microscope"
+            "prisme",
+            "microscope",
+            "thermomètre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le dispositif de la première expérience de la partie III-1."
+          "explanation": "Le prisme sépare la lumière blanche en ses différentes radiations colorées."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p04_q4",
@@ -1058,16 +1026,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "En présence d’énergie lumineuse, la chlorophylle est excitée et on obtient de la chlorophylle oxydée et des électrons.\nLes électrons libérés sont pris en charge dans la chaîne photosynthétique, une chaîne d’oxydoréduction.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p05_q2",
-            "type": "mcq",
-            "prompt": "Lorsque la chlorophylle est excitée par la lumière, elle :",
+            "type": "fill_words",
+            "prompt": "Excitée par la lumière, la chlorophylle libère des ___ et devient oxydée.",
             "options": [
-              "Absorbe des électrons de l’eau immédiatement",
-              "Se transforme en amidon",
-              "Arrête la photosynthèse",
-              "Libère des électrons et devient oxydée"
+              "électrons",
+              "grains d’amidon",
+              "ions calcium"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est l’étape 1 de la phase lumineuse décrite dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "La chlorophylle perd des électrons ; elle les récupère ensuite grâce à la photolyse de l’eau."
           }
         },
         {
@@ -1079,16 +1046,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "• Photolyse : décomposition de l’eau au cours de la phase lumineuse, qui fournit des électrons à la chlorophylle oxydée.\nAu cours de la photolyse de l’eau, il y a libération de dioxygène et de protons.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p05_q3",
-            "type": "mcq",
-            "prompt": "Au cours de la photolyse de l’eau, il y a libération :",
+            "type": "true_false",
+            "prompt": "Le dioxygène dégagé pendant la phase lumineuse provient de la décomposition de l’eau à la lumière.",
             "options": [
-              "De dioxygène",
-              "De dioxyde de carbone",
-              "De glucose",
-              "D’amidon"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La photolyse fournit les électrons qui rendent la chlorophylle réduite et libère du dioxygène."
+            "explanation": "Vrai : c’est la photolyse de l’eau, qui libère du dioxygène, des électrons et des protons."
           }
         },
         {
@@ -1100,16 +1065,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "La chaîne photosynthétique transporte les électrons jusqu’à la sphère pédonculée.\nÀ ce niveau, il y a transformation de l’ADP en ATP, avec sortie de protons dans le stroma : c’est la production d’énergie chimique de la phase lumineuse.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p05_q4",
-            "type": "mcq",
-            "prompt": "À la sphère pédonculée, au cours de l’étape 2 de la phase lumineuse, il y a :",
+            "type": "fill_words",
+            "prompt": "Pendant la phase lumineuse, la sphère pédonculée transforme l’ADP en ___.",
             "options": [
-              "Transformation de l’ATP en ADP",
-              "Fixation du dioxyde de carbone",
-              "Transformation de l’ADP en ATP",
-              "Formation de glucose"
+              "ATP",
+              "glucose",
+              "amidon"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Cette étape de production d’ATP est l’étape 2 de la phase lumineuse."
+            "correctAnswerIndex": 0,
+            "explanation": "La sphère pédonculée produit de l’ATP, qui fournira l’énergie de la phase sombre."
           }
         },
         {
@@ -1182,42 +1146,38 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p05_q2",
-          "type": "mcq",
-          "prompt": "Lorsque la chlorophylle est excitée par la lumière, elle :",
+          "type": "fill_words",
+          "prompt": "Excitée par la lumière, la chlorophylle libère des ___ et devient oxydée.",
           "options": [
-            "Absorbe des électrons de l’eau immédiatement",
-            "Se transforme en amidon",
-            "Arrête la photosynthèse",
-            "Libère des électrons et devient oxydée"
+            "électrons",
+            "grains d’amidon",
+            "ions calcium"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est l’étape 1 de la phase lumineuse décrite dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "La chlorophylle perd des électrons ; elle les récupère ensuite grâce à la photolyse de l’eau."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p05_q3",
-          "type": "mcq",
-          "prompt": "Au cours de la photolyse de l’eau, il y a libération :",
+          "type": "true_false",
+          "prompt": "Le dioxygène dégagé pendant la phase lumineuse provient de la décomposition de l’eau à la lumière.",
           "options": [
-            "De dioxygène",
-            "De dioxyde de carbone",
-            "De glucose",
-            "D’amidon"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La photolyse fournit les électrons qui rendent la chlorophylle réduite et libère du dioxygène."
+          "explanation": "Vrai : c’est la photolyse de l’eau, qui libère du dioxygène, des électrons et des protons."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p05_q4",
-          "type": "mcq",
-          "prompt": "À la sphère pédonculée, au cours de l’étape 2 de la phase lumineuse, il y a :",
+          "type": "fill_words",
+          "prompt": "Pendant la phase lumineuse, la sphère pédonculée transforme l’ADP en ___.",
           "options": [
-            "Transformation de l’ATP en ADP",
-            "Fixation du dioxyde de carbone",
-            "Transformation de l’ADP en ATP",
-            "Formation de glucose"
+            "ATP",
+            "glucose",
+            "amidon"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Cette étape de production d’ATP est l’étape 2 de la phase lumineuse."
+          "correctAnswerIndex": 0,
+          "explanation": "La sphère pédonculée produit de l’ATP, qui fournira l’énergie de la phase sombre."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p05_q5",
@@ -1292,16 +1252,14 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "• Phase sombre (ou phase obscure, ou phase d’assimilation) : deuxième phase de la photosynthèse, qui ne nécessite pas de lumière mais la présence de dioxyde de carbone.\nElle utilise l’énergie chimique produite pendant la phase lumineuse.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p06_q1",
-            "type": "mcq",
-            "prompt": "La phase sombre de la photosynthèse nécessite :",
+            "type": "true_false",
+            "prompt": "La phase sombre de la photosynthèse a besoin directement de la lumière.",
             "options": [
-              "Directement la lumière",
-              "L’absence totale d’énergie chimique",
-              "La présence de dioxyde de carbone, sans lumière directe",
-              "La présence d’oxygène uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’analyse précise qu’elle ne nécessite pas de lumière mais la présence de dioxyde de carbone."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle a besoin de dioxyde de carbone et des produits de la phase lumineuse (ATP, transporteur réduit), sans lumière directe."
           }
         },
         {
@@ -1313,16 +1271,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "Dans le stroma, le dioxyde de carbone se fixe sur un sucre en cinq carbones, le ribulose diphosphate, grâce à une enzyme appelée carboxylase.\nIl se forme un sucre en six carbones, très instable.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p06_q2",
-            "type": "mcq",
-            "prompt": "Le dioxyde de carbone de la phase sombre se fixe sur :",
+            "type": "fill_words",
+            "prompt": "Dans la phase sombre, le dioxyde de carbone se fixe sur le ribulose ___, un sucre à cinq carbones.",
             "options": [
-              "Un triose en trois carbones",
-              "Le ribulose diphosphate, sucre en cinq carbones",
-              "L’acide phosphoglycérique directement",
-              "L’ADP"
+              "diphosphate",
+              "nitrate",
+              "sulfate"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la première réaction du cycle de Calvin décrite dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Le ribulose diphosphate fixe le dioxyde de carbone ; le sucre à six carbones obtenu se scinde en deux trioses."
           }
         },
         {
@@ -1355,16 +1312,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
           "paragraphText": "Les trioses formés servent d’une part à régénérer le ribulose diphosphate et d’autre part à la fabrication des glucides, des lipides et des protides.\nL’ensemble des réactions de la phase sombre constitue le cycle de Calvin.",
           "exercise": {
             "id": "premiere_d_svt_l10_production_matiere_organique_p06_q4",
-            "type": "mcq",
-            "prompt": "L’ensemble des réactions de la phase sombre constitue :",
+            "type": "fill_words",
+            "prompt": "L’ensemble des réactions de la phase sombre constitue le cycle de ___.",
             "options": [
-              "La chaîne photosynthétique",
-              "La photolyse",
-              "Le cycle de Calvin",
-              "La chromatographie des pigments"
+              "Calvin",
+              "Krebs",
+              "Mendel"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la définition du cycle de Calvin donnée dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Le cycle de Calvin fixe le dioxyde de carbone et régénère le ribulose diphosphate. Le cycle de Krebs, lui, appartient à la respiration."
           }
         },
         {
@@ -1424,29 +1380,26 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p06_q1",
-          "type": "mcq",
-          "prompt": "La phase sombre de la photosynthèse nécessite :",
+          "type": "true_false",
+          "prompt": "La phase sombre de la photosynthèse a besoin directement de la lumière.",
           "options": [
-            "Directement la lumière",
-            "L’absence totale d’énergie chimique",
-            "La présence de dioxyde de carbone, sans lumière directe",
-            "La présence d’oxygène uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’analyse précise qu’elle ne nécessite pas de lumière mais la présence de dioxyde de carbone."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle a besoin de dioxyde de carbone et des produits de la phase lumineuse (ATP, transporteur réduit), sans lumière directe."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p06_q2",
-          "type": "mcq",
-          "prompt": "Le dioxyde de carbone de la phase sombre se fixe sur :",
+          "type": "fill_words",
+          "prompt": "Dans la phase sombre, le dioxyde de carbone se fixe sur le ribulose ___, un sucre à cinq carbones.",
           "options": [
-            "Un triose en trois carbones",
-            "Le ribulose diphosphate, sucre en cinq carbones",
-            "L’acide phosphoglycérique directement",
-            "L’ADP"
+            "diphosphate",
+            "nitrate",
+            "sulfate"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la première réaction du cycle de Calvin décrite dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Le ribulose diphosphate fixe le dioxyde de carbone ; le sucre à six carbones obtenu se scinde en deux trioses."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p06_q3",
@@ -1463,16 +1416,15 @@ export const SVT_1ERE_D_L10_PRODUCTION_MATIERE_ORGANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p06_q4",
-          "type": "mcq",
-          "prompt": "L’ensemble des réactions de la phase sombre constitue :",
+          "type": "fill_words",
+          "prompt": "L’ensemble des réactions de la phase sombre constitue le cycle de ___.",
           "options": [
-            "La chaîne photosynthétique",
-            "La photolyse",
-            "Le cycle de Calvin",
-            "La chromatographie des pigments"
+            "Calvin",
+            "Krebs",
+            "Mendel"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la définition du cycle de Calvin donnée dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Le cycle de Calvin fixe le dioxyde de carbone et régénère le ribulose diphosphate. Le cycle de Krebs, lui, appartient à la respiration."
         },
         {
           "id": "premiere_d_svt_l10_production_matiere_organique_p06_q5",

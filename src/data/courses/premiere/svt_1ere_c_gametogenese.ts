@@ -41,16 +41,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Fonction exocrine des gonades : production des cellules sexuelles par les gonades.\nTesticules chez le mâle et ovaires chez la femelle assurent cette fonction.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q1",
-            "type": "mcq",
-            "prompt": "La production des cellules sexuelles par les gonades est leur fonction :",
+            "type": "fill_words",
+            "prompt": "La production des cellules sexuelles par les gonades est leur fonction ___.",
             "options": [
-              "Exocrine",
-              "Endocrine uniquement",
-              "Digestive",
-              "Respiratoire"
+              "exocrine",
+              "endocrine",
+              "digestive"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La conclusion de la partie I nomme fonction exocrine des gonades la production des cellules sexuelles."
+            "explanation": "Les gonades libèrent les gamètes vers l’extérieur par des conduits : c’est leur fonction exocrine ; la sécrétion d’hormones est leur fonction endocrine."
           }
         },
         {
@@ -62,16 +61,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "La castration d’un rat pubère provoque sa stérilité.\nCela montre que les testicules sont nécessaires à la production des gamètes mâles.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q2",
-            "type": "mcq",
-            "prompt": "La castration d’un rat pubère entraîne :",
+            "type": "true_false",
+            "prompt": "La castration d’un rat pubère le rend stérile.",
             "options": [
-              "Aucun effet",
-              "La production d’ovocytes",
-              "Sa stérilité",
-              "Une fertilité accrue"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est le résultat numéro 01 du tableau d’expériences."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sans testicules, il ne produit plus de spermatozoïdes."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Tubes séminifères : structures à l’intérieur des testicules où sont produits les spermatozoïdes.\nLeur destruction par rayons X rend le rat stérile.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q4",
-            "type": "mcq",
-            "prompt": "Le lieu de production des spermatozoïdes dans les testicules est :",
+            "type": "fill_words",
+            "prompt": "Dans les testicules, les spermatozoïdes sont produits dans les tubes ___.",
             "options": [
-              "L’épididyme seul",
-              "Le spermiducte",
-              "La cellule de Leydig seule",
-              "Les tubes séminifères"
+              "séminifères",
+              "digestifs",
+              "rénaux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les spermatozoïdes sont produits dans les tubes séminifères des testicules."
+            "correctAnswerIndex": 0,
+            "explanation": "Les tubes séminifères, dans les testicules, sont le lieu de la spermatogenèse."
           }
         },
         {
@@ -194,29 +190,26 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q1",
-          "type": "mcq",
-          "prompt": "La production des cellules sexuelles par les gonades est leur fonction :",
+          "type": "fill_words",
+          "prompt": "La production des cellules sexuelles par les gonades est leur fonction ___.",
           "options": [
-            "Exocrine",
-            "Endocrine uniquement",
-            "Digestive",
-            "Respiratoire"
+            "exocrine",
+            "endocrine",
+            "digestive"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La conclusion de la partie I nomme fonction exocrine des gonades la production des cellules sexuelles."
+          "explanation": "Les gonades libèrent les gamètes vers l’extérieur par des conduits : c’est leur fonction exocrine ; la sécrétion d’hormones est leur fonction endocrine."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q2",
-          "type": "mcq",
-          "prompt": "La castration d’un rat pubère entraîne :",
+          "type": "true_false",
+          "prompt": "La castration d’un rat pubère le rend stérile.",
           "options": [
-            "Aucun effet",
-            "La production d’ovocytes",
-            "Sa stérilité",
-            "Une fertilité accrue"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est le résultat numéro 01 du tableau d’expériences."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sans testicules, il ne produit plus de spermatozoïdes."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q3",
@@ -233,16 +226,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q4",
-          "type": "mcq",
-          "prompt": "Le lieu de production des spermatozoïdes dans les testicules est :",
+          "type": "fill_words",
+          "prompt": "Dans les testicules, les spermatozoïdes sont produits dans les tubes ___.",
           "options": [
-            "L’épididyme seul",
-            "Le spermiducte",
-            "La cellule de Leydig seule",
-            "Les tubes séminifères"
+            "séminifères",
+            "digestifs",
+            "rénaux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les spermatozoïdes sont produits dans les tubes séminifères des testicules."
+          "correctAnswerIndex": 0,
+          "explanation": "Les tubes séminifères, dans les testicules, sont le lieu de la spermatogenèse."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p01_q5",
@@ -345,16 +337,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Les spermatocytes I sont obtenus à la suite de la croissance des spermatogonies.\nIls restent diploïdes pendant la phase d’accroissement.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q2",
-            "type": "mcq",
-            "prompt": "Le spermatocyte I est une cellule :",
+            "type": "fill_words",
+            "prompt": "Le spermatocyte I est une cellule ___.",
             "options": [
-              "Sans chromosome",
-              "Diploïde",
-              "Issue de la fécondation",
-              "Haploïde"
+              "diploïde",
+              "haploïde",
+              "anucléée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les spermatocytes I, obtenus par croissance des spermatogonies, sont également diploïdes."
+            "correctAnswerIndex": 0,
+            "explanation": "Le spermatocyte I provient de l’accroissement d’une spermatogonie diploïde : il est encore diploïde, avant la méiose."
           }
         },
         {
@@ -387,16 +378,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Spermiogenèse : phase de différenciation au cours de laquelle la spermatide subit de profondes transformations pour donner le spermatozoïde.\nC’est la dernière phase, propre à la spermatogenèse.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q4",
-            "type": "mcq",
-            "prompt": "La spermatide devient spermatozoïde au cours de :",
+            "type": "fill_words",
+            "prompt": "La transformation de la spermatide en spermatozoïde s’appelle la ___.",
             "options": [
-              "La phase de multiplication",
-              "La phase d’accroissement",
-              "La spermiogenèse, phase de différenciation",
-              "L’ovulation"
+              "spermiogenèse",
+              "ovogenèse",
+              "fécondation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La différenciation de la spermatide en spermatozoïde s’appelle la spermiogenèse."
+            "correctAnswerIndex": 0,
+            "explanation": "La spermiogenèse est la phase de différenciation : la spermatide acquiert notamment un flagelle et un acrosome."
           }
         },
         {
@@ -408,16 +398,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Piège : la spermatogenèse ne donne pas une seule cellule par spermatocyte I.\nAprès les deux divisions, un spermatocyte I aboutit à quatre spermatides, donc quatre spermatozoïdes après différenciation.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q5",
-            "type": "mcq",
-            "prompt": "À partir d’un spermatocyte I, on obtient finalement :",
+            "type": "true_false",
+            "prompt": "À partir d’un spermatocyte I, on obtient finalement un seul spermatozoïde.",
             "options": [
-              "Deux spermatozoïdes",
-              "Quatre spermatozoïdes",
-              "Aucun gamète",
-              "Un seul spermatozoïde"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau de comparaison retient quatre cellules sexuelles à partir d’un spermatocyte I."
+            "explanation": "Faux : on obtient quatre spermatozoïdes, grâce aux deux divisions de la méiose."
           }
         },
         {
@@ -490,16 +478,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q2",
-          "type": "mcq",
-          "prompt": "Le spermatocyte I est une cellule :",
+          "type": "fill_words",
+          "prompt": "Le spermatocyte I est une cellule ___.",
           "options": [
-            "Sans chromosome",
-            "Diploïde",
-            "Issue de la fécondation",
-            "Haploïde"
+            "diploïde",
+            "haploïde",
+            "anucléée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les spermatocytes I, obtenus par croissance des spermatogonies, sont également diploïdes."
+          "correctAnswerIndex": 0,
+          "explanation": "Le spermatocyte I provient de l’accroissement d’une spermatogonie diploïde : il est encore diploïde, avant la méiose."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q3",
@@ -516,29 +503,26 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q4",
-          "type": "mcq",
-          "prompt": "La spermatide devient spermatozoïde au cours de :",
+          "type": "fill_words",
+          "prompt": "La transformation de la spermatide en spermatozoïde s’appelle la ___.",
           "options": [
-            "La phase de multiplication",
-            "La phase d’accroissement",
-            "La spermiogenèse, phase de différenciation",
-            "L’ovulation"
+            "spermiogenèse",
+            "ovogenèse",
+            "fécondation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La différenciation de la spermatide en spermatozoïde s’appelle la spermiogenèse."
+          "correctAnswerIndex": 0,
+          "explanation": "La spermiogenèse est la phase de différenciation : la spermatide acquiert notamment un flagelle et un acrosome."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q5",
-          "type": "mcq",
-          "prompt": "À partir d’un spermatocyte I, on obtient finalement :",
+          "type": "true_false",
+          "prompt": "À partir d’un spermatocyte I, on obtient finalement un seul spermatozoïde.",
           "options": [
-            "Deux spermatozoïdes",
-            "Quatre spermatozoïdes",
-            "Aucun gamète",
-            "Un seul spermatozoïde"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau de comparaison retient quatre cellules sexuelles à partir d’un spermatocyte I."
+          "explanation": "Faux : on obtient quatre spermatozoïdes, grâce aux deux divisions de la méiose."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p02_q6",
@@ -607,16 +591,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Ovogonies : cellules souches diploïdes de la lignée femelle.\nElles se multiplient par mitoses avant la naissance, chez le fœtus.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q1",
-            "type": "mcq",
-            "prompt": "La phase de multiplication de l’ovogenèse a lieu :",
+            "type": "fill_words",
+            "prompt": "La phase de multiplication de l’ovogenèse a lieu avant la ___, chez le fœtus.",
             "options": [
-              "Uniquement à la ménopause",
-              "Uniquement à la puberté",
-              "Avant la naissance, chez le fœtus",
-              "Après la fécondation"
+              "naissance",
+              "puberté",
+              "ménopause"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les ovogonies se multiplient avant la naissance, chez le fœtus."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ovogonies se multiplient pendant la vie fœtale : à la naissance, le stock d’ovocytes I est déjà constitué."
           }
         },
         {
@@ -670,16 +653,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Méthode : la première division de méiose de l’ovocyte I est inégale.\nElle donne une grosse cellule haploïde, l’ovocyte II, et une très petite cellule, le premier globule polaire.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q4",
-            "type": "mcq",
-            "prompt": "La première division de l’ovocyte I donne :",
+            "type": "true_false",
+            "prompt": "La première division de l’ovocyte I donne une grosse cellule, l’ovocyte II, et le premier globule polaire.",
             "options": [
-              "Deux ovocytes égaux",
-              "Une grosse cellule, l’ovocyte II, et le premier globule polaire",
-              "Quatre ovotides",
-              "Un follicule primordial"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Cette division inégale donne une grosse cellule, l’ovocyte II, et un petit premier globule polaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la division est inégale ; c’est pourquoi un ovocyte I ne donne qu’une seule cellule sexuelle."
           }
         },
         {
@@ -691,16 +672,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Piège : la méiose femelle ne s’achève pas avant la fécondation.\nLa deuxième division reste bloquée à la métaphase II et ne reprendra qu’à la fécondation.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q5",
-            "type": "mcq",
-            "prompt": "La deuxième division de l’ovogenèse reste bloquée à :",
+            "type": "fill_words",
+            "prompt": "La deuxième division de l’ovogenèse reste bloquée en ___.",
             "options": [
-              "La métaphase II",
-              "L’anaphase II",
-              "La télophase I",
-              "La prophase I"
+              "métaphase II",
+              "prophase I",
+              "télophase I"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La deuxième division reste bloquée à la métaphase II jusqu’à la fécondation."
+            "explanation": "L’ovocyte II reste bloqué en métaphase II ; la méiose ne s’achève qu’en cas de fécondation."
           }
         },
         {
@@ -760,16 +740,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q1",
-          "type": "mcq",
-          "prompt": "La phase de multiplication de l’ovogenèse a lieu :",
+          "type": "fill_words",
+          "prompt": "La phase de multiplication de l’ovogenèse a lieu avant la ___, chez le fœtus.",
           "options": [
-            "Uniquement à la ménopause",
-            "Uniquement à la puberté",
-            "Avant la naissance, chez le fœtus",
-            "Après la fécondation"
+            "naissance",
+            "puberté",
+            "ménopause"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les ovogonies se multiplient avant la naissance, chez le fœtus."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ovogonies se multiplient pendant la vie fœtale : à la naissance, le stock d’ovocytes I est déjà constitué."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q2",
@@ -799,29 +778,26 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q4",
-          "type": "mcq",
-          "prompt": "La première division de l’ovocyte I donne :",
+          "type": "true_false",
+          "prompt": "La première division de l’ovocyte I donne une grosse cellule, l’ovocyte II, et le premier globule polaire.",
           "options": [
-            "Deux ovocytes égaux",
-            "Une grosse cellule, l’ovocyte II, et le premier globule polaire",
-            "Quatre ovotides",
-            "Un follicule primordial"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Cette division inégale donne une grosse cellule, l’ovocyte II, et un petit premier globule polaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la division est inégale ; c’est pourquoi un ovocyte I ne donne qu’une seule cellule sexuelle."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q5",
-          "type": "mcq",
-          "prompt": "La deuxième division de l’ovogenèse reste bloquée à :",
+          "type": "fill_words",
+          "prompt": "La deuxième division de l’ovogenèse reste bloquée en ___.",
           "options": [
-            "La métaphase II",
-            "L’anaphase II",
-            "La télophase I",
-            "La prophase I"
+            "métaphase II",
+            "prophase I",
+            "télophase I"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La deuxième division reste bloquée à la métaphase II jusqu’à la fécondation."
+          "explanation": "L’ovocyte II reste bloqué en métaphase II ; la méiose ne s’achève qu’en cas de fécondation."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p03_q6",
@@ -890,16 +866,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Méiose : processus par lequel une cellule sexuelle diploïde subit deux divisions pour donner quatre cellules sexuelles haploïdes.\nCes cellules sont différentes entre elles et différentes de la cellule mère.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q1",
-            "type": "mcq",
-            "prompt": "La méiose donne, à partir d’une cellule diploïde :",
+            "type": "true_false",
+            "prompt": "À partir d’une cellule diploïde, la méiose donne deux cellules diploïdes identiques.",
             "options": [
-              "Deux cellules diploïdes identiques",
-              "Quatre cellules haploïdes différentes",
-              "Une seule cellule haploïde",
-              "Quatre cellules diploïdes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la définition donnée dans l’interprétation de la partie II."
+            "explanation": "Faux : elle donne quatre cellules haploïdes, génétiquement différentes."
           }
         },
         {
@@ -932,16 +906,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "À l’anaphase I, les chromosomes homologues s’éloignent l’un de l’autre vers les pôles opposés.\nÀ l’anaphase II, ce sont les chromatides de chaque chromosome qui se séparent.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q3",
-            "type": "mcq",
-            "prompt": "À l’anaphase I, ce qui se sépare, ce sont :",
+            "type": "fill_words",
+            "prompt": "À l’anaphase I, ce sont les chromosomes ___ qui se séparent.",
             "options": [
-              "Les follicules",
-              "Les chromatides sœurs",
-              "Les chromosomes homologues",
-              "Les globules polaires"
+              "homologues",
+              "sexuels",
+              "fils"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "À l’anaphase I, les chromosomes homologues s’éloignent vers les pôles opposés."
+            "correctAnswerIndex": 0,
+            "explanation": "À l’anaphase I, les chromosomes homologues de chaque paire se séparent ; ce sont les chromatides sœurs qui se séparent à l’anaphase II."
           }
         },
         {
@@ -974,16 +947,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "• Brassage intrachromosomique ou crossing-over : échange de portions de chromosomes homologues à la prophase I.\nIl échange des fragments entre chromatides d’origine paternelle et maternelle.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q5",
-            "type": "mcq",
-            "prompt": "Le crossing-over est un échange de portions entre chromosomes homologues à :",
+            "type": "fill_words",
+            "prompt": "Le crossing-over, échange de portions entre chromosomes homologues, a lieu à la ___.",
             "options": [
-              "L’anaphase II",
-              "La télophase II",
-              "La métaphase II",
-              "La prophase I"
+              "prophase I",
+              "métaphase II",
+              "anaphase II"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le crossing-over a lieu à la prophase I, entre chromosomes homologues appariés."
+            "correctAnswerIndex": 0,
+            "explanation": "Pendant la prophase I, les chromosomes homologues appariés échangent des portions de chromatides : c’est le brassage intrachromosomique."
           }
         },
         {
@@ -1043,16 +1015,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q1",
-          "type": "mcq",
-          "prompt": "La méiose donne, à partir d’une cellule diploïde :",
+          "type": "true_false",
+          "prompt": "À partir d’une cellule diploïde, la méiose donne deux cellules diploïdes identiques.",
           "options": [
-            "Deux cellules diploïdes identiques",
-            "Quatre cellules haploïdes différentes",
-            "Une seule cellule haploïde",
-            "Quatre cellules diploïdes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la définition donnée dans l’interprétation de la partie II."
+          "explanation": "Faux : elle donne quatre cellules haploïdes, génétiquement différentes."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q2",
@@ -1069,16 +1039,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q3",
-          "type": "mcq",
-          "prompt": "À l’anaphase I, ce qui se sépare, ce sont :",
+          "type": "fill_words",
+          "prompt": "À l’anaphase I, ce sont les chromosomes ___ qui se séparent.",
           "options": [
-            "Les follicules",
-            "Les chromatides sœurs",
-            "Les chromosomes homologues",
-            "Les globules polaires"
+            "homologues",
+            "sexuels",
+            "fils"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "À l’anaphase I, les chromosomes homologues s’éloignent vers les pôles opposés."
+          "correctAnswerIndex": 0,
+          "explanation": "À l’anaphase I, les chromosomes homologues de chaque paire se séparent ; ce sont les chromatides sœurs qui se séparent à l’anaphase II."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q4",
@@ -1095,16 +1064,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q5",
-          "type": "mcq",
-          "prompt": "Le crossing-over est un échange de portions entre chromosomes homologues à :",
+          "type": "fill_words",
+          "prompt": "Le crossing-over, échange de portions entre chromosomes homologues, a lieu à la ___.",
           "options": [
-            "L’anaphase II",
-            "La télophase II",
-            "La métaphase II",
-            "La prophase I"
+            "prophase I",
+            "métaphase II",
+            "anaphase II"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le crossing-over a lieu à la prophase I, entre chromosomes homologues appariés."
+          "correctAnswerIndex": 0,
+          "explanation": "Pendant la prophase I, les chromosomes homologues appariés échangent des portions de chromatides : c’est le brassage intrachromosomique."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p04_q6",
@@ -1173,16 +1141,14 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Les deux gamétogenèses présentent les phases de multiplication, d’accroissement et de maturation.\nElles se déroulent toutes par mitose et méiose.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q1",
-            "type": "mcq",
-            "prompt": "Les phases communes aux deux gamétogenèses sont :",
+            "type": "true_false",
+            "prompt": "La multiplication, l’accroissement et la maturation sont des phases communes à la spermatogenèse et à l’ovogenèse.",
             "options": [
-              "Multiplication, accroissement et maturation",
-              "Uniquement la différenciation",
-              "Uniquement la fécondation",
-              "Ovulation et ponte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la ligne Ressemblances du tableau de comparaison."
+            "explanation": "Vrai : seule la phase de différenciation est propre à la spermatogenèse."
           }
         },
         {
@@ -1194,16 +1160,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "La spermatogenèse possède une phase de différenciation.\nL’ovogenèse n’en possède pas : elle s’achève par la maturation.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q2",
-            "type": "mcq",
-            "prompt": "La phase de différenciation existe :",
+            "type": "fill_words",
+            "prompt": "La phase de différenciation n’existe que dans la ___.",
             "options": [
-              "Uniquement dans l’ovogenèse",
-              "Dans aucune des deux",
-              "Uniquement dans la spermatogenèse",
-              "Dans les deux gamétogenèses"
+              "spermatogenèse",
+              "ovogenèse",
+              "fécondation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le tableau oppose existence de la différenciation côté spermatogenèse et absence côté ovogenèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Seule la spermatogenèse comporte une phase de différenciation (la spermiogenèse), qui transforme la spermatide en spermatozoïde."
           }
         },
         {
@@ -1236,16 +1201,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
           "paragraphText": "Piège : l’accroissement n’a pas la même ampleur des deux côtés.\nIl est moyen chez le mâle et important chez la femelle, par accumulation de réserves nutritives.",
           "exercise": {
             "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q4",
-            "type": "mcq",
-            "prompt": "L’augmentation de volume à l’accroissement est importante dans :",
+            "type": "fill_words",
+            "prompt": "L’augmentation de volume pendant la phase d’accroissement est importante dans l’___.",
             "options": [
-              "La spermatogenèse",
-              "Aucune des deux",
-              "La méiose atypique",
-              "L’ovogenèse"
+              "ovogenèse",
+              "oviducte",
+              "épididyme"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le tableau attribue l’augmentation importante à l’ovogenèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Pendant l’ovogenèse, l’ovocyte I accumule beaucoup de réserves : son volume augmente fortement, alors que l’accroissement est moyen chez le mâle."
           }
         },
         {
@@ -1326,29 +1290,26 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q1",
-          "type": "mcq",
-          "prompt": "Les phases communes aux deux gamétogenèses sont :",
+          "type": "true_false",
+          "prompt": "La multiplication, l’accroissement et la maturation sont des phases communes à la spermatogenèse et à l’ovogenèse.",
           "options": [
-            "Multiplication, accroissement et maturation",
-            "Uniquement la différenciation",
-            "Uniquement la fécondation",
-            "Ovulation et ponte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la ligne Ressemblances du tableau de comparaison."
+          "explanation": "Vrai : seule la phase de différenciation est propre à la spermatogenèse."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q2",
-          "type": "mcq",
-          "prompt": "La phase de différenciation existe :",
+          "type": "fill_words",
+          "prompt": "La phase de différenciation n’existe que dans la ___.",
           "options": [
-            "Uniquement dans l’ovogenèse",
-            "Dans aucune des deux",
-            "Uniquement dans la spermatogenèse",
-            "Dans les deux gamétogenèses"
+            "spermatogenèse",
+            "ovogenèse",
+            "fécondation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le tableau oppose existence de la différenciation côté spermatogenèse et absence côté ovogenèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Seule la spermatogenèse comporte une phase de différenciation (la spermiogenèse), qui transforme la spermatide en spermatozoïde."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q3",
@@ -1365,16 +1326,15 @@ export const SVT_1ERE_C_L04_GAMETOGENESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q4",
-          "type": "mcq",
-          "prompt": "L’augmentation de volume à l’accroissement est importante dans :",
+          "type": "fill_words",
+          "prompt": "L’augmentation de volume pendant la phase d’accroissement est importante dans l’___.",
           "options": [
-            "La spermatogenèse",
-            "Aucune des deux",
-            "La méiose atypique",
-            "L’ovogenèse"
+            "ovogenèse",
+            "oviducte",
+            "épididyme"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le tableau attribue l’augmentation importante à l’ovogenèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Pendant l’ovogenèse, l’ovocyte I accumule beaucoup de réserves : son volume augmente fortement, alors que l’accroissement est moyen chez le mâle."
         },
         {
           "id": "premiere_c_svt_l04_gametogenese_mammiferes_p05_q5",

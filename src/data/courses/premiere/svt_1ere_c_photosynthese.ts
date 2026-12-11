@@ -41,16 +41,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "• Point de compensation lumineux : point où la quantité de dioxygène produite pendant la photosynthèse égale celle consommée pendant la respiration.\nL’intensité photosynthétique mesurée y est nulle.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p01_q1",
-            "type": "mcq",
-            "prompt": "Au point de compensation, l’intensité photosynthétique est :",
+            "type": "fill_words",
+            "prompt": "Au point de compensation, l’intensité photosynthétique nette est ___.",
             "options": [
-              "Nulle, production et respiration s’équilibrant",
-              "Maximale",
-              "Négative et croissante",
-              "Infinie"
+              "nulle",
+              "maximale",
+              "infinie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’interprétation définit le point de compensation par cette égalité et une intensité nulle."
+            "explanation": "Au point de compensation, le dioxygène produit par la photosynthèse compense exactement celui consommé par la respiration."
           }
         },
         {
@@ -62,16 +61,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "En absence d’éclairement et pour de faibles intensités, l’intensité est négative.\nCela vient de la consommation de dioxygène due à la respiration de la plante.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p01_q2",
-            "type": "mcq",
-            "prompt": "Une intensité photosynthétique négative signifie que :",
+            "type": "true_false",
+            "prompt": "Une intensité photosynthétique négative signifie que la respiration consomme plus de dioxygène que la photosynthèse n’en produit.",
             "options": [
-              "La photosynthèse est maximale",
-              "La plante est morte",
-              "La respiration consomme du dioxygène sans compensation suffisante",
-              "La plante produit plus d’oxygène qu’elle n’en consomme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’interprétation attribue la valeur négative à la consommation de dioxygène par la respiration."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est ce qui se passe en dessous du point de compensation, quand la lumière est faible."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "• Plante sciaphile : plante d’ombre, comme la fougère, dont le maximum est atteint à faible éclairement.\n• Plante héliophile : plante de lumière, comme la tomate, dont le maximum exige un fort éclairement.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p01_q4",
-            "type": "mcq",
-            "prompt": "La tomate est une plante :",
+            "type": "fill_words",
+            "prompt": "La tomate, plante de lumière, est une plante ___.",
             "options": [
-              "Sciaphile, plante d’ombre",
-              "Sans chlorophylle",
-              "Aquatique obligatoire",
-              "Héliophile, plante de lumière"
+              "héliophile",
+              "sciaphile",
+              "aquatique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La tomate a besoin d’un fort éclairement : c’est une plante de lumière, ou héliophile."
+            "correctAnswerIndex": 0,
+            "explanation": "Une plante héliophile a besoin de beaucoup de lumière ; une plante sciaphile, comme la fougère, est une plante d’ombre."
           }
         },
         {
@@ -194,29 +190,26 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q1",
-          "type": "mcq",
-          "prompt": "Au point de compensation, l’intensité photosynthétique est :",
+          "type": "fill_words",
+          "prompt": "Au point de compensation, l’intensité photosynthétique nette est ___.",
           "options": [
-            "Nulle, production et respiration s’équilibrant",
-            "Maximale",
-            "Négative et croissante",
-            "Infinie"
+            "nulle",
+            "maximale",
+            "infinie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’interprétation définit le point de compensation par cette égalité et une intensité nulle."
+          "explanation": "Au point de compensation, le dioxygène produit par la photosynthèse compense exactement celui consommé par la respiration."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q2",
-          "type": "mcq",
-          "prompt": "Une intensité photosynthétique négative signifie que :",
+          "type": "true_false",
+          "prompt": "Une intensité photosynthétique négative signifie que la respiration consomme plus de dioxygène que la photosynthèse n’en produit.",
           "options": [
-            "La photosynthèse est maximale",
-            "La plante est morte",
-            "La respiration consomme du dioxygène sans compensation suffisante",
-            "La plante produit plus d’oxygène qu’elle n’en consomme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’interprétation attribue la valeur négative à la consommation de dioxygène par la respiration."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est ce qui se passe en dessous du point de compensation, quand la lumière est faible."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q3",
@@ -233,16 +226,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q4",
-          "type": "mcq",
-          "prompt": "La tomate est une plante :",
+          "type": "fill_words",
+          "prompt": "La tomate, plante de lumière, est une plante ___.",
           "options": [
-            "Sciaphile, plante d’ombre",
-            "Sans chlorophylle",
-            "Aquatique obligatoire",
-            "Héliophile, plante de lumière"
+            "héliophile",
+            "sciaphile",
+            "aquatique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La tomate a besoin d’un fort éclairement : c’est une plante de lumière, ou héliophile."
+          "correctAnswerIndex": 0,
+          "explanation": "Une plante héliophile a besoin de beaucoup de lumière ; une plante sciaphile, comme la fougère, est une plante d’ombre."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p01_q5",
@@ -366,16 +358,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "L’intensité photosynthétique est nulle à 0 degré.\nÀ cette température, les enzymes permettant la photosynthèse sont inhibées.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p02_q3",
-            "type": "mcq",
-            "prompt": "À 0 degré, l’intensité est nulle car les enzymes sont :",
+            "type": "fill_words",
+            "prompt": "À 0 °C, l’intensité photosynthétique est nulle, car les enzymes sont ___.",
             "options": [
-              "Inhibées",
-              "Transformées en chlorophylle",
-              "Dénaturées",
-              "Multipliées"
+              "inhibées",
+              "dénaturées",
+              "multipliées"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte de la courbe de température emploie le terme inhibées pour 0 degré."
+            "explanation": "Le froid inhibe les enzymes : leur activité reprend quand la température remonte. Une chaleur excessive, elle, les dénature."
           }
         },
         {
@@ -387,16 +378,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "L’intensité croît quand la température augmente, car les enzymes sont de plus en plus stimulées.\nElle diminue ensuite jusqu’à s’annuler autour de 45 degrés, car les enzymes sont dénaturées par la chaleur.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p02_q4",
-            "type": "mcq",
-            "prompt": "Autour de 45 degrés, l’intensité s’annule car les enzymes sont :",
+            "type": "fill_words",
+            "prompt": "Autour de 45 °C, l’intensité photosynthétique s’annule, car les enzymes sont ___ par la chaleur.",
             "options": [
-              "Inhibées par le froid",
-              "Saturées de dioxyde de carbone",
-              "Dénaturées par la chaleur",
-              "Transformées en amidon"
+              "dénaturées",
+              "multipliées",
+              "saturées"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Vers 45 degrés, les enzymes sont dénaturées par la chaleur : l’intensité s’annule."
+            "correctAnswerIndex": 0,
+            "explanation": "Une chaleur trop forte dénature les enzymes : elles perdent leur forme et ne fonctionnent plus."
           }
         },
         {
@@ -408,16 +398,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que la teneur du milieu en dioxyde de carbone n’a aucun effet sur l’intensité photosynthétique est faux.\nLa courbe montre au contraire une croissance puis une saturation.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p02_q5",
-            "type": "mcq",
-            "prompt": "L’affirmation « la teneur en dioxyde de carbone n’a aucun effet » est :",
+            "type": "true_false",
+            "prompt": "La teneur en dioxyde de carbone de l’air n’a aucun effet sur la photosynthèse.",
             "options": [
-              "Vraie uniquement à 0 degré",
-              "Fausse",
-              "Vraie chez les sciaphiles",
-              "Vraie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’intensité croît avec la teneur en dioxyde de carbone puis se stabilise : l’affirmation est fausse."
+            "explanation": "Faux : le CO₂ peut devenir un facteur limitant ; à forte teneur, l’activité plafonne car les structures photosynthétiques sont saturées."
           }
         },
         {
@@ -503,42 +491,38 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q3",
-          "type": "mcq",
-          "prompt": "À 0 degré, l’intensité est nulle car les enzymes sont :",
+          "type": "fill_words",
+          "prompt": "À 0 °C, l’intensité photosynthétique est nulle, car les enzymes sont ___.",
           "options": [
-            "Inhibées",
-            "Transformées en chlorophylle",
-            "Dénaturées",
-            "Multipliées"
+            "inhibées",
+            "dénaturées",
+            "multipliées"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte de la courbe de température emploie le terme inhibées pour 0 degré."
+          "explanation": "Le froid inhibe les enzymes : leur activité reprend quand la température remonte. Une chaleur excessive, elle, les dénature."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q4",
-          "type": "mcq",
-          "prompt": "Autour de 45 degrés, l’intensité s’annule car les enzymes sont :",
+          "type": "fill_words",
+          "prompt": "Autour de 45 °C, l’intensité photosynthétique s’annule, car les enzymes sont ___ par la chaleur.",
           "options": [
-            "Inhibées par le froid",
-            "Saturées de dioxyde de carbone",
-            "Dénaturées par la chaleur",
-            "Transformées en amidon"
+            "dénaturées",
+            "multipliées",
+            "saturées"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Vers 45 degrés, les enzymes sont dénaturées par la chaleur : l’intensité s’annule."
+          "correctAnswerIndex": 0,
+          "explanation": "Une chaleur trop forte dénature les enzymes : elles perdent leur forme et ne fonctionnent plus."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q5",
-          "type": "mcq",
-          "prompt": "L’affirmation « la teneur en dioxyde de carbone n’a aucun effet » est :",
+          "type": "true_false",
+          "prompt": "La teneur en dioxyde de carbone de l’air n’a aucun effet sur la photosynthèse.",
           "options": [
-            "Vraie uniquement à 0 degré",
-            "Fausse",
-            "Vraie chez les sciaphiles",
-            "Vraie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’intensité croît avec la teneur en dioxyde de carbone puis se stabilise : l’affirmation est fausse."
+          "explanation": "Faux : le CO₂ peut devenir un facteur limitant ; à forte teneur, l’activité plafonne car les structures photosynthétiques sont saturées."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p02_q6",
@@ -607,16 +591,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "• Chloroplaste : structure des feuilles vertes renfermant la chlorophylle au niveau de ses thylakoïdes.\nC’est dans le chloroplaste que se déroule la photosynthèse.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p03_q1",
-            "type": "mcq",
-            "prompt": "La chlorophylle est contenue dans :",
+            "type": "fill_words",
+            "prompt": "La chlorophylle est contenue dans les chloroplastes, au niveau des ___.",
             "options": [
-              "Le noyau seul",
-              "Les racines",
-              "Les chloroplastes, au niveau des thylakoïdes",
-              "La membrane de la cellule animale"
+              "thylakoïdes",
+              "mitochondries",
+              "ribosomes"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’interprétation de l’expérience de la feuille panachée situe la chlorophylle dans les chloroplastes, aux thylakoïdes."
+            "correctAnswerIndex": 0,
+            "explanation": "Les thylakoïdes sont des sacs membranaires du chloroplaste ; leurs membranes portent la chlorophylle."
           }
         },
         {
@@ -628,16 +611,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "Après décoloration, seule la partie verte de la feuille panachée se colore en bleu violacé à l’eau iodée.\nCette coloration révèle la production d’amidon, matière organique.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p03_q2",
-            "type": "mcq",
-            "prompt": "La coloration bleu violacé à l’eau iodée indique la présence :",
+            "type": "fill_words",
+            "prompt": "La coloration bleu violacé d’une feuille à l’eau iodée indique la présence d’___.",
             "options": [
-              "D’amidon",
-              "De carotène seul",
-              "D’oxygène",
-              "De dioxyde de carbone"
+              "amidon",
+              "oxygène",
+              "eau"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’eau iodée colore l’amidon en bleu violacé : la partie verte a produit de l’amidon."
+            "explanation": "L’eau iodée colore l’amidon en bleu violacé : l’amidon est la matière organique produite par la photosynthèse."
           }
         },
         {
@@ -691,16 +673,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "Exemple de comparaison dans la même feuille : la partie non verte ne se colore pas en bleu violacé.\nSans chlorophylle, pas de captation de lumière ni de production d’amidon.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p03_q5",
-            "type": "mcq",
-            "prompt": "La partie non verte de la feuille panachée ne se colore pas car elle :",
+            "type": "true_false",
+            "prompt": "La partie non verte d’une feuille panachée ne se colore pas à l’eau iodée, car elle manque de chlorophylle.",
             "options": [
-              "Manque de chlorophylle pour capter la lumière",
-              "Est à l’obscurité forcée",
-              "A perdu son eau iodée",
-              "Contient trop d’amidon"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’analyse oppose partie verte colorée et partie non verte non colorée."
+            "explanation": "Vrai : sans chlorophylle, elle ne capte pas l’énergie lumineuse et ne fabrique pas d’amidon."
           }
         },
         {
@@ -760,29 +740,27 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q1",
-          "type": "mcq",
-          "prompt": "La chlorophylle est contenue dans :",
+          "type": "fill_words",
+          "prompt": "La chlorophylle est contenue dans les chloroplastes, au niveau des ___.",
           "options": [
-            "Le noyau seul",
-            "Les racines",
-            "Les chloroplastes, au niveau des thylakoïdes",
-            "La membrane de la cellule animale"
+            "thylakoïdes",
+            "mitochondries",
+            "ribosomes"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’interprétation de l’expérience de la feuille panachée situe la chlorophylle dans les chloroplastes, aux thylakoïdes."
+          "correctAnswerIndex": 0,
+          "explanation": "Les thylakoïdes sont des sacs membranaires du chloroplaste ; leurs membranes portent la chlorophylle."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q2",
-          "type": "mcq",
-          "prompt": "La coloration bleu violacé à l’eau iodée indique la présence :",
+          "type": "fill_words",
+          "prompt": "La coloration bleu violacé d’une feuille à l’eau iodée indique la présence d’___.",
           "options": [
-            "D’amidon",
-            "De carotène seul",
-            "D’oxygène",
-            "De dioxyde de carbone"
+            "amidon",
+            "oxygène",
+            "eau"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’eau iodée colore l’amidon en bleu violacé : la partie verte a produit de l’amidon."
+          "explanation": "L’eau iodée colore l’amidon en bleu violacé : l’amidon est la matière organique produite par la photosynthèse."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q3",
@@ -812,16 +790,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q5",
-          "type": "mcq",
-          "prompt": "La partie non verte de la feuille panachée ne se colore pas car elle :",
+          "type": "true_false",
+          "prompt": "La partie non verte d’une feuille panachée ne se colore pas à l’eau iodée, car elle manque de chlorophylle.",
           "options": [
-            "Manque de chlorophylle pour capter la lumière",
-            "Est à l’obscurité forcée",
-            "A perdu son eau iodée",
-            "Contient trop d’amidon"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’analyse oppose partie verte colorée et partie non verte non colorée."
+          "explanation": "Vrai : sans chlorophylle, elle ne capte pas l’énergie lumineuse et ne fabrique pas d’amidon."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p03_q6",
@@ -896,16 +872,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "• Phase lumineuse : première phase de la photosynthèse, qui se déroule à la lumière dans les membranes des thylakoïdes.\nElle produit de l’énergie chimique avec libération de dioxygène.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p04_q1",
-            "type": "mcq",
-            "prompt": "La phase lumineuse se déroule dans :",
+            "type": "fill_words",
+            "prompt": "La phase lumineuse de la photosynthèse se déroule dans les membranes des ___.",
             "options": [
-              "Le stroma",
-              "Les membranes des thylakoïdes",
-              "Le noyau",
-              "La racine"
+              "thylakoïdes",
+              "mitochondries",
+              "noyaux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La phase lumineuse se déroule dans les membranes des thylakoïdes."
+            "correctAnswerIndex": 0,
+            "explanation": "La phase lumineuse a lieu au niveau des membranes des thylakoïdes, où se trouve la chlorophylle ; la phase sombre a lieu dans le stroma."
           }
         },
         {
@@ -917,16 +892,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "La décomposition de l’eau, ou photolyse, fournit des électrons à la chlorophylle oxydée.\nElle s’accompagne d’une libération d’oxygène.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p04_q2",
-            "type": "mcq",
-            "prompt": "Au cours de la photolyse de l’eau, il y a :",
+            "type": "fill_words",
+            "prompt": "Au cours de la photolyse de l’eau, il y a libération de ___.",
             "options": [
-              "Formation d’amidon directe",
-              "Production de chaleur seule",
-              "Absorption de dioxyde de carbone",
-              "Libération d’oxygène"
+              "dioxygène",
+              "dioxyde de carbone",
+              "glucose"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La photolyse de l’eau libère de l’oxygène."
+            "correctAnswerIndex": 0,
+            "explanation": "La lumière permet la décomposition de l’eau : c’est la photolyse, qui libère du dioxygène, des protons et des électrons."
           }
         },
         {
@@ -1001,16 +975,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "Exemple d’enchaînement : excitée par la lumière, la chlorophylle perd des électrons et devient oxydée.\nElle capte ensuite les électrons de la photolyse pour devenir réduite.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p04_q6",
-            "type": "mcq",
-            "prompt": "Après excitation par la lumière, la chlorophylle devient d’abord :",
+            "type": "true_false",
+            "prompt": "Après excitation par la lumière, la chlorophylle est d’abord réduite.",
             "options": [
-              "Un pigment jaune",
-              "Oxydée, avec libération d’électrons",
-              "Réduite",
-              "Inactive définitivement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’étape 1 dit : on obtient une chlorophylle oxydée et des électrons."
+            "explanation": "Faux : elle est d’abord oxydée, car elle libère des électrons."
           }
         },
         {
@@ -1049,29 +1021,27 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q1",
-          "type": "mcq",
-          "prompt": "La phase lumineuse se déroule dans :",
+          "type": "fill_words",
+          "prompt": "La phase lumineuse de la photosynthèse se déroule dans les membranes des ___.",
           "options": [
-            "Le stroma",
-            "Les membranes des thylakoïdes",
-            "Le noyau",
-            "La racine"
+            "thylakoïdes",
+            "mitochondries",
+            "noyaux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La phase lumineuse se déroule dans les membranes des thylakoïdes."
+          "correctAnswerIndex": 0,
+          "explanation": "La phase lumineuse a lieu au niveau des membranes des thylakoïdes, où se trouve la chlorophylle ; la phase sombre a lieu dans le stroma."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q2",
-          "type": "mcq",
-          "prompt": "Au cours de la photolyse de l’eau, il y a :",
+          "type": "fill_words",
+          "prompt": "Au cours de la photolyse de l’eau, il y a libération de ___.",
           "options": [
-            "Formation d’amidon directe",
-            "Production de chaleur seule",
-            "Absorption de dioxyde de carbone",
-            "Libération d’oxygène"
+            "dioxygène",
+            "dioxyde de carbone",
+            "glucose"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La photolyse de l’eau libère de l’oxygène."
+          "correctAnswerIndex": 0,
+          "explanation": "La lumière permet la décomposition de l’eau : c’est la photolyse, qui libère du dioxygène, des protons et des électrons."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q3",
@@ -1114,16 +1084,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_q6",
-          "type": "mcq",
-          "prompt": "Après excitation par la lumière, la chlorophylle devient d’abord :",
+          "type": "true_false",
+          "prompt": "Après excitation par la lumière, la chlorophylle est d’abord réduite.",
           "options": [
-            "Un pigment jaune",
-            "Oxydée, avec libération d’électrons",
-            "Réduite",
-            "Inactive définitivement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’étape 1 dit : on obtient une chlorophylle oxydée et des électrons."
+          "explanation": "Faux : elle est d’abord oxydée, car elle libère des électrons."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p04_relier",
@@ -1185,16 +1153,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "• Phase sombre ou phase d’assimilation : phase indépendante de la lumière, qui utilise l’énergie chimique et le dioxyde de carbone pour produire la matière organique.\nElle se déroule au niveau du stroma.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p05_q1",
-            "type": "mcq",
-            "prompt": "La phase sombre se déroule :",
+            "type": "fill_words",
+            "prompt": "La phase sombre de la photosynthèse se déroule au niveau du ___.",
             "options": [
-              "Au niveau du stroma",
-              "Dans les membranes des thylakoïdes",
-              "Dans le noyau",
-              "Uniquement la nuit"
+              "stroma",
+              "thylakoïde",
+              "noyau"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le dioxyde de carbone arrive et réagit au niveau du stroma."
+            "explanation": "La phase sombre (cycle de Calvin) a lieu dans le stroma, la matrice du chloroplaste."
           }
         },
         {
@@ -1206,16 +1173,15 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "Le dioxyde de carbone se fixe sur le ribulose diphosphate, sucre en cinq carbones, grâce à l’enzyme carboxylase.\nLe produit est un sucre en six carbones très instable.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p05_q2",
-            "type": "mcq",
-            "prompt": "Le dioxyde de carbone se fixe sur :",
+            "type": "fill_words",
+            "prompt": "Le dioxyde de carbone se fixe sur le ___ diphosphate, un sucre à cinq carbones.",
             "options": [
-              "Un triose",
-              "L’ATP",
-              "Le ribulose diphosphate, sucre en cinq carbones",
-              "L’acide phosphoglycérique"
+              "ribulose",
+              "glucose",
+              "fructose"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la première réaction de la phase sombre : la fixation du dioxyde de carbone sur le ribulose diphosphate."
+            "correctAnswerIndex": 0,
+            "explanation": "Le CO₂ se fixe sur le ribulose diphosphate (5 carbones) ; le composé à 6 carbones obtenu se scinde en deux trioses."
           }
         },
         {
@@ -1269,16 +1235,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
           "paragraphText": "Piège de vocabulaire : sombre signifie indépendante de la lumière, pas obligatoirement nocturne.\nLa phase sombre ne nécessite pas de lumière mais la présence de dioxyde de carbone.",
           "exercise": {
             "id": "premiere_c_svt_l08_photosynthese_p05_q5",
-            "type": "mcq",
-            "prompt": "La phase sombre nécessite :",
+            "type": "true_false",
+            "prompt": "La phase sombre nécessite du dioxyde de carbone, mais n’exige pas directement de lumière.",
             "options": [
-              "Uniquement la nuit",
-              "L’absence de dioxyde de carbone",
-              "La présence de dioxyde de carbone, sans exiger de lumière",
-              "L’obscurité totale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La phase sombre ne nécessite pas de lumière, mais du dioxyde de carbone."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle utilise cependant l’ATP et le transporteur réduit produits pendant la phase lumineuse."
           }
         },
         {
@@ -1338,29 +1302,27 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q1",
-          "type": "mcq",
-          "prompt": "La phase sombre se déroule :",
+          "type": "fill_words",
+          "prompt": "La phase sombre de la photosynthèse se déroule au niveau du ___.",
           "options": [
-            "Au niveau du stroma",
-            "Dans les membranes des thylakoïdes",
-            "Dans le noyau",
-            "Uniquement la nuit"
+            "stroma",
+            "thylakoïde",
+            "noyau"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le dioxyde de carbone arrive et réagit au niveau du stroma."
+          "explanation": "La phase sombre (cycle de Calvin) a lieu dans le stroma, la matrice du chloroplaste."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q2",
-          "type": "mcq",
-          "prompt": "Le dioxyde de carbone se fixe sur :",
+          "type": "fill_words",
+          "prompt": "Le dioxyde de carbone se fixe sur le ___ diphosphate, un sucre à cinq carbones.",
           "options": [
-            "Un triose",
-            "L’ATP",
-            "Le ribulose diphosphate, sucre en cinq carbones",
-            "L’acide phosphoglycérique"
+            "ribulose",
+            "glucose",
+            "fructose"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la première réaction de la phase sombre : la fixation du dioxyde de carbone sur le ribulose diphosphate."
+          "correctAnswerIndex": 0,
+          "explanation": "Le CO₂ se fixe sur le ribulose diphosphate (5 carbones) ; le composé à 6 carbones obtenu se scinde en deux trioses."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q3",
@@ -1390,16 +1352,14 @@ export const SVT_1ERE_C_L08_PHOTOSYNTHESE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q5",
-          "type": "mcq",
-          "prompt": "La phase sombre nécessite :",
+          "type": "true_false",
+          "prompt": "La phase sombre nécessite du dioxyde de carbone, mais n’exige pas directement de lumière.",
           "options": [
-            "Uniquement la nuit",
-            "L’absence de dioxyde de carbone",
-            "La présence de dioxyde de carbone, sans exiger de lumière",
-            "L’obscurité totale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La phase sombre ne nécessite pas de lumière, mais du dioxyde de carbone."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle utilise cependant l’ATP et le transporteur réduit produits pendant la phase lumineuse."
         },
         {
           "id": "premiere_c_svt_l08_photosynthese_p05_q6",

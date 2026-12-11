@@ -42,16 +42,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Un caractère qui se transmet d’une génération à une autre est un caractère héréditaire.\nLa manifestation visible d’un caractère est appelée phénotype.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q1",
-            "type": "mcq",
-            "prompt": "La manifestation visible d’un caractère est appelée :",
+            "type": "fill_words",
+            "prompt": "La manifestation visible d’un caractère s’appelle le ___.",
             "options": [
-              "Génotype",
-              "Locus",
-              "Phénotype",
-              "Allèle"
+              "phénotype",
+              "génotype",
+              "locus"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Définition de la leçon : le phénotype est la manifestation visible d’un caractère."
+            "correctAnswerIndex": 0,
+            "explanation": "Le phénotype est ce qu’on voit (couleur, forme…) ; le génotype est l’ensemble des gènes."
           }
         },
         {
@@ -105,16 +104,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "L’ensemble des gènes qui caractérisent un être vivant est appelé génotype.\nIl se distingue du phénotype, qui est la manifestation visible du caractère.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q4",
-            "type": "mcq",
-            "prompt": "Le génotype est :",
+            "type": "fill_words",
+            "prompt": "L’ensemble des gènes qui caractérisent un être vivant est son ___.",
             "options": [
-              "La manifestation visible d’un caractère",
-              "L’ensemble des gènes qui caractérisent un être vivant",
-              "Un seul allèle",
-              "La place d’un gène"
+              "génotype",
+              "phénotype",
+              "caryotype"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition de la leçon : le génotype est l’ensemble des gènes d’un être vivant."
+            "correctAnswerIndex": 0,
+            "explanation": "Le génotype regroupe les gènes ; le caryotype est l’ensemble des chromosomes rangés par paires."
           }
         },
         {
@@ -126,16 +124,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Les éléments transmis par les gamètes à la cellule-œuf sont les chromosomes des parents.\nC’est par les chromosomes, donc par l’ADN, que les caractères héréditaires passent d’une génération à l’autre.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q5",
-            "type": "mcq",
-            "prompt": "Les gamètes transmettent à la cellule-œuf :",
+            "type": "true_false",
+            "prompt": "Les gamètes transmettent à la cellule-œuf les chromosomes des parents.",
             "options": [
-              "Les caractères visibles eux-mêmes",
-              "Les chromosomes des parents",
-              "Le sang des parents",
-              "Les organes des parents"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que les gamètes transmettent les chromosomes des parents à la cellule-œuf."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce ne sont pas les caractères eux-mêmes qui sont transmis, mais les chromosomes qui portent les gènes."
           }
         },
         {
@@ -174,16 +170,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q1",
-          "type": "mcq",
-          "prompt": "La manifestation visible d’un caractère est appelée :",
+          "type": "fill_words",
+          "prompt": "La manifestation visible d’un caractère s’appelle le ___.",
           "options": [
-            "Génotype",
-            "Locus",
-            "Phénotype",
-            "Allèle"
+            "phénotype",
+            "génotype",
+            "locus"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Définition de la leçon : le phénotype est la manifestation visible d’un caractère."
+          "correctAnswerIndex": 0,
+          "explanation": "Le phénotype est ce qu’on voit (couleur, forme…) ; le génotype est l’ensemble des gènes."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q2",
@@ -213,29 +208,26 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q4",
-          "type": "mcq",
-          "prompt": "Le génotype est :",
+          "type": "fill_words",
+          "prompt": "L’ensemble des gènes qui caractérisent un être vivant est son ___.",
           "options": [
-            "La manifestation visible d’un caractère",
-            "L’ensemble des gènes qui caractérisent un être vivant",
-            "Un seul allèle",
-            "La place d’un gène"
+            "génotype",
+            "phénotype",
+            "caryotype"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition de la leçon : le génotype est l’ensemble des gènes d’un être vivant."
+          "correctAnswerIndex": 0,
+          "explanation": "Le génotype regroupe les gènes ; le caryotype est l’ensemble des chromosomes rangés par paires."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_q5",
-          "type": "mcq",
-          "prompt": "Les gamètes transmettent à la cellule-œuf :",
+          "type": "true_false",
+          "prompt": "Les gamètes transmettent à la cellule-œuf les chromosomes des parents.",
           "options": [
-            "Les caractères visibles eux-mêmes",
-            "Les chromosomes des parents",
-            "Le sang des parents",
-            "Les organes des parents"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que les gamètes transmettent les chromosomes des parents à la cellule-œuf."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce ne sont pas les caractères eux-mêmes qui sont transmis, mais les chromosomes qui portent les gènes."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p01_relier",
@@ -291,16 +283,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Premier croisement : parents de phénotypes différents, gris et blanc, et descendance homogène de souriceaux tous gris.\nUne descendance homogène indique des parents de races pures, donc homozygotes.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q1",
-            "type": "mcq",
-            "prompt": "Une descendance homogène, issue de parents de phénotypes différents, indique que les parents sont :",
+            "type": "fill_words",
+            "prompt": "Une descendance homogène, issue de parents de phénotypes différents, indique des parents de races pures, c’est-à-dire ___.",
             "options": [
-              "Hétérozygotes",
-              "De races pures, homozygotes",
-              "Mutants",
-              "Stériles"
+              "homozygotes",
+              "hétérozygotes",
+              "mutants"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la leçon : descendance homogène égale parents homozygotes de races pures."
+            "correctAnswerIndex": 0,
+            "explanation": "Des parents de races pures portent deux allèles identiques : ils sont homozygotes."
           }
         },
         {
@@ -312,16 +303,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le phénotype gris qui s’exprime dans la descendance du premier croisement est dominant.\nLe phénotype blanc, qui ne s’est pas exprimé, est récessif.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans le croisement de souris, le phénotype dominant est :",
+            "type": "true_false",
+            "prompt": "Des souris grises et des souris blanches de races pures donnent une descendance toute grise : le pelage blanc est donc dominant.",
             "options": [
-              "Le pelage blanc",
-              "Le pelage gris, qui s’exprime dans la descendance",
-              "Aucun des deux",
-              "Le pelage rose"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le gris s’exprime chez tous les descendants du premier croisement : il est dominant."
+            "explanation": "Faux : c’est le pelage gris, celui qui s’exprime dans la descendance, qui est dominant ; le blanc est récessif."
           }
         },
         {
@@ -333,16 +322,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le croisement de deux souris grises issues du premier croisement donne une descendance en ségrégation de trois quarts de gris et un quart de blanc.\nC’est la signature d’un couple d’allèles avec dominance complète entre deux hétérozygotes.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q3",
-            "type": "mcq",
-            "prompt": "La ségrégation trois quarts et un quart au deuxième croisement montre que les souris croisées sont :",
+            "type": "fill_words",
+            "prompt": "Une descendance de trois quarts de gris et un quart de blancs montre que les deux souris croisées sont ___.",
             "options": [
-              "Homozygotes dominantes",
-              "Homozygotes récessives",
-              "Hétérozygotes",
-              "De races pures"
+              "hétérozygotes",
+              "homozygotes",
+              "stériles"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon déduit de cette ségrégation que les souris croisées sont hétérozygotes."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque parent porte un allèle gris et un allèle blanc : la rencontre de deux allèles blancs donne le quart de souris blanches."
           }
         },
         {
@@ -423,42 +411,38 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q1",
-          "type": "mcq",
-          "prompt": "Une descendance homogène, issue de parents de phénotypes différents, indique que les parents sont :",
+          "type": "fill_words",
+          "prompt": "Une descendance homogène, issue de parents de phénotypes différents, indique des parents de races pures, c’est-à-dire ___.",
           "options": [
-            "Hétérozygotes",
-            "De races pures, homozygotes",
-            "Mutants",
-            "Stériles"
+            "homozygotes",
+            "hétérozygotes",
+            "mutants"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la leçon : descendance homogène égale parents homozygotes de races pures."
+          "correctAnswerIndex": 0,
+          "explanation": "Des parents de races pures portent deux allèles identiques : ils sont homozygotes."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans le croisement de souris, le phénotype dominant est :",
+          "type": "true_false",
+          "prompt": "Des souris grises et des souris blanches de races pures donnent une descendance toute grise : le pelage blanc est donc dominant.",
           "options": [
-            "Le pelage blanc",
-            "Le pelage gris, qui s’exprime dans la descendance",
-            "Aucun des deux",
-            "Le pelage rose"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le gris s’exprime chez tous les descendants du premier croisement : il est dominant."
+          "explanation": "Faux : c’est le pelage gris, celui qui s’exprime dans la descendance, qui est dominant ; le blanc est récessif."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q3",
-          "type": "mcq",
-          "prompt": "La ségrégation trois quarts et un quart au deuxième croisement montre que les souris croisées sont :",
+          "type": "fill_words",
+          "prompt": "Une descendance de trois quarts de gris et un quart de blancs montre que les deux souris croisées sont ___.",
           "options": [
-            "Homozygotes dominantes",
-            "Homozygotes récessives",
-            "Hétérozygotes",
-            "De races pures"
+            "hétérozygotes",
+            "homozygotes",
+            "stériles"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon déduit de cette ségrégation que les souris croisées sont hétérozygotes."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque parent porte un allèle gris et un allèle blanc : la rencontre de deux allèles blancs donne le quart de souris blanches."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p02_q4",
@@ -561,16 +545,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "La ségrégation en deux moitiés permet de dire que le croisement se fait entre une souris hétérozygote et une souris homozygote récessive.\nLa souris blanche, récessive, est l’homozygote ; la souris grise est l’hétérozygote.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le troisième croisement, la souris grise est :",
+            "type": "fill_words",
+            "prompt": "Croisée avec une souris blanche récessive, une souris grise donne autant de gris que de blancs : la souris grise est ___.",
             "options": [
-              "Homozygote dominante",
-              "Homozygote récessive",
-              "Hétérozygote",
-              "De race pure"
+              "hétérozygote",
+              "homozygote",
+              "de race pure"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la leçon : la souris grise croisée est hétérozygote."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle produit deux sortes de gamètes, en quantités égales : un allèle gris et un allèle blanc."
           }
         },
         {
@@ -603,16 +586,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Les phénotypes des individus obtenus reflètent les gamètes produits par l’hétérozygote, et donc son génotype.\nChaque classe de descendants correspond à un type de gamète de l’hétérozygote.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans ce croisement, les phénotypes des descendants reflètent :",
+            "type": "fill_words",
+            "prompt": "Dans un croisement avec un homozygote récessif, les phénotypes des descendants reflètent les ___ produits par l’hétérozygote.",
             "options": [
-              "Les gamètes du parent récessif seulement",
-              "Les gamètes produits par l’hétérozygote, donc son génotype",
-              "Le hasard sans signification",
-              "Les chromosomes sexuels"
+              "gamètes",
+              "organes",
+              "globules"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la leçon : les phénotypes obtenus reflètent les gamètes de l’hétérozygote."
+            "correctAnswerIndex": 0,
+            "explanation": "Le parent récessif n’apporte que des allèles récessifs : c’est l’allèle venu de l’autre parent qui fixe le phénotype."
           }
         },
         {
@@ -624,16 +606,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Trois quarts et un quart : deux hétérozygotes croisés entre eux.\nDeux moitiés avec un parent récessif : un hétérozygote croisé avec un homozygote récessif.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q5",
-            "type": "mcq",
-            "prompt": "Une ségrégation en deux moitiés est obtenue quand on croise :",
+            "type": "true_false",
+            "prompt": "Une ségrégation en deux moitiés s’obtient quand on croise un hétérozygote avec un homozygote récessif.",
             "options": [
-              "Deux homozygotes dominants",
-              "Deux hétérozygotes entre eux",
-              "Un hétérozygote avec un homozygote récessif",
-              "Deux homozygotes récessifs"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon oppose les deux situations : deux moitiés pour hétérozygote contre récessif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est le croisement test, qui révèle le génotype de l’individu testé."
           }
         },
         {
@@ -685,16 +665,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le troisième croisement, la souris grise est :",
+          "type": "fill_words",
+          "prompt": "Croisée avec une souris blanche récessive, une souris grise donne autant de gris que de blancs : la souris grise est ___.",
           "options": [
-            "Homozygote dominante",
-            "Homozygote récessive",
-            "Hétérozygote",
-            "De race pure"
+            "hétérozygote",
+            "homozygote",
+            "de race pure"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la leçon : la souris grise croisée est hétérozygote."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle produit deux sortes de gamètes, en quantités égales : un allèle gris et un allèle blanc."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q3",
@@ -711,29 +690,26 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans ce croisement, les phénotypes des descendants reflètent :",
+          "type": "fill_words",
+          "prompt": "Dans un croisement avec un homozygote récessif, les phénotypes des descendants reflètent les ___ produits par l’hétérozygote.",
           "options": [
-            "Les gamètes du parent récessif seulement",
-            "Les gamètes produits par l’hétérozygote, donc son génotype",
-            "Le hasard sans signification",
-            "Les chromosomes sexuels"
+            "gamètes",
+            "organes",
+            "globules"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la leçon : les phénotypes obtenus reflètent les gamètes de l’hétérozygote."
+          "correctAnswerIndex": 0,
+          "explanation": "Le parent récessif n’apporte que des allèles récessifs : c’est l’allèle venu de l’autre parent qui fixe le phénotype."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_q5",
-          "type": "mcq",
-          "prompt": "Une ségrégation en deux moitiés est obtenue quand on croise :",
+          "type": "true_false",
+          "prompt": "Une ségrégation en deux moitiés s’obtient quand on croise un hétérozygote avec un homozygote récessif.",
           "options": [
-            "Deux homozygotes dominants",
-            "Deux hétérozygotes entre eux",
-            "Un hétérozygote avec un homozygote récessif",
-            "Deux homozygotes récessifs"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon oppose les deux situations : deux moitiés pour hétérozygote contre récessif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est le croisement test, qui révèle le génotype de l’individu testé."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p03_relier",
@@ -789,16 +765,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "On croise une belle de nuit à fleurs rouges avec une belle de nuit à fleurs blanches.\nLes graines obtenues donnent des belles de nuit dont les fleurs ont toutes une coloration rose : descendance homogène avec un nouveau phénotype.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Le premier croisement de belles de nuit donne :",
+            "type": "true_false",
+            "prompt": "Le croisement de belles de nuit à fleurs rouges et à fleurs blanches, de races pures, donne uniquement des fleurs rouges.",
             "options": [
-              "Uniquement des rouges",
-              "Uniquement des blanches",
-              "Toutes des fleurs roses, nouveau phénotype différent des parents",
-              "Un mélange de rouges et de blanches"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Résultat de la leçon : toutes les fleurs sont roses, phénotype nouveau."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il donne uniquement des fleurs roses, un nouveau phénotype intermédiaire."
           }
         },
         {
@@ -831,16 +805,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le croisement des belles de nuit à fleurs roses entre elles donne un quart de rouges, une moitié de roses et un quart de blanches.\nLes parents croisés sont de phénotypes identiques, mais la descendance est hétérogène.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q3",
-            "type": "mcq",
-            "prompt": "Le croisement des roses entre elles donne, dans l’ordre rouge, rose, blanc :",
+            "type": "fill_words",
+            "prompt": "Le croisement des belles de nuit roses entre elles donne un quart de rouges, une ___ de roses et un quart de blanches.",
             "options": [
-              "Trois quarts, zéro, un quart",
-              "Une moitié, un quart, un quart",
-              "Un quart, une moitié, un quart",
-              "Uniquement des roses"
+              "moitié",
+              "dizaine",
+              "totalité"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Fréquences calculées dans la leçon : un quart, une moitié, un quart."
+            "correctAnswerIndex": 0,
+            "explanation": "Un quart, une moitié, un quart : c’est la ségrégation caractéristique de la codominance."
           }
         },
         {
@@ -852,16 +825,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Quand la ségrégation est en un quart, une moitié et un quart, le caractère est gouverné par un couple d’allèles codominants.\nAucun des deux allèles ne domine complètement l’autre : l’hétérozygote a un phénotype intermédiaire.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q4",
-            "type": "mcq",
-            "prompt": "La ségrégation en un quart, une moitié et un quart indique un couple d’allèles :",
+            "type": "fill_words",
+            "prompt": "Une ségrégation en un quart, une moitié et un quart indique un couple d’allèles ___.",
             "options": [
-              "Avec dominance complète",
-              "Codominants",
-              "Liés au sexe uniquement",
-              "Létaux"
+              "codominants",
+              "létaux",
+              "liés au sexe"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Règle de la leçon : cette ségrégation correspond à des allèles codominants."
+            "correctAnswerIndex": 0,
+            "explanation": "Aucun allèle ne domine l’autre : l’hétérozygote a un phénotype intermédiaire (rose)."
           }
         },
         {
@@ -921,16 +893,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Le premier croisement de belles de nuit donne :",
+          "type": "true_false",
+          "prompt": "Le croisement de belles de nuit à fleurs rouges et à fleurs blanches, de races pures, donne uniquement des fleurs rouges.",
           "options": [
-            "Uniquement des rouges",
-            "Uniquement des blanches",
-            "Toutes des fleurs roses, nouveau phénotype différent des parents",
-            "Un mélange de rouges et de blanches"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Résultat de la leçon : toutes les fleurs sont roses, phénotype nouveau."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il donne uniquement des fleurs roses, un nouveau phénotype intermédiaire."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q2",
@@ -947,29 +917,27 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q3",
-          "type": "mcq",
-          "prompt": "Le croisement des roses entre elles donne, dans l’ordre rouge, rose, blanc :",
+          "type": "fill_words",
+          "prompt": "Le croisement des belles de nuit roses entre elles donne un quart de rouges, une ___ de roses et un quart de blanches.",
           "options": [
-            "Trois quarts, zéro, un quart",
-            "Une moitié, un quart, un quart",
-            "Un quart, une moitié, un quart",
-            "Uniquement des roses"
+            "moitié",
+            "dizaine",
+            "totalité"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Fréquences calculées dans la leçon : un quart, une moitié, un quart."
+          "correctAnswerIndex": 0,
+          "explanation": "Un quart, une moitié, un quart : c’est la ségrégation caractéristique de la codominance."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q4",
-          "type": "mcq",
-          "prompt": "La ségrégation en un quart, une moitié et un quart indique un couple d’allèles :",
+          "type": "fill_words",
+          "prompt": "Une ségrégation en un quart, une moitié et un quart indique un couple d’allèles ___.",
           "options": [
-            "Avec dominance complète",
-            "Codominants",
-            "Liés au sexe uniquement",
-            "Létaux"
+            "codominants",
+            "létaux",
+            "liés au sexe"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Règle de la leçon : cette ségrégation correspond à des allèles codominants."
+          "correctAnswerIndex": 0,
+          "explanation": "Aucun allèle ne domine l’autre : l’hétérozygote a un phénotype intermédiaire (rose)."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p04_q5",
@@ -1038,16 +1006,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "On croise des mâles aux yeux blancs avec des femelles aux yeux rouges, de race pure.\nLa première génération obtenue est entièrement aux yeux rouges : la descendance est homogène.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q1",
-            "type": "mcq",
-            "prompt": "Le croisement mâles blancs par femelles rouges donne en première génération :",
+            "type": "true_false",
+            "prompt": "Chez la drosophile, des mâles aux yeux blancs croisés avec des femelles aux yeux rouges donnent en première génération des drosophiles aux yeux rouges.",
             "options": [
-              "Uniquement des yeux blancs",
-              "Des drosophiles aux yeux rouges",
-              "Moitié rouges et moitié blancs",
-              "Des mâles rouges et des femelles blanches"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultat de la leçon : la première génération est aux yeux rouges."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les yeux rouges, de type sauvage, sont dominants."
           }
         },
         {
@@ -1059,16 +1025,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "La première génération étant homogène, les parents croisés sont de race pure, donc homozygotes.\nLe phénotype rouge sauvage qui s’exprime est dominant ; le phénotype blanc est récessif.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans ce croisement, le phénotype dominant est :",
+            "type": "fill_words",
+            "prompt": "Chez la drosophile, le phénotype dominant est l’œil ___, de type sauvage.",
             "options": [
-              "Les yeux blancs",
-              "Les yeux rouges, sauvages",
-              "Les yeux roses",
-              "Aucun, tout est codominant"
+              "rouge",
+              "blanc",
+              "rose"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la leçon : le rouge est dominant, le blanc récessif."
+            "correctAnswerIndex": 0,
+            "explanation": "Les yeux rouges s’expriment en première génération : ils sont dominants."
           }
         },
         {
@@ -1101,16 +1066,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Lorsque la descendance est homogène dans un sens et hétérogène dans l’autre, le caractère est sous la dépendance d’un couple d’allèles lié aux hétérochromosomes.\nOn dit qu’il est lié au sexe, porté par le chromosome sexuel X.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q4",
-            "type": "mcq",
-            "prompt": "Un résultat différent selon le sens du croisement indique que le gène est :",
+            "type": "fill_words",
+            "prompt": "Un résultat différent selon le sens du croisement indique un gène lié au ___.",
             "options": [
-              "Autosomale avec dominance complète",
-              "Lié au sexe, porté par les hétérochromosomes",
-              "Absent des gamètes",
-              "Toujours récessif"
+              "sexe",
+              "sang",
+              "climat"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la leçon : le caractère est gouverné par un couple d’allèles lié au sexe."
+            "correctAnswerIndex": 0,
+            "explanation": "Le gène est porté par les chromosomes sexuels (hétérochromosomes)."
           }
         },
         {
@@ -1170,29 +1134,26 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q1",
-          "type": "mcq",
-          "prompt": "Le croisement mâles blancs par femelles rouges donne en première génération :",
+          "type": "true_false",
+          "prompt": "Chez la drosophile, des mâles aux yeux blancs croisés avec des femelles aux yeux rouges donnent en première génération des drosophiles aux yeux rouges.",
           "options": [
-            "Uniquement des yeux blancs",
-            "Des drosophiles aux yeux rouges",
-            "Moitié rouges et moitié blancs",
-            "Des mâles rouges et des femelles blanches"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultat de la leçon : la première génération est aux yeux rouges."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les yeux rouges, de type sauvage, sont dominants."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans ce croisement, le phénotype dominant est :",
+          "type": "fill_words",
+          "prompt": "Chez la drosophile, le phénotype dominant est l’œil ___, de type sauvage.",
           "options": [
-            "Les yeux blancs",
-            "Les yeux rouges, sauvages",
-            "Les yeux roses",
-            "Aucun, tout est codominant"
+            "rouge",
+            "blanc",
+            "rose"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la leçon : le rouge est dominant, le blanc récessif."
+          "correctAnswerIndex": 0,
+          "explanation": "Les yeux rouges s’expriment en première génération : ils sont dominants."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q3",
@@ -1209,16 +1170,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q4",
-          "type": "mcq",
-          "prompt": "Un résultat différent selon le sens du croisement indique que le gène est :",
+          "type": "fill_words",
+          "prompt": "Un résultat différent selon le sens du croisement indique un gène lié au ___.",
           "options": [
-            "Autosomale avec dominance complète",
-            "Lié au sexe, porté par les hétérochromosomes",
-            "Absent des gamètes",
-            "Toujours récessif"
+            "sexe",
+            "sang",
+            "climat"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la leçon : le caractère est gouverné par un couple d’allèles lié au sexe."
+          "correctAnswerIndex": 0,
+          "explanation": "Le gène est porté par les chromosomes sexuels (hétérochromosomes)."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p05_q5",
@@ -1287,16 +1247,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Dans un croisement, la ségrégation en trois quarts et un quart concerne un couple d’allèles autosomaux avec dominance complète.\nLes individus croisés sont deux hétérozygotes.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q1",
-            "type": "mcq",
-            "prompt": "La ségrégation trois quarts et un quart signifie que les parents sont :",
+            "type": "fill_words",
+            "prompt": "Une ségrégation trois quarts / un quart indique deux parents hétérozygotes, avec une dominance ___.",
             "options": [
-              "Deux homozygotes",
-              "Deux hétérozygotes, avec dominance complète",
-              "Un hétérozygote et un récessif",
-              "De sexes différents obligatoirement"
+              "complète",
+              "inversée",
+              "nulle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Règle énoncée dans la leçon pour la ségrégation en trois quarts et un quart."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec dominance complète, l’hétérozygote a le phénotype dominant ; seul le quart homozygote récessif montre le phénotype récessif."
           }
         },
         {
@@ -1329,16 +1288,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "La ségrégation en un quart, une moitié et un quart correspond à un couple d’allèles codominants.\nLes individus croisés sont deux hétérozygotes et le phénotype de la moitié est intermédiaire.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q3",
-            "type": "mcq",
-            "prompt": "La ségrégation en quarts avec phénotype intermédiaire correspond à :",
+            "type": "true_false",
+            "prompt": "Une ségrégation en quarts avec un phénotype intermédiaire indique une dominance complète.",
             "options": [
-              "Une dominance complète",
-              "Une codominance entre deux hétérozygotes",
-              "Une hérédité liée au sexe",
-              "Une mutation nouvelle"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Règle de la leçon pour la codominance."
+            "explanation": "Faux : elle indique une codominance entre deux hétérozygotes."
           }
         },
         {
@@ -1371,16 +1328,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Conclusion générale : un caractère se transmet d’une génération à une autre grâce aux chromosomes autosomaux et aux chromosomes sexuels.\nLes deux hypothèses de la leçon sont vérifiées.",
           "exercise": {
             "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q5",
-            "type": "mcq",
-            "prompt": "Un caractère héréditaire se transmet grâce :",
+            "type": "fill_words",
+            "prompt": "Un caractère héréditaire se transmet grâce aux autosomes et aux chromosomes ___.",
             "options": [
-              "Aux seuls organes visibles",
-              "Aux chromosomes autosomaux et aux chromosomes sexuels",
-              "Au sang uniquement",
-              "À l’environnement seul"
+              "sexuels",
+              "sanguins",
+              "musculaires"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la conclusion générale de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Les gènes sont portés soit par les autosomes, soit par les chromosomes sexuels."
           }
         },
         {
@@ -1419,16 +1375,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q1",
-          "type": "mcq",
-          "prompt": "La ségrégation trois quarts et un quart signifie que les parents sont :",
+          "type": "fill_words",
+          "prompt": "Une ségrégation trois quarts / un quart indique deux parents hétérozygotes, avec une dominance ___.",
           "options": [
-            "Deux homozygotes",
-            "Deux hétérozygotes, avec dominance complète",
-            "Un hétérozygote et un récessif",
-            "De sexes différents obligatoirement"
+            "complète",
+            "inversée",
+            "nulle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Règle énoncée dans la leçon pour la ségrégation en trois quarts et un quart."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec dominance complète, l’hétérozygote a le phénotype dominant ; seul le quart homozygote récessif montre le phénotype récessif."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q2",
@@ -1445,16 +1400,14 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q3",
-          "type": "mcq",
-          "prompt": "La ségrégation en quarts avec phénotype intermédiaire correspond à :",
+          "type": "true_false",
+          "prompt": "Une ségrégation en quarts avec un phénotype intermédiaire indique une dominance complète.",
           "options": [
-            "Une dominance complète",
-            "Une codominance entre deux hétérozygotes",
-            "Une hérédité liée au sexe",
-            "Une mutation nouvelle"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Règle de la leçon pour la codominance."
+          "explanation": "Faux : elle indique une codominance entre deux hétérozygotes."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q4",
@@ -1471,16 +1424,15 @@ export const SVT_1ERE_D_L04_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_q5",
-          "type": "mcq",
-          "prompt": "Un caractère héréditaire se transmet grâce :",
+          "type": "fill_words",
+          "prompt": "Un caractère héréditaire se transmet grâce aux autosomes et aux chromosomes ___.",
           "options": [
-            "Aux seuls organes visibles",
-            "Aux chromosomes autosomaux et aux chromosomes sexuels",
-            "Au sang uniquement",
-            "À l’environnement seul"
+            "sexuels",
+            "sanguins",
+            "musculaires"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la conclusion générale de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Les gènes sont portés soit par les autosomes, soit par les chromosomes sexuels."
         },
         {
           "id": "premiere_d_svt_l04_transmission_caractere_hereditaire_p06_relier",
