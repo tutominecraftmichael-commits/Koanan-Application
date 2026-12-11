@@ -67,13 +67,13 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Entre 1905 et 1911, la France et l’Allemagne s’opposent pour le contrôle de la colonie du Maroc.\nL’enjeu indiqué par la leçon est de maîtriser le commerce dans la Méditerranée.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q2",
-            "type": "mcq",
-            "prompt": "Entre 1905 et 1911, la France et l’Allemagne s’opposent pour :",
+            "type": "fill_words",
+            "prompt": "Entre 1905 et 1911, la France et l'Allemagne s'opposent pour le contrôle du ___.",
             "options": [
-              "Le contrôle du Maroc, afin de maîtriser le commerce dans la Méditerranée",
-              "Le contrôle des détroits du Bosphore",
-              "La possession de l’Alsace-Lorraine par l’Italie",
-              "La création de la Société des Nations"
+              "Maroc",
+              "Bosphore",
+              "Trentin",
+              "Togo"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C’est la rivalité coloniale au Maroc décrite dans la leçon, avec pour enjeu le commerce en Méditerranée."
@@ -88,16 +88,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "En mai 1909, une tension oppose la Russie et l’Autriche-Hongrie au sujet des Balkans.\nLes Slaves y ont longtemps vécu sous la domination turque de l’Empire ottoman ; la Russie veut mettre fin à cette situation, mais l’Autriche-Hongrie veut étendre sa domination dans la région.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q3",
-            "type": "mcq",
-            "prompt": "La tension de mai 1909 dans les Balkans oppose principalement :",
+            "type": "true_false",
+            "prompt": "En mai 1909, la tension dans les Balkans oppose principalement la Russie et l'Autriche-Hongrie.",
             "options": [
-              "La France et l’Italie",
-              "L’Allemagne et l’Angleterre",
-              "La Russie et l’Autriche-Hongrie",
-              "La Serbie et l’Empire ottoman uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon situe en mai 1909 une tension entre la Russie et l’Autriche-Hongrie au sujet des Balkans."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les deux puissances se disputent l'influence dans les Balkans."
           }
         },
         {
@@ -151,15 +149,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemple de rivalité franco-allemande : la France revendique l’Alsace-Lorraine à l’Allemagne.\nCe sont deux territoires qu’elle a perdus à la bataille de Sedan en 1870, ce qui nourrit durablement la rivalité entre les deux pays.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q6",
-            "type": "mcq",
-            "prompt": "L’Alsace-Lorraine a été perdue par la France à la bataille de Sedan en :",
+            "type": "fill_words",
+            "prompt": "La France a perdu l'Alsace-Lorraine à la bataille de Sedan en ___.",
             "options": [
-              "1866",
               "1870",
+              "1866",
               "1905",
-              "1909"
+              "1914"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon date la perte de l’Alsace-Lorraine à la bataille de Sedan en 1870."
           }
         },
@@ -212,29 +210,27 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q2",
-          "type": "mcq",
-          "prompt": "Entre 1905 et 1911, la France et l’Allemagne s’opposent pour :",
+          "type": "fill_words",
+          "prompt": "Entre 1905 et 1911, la France et l'Allemagne s'opposent pour le contrôle du ___.",
           "options": [
-            "Le contrôle du Maroc, afin de maîtriser le commerce dans la Méditerranée",
-            "Le contrôle des détroits du Bosphore",
-            "La possession de l’Alsace-Lorraine par l’Italie",
-            "La création de la Société des Nations"
+            "Maroc",
+            "Bosphore",
+            "Trentin",
+            "Togo"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la rivalité coloniale au Maroc décrite dans la leçon, avec pour enjeu le commerce en Méditerranée."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q3",
-          "type": "mcq",
-          "prompt": "La tension de mai 1909 dans les Balkans oppose principalement :",
+          "type": "true_false",
+          "prompt": "En mai 1909, la tension dans les Balkans oppose principalement la Russie et l'Autriche-Hongrie.",
           "options": [
-            "La France et l’Italie",
-            "L’Allemagne et l’Angleterre",
-            "La Russie et l’Autriche-Hongrie",
-            "La Serbie et l’Empire ottoman uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon situe en mai 1909 une tension entre la Russie et l’Autriche-Hongrie au sujet des Balkans."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les deux puissances se disputent l'influence dans les Balkans."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q4",
@@ -264,15 +260,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p01_q6",
-          "type": "mcq",
-          "prompt": "L’Alsace-Lorraine a été perdue par la France à la bataille de Sedan en :",
+          "type": "fill_words",
+          "prompt": "La France a perdu l'Alsace-Lorraine à la bataille de Sedan en ___.",
           "options": [
-            "1866",
             "1870",
+            "1866",
             "1905",
-            "1909"
+            "1914"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon date la perte de l’Alsace-Lorraine à la bataille de Sedan en 1870."
         },
         {
@@ -329,15 +325,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Weltpolitik : politique mondiale, politique expansionniste de l’Allemagne selon la leçon.\nElle consiste à écarter les autres nations européennes et à inonder le marché de la production industrielle allemande.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q1",
-            "type": "mcq",
-            "prompt": "Avant la Première Guerre mondiale, que désigne la weltpolitik ?",
+            "type": "fill_words",
+            "prompt": "Avant 1914, la ___ désigne la politique mondiale expansionniste de l'Allemagne.",
             "options": [
-              "La politique de désarmement de l’Angleterre",
-              "La politique mondiale expansionniste de l’Allemagne",
-              "L’alliance entre la France et la Russie",
-              "La création d’États dans les Balkans"
+              "weltpolitik",
+              "realpolitik",
+              "ostpolitik",
+              "glasnost"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon traduit weltpolitik par politique mondiale et la présente comme la politique expansionniste allemande."
           }
         },
@@ -350,15 +346,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Jusqu’en 1900, l’Angleterre dominait le marché mondial par sa production industrielle.\nCe monopole est ensuite perdu au profit de l’Allemagne.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q2",
-            "type": "mcq",
-            "prompt": "Jusqu’en 1900, le marché mondial était dominé par :",
+            "type": "fill_words",
+            "prompt": "Jusqu'en 1900, le marché mondial était dominé par l'___.",
             "options": [
-              "L’Allemagne",
-              "La Russie",
-              "L’Angleterre",
-              "L’Italie"
+              "Angleterre",
+              "Allemagne",
+              "Italie",
+              "Autriche-Hongrie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon indique que l’Angleterre dominait le marché mondial par sa production industrielle jusqu’en 1900."
           }
         },
@@ -413,16 +409,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Piège : dire que l’Angleterre prend le monopole à l’Allemagne.\nC’est l’inverse : l’Angleterre détient le monopole jusqu’en 1900, puis le perd au profit de l’Allemagne à partir de 1906.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est conforme à la leçon ?",
+            "type": "true_false",
+            "prompt": "À partir de 1906, c'est l'Angleterre qui inonde le marché mondial de sa production et écarte l'Allemagne.",
             "options": [
-              "L’Allemagne dominait le marché jusqu’en 1900 puis le perd",
-              "L’Angleterre inonde le marché de sa production après 1906",
-              "L’Angleterre domine jusqu’en 1900 puis perd son monopole au profit de l’Allemagne",
-              "La France domine le marché mondial jusqu’en 1914"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’ordre donné par la leçon est : domination anglaise jusqu’en 1900, puis monopole allemand à partir de 1906."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est l'inverse. L'Angleterre domine jusqu'en 1900, puis perd son monopole au profit de l'Allemagne, qui inonde le marché de sa production industrielle."
           }
         },
         {
@@ -482,28 +476,28 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q1",
-          "type": "mcq",
-          "prompt": "Avant la Première Guerre mondiale, que désigne la weltpolitik ?",
+          "type": "fill_words",
+          "prompt": "Avant 1914, la ___ désigne la politique mondiale expansionniste de l'Allemagne.",
           "options": [
-            "La politique de désarmement de l’Angleterre",
-            "La politique mondiale expansionniste de l’Allemagne",
-            "L’alliance entre la France et la Russie",
-            "La création d’États dans les Balkans"
+            "weltpolitik",
+            "realpolitik",
+            "ostpolitik",
+            "glasnost"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon traduit weltpolitik par politique mondiale et la présente comme la politique expansionniste allemande."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q2",
-          "type": "mcq",
-          "prompt": "Jusqu’en 1900, le marché mondial était dominé par :",
+          "type": "fill_words",
+          "prompt": "Jusqu'en 1900, le marché mondial était dominé par l'___.",
           "options": [
-            "L’Allemagne",
-            "La Russie",
-            "L’Angleterre",
-            "L’Italie"
+            "Angleterre",
+            "Allemagne",
+            "Italie",
+            "Autriche-Hongrie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon indique que l’Angleterre dominait le marché mondial par sa production industrielle jusqu’en 1900."
         },
         {
@@ -534,16 +528,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est conforme à la leçon ?",
+          "type": "true_false",
+          "prompt": "À partir de 1906, c'est l'Angleterre qui inonde le marché mondial de sa production et écarte l'Allemagne.",
           "options": [
-            "L’Allemagne dominait le marché jusqu’en 1900 puis le perd",
-            "L’Angleterre inonde le marché de sa production après 1906",
-            "L’Angleterre domine jusqu’en 1900 puis perd son monopole au profit de l’Allemagne",
-            "La France domine le marché mondial jusqu’en 1914"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’ordre donné par la leçon est : domination anglaise jusqu’en 1900, puis monopole allemand à partir de 1906."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est l'inverse. L'Angleterre domine jusqu'en 1900, puis perd son monopole au profit de l'Allemagne, qui inonde le marché de sa production industrielle."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p02_q6",
@@ -613,15 +605,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Triple Alliance, ou Triplice : alliance formée de l’Allemagne, de l’Autriche-Hongrie et de l’Italie.\nElle se forme de 1879 à 1882.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q1",
-            "type": "mcq",
-            "prompt": "La Triple Alliance regroupe :",
+            "type": "fill_words",
+            "prompt": "La Triple Alliance regroupe l'Allemagne, l'Autriche-Hongrie et l'___.",
             "options": [
-              "La France, le Royaume-Uni et la Russie",
-              "L’Allemagne, l’Autriche-Hongrie et l’Italie",
-              "L’Allemagne, la France et l’Italie",
-              "La Russie, la Serbie et l’Italie"
+              "Italie",
+              "Angleterre",
+              "Espagne",
+              "Irlande"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les trois membres cités par la leçon sont l’Allemagne, l’Autriche-Hongrie et l’Italie."
           }
         },
@@ -634,16 +626,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Triple Entente : alliance composée de la France, du Royaume-Uni et de la Russie.\nElle se forme par étapes, en 1892, 1904 et 1907.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q2",
-            "type": "mcq",
-            "prompt": "La Triple Entente est composée de :",
+            "type": "true_false",
+            "prompt": "La Triple Entente est composée de la France, du Royaume-Uni et de la Russie.",
             "options": [
-              "L’Allemagne, l’Italie et la Russie",
-              "La France, l’Autriche-Hongrie et le Royaume-Uni",
-              "La France, le Royaume-Uni et la Russie",
-              "La France, l’Italie et la Serbie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "France, Royaume-Uni et Russie forment la Triple Entente selon la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : face à la Triple Alliance (Allemagne, Autriche-Hongrie, Italie), la Triple Entente réunit la France, le Royaume-Uni et la Russie."
           }
         },
         {
@@ -718,15 +708,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemples chiffrés de la course aux armements cités par la leçon : la Russie compte un million deux cent mille soldats.\nLa Grande-Bretagne aligne 64 bateaux cuirassés, contre 40 pour l’Allemagne, et l’Autriche-Hongrie possède la meilleure artillerie d’Europe.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans la course aux armements d’avant 1914, l’Allemagne aligne 40 bateaux cuirassés. Combien la Grande-Bretagne en compte-t-elle ?",
+            "type": "fill_words",
+            "prompt": "Avant 1914, l'Allemagne aligne 40 bateaux cuirassés et la Grande-Bretagne en compte ___.",
             "options": [
-              "40 bateaux cuirassés",
-              "64 bateaux cuirassés",
-              "Un million deux cent mille soldats",
-              "La meilleure artillerie d’Europe"
+              "64",
+              "40",
+              "20",
+              "12"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "64 cuirassés pour la Grande-Bretagne contre 40 pour l’Allemagne : ce sont les chiffres de la leçon."
           }
         },
@@ -766,29 +756,27 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q1",
-          "type": "mcq",
-          "prompt": "La Triple Alliance regroupe :",
+          "type": "fill_words",
+          "prompt": "La Triple Alliance regroupe l'Allemagne, l'Autriche-Hongrie et l'___.",
           "options": [
-            "La France, le Royaume-Uni et la Russie",
-            "L’Allemagne, l’Autriche-Hongrie et l’Italie",
-            "L’Allemagne, la France et l’Italie",
-            "La Russie, la Serbie et l’Italie"
+            "Italie",
+            "Angleterre",
+            "Espagne",
+            "Irlande"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les trois membres cités par la leçon sont l’Allemagne, l’Autriche-Hongrie et l’Italie."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q2",
-          "type": "mcq",
-          "prompt": "La Triple Entente est composée de :",
+          "type": "true_false",
+          "prompt": "La Triple Entente est composée de la France, du Royaume-Uni et de la Russie.",
           "options": [
-            "L’Allemagne, l’Italie et la Russie",
-            "La France, l’Autriche-Hongrie et le Royaume-Uni",
-            "La France, le Royaume-Uni et la Russie",
-            "La France, l’Italie et la Serbie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "France, Royaume-Uni et Russie forment la Triple Entente selon la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : face à la Triple Alliance (Allemagne, Autriche-Hongrie, Italie), la Triple Entente réunit la France, le Royaume-Uni et la Russie."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q3",
@@ -831,15 +819,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans la course aux armements d’avant 1914, l’Allemagne aligne 40 bateaux cuirassés. Combien la Grande-Bretagne en compte-t-elle ?",
+          "type": "fill_words",
+          "prompt": "Avant 1914, l'Allemagne aligne 40 bateaux cuirassés et la Grande-Bretagne en compte ___.",
           "options": [
-            "40 bateaux cuirassés",
-            "64 bateaux cuirassés",
-            "Un million deux cent mille soldats",
-            "La meilleure artillerie d’Europe"
+            "64",
+            "40",
+            "20",
+            "12"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "64 cuirassés pour la Grande-Bretagne contre 40 pour l’Allemagne : ce sont les chiffres de la leçon."
         },
         {
@@ -918,15 +906,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "En 1867, la fusion de l’Autriche-Hongrie met ensemble des peuples d’origines diverses.\nLa leçon cite des Allemands, des Autrichiens, des Hongrois, des Tchèques et des minorités comme les Polonais, les Serbes et les Croates.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q2",
-            "type": "mcq",
-            "prompt": "La fusion de l’Autriche-Hongrie date, selon la leçon, de :",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, la fusion de l'Autriche-Hongrie date de ___.",
             "options": [
+              "1867",
               "1870",
               "1882",
-              "1867",
               "1909"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon date la fusion de l’Autriche-Hongrie à 1867."
           }
         },
@@ -939,13 +927,13 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Les Serbes veulent s’affranchir de la tutelle austro-hongroise.\nLeur but est de créer dans les Balkans un État qui rassemblerait tous les peuples d’origine slave : Croates, Bosniaques, Serbes et Slovènes.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q3",
-            "type": "mcq",
-            "prompt": "Le projet des Serbes est de créer dans les Balkans un État rassemblant :",
+            "type": "fill_words",
+            "prompt": "Les Serbes veulent créer dans les Balkans un État rassemblant tous les peuples d'origine ___.",
             "options": [
-              "Tous les peuples d’origine slave",
-              "Tous les peuples de langue italienne",
-              "Uniquement les Polonais",
-              "Les Allemands et les Autrichiens"
+              "slave",
+              "latine",
+              "germanique",
+              "turque"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Croates, Bosniaques, Serbes et Slovènes : le projet vise les peuples d’origine slave."
@@ -960,16 +948,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Méthode : la leçon reconnaît les sentiments nationalistes à leurs manifestations.\nPartout en Europe, ils se manifestent par des soulèvements populaires, des troubles et des attentats.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q4",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les sentiments nationalistes se manifestent par :",
+            "type": "true_false",
+            "prompt": "Avant 1914, les sentiments nationalistes se manifestent surtout par des traités de paix et des conférences.",
             "options": [
-              "Des traités de paix et des conférences",
-              "Des soulèvements populaires, des troubles et des attentats",
-              "Une baisse des armements",
-              "La création de la Société des Nations"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Soulèvements, troubles et attentats sont les trois manifestations citées."
+            "explanation": "Faux : ils se manifestent par des soulèvements populaires, des troubles et des attentats."
           }
         },
         {
@@ -1063,42 +1049,40 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q2",
-          "type": "mcq",
-          "prompt": "La fusion de l’Autriche-Hongrie date, selon la leçon, de :",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, la fusion de l'Autriche-Hongrie date de ___.",
           "options": [
+            "1867",
             "1870",
             "1882",
-            "1867",
             "1909"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon date la fusion de l’Autriche-Hongrie à 1867."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q3",
-          "type": "mcq",
-          "prompt": "Le projet des Serbes est de créer dans les Balkans un État rassemblant :",
+          "type": "fill_words",
+          "prompt": "Les Serbes veulent créer dans les Balkans un État rassemblant tous les peuples d'origine ___.",
           "options": [
-            "Tous les peuples d’origine slave",
-            "Tous les peuples de langue italienne",
-            "Uniquement les Polonais",
-            "Les Allemands et les Autrichiens"
+            "slave",
+            "latine",
+            "germanique",
+            "turque"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Croates, Bosniaques, Serbes et Slovènes : le projet vise les peuples d’origine slave."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q4",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les sentiments nationalistes se manifestent par :",
+          "type": "true_false",
+          "prompt": "Avant 1914, les sentiments nationalistes se manifestent surtout par des traités de paix et des conférences.",
           "options": [
-            "Des traités de paix et des conférences",
-            "Des soulèvements populaires, des troubles et des attentats",
-            "Une baisse des armements",
-            "La création de la Société des Nations"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Soulèvements, troubles et attentats sont les trois manifestations citées."
+          "explanation": "Faux : ils se manifestent par des soulèvements populaires, des troubles et des attentats."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p04_q5",
@@ -1181,15 +1165,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Attentat de Sarajevo : assassinat, le 28 juin 1914, de l’archiduc François Ferdinand, prince héritier d’Autriche-Hongrie, et de son épouse.\nL’auteur est un étudiant bosniaque de 19 ans, Gavrilo Princip, membre de la Main noire.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q1",
-            "type": "mcq",
-            "prompt": "L’attentat de Sarajevo vise :",
+            "type": "fill_words",
+            "prompt": "L'attentat de Sarajevo vise l'archiduc François ___, prince héritier d'Autriche-Hongrie.",
             "options": [
-              "Le président américain Wilson",
-              "L’archiduc François Ferdinand, prince héritier d’Autriche-Hongrie",
-              "Le roi d’Italie",
-              "Un ministre russe"
+              "Ferdinand",
+              "Joseph",
+              "Princip",
+              "Guillaume"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est le prince héritier d’Autriche-Hongrie et son épouse qui sont assassinés à Sarajevo."
           }
         },
@@ -1202,15 +1186,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Main noire : organisation secrète dont Gavrilo Princip était membre.\nLa leçon la présente comme un groupe de nationalistes serbes.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q2",
-            "type": "mcq",
-            "prompt": "La Main noire est présentée par la leçon comme :",
+            "type": "fill_words",
+            "prompt": "La Main ___ est une organisation secrète de nationalistes serbes.",
             "options": [
-              "Une alliance entre la France et la Russie",
-              "Un groupe de nationalistes serbes, organisation secrète",
-              "Un traité de paix",
-              "Une unité de policiers autrichiens"
+              "noire",
+              "rouge",
+              "blanche",
+              "verte"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Organisation secrète et groupe de nationalistes serbes : c’est la présentation de la leçon."
           }
         },
@@ -1244,16 +1228,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Méthode : suivre la chaîne des déclarations de guerre début août 1914.\nLa Russie mobilise pour soutenir la Serbie ; l’Allemagne déclare la guerre à la Russie le 1er août puis à la France le 3 août ; le Royaume-Uni entre en guerre le 4 août, après la violation de la neutralité de la Belgique par l’Allemagne.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q4",
-            "type": "mcq",
-            "prompt": "Le Royaume-Uni entre en guerre contre l’Allemagne le 4 août 1914, après que celle-ci a :",
+            "type": "true_false",
+            "prompt": "Le Royaume-Uni entre en guerre contre l'Allemagne le 4 août 1914, après que celle-ci a violé la neutralité de la Belgique.",
             "options": [
-              "Signé le traité de Versailles",
-              "Violé la neutralité de la Belgique",
-              "Annexé le Maroc",
-              "Créé la Triple Entente"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’invasion de la Belgique neutre par l’Allemagne pousse le Royaume-Uni à entrer en guerre le 4 août."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la violation de la neutralité belge entraîne l'entrée en guerre du Royaume-Uni."
           }
         },
         {
@@ -1334,28 +1316,28 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q1",
-          "type": "mcq",
-          "prompt": "L’attentat de Sarajevo vise :",
+          "type": "fill_words",
+          "prompt": "L'attentat de Sarajevo vise l'archiduc François ___, prince héritier d'Autriche-Hongrie.",
           "options": [
-            "Le président américain Wilson",
-            "L’archiduc François Ferdinand, prince héritier d’Autriche-Hongrie",
-            "Le roi d’Italie",
-            "Un ministre russe"
+            "Ferdinand",
+            "Joseph",
+            "Princip",
+            "Guillaume"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est le prince héritier d’Autriche-Hongrie et son épouse qui sont assassinés à Sarajevo."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q2",
-          "type": "mcq",
-          "prompt": "La Main noire est présentée par la leçon comme :",
+          "type": "fill_words",
+          "prompt": "La Main ___ est une organisation secrète de nationalistes serbes.",
           "options": [
-            "Une alliance entre la France et la Russie",
-            "Un groupe de nationalistes serbes, organisation secrète",
-            "Un traité de paix",
-            "Une unité de policiers autrichiens"
+            "noire",
+            "rouge",
+            "blanche",
+            "verte"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Organisation secrète et groupe de nationalistes serbes : c’est la présentation de la leçon."
         },
         {
@@ -1373,16 +1355,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q4",
-          "type": "mcq",
-          "prompt": "Le Royaume-Uni entre en guerre contre l’Allemagne le 4 août 1914, après que celle-ci a :",
+          "type": "true_false",
+          "prompt": "Le Royaume-Uni entre en guerre contre l'Allemagne le 4 août 1914, après que celle-ci a violé la neutralité de la Belgique.",
           "options": [
-            "Signé le traité de Versailles",
-            "Violé la neutralité de la Belgique",
-            "Annexé le Maroc",
-            "Créé la Triple Entente"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’invasion de la Belgique neutre par l’Allemagne pousse le Royaume-Uni à entrer en guerre le 4 août."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la violation de la neutralité belge entraîne l'entrée en guerre du Royaume-Uni."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p05_q5",
@@ -1486,13 +1466,13 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "La leçon dénombre 8,5 millions de morts, militaires et civils confondus, en Europe.\nElle compte aussi 20 millions de mutilés et de blessés.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q2",
-            "type": "mcq",
-            "prompt": "Selon la leçon, la guerre fait en Europe :",
+            "type": "fill_words",
+            "prompt": "La Première Guerre mondiale fait en Europe 8,5 millions de morts et ___ millions de mutilés et de blessés.",
             "options": [
-              "8,5 millions de morts et 20 millions de mutilés et de blessés",
-              "20 millions de morts et 8,5 millions de blessés",
-              "Aucun mort civil",
-              "Uniquement des pertes militaires légères"
+              "20",
+              "8",
+              "50",
+              "2"
             ],
             "correctAnswerIndex": 0,
             "explanation": "8,5 millions de morts et 20 millions de mutilés et blessés en Europe."
@@ -1507,16 +1487,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "La population active masculine est la plus touchée par les pertes.\nLa guerre laisse de nombreuses veuves, des orphelins et des personnes traumatisées.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q3",
-            "type": "mcq",
-            "prompt": "La catégorie la plus touchée par les pertes est :",
+            "type": "true_false",
+            "prompt": "La catégorie la plus touchée par les pertes de la Première Guerre mondiale est la population active féminine.",
             "options": [
-              "La population active féminine",
-              "Les seuls officiers supérieurs",
-              "La population active masculine",
-              "Les populations hors d’Europe uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que la population active masculine est la plus touchée."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est la population active masculine qui est la plus touchée."
           }
         },
         {
@@ -1528,15 +1506,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Méthode : enchaîner les faits économiques donnés par la leçon.\nEurope ruinée, dévastée et endettée, donc perte de la place de première puissance mondiale au profit des États-Unis et du Japon.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q4",
-            "type": "mcq",
-            "prompt": "L’Europe perd sa place de première puissance mondiale au profit :",
+            "type": "fill_words",
+            "prompt": "Après la Première Guerre mondiale, l'Europe perd sa place de première puissance mondiale au profit des États-Unis et du ___.",
             "options": [
-              "De l’Allemagne et de l’Italie",
-              "De la Serbie et de la Pologne",
-              "De la Russie et de l’Autriche-Hongrie",
-              "Des États-Unis et du Japon"
+              "Japon",
+              "Maroc",
+              "Brésil",
+              "Canada"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "États-Unis et Japon sont les bénéficiaires cités par la leçon."
           }
         },
@@ -1631,41 +1609,39 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q2",
-          "type": "mcq",
-          "prompt": "Selon la leçon, la guerre fait en Europe :",
+          "type": "fill_words",
+          "prompt": "La Première Guerre mondiale fait en Europe 8,5 millions de morts et ___ millions de mutilés et de blessés.",
           "options": [
-            "8,5 millions de morts et 20 millions de mutilés et de blessés",
-            "20 millions de morts et 8,5 millions de blessés",
-            "Aucun mort civil",
-            "Uniquement des pertes militaires légères"
+            "20",
+            "8",
+            "50",
+            "2"
           ],
           "correctAnswerIndex": 0,
           "explanation": "8,5 millions de morts et 20 millions de mutilés et blessés en Europe."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q3",
-          "type": "mcq",
-          "prompt": "La catégorie la plus touchée par les pertes est :",
+          "type": "true_false",
+          "prompt": "La catégorie la plus touchée par les pertes de la Première Guerre mondiale est la population active féminine.",
           "options": [
-            "La population active féminine",
-            "Les seuls officiers supérieurs",
-            "La population active masculine",
-            "Les populations hors d’Europe uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que la population active masculine est la plus touchée."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est la population active masculine qui est la plus touchée."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p06_q4",
-          "type": "mcq",
-          "prompt": "L’Europe perd sa place de première puissance mondiale au profit :",
+          "type": "fill_words",
+          "prompt": "Après la Première Guerre mondiale, l'Europe perd sa place de première puissance mondiale au profit des États-Unis et du ___.",
           "options": [
-            "De l’Allemagne et de l’Italie",
-            "De la Serbie et de la Pologne",
-            "De la Russie et de l’Autriche-Hongrie",
-            "Des États-Unis et du Japon"
+            "Japon",
+            "Maroc",
+            "Brésil",
+            "Canada"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "États-Unis et Japon sont les bénéficiaires cités par la leçon."
         },
         {
@@ -1749,15 +1725,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Diktat : nom donné par l’Allemagne au traité de Versailles, qu’elle juge humiliant.\nLe traité la désigne comme responsable de la guerre et lui inflige de lourdes sanctions.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q1",
-            "type": "mcq",
-            "prompt": "L’Allemagne considère le traité de Versailles comme :",
+            "type": "fill_words",
+            "prompt": "L'Allemagne considère le traité de Versailles comme un ___ humiliant.",
             "options": [
-              "Une alliance défensive",
-              "Un diktat humiliant",
-              "Une victoire diplomatique",
-              "Une création de la SDN"
+              "diktat",
+              "armistice",
+              "plébiscite",
+              "protectorat"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le mot diktat traduit l’humiliation ressentie par l’Allemagne face aux sanctions du traité."
           }
         },
@@ -1791,13 +1767,13 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Le traité de Versailles impose à l’Allemagne de verser des réparations de guerre aux Alliés.\nLa somme indiquée par la leçon est de 132 milliards de marks-or ; l’Allemagne est en outre désarmée et démilitarisée.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q3",
-            "type": "mcq",
-            "prompt": "Le traité impose à l’Allemagne des réparations de :",
+            "type": "fill_words",
+            "prompt": "Le traité de Versailles impose à l'Allemagne des réparations de 132 milliards de ___.",
             "options": [
-              "132 milliards de marks-or",
-              "40 cuirassés",
-              "20 millions de marks-or",
-              "Un million deux cent mille soldats"
+              "marks-or",
+              "dollars",
+              "francs",
+              "livres"
             ],
             "correctAnswerIndex": 0,
             "explanation": "132 milliards de marks-or : c’est la somme de réparations citée par la leçon."
@@ -1812,16 +1788,14 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Méthode : retenir ensemble la date, le lieu et le cadre du traité.\nIl est signé le 28 juin 1919 à la Conférence de Paris.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q4",
-            "type": "mcq",
-            "prompt": "Le traité de Versailles est signé :",
+            "type": "true_false",
+            "prompt": "Le traité de Versailles est signé le 28 juin 1919, lors de la Conférence de Paris.",
             "options": [
-              "Le 28 juin 1914 à Sarajevo",
-              "Le 28 juin 1919 à la Conférence de Paris",
-              "En 1920 à l’initiative de Wilson",
-              "Le 3 août 1914 à Berlin"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "28 juin 1919, Conférence de Paris : date et cadre donnés par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il est signé le 28 juin 1919, cinq ans jour pour jour après l'attentat de Sarajevo (28 juin 1914)."
           }
         },
         {
@@ -1902,15 +1876,15 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q1",
-          "type": "mcq",
-          "prompt": "L’Allemagne considère le traité de Versailles comme :",
+          "type": "fill_words",
+          "prompt": "L'Allemagne considère le traité de Versailles comme un ___ humiliant.",
           "options": [
-            "Une alliance défensive",
-            "Un diktat humiliant",
-            "Une victoire diplomatique",
-            "Une création de la SDN"
+            "diktat",
+            "armistice",
+            "plébiscite",
+            "protectorat"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le mot diktat traduit l’humiliation ressentie par l’Allemagne face aux sanctions du traité."
         },
         {
@@ -1928,29 +1902,27 @@ export const HIST_1ERE_T3_L01_PREMIERE_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q3",
-          "type": "mcq",
-          "prompt": "Le traité impose à l’Allemagne des réparations de :",
+          "type": "fill_words",
+          "prompt": "Le traité de Versailles impose à l'Allemagne des réparations de 132 milliards de ___.",
           "options": [
-            "132 milliards de marks-or",
-            "40 cuirassés",
-            "20 millions de marks-or",
-            "Un million deux cent mille soldats"
+            "marks-or",
+            "dollars",
+            "francs",
+            "livres"
           ],
           "correctAnswerIndex": 0,
           "explanation": "132 milliards de marks-or : c’est la somme de réparations citée par la leçon."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q4",
-          "type": "mcq",
-          "prompt": "Le traité de Versailles est signé :",
+          "type": "true_false",
+          "prompt": "Le traité de Versailles est signé le 28 juin 1919, lors de la Conférence de Paris.",
           "options": [
-            "Le 28 juin 1914 à Sarajevo",
-            "Le 28 juin 1919 à la Conférence de Paris",
-            "En 1920 à l’initiative de Wilson",
-            "Le 3 août 1914 à Berlin"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "28 juin 1919, Conférence de Paris : date et cadre donnés par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il est signé le 28 juin 1919, cinq ans jour pour jour après l'attentat de Sarajevo (28 juin 1914)."
         },
         {
           "id": "premiere_hg_histoire_t3_l01_premiere_guerre_mondiale_p07_q5",

@@ -45,13 +45,13 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Accumulation financière : l'Europe a accumulé d'énormes capitaux tirés du grand commerce atlantique.\nCes capitaux sont placés dans les banques et financent la recherche et l'industrialisation.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_q1",
-            "type": "mcq",
-            "prompt": "Les capitaux à l'origine des révolutions industrielles proviennent :",
+            "type": "fill_words",
+            "prompt": "Les capitaux à l'origine des révolutions industrielles proviennent du grand commerce ___.",
             "options": [
-              "Du grand commerce atlantique",
-              "Des seuls impôts des colonies",
-              "De la vente des terres agricoles",
-              "Des cotisations des syndicats"
+              "atlantique",
+              "local",
+              "agricole",
+              "artisanal"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon indique que l'Europe a accumulé d'énormes capitaux tirés du grand commerce atlantique, placés dans les banques."
@@ -87,16 +87,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Le fer voit sa production croître grâce aux nouvelles techniques, comme la fonte au coke.\nCe matériau remplace le bois dans l'industrie.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_q3",
-            "type": "mcq",
-            "prompt": "Grâce aux nouvelles techniques, le fer remplace dans l'industrie :",
+            "type": "true_false",
+            "prompt": "Grâce aux nouvelles techniques, le fer remplace le bois dans l'industrie.",
             "options": [
-              "Le coton",
-              "Le pétrole",
-              "Le bois",
-              "La houille"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que le fer, dont la production croît grâce à la fonte au coke, remplace le bois dans l'industrie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec la fonte au coke, le fer devient le matériau de base de l'industrie à la place du bois."
           }
         },
         {
@@ -108,15 +106,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Coton : matière première importée, mais abondante et très prisée pour la qualité de sa fibre.\nIl alimente l'industrie textile, secteur des premières innovations.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_q4",
-            "type": "mcq",
-            "prompt": "Le coton est recherché surtout pour :",
+            "type": "fill_words",
+            "prompt": "Pendant les révolutions industrielles, le coton est recherché surtout pour la qualité de sa ___.",
             "options": [
-              "Sa production d'énergie",
-              "La qualité de sa fibre",
-              "Son usage dans la métallurgie",
-              "Sa fabrication de vaccins"
+              "fibre",
+              "couleur",
+              "graine",
+              "odeur"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon présente le coton comme une matière première importée, abondante et très prisée pour la qualité de sa fibre."
           }
         },
@@ -198,13 +196,13 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_q1",
-          "type": "mcq",
-          "prompt": "Les capitaux à l'origine des révolutions industrielles proviennent :",
+          "type": "fill_words",
+          "prompt": "Les capitaux à l'origine des révolutions industrielles proviennent du grand commerce ___.",
           "options": [
-            "Du grand commerce atlantique",
-            "Des seuls impôts des colonies",
-            "De la vente des terres agricoles",
-            "Des cotisations des syndicats"
+            "atlantique",
+            "local",
+            "agricole",
+            "artisanal"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon indique que l'Europe a accumulé d'énormes capitaux tirés du grand commerce atlantique, placés dans les banques."
@@ -224,28 +222,26 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_q3",
-          "type": "mcq",
-          "prompt": "Grâce aux nouvelles techniques, le fer remplace dans l'industrie :",
+          "type": "true_false",
+          "prompt": "Grâce aux nouvelles techniques, le fer remplace le bois dans l'industrie.",
           "options": [
-            "Le coton",
-            "Le pétrole",
-            "Le bois",
-            "La houille"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que le fer, dont la production croît grâce à la fonte au coke, remplace le bois dans l'industrie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec la fonte au coke, le fer devient le matériau de base de l'industrie à la place du bois."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p01_q4",
-          "type": "mcq",
-          "prompt": "Le coton est recherché surtout pour :",
+          "type": "fill_words",
+          "prompt": "Pendant les révolutions industrielles, le coton est recherché surtout pour la qualité de sa ___.",
           "options": [
-            "Sa production d'énergie",
-            "La qualité de sa fibre",
-            "Son usage dans la métallurgie",
-            "Sa fabrication de vaccins"
+            "fibre",
+            "couleur",
+            "graine",
+            "odeur"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon présente le coton comme une matière première importée, abondante et très prisée pour la qualité de sa fibre."
         },
         {
@@ -329,15 +325,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Machine à vapeur : invention de James Watt en 1769.\nAvec le métier à tisser mécanique de Richard Arkwright, elle permet de remplacer la force animale et humaine et de mécaniser le tissage du coton.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q1",
-            "type": "mcq",
-            "prompt": "La machine à vapeur a été inventée par :",
+            "type": "fill_words",
+            "prompt": "La machine à vapeur est inventée en 1769 par ___.",
             "options": [
+              "James Watt",
               "John Kay",
-              "James Watt, en 1769",
-              "André-Marie Ampère",
-              "Louis Pasteur"
+              "Louis Pasteur",
+              "Henri Becquerel"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La machine à vapeur est de James Watt, en 1769 ; John Kay est l'inventeur de la navette volante."
           }
         },
@@ -392,16 +388,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Exemple : Louis Pasteur met au point la pasteurisation en 1867, qui permet de conserver les aliments.\nIl découvre aussi le vaccin contre la rage en 1885, qui permet de lutter contre les maladies.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q4",
-            "type": "mcq",
-            "prompt": "La pasteurisation, découverte par Louis Pasteur en 1867, permet :",
+            "type": "true_false",
+            "prompt": "La pasteurisation, découverte par Louis Pasteur en 1867, permet de produire de l'acier.",
             "options": [
-              "De mécaniser le tissage",
-              "De conserver les aliments",
-              "De produire de l'acier",
-              "D'ouvrir des canaux"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que la pasteurisation permet de conserver les aliments ; le vaccin contre la rage, en 1885, lutte contre les maladies."
+            "explanation": "Faux : la pasteurisation permet de conserver les aliments."
           }
         },
         {
@@ -413,15 +407,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Piège : la radioactivité n'est pas découverte au XVIIIe siècle.\nElle est découverte en 1896 par Henri Becquerel et va permettre des avancées dans la médecine.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q5",
-            "type": "mcq",
-            "prompt": "La radioactivité est découverte :",
+            "type": "fill_words",
+            "prompt": "La radioactivité est découverte en 1896 par ___.",
             "options": [
-              "En 1769 par James Watt",
-              "En 1820 par Ampère",
-              "En 1896 par Henri Becquerel",
-              "En 1850 par Pasteur"
+              "Henri Becquerel",
+              "André-Marie Ampère",
+              "James Watt",
+              "Louis Pasteur"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon date la découverte de la radioactivité de 1896 et l'attribue à Henri Becquerel."
           }
         },
@@ -482,15 +476,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q1",
-          "type": "mcq",
-          "prompt": "La machine à vapeur a été inventée par :",
+          "type": "fill_words",
+          "prompt": "La machine à vapeur est inventée en 1769 par ___.",
           "options": [
+            "James Watt",
             "John Kay",
-            "James Watt, en 1769",
-            "André-Marie Ampère",
-            "Louis Pasteur"
+            "Louis Pasteur",
+            "Henri Becquerel"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La machine à vapeur est de James Watt, en 1769 ; John Kay est l'inventeur de la navette volante."
         },
         {
@@ -521,28 +515,26 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q4",
-          "type": "mcq",
-          "prompt": "La pasteurisation, découverte par Louis Pasteur en 1867, permet :",
+          "type": "true_false",
+          "prompt": "La pasteurisation, découverte par Louis Pasteur en 1867, permet de produire de l'acier.",
           "options": [
-            "De mécaniser le tissage",
-            "De conserver les aliments",
-            "De produire de l'acier",
-            "D'ouvrir des canaux"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que la pasteurisation permet de conserver les aliments ; le vaccin contre la rage, en 1885, lutte contre les maladies."
+          "explanation": "Faux : la pasteurisation permet de conserver les aliments."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p02_q5",
-          "type": "mcq",
-          "prompt": "La radioactivité est découverte :",
+          "type": "fill_words",
+          "prompt": "La radioactivité est découverte en 1896 par ___.",
           "options": [
-            "En 1769 par James Watt",
-            "En 1820 par Ampère",
-            "En 1896 par Henri Becquerel",
-            "En 1850 par Pasteur"
+            "Henri Becquerel",
+            "André-Marie Ampère",
+            "James Watt",
+            "Louis Pasteur"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon date la découverte de la radioactivité de 1896 et l'attribue à Henri Becquerel."
         },
         {
@@ -612,15 +604,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Première révolution industrielle : née en Angleterre dans le dernier tiers du XVIIIe siècle.\nElle désigne le passage de la production artisanale à une production avec l'utilisation des machines.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q1",
-            "type": "mcq",
-            "prompt": "La première révolution industrielle est née :",
+            "type": "fill_words",
+            "prompt": "La première révolution industrielle est née en ___, dans le dernier tiers du XVIIIe siècle.",
             "options": [
-              "En Allemagne au XIXe siècle",
-              "En Angleterre dans le dernier tiers du XVIIIe siècle",
-              "Aux États-Unis en 1900",
-              "En France au Moyen Âge"
+              "Angleterre",
+              "Allemagne",
+              "France",
+              "Italie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La première révolution industrielle a vu le jour en Angleterre, dans le dernier tiers du XVIIIe siècle."
           }
         },
@@ -654,15 +646,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Exemple : les premières innovations ont lieu dans l'artisanat et surtout dans le textile et la mécanique.\nLa machine à filer de Richard Arkwright et la machine à tisser de Cartwright révolutionnent le métier à tisser, et le travail artisanal est remplacé par les machines.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q3",
-            "type": "mcq",
-            "prompt": "Les premières innovations de la première révolution concernent surtout :",
+            "type": "fill_words",
+            "prompt": "Les premières innovations de la première révolution industrielle concernent surtout le textile et la ___.",
             "options": [
-              "La chimie et l'automobile",
-              "Le textile et la mécanique",
-              "L'aviation",
-              "La médecine"
+              "mécanique",
+              "chimie",
+              "médecine",
+              "aviation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, les premières innovations ont lieu dans le textile et la mécanique, avec les machines d'Arkwright et de Cartwright."
           }
         },
@@ -675,16 +667,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Les aspects sociaux de la première révolution sont nombreux.\nOn retient : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires ; la population active diminue dans le secteur primaire et augmente dans le secteur secondaire.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q4",
-            "type": "mcq",
-            "prompt": "Sur le plan social, qu’entraîne la première révolution industrielle (Royaume-Uni, 1780-1810) ?",
+            "type": "true_false",
+            "prompt": "Sur le plan social, la première révolution industrielle entraîne un exode rural et une urbanisation accélérée.",
             "options": [
-              "Une baisse de la population urbaine",
-              "Un retour massif à l'artisanat",
-              "Un exode rural et une urbanisation accélérée",
-              "La disparition de la classe ouvrière"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ce sont les aspects sociaux du tableau : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les paysans quittent les campagnes pour travailler dans les usines des villes."
           }
         },
         {
@@ -765,15 +755,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q1",
-          "type": "mcq",
-          "prompt": "La première révolution industrielle est née :",
+          "type": "fill_words",
+          "prompt": "La première révolution industrielle est née en ___, dans le dernier tiers du XVIIIe siècle.",
           "options": [
-            "En Allemagne au XIXe siècle",
-            "En Angleterre dans le dernier tiers du XVIIIe siècle",
-            "Aux États-Unis en 1900",
-            "En France au Moyen Âge"
+            "Angleterre",
+            "Allemagne",
+            "France",
+            "Italie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La première révolution industrielle a vu le jour en Angleterre, dans le dernier tiers du XVIIIe siècle."
         },
         {
@@ -791,29 +781,27 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q3",
-          "type": "mcq",
-          "prompt": "Les premières innovations de la première révolution concernent surtout :",
+          "type": "fill_words",
+          "prompt": "Les premières innovations de la première révolution industrielle concernent surtout le textile et la ___.",
           "options": [
-            "La chimie et l'automobile",
-            "Le textile et la mécanique",
-            "L'aviation",
-            "La médecine"
+            "mécanique",
+            "chimie",
+            "médecine",
+            "aviation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, les premières innovations ont lieu dans le textile et la mécanique, avec les machines d'Arkwright et de Cartwright."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q4",
-          "type": "mcq",
-          "prompt": "Sur le plan social, qu’entraîne la première révolution industrielle (Royaume-Uni, 1780-1810) ?",
+          "type": "true_false",
+          "prompt": "Sur le plan social, la première révolution industrielle entraîne un exode rural et une urbanisation accélérée.",
           "options": [
-            "Une baisse de la population urbaine",
-            "Un retour massif à l'artisanat",
-            "Un exode rural et une urbanisation accélérée",
-            "La disparition de la classe ouvrière"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ce sont les aspects sociaux du tableau : exode rural, urbanisation accélérée, croissance de la classe ouvrière et de la bourgeoisie d'affaires."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les paysans quittent les campagnes pour travailler dans les usines des villes."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p03_q5",
@@ -895,15 +883,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Deuxième révolution industrielle : elle débute dans la seconde moitié du XIXe siècle en Amérique du Nord et en Allemagne.\nElle s'étend ensuite à toute l'Europe et au Japon.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q1",
-            "type": "mcq",
-            "prompt": "La deuxième révolution industrielle débute :",
+            "type": "fill_words",
+            "prompt": "La deuxième révolution industrielle débute dans la seconde moitié du XIXe siècle, en Amérique du Nord et en ___.",
             "options": [
-              "En Angleterre au XVIIIe siècle",
-              "Dans la seconde moitié du XIXe siècle, en Amérique du Nord et en Allemagne",
-              "En France au Moyen Âge",
-              "En Afrique au XXe siècle"
+              "Allemagne",
+              "Afrique",
+              "Espagne",
+              "Grèce"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon situe le début de la seconde révolution dans la seconde moitié du XIXe siècle, en Amérique du Nord et en Allemagne."
           }
         },
@@ -916,15 +904,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "La seconde révolution est marquée par l'utilisation de nouvelles sources d'énergie.\nCe sont le pétrole, l'électricité et le moteur à explosion.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q2",
-            "type": "mcq",
-            "prompt": "Les nouvelles énergies de la deuxième révolution sont :",
+            "type": "fill_words",
+            "prompt": "La deuxième révolution industrielle repose sur le pétrole, le moteur à explosion et l'___.",
             "options": [
-              "Le charbon de bois seul",
-              "La force animale",
-              "Le pétrole, l'électricité et le moteur à explosion",
-              "La seule houille"
+              "électricité",
+              "uranium",
+              "énergie solaire",
+              "éolien"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois nouvelles sources d'énergie citées par la leçon pour la seconde révolution."
           }
         },
@@ -1000,16 +988,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Le tableau de la seconde révolution indique une forte capitalisation et une concentration financière et industrielle.\nSur le plan social : prédominance de la population urbaine, essor des classes moyennes et hausse du niveau de vie.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q6",
-            "type": "mcq",
-            "prompt": "La deuxième révolution industrielle s'accompagne :",
+            "type": "true_false",
+            "prompt": "La deuxième révolution industrielle s'accompagne d'une baisse du niveau de vie.",
             "options": [
-              "D'une faible capitalisation",
-              "D'une baisse du niveau de vie",
-              "D'une forte capitalisation et de l'essor des classes moyennes",
-              "D'un retour de la population à la campagne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ce sont les traits du tableau : forte capitalisation, concentration, prédominance urbaine, essor des classes moyennes et hausse du niveau de vie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle s'accompagne d'une forte capitalisation et de l'essor des classes moyennes."
           }
         },
         {
@@ -1048,28 +1034,28 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q1",
-          "type": "mcq",
-          "prompt": "La deuxième révolution industrielle débute :",
+          "type": "fill_words",
+          "prompt": "La deuxième révolution industrielle débute dans la seconde moitié du XIXe siècle, en Amérique du Nord et en ___.",
           "options": [
-            "En Angleterre au XVIIIe siècle",
-            "Dans la seconde moitié du XIXe siècle, en Amérique du Nord et en Allemagne",
-            "En France au Moyen Âge",
-            "En Afrique au XXe siècle"
+            "Allemagne",
+            "Afrique",
+            "Espagne",
+            "Grèce"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon situe le début de la seconde révolution dans la seconde moitié du XIXe siècle, en Amérique du Nord et en Allemagne."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q2",
-          "type": "mcq",
-          "prompt": "Les nouvelles énergies de la deuxième révolution sont :",
+          "type": "fill_words",
+          "prompt": "La deuxième révolution industrielle repose sur le pétrole, le moteur à explosion et l'___.",
           "options": [
-            "Le charbon de bois seul",
-            "La force animale",
-            "Le pétrole, l'électricité et le moteur à explosion",
-            "La seule houille"
+            "électricité",
+            "uranium",
+            "énergie solaire",
+            "éolien"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois nouvelles sources d'énergie citées par la leçon pour la seconde révolution."
         },
         {
@@ -1113,16 +1099,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_q6",
-          "type": "mcq",
-          "prompt": "La deuxième révolution industrielle s'accompagne :",
+          "type": "true_false",
+          "prompt": "La deuxième révolution industrielle s'accompagne d'une baisse du niveau de vie.",
           "options": [
-            "D'une faible capitalisation",
-            "D'une baisse du niveau de vie",
-            "D'une forte capitalisation et de l'essor des classes moyennes",
-            "D'un retour de la population à la campagne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ce sont les traits du tableau : forte capitalisation, concentration, prédominance urbaine, essor des classes moyennes et hausse du niveau de vie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle s'accompagne d'une forte capitalisation et de l'essor des classes moyennes."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p04_relier",
@@ -1199,15 +1183,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Standardisation : production d'objets identiques en grand nombre à partir d'un modèle.\nElle répond à la forte demande de consommation due à l'augmentation de la population.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q2",
-            "type": "mcq",
-            "prompt": "La standardisation, c'est :",
+            "type": "fill_words",
+            "prompt": "La ___ est la production d'objets identiques en grand nombre à partir d'un modèle.",
             "options": [
-              "L'organisation scientifique du travail",
-              "La spécialisation des tâches",
-              "La production d'objets identiques en grand nombre à partir d'un modèle",
-              "Le regroupement des entreprises complémentaires"
+              "standardisation",
+              "taylorisation",
+              "concentration",
+              "pasteurisation"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La standardisation est la production d'objets identiques en grand nombre ; la confondre avec l'organisation scientifique du travail est une erreur."
           }
         },
@@ -1241,16 +1225,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Concentration horizontale : regroupement des entreprises qui fabriquent le même produit.\n• Concentration géographique : installer l'industrie à proximité des sources de matières premières ou d'énergies.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q4",
-            "type": "mcq",
-            "prompt": "La concentration horizontale est le regroupement d'entreprises qui :",
+            "type": "true_false",
+            "prompt": "La concentration horizontale est le regroupement d'entreprises qui fabriquent le même produit.",
             "options": [
-              "Sont complémentaires",
-              "Fabriquent le même produit",
-              "Se situent près des énergies",
-              "Produisent des objets identiques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit la concentration horizontale par le regroupement des entreprises fabriquant le même produit."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la concentration horizontale regroupe des entreprises du même produit ; la concentration verticale regroupe des entreprises complémentaires."
           }
         },
         {
@@ -1262,15 +1244,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "Piège tiré des exercices : l'affirmation « la standardisation, c'est l'organisation scientifique du travail afin de produire en masse » mélange deux notions.\nL'organisation scientifique du travail est la taylorisation ; la standardisation produit des objets identiques à partir d'un modèle.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q5",
-            "type": "mcq",
-            "prompt": "L'organisation scientifique du travail correspond à :",
+            "type": "fill_words",
+            "prompt": "L'organisation scientifique du travail correspond à la ___.",
             "options": [
-              "La standardisation",
-              "La concentration géographique",
-              "La taylorisation",
-              "La fonte au coke"
+              "taylorisation",
+              "standardisation",
+              "concentration",
+              "pasteurisation"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est le taylorisme, ou travail à la chaîne, qui est l'organisation scientifique du travail selon la leçon."
           }
         },
@@ -1344,15 +1326,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q2",
-          "type": "mcq",
-          "prompt": "La standardisation, c'est :",
+          "type": "fill_words",
+          "prompt": "La ___ est la production d'objets identiques en grand nombre à partir d'un modèle.",
           "options": [
-            "L'organisation scientifique du travail",
-            "La spécialisation des tâches",
-            "La production d'objets identiques en grand nombre à partir d'un modèle",
-            "Le regroupement des entreprises complémentaires"
+            "standardisation",
+            "taylorisation",
+            "concentration",
+            "pasteurisation"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La standardisation est la production d'objets identiques en grand nombre ; la confondre avec l'organisation scientifique du travail est une erreur."
         },
         {
@@ -1370,28 +1352,26 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q4",
-          "type": "mcq",
-          "prompt": "La concentration horizontale est le regroupement d'entreprises qui :",
+          "type": "true_false",
+          "prompt": "La concentration horizontale est le regroupement d'entreprises qui fabriquent le même produit.",
           "options": [
-            "Sont complémentaires",
-            "Fabriquent le même produit",
-            "Se situent près des énergies",
-            "Produisent des objets identiques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit la concentration horizontale par le regroupement des entreprises fabriquant le même produit."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la concentration horizontale regroupe des entreprises du même produit ; la concentration verticale regroupe des entreprises complémentaires."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p05_q5",
-          "type": "mcq",
-          "prompt": "L'organisation scientifique du travail correspond à :",
+          "type": "fill_words",
+          "prompt": "L'organisation scientifique du travail correspond à la ___.",
           "options": [
-            "La standardisation",
-            "La concentration géographique",
-            "La taylorisation",
-            "La fonte au coke"
+            "taylorisation",
+            "standardisation",
+            "concentration",
+            "pasteurisation"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est le taylorisme, ou travail à la chaîne, qui est l'organisation scientifique du travail selon la leçon."
         },
         {
@@ -1482,16 +1462,14 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "L'explosion démographique est marquée par l'amélioration de la qualité de la vie.\nElle se traduit par la baisse de la mortalité infantile et l'augmentation de l'espérance de vie, et favorise l'émigration vers le nouveau monde.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q2",
-            "type": "mcq",
-            "prompt": "L'explosion démographique se traduit par :",
+            "type": "true_false",
+            "prompt": "Au XIXe siècle, l'explosion démographique se traduit par une hausse de la mortalité infantile.",
             "options": [
-              "Une hausse de la mortalité infantile",
-              "Une baisse de l'espérance de vie",
-              "La baisse de la mortalité infantile et l'augmentation de l'espérance de vie",
-              "La fin de l'émigration"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ce sont les deux signes donnés par la leçon : baisse de la mortalité infantile et augmentation de l'espérance de vie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle se traduit par la baisse de la mortalité infantile et l'augmentation de l'espérance de vie."
           }
         },
         {
@@ -1503,15 +1481,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "• Explosion urbaine : développement des villes entraîné par le développement des industries.\nElle est due à l'exode rural, le départ des populations des campagnes vers les villes.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q3",
-            "type": "mcq",
-            "prompt": "L'explosion urbaine est due :",
+            "type": "fill_words",
+            "prompt": "L'explosion urbaine est due à l'exode ___ lié au développement des industries.",
             "options": [
-              "À la révolution des transports seule",
-              "À l'exode rural lié au développement des industries",
-              "À la baisse de la population",
-              "À la fermeture des usines"
+              "rural",
+              "urbain",
+              "colonial",
+              "maritime"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon relie le développement des villes au développement des industries et à l'exode rural."
           }
         },
@@ -1566,15 +1544,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
           "paragraphText": "La société de cette époque est désormais divisée en deux classes sociales opposées.\n• Bourgeoisie : ceux qui détiennent les moyens de production.\n• Prolétariat : ceux qui vendent leur force de travail. S'ajoutent le recul de l'analphabétisme grâce aux écoles et aux loisirs comme le théâtre, le cinéma et le phonographe.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q6",
-            "type": "mcq",
-            "prompt": "Le prolétariat est composé de ceux qui :",
+            "type": "fill_words",
+            "prompt": "Le prolétariat est composé de ceux qui vendent leur force de ___.",
             "options": [
-              "Détiennent les moyens de production",
-              "Vendent leur force de travail",
-              "Possèdent les banques",
-              "Dirigent les grandes entreprises"
+              "travail",
+              "capital",
+              "commerce",
+              "banque"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon oppose la bourgeoisie, détentrice des moyens de production, au prolétariat, qui vend sa force de travail."
           }
         },
@@ -1627,28 +1605,26 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q2",
-          "type": "mcq",
-          "prompt": "L'explosion démographique se traduit par :",
+          "type": "true_false",
+          "prompt": "Au XIXe siècle, l'explosion démographique se traduit par une hausse de la mortalité infantile.",
           "options": [
-            "Une hausse de la mortalité infantile",
-            "Une baisse de l'espérance de vie",
-            "La baisse de la mortalité infantile et l'augmentation de l'espérance de vie",
-            "La fin de l'émigration"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ce sont les deux signes donnés par la leçon : baisse de la mortalité infantile et augmentation de l'espérance de vie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle se traduit par la baisse de la mortalité infantile et l'augmentation de l'espérance de vie."
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q3",
-          "type": "mcq",
-          "prompt": "L'explosion urbaine est due :",
+          "type": "fill_words",
+          "prompt": "L'explosion urbaine est due à l'exode ___ lié au développement des industries.",
           "options": [
-            "À la révolution des transports seule",
-            "À l'exode rural lié au développement des industries",
-            "À la baisse de la population",
-            "À la fermeture des usines"
+            "rural",
+            "urbain",
+            "colonial",
+            "maritime"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon relie le développement des villes au développement des industries et à l'exode rural."
         },
         {
@@ -1679,15 +1655,15 @@ export const HIST_1ERE_T1_L02_REVOLUTIONS_INDUSTRIELLES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l02_revolutions_industrielles_p06_q6",
-          "type": "mcq",
-          "prompt": "Le prolétariat est composé de ceux qui :",
+          "type": "fill_words",
+          "prompt": "Le prolétariat est composé de ceux qui vendent leur force de ___.",
           "options": [
-            "Détiennent les moyens de production",
-            "Vendent leur force de travail",
-            "Possèdent les banques",
-            "Dirigent les grandes entreprises"
+            "travail",
+            "capital",
+            "commerce",
+            "banque"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon oppose la bourgeoisie, détentrice des moyens de production, au prolétariat, qui vend sa force de travail."
         },
         {

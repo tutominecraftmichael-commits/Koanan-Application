@@ -45,15 +45,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Capital : ensemble des moyens financiers, matériels et humains nécessaires à la création d'une entreprise.\nLe capitalisme est le nouveau système économique qui apparaît en Europe à la fin du Moyen Âge ; c'est une doctrine économique et sociale qui prend son essor au XIXe siècle.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q1",
-            "type": "mcq",
-            "prompt": "Le capital désigne :",
+            "type": "fill_words",
+            "prompt": "Le ___ désigne l'ensemble des moyens financiers, matériels et humains nécessaires à la création d'une entreprise.",
             "options": [
-              "Uniquement les billets de banque",
-              "L'ensemble des moyens financiers, matériels et humains nécessaires à la création d'une entreprise",
-              "Le salaire des ouvriers",
-              "Les impôts payés à l'État"
+              "capital",
+              "profit",
+              "salaire",
+              "dividende"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition donnée au début de la leçon : le capital réunit les moyens financiers, matériels et humains nécessaires pour créer une entreprise."
           }
         },
@@ -87,16 +87,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Libre concurrence : confrontation stimulante et légale d'entreprises exerçant dans le même domaine.\nElle fait appel à la loi de l'offre et de la demande : les prix varient selon la quantité de produits offerts et la demande des acheteurs.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q3",
-            "type": "mcq",
-            "prompt": "La libre concurrence fait appel à :",
+            "type": "true_false",
+            "prompt": "La libre concurrence fait appel à la loi de l'offre et de la demande.",
             "options": [
-              "La loi de l'offre et de la demande",
-              "La fixation des prix par l'État",
-              "L'interdiction de créer des entreprises",
-              "La suppression des bénéfices"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Selon la leçon, la libre concurrence désigne une confrontation légale d'entreprises du même domaine et fait appel à la loi de l'offre et de la demande."
+            "explanation": "Vrai : dans la libre concurrence, les prix se fixent selon l'offre et la demande, sans intervention de l'État."
           }
         },
         {
@@ -129,15 +127,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Piège : dans le système capitaliste, les moyens de production n'appartiennent pas à l'État.\nIls sont privés et appartiennent à une ou plusieurs personnes physiques ou morales, comme une société anonyme ou une société à responsabilité limitée.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans le système capitaliste, les moyens de production appartiennent :",
+            "type": "fill_words",
+            "prompt": "Dans le système capitaliste, les moyens de production appartiennent à des personnes ___, physiques ou morales.",
             "options": [
-              "À l'État uniquement",
-              "À la collectivité tout entière",
-              "À des personnes privées, physiques ou morales",
-              "Aux seuls ouvriers de l'entreprise"
+              "privées",
+              "publiques",
+              "collectives",
+              "religieuses"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La propriété privée est un fondement du capitalisme : les moyens de production appartiennent à une ou plusieurs personnes physiques ou morales."
           }
         },
@@ -198,15 +196,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q1",
-          "type": "mcq",
-          "prompt": "Le capital désigne :",
+          "type": "fill_words",
+          "prompt": "Le ___ désigne l'ensemble des moyens financiers, matériels et humains nécessaires à la création d'une entreprise.",
           "options": [
-            "Uniquement les billets de banque",
-            "L'ensemble des moyens financiers, matériels et humains nécessaires à la création d'une entreprise",
-            "Le salaire des ouvriers",
-            "Les impôts payés à l'État"
+            "capital",
+            "profit",
+            "salaire",
+            "dividende"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition donnée au début de la leçon : le capital réunit les moyens financiers, matériels et humains nécessaires pour créer une entreprise."
         },
         {
@@ -224,16 +222,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q3",
-          "type": "mcq",
-          "prompt": "La libre concurrence fait appel à :",
+          "type": "true_false",
+          "prompt": "La libre concurrence fait appel à la loi de l'offre et de la demande.",
           "options": [
-            "La loi de l'offre et de la demande",
-            "La fixation des prix par l'État",
-            "L'interdiction de créer des entreprises",
-            "La suppression des bénéfices"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Selon la leçon, la libre concurrence désigne une confrontation légale d'entreprises du même domaine et fait appel à la loi de l'offre et de la demande."
+          "explanation": "Vrai : dans la libre concurrence, les prix se fixent selon l'offre et la demande, sans intervention de l'État."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q4",
@@ -250,15 +246,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans le système capitaliste, les moyens de production appartiennent :",
+          "type": "fill_words",
+          "prompt": "Dans le système capitaliste, les moyens de production appartiennent à des personnes ___, physiques ou morales.",
           "options": [
-            "À l'État uniquement",
-            "À la collectivité tout entière",
-            "À des personnes privées, physiques ou morales",
-            "Aux seuls ouvriers de l'entreprise"
+            "privées",
+            "publiques",
+            "collectives",
+            "religieuses"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La propriété privée est un fondement du capitalisme : les moyens de production appartiennent à une ou plusieurs personnes physiques ou morales."
         },
         {
@@ -328,16 +324,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Capitalisme mercantile ou marchand : forme de capitalisme qui se développe en Europe à l'époque des Temps modernes, de 1492 à 1792.\nLe cabotage puis les grandes découvertes du XVe au XVIIIe siècle en jettent les bases.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q1",
-            "type": "mcq",
-            "prompt": "Le capitalisme mercantile se développe :",
+            "type": "true_false",
+            "prompt": "Le capitalisme mercantile se développe au XIXe siècle avec les banques.",
             "options": [
-              "Au XIXe siècle avec les banques",
-              "Aux Temps modernes, de 1492 à 1792",
-              "Après le capitalisme industriel",
-              "Uniquement en Afrique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon situe le capitalisme mercantile aux Temps modernes, de 1492 à 1792, sur la base du cabotage et des grandes découvertes."
+            "explanation": "Faux : il se développe aux Temps modernes, de 1492 à 1792 ; le capitalisme financier, avec les banques et les bourses, vient plus tard."
           }
         },
         {
@@ -370,15 +364,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Capitalisme industriel : forme de capitalisme qui se développe avec l'avènement du machinisme, à partir du XVIIIe siècle.\nLa naissance de l'industrie commande la recherche de gros capitaux.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q3",
-            "type": "mcq",
-            "prompt": "Le capitalisme industriel apparaît :",
+            "type": "fill_words",
+            "prompt": "Le capitalisme industriel apparaît à partir du XVIIIe siècle, avec l'avènement du ___.",
             "options": [
-              "Avant le capitalisme mercantile",
-              "À partir du XVIIIe siècle, avec l'avènement du machinisme",
-              "Au Moyen Âge",
-              "Après le capitalisme financier"
+              "machinisme",
+              "commerce",
+              "socialisme",
+              "troc"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon indique que le capitalisme industriel se développe à partir du XVIIIe siècle, avec l'avènement du machinisme."
           }
         },
@@ -433,8 +427,8 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Exemple : les grandes places du capitalisme mercantile étaient Gênes, Venise, Liverpool, Nantes et Bordeaux.\nCes villes portuaires animaient le commerce lié aux grandes découvertes.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q6",
-            "type": "mcq",
-            "prompt": "Parmi ces villes, laquelle était une grande place du capitalisme mercantile ?",
+            "type": "fill_words",
+            "prompt": "La ville de ___ était une grande place du capitalisme mercantile.",
             "options": [
               "Venise",
               "Abidjan",
@@ -481,16 +475,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q1",
-          "type": "mcq",
-          "prompt": "Le capitalisme mercantile se développe :",
+          "type": "true_false",
+          "prompt": "Le capitalisme mercantile se développe au XIXe siècle avec les banques.",
           "options": [
-            "Au XIXe siècle avec les banques",
-            "Aux Temps modernes, de 1492 à 1792",
-            "Après le capitalisme industriel",
-            "Uniquement en Afrique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon situe le capitalisme mercantile aux Temps modernes, de 1492 à 1792, sur la base du cabotage et des grandes découvertes."
+          "explanation": "Faux : il se développe aux Temps modernes, de 1492 à 1792 ; le capitalisme financier, avec les banques et les bourses, vient plus tard."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q2",
@@ -507,15 +499,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q3",
-          "type": "mcq",
-          "prompt": "Le capitalisme industriel apparaît :",
+          "type": "fill_words",
+          "prompt": "Le capitalisme industriel apparaît à partir du XVIIIe siècle, avec l'avènement du ___.",
           "options": [
-            "Avant le capitalisme mercantile",
-            "À partir du XVIIIe siècle, avec l'avènement du machinisme",
-            "Au Moyen Âge",
-            "Après le capitalisme financier"
+            "machinisme",
+            "commerce",
+            "socialisme",
+            "troc"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon indique que le capitalisme industriel se développe à partir du XVIIIe siècle, avec l'avènement du machinisme."
         },
         {
@@ -546,8 +538,8 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p02_q6",
-          "type": "mcq",
-          "prompt": "Parmi ces villes, laquelle était une grande place du capitalisme mercantile ?",
+          "type": "fill_words",
+          "prompt": "La ville de ___ était une grande place du capitalisme mercantile.",
           "options": [
             "Venise",
             "Abidjan",
@@ -632,15 +624,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Monnaie métallique : les pièces de monnaie.\n• Monnaie fiduciaire : les billets de banque.\n• Monnaie scripturale : sous forme de chèques. La monnaie métallique s'est accrue au XIXe siècle grâce aux gisements d'or et d'argent d'Amérique et d'Australie.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q2",
-            "type": "mcq",
-            "prompt": "Le chèque est une forme de :",
+            "type": "fill_words",
+            "prompt": "Le chèque est une forme de monnaie ___.",
             "options": [
-              "Monnaie métallique",
-              "Monnaie fiduciaire",
-              "Monnaie scripturale",
-              "Monnaie électronique"
+              "scripturale",
+              "fiduciaire",
+              "métallique",
+              "électronique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon présente la monnaie scripturale sous forme de chèques ; les pièces sont la monnaie métallique et les billets la monnaie fiduciaire."
           }
         },
@@ -653,15 +645,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Banque : établissement financier qui mobilise, gère et garantit la sécurité des fonds déposés par les clients.\nElle octroie d'importants crédits qui contribuent au développement des entreprises.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q3",
-            "type": "mcq",
-            "prompt": "Le rôle de la banque est notamment :",
+            "type": "fill_words",
+            "prompt": "Le rôle de la banque est notamment d'octroyer d'importants ___ qui contribuent au développement des entreprises.",
             "options": [
-              "D'émettre les lois du pays",
-              "D'octroyer d'importants crédits qui contribuent au développement des entreprises",
-              "De fixer les salaires des ouvriers",
-              "D'interdire la concurrence"
+              "crédits",
+              "impôts",
+              "salaires",
+              "terrains"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, la banque mobilise et gère les fonds des clients et octroie des crédits qui contribuent au développement des entreprises."
           }
         },
@@ -695,16 +687,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Piège : l'affirmation « le billet de banque est une monnaie scripturale » est fausse.\nLe billet de banque est la monnaie fiduciaire ; la monnaie scripturale prend la forme de chèques.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q5",
-            "type": "mcq",
-            "prompt": "Le billet de banque est :",
+            "type": "true_false",
+            "prompt": "Le billet de banque est une monnaie fiduciaire.",
             "options": [
-              "Une monnaie scripturale",
-              "Une monnaie métallique",
-              "Une obligation",
-              "Une monnaie fiduciaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le billet de banque relève de la monnaie fiduciaire ; la monnaie scripturale est celle des écritures, comme le chèque."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le billet est une monnaie fiduciaire (fondée sur la confiance) ; le chèque, lui, est une monnaie scripturale."
           }
         },
         {
@@ -777,28 +767,28 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q2",
-          "type": "mcq",
-          "prompt": "Le chèque est une forme de :",
+          "type": "fill_words",
+          "prompt": "Le chèque est une forme de monnaie ___.",
           "options": [
-            "Monnaie métallique",
-            "Monnaie fiduciaire",
-            "Monnaie scripturale",
-            "Monnaie électronique"
+            "scripturale",
+            "fiduciaire",
+            "métallique",
+            "électronique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon présente la monnaie scripturale sous forme de chèques ; les pièces sont la monnaie métallique et les billets la monnaie fiduciaire."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q3",
-          "type": "mcq",
-          "prompt": "Le rôle de la banque est notamment :",
+          "type": "fill_words",
+          "prompt": "Le rôle de la banque est notamment d'octroyer d'importants ___ qui contribuent au développement des entreprises.",
           "options": [
-            "D'émettre les lois du pays",
-            "D'octroyer d'importants crédits qui contribuent au développement des entreprises",
-            "De fixer les salaires des ouvriers",
-            "D'interdire la concurrence"
+            "crédits",
+            "impôts",
+            "salaires",
+            "terrains"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, la banque mobilise et gère les fonds des clients et octroie des crédits qui contribuent au développement des entreprises."
         },
         {
@@ -816,16 +806,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q5",
-          "type": "mcq",
-          "prompt": "Le billet de banque est :",
+          "type": "true_false",
+          "prompt": "Le billet de banque est une monnaie fiduciaire.",
           "options": [
-            "Une monnaie scripturale",
-            "Une monnaie métallique",
-            "Une obligation",
-            "Une monnaie fiduciaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le billet de banque relève de la monnaie fiduciaire ; la monnaie scripturale est celle des écritures, comme le chèque."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le billet est une monnaie fiduciaire (fondée sur la confiance) ; le chèque, lui, est une monnaie scripturale."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p03_q6",
@@ -894,15 +882,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Société anonyme ou société par actions : entreprise dont le capital appartient à plusieurs personnes.\nLe capital est divisé en parts égales appelées actions, et le détenteur d'actions est un actionnaire.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans une société anonyme, le capital est :",
+            "type": "fill_words",
+            "prompt": "Dans une société anonyme, le capital est divisé en parts égales appelées ___.",
             "options": [
-              "Détenu par l'État seul",
-              "Divisé en parts égales appelées actions",
-              "Réservé aux seuls ouvriers",
-              "Interdit à la vente"
+              "actions",
+              "obligations",
+              "dividendes",
+              "billets"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon définit la société anonyme comme une entreprise dont le capital, divisé en actions, appartient à plusieurs personnes."
           }
         },
@@ -936,16 +924,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Pour accroître son capital, la société peut solliciter des emprunts appelés obligations auprès du public.\nLes acheteurs de ces obligations, les obligataires, reçoivent un bénéfice fixe quelle que soit la situation de l'entreprise. Actions et obligations sont des titres boursiers.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q3",
-            "type": "mcq",
-            "prompt": "Les obligataires reçoivent :",
+            "type": "true_false",
+            "prompt": "Les obligataires reçoivent un bénéfice qui varie selon la situation de l'entreprise.",
             "options": [
-              "Un dividende proportionnel à leurs actions",
-              "La direction de l'entreprise",
-              "Un bénéfice fixe quelle que soit la situation de l'entreprise",
-              "Des pièces de monnaie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la propriété des obligations rappelée par la leçon : un bénéfice fixe, contrairement au dividende de l'actionnaire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les obligataires reçoivent un bénéfice fixe, quelle que soit la situation de l'entreprise ; c'est le dividende des actionnaires qui varie."
           }
         },
         {
@@ -978,15 +964,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Piège tiré des exercices de la leçon : l'affirmation « le détenteur d'une obligation est appelé un actionnaire » est fausse.\nLe détenteur d'une obligation est un obligataire ; l'actionnaire détient des actions.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q5",
-            "type": "mcq",
-            "prompt": "Le détenteur d'une obligation est appelé :",
+            "type": "fill_words",
+            "prompt": "Le détenteur d'une obligation est appelé ___.",
             "options": [
-              "Actionnaire",
-              "Dividende",
-              "Obligataire",
-              "Capitaliste mercantile"
+              "obligataire",
+              "actionnaire",
+              "banquier",
+              "rentier"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'obligataire prête à la société en achetant ses obligations ; l'actionnaire détient une part du capital sous forme d'actions."
           }
         },
@@ -1047,15 +1033,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans une société anonyme, le capital est :",
+          "type": "fill_words",
+          "prompt": "Dans une société anonyme, le capital est divisé en parts égales appelées ___.",
           "options": [
-            "Détenu par l'État seul",
-            "Divisé en parts égales appelées actions",
-            "Réservé aux seuls ouvriers",
-            "Interdit à la vente"
+            "actions",
+            "obligations",
+            "dividendes",
+            "billets"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon définit la société anonyme comme une entreprise dont le capital, divisé en actions, appartient à plusieurs personnes."
         },
         {
@@ -1073,16 +1059,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q3",
-          "type": "mcq",
-          "prompt": "Les obligataires reçoivent :",
+          "type": "true_false",
+          "prompt": "Les obligataires reçoivent un bénéfice qui varie selon la situation de l'entreprise.",
           "options": [
-            "Un dividende proportionnel à leurs actions",
-            "La direction de l'entreprise",
-            "Un bénéfice fixe quelle que soit la situation de l'entreprise",
-            "Des pièces de monnaie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la propriété des obligations rappelée par la leçon : un bénéfice fixe, contrairement au dividende de l'actionnaire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les obligataires reçoivent un bénéfice fixe, quelle que soit la situation de l'entreprise ; c'est le dividende des actionnaires qui varie."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q4",
@@ -1099,15 +1083,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p04_q5",
-          "type": "mcq",
-          "prompt": "Le détenteur d'une obligation est appelé :",
+          "type": "fill_words",
+          "prompt": "Le détenteur d'une obligation est appelé ___.",
           "options": [
-            "Actionnaire",
-            "Dividende",
-            "Obligataire",
-            "Capitaliste mercantile"
+            "obligataire",
+            "actionnaire",
+            "banquier",
+            "rentier"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'obligataire prête à la société en achetant ses obligations ; l'actionnaire détient une part du capital sous forme d'actions."
         },
         {
@@ -1198,15 +1182,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Concentration verticale : fusion d'entreprises qui ont des activités complémentaires.\nCe sont les trusts, qui visent à éliminer la concurrence et à s'assurer un monopole de la production jusqu'à la commercialisation en passant par la transformation.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q2",
-            "type": "mcq",
-            "prompt": "Les trusts correspondent à :",
+            "type": "fill_words",
+            "prompt": "Les trusts correspondent à la concentration ___ d'entreprises aux activités complémentaires.",
             "options": [
-              "La concentration géographique",
-              "La concentration horizontale",
-              "La concentration verticale d'entreprises aux activités complémentaires",
-              "La standardisation des produits"
+              "verticale",
+              "horizontale",
+              "géographique",
+              "financière"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon rattache les trusts à la concentration verticale : des entreprises complémentaires fusionnent pour contrôler la production jusqu'à la commercialisation."
           }
         },
@@ -1240,16 +1224,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "En 1903, l'ingénieur américain Taylor, partant de l'observation du travail de l'ouvrier, définit une nouvelle organisation du travail.\nElle consiste en la division du travail en plusieurs tâches complémentaires : c'est la taylorisation, ou travail à la chaîne, appliquée dans les industries alimentaires de Chicago puis dans l'industrie automobile.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q4",
-            "type": "mcq",
-            "prompt": "La taylorisation, définie par Taylor en 1903, consiste en :",
+            "type": "true_false",
+            "prompt": "La taylorisation, définie par Taylor en 1903, consiste à diviser le travail en plusieurs tâches complémentaires.",
             "options": [
-              "La fabrication d'articles identiques en grandes séries",
-              "La fusion des entreprises complémentaires",
-              "La division du travail en plusieurs tâches complémentaires",
-              "L'entente entre entreprises du même secteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon définit la taylorisation comme la division du travail en plusieurs tâches complémentaires : c'est le travail à la chaîne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque ouvrier effectue une tâche précise, ce qui augmente la productivité."
           }
         },
         {
@@ -1282,15 +1264,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Exemple célèbre donné par la leçon : la Standard Oil de Rockefeller contrôlait tout le marché du pétrole.\nC'est un trust, forme de concentration verticale cherchant le monopole de la production jusqu'à la commercialisation.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q6",
-            "type": "mcq",
-            "prompt": "La Standard Oil de Rockefeller est citée comme :",
+            "type": "fill_words",
+            "prompt": "La Standard Oil de Rockefeller était un trust qui contrôlait tout le marché du ___.",
             "options": [
-              "Un cartel d'entreprises minières",
-              "Un trust qui contrôlait tout le marché du pétrole",
-              "Une banque d'affaires anglaise",
-              "Une société de petits épargnants"
+              "pétrole",
+              "charbon",
+              "coton",
+              "cacao"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon présente la Standard Oil comme le plus célèbre des trusts, contrôlant tout le marché du pétrole."
           }
         },
@@ -1343,15 +1325,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q2",
-          "type": "mcq",
-          "prompt": "Les trusts correspondent à :",
+          "type": "fill_words",
+          "prompt": "Les trusts correspondent à la concentration ___ d'entreprises aux activités complémentaires.",
           "options": [
-            "La concentration géographique",
-            "La concentration horizontale",
-            "La concentration verticale d'entreprises aux activités complémentaires",
-            "La standardisation des produits"
+            "verticale",
+            "horizontale",
+            "géographique",
+            "financière"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon rattache les trusts à la concentration verticale : des entreprises complémentaires fusionnent pour contrôler la production jusqu'à la commercialisation."
         },
         {
@@ -1369,16 +1351,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q4",
-          "type": "mcq",
-          "prompt": "La taylorisation, définie par Taylor en 1903, consiste en :",
+          "type": "true_false",
+          "prompt": "La taylorisation, définie par Taylor en 1903, consiste à diviser le travail en plusieurs tâches complémentaires.",
           "options": [
-            "La fabrication d'articles identiques en grandes séries",
-            "La fusion des entreprises complémentaires",
-            "La division du travail en plusieurs tâches complémentaires",
-            "L'entente entre entreprises du même secteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon définit la taylorisation comme la division du travail en plusieurs tâches complémentaires : c'est le travail à la chaîne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque ouvrier effectue une tâche précise, ce qui augmente la productivité."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q5",
@@ -1395,15 +1375,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p05_q6",
-          "type": "mcq",
-          "prompt": "La Standard Oil de Rockefeller est citée comme :",
+          "type": "fill_words",
+          "prompt": "La Standard Oil de Rockefeller était un trust qui contrôlait tout le marché du ___.",
           "options": [
-            "Un cartel d'entreprises minières",
-            "Un trust qui contrôlait tout le marché du pétrole",
-            "Une banque d'affaires anglaise",
-            "Une société de petits épargnants"
+            "pétrole",
+            "charbon",
+            "coton",
+            "cacao"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon présente la Standard Oil comme le plus célèbre des trusts, contrôlant tout le marché du pétrole."
         },
         {
@@ -1460,15 +1440,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Bourgeoisie : riches propriétaires, détenteurs de capitaux ou patrons d'entreprises, minoritaires.\n• Prolétariat : les ouvriers, classe sociale des pauvres, les plus nombreux, exploités par les riches.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q1",
-            "type": "mcq",
-            "prompt": "Le prolétariat désigne :",
+            "type": "fill_words",
+            "prompt": "Le ___ désigne les ouvriers, classe sociale des pauvres et les plus nombreux.",
             "options": [
-              "Les riches propriétaires d'entreprises",
-              "Les détenteurs de capitaux",
-              "Les ouvriers, classe sociale des pauvres et les plus nombreux",
-              "Les actionnaires des sociétés anonymes"
+              "prolétariat",
+              "patronat",
+              "capitalisme",
+              "socialisme"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon oppose la bourgeoisie, minoritaire et riche, au prolétariat, la classe ouvrière pauvre et la plus nombreuse."
           }
         },
@@ -1502,16 +1482,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "• Socialisme : doctrine qui cherche à supprimer les inégalités sociales.\nElle préconise la disparition de la propriété privée des moyens de production et l'appropriation de ceux-ci par la collectivité. L'idée est lancée par Robert Owen, Pierre Joseph Proudhon et Saint-Simon, puis prend de l'ampleur avec Karl Marx.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q3",
-            "type": "mcq",
-            "prompt": "Le socialisme préconise :",
+            "type": "true_false",
+            "prompt": "Le socialisme préconise le renforcement de la propriété privée des moyens de production.",
             "options": [
-              "Le renforcement de la propriété privée",
-              "La suppression de la concurrence par les cartels",
-              "La disparition de la propriété privée des moyens de production et leur appropriation par la collectivité",
-              "L'augmentation des heures de travail"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la définition donnée par la leçon : le socialisme veut supprimer les inégalités en supprimant la propriété privée des moyens de production."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le socialisme préconise la disparition de la propriété privée des moyens de production et leur appropriation par la collectivité."
           }
         },
         {
@@ -1565,15 +1543,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
           "paragraphText": "Exemple : le Manifeste du Parti communiste de 1848, de Karl Marx.\nIl se termine par l'appel : « Prolétaires de tous les pays, unissez-vous », qui pousse les ouvriers à s'organiser et à lutter ensemble.",
           "exercise": {
             "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q6",
-            "type": "mcq",
-            "prompt": "L'appel « Prolétaires de tous les pays, unissez-vous » est lancé par :",
+            "type": "fill_words",
+            "prompt": "L'appel « Prolétaires de tous les pays, unissez-vous » est lancé par ___.",
             "options": [
+              "Karl Marx",
               "Robert Owen",
               "Saint-Simon",
-              "Rockefeller",
-              "Karl Marx"
+              "Rockefeller"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'appel final du Manifeste du Parti communiste de Karl Marx (1848)."
           }
         },
@@ -1613,15 +1591,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q1",
-          "type": "mcq",
-          "prompt": "Le prolétariat désigne :",
+          "type": "fill_words",
+          "prompt": "Le ___ désigne les ouvriers, classe sociale des pauvres et les plus nombreux.",
           "options": [
-            "Les riches propriétaires d'entreprises",
-            "Les détenteurs de capitaux",
-            "Les ouvriers, classe sociale des pauvres et les plus nombreux",
-            "Les actionnaires des sociétés anonymes"
+            "prolétariat",
+            "patronat",
+            "capitalisme",
+            "socialisme"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon oppose la bourgeoisie, minoritaire et riche, au prolétariat, la classe ouvrière pauvre et la plus nombreuse."
         },
         {
@@ -1639,16 +1617,14 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q3",
-          "type": "mcq",
-          "prompt": "Le socialisme préconise :",
+          "type": "true_false",
+          "prompt": "Le socialisme préconise le renforcement de la propriété privée des moyens de production.",
           "options": [
-            "Le renforcement de la propriété privée",
-            "La suppression de la concurrence par les cartels",
-            "La disparition de la propriété privée des moyens de production et leur appropriation par la collectivité",
-            "L'augmentation des heures de travail"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la définition donnée par la leçon : le socialisme veut supprimer les inégalités en supprimant la propriété privée des moyens de production."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le socialisme préconise la disparition de la propriété privée des moyens de production et leur appropriation par la collectivité."
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q4",
@@ -1678,15 +1654,15 @@ export const HIST_1ERE_T1_L01_ESSOR_CAPITALISME: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t1_l01_essor_capitalisme_p06_q6",
-          "type": "mcq",
-          "prompt": "L'appel « Prolétaires de tous les pays, unissez-vous » est lancé par :",
+          "type": "fill_words",
+          "prompt": "L'appel « Prolétaires de tous les pays, unissez-vous » est lancé par ___.",
           "options": [
+            "Karl Marx",
             "Robert Owen",
             "Saint-Simon",
-            "Rockefeller",
-            "Karl Marx"
+            "Rockefeller"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'appel final du Manifeste du Parti communiste de Karl Marx (1848)."
         },
         {

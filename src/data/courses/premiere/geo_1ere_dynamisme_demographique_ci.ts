@@ -67,16 +67,16 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "De 1920 à 1960, la croissance est lente : la population évolue lentement.\nElle passe de 2 millions d'habitants en 1920 à 3 780 000 en 1960, selon le tableau INS du RGPH 2014.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q2",
-            "type": "mcq",
-            "prompt": "Comment est la croissance de la population ivoirienne de 1920 à 1960 ?",
+            "type": "fill_words",
+            "prompt": "De 1920 à 1960, la croissance de la population ivoirienne est ___.",
             "options": [
-              "Rapide",
-              "Lente",
-              "Négative",
-              "Nulle"
+              "lente",
+              "rapide",
+              "négative",
+              "nulle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon distingue une première phase de croissance lente, de 1920 à 1960."
+            "correctAnswerIndex": 0,
+            "explanation": "Lente de 1920 à 1960, puis rapide de 1960 à 2014."
           }
         },
         {
@@ -130,16 +130,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que la population ivoirienne a toujours connu une croissance rapide.\nC'est faux : la croissance est lente de 1920 à 1960, et ne devient rapide qu'après 1960.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
+            "type": "true_false",
+            "prompt": "La population ivoirienne a toujours connu une croissance rapide.",
             "options": [
-              "La population compte plus de 23 millions d'habitants aujourd'hui",
-              "La population ivoirienne a toujours connu une croissance rapide",
-              "La croissance est lente de 1920 à 1960",
-              "La courbe de la population est ascendante"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La croissance rapide ne commence qu'en 1960 ; avant, de 1920 à 1960, elle est lente."
+            "explanation": "Faux : la croissance est lente de 1920 à 1960, puis rapide de 1960 à 2014."
           }
         },
         {
@@ -151,15 +149,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple de repères chiffrés (INS, RGPH 2014) : 5 240 000 habitants en 1970, 8 060 000 en 1980, 13 000 000 en 1990.\nL'accélération entre 1970 et 1990 illustre la phase de croissance rapide.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q6",
-            "type": "mcq",
-            "prompt": "Selon le recensement (INS, RGPH 2014), la population ivoirienne en 1990 était de :",
+            "type": "fill_words",
+            "prompt": "Selon le recensement (INS, RGPH 2014), la population ivoirienne était de ___ habitants en 1990.",
             "options": [
-              "8 060 000 habitants",
-              "5 240 000 habitants",
-              "13 000 000 habitants",
-              "23 000 000 habitants"
+              "13 000 000",
+              "8 060 000",
+              "5 240 000",
+              "23 000 000"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le tableau donne 13 000 000 d'habitants en 1990, entre 8 060 000 en 1980 et 15 366 000 en 2000."
           }
         },
@@ -212,16 +210,16 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q2",
-          "type": "mcq",
-          "prompt": "Comment est la croissance de la population ivoirienne de 1920 à 1960 ?",
+          "type": "fill_words",
+          "prompt": "De 1920 à 1960, la croissance de la population ivoirienne est ___.",
           "options": [
-            "Rapide",
-            "Lente",
-            "Négative",
-            "Nulle"
+            "lente",
+            "rapide",
+            "négative",
+            "nulle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon distingue une première phase de croissance lente, de 1920 à 1960."
+          "correctAnswerIndex": 0,
+          "explanation": "Lente de 1920 à 1960, puis rapide de 1960 à 2014."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q3",
@@ -251,28 +249,26 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
+          "type": "true_false",
+          "prompt": "La population ivoirienne a toujours connu une croissance rapide.",
           "options": [
-            "La population compte plus de 23 millions d'habitants aujourd'hui",
-            "La population ivoirienne a toujours connu une croissance rapide",
-            "La croissance est lente de 1920 à 1960",
-            "La courbe de la population est ascendante"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La croissance rapide ne commence qu'en 1960 ; avant, de 1920 à 1960, elle est lente."
+          "explanation": "Faux : la croissance est lente de 1920 à 1960, puis rapide de 1960 à 2014."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p01_q6",
-          "type": "mcq",
-          "prompt": "Selon le recensement (INS, RGPH 2014), la population ivoirienne en 1990 était de :",
+          "type": "fill_words",
+          "prompt": "Selon le recensement (INS, RGPH 2014), la population ivoirienne était de ___ habitants en 1990.",
           "options": [
-            "8 060 000 habitants",
-            "5 240 000 habitants",
-            "13 000 000 habitants",
-            "23 000 000 habitants"
+            "13 000 000",
+            "8 060 000",
+            "5 240 000",
+            "23 000 000"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le tableau donne 13 000 000 d'habitants en 1990, entre 8 060 000 en 1980 et 15 366 000 en 2000."
         },
         {
@@ -330,13 +326,13 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "• Taux d'accroissement naturel : différence entre le taux de natalité et le taux de mortalité.\nEn Côte d'Ivoire, il est estimé à 2,6 %, soit 26 pour mille : c'est un taux élevé.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q1",
-            "type": "mcq",
-            "prompt": "Le taux d'accroissement naturel s'obtient par :",
+            "type": "fill_words",
+            "prompt": "Le taux d'accroissement naturel est la différence entre le taux de natalité et le taux de ___.",
             "options": [
-              "La différence entre le taux de natalité et le taux de mortalité",
-              "Le taux de natalité multiplié par le taux de mortalité",
-              "Le nombre de naissances divisé par la superficie",
-              "La somme des migrations"
+              "mortalité",
+              "migration",
+              "fécondité",
+              "croissance"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon le définit comme la différence entre le taux de natalité et le taux de mortalité."
@@ -372,16 +368,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "La baisse de la mortalité tient au progrès de la médecine, qui aide à éradiquer les épidémies et les pandémies grâce aux mesures préventives et curatives.\nElle tient aussi à l'amélioration des conditions d'hygiène et de vie et au progrès agricole, qui permet de satisfaire les besoins alimentaires et de lutter contre la famine.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces facteurs fait baisser la mortalité ?",
+            "type": "true_false",
+            "prompt": "Le progrès de la médecine, avec des mesures préventives et curatives, fait baisser la mortalité.",
             "options": [
-              "Les mariages précoces",
-              "Les pratiques natalistes",
-              "Le progrès de la médecine, avec des mesures préventives et curatives",
-              "Les grossesses précoces"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le progrès de la médecine éradique épidémies et pandémies ; mariages et grossesses précoces agissent, eux, sur la natalité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : vaccins et soins font reculer la mortalité, alors que la natalité reste élevée."
           }
         },
         {
@@ -435,15 +429,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple chiffré de la leçon : la population étrangère s'élève à 5 491 972 habitants en 2014, soit 24,2 % de la population totale.\nCes migrants viennent en quête de meilleures conditions d'existence et surtout d'emplois.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q6",
-            "type": "mcq",
-            "prompt": "En 2014, la population étrangère en Côte d'Ivoire représente :",
+            "type": "fill_words",
+            "prompt": "En 2014, la population étrangère représente ___ % de la population totale de la Côte d'Ivoire.",
             "options": [
-              "2,6 % de la population totale",
-              "61,3 % de la population totale",
-              "24,2 % de la population totale",
-              "5,6 % de la population totale"
+              "24,2",
+              "2,6",
+              "61,3",
+              "5,6"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "5 491 972 habitants, soit 24,2 % de la population totale : l'immigration participe considérablement à la croissance."
           }
         },
@@ -483,13 +477,13 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q1",
-          "type": "mcq",
-          "prompt": "Le taux d'accroissement naturel s'obtient par :",
+          "type": "fill_words",
+          "prompt": "Le taux d'accroissement naturel est la différence entre le taux de natalité et le taux de ___.",
           "options": [
-            "La différence entre le taux de natalité et le taux de mortalité",
-            "Le taux de natalité multiplié par le taux de mortalité",
-            "Le nombre de naissances divisé par la superficie",
-            "La somme des migrations"
+            "mortalité",
+            "migration",
+            "fécondité",
+            "croissance"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon le définit comme la différence entre le taux de natalité et le taux de mortalité."
@@ -509,16 +503,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces facteurs fait baisser la mortalité ?",
+          "type": "true_false",
+          "prompt": "Le progrès de la médecine, avec des mesures préventives et curatives, fait baisser la mortalité.",
           "options": [
-            "Les mariages précoces",
-            "Les pratiques natalistes",
-            "Le progrès de la médecine, avec des mesures préventives et curatives",
-            "Les grossesses précoces"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le progrès de la médecine éradique épidémies et pandémies ; mariages et grossesses précoces agissent, eux, sur la natalité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : vaccins et soins font reculer la mortalité, alors que la natalité reste élevée."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q4",
@@ -548,15 +540,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p02_q6",
-          "type": "mcq",
-          "prompt": "En 2014, la population étrangère en Côte d'Ivoire représente :",
+          "type": "fill_words",
+          "prompt": "En 2014, la population étrangère représente ___ % de la population totale de la Côte d'Ivoire.",
           "options": [
-            "2,6 % de la population totale",
-            "61,3 % de la population totale",
-            "24,2 % de la population totale",
-            "5,6 % de la population totale"
+            "24,2",
+            "2,6",
+            "61,3",
+            "5,6"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "5 491 972 habitants, soit 24,2 % de la population totale : l'immigration participe considérablement à la croissance."
         },
         {
@@ -635,16 +627,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "La pyramide des âges ivoirienne a une forme triangulaire.\nElle se caractérise par une base large, des flancs concaves et un sommet effilé.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_q2",
-            "type": "mcq",
-            "prompt": "La pyramide des âges de la Côte d'Ivoire a une forme :",
+            "type": "true_false",
+            "prompt": "La pyramide des âges de la Côte d'Ivoire a une forme en urne.",
             "options": [
-              "En urne",
-              "Triangulaire, avec base large, flancs concaves et sommet effilé",
-              "En ogive",
-              "Rectangulaire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la forme décrite par la leçon : triangulaire, base large, flancs concaves, sommet effilé."
+            "explanation": "Faux : elle est triangulaire, avec une base large, des flancs concaves et un sommet effilé : la population est jeune."
           }
         },
         {
@@ -656,15 +646,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple chiffré : les jeunes de 0 à 25 ans constituent la population la plus nombreuse, soit 61,3 %.\nCette jeunesse s'explique par la forte natalité et les nombreuses migrations.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_q3",
-            "type": "mcq",
-            "prompt": "Les jeunes de 0 à 25 ans représentent en Côte d'Ivoire :",
+            "type": "fill_words",
+            "prompt": "Les jeunes de 0 à 25 ans représentent ___ % de la population ivoirienne.",
             "options": [
-              "24,2 % de la population",
-              "31,5 % de la population",
-              "61,3 % de la population",
-              "83,7 % de la population"
+              "61,3",
+              "24,2",
+              "31,5",
+              "83,7"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "61,3 % : c'est la part des 0 à 25 ans, lue à la base large de la pyramide."
           }
         },
@@ -677,15 +667,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Les flancs concaves ou rétrécis expriment une population adulte (30 à 64 ans) moins nombreuse.\nLe sommet effilé symbolise la faible proportion de personnes âgées.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_q4",
-            "type": "mcq",
-            "prompt": "Que symbolise le sommet effilé de la pyramide ?",
+            "type": "fill_words",
+            "prompt": "Le sommet ___ de la pyramide des âges ivoirienne montre une faible proportion de personnes âgées.",
             "options": [
-              "Une forte proportion de vieillards",
-              "Une immigration importante",
-              "Une natalité élevée",
-              "Une faible proportion de personnes âgées"
+              "effilé",
+              "élargi",
+              "écrasé",
+              "carré"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Sommet effilé égale vieillards peu nombreux, à cause de la faible espérance de vie."
           }
         },
@@ -780,41 +770,39 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_q2",
-          "type": "mcq",
-          "prompt": "La pyramide des âges de la Côte d'Ivoire a une forme :",
+          "type": "true_false",
+          "prompt": "La pyramide des âges de la Côte d'Ivoire a une forme en urne.",
           "options": [
-            "En urne",
-            "Triangulaire, avec base large, flancs concaves et sommet effilé",
-            "En ogive",
-            "Rectangulaire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la forme décrite par la leçon : triangulaire, base large, flancs concaves, sommet effilé."
+          "explanation": "Faux : elle est triangulaire, avec une base large, des flancs concaves et un sommet effilé : la population est jeune."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_q3",
-          "type": "mcq",
-          "prompt": "Les jeunes de 0 à 25 ans représentent en Côte d'Ivoire :",
+          "type": "fill_words",
+          "prompt": "Les jeunes de 0 à 25 ans représentent ___ % de la population ivoirienne.",
           "options": [
-            "24,2 % de la population",
-            "31,5 % de la population",
-            "61,3 % de la population",
-            "83,7 % de la population"
+            "61,3",
+            "24,2",
+            "31,5",
+            "83,7"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "61,3 % : c'est la part des 0 à 25 ans, lue à la base large de la pyramide."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p03_q4",
-          "type": "mcq",
-          "prompt": "Que symbolise le sommet effilé de la pyramide ?",
+          "type": "fill_words",
+          "prompt": "Le sommet ___ de la pyramide des âges ivoirienne montre une faible proportion de personnes âgées.",
           "options": [
-            "Une forte proportion de vieillards",
-            "Une immigration importante",
-            "Une natalité élevée",
-            "Une faible proportion de personnes âgées"
+            "effilé",
+            "élargi",
+            "écrasé",
+            "carré"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Sommet effilé égale vieillards peu nombreux, à cause de la faible espérance de vie."
         },
         {
@@ -898,13 +886,13 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "• Densité de la population : nombre d'habitants au km².\nElle se calcule en divisant la population par la superficie ; en Côte d'Ivoire, elle est de 71,32 habitants au km².",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q1",
-            "type": "mcq",
-            "prompt": "La densité de la population est :",
+            "type": "fill_words",
+            "prompt": "La densité de la population est le nombre d'habitants au ___.",
             "options": [
-              "Le nombre d'habitants au km²",
-              "Le nombre de naissances pour mille habitants",
-              "La part des jeunes dans la population",
-              "Le nombre de migrants par an"
+              "km²",
+              "mètre",
+              "litre",
+              "kilogramme"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Densité égale population divisée par superficie, exprimée en habitants au km²."
@@ -940,15 +928,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple de facteur donné par la leçon : la formation forestière du sud attire depuis longtemps les populations à la recherche de terres fertiles pour la création des plantations.\nC'est un facteur naturel de la concentration des populations au sud.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q3",
-            "type": "mcq",
-            "prompt": "La concentration des populations dans le sud forestier s'explique d'abord par :",
+            "type": "fill_words",
+            "prompt": "La concentration des populations dans le sud forestier s'explique d'abord par la recherche de terres ___ pour les plantations.",
             "options": [
-              "Les conquêtes de Samory Touré",
-              "La présence des universités",
-              "La recherche de terres fertiles pour les plantations",
-              "La quête d'emploi dans le commerce"
+              "fertiles",
+              "sèches",
+              "sableuses",
+              "gelées"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Facteur naturel : les terres fertiles de la forêt du sud attirent les planteurs."
           }
         },
@@ -961,16 +949,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Raison historique citée par la leçon : les conquêtes de Samory Touré provoquent les fuites des populations du nord vers les zones de refuge, zones forestières et montagneuses.\nCe facteur a durablement vidé certaines régions du nord.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q4",
-            "type": "mcq",
-            "prompt": "Les conquêtes de Samory Touré ont provoqué :",
+            "type": "true_false",
+            "prompt": "Les conquêtes de Samory Touré ont provoqué la fuite des populations du nord vers des zones de refuge.",
             "options": [
-              "L'arrivée des Européens sur la côte",
-              "La création des plantations au sud",
-              "La construction des ports",
-              "Les fuites des populations du nord vers les zones de refuge"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est le facteur historique de l'inégale répartition donné par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ces fuites ont contribué à la répartition actuelle de la population."
           }
         },
         {
@@ -1051,13 +1037,13 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q1",
-          "type": "mcq",
-          "prompt": "La densité de la population est :",
+          "type": "fill_words",
+          "prompt": "La densité de la population est le nombre d'habitants au ___.",
           "options": [
-            "Le nombre d'habitants au km²",
-            "Le nombre de naissances pour mille habitants",
-            "La part des jeunes dans la population",
-            "Le nombre de migrants par an"
+            "km²",
+            "mètre",
+            "litre",
+            "kilogramme"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Densité égale population divisée par superficie, exprimée en habitants au km²."
@@ -1077,29 +1063,27 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q3",
-          "type": "mcq",
-          "prompt": "La concentration des populations dans le sud forestier s'explique d'abord par :",
+          "type": "fill_words",
+          "prompt": "La concentration des populations dans le sud forestier s'explique d'abord par la recherche de terres ___ pour les plantations.",
           "options": [
-            "Les conquêtes de Samory Touré",
-            "La présence des universités",
-            "La recherche de terres fertiles pour les plantations",
-            "La quête d'emploi dans le commerce"
+            "fertiles",
+            "sèches",
+            "sableuses",
+            "gelées"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Facteur naturel : les terres fertiles de la forêt du sud attirent les planteurs."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q4",
-          "type": "mcq",
-          "prompt": "Les conquêtes de Samory Touré ont provoqué :",
+          "type": "true_false",
+          "prompt": "Les conquêtes de Samory Touré ont provoqué la fuite des populations du nord vers des zones de refuge.",
           "options": [
-            "L'arrivée des Européens sur la côte",
-            "La création des plantations au sud",
-            "La construction des ports",
-            "Les fuites des populations du nord vers les zones de refuge"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est le facteur historique de l'inégale répartition donné par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ces fuites ont contribué à la répartition actuelle de la population."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p04_q5",
@@ -1203,15 +1187,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemples d'infrastructures socio-économiques donnés par la leçon : les marchés, les banques, les écoles, les centres de santé, les centres de loisir.\nLeur présence dans une zone de résidence conditionne l'épanouissement des hommes.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces infrastructures est citée par la leçon comme élément de la qualité de la vie ?",
+            "type": "fill_words",
+            "prompt": "Les centres de ___ sont cités comme un élément de la qualité de la vie.",
             "options": [
-              "Les casernes militaires",
-              "Les centres de santé",
-              "Les stades de football uniquement",
-              "Les péages routiers"
+              "santé",
+              "détention",
+              "péage",
+              "contrôle"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Marchés, banques, écoles, centres de santé et centres de loisir sont les exemples de la leçon."
           }
         },
@@ -1266,16 +1250,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Piège : limiter la qualité de la vie aux seules infrastructures et oublier l'environnement.\nLa leçon inclut expressément le volet environnemental : espaces verts, canalisations, ordures, assainissement.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle conception de la qualité de la vie est incomplète ?",
+            "type": "true_false",
+            "prompt": "Une conception de la qualité de la vie qui ne retient que les infrastructures et ignore l'environnement est complète.",
             "options": [
-              "Celle qui inclut les écoles et les centres de santé",
-              "Celle qui ne retient que les infrastructures et ignore l'environnement",
-              "Celle qui inclut les espaces verts et l'assainissement",
-              "Celle qui parle de vie convenable"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Oublier le volet environnemental, c'est tronquer la définition de la leçon."
+            "explanation": "Faux : elle est incomplète ; la qualité de la vie comprend aussi l'environnement (espaces verts, assainissement, gestion des ordures)."
           }
         },
         {
@@ -1287,15 +1269,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple d'application : une zone de résidence équipée d'un marché, d'une école, d'un centre de santé et de canalisations offre les conditions d'une vie convenable.\nC'est l'illustration directe de la définition de la leçon.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_q6",
-            "type": "mcq",
-            "prompt": "Une zone de résidence bien équipée en écoles, centres de santé et assainissement illustre :",
+            "type": "fill_words",
+            "prompt": "Une zone bien équipée en écoles, centres de santé et assainissement illustre une bonne ___ de la vie.",
             "options": [
-              "L'explosion démographique",
-              "L'exode rural",
-              "Une bonne qualité de la vie",
-              "La macrocéphalie urbaine"
+              "qualité",
+              "durée",
+              "vitesse",
+              "histoire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ces équipements sont précisément les conditions élémentaires d'une vie convenable."
           }
         },
@@ -1348,15 +1330,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces infrastructures est citée par la leçon comme élément de la qualité de la vie ?",
+          "type": "fill_words",
+          "prompt": "Les centres de ___ sont cités comme un élément de la qualité de la vie.",
           "options": [
-            "Les casernes militaires",
-            "Les centres de santé",
-            "Les stades de football uniquement",
-            "Les péages routiers"
+            "santé",
+            "détention",
+            "péage",
+            "contrôle"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Marchés, banques, écoles, centres de santé et centres de loisir sont les exemples de la leçon."
         },
         {
@@ -1387,28 +1369,26 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle conception de la qualité de la vie est incomplète ?",
+          "type": "true_false",
+          "prompt": "Une conception de la qualité de la vie qui ne retient que les infrastructures et ignore l'environnement est complète.",
           "options": [
-            "Celle qui inclut les écoles et les centres de santé",
-            "Celle qui ne retient que les infrastructures et ignore l'environnement",
-            "Celle qui inclut les espaces verts et l'assainissement",
-            "Celle qui parle de vie convenable"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Oublier le volet environnemental, c'est tronquer la définition de la leçon."
+          "explanation": "Faux : elle est incomplète ; la qualité de la vie comprend aussi l'environnement (espaces verts, assainissement, gestion des ordures)."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p05_q6",
-          "type": "mcq",
-          "prompt": "Une zone de résidence bien équipée en écoles, centres de santé et assainissement illustre :",
+          "type": "fill_words",
+          "prompt": "Une zone bien équipée en écoles, centres de santé et assainissement illustre une bonne ___ de la vie.",
           "options": [
-            "L'explosion démographique",
-            "L'exode rural",
-            "Une bonne qualité de la vie",
-            "La macrocéphalie urbaine"
+            "qualité",
+            "durée",
+            "vitesse",
+            "histoire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ces équipements sont précisément les conditions élémentaires d'une vie convenable."
         },
         {
@@ -1487,15 +1467,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "La vitesse des investissements et des réalisations est inférieure au rythme de croissance de la population.\nC'est ce déséquilibre qui dégrade la qualité de la vie.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q2",
-            "type": "mcq",
-            "prompt": "Le déséquilibre central décrit par la leçon est :",
+            "type": "fill_words",
+            "prompt": "Le problème central : la vitesse des investissements est ___ au rythme de croissance de la population.",
             "options": [
-              "Les investissements dépassent la croissance de la population",
-              "La vitesse des investissements est inférieure au rythme de croissance de la population",
-              "La population diminue pendant que les investissements augmentent",
-              "Les investissements sont inexistants"
+              "inférieure",
+              "supérieure",
+              "égale",
+              "identique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Population rapide, investissements lents : le déséquilibre est au cœur de l'impact décrit."
           }
         },
@@ -1529,15 +1509,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple chiffré de l'insuffisance sanitaire : la couverture sanitaire se limite à 4 CHU, à Bouaké, Yopougon, Cocody, Treichville et Angré.\nLa liste qui suit ce chiffre cite Bouaké, Yopougon, Cocody, Treichville et Angré.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q4",
-            "type": "mcq",
-            "prompt": "L'insuffisance de la couverture sanitaire se traduit par :",
+            "type": "fill_words",
+            "prompt": "L'insuffisance de la couverture sanitaire se traduit par seulement ___ CHU pour tout le pays.",
             "options": [
-              "Un nombre excessif d'hôpitaux",
-              "Seulement 4 CHU pour tout le pays",
-              "Aucun problème de santé",
-              "La gratuité totale des soins"
+              "4",
+              "40",
+              "12",
+              "100"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "4 CHU seulement : c'est l'illustration de l'insuffisance de la couverture sanitaire."
           }
         },
@@ -1550,16 +1530,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Piège : prendre la pauvreté ou les quartiers précaires pour des causes de la croissance démographique.\nDans la leçon, ce sont des conséquences de l'explosion démographique, au même titre que la cherté de la vie.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces faits est une conséquence de l'explosion démographique, et non une cause ?",
+            "type": "true_false",
+            "prompt": "La prolifération des quartiers précaires est une cause de l'explosion démographique.",
             "options": [
-              "Le progrès de la médecine",
-              "La prolifération des quartiers précaires",
-              "Les pratiques natalistes",
-              "L'amélioration de l'hygiène"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Quartiers précaires, pauvreté et cherté de la vie sont des conséquences ; médecine et natalisme sont des facteurs de croissance."
+            "explanation": "Faux : c'est une conséquence de l'explosion démographique ; les causes sont notamment le progrès de la médecine et les pratiques natalistes."
           }
         },
         {
@@ -1632,15 +1610,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q2",
-          "type": "mcq",
-          "prompt": "Le déséquilibre central décrit par la leçon est :",
+          "type": "fill_words",
+          "prompt": "Le problème central : la vitesse des investissements est ___ au rythme de croissance de la population.",
           "options": [
-            "Les investissements dépassent la croissance de la population",
-            "La vitesse des investissements est inférieure au rythme de croissance de la population",
-            "La population diminue pendant que les investissements augmentent",
-            "Les investissements sont inexistants"
+            "inférieure",
+            "supérieure",
+            "égale",
+            "identique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Population rapide, investissements lents : le déséquilibre est au cœur de l'impact décrit."
         },
         {
@@ -1658,29 +1636,27 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q4",
-          "type": "mcq",
-          "prompt": "L'insuffisance de la couverture sanitaire se traduit par :",
+          "type": "fill_words",
+          "prompt": "L'insuffisance de la couverture sanitaire se traduit par seulement ___ CHU pour tout le pays.",
           "options": [
-            "Un nombre excessif d'hôpitaux",
-            "Seulement 4 CHU pour tout le pays",
-            "Aucun problème de santé",
-            "La gratuité totale des soins"
+            "4",
+            "40",
+            "12",
+            "100"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "4 CHU seulement : c'est l'illustration de l'insuffisance de la couverture sanitaire."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces faits est une conséquence de l'explosion démographique, et non une cause ?",
+          "type": "true_false",
+          "prompt": "La prolifération des quartiers précaires est une cause de l'explosion démographique.",
           "options": [
-            "Le progrès de la médecine",
-            "La prolifération des quartiers précaires",
-            "Les pratiques natalistes",
-            "L'amélioration de l'hygiène"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Quartiers précaires, pauvreté et cherté de la vie sont des conséquences ; médecine et natalisme sont des facteurs de croissance."
+          "explanation": "Faux : c'est une conséquence de l'explosion démographique ; les causes sont notamment le progrès de la médecine et les pratiques natalistes."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p06_q6",
@@ -1750,16 +1726,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "• Savanisation : transformation de régions forestières en savane, sous l'effet des activités humaines.\nElle accompagne la déforestation et la dégradation des sols.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q1",
-            "type": "mcq",
-            "prompt": "La savanisation des régions forestières est :",
+            "type": "true_false",
+            "prompt": "La savanisation des régions forestières est une atteinte à l'environnement liée aux activités humaines.",
             "options": [
-              "Une atteinte à l'environnement liée aux activités humaines",
-              "Une mesure de protection de la forêt",
-              "Une forme de reboisement",
-              "Un type de migration"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La savanisation fait partie des graves atteintes à l'environnement, avec la déforestation."
+            "explanation": "Vrai : en détruisant la forêt pour cultiver, l'homme la remplace peu à peu par la savane."
           }
         },
         {
@@ -1792,15 +1766,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple donné par la leçon : la prolifération des maladies comme la typhoïde, le choléra et le paludisme.\nS'y ajoute le non-traitement des eaux usées.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q3",
-            "type": "mcq",
-            "prompt": "La prolifération de quelles maladies est citée parmi les problèmes environnementaux ?",
+            "type": "fill_words",
+            "prompt": "Avec la dégradation de l'environnement, la typhoïde, le choléra et le ___ prolifèrent.",
             "options": [
-              "Le diabète et l'hypertension",
-              "La rougeole et la varicelle",
-              "La typhoïde, le choléra et le paludisme",
-              "Aucune maladie n'est citée"
+              "paludisme",
+              "diabète",
+              "cancer",
+              "rhume"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Typhoïde, choléra et paludisme : ce sont les exemples de la leçon."
           }
         },
@@ -1855,15 +1829,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "La leçon cite la destruction des espaces verts et la destruction du milieu naturel, c'est-à-dire la faune et la flore.\nLa pollution de l'environnement complète cette liste d'atteintes.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q6",
-            "type": "mcq",
-            "prompt": "La destruction du milieu naturel concerne, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "La destruction du milieu naturel concerne la faune et la ___.",
             "options": [
-              "Uniquement les routes",
-              "Uniquement les bâtiments",
-              "La faune et la flore",
-              "Les seuls quartiers précaires"
+              "flore",
+              "route",
+              "ville",
+              "mer"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Milieu naturel détruit égale faune et flore détruites, selon la parenthèse de la leçon."
           }
         },
@@ -1903,16 +1877,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q1",
-          "type": "mcq",
-          "prompt": "La savanisation des régions forestières est :",
+          "type": "true_false",
+          "prompt": "La savanisation des régions forestières est une atteinte à l'environnement liée aux activités humaines.",
           "options": [
-            "Une atteinte à l'environnement liée aux activités humaines",
-            "Une mesure de protection de la forêt",
-            "Une forme de reboisement",
-            "Un type de migration"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La savanisation fait partie des graves atteintes à l'environnement, avec la déforestation."
+          "explanation": "Vrai : en détruisant la forêt pour cultiver, l'homme la remplace peu à peu par la savane."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q2",
@@ -1929,15 +1901,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q3",
-          "type": "mcq",
-          "prompt": "La prolifération de quelles maladies est citée parmi les problèmes environnementaux ?",
+          "type": "fill_words",
+          "prompt": "Avec la dégradation de l'environnement, la typhoïde, le choléra et le ___ prolifèrent.",
           "options": [
-            "Le diabète et l'hypertension",
-            "La rougeole et la varicelle",
-            "La typhoïde, le choléra et le paludisme",
-            "Aucune maladie n'est citée"
+            "paludisme",
+            "diabète",
+            "cancer",
+            "rhume"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Typhoïde, choléra et paludisme : ce sont les exemples de la leçon."
         },
         {
@@ -1968,15 +1940,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p07_q6",
-          "type": "mcq",
-          "prompt": "La destruction du milieu naturel concerne, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "La destruction du milieu naturel concerne la faune et la ___.",
           "options": [
-            "Uniquement les routes",
-            "Uniquement les bâtiments",
-            "La faune et la flore",
-            "Les seuls quartiers précaires"
+            "flore",
+            "route",
+            "ville",
+            "mer"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Milieu naturel détruit égale faune et flore détruites, selon la parenthèse de la leçon."
         },
         {
@@ -2034,13 +2006,13 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "• Planning familial : espacement des naissances, encouragé par l'État pour freiner l'explosion démographique.\nIl s'accompagne de la sensibilisation à l'utilisation des méthodes contraceptives.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q1",
-            "type": "mcq",
-            "prompt": "Encourager le planning familial vise à :",
+            "type": "fill_words",
+            "prompt": "Encourager le planning familial vise à ___ les naissances.",
             "options": [
-              "Espacer les naissances",
-              "Multiplier les naissances",
-              "Interdire toute naissance",
-              "Encourager les mariages précoces"
+              "espacer",
+              "multiplier",
+              "interdire",
+              "fêter"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le planning familial sert à espacer les naissances, selon la leçon."
@@ -2097,15 +2069,15 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Exemple de mesure de préservation : la construction de logements sociaux pour les économiquement faibles.\nElle répond à l'insuffisance et au coût élevé des logements constatés parmi les problèmes.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q4",
-            "type": "mcq",
-            "prompt": "La construction de logements sociaux s'adresse, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "Les logements sociaux s'adressent aux économiquement ___.",
             "options": [
-              "Aux fonctionnaires uniquement",
-              "Aux étudiants uniquement",
-              "Aux étrangers uniquement",
-              "Aux économiquement faibles"
+              "faibles",
+              "riches",
+              "puissants",
+              "actifs"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les logements sociaux visent les économiquement faibles, frappés par le coût élevé des logements."
           }
         },
@@ -2118,16 +2090,14 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
           "paragraphText": "Piège : ranger la scolarisation de la jeune fille parmi les mesures de préservation de l'environnement, ou les parcs et réserves parmi les mesures de freinage des naissances.\nFreiner concerne les naissances ; préserver concerne les ressources, l'environnement et les services.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q5",
-            "type": "mcq",
-            "prompt": "Le renforcement de la création des parcs et réserves relève :",
+            "type": "true_false",
+            "prompt": "Le renforcement de la création des parcs et réserves est une mesure pour freiner les naissances.",
             "options": [
-              "Des mesures pour freiner les naissances",
-              "Des mesures de préservation de la qualité de la vie",
-              "Des causes de l'explosion démographique",
-              "Des problèmes socio-économiques"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Parcs et réserves protègent les ressources : c'est une mesure de préservation, pas de freinage des naissances."
+            "explanation": "Faux : c'est une mesure de préservation de la qualité de la vie, qui protège l'environnement."
           }
         },
         {
@@ -2187,13 +2157,13 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q1",
-          "type": "mcq",
-          "prompt": "Encourager le planning familial vise à :",
+          "type": "fill_words",
+          "prompt": "Encourager le planning familial vise à ___ les naissances.",
           "options": [
-            "Espacer les naissances",
-            "Multiplier les naissances",
-            "Interdire toute naissance",
-            "Encourager les mariages précoces"
+            "espacer",
+            "multiplier",
+            "interdire",
+            "fêter"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le planning familial sert à espacer les naissances, selon la leçon."
@@ -2226,29 +2196,27 @@ export const GEO_1ERE_T1_L01_DYNAMISME_DEMOGRAPHIQUE_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q4",
-          "type": "mcq",
-          "prompt": "La construction de logements sociaux s'adresse, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "Les logements sociaux s'adressent aux économiquement ___.",
           "options": [
-            "Aux fonctionnaires uniquement",
-            "Aux étudiants uniquement",
-            "Aux étrangers uniquement",
-            "Aux économiquement faibles"
+            "faibles",
+            "riches",
+            "puissants",
+            "actifs"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les logements sociaux visent les économiquement faibles, frappés par le coût élevé des logements."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q5",
-          "type": "mcq",
-          "prompt": "Le renforcement de la création des parcs et réserves relève :",
+          "type": "true_false",
+          "prompt": "Le renforcement de la création des parcs et réserves est une mesure pour freiner les naissances.",
           "options": [
-            "Des mesures pour freiner les naissances",
-            "Des mesures de préservation de la qualité de la vie",
-            "Des causes de l'explosion démographique",
-            "Des problèmes socio-économiques"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Parcs et réserves protègent les ressources : c'est une mesure de préservation, pas de freinage des naissances."
+          "explanation": "Faux : c'est une mesure de préservation de la qualité de la vie, qui protège l'environnement."
         },
         {
           "id": "premiere_hg_geographie_t1_l01_dynamisme_demographique_ci_p08_q6",

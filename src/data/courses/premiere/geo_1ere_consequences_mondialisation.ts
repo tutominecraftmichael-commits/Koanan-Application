@@ -45,16 +45,16 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "La mondialisation rapproche, regroupe ou rend mobiles les hommes et leurs activités économiques, même politiques.\nMarchandises, capitaux, technologies, modes de consommation et information circulent dans des temps record : l'espace terrestre devient un unique marché.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q1",
-            "type": "mcq",
-            "prompt": "Avec la mondialisation, l'espace terrestre devient :",
+            "type": "fill_words",
+            "prompt": "Avec la mondialisation, l'espace terrestre devient un ___ marché.",
             "options": [
-              "Un ensemble de marchés fermés",
-              "Un unique marché",
-              "Un espace sans échanges",
-              "Un marché réservé à l'Europe"
+              "unique",
+              "fermé",
+              "petit",
+              "local"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la formule de l'introduction de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Les échanges relient tous les pays : le monde devient un seul et unique marché."
           }
         },
         {
@@ -87,15 +87,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "L'essentiel du commerce international est réalisé entre les pays du Nord.\n70 % du commerce international est réalisé par les trois grands pôles développés : États-Unis, Japon et Union européenne ; les flux sont essentiellement intra-Nord.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q3",
-            "type": "mcq",
-            "prompt": "Les trois grands pôles qui réalisent 70 % du commerce international sont :",
+            "type": "fill_words",
+            "prompt": "Les États-Unis, le Japon et l'Union européenne réalisent ___ % du commerce international.",
             "options": [
-              "La Chine, l'Inde et le Brésil",
-              "Les États-Unis, le Japon et l'Union européenne",
-              "La France, l'Allemagne et le Royaume-Uni",
-              "Le Mexique, Taïwan et le Brésil"
+              "70",
+              "10",
+              "25",
+              "50"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois pôles développés nommés par la leçon, qui forment la triade."
           }
         },
@@ -129,16 +129,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège : déduire de l'essor des échanges qu'ils profitent également à toutes les régions.\nLa leçon montre dès les manifestations que les flux sont essentiellement intra-Nord et dominés par les pays développés.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
+            "type": "true_false",
+            "prompt": "Les échanges sont également répartis entre toutes les régions du monde.",
             "options": [
-              "Les flux sont essentiellement intra-Nord",
-              "Les pays développés dominent les marchandises dans le monde",
-              "Les échanges sont également répartis entre toutes les régions",
-              "La Chine et l'Inde exportent des produits manufacturés"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La répartition est déséquilibrée dès cette première partie : 70 % du commerce pour les trois pôles du Nord."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les flux sont essentiellement intra-Nord ; les pays développés dominent les échanges."
           }
         },
         {
@@ -198,16 +196,16 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q1",
-          "type": "mcq",
-          "prompt": "Avec la mondialisation, l'espace terrestre devient :",
+          "type": "fill_words",
+          "prompt": "Avec la mondialisation, l'espace terrestre devient un ___ marché.",
           "options": [
-            "Un ensemble de marchés fermés",
-            "Un unique marché",
-            "Un espace sans échanges",
-            "Un marché réservé à l'Europe"
+            "unique",
+            "fermé",
+            "petit",
+            "local"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la formule de l'introduction de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Les échanges relient tous les pays : le monde devient un seul et unique marché."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q2",
@@ -224,15 +222,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q3",
-          "type": "mcq",
-          "prompt": "Les trois grands pôles qui réalisent 70 % du commerce international sont :",
+          "type": "fill_words",
+          "prompt": "Les États-Unis, le Japon et l'Union européenne réalisent ___ % du commerce international.",
           "options": [
-            "La Chine, l'Inde et le Brésil",
-            "Les États-Unis, le Japon et l'Union européenne",
-            "La France, l'Allemagne et le Royaume-Uni",
-            "Le Mexique, Taïwan et le Brésil"
+            "70",
+            "10",
+            "25",
+            "50"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois pôles développés nommés par la leçon, qui forment la triade."
         },
         {
@@ -250,16 +248,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
+          "type": "true_false",
+          "prompt": "Les échanges sont également répartis entre toutes les régions du monde.",
           "options": [
-            "Les flux sont essentiellement intra-Nord",
-            "Les pays développés dominent les marchandises dans le monde",
-            "Les échanges sont également répartis entre toutes les régions",
-            "La Chine et l'Inde exportent des produits manufacturés"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La répartition est déséquilibrée dès cette première partie : 70 % du commerce pour les trois pôles du Nord."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les flux sont essentiellement intra-Nord ; les pays développés dominent les échanges."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p01_q6",
@@ -349,15 +345,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "• Touriste : visiteur temporaire qui séjourne au moins 24 heures dans le lieu qu'il visite pour des motifs de loisir, selon l'Organisation mondiale du tourisme.\nLe tourisme est l'action de voyager pour son agrément.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q2",
-            "type": "mcq",
-            "prompt": "Un touriste est un visiteur qui séjourne dans le lieu visité :",
+            "type": "fill_words",
+            "prompt": "Un touriste est un visiteur qui séjourne au moins ___ heures dans le lieu visité, pour des motifs de loisir.",
             "options": [
-              "Moins d'une heure",
-              "Au moins 24 heures, pour des motifs de loisir",
-              "Définitivement",
-              "Uniquement pour travailler"
+              "24",
+              "1",
+              "6",
+              "72"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Au moins 24 heures et pour des motifs de loisir : c'est la définition citée."
           }
         },
@@ -412,16 +408,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège : les pays développés ne sont pas seulement des destinations.\nIls sont à la fois émetteurs de touristes et pays récepteurs, et ils sont attractifs par leur patrimoine culturel et leur richesse en équipement.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q5",
-            "type": "mcq",
-            "prompt": "Les pays développés sont, dans le tourisme mondial :",
+            "type": "true_false",
+            "prompt": "Les pays développés sont à la fois émetteurs et récepteurs de touristes.",
             "options": [
-              "Seulement émetteurs",
-              "Seulement récepteurs",
-              "À la fois émetteurs et récepteurs de touristes",
-              "Absents des flux touristiques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "États-Unis et Union européenne sont cités comme premiers pôles touristiques, émetteurs et récepteurs."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : leurs habitants voyagent beaucoup, et ils accueillent aussi le plus de touristes."
           }
         },
         {
@@ -433,15 +427,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Exemple : la France est la première destination touristique au monde.\nElle est à la tête des pôles touristiques mondiaux que forment les États-Unis et l'Union européenne.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q6",
-            "type": "mcq",
-            "prompt": "La première destination touristique au monde est, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, la première destination touristique au monde est la ___.",
             "options": [
-              "La Chine",
-              "Les États-Unis",
-              "Le Japon",
-              "La France"
+              "France",
+              "Chine",
+              "Russie",
+              "Grèce"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La France est donnée comme première destination touristique au monde."
           }
         },
@@ -494,15 +488,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q2",
-          "type": "mcq",
-          "prompt": "Un touriste est un visiteur qui séjourne dans le lieu visité :",
+          "type": "fill_words",
+          "prompt": "Un touriste est un visiteur qui séjourne au moins ___ heures dans le lieu visité, pour des motifs de loisir.",
           "options": [
-            "Moins d'une heure",
-            "Au moins 24 heures, pour des motifs de loisir",
-            "Définitivement",
-            "Uniquement pour travailler"
+            "24",
+            "1",
+            "6",
+            "72"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Au moins 24 heures et pour des motifs de loisir : c'est la définition citée."
         },
         {
@@ -533,28 +527,26 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q5",
-          "type": "mcq",
-          "prompt": "Les pays développés sont, dans le tourisme mondial :",
+          "type": "true_false",
+          "prompt": "Les pays développés sont à la fois émetteurs et récepteurs de touristes.",
           "options": [
-            "Seulement émetteurs",
-            "Seulement récepteurs",
-            "À la fois émetteurs et récepteurs de touristes",
-            "Absents des flux touristiques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "États-Unis et Union européenne sont cités comme premiers pôles touristiques, émetteurs et récepteurs."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : leurs habitants voyagent beaucoup, et ils accueillent aussi le plus de touristes."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p02_q6",
-          "type": "mcq",
-          "prompt": "La première destination touristique au monde est, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, la première destination touristique au monde est la ___.",
           "options": [
-            "La Chine",
-            "Les États-Unis",
-            "Le Japon",
-            "La France"
+            "France",
+            "Chine",
+            "Russie",
+            "Grèce"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La France est donnée comme première destination touristique au monde."
         },
         {
@@ -632,16 +624,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Moins de 25 % des investissements directs à l'étranger se dirigent vers les pays pauvres.\nL'essentiel des capitaux reste donc entre pays riches et développés.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q2",
-            "type": "mcq",
-            "prompt": "La part des investissements directs à l'étranger dirigée vers les pays pauvres est :",
+            "type": "true_false",
+            "prompt": "Plus de 70 % des investissements directs à l'étranger vont vers les pays pauvres.",
             "options": [
-              "Supérieure à 70 %",
-              "De moins de 25 %",
-              "De 85 %",
-              "Exactement de la moitié"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Moins de 25 % : c'est le chiffre donné par la leçon."
+            "explanation": "Faux : moins de 25 % vont vers les pays pauvres ; les capitaux circulent surtout entre États riches et développés."
           }
         },
         {
@@ -653,15 +643,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Ce sont les membres de la triade qui maîtrisent l'information, avec CNN, Fox News, BBC et France 24.\nLa guerre en Irak a révélé aussi un géant de la communication dans le monde arabo-musulman, Al-Jazeera.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q3",
-            "type": "mcq",
-            "prompt": "Parmi ces médias, lequel est présenté comme le géant de la communication du monde arabo-musulman ?",
+            "type": "fill_words",
+            "prompt": "La chaîne ___ est présentée comme le géant de la communication du monde arabo-musulman.",
             "options": [
+              "Al-Jazeera",
               "CNN",
               "BBC",
-              "France 24",
-              "Al-Jazeera"
+              "France 24"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon cite Al-Jazeera, révélé à l'occasion de la guerre en Irak."
           }
         },
@@ -674,16 +664,16 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Grâce aux satellites, la couverture médiatique est planétaire.\nInternet a connu un essor spectaculaire, rendant plus fluide la circulation de l'information.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q4",
-            "type": "mcq",
-            "prompt": "L'essor spectaculaire d'Internet a pour effet :",
+            "type": "fill_words",
+            "prompt": "L'essor spectaculaire d'Internet rend plus ___ la circulation de l'information.",
             "options": [
-              "De rendre plus fluide la circulation de l'information",
-              "De bloquer les flux de capitaux",
-              "De supprimer les satellites",
-              "D'enclaver davantage tous les espaces"
+              "fluide",
+              "lente",
+              "rare",
+              "chère"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'effet indiqué dans la dernière phrase de cette partie."
+            "explanation": "Avec Internet, l'information circule vite et partout : elle devient plus fluide."
           }
         },
         {
@@ -777,42 +767,40 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q2",
-          "type": "mcq",
-          "prompt": "La part des investissements directs à l'étranger dirigée vers les pays pauvres est :",
+          "type": "true_false",
+          "prompt": "Plus de 70 % des investissements directs à l'étranger vont vers les pays pauvres.",
           "options": [
-            "Supérieure à 70 %",
-            "De moins de 25 %",
-            "De 85 %",
-            "Exactement de la moitié"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Moins de 25 % : c'est le chiffre donné par la leçon."
+          "explanation": "Faux : moins de 25 % vont vers les pays pauvres ; les capitaux circulent surtout entre États riches et développés."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q3",
-          "type": "mcq",
-          "prompt": "Parmi ces médias, lequel est présenté comme le géant de la communication du monde arabo-musulman ?",
+          "type": "fill_words",
+          "prompt": "La chaîne ___ est présentée comme le géant de la communication du monde arabo-musulman.",
           "options": [
+            "Al-Jazeera",
             "CNN",
             "BBC",
-            "France 24",
-            "Al-Jazeera"
+            "France 24"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon cite Al-Jazeera, révélé à l'occasion de la guerre en Irak."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q4",
-          "type": "mcq",
-          "prompt": "L'essor spectaculaire d'Internet a pour effet :",
+          "type": "fill_words",
+          "prompt": "L'essor spectaculaire d'Internet rend plus ___ la circulation de l'information.",
           "options": [
-            "De rendre plus fluide la circulation de l'information",
-            "De bloquer les flux de capitaux",
-            "De supprimer les satellites",
-            "D'enclaver davantage tous les espaces"
+            "fluide",
+            "lente",
+            "rare",
+            "chère"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'effet indiqué dans la dernière phrase de cette partie."
+          "explanation": "Avec Internet, l'information circule vite et partout : elle devient plus fluide."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p03_q5",
@@ -914,15 +902,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "La mondialisation permet une expansion rapide des échanges : les échanges de marchandises ont triplé depuis 1960.\nDepuis 1990, le commerce mondial a crû de 6 % par an, contre moins de 4 % par an dans les années 1980.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q2",
-            "type": "mcq",
-            "prompt": "Depuis 1990, le commerce mondial a crû, selon la leçon, de :",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, depuis 1990, le commerce mondial a crû de ___ % par an.",
             "options": [
-              "Moins de 4 % par an",
-              "6 % par an",
-              "10 % par an",
-              "70 % par an"
+              "6",
+              "1",
+              "10",
+              "70"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "6 % par an depuis 1990, contre moins de 4 % par an dans les années 1980."
           }
         },
@@ -935,15 +923,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "La mondialisation permet la diffusion des technologies et le rattrapage accéléré de nombreux pays en développement.\nElle permet aussi le transfert et l'usage des technologies de pointe et les délocalisations vers les pays en développement.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q3",
-            "type": "mcq",
-            "prompt": "Le rattrapage accéléré des pays en développement est permis par :",
+            "type": "fill_words",
+            "prompt": "Le rattrapage accéléré des pays en développement est permis par la diffusion des ___.",
             "options": [
-              "La fermeture de leurs économies",
-              "La diffusion des technologies",
-              "La baisse de leurs exportations",
-              "L'arrêt des investissements"
+              "technologies",
+              "maladies",
+              "frontières",
+              "guerres"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Diffusion des technologies et rattrapage sont liés dans la leçon."
           }
         },
@@ -977,16 +965,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège : la mondialisation ne rend pas les économies nationales indépendantes des réseaux d'échanges mondiaux.\nElle les rend au contraire dépendantes de ces réseaux : c'est l'interdépendance.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation sur la mondialisation est fausse ?",
+            "type": "true_false",
+            "prompt": "La mondialisation rend les économies nationales indépendantes des réseaux d'échanges mondiaux.",
             "options": [
-              "La mondialisation permet d'augmenter le volume des exportations des États dynamiques",
-              "La mondialisation permet une expansion rapide des échanges",
-              "La mondialisation rend les économies nationales indépendantes des réseaux d'échanges mondiaux",
-              "La mondialisation permet l'internationalisation des entreprises"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Cette affirmation est classée fausse : la mondialisation crée de l'interdépendance, pas de l'indépendance."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la mondialisation rend au contraire les économies nationales dépendantes les unes des autres."
           }
         },
         {
@@ -1059,28 +1045,28 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q2",
-          "type": "mcq",
-          "prompt": "Depuis 1990, le commerce mondial a crû, selon la leçon, de :",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, depuis 1990, le commerce mondial a crû de ___ % par an.",
           "options": [
-            "Moins de 4 % par an",
-            "6 % par an",
-            "10 % par an",
-            "70 % par an"
+            "6",
+            "1",
+            "10",
+            "70"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "6 % par an depuis 1990, contre moins de 4 % par an dans les années 1980."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q3",
-          "type": "mcq",
-          "prompt": "Le rattrapage accéléré des pays en développement est permis par :",
+          "type": "fill_words",
+          "prompt": "Le rattrapage accéléré des pays en développement est permis par la diffusion des ___.",
           "options": [
-            "La fermeture de leurs économies",
-            "La diffusion des technologies",
-            "La baisse de leurs exportations",
-            "L'arrêt des investissements"
+            "technologies",
+            "maladies",
+            "frontières",
+            "guerres"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Diffusion des technologies et rattrapage sont liés dans la leçon."
         },
         {
@@ -1098,16 +1084,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation sur la mondialisation est fausse ?",
+          "type": "true_false",
+          "prompt": "La mondialisation rend les économies nationales indépendantes des réseaux d'échanges mondiaux.",
           "options": [
-            "La mondialisation permet d'augmenter le volume des exportations des États dynamiques",
-            "La mondialisation permet une expansion rapide des échanges",
-            "La mondialisation rend les économies nationales indépendantes des réseaux d'échanges mondiaux",
-            "La mondialisation permet l'internationalisation des entreprises"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Cette affirmation est classée fausse : la mondialisation crée de l'interdépendance, pas de l'indépendance."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la mondialisation rend au contraire les économies nationales dépendantes les unes des autres."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p04_q6",
@@ -1177,13 +1161,13 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "• Triade : les trois pôles qui constituent les centres du monde, les États-Unis, l'Union européenne et le Japon.\nCe sont aussi de grands centres de décisions politiques.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q1",
-            "type": "mcq",
-            "prompt": "La triade est composée :",
+            "type": "fill_words",
+            "prompt": "La triade est composée des États-Unis, de l'Union européenne et du ___.",
             "options": [
-              "Des États-Unis, de l'Union européenne et du Japon",
-              "De la Chine, de l'Inde et du Brésil",
-              "De New York, Londres et Paris",
-              "Des pays émergents d'Asie"
+              "Japon",
+              "Brésil",
+              "Nigeria",
+              "Mexique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La triade réunit les États-Unis, l'Union européenne et le Japon, centres du commerce, de la finance et des décisions."
@@ -1198,16 +1182,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Dans les flux financiers, New York, Londres et Tokyo constituent un réseau qui fonctionne 24 heures sur 24.\nCes places sont au cœur du système financier mondial décrit dans les exercices.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q2",
-            "type": "mcq",
-            "prompt": "Le réseau des places financières de la triade fonctionne :",
+            "type": "true_false",
+            "prompt": "Le réseau des places financières de la triade fonctionne 24 heures sur 24.",
             "options": [
-              "Uniquement le jour",
-              "24 heures sur 24",
-              "Une fois par semaine",
-              "Seulement en Europe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le fonctionnement permanent de New York, Londres et Tokyo est souligné par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : quand une bourse ferme, une autre ouvre ailleurs dans le monde (New York, Londres, Tokyo)."
           }
         },
         {
@@ -1219,15 +1201,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Les centres de la triade concentrent 85 % de la capitalisation boursière selon la leçon.\nIls concentrent aussi 83 % des investissements dans le monde et 70 % des exportations mondiales.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q3",
-            "type": "mcq",
-            "prompt": "La part de la capitalisation boursière mondiale concentrée par la triade est de :",
+            "type": "fill_words",
+            "prompt": "La triade concentre ___ % de la capitalisation boursière mondiale.",
             "options": [
-              "70 %",
-              "83 %",
-              "85 %",
-              "25 %"
+              "85",
+              "25",
+              "50",
+              "10"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "85 % pour la capitalisation, 83 % pour les investissements effectués depuis la triade."
           }
         },
@@ -1330,41 +1312,39 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q1",
-          "type": "mcq",
-          "prompt": "La triade est composée :",
+          "type": "fill_words",
+          "prompt": "La triade est composée des États-Unis, de l'Union européenne et du ___.",
           "options": [
-            "Des États-Unis, de l'Union européenne et du Japon",
-            "De la Chine, de l'Inde et du Brésil",
-            "De New York, Londres et Paris",
-            "Des pays émergents d'Asie"
+            "Japon",
+            "Brésil",
+            "Nigeria",
+            "Mexique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La triade réunit les États-Unis, l'Union européenne et le Japon, centres du commerce, de la finance et des décisions."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q2",
-          "type": "mcq",
-          "prompt": "Le réseau des places financières de la triade fonctionne :",
+          "type": "true_false",
+          "prompt": "Le réseau des places financières de la triade fonctionne 24 heures sur 24.",
           "options": [
-            "Uniquement le jour",
-            "24 heures sur 24",
-            "Une fois par semaine",
-            "Seulement en Europe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le fonctionnement permanent de New York, Londres et Tokyo est souligné par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : quand une bourse ferme, une autre ouvre ailleurs dans le monde (New York, Londres, Tokyo)."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p05_q3",
-          "type": "mcq",
-          "prompt": "La part de la capitalisation boursière mondiale concentrée par la triade est de :",
+          "type": "fill_words",
+          "prompt": "La triade concentre ___ % de la capitalisation boursière mondiale.",
           "options": [
-            "70 %",
-            "83 %",
-            "85 %",
-            "25 %"
+            "85",
+            "25",
+            "50",
+            "10"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "85 % pour la capitalisation, 83 % pour les investissements effectués depuis la triade."
         },
         {
@@ -1482,15 +1462,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Les pays en voie de développement ne réalisent que le quart des échanges mondiaux.\nPourtant, ils concentrent les trois quarts de la population mondiale.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_q2",
-            "type": "mcq",
-            "prompt": "Les pays en voie de développement concentrent :",
+            "type": "fill_words",
+            "prompt": "Les pays en voie de développement concentrent les trois ___ de la population mondiale.",
             "options": [
-              "Le quart de la population mondiale",
-              "La moitié de la population mondiale",
-              "Les trois quarts de la population mondiale",
-              "La totalité des échanges mondiaux"
+              "quarts",
+              "dixièmes",
+              "centièmes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Trois quarts de la population, mais seulement un quart des échanges mondiaux : c'est le déséquilibre chiffré de la leçon."
           }
         },
@@ -1545,16 +1524,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège : enclavé ne signifie pas isolé du monde.\nLa leçon précise que leurs relations avec les pôles de la triade ne sont pas nulles.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est exacte ?",
+            "type": "true_false",
+            "prompt": "Les périphéries enclavées n'ont aucune relation avec la triade.",
             "options": [
-              "Les périphéries enclavées n'ont aucune relation avec la triade",
-              "Les périphéries intégrées sont toutes en Europe",
-              "Les relations des périphéries enclavées avec la triade ne sont pas nulles",
-              "Les pays en développement réalisent la majorité des échanges mondiaux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon le dit explicitement pour les périphéries enclavées."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : leurs relations avec la triade ne sont pas nulles ; elles lui vendent des produits primaires et lui achètent des produits manufacturés."
           }
         },
         {
@@ -1566,15 +1543,15 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Exemple d'inconvénient classé dans les exercices : la marginalisation de l'Afrique dans le commerce international.\nElle s'y range aux côtés de l'hégémonie de la triade et de la perte d'identité culturelle due à la fusion des cultures.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans le classement des exercices, la marginalisation de l'Afrique dans le commerce international est :",
+            "type": "fill_words",
+            "prompt": "La marginalisation de l'Afrique dans le commerce international est un ___ de la mondialisation.",
             "options": [
-              "Un avantage de la mondialisation",
-              "Un inconvénient de la mondialisation",
-              "Une manifestation neutre",
-              "Un facteur de la mondialisation"
+              "inconvénient",
+              "avantage",
+              "facteur",
+              "moteur"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Elle est classée parmi les inconvénients, avec l'hégémonie de la triade."
           }
         },
@@ -1627,15 +1604,14 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_q2",
-          "type": "mcq",
-          "prompt": "Les pays en voie de développement concentrent :",
+          "type": "fill_words",
+          "prompt": "Les pays en voie de développement concentrent les trois ___ de la population mondiale.",
           "options": [
-            "Le quart de la population mondiale",
-            "La moitié de la population mondiale",
-            "Les trois quarts de la population mondiale",
-            "La totalité des échanges mondiaux"
+            "quarts",
+            "dixièmes",
+            "centièmes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Trois quarts de la population, mais seulement un quart des échanges mondiaux : c'est le déséquilibre chiffré de la leçon."
         },
         {
@@ -1666,28 +1642,26 @@ export const GEO_1ERE_T4_L02_CONSEQUENCES_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est exacte ?",
+          "type": "true_false",
+          "prompt": "Les périphéries enclavées n'ont aucune relation avec la triade.",
           "options": [
-            "Les périphéries enclavées n'ont aucune relation avec la triade",
-            "Les périphéries intégrées sont toutes en Europe",
-            "Les relations des périphéries enclavées avec la triade ne sont pas nulles",
-            "Les pays en développement réalisent la majorité des échanges mondiaux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon le dit explicitement pour les périphéries enclavées."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : leurs relations avec la triade ne sont pas nulles ; elles lui vendent des produits primaires et lui achètent des produits manufacturés."
         },
         {
           "id": "premiere_hg_geographie_t4_l02_consequences_mondialisation_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans le classement des exercices, la marginalisation de l'Afrique dans le commerce international est :",
+          "type": "fill_words",
+          "prompt": "La marginalisation de l'Afrique dans le commerce international est un ___ de la mondialisation.",
           "options": [
-            "Un avantage de la mondialisation",
-            "Un inconvénient de la mondialisation",
-            "Une manifestation neutre",
-            "Un facteur de la mondialisation"
+            "inconvénient",
+            "avantage",
+            "facteur",
+            "moteur"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Elle est classée parmi les inconvénients, avec l'hégémonie de la triade."
         },
         {

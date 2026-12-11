@@ -78,13 +78,13 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           },
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q1",
-            "type": "mcq",
-            "prompt": "La cause politique principale des résistances est :",
+            "type": "fill_words",
+            "prompt": "La cause politique principale des résistances est la défense de la souveraineté et de la ___ des peuples.",
             "options": [
-              "La défense de la souveraineté et de la liberté des peuples",
-              "La recherche de nouveaux impôts",
-              "Le désir de commercer davantage avec les Français",
-              "La volonté de créer des postes de douane"
+              "liberté",
+              "richesse",
+              "religion",
+              "langue"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, les peuples résistent d'abord pour défendre leur souveraineté, leur dignité et leur liberté."
@@ -141,16 +141,14 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Exemple : la leçon cite les Alladian et les Abouré parmi les peuples côtiers concernés par la perte d'avantages commerciaux.\nPour ces mêmes peuples, la cessation des versements de taxes par les Européens constitue un manque à gagner.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q4",
-            "type": "mcq",
-            "prompt": "Les Alladian et les Abouré sont cités comme :",
+            "type": "true_false",
+            "prompt": "En Côte d'Ivoire, les Alladian et les Abouré sont des peuples islamisés du Nord.",
             "options": [
-              "Des peuples islamisés du Nord",
-              "Des peuples côtiers perdant leurs avantages commerciaux et les taxes européennes",
-              "Des alliés militaires d'Angoulvant",
-              "Des explorateurs français"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon les donne en exemple des causes économiques : baisse des profits d'intermédiaires et fin des versements de taxes."
+            "explanation": "Faux : ce sont des peuples côtiers ; ils résistent parce qu'ils perdent leurs avantages commerciaux d'intermédiaires et les taxes payées par les Européens."
           }
         },
         {
@@ -162,15 +160,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Les peuples islamisés luttent contre les Français, qu'ils considèrent comme des infidèles.\nIls estiment que les Français viennent perturber les sociétés islamiques : c'est la cause religieuse des résistances.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q5",
-            "type": "mcq",
-            "prompt": "La cause religieuse des résistances concerne :",
+            "type": "fill_words",
+            "prompt": "La cause ___ des résistances concerne les peuples islamisés, qui voient les Français comme des infidèles.",
             "options": [
-              "Les peuples côtiers commerçants",
-              "Les peuples islamisés qui voient les Français comme des infidèles perturbant les sociétés islamiques",
-              "Les seuls chefs de canton",
-              "Les populations des comptoirs"
+              "religieuse",
+              "économique",
+              "politique",
+              "démographique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, les peuples islamisés résistent pour défendre leurs sociétés contre ceux qu'ils considèrent comme des infidèles."
           }
         },
@@ -231,13 +229,13 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q1",
-          "type": "mcq",
-          "prompt": "La cause politique principale des résistances est :",
+          "type": "fill_words",
+          "prompt": "La cause politique principale des résistances est la défense de la souveraineté et de la ___ des peuples.",
           "options": [
-            "La défense de la souveraineté et de la liberté des peuples",
-            "La recherche de nouveaux impôts",
-            "Le désir de commercer davantage avec les Français",
-            "La volonté de créer des postes de douane"
+            "liberté",
+            "richesse",
+            "religion",
+            "langue"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, les peuples résistent d'abord pour défendre leur souveraineté, leur dignité et leur liberté."
@@ -270,28 +268,26 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q4",
-          "type": "mcq",
-          "prompt": "Les Alladian et les Abouré sont cités comme :",
+          "type": "true_false",
+          "prompt": "En Côte d'Ivoire, les Alladian et les Abouré sont des peuples islamisés du Nord.",
           "options": [
-            "Des peuples islamisés du Nord",
-            "Des peuples côtiers perdant leurs avantages commerciaux et les taxes européennes",
-            "Des alliés militaires d'Angoulvant",
-            "Des explorateurs français"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon les donne en exemple des causes économiques : baisse des profits d'intermédiaires et fin des versements de taxes."
+          "explanation": "Faux : ce sont des peuples côtiers ; ils résistent parce qu'ils perdent leurs avantages commerciaux d'intermédiaires et les taxes payées par les Européens."
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p01_q5",
-          "type": "mcq",
-          "prompt": "La cause religieuse des résistances concerne :",
+          "type": "fill_words",
+          "prompt": "La cause ___ des résistances concerne les peuples islamisés, qui voient les Français comme des infidèles.",
           "options": [
-            "Les peuples côtiers commerçants",
-            "Les peuples islamisés qui voient les Français comme des infidèles perturbant les sociétés islamiques",
-            "Les seuls chefs de canton",
-            "Les populations des comptoirs"
+            "religieuse",
+            "économique",
+            "politique",
+            "démographique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, les peuples islamisés résistent pour défendre leurs sociétés contre ceux qu'ils considèrent comme des infidèles."
         },
         {
@@ -382,15 +378,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Les résistances passives sont manifestées de façon pacifique.\nEn 1885, les Abouré de Yaou ferment le Comoé aux Français ; en 1886, les populations Ébrié ferment la lagune au commerce européen ; les populations peuvent aussi migrer massivement ou s'enfuir.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_q2",
-            "type": "mcq",
-            "prompt": "En 1885, les Abouré de Yaou résistent passivement en :",
+            "type": "fill_words",
+            "prompt": "En 1885, les Abouré de Yaou résistent passivement en fermant le fleuve ___ aux Français.",
             "options": [
-              "Attaquant le fort de Dabou",
-              "Fermant le Comoé aux Français",
-              "Brûlant leurs propres villages",
-              "Signant un traité de protectorat"
+              "Comoé",
+              "Bandama",
+              "Sassandra",
+              "Cavally"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon cite la fermeture du Comoé par les Abouré de Yaou en 1885 comme résistance passive, avec la fermeture de la lagune par les Ébrié en 1886."
           }
         },
@@ -424,16 +420,14 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "• Terre brûlée : technique utilisée par Samory Touré, qui consiste à détruire tout sur son passage afin d'affamer l'ennemi.\nSamory l'emploie pendant sa guerre permanente contre les Français, de 1893 à 1898.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_q4",
-            "type": "mcq",
-            "prompt": "La technique de la terre brûlée consiste à :",
+            "type": "true_false",
+            "prompt": "La technique de la terre brûlée consiste à tout détruire sur son passage afin d'affamer l'ennemi.",
             "options": [
-              "Fermer les lagunes au commerce",
-              "Détruire tout sur son passage afin d'affamer l'ennemi",
-              "Migrer massivement vers le Nord",
-              "Construire des postes de douane"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la définition donnée par la leçon pour la tactique de Samory Touré."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est la technique utilisée notamment par Samory Touré face aux Français."
           }
         },
         {
@@ -445,15 +439,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Après un dur combat à Doué, au nord de Biankouman, Samory est capturé à Guélémou.\nIl est ensuite déporté au Gabon, ce qui met fin à sa résistance de 1893 à 1898.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_q5",
-            "type": "mcq",
-            "prompt": "Samory Touré est capturé :",
+            "type": "fill_words",
+            "prompt": "Samory Touré est capturé à ___, puis déporté au Gabon.",
             "options": [
-              "À Dabou, en 1891",
-              "À Guélémou, puis déporté au Gabon",
-              "À Kong, en 1887",
-              "À Assinie, en 1843"
+              "Guélémou",
+              "Dabou",
+              "Kong",
+              "Assinie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon situe la capture de Samory à Guélémou, suivie de sa déportation au Gabon."
           }
         },
@@ -527,15 +521,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_q2",
-          "type": "mcq",
-          "prompt": "En 1885, les Abouré de Yaou résistent passivement en :",
+          "type": "fill_words",
+          "prompt": "En 1885, les Abouré de Yaou résistent passivement en fermant le fleuve ___ aux Français.",
           "options": [
-            "Attaquant le fort de Dabou",
-            "Fermant le Comoé aux Français",
-            "Brûlant leurs propres villages",
-            "Signant un traité de protectorat"
+            "Comoé",
+            "Bandama",
+            "Sassandra",
+            "Cavally"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon cite la fermeture du Comoé par les Abouré de Yaou en 1885 comme résistance passive, avec la fermeture de la lagune par les Ébrié en 1886."
         },
         {
@@ -553,28 +547,26 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_q4",
-          "type": "mcq",
-          "prompt": "La technique de la terre brûlée consiste à :",
+          "type": "true_false",
+          "prompt": "La technique de la terre brûlée consiste à tout détruire sur son passage afin d'affamer l'ennemi.",
           "options": [
-            "Fermer les lagunes au commerce",
-            "Détruire tout sur son passage afin d'affamer l'ennemi",
-            "Migrer massivement vers le Nord",
-            "Construire des postes de douane"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la définition donnée par la leçon pour la tactique de Samory Touré."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est la technique utilisée notamment par Samory Touré face aux Français."
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p02_q5",
-          "type": "mcq",
-          "prompt": "Samory Touré est capturé :",
+          "type": "fill_words",
+          "prompt": "Samory Touré est capturé à ___, puis déporté au Gabon.",
           "options": [
-            "À Dabou, en 1891",
-            "À Guélémou, puis déporté au Gabon",
-            "À Kong, en 1887",
-            "À Assinie, en 1843"
+            "Guélémou",
+            "Dabou",
+            "Kong",
+            "Assinie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon situe la capture de Samory à Guélémou, suivie de sa déportation au Gabon."
         },
         {
@@ -644,16 +636,14 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Chez les Akan, les résistances les plus significatives sont celles des Baoulé.\nDe 1894 à 1899, les populations Baoulé mènent des attaques contre les convois et les colonnes militaires françaises.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q1",
-            "type": "mcq",
-            "prompt": "De 1894 à 1899, les Baoulé mènent des attaques contre :",
+            "type": "true_false",
+            "prompt": "De 1894 à 1899, les Baoulé attaquent surtout des comptoirs britanniques.",
             "options": [
-              "Les comptoirs britanniques",
-              "Les convois et les colonnes militaires françaises",
-              "Les caravanes de Samory",
-              "Les postes de douane lagunaires uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon précise la cible et la période des résistances Baoulé : convois et colonnes militaires françaises, de 1894 à 1899."
+            "explanation": "Faux : ils attaquent les convois et les colonnes militaires françaises."
           }
         },
         {
@@ -665,15 +655,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "En 1898, tout le royaume du Ndényé se soulève contre les Français.\nIls sont matés et le roi Kassi Dihyé est arrêté et déporté ; les Agni d'Agnibilékrou livrent aussi bataille à Assikasso entre 1898 et 1899.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q2",
-            "type": "mcq",
-            "prompt": "En 1898, le roi du Ndényé arrêté et déporté est :",
+            "type": "fill_words",
+            "prompt": "En 1898, le roi du Ndényé arrêté et déporté par les Français est ___.",
             "options": [
+              "Kassi Dihyé",
               "Samory Touré",
               "Zokou Gbeli",
-              "Kassi Dihyé",
               "Karamoko Ouattara"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, le roi Kassi Dihyé est arrêté et déporté après le soulèvement du royaume du Ndényé en 1898."
           }
         },
@@ -707,15 +697,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "En zone de forêt, les populations utilisent la tactique de la guérilla.\nLes postes attaqués sont Daloa en 1906, Man en 1908, puis Agboville et Adzopé en 1910.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q4",
-            "type": "mcq",
-            "prompt": "La tactique utilisée par les populations en zone de forêt est :",
+            "type": "fill_words",
+            "prompt": "En zone de forêt, les populations résistent à la conquête par la tactique de la ___.",
             "options": [
-              "La terre brûlée",
-              "La fermeture des lagunes",
-              "La guérilla",
-              "La migration massive"
+              "guérilla",
+              "terre brûlée",
+              "migration massive",
+              "fermeture des lagunes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon nomme la guérilla comme tactique des résistances armées en zone de forêt."
           }
         },
@@ -797,28 +787,26 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q1",
-          "type": "mcq",
-          "prompt": "De 1894 à 1899, les Baoulé mènent des attaques contre :",
+          "type": "true_false",
+          "prompt": "De 1894 à 1899, les Baoulé attaquent surtout des comptoirs britanniques.",
           "options": [
-            "Les comptoirs britanniques",
-            "Les convois et les colonnes militaires françaises",
-            "Les caravanes de Samory",
-            "Les postes de douane lagunaires uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon précise la cible et la période des résistances Baoulé : convois et colonnes militaires françaises, de 1894 à 1899."
+          "explanation": "Faux : ils attaquent les convois et les colonnes militaires françaises."
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q2",
-          "type": "mcq",
-          "prompt": "En 1898, le roi du Ndényé arrêté et déporté est :",
+          "type": "fill_words",
+          "prompt": "En 1898, le roi du Ndényé arrêté et déporté par les Français est ___.",
           "options": [
+            "Kassi Dihyé",
             "Samory Touré",
             "Zokou Gbeli",
-            "Kassi Dihyé",
             "Karamoko Ouattara"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, le roi Kassi Dihyé est arrêté et déporté après le soulèvement du royaume du Ndényé en 1898."
         },
         {
@@ -836,15 +824,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p03_q4",
-          "type": "mcq",
-          "prompt": "La tactique utilisée par les populations en zone de forêt est :",
+          "type": "fill_words",
+          "prompt": "En zone de forêt, les populations résistent à la conquête par la tactique de la ___.",
           "options": [
-            "La terre brûlée",
-            "La fermeture des lagunes",
-            "La guérilla",
-            "La migration massive"
+            "guérilla",
+            "terre brûlée",
+            "migration massive",
+            "fermeture des lagunes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon nomme la guérilla comme tactique des résistances armées en zone de forêt."
         },
         {
@@ -927,15 +915,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Le gouverneur Louis Gustave Binger préconise la conquête pacifique en Côte d'Ivoire.\nIl est le premier gouverneur de la colonie, du 20 mars 1893 au 23 février 1896, et il est favorable à la pénétration pacifique.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q1",
-            "type": "mcq",
-            "prompt": "La pénétration pacifique est préconisée par :",
+            "type": "fill_words",
+            "prompt": "La pénétration pacifique est préconisée par Louis Gustave ___, premier gouverneur de la colonie de Côte d'Ivoire.",
             "options": [
-              "Louis Gabriel Angoulvant",
-              "Louis Gustave Binger, premier gouverneur de la colonie",
-              "Le gouverneur Clozel seul",
-              "Samory Touré"
+              "Binger",
+              "Angoulvant",
+              "Clozel",
+              "Treich-Laplène"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les exercices de la leçon le confirment : Binger était favorable à la pénétration pacifique."
           }
         },
@@ -969,16 +957,14 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "• Comptoirs : lieux d'échange implantés par la France à Assinie, Grand-Bassam et Dabou.\nLeur création, de 1843 à 1875, est la forme économique de la conquête et place le littoral sud-est sous influence française.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q3",
-            "type": "mcq",
-            "prompt": "La création des comptoirs est présentée comme :",
+            "type": "true_false",
+            "prompt": "La création des comptoirs est la forme économique de la conquête.",
             "options": [
-              "La forme diplomatique de la conquête",
-              "La forme politique de la conquête",
-              "La forme économique de la conquête",
-              "La forme militaire de la conquête"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon qualifie les comptoirs de forme économique : des lieux d'échange obtenus par traités avec des chefs locaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les comptoirs commerciaux sont la forme économique de la conquête ; les missions d'exploration et les traités d'amitié en sont la forme diplomatique."
           }
         },
         {
@@ -1011,13 +997,13 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "Exemple de la forme diplomatique : la convention du 26 juin 1891 limite les frontières entre possessions françaises et britanniques.\nLe 10 mars 1893, la France crée la colonie de Côte d'Ivoire pour regrouper ses possessions ivoiriennes et mettre fin aux convoitises anglaises.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q5",
-            "type": "mcq",
-            "prompt": "La colonie de Côte d'Ivoire est créée :",
+            "type": "fill_words",
+            "prompt": "La colonie de Côte d'Ivoire est créée le 10 mars ___.",
             "options": [
-              "Le 10 mars 1893",
-              "Le 26 juin 1891",
-              "En 1843",
-              "En 1920"
+              "1893",
+              "1891",
+              "1843",
+              "1908"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la date fondatrice rappelée dans toute la leçon : le 10 mars 1893."
@@ -1080,15 +1066,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q1",
-          "type": "mcq",
-          "prompt": "La pénétration pacifique est préconisée par :",
+          "type": "fill_words",
+          "prompt": "La pénétration pacifique est préconisée par Louis Gustave ___, premier gouverneur de la colonie de Côte d'Ivoire.",
           "options": [
-            "Louis Gabriel Angoulvant",
-            "Louis Gustave Binger, premier gouverneur de la colonie",
-            "Le gouverneur Clozel seul",
-            "Samory Touré"
+            "Binger",
+            "Angoulvant",
+            "Clozel",
+            "Treich-Laplène"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les exercices de la leçon le confirment : Binger était favorable à la pénétration pacifique."
         },
         {
@@ -1106,16 +1092,14 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q3",
-          "type": "mcq",
-          "prompt": "La création des comptoirs est présentée comme :",
+          "type": "true_false",
+          "prompt": "La création des comptoirs est la forme économique de la conquête.",
           "options": [
-            "La forme diplomatique de la conquête",
-            "La forme politique de la conquête",
-            "La forme économique de la conquête",
-            "La forme militaire de la conquête"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon qualifie les comptoirs de forme économique : des lieux d'échange obtenus par traités avec des chefs locaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les comptoirs commerciaux sont la forme économique de la conquête ; les missions d'exploration et les traités d'amitié en sont la forme diplomatique."
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q4",
@@ -1132,13 +1116,13 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p04_q5",
-          "type": "mcq",
-          "prompt": "La colonie de Côte d'Ivoire est créée :",
+          "type": "fill_words",
+          "prompt": "La colonie de Côte d'Ivoire est créée le 10 mars ___.",
           "options": [
-            "Le 10 mars 1893",
-            "Le 26 juin 1891",
-            "En 1843",
-            "En 1920"
+            "1893",
+            "1891",
+            "1843",
+            "1908"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la date fondatrice rappelée dans toute la leçon : le 10 mars 1893."
@@ -1210,15 +1194,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "La conquête brutale est appliquée par le gouverneur Louis Gabriel Angoulvant, du 18 février 1908 au 27 décembre 1916.\nSa méthode est la méthode forte, opposée à la pénétration pacifique de Binger et de Clozel.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q1",
-            "type": "mcq",
-            "prompt": "La manière forte à partir de 1908 est mise en place par :",
+            "type": "fill_words",
+            "prompt": "La manière forte, à partir de 1908, est mise en place par le gouverneur ___.",
             "options": [
-              "Louis Gustave Binger",
-              "Le gouverneur Clozel",
-              "Louis Gabriel Angoulvant",
-              "Marcel Treich-Laplène"
+              "Angoulvant",
+              "Binger",
+              "Clozel",
+              "Treich-Laplène"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est le nom retenu dans toutes les activités de la leçon pour la conquête brutale de 1908 à 1920."
           }
         },
@@ -1252,15 +1236,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "La méthode forte aggrave les sanctions contre les populations, comme l'internement et la déportation des chefs.\nElle installe des administrations civiles normales dans les régions soumises et des cercles militaires dans les régions insoumises, comme Bouna, Guiglo-Touleupleu, Dimbokro et Man.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans les régions insoumises, Angoulvant installe :",
+            "type": "fill_words",
+            "prompt": "Dans les régions insoumises, le gouverneur Angoulvant installe des cercles ___.",
             "options": [
-              "Des comptoirs commerciaux",
-              "Des cercles militaires",
-              "Des missions d'exploration",
-              "Des protectorats"
+              "militaires",
+              "commerciaux",
+              "religieux",
+              "scolaires"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, les régions insoumises reçoivent des cercles militaires ; les régions soumises reçoivent des administrations civiles normales."
           }
         },
@@ -1273,16 +1257,14 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
           "paragraphText": "La méthode d'Angoulvant vise à soumettre tous les éléments hostiles et à asseoir une autorité indiscutable.\nElle permet la conquête totale de la Côte d'Ivoire en 1920, année de la fin de la pacification.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q4",
-            "type": "mcq",
-            "prompt": "La conquête totale de la Côte d'Ivoire est achevée en :",
+            "type": "true_false",
+            "prompt": "La conquête totale de la Côte d'Ivoire est achevée en 1908.",
             "options": [
-              "1893",
-              "1908",
-              "1916",
-              "1920"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les exercices de la leçon le valident : la colonie est totalement conquise en 1920."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : 1908 marque le début de la manière forte d'Angoulvant ; la conquête totale est achevée en 1920."
           }
         },
         {
@@ -1363,15 +1345,15 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q1",
-          "type": "mcq",
-          "prompt": "La manière forte à partir de 1908 est mise en place par :",
+          "type": "fill_words",
+          "prompt": "La manière forte, à partir de 1908, est mise en place par le gouverneur ___.",
           "options": [
-            "Louis Gustave Binger",
-            "Le gouverneur Clozel",
-            "Louis Gabriel Angoulvant",
-            "Marcel Treich-Laplène"
+            "Angoulvant",
+            "Binger",
+            "Clozel",
+            "Treich-Laplène"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est le nom retenu dans toutes les activités de la leçon pour la conquête brutale de 1908 à 1920."
         },
         {
@@ -1389,29 +1371,27 @@ export const HIST_1ERE_T2_L02_RESISTANCES_CONQUETES_AFRIQUE: CurriculumChapter =
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans les régions insoumises, Angoulvant installe :",
+          "type": "fill_words",
+          "prompt": "Dans les régions insoumises, le gouverneur Angoulvant installe des cercles ___.",
           "options": [
-            "Des comptoirs commerciaux",
-            "Des cercles militaires",
-            "Des missions d'exploration",
-            "Des protectorats"
+            "militaires",
+            "commerciaux",
+            "religieux",
+            "scolaires"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, les régions insoumises reçoivent des cercles militaires ; les régions soumises reçoivent des administrations civiles normales."
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q4",
-          "type": "mcq",
-          "prompt": "La conquête totale de la Côte d'Ivoire est achevée en :",
+          "type": "true_false",
+          "prompt": "La conquête totale de la Côte d'Ivoire est achevée en 1908.",
           "options": [
-            "1893",
-            "1908",
-            "1916",
-            "1920"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les exercices de la leçon le valident : la colonie est totalement conquise en 1920."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : 1908 marque le début de la manière forte d'Angoulvant ; la conquête totale est achevée en 1920."
         },
         {
           "id": "premiere_hg_histoire_t2_l02_resistances_conquetes_afrique_p05_q5",

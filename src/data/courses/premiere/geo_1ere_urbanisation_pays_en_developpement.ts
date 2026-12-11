@@ -67,15 +67,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Le processus d'urbanisation en Côte d'Ivoire a évolué en trois grandes phases.\nCe sont la période précoloniale, la période coloniale et la période postcoloniale, ou période d'après indépendance.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les trois phases de l'urbanisation en Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "Les trois phases de l'urbanisation en Côte d'Ivoire sont : précoloniale, ___ et postcoloniale.",
             "options": [
-              "Antique, médiévale, moderne",
-              "Précoloniale, coloniale, postcoloniale",
-              "Rurale, urbaine, périurbaine",
-              "Lente, rapide, durable"
+              "coloniale",
+              "médiévale",
+              "antique",
+              "moderne"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Précoloniale, coloniale et postcoloniale : ce sont les trois phases de la leçon."
           }
         },
@@ -88,16 +88,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple de cités marchandes précoloniales : Kong, Odienné, Bondoukou, Séguéla, Bouna.\nElles ont existé entre le XVIe et le XVIIIe siècle.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q3",
-            "type": "mcq",
-            "prompt": "Laquelle de ces villes est une cité marchande précoloniale citée par la leçon ?",
+            "type": "true_false",
+            "prompt": "Kong est une cité marchande de la période précoloniale.",
             "options": [
-              "Assinie",
-              "Dabou",
-              "Kong",
-              "Tiassalé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Kong figure parmi les cinq cités marchandes ; Assinie, Dabou et Tiassalé relèvent de la phase coloniale."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Kong s'est développée le long des routes commerciales entre le Soudan et le sud forestier."
           }
         },
         {
@@ -130,15 +128,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Les populations du Nord descendaient dans les cités du sud avec de l'or, du sel et des étoffes.\nElles cherchaient la cola, un produit très important, utilisé pour le mariage, la teinture, le baptême.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q5",
-            "type": "mcq",
-            "prompt": "Que recherchent les populations du Nord dans les cités du sud ?",
+            "type": "fill_words",
+            "prompt": "Les populations du Nord viennent chercher la ___ dans les cités du sud.",
             "options": [
-              "Du café",
-              "De la cola",
-              "Du cacao",
-              "Du coton"
+              "cola",
+              "vanille",
+              "houille",
+              "laine"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La cola est le produit recherché, échangé contre l'or, le sel et les étoffes du Nord."
           }
         },
@@ -212,29 +210,27 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les trois phases de l'urbanisation en Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "Les trois phases de l'urbanisation en Côte d'Ivoire sont : précoloniale, ___ et postcoloniale.",
           "options": [
-            "Antique, médiévale, moderne",
-            "Précoloniale, coloniale, postcoloniale",
-            "Rurale, urbaine, périurbaine",
-            "Lente, rapide, durable"
+            "coloniale",
+            "médiévale",
+            "antique",
+            "moderne"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Précoloniale, coloniale et postcoloniale : ce sont les trois phases de la leçon."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q3",
-          "type": "mcq",
-          "prompt": "Laquelle de ces villes est une cité marchande précoloniale citée par la leçon ?",
+          "type": "true_false",
+          "prompt": "Kong est une cité marchande de la période précoloniale.",
           "options": [
-            "Assinie",
-            "Dabou",
-            "Kong",
-            "Tiassalé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Kong figure parmi les cinq cités marchandes ; Assinie, Dabou et Tiassalé relèvent de la phase coloniale."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Kong s'est développée le long des routes commerciales entre le Soudan et le sud forestier."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q4",
@@ -251,15 +247,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p01_q5",
-          "type": "mcq",
-          "prompt": "Que recherchent les populations du Nord dans les cités du sud ?",
+          "type": "fill_words",
+          "prompt": "Les populations du Nord viennent chercher la ___ dans les cités du sud.",
           "options": [
-            "Du café",
-            "De la cola",
-            "Du cacao",
-            "Du coton"
+            "cola",
+            "vanille",
+            "houille",
+            "laine"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La cola est le produit recherché, échangé contre l'or, le sel et les étoffes du Nord."
         },
         {
@@ -351,15 +347,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple de centres urbains créés par la colonisation sur la côte : Assinie, Grand-Bassam, Bingerville, Dabou.\nIls facilitent les échanges commerciaux entre les Européens et les populations ivoiriennes.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces villes est un centre urbain côtier créé pendant la colonisation ?",
+            "type": "fill_words",
+            "prompt": "La ville côtière de ___ a été créée pendant la colonisation.",
             "options": [
-              "Kong",
               "Grand-Bassam",
+              "Kong",
               "Bouna",
               "Séguéla"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Grand-Bassam est côtier et colonial ; Kong, Bouna et Séguéla sont des cités marchandes précoloniales."
           }
         },
@@ -372,15 +368,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Les colons installent des postes militaires à l'intérieur du pays pour le sécuriser.\nCes postes servaient de relais avec la métropole : Tiassalé et Dimbokro en sont des exemples.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q3",
-            "type": "mcq",
-            "prompt": "Tiassalé et Dimbokro doivent leur origine coloniale :",
+            "type": "fill_words",
+            "prompt": "Tiassalé et Dimbokro sont nées de postes ___ servant de relais avec la métropole.",
             "options": [
-              "Au commerce de la cola",
-              "Aux fêtes tournantes",
-              "À des postes militaires servant de relais avec la métropole",
-              "À la communalisation"
+              "militaires",
+              "religieux",
+              "agricoles",
+              "scolaires"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont des postes militaires de l'intérieur, points de jonction entre la France et la colonie."
           }
         },
@@ -414,16 +410,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Piège : croire que l'explosion urbaine débute pendant la colonisation.\nL'explosion urbaine appartient à la phase postcoloniale : le fait urbain démarre véritablement après l'indépendance.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q5",
-            "type": "mcq",
-            "prompt": "L'explosion urbaine en Côte d'Ivoire débute :",
+            "type": "true_false",
+            "prompt": "En Côte d'Ivoire, l'explosion urbaine débute pendant la colonisation.",
             "options": [
-              "Pendant la période précoloniale",
-              "Après l'indépendance",
-              "Pendant la colonisation",
-              "Au XVIe siècle"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La colonisation fait apparaître le fait urbain ; l'explosion vient après l'indépendance."
+            "explanation": "Faux : l'explosion urbaine débute après l'indépendance."
           }
         },
         {
@@ -496,28 +490,28 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces villes est un centre urbain côtier créé pendant la colonisation ?",
+          "type": "fill_words",
+          "prompt": "La ville côtière de ___ a été créée pendant la colonisation.",
           "options": [
-            "Kong",
             "Grand-Bassam",
+            "Kong",
             "Bouna",
             "Séguéla"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Grand-Bassam est côtier et colonial ; Kong, Bouna et Séguéla sont des cités marchandes précoloniales."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q3",
-          "type": "mcq",
-          "prompt": "Tiassalé et Dimbokro doivent leur origine coloniale :",
+          "type": "fill_words",
+          "prompt": "Tiassalé et Dimbokro sont nées de postes ___ servant de relais avec la métropole.",
           "options": [
-            "Au commerce de la cola",
-            "Aux fêtes tournantes",
-            "À des postes militaires servant de relais avec la métropole",
-            "À la communalisation"
+            "militaires",
+            "religieux",
+            "agricoles",
+            "scolaires"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont des postes militaires de l'intérieur, points de jonction entre la France et la colonie."
         },
         {
@@ -535,16 +529,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q5",
-          "type": "mcq",
-          "prompt": "L'explosion urbaine en Côte d'Ivoire débute :",
+          "type": "true_false",
+          "prompt": "En Côte d'Ivoire, l'explosion urbaine débute pendant la colonisation.",
           "options": [
-            "Pendant la période précoloniale",
-            "Après l'indépendance",
-            "Pendant la colonisation",
-            "Au XVIe siècle"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La colonisation fait apparaître le fait urbain ; l'explosion vient après l'indépendance."
+          "explanation": "Faux : l'explosion urbaine débute après l'indépendance."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p02_q6",
@@ -635,15 +627,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "En Côte d'Ivoire, est considérée comme ville toute localité dont la taille est supérieure ou égale à 4000 habitants.\nC'est le premier des trois critères donnés par la leçon.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q2",
-            "type": "mcq",
-            "prompt": "En Côte d'Ivoire, une ville compte au minimum :",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, en Côte d'Ivoire, une ville compte au minimum ___ habitants.",
             "options": [
-              "1 000 habitants",
-              "4 000 habitants",
-              "10 000 habitants",
-              "100 000 habitants"
+              "4 000",
+              "1 000",
+              "10 000",
+              "100 000"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le seuil démographique de la leçon est de 4000 habitants."
           }
         },
@@ -677,15 +669,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple d'infrastructures qui accompagnent la création des villes après l'indépendance : écoles, hôpitaux, routes, ponts, marchés.\nS'y ajoutent l'assainissement, la canalisation, l'électricité et l'adduction d'eau potable.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces équipements accompagne l'explosion urbaine selon la leçon ?",
+            "type": "fill_words",
+            "prompt": "L'explosion urbaine s'accompagne d'équipements comme les ponts et les ___.",
             "options": [
-              "Les caravanes de cola",
-              "Les comptoirs du Soudan",
-              "Les postes militaires",
-              "Les ponts et les marchés"
+              "marchés",
+              "caravanes",
+              "comptoirs",
+              "campements"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Écoles, hôpitaux, routes, ponts et marchés équipent les villes de l'après-indépendance."
           }
         },
@@ -698,16 +690,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Piège : croire qu'atteindre 4000 habitants suffit à faire une ville.\nLa leçon exige aussi la prédominance des activités du secteur secondaire et le statut de sous-préfecture ou de commune.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q5",
-            "type": "mcq",
-            "prompt": "Une localité de 6 000 habitants, sans statut de sous-préfecture ni de commune, est-elle une ville selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Une localité de 6 000 habitants, sans statut de sous-préfecture ni de commune, est une ville.",
             "options": [
-              "Oui, la taille suffit",
-              "Non, les trois critères doivent être réunis",
-              "Oui, si elle est ancienne",
-              "Non, car elle dépasse le seuil"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Taille, activités du secondaire et statut administratif : aucun critère ne suffit seul."
+            "explanation": "Faux : les trois critères (taille, activités, statut administratif) doivent être réunis."
           }
         },
         {
@@ -780,15 +770,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q2",
-          "type": "mcq",
-          "prompt": "En Côte d'Ivoire, une ville compte au minimum :",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, en Côte d'Ivoire, une ville compte au minimum ___ habitants.",
           "options": [
-            "1 000 habitants",
-            "4 000 habitants",
-            "10 000 habitants",
-            "100 000 habitants"
+            "4 000",
+            "1 000",
+            "10 000",
+            "100 000"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le seuil démographique de la leçon est de 4000 habitants."
         },
         {
@@ -806,29 +796,27 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces équipements accompagne l'explosion urbaine selon la leçon ?",
+          "type": "fill_words",
+          "prompt": "L'explosion urbaine s'accompagne d'équipements comme les ponts et les ___.",
           "options": [
-            "Les caravanes de cola",
-            "Les comptoirs du Soudan",
-            "Les postes militaires",
-            "Les ponts et les marchés"
+            "marchés",
+            "caravanes",
+            "comptoirs",
+            "campements"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Écoles, hôpitaux, routes, ponts et marchés équipent les villes de l'après-indépendance."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q5",
-          "type": "mcq",
-          "prompt": "Une localité de 6 000 habitants, sans statut de sous-préfecture ni de commune, est-elle une ville selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Une localité de 6 000 habitants, sans statut de sous-préfecture ni de commune, est une ville.",
           "options": [
-            "Oui, la taille suffit",
-            "Non, les trois critères doivent être réunis",
-            "Oui, si elle est ancienne",
-            "Non, car elle dépasse le seuil"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Taille, activités du secondaire et statut administratif : aucun critère ne suffit seul."
+          "explanation": "Faux : les trois critères (taille, activités, statut administratif) doivent être réunis."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p03_q6",
@@ -919,15 +907,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "De 1961 à 2000, le taux d'urbanisation est passé de 4 % à 55 %.\nAujourd'hui, la population urbaine représente 54,2 % de la population totale.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q2",
-            "type": "mcq",
-            "prompt": "Le taux d'urbanisation en Côte d'Ivoire est passé de 4 % en 1961 à :",
+            "type": "fill_words",
+            "prompt": "Le taux d'urbanisation de la Côte d'Ivoire est passé de 4 % en 1961 à ___ % en 2000.",
             "options": [
-              "31,5 % en 2000",
-              "55 % en 2000",
-              "83,7 % en 2000",
-              "24,2 % en 2000"
+              "55",
+              "31,5",
+              "83,7",
+              "24,2"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "4 % en 1961, 55 % en 2000 : c'est la mesure de l'accélération."
           }
         },
@@ -940,16 +928,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple de facteur politique : les fêtes tournantes de l'indépendance ont favorisé le développement de plusieurs villes.\nL'explosion urbaine est née de cette volonté politique après 1960.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q3",
-            "type": "mcq",
-            "prompt": "Les fêtes tournantes de l'indépendance ont :",
+            "type": "true_false",
+            "prompt": "Les fêtes tournantes de l'indépendance ont favorisé le développement de plusieurs villes.",
             "options": [
-              "Freiné l'urbanisation",
-              "Créé les cités marchandes",
-              "Favorisé le développement de plusieurs villes",
-              "Supprimé les communes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Volonté politique affichée, les fêtes tournantes équipent tour à tour plusieurs villes du pays."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque fête dotait une ville de l'intérieur de nouvelles infrastructures."
           }
         },
         {
@@ -1003,15 +989,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple de facteur de croissance démographique urbaine : l'exode rural.\nLe développement des villes ivoiriennes est imputable à l'exode rural, avec l'immigration étrangère et l'excédent naturel.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q6",
-            "type": "mcq",
-            "prompt": "Le développement des villes ivoiriennes est imputable notamment :",
+            "type": "fill_words",
+            "prompt": "Le développement des villes ivoiriennes est imputable notamment à l'exode ___.",
             "options": [
-              "À la fermeture des usines",
-              "Au retour massif des citadins en campagne",
-              "À l'exode rural",
-              "À la baisse de la population"
+              "rural",
+              "urbain",
+              "royal",
+              "fluvial"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Exode rural, immigration étrangère et excédent naturel alimentent la croissance des villes."
           }
         },
@@ -1064,29 +1050,27 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q2",
-          "type": "mcq",
-          "prompt": "Le taux d'urbanisation en Côte d'Ivoire est passé de 4 % en 1961 à :",
+          "type": "fill_words",
+          "prompt": "Le taux d'urbanisation de la Côte d'Ivoire est passé de 4 % en 1961 à ___ % en 2000.",
           "options": [
-            "31,5 % en 2000",
-            "55 % en 2000",
-            "83,7 % en 2000",
-            "24,2 % en 2000"
+            "55",
+            "31,5",
+            "83,7",
+            "24,2"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "4 % en 1961, 55 % en 2000 : c'est la mesure de l'accélération."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q3",
-          "type": "mcq",
-          "prompt": "Les fêtes tournantes de l'indépendance ont :",
+          "type": "true_false",
+          "prompt": "Les fêtes tournantes de l'indépendance ont favorisé le développement de plusieurs villes.",
           "options": [
-            "Freiné l'urbanisation",
-            "Créé les cités marchandes",
-            "Favorisé le développement de plusieurs villes",
-            "Supprimé les communes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Volonté politique affichée, les fêtes tournantes équipent tour à tour plusieurs villes du pays."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque fête dotait une ville de l'intérieur de nouvelles infrastructures."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q4",
@@ -1116,15 +1100,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p04_q6",
-          "type": "mcq",
-          "prompt": "Le développement des villes ivoiriennes est imputable notamment :",
+          "type": "fill_words",
+          "prompt": "Le développement des villes ivoiriennes est imputable notamment à l'exode ___.",
           "options": [
-            "À la fermeture des usines",
-            "Au retour massif des citadins en campagne",
-            "À l'exode rural",
-            "À la baisse de la population"
+            "rural",
+            "urbain",
+            "royal",
+            "fluvial"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Exode rural, immigration étrangère et excédent naturel alimentent la croissance des villes."
         },
         {
@@ -1203,15 +1187,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Abidjan comporte 6 millions d'habitants aujourd'hui.\nElle est la ville la plus peuplée de la sous-région après Lagos au Nigéria.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q2",
-            "type": "mcq",
-            "prompt": "Abidjan est la ville la plus peuplée de la sous-région :",
+            "type": "fill_words",
+            "prompt": "Abidjan est la ville la plus peuplée de la sous-région après ___, au Nigéria.",
             "options": [
-              "Devant Lagos",
-              "Après Lagos au Nigéria",
-              "Après Bamako",
-              "À égalité avec Paris"
+              "Lagos",
+              "Bamako",
+              "Accra",
+              "Dakar"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Abidjan n'est dépassée que par Lagos dans la sous-région."
           }
         },
@@ -1224,15 +1208,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple d'organisation : on parle aujourd'hui de district, avec une superficie de 2119 km².\nIl est composé de 10 communes urbaines et de trois nouvelles sous-préfectures : Bingerville, Anyama, Songon.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q3",
-            "type": "mcq",
-            "prompt": "Le district d'Abidjan est composé de :",
+            "type": "fill_words",
+            "prompt": "Le district d'Abidjan est composé de ___ communes urbaines et de trois sous-préfectures.",
             "options": [
-              "20 arrondissements",
-              "Trois communes et dix sous-préfectures",
-              "10 communes urbaines et trois sous-préfectures",
-              "Une seule commune"
+              "10",
+              "3",
+              "13",
+              "20"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "10 communes urbaines plus Bingerville, Anyama et Songon : telle est la composition du district."
           }
         },
@@ -1266,16 +1250,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Piège : Abidjan n'est pas la ville la plus peuplée de la sous-région.\nElle vient après Lagos au Nigéria, malgré ses 6 millions d'habitants.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
+            "type": "true_false",
+            "prompt": "Abidjan est la ville la plus peuplée de la sous-région, devant Lagos.",
             "options": [
-              "Abidjan compte 6 millions d'habitants",
-              "Abidjan est la ville la plus peuplée de la sous-région, devant Lagos",
-              "Abidjan est cinq fois plus grande que Paris",
-              "Le district d'Abidjan couvre 2119 km²"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Abidjan est la plus peuplée après Lagos, et non devant Lagos."
+            "explanation": "Faux : Abidjan vient après Lagos, au Nigéria."
           }
         },
         {
@@ -1348,28 +1330,28 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q2",
-          "type": "mcq",
-          "prompt": "Abidjan est la ville la plus peuplée de la sous-région :",
+          "type": "fill_words",
+          "prompt": "Abidjan est la ville la plus peuplée de la sous-région après ___, au Nigéria.",
           "options": [
-            "Devant Lagos",
-            "Après Lagos au Nigéria",
-            "Après Bamako",
-            "À égalité avec Paris"
+            "Lagos",
+            "Bamako",
+            "Accra",
+            "Dakar"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Abidjan n'est dépassée que par Lagos dans la sous-région."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q3",
-          "type": "mcq",
-          "prompt": "Le district d'Abidjan est composé de :",
+          "type": "fill_words",
+          "prompt": "Le district d'Abidjan est composé de ___ communes urbaines et de trois sous-préfectures.",
           "options": [
-            "20 arrondissements",
-            "Trois communes et dix sous-préfectures",
-            "10 communes urbaines et trois sous-préfectures",
-            "Une seule commune"
+            "10",
+            "3",
+            "13",
+            "20"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "10 communes urbaines plus Bingerville, Anyama et Songon : telle est la composition du district."
         },
         {
@@ -1387,16 +1369,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
+          "type": "true_false",
+          "prompt": "Abidjan est la ville la plus peuplée de la sous-région, devant Lagos.",
           "options": [
-            "Abidjan compte 6 millions d'habitants",
-            "Abidjan est la ville la plus peuplée de la sous-région, devant Lagos",
-            "Abidjan est cinq fois plus grande que Paris",
-            "Le district d'Abidjan couvre 2119 km²"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Abidjan est la plus peuplée après Lagos, et non devant Lagos."
+          "explanation": "Faux : Abidjan vient après Lagos, au Nigéria."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p05_q6",
@@ -1487,15 +1467,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Abidjan abrite le port autonome, qui est le poumon de l'économie ivoirienne.\nElle concentre aussi les sièges des institutions économiques comme la BCEAO.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_q2",
-            "type": "mcq",
-            "prompt": "Le port autonome d'Abidjan est présenté comme :",
+            "type": "fill_words",
+            "prompt": "Le port autonome d'Abidjan est présenté comme le ___ de l'économie ivoirienne.",
             "options": [
-              "Un simple port de pêche",
-              "Le poumon de l'économie ivoirienne",
-              "Un poste militaire",
-              "Une infrastructure secondaire"
+              "poumon",
+              "talon",
+              "frein",
+              "poids"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Poumon de l'économie ivoirienne : l'expression est celle de la leçon."
           }
         },
@@ -1529,15 +1509,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Sur le plan culturel, Abidjan abrite les grandes universités, les grandes écoles et les grands centres de recherche.\nC'est ce qui en fait une capitale culturelle, en plus d'être économique et régionale.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_q4",
-            "type": "mcq",
-            "prompt": "La fonction culturelle d'Abidjan repose sur :",
+            "type": "fill_words",
+            "prompt": "La fonction culturelle d'Abidjan repose sur ses grandes ___, ses grandes écoles et ses centres de recherche.",
             "options": [
-              "Ses marchés et ses ponts",
-              "Son aéroport international",
-              "Son port autonome",
-              "Ses grandes universités, ses grandes écoles et ses grands centres de recherche"
+              "universités",
+              "plages",
+              "usines",
+              "gares"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Universités, grandes écoles et centres de recherche fondent la capitale culturelle."
           }
         },
@@ -1571,16 +1551,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Piège : les villes de l'intérieur dépendent d'Abidjan à tous les niveaux.\nC'est précisément le sens de la macrocéphalie urbaine décrite par la leçon.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_q6",
-            "type": "mcq",
-            "prompt": "Les villes de l'intérieur, par rapport à Abidjan :",
+            "type": "true_false",
+            "prompt": "Les villes de l'intérieur ne dépendent en rien d'Abidjan.",
             "options": [
-              "Ne dépendent d'elle en rien",
-              "La concurrencent à égalité",
-              "Dépendent d'elle à tous les niveaux",
-              "La dépassent en population"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dépendance à tous les niveaux : c'est la conséquence de la macrocéphalie urbaine."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec la macrocéphalie, les villes de l'intérieur dépendent d'Abidjan à tous les niveaux."
           }
         },
         {
@@ -1632,15 +1610,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_q2",
-          "type": "mcq",
-          "prompt": "Le port autonome d'Abidjan est présenté comme :",
+          "type": "fill_words",
+          "prompt": "Le port autonome d'Abidjan est présenté comme le ___ de l'économie ivoirienne.",
           "options": [
-            "Un simple port de pêche",
-            "Le poumon de l'économie ivoirienne",
-            "Un poste militaire",
-            "Une infrastructure secondaire"
+            "poumon",
+            "talon",
+            "frein",
+            "poids"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Poumon de l'économie ivoirienne : l'expression est celle de la leçon."
         },
         {
@@ -1658,15 +1636,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_q4",
-          "type": "mcq",
-          "prompt": "La fonction culturelle d'Abidjan repose sur :",
+          "type": "fill_words",
+          "prompt": "La fonction culturelle d'Abidjan repose sur ses grandes ___, ses grandes écoles et ses centres de recherche.",
           "options": [
-            "Ses marchés et ses ponts",
-            "Son aéroport international",
-            "Son port autonome",
-            "Ses grandes universités, ses grandes écoles et ses grands centres de recherche"
+            "universités",
+            "plages",
+            "usines",
+            "gares"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Universités, grandes écoles et centres de recherche fondent la capitale culturelle."
         },
         {
@@ -1684,16 +1662,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_q6",
-          "type": "mcq",
-          "prompt": "Les villes de l'intérieur, par rapport à Abidjan :",
+          "type": "true_false",
+          "prompt": "Les villes de l'intérieur ne dépendent en rien d'Abidjan.",
           "options": [
-            "Ne dépendent d'elle en rien",
-            "La concurrencent à égalité",
-            "Dépendent d'elle à tous les niveaux",
-            "La dépassent en population"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dépendance à tous les niveaux : c'est la conséquence de la macrocéphalie urbaine."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec la macrocéphalie, les villes de l'intérieur dépendent d'Abidjan à tous les niveaux."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p06_relier",
@@ -1792,15 +1768,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple chiffré : en milieu urbain ivoirien, un ménage sur quatre n'a pas accès à l'eau potable.\nDe plus, 58 % des ménages urbains ne bénéficient pas des services de ramassage des ordures ménagères.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q3",
-            "type": "mcq",
-            "prompt": "En Côte d'Ivoire, la part des ménages urbains qui ne bénéficient pas des services de ramassage des ordures ménagères est de :",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, ___ % des ménages urbains ne bénéficient pas du ramassage des ordures ménagères.",
             "options": [
-              "10 %",
-              "25 %",
-              "58 %",
-              "83,7 %"
+              "58",
+              "10",
+              "25",
+              "83,7"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "58 % des ménages urbains n'ont pas de ramassage des ordures ménagères."
           }
         },
@@ -1813,15 +1789,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "La paupérisation croissante des populations urbaines se manifeste par la détérioration constante des conditions de vie et la cherté de la vie et du logement.\nElle s'accompagne du chômage, du sous-emploi, des quartiers précaires et de la spéculation foncière.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q4",
-            "type": "mcq",
-            "prompt": "La prolifération des quartiers précaires accompagne, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "La prolifération des quartiers précaires accompagne la ___ croissante des populations urbaines.",
             "options": [
-              "La gouvernance urbaine",
-              "Le financement du développement durable",
-              "La phase précoloniale",
-              "La paupérisation croissante des populations urbaines"
+              "paupérisation",
+              "scolarisation",
+              "motorisation",
+              "vaccination"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Quartiers précaires et installations anarchiques sont rangés dans la paupérisation croissante."
           }
         },
@@ -1834,16 +1810,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple de pathologies sociales citées par la leçon : le développement de la délinquance juvénile, du banditisme et de la criminalité.\nLa propagation du VIH SIDA est citée dans la même rubrique.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces situations est une pathologie sociale selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Le développement du banditisme et de la criminalité est une pathologie sociale des villes ivoiriennes.",
             "options": [
-              "La vétusté des moyens de transport",
-              "Le développement du banditisme et de la criminalité",
-              "L'absence de viabilisation des lotissements",
-              "La spéculation foncière"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Délinquance, banditisme, criminalité et VIH SIDA forment la rubrique des pathologies sociales."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la leçon range le banditisme et la criminalité parmi les pathologies sociales urbaines."
           }
         },
         {
@@ -1929,42 +1903,40 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q3",
-          "type": "mcq",
-          "prompt": "En Côte d'Ivoire, la part des ménages urbains qui ne bénéficient pas des services de ramassage des ordures ménagères est de :",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, ___ % des ménages urbains ne bénéficient pas du ramassage des ordures ménagères.",
           "options": [
-            "10 %",
-            "25 %",
-            "58 %",
-            "83,7 %"
+            "58",
+            "10",
+            "25",
+            "83,7"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "58 % des ménages urbains n'ont pas de ramassage des ordures ménagères."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q4",
-          "type": "mcq",
-          "prompt": "La prolifération des quartiers précaires accompagne, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "La prolifération des quartiers précaires accompagne la ___ croissante des populations urbaines.",
           "options": [
-            "La gouvernance urbaine",
-            "Le financement du développement durable",
-            "La phase précoloniale",
-            "La paupérisation croissante des populations urbaines"
+            "paupérisation",
+            "scolarisation",
+            "motorisation",
+            "vaccination"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Quartiers précaires et installations anarchiques sont rangés dans la paupérisation croissante."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces situations est une pathologie sociale selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Le développement du banditisme et de la criminalité est une pathologie sociale des villes ivoiriennes.",
           "options": [
-            "La vétusté des moyens de transport",
-            "Le développement du banditisme et de la criminalité",
-            "L'absence de viabilisation des lotissements",
-            "La spéculation foncière"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Délinquance, banditisme, criminalité et VIH SIDA forment la rubrique des pathologies sociales."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la leçon range le banditisme et la criminalité parmi les pathologies sociales urbaines."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p07_q6",
@@ -2034,13 +2006,13 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "• Gouvernance urbaine : gestion participative de la cité impliquant trois types d'acteurs.\nCe sont les autorités publiques, le secteur privé et la société civile.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q1",
-            "type": "mcq",
-            "prompt": "La gouvernance urbaine implique quels acteurs ?",
+            "type": "fill_words",
+            "prompt": "La gouvernance urbaine implique les autorités publiques, le secteur ___ et la société civile.",
             "options": [
-              "Les autorités publiques, le secteur privé et la société civile",
-              "Les seules autorités publiques",
-              "Les seuls chefs de quartier",
-              "Les seules entreprises étrangères"
+              "privé",
+              "militaire",
+              "agricole",
+              "religieux"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Trois acteurs : autorités publiques, secteur privé, société civile."
@@ -2076,16 +2048,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Le financement du développement urbain durable suppose le transfert effectif des compétences aux collectivités territoriales par le pouvoir central.\nSans compétences ni moyens, les communes ne peuvent gérer durablement la ville.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q3",
-            "type": "mcq",
-            "prompt": "Le transfert des compétences se fait :",
+            "type": "true_false",
+            "prompt": "Le transfert des compétences se fait des communes vers le pouvoir central.",
             "options": [
-              "Des communes vers le pouvoir central",
-              "Du secteur privé vers l'État",
-              "Du pouvoir central vers les collectivités territoriales",
-              "Des citadins vers les ambassades"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est un transfert du pouvoir central vers les collectivités territoriales, dit effectif par la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il se fait du pouvoir central vers les collectivités territoriales."
           }
         },
         {
@@ -2139,15 +2109,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
           "paragraphText": "Exemple de définition : la ville durable est la ville intelligente, productrice et inclusive, c'est-à-dire la ville verte et résiliente.\nDans la ville inclusive, chaque citoyen dispose des services sociaux de base : école, santé, espaces culturels et sportifs.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q6",
-            "type": "mcq",
-            "prompt": "La ville inclusive, composante de la ville durable, garantit à chaque citoyen :",
+            "type": "fill_words",
+            "prompt": "La ville ___ garantit à chaque citoyen tous les services sociaux de base : école, santé, espaces culturels et sportifs.",
             "options": [
-              "Uniquement un logement précaire",
-              "Uniquement des routes bitumées",
-              "Tous les services sociaux de base : école, santé, espaces culturels et sportifs",
-              "Aucun service particulier"
+              "inclusive",
+              "précaire",
+              "fermée",
+              "coloniale"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "École, santé, espaces culturels et sportifs : c'est le contenu de la ville inclusive selon le ministre cité."
           }
         },
@@ -2187,13 +2157,13 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
       "exercises": [
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q1",
-          "type": "mcq",
-          "prompt": "La gouvernance urbaine implique quels acteurs ?",
+          "type": "fill_words",
+          "prompt": "La gouvernance urbaine implique les autorités publiques, le secteur ___ et la société civile.",
           "options": [
-            "Les autorités publiques, le secteur privé et la société civile",
-            "Les seules autorités publiques",
-            "Les seuls chefs de quartier",
-            "Les seules entreprises étrangères"
+            "privé",
+            "militaire",
+            "agricole",
+            "religieux"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Trois acteurs : autorités publiques, secteur privé, société civile."
@@ -2213,16 +2183,14 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q3",
-          "type": "mcq",
-          "prompt": "Le transfert des compétences se fait :",
+          "type": "true_false",
+          "prompt": "Le transfert des compétences se fait des communes vers le pouvoir central.",
           "options": [
-            "Des communes vers le pouvoir central",
-            "Du secteur privé vers l'État",
-            "Du pouvoir central vers les collectivités territoriales",
-            "Des citadins vers les ambassades"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est un transfert du pouvoir central vers les collectivités territoriales, dit effectif par la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il se fait du pouvoir central vers les collectivités territoriales."
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q4",
@@ -2252,15 +2220,15 @@ export const GEO_1ERE_T2_L01_URBANISATION_PAYS_EN_DEVELOPPEMENT: CurriculumChapt
         },
         {
           "id": "premiere_hg_geographie_t2_l01_urbanisation_pays_en_developpement_p08_q6",
-          "type": "mcq",
-          "prompt": "La ville inclusive, composante de la ville durable, garantit à chaque citoyen :",
+          "type": "fill_words",
+          "prompt": "La ville ___ garantit à chaque citoyen tous les services sociaux de base : école, santé, espaces culturels et sportifs.",
           "options": [
-            "Uniquement un logement précaire",
-            "Uniquement des routes bitumées",
-            "Tous les services sociaux de base : école, santé, espaces culturels et sportifs",
-            "Aucun service particulier"
+            "inclusive",
+            "précaire",
+            "fermée",
+            "coloniale"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "École, santé, espaces culturels et sportifs : c'est le contenu de la ville inclusive selon le ministre cité."
         },
         {
