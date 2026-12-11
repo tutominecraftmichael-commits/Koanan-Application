@@ -848,7 +848,7 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
       "order": 4,
       "title": "Machiavel : le Prince et la conservation du pouvoir",
       "summary": "Présenter Machiavel et sa thèse : contraint de maintenir ses États, le Prince doit savoir entrer dans le mal si nécessaire et cultiver les apparences.",
-      "conceptExplanation": "Nicolas Machiavel (1469-1527) est né à Florence, ville italienne, à une époque où l'Italie est déchirée par les batailles que se livrent ses multiples principautés. Devenu secrétaire de la Seconde Chancellerie (ministère des Affaires étrangères), il voyage beaucoup, étudie et compare les gouvernements des autres cités. Emprisonné par les Médicis, il écrit dans sa prison son œuvre majeure : Le Prince, ouvrage de philosophie de l'histoire, d'anthropologie et de philosophie politique.\nDans le texte (Le Prince, chapitre XVIII), un prince, surtout quand il est nouveau, ne peut observer toutes les conditions par lesquelles on est estimé homme de bien : il est souvent contraint, pour maintenir ses États, d'agir contre sa parole, contre la charité, contre l'humanité, contre la religion. Il doit avoir l'entendement prêt à tourner selon le vent de la fortune et le changement des circonstances, ne pas s'éloigner du bien s'il peut, mais savoir entrer dans le mal s'il y a nécessité.\nLe Prince doit aussi prendre soin de sembler posséder cinq qualités : miséricorde, fidélité, intégrité, humanité et religion, cette dernière étant la plus nécessaire à paraître. Les hommes jugent plutôt avec les yeux qu'avec les mains, car chacun a occasion de voir, mais de tâter, bien peu.\nLe Prince désigne le souverain, celui qui exerce le pouvoir et incarne l'État ; le terme État a été créé par Machiavel pour désigner l'institution du pouvoir souverain. Position de l'auteur : la conservation du pouvoir politique et le maintien de l'ordre social placent le souverain au-dessus de toutes considérations sentimentales et valeurs morales.",
+      "conceptExplanation": "Nicolas Machiavel (1469-1527) est né à Florence, ville italienne, à une époque où l'Italie est déchirée par les batailles que se livrent ses multiples principautés. Devenu secrétaire de la Seconde Chancellerie (ministère des Affaires étrangères), il voyage beaucoup, étudie et compare les gouvernements des autres cités. Emprisonné par les Médicis, puis exilé à la campagne, il écrit en exil son œuvre majeure : Le Prince, ouvrage de philosophie de l'histoire, d'anthropologie et de philosophie politique.\nDans le texte (Le Prince, chapitre XVIII), un prince, surtout quand il est nouveau, ne peut observer toutes les conditions par lesquelles on est estimé homme de bien : il est souvent contraint, pour maintenir ses États, d'agir contre sa parole, contre la charité, contre l'humanité, contre la religion. Il doit avoir l'entendement prêt à tourner selon le vent de la fortune et le changement des circonstances, ne pas s'éloigner du bien s'il peut, mais savoir entrer dans le mal s'il y a nécessité.\nLe Prince doit aussi prendre soin de sembler posséder cinq qualités : miséricorde, fidélité, intégrité, humanité et religion, cette dernière étant la plus nécessaire à paraître. Les hommes jugent plutôt avec les yeux qu'avec les mains, car chacun a occasion de voir, mais de tâter, bien peu.\nLe Prince désigne le souverain, celui qui exerce le pouvoir et incarne l'État ; le terme État a été créé par Machiavel pour désigner l'institution du pouvoir souverain. Position de l'auteur : la conservation du pouvoir politique et le maintien de l'ordre social placent le souverain au-dessus de toutes considérations sentimentales et valeurs morales.",
       "keyRule": "Pour maintenir ses États, le Prince ne s'éloigne pas du bien s'il peut, mais sait entrer dans le mal s'il y a nécessité, et soigne ses apparences.",
       "formulas": [],
       "workedExample": {
@@ -869,19 +869,19 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "stepTitle": "Nicolas Machiavel et Le Prince",
           "stepTheme": "Nicolas Machiavel et Le Prince",
           "stepBadge": "Nicolas Machiavel et Le Prince",
-          "paragraphText": "Nicolas Machiavel (1469-1527), né à Florence, fut secrétaire de la Seconde Chancellerie et voyagea pour étudier et comparer les gouvernements.\nEmprisonné par les Médicis, il écrit dans sa prison son œuvre majeure, Le Prince, ouvrage de philosophie politique, de philosophie de l'histoire et d'anthropologie.",
+          "paragraphText": "Nicolas Machiavel (1469-1527), né à Florence, fut secrétaire de la Seconde Chancellerie et voyagea pour étudier et comparer les gouvernements.\nEmprisonné par les Médicis, puis exilé à la campagne, il écrit en exil son œuvre majeure, Le Prince, ouvrage de philosophie politique, de philosophie de l'histoire et d'anthropologie.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q1",
             "type": "mcq",
             "prompt": "Le Prince de Machiavel a été écrit :",
             "options": [
               "À Athènes, après la mort de Socrate",
-              "Dans sa prison, après son emprisonnement par les Médicis",
+              "En exil, après son emprisonnement par les Médicis",
               "À Königsberg, sa ville natale",
               "Dans l'école appelée Académie"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la présentation de l'auteur dans la leçon : emprisonné par les Médicis, Machiavel rédige Le Prince."
+            "explanation": "Emprisonné par les Médicis en 1513, puis libéré et exilé dans sa propriété près de Florence, Machiavel y rédige Le Prince."
           }
         },
         {
@@ -1025,12 +1025,12 @@ export const PHILO_1ERE_L07_MOYEN_AGE_RENAISSANCE: CurriculumChapter = {
           "prompt": "Le Prince de Machiavel a été écrit :",
           "options": [
             "À Athènes, après la mort de Socrate",
-            "Dans sa prison, après son emprisonnement par les Médicis",
+            "En exil, après son emprisonnement par les Médicis",
             "À Königsberg, sa ville natale",
             "Dans l'école appelée Académie"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la présentation de l'auteur dans la leçon : emprisonné par les Médicis, Machiavel rédige Le Prince."
+          "explanation": "Emprisonné par les Médicis en 1513, puis libéré et exilé dans sa propriété près de Florence, Machiavel y rédige Le Prince."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l07_moyen_age_renaissance_p04_q2",
