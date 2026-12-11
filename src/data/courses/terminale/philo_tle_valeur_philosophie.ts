@@ -45,15 +45,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "• Philosophie : du grec philo (aimer) et sophia (sagesse), donc « amour de la sagesse ».\nLa tradition attribue ce mot à Pythagore de Samos (VIe siècle av. J.-C.).\nLe philosophe ne possède pas la sagesse : il la cherche.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_q1",
-            "type": "mcq",
-            "prompt": "Que signifie étymologiquement le mot « philosophie » ?",
+            "type": "fill_words",
+            "prompt": "Étymologiquement, le mot « philosophie » signifie amour de la ___.",
             "options": [
-              "Science de la nature",
-              "Art de bien parler",
-              "Amour de la sagesse",
-              "Connaissance de Dieu"
+              "sagesse",
+              "nature",
+              "parole"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Philo = aimer, sophia = sagesse."
           }
         },
@@ -87,15 +86,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "• Raison : faculté de connaître, de juger et d'agir selon des principes.\nElle vient du grec logos (discours cohérent, sensé) et du latin ratio (calcul).",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_q3",
-            "type": "mcq",
-            "prompt": "De quels mots le mot « raison » est-il rapproché ?",
+            "type": "fill_words",
+            "prompt": "Le mot « raison » est rapproché du grec logos et du latin ___.",
             "options": [
-              "Du grec muthos et du latin fabula",
-              "Du grec sophia et du latin religio",
-              "Du grec techné et du latin ars",
-              "Du grec logos et du latin ratio"
+              "ratio",
+              "fabula",
+              "ars"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Logos : discours cohérent ; ratio : calcul."
           }
         },
@@ -150,16 +148,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Le philosophe n'est pas un sage qui sait tout : il aime et cherche la sagesse.\nLa philosophie est une « quête perpétuelle », jamais un savoir achevé.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est fausse ?",
+            "type": "true_false",
+            "prompt": "Le philosophe possède déjà toute la sagesse.",
             "options": [
-              "La philosophie est une quête de vérité",
-              "La philosophie utilise la raison",
-              "La philosophie examine les opinions",
-              "Le philosophe possède déjà toute la sagesse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le philosophe cherche la sagesse ; il ne la possède pas."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le philosophe aime et recherche la sagesse ; il ne la possède pas. La philosophie est une quête de vérité."
           }
         },
         {
@@ -198,15 +194,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_q1",
-          "type": "mcq",
-          "prompt": "Que signifie étymologiquement le mot « philosophie » ?",
+          "type": "fill_words",
+          "prompt": "Étymologiquement, le mot « philosophie » signifie amour de la ___.",
           "options": [
-            "Science de la nature",
-            "Art de bien parler",
-            "Amour de la sagesse",
-            "Connaissance de Dieu"
+            "sagesse",
+            "nature",
+            "parole"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Philo = aimer, sophia = sagesse."
         },
         {
@@ -224,15 +219,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_q3",
-          "type": "mcq",
-          "prompt": "De quels mots le mot « raison » est-il rapproché ?",
+          "type": "fill_words",
+          "prompt": "Le mot « raison » est rapproché du grec logos et du latin ___.",
           "options": [
-            "Du grec muthos et du latin fabula",
-            "Du grec sophia et du latin religio",
-            "Du grec techné et du latin ars",
-            "Du grec logos et du latin ratio"
+            "ratio",
+            "fabula",
+            "ars"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Logos : discours cohérent ; ratio : calcul."
         },
         {
@@ -263,16 +257,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est fausse ?",
+          "type": "true_false",
+          "prompt": "Le philosophe possède déjà toute la sagesse.",
           "options": [
-            "La philosophie est une quête de vérité",
-            "La philosophie utilise la raison",
-            "La philosophie examine les opinions",
-            "Le philosophe possède déjà toute la sagesse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le philosophe cherche la sagesse ; il ne la possède pas."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le philosophe aime et recherche la sagesse ; il ne la possède pas. La philosophie est une quête de vérité."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p01_relier",
@@ -348,15 +340,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Le mythe est produit par l'imagination, faculté qui forme ou invente des images.\nIl s'exprime par des symboles, des signes et des images, plutôt que par des démonstrations.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_q2",
-            "type": "mcq",
-            "prompt": "Quelle faculté produit le mythe ?",
+            "type": "fill_words",
+            "prompt": "Le mythe est produit par l’___.",
             "options": [
-              "Le calcul",
-              "La perception seule",
-              "L'imagination",
-              "La mémoire seule"
+              "imagination",
+              "expérience",
+              "induction"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le mythe est un récit imaginaire et symbolique."
           }
         },
@@ -411,15 +402,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Le mythe repose sur la croyance : on adhère au récit sans exiger de démonstration.\nC'est pourquoi on le retrouve souvent dans les religions.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_q5",
-            "type": "mcq",
-            "prompt": "Sur quoi repose l'adhésion au mythe ?",
+            "type": "fill_words",
+            "prompt": "L’adhésion au mythe repose sur la ___.",
             "options": [
-              "Sur la démonstration",
-              "Sur la croyance",
-              "Sur l'expérimentation",
-              "Sur le calcul"
+              "croyance",
+              "démonstration",
+              "mesure"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La raison exige des preuves ; le mythe demande d'y croire."
           }
         },
@@ -432,16 +422,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Le mythe n'est ni une simple histoire pour amuser les enfants, ni une « affaire de sauvages ».\nC'est une manière sérieuse de penser et d'expliquer le monde, présente dans toutes les cultures.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi est-il faux de dire que le mythe est un conte pour enfants ?",
+            "type": "true_false",
+            "prompt": "Le mythe n’est pas un simple conte pour enfants : il cherche sérieusement à expliquer le monde.",
             "options": [
-              "Parce qu'il cherche sérieusement à expliquer le monde",
-              "Parce qu'il est toujours vrai",
-              "Parce qu'il est démontré scientifiquement",
-              "Parce qu'il n'existe qu'en Grèce"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le mythe a une fonction d'explication et de transmission."
+            "explanation": "Vrai : le mythe est inhérent à la culture et aux croyances des peuples."
           }
         },
         {
@@ -493,15 +481,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_q2",
-          "type": "mcq",
-          "prompt": "Quelle faculté produit le mythe ?",
+          "type": "fill_words",
+          "prompt": "Le mythe est produit par l’___.",
           "options": [
-            "Le calcul",
-            "La perception seule",
-            "L'imagination",
-            "La mémoire seule"
+            "imagination",
+            "expérience",
+            "induction"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le mythe est un récit imaginaire et symbolique."
         },
         {
@@ -532,29 +519,26 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_q5",
-          "type": "mcq",
-          "prompt": "Sur quoi repose l'adhésion au mythe ?",
+          "type": "fill_words",
+          "prompt": "L’adhésion au mythe repose sur la ___.",
           "options": [
-            "Sur la démonstration",
-            "Sur la croyance",
-            "Sur l'expérimentation",
-            "Sur le calcul"
+            "croyance",
+            "démonstration",
+            "mesure"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La raison exige des preuves ; le mythe demande d'y croire."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi est-il faux de dire que le mythe est un conte pour enfants ?",
+          "type": "true_false",
+          "prompt": "Le mythe n’est pas un simple conte pour enfants : il cherche sérieusement à expliquer le monde.",
           "options": [
-            "Parce qu'il cherche sérieusement à expliquer le monde",
-            "Parce qu'il est toujours vrai",
-            "Parce qu'il est démontré scientifiquement",
-            "Parce qu'il n'existe qu'en Grèce"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le mythe a une fonction d'explication et de transmission."
+          "explanation": "Vrai : le mythe est inhérent à la culture et aux croyances des peuples."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p02_relier",
@@ -610,13 +594,12 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "La raison se rapporte au réel pour expliquer et juger.\nLe mythe vient de l'imagination, qui produit des images dépassant ou contredisant le réel.\nPascal (Pensées) appelle l'imagination « maîtresse d'erreur et de fausseté ».",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_q1",
-            "type": "mcq",
-            "prompt": "Comment Pascal qualifie-t-il l'imagination ?",
+            "type": "fill_words",
+            "prompt": "Pascal qualifie l’imagination de « maîtresse d’erreur et de ___ ».",
             "options": [
-              "Maîtresse d'erreur et de fausseté",
-              "Puissance de bien juger",
-              "Enfance de l'esprit",
-              "Première forme du logos"
+              "fausseté",
+              "vérité",
+              "sagesse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Pascal, l'imagination trompe la raison."
@@ -631,16 +614,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Auguste Comte (Cours de philosophie positive) :\n• état théologique : on explique par des dieux ;\n• état métaphysique : par des forces abstraites ;\n• état positif : par des lois scientifiques vérifiées.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans quel ordre l'esprit passe-t-il selon la loi des trois états ?",
+            "type": "true_false",
+            "prompt": "Selon la loi des trois états d’Auguste Comte, l’esprit passe de l’état positif à l’état métaphysique, puis à l’état théologique.",
             "options": [
-              "Positif, métaphysique, théologique",
-              "Théologique, métaphysique, positif",
-              "Métaphysique, théologique, positif",
-              "Théologique, positif, métaphysique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'esprit humain progresse vers l'état positif ou scientifique."
+            "explanation": "Faux : l’ordre est inverse ; l’esprit passe de l’état théologique à l’état métaphysique, puis à l’état positif."
           }
         },
         {
@@ -652,15 +633,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Pour Comte, l'explication mythique appartient à l'état théologique : c'est « l'enfance de l'esprit ».\nLe positivisme juge le mythe dépassé, prélogique, sans rigueur.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour Auguste Comte, à quoi correspond le mythe ?",
+            "type": "fill_words",
+            "prompt": "Pour Auguste Comte, le mythe correspond à l’___ de l’esprit.",
             "options": [
-              "À la maturité de l'esprit",
-              "À l'état positif",
-              "À l'enfance de l'esprit",
-              "À la sagesse parfaite"
+              "enfance",
+              "âge adulte",
+              "éternité"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le mythe relève de l'état théologique, le premier stade."
           }
         },
@@ -763,41 +743,37 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_q1",
-          "type": "mcq",
-          "prompt": "Comment Pascal qualifie-t-il l'imagination ?",
+          "type": "fill_words",
+          "prompt": "Pascal qualifie l’imagination de « maîtresse d’erreur et de ___ ».",
           "options": [
-            "Maîtresse d'erreur et de fausseté",
-            "Puissance de bien juger",
-            "Enfance de l'esprit",
-            "Première forme du logos"
+            "fausseté",
+            "vérité",
+            "sagesse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Pascal, l'imagination trompe la raison."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans quel ordre l'esprit passe-t-il selon la loi des trois états ?",
+          "type": "true_false",
+          "prompt": "Selon la loi des trois états d’Auguste Comte, l’esprit passe de l’état positif à l’état métaphysique, puis à l’état théologique.",
           "options": [
-            "Positif, métaphysique, théologique",
-            "Théologique, métaphysique, positif",
-            "Métaphysique, théologique, positif",
-            "Théologique, positif, métaphysique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'esprit humain progresse vers l'état positif ou scientifique."
+          "explanation": "Faux : l’ordre est inverse ; l’esprit passe de l’état théologique à l’état métaphysique, puis à l’état positif."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour Auguste Comte, à quoi correspond le mythe ?",
+          "type": "fill_words",
+          "prompt": "Pour Auguste Comte, le mythe correspond à l’___ de l’esprit.",
           "options": [
-            "À la maturité de l'esprit",
-            "À l'état positif",
-            "À l'enfance de l'esprit",
-            "À la sagesse parfaite"
+            "enfance",
+            "âge adulte",
+            "éternité"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le mythe relève de l'état théologique, le premier stade."
         },
         {
@@ -892,13 +868,12 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Jean-Pierre Vernant : le mythe est « comme une ébauche de discours rationnel : à travers ses fables, on percevait le premier balbutiement du logos ».\nLe mythe est donc déjà un effort pour comprendre.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_q1",
-            "type": "mcq",
-            "prompt": "Pour Jean-Pierre Vernant, qu'est-ce que le mythe ?",
+            "type": "fill_words",
+            "prompt": "Pour Jean-Pierre Vernant, le mythe est une ___ de discours rationnel.",
             "options": [
-              "Une ébauche de discours rationnel",
-              "L'ennemi de la raison",
-              "Un pur divertissement",
-              "Une science achevée"
+              "ébauche",
+              "négation",
+              "parodie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le mythe est le premier balbutiement du logos."
@@ -913,15 +888,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Georges Gusdorf (Mythe et métaphysique, 1953) : « La philosophie naît par épuration du mythe ».\nLa philosophie garde la question du mythe, mais la débarrasse de l'imaginaire débordant.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_q2",
-            "type": "mcq",
-            "prompt": "Selon Gusdorf, comment naît la philosophie ?",
+            "type": "fill_words",
+            "prompt": "Selon Gusdorf, la philosophie naît par ___ du mythe.",
             "options": [
-              "Par rejet total de toute question",
-              "Par épuration du mythe",
-              "Par la technique",
-              "Par la seule expérience"
+              "épuration",
+              "oubli",
+              "copie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La philosophie raffine le discours mythique."
           }
         },
@@ -997,16 +971,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Dans Le Banquet, le mythe de l'androgyne est raconté par le personnage d'Aristophane, le poète comique.\nC'est bien un mythe du dialogue de Platon, mais il ne faut pas le présenter comme la thèse de Socrate. Il explique l'origine du désir : chacun cherche sa moitié perdue.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_q6",
-            "type": "mcq",
-            "prompt": "Que permet d'expliquer le mythe de l'androgyne ?",
+            "type": "true_false",
+            "prompt": "Chez Platon, le mythe de l’androgyne explique l’origine du désir amoureux.",
             "options": [
-              "La théorie des Idées",
-              "Le jugement des âmes",
-              "L'origine du désir amoureux",
-              "La loi des trois états"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Coupés en deux, les êtres humains cherchent leur moitié : c'est le désir."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Platon se sert aussi de l’allégorie de la caverne pour la connaissance et du mythe d’Er pour la transmigration des âmes."
           }
         },
         {
@@ -1045,28 +1017,26 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_q1",
-          "type": "mcq",
-          "prompt": "Pour Jean-Pierre Vernant, qu'est-ce que le mythe ?",
+          "type": "fill_words",
+          "prompt": "Pour Jean-Pierre Vernant, le mythe est une ___ de discours rationnel.",
           "options": [
-            "Une ébauche de discours rationnel",
-            "L'ennemi de la raison",
-            "Un pur divertissement",
-            "Une science achevée"
+            "ébauche",
+            "négation",
+            "parodie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le mythe est le premier balbutiement du logos."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_q2",
-          "type": "mcq",
-          "prompt": "Selon Gusdorf, comment naît la philosophie ?",
+          "type": "fill_words",
+          "prompt": "Selon Gusdorf, la philosophie naît par ___ du mythe.",
           "options": [
-            "Par rejet total de toute question",
-            "Par épuration du mythe",
-            "Par la technique",
-            "Par la seule expérience"
+            "épuration",
+            "oubli",
+            "copie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La philosophie raffine le discours mythique."
         },
         {
@@ -1110,16 +1080,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_q6",
-          "type": "mcq",
-          "prompt": "Que permet d'expliquer le mythe de l'androgyne ?",
+          "type": "true_false",
+          "prompt": "Chez Platon, le mythe de l’androgyne explique l’origine du désir amoureux.",
           "options": [
-            "La théorie des Idées",
-            "Le jugement des âmes",
-            "L'origine du désir amoureux",
-            "La loi des trois états"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Coupés en deux, les êtres humains cherchent leur moitié : c'est le désir."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Platon se sert aussi de l’allégorie de la caverne pour la connaissance et du mythe d’Er pour la transmigration des âmes."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p04_relier",
@@ -1174,15 +1142,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Aristote (Métaphysique, livre A) : « Ce fut pour échapper à l'ignorance que les premiers philosophes se livrèrent à la philosophie ».\nL'étonnement pousse à chercher à comprendre.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q1",
-            "type": "mcq",
-            "prompt": "Selon Aristote, pourquoi les premiers philosophes ont-ils philosophé ?",
+            "type": "fill_words",
+            "prompt": "Selon Aristote, les premiers philosophes ont philosophé pour échapper à l’___.",
             "options": [
-              "Pour devenir riches",
-              "Pour gouverner",
-              "Pour échapper à l'ignorance",
-              "Pour fabriquer des machines"
+              "ignorance",
+              "impôt",
+              "armée"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La philosophie naît du désir de savoir."
           }
         },
@@ -1195,16 +1162,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Bertrand Russell (Problèmes de philosophie) : « Celui qui n'a aucune teinture de philosophie traverse l'existence, emprisonné dans les préjugés qui lui viennent du sens commun ».",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q2",
-            "type": "mcq",
-            "prompt": "Selon Russell, que devient celui qui ignore la philosophie ?",
+            "type": "true_false",
+            "prompt": "Selon Russell, celui qui ignore la philosophie est plus libre que les autres.",
             "options": [
-              "Prisonnier des préjugés du sens commun",
-              "Plus libre que les autres",
-              "Plus heureux que les philosophes",
-              "Un savant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La philosophie libère l'esprit des opinions non examinées."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : selon Russell, il reste prisonnier des préjugés du sens commun."
           }
         },
         {
@@ -1258,15 +1223,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Kant (Logique) résume la philosophie en quatre questions : Que puis-je savoir ? Que dois-je faire ? Que m'est-il permis d'espérer ? Qu'est-ce que l'homme ?\nLes trois premières se ramènent à la dernière : la philosophie est une anthropologie.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q5",
-            "type": "mcq",
-            "prompt": "À quelle question Kant ramène-t-il toute la philosophie ?",
+            "type": "fill_words",
+            "prompt": "Kant ramène toute la philosophie à la question : qu’est-ce que l’___ ?",
             "options": [
-              "Qu'est-ce que la nature ?",
-              "Qu'est-ce que l'homme ?",
-              "Dieu existe-t-il ?",
-              "Qu'est-ce que la matière ?"
+              "homme",
+              "univers",
+              "argent"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Savoir, devoir et espérance concernent tous l'homme."
           }
         },
@@ -1327,29 +1291,26 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q1",
-          "type": "mcq",
-          "prompt": "Selon Aristote, pourquoi les premiers philosophes ont-ils philosophé ?",
+          "type": "fill_words",
+          "prompt": "Selon Aristote, les premiers philosophes ont philosophé pour échapper à l’___.",
           "options": [
-            "Pour devenir riches",
-            "Pour gouverner",
-            "Pour échapper à l'ignorance",
-            "Pour fabriquer des machines"
+            "ignorance",
+            "impôt",
+            "armée"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La philosophie naît du désir de savoir."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q2",
-          "type": "mcq",
-          "prompt": "Selon Russell, que devient celui qui ignore la philosophie ?",
+          "type": "true_false",
+          "prompt": "Selon Russell, celui qui ignore la philosophie est plus libre que les autres.",
           "options": [
-            "Prisonnier des préjugés du sens commun",
-            "Plus libre que les autres",
-            "Plus heureux que les philosophes",
-            "Un savant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La philosophie libère l'esprit des opinions non examinées."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : selon Russell, il reste prisonnier des préjugés du sens commun."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q3",
@@ -1379,15 +1340,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p05_q5",
-          "type": "mcq",
-          "prompt": "À quelle question Kant ramène-t-il toute la philosophie ?",
+          "type": "fill_words",
+          "prompt": "Kant ramène toute la philosophie à la question : qu’est-ce que l’___ ?",
           "options": [
-            "Qu'est-ce que la nature ?",
-            "Qu'est-ce que l'homme ?",
-            "Dieu existe-t-il ?",
-            "Qu'est-ce que la matière ?"
+            "homme",
+            "univers",
+            "argent"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Savoir, devoir et espérance concernent tous l'homme."
         },
         {
@@ -1498,16 +1458,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Aristote (Métaphysique) : les premiers philosophes cherchaient le savoir « en vue de connaître et non pour une fin utilitaire ».\nCe caractère désintéressé peut faire paraître la philosophie superflue.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel argument montre que la philosophie peut paraître superflue ?",
+            "type": "true_false",
+            "prompt": "La philosophie peut paraître superflue, car elle cherche le savoir pour lui-même, sans fin utilitaire.",
             "options": [
-              "Elle fabrique des machines",
-              "Elle soigne les maladies",
-              "Elle produit de la nourriture",
-              "Elle cherche le savoir pour lui-même, sans fin utilitaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un savoir sans utilité immédiate peut sembler un luxe."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est l’argument de ceux qui la jugent un luxe ; elle éclaire pourtant les fins de l’action et aide à vivre."
           }
         },
         {
@@ -1519,15 +1477,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Marx (Thèses sur Feuerbach, 11e thèse) : « Les philosophes n'ont fait qu'interpréter le monde de diverses manières ; ce qui importe, c'est de le transformer ».\nLa philosophie paraît abstraite face aux solutions concrètes de la technoscience.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_q4",
-            "type": "mcq",
-            "prompt": "Que reproche Marx aux philosophes ?",
+            "type": "fill_words",
+            "prompt": "Marx reproche aux philosophes d’avoir seulement interprété le monde au lieu de le ___.",
             "options": [
-              "D'avoir trop agi",
-              "D'avoir inventé la technique",
-              "D'avoir seulement interprété le monde au lieu de le transformer",
-              "D'avoir refusé la raison"
+              "transformer",
+              "décrire",
+              "quitter"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Marx, l'essentiel est l'action qui change le monde."
           }
         },
@@ -1540,15 +1497,14 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
           "paragraphText": "Descartes (lettre-préface des Principes de la philosophie) : « C'est proprement avoir les yeux fermés, sans tâcher jamais de les ouvrir, que de vivre sans philosopher ».\nIl ajoute que c'est un bien pour un peuple d'avoir de vrais philosophes.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_q5",
-            "type": "mcq",
-            "prompt": "Selon Descartes, vivre sans philosopher, c'est…",
+            "type": "fill_words",
+            "prompt": "Selon Descartes, vivre sans philosopher, c’est avoir les yeux ___.",
             "options": [
-              "Vivre plus heureux",
-              "Avoir les yeux fermés",
-              "Être plus libre",
-              "Être un savant"
+              "fermés",
+              "ouverts",
+              "rouges"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La philosophie ouvre les yeux de l'esprit."
           }
         },
@@ -1635,41 +1591,37 @@ export const PHILO_TLE_L07_VALEUR_PHILOSOPHIE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel argument montre que la philosophie peut paraître superflue ?",
+          "type": "true_false",
+          "prompt": "La philosophie peut paraître superflue, car elle cherche le savoir pour lui-même, sans fin utilitaire.",
           "options": [
-            "Elle fabrique des machines",
-            "Elle soigne les maladies",
-            "Elle produit de la nourriture",
-            "Elle cherche le savoir pour lui-même, sans fin utilitaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un savoir sans utilité immédiate peut sembler un luxe."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est l’argument de ceux qui la jugent un luxe ; elle éclaire pourtant les fins de l’action et aide à vivre."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_q4",
-          "type": "mcq",
-          "prompt": "Que reproche Marx aux philosophes ?",
+          "type": "fill_words",
+          "prompt": "Marx reproche aux philosophes d’avoir seulement interprété le monde au lieu de le ___.",
           "options": [
-            "D'avoir trop agi",
-            "D'avoir inventé la technique",
-            "D'avoir seulement interprété le monde au lieu de le transformer",
-            "D'avoir refusé la raison"
+            "transformer",
+            "décrire",
+            "quitter"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Marx, l'essentiel est l'action qui change le monde."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l02_valeur_philosophie_p06_q5",
-          "type": "mcq",
-          "prompt": "Selon Descartes, vivre sans philosopher, c'est…",
+          "type": "fill_words",
+          "prompt": "Selon Descartes, vivre sans philosopher, c’est avoir les yeux ___.",
           "options": [
-            "Vivre plus heureux",
-            "Avoir les yeux fermés",
-            "Être plus libre",
-            "Être un savant"
+            "fermés",
+            "ouverts",
+            "rouges"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La philosophie ouvre les yeux de l'esprit."
         },
         {
