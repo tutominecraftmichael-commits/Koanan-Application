@@ -66,15 +66,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Propriété : l’exposé vise deux objectifs à la fois.\n• Évaluer l’aptitude à communiquer à l’oral\n• Vérifier le niveau de maîtrise de la lecture méthodique",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q2",
-            "type": "mcq",
-            "prompt": "L’exposé oral vise notamment à vérifier :",
+            "type": "fill_words",
+            "prompt": "L’exposé oral de français vérifie notamment la maîtrise de la lecture ___.",
             "options": [
-              "La vitesse d’écriture du candidat",
-              "Son niveau de maîtrise de la lecture méthodique",
-              "Sa mémoire des dates historiques",
-              "Sa connaissance d’autres langues"
+              "méthodique",
+              "rapide",
+              "silencieuse"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Communication orale et lecture méthodique : les deux visées de l’épreuve."
           }
         },
@@ -108,16 +107,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : préparer l’oral comme une simple récitation du cours.\nL’examinateur attend une lecture méthodique du texte tiré et des réponses argumentées, pas un texte appris par cœur.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q4",
-            "type": "mcq",
-            "prompt": "Préparer l’oral comme une récitation est insuffisant car l’épreuve demande :",
+            "type": "true_false",
+            "prompt": "Préparer l’oral de français comme une récitation apprise par cœur est insuffisant.",
             "options": [
-              "Uniquement de la mémorisation",
-              "Une lecture méthodique : situer, hypothèse, vérification, bilan",
-              "De parler le plus vite possible",
-              "De connaître tous les livres du programme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les habiletés listées dépassent largement la récitation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’épreuve demande une lecture méthodique : situer le texte, formuler une hypothèse, la vérifier, faire un bilan."
           }
         },
         {
@@ -129,15 +126,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Exemple : deux extraits de théâtre servent à s’entraîner.\n• « Le procès », Beaumarchais, Le Mariage de Figaro, acte III, scène 15, 1784\n• « La révolte », Marivaux, L’Île des esclaves, acte I, scène 1, 1725",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces extraits de théâtre date de 1784 ?",
+            "type": "fill_words",
+            "prompt": "« Le procès » est un extrait du Mariage de Figaro de ___, pièce de 1784.",
             "options": [
-              "« La révolte » de Marivaux",
-              "« Le procès », extrait du Mariage de Figaro de Beaumarchais",
-              "Un poème de Victor Hugo",
-              "Un extrait de L’Île des esclaves"
+              "Beaumarchais",
+              "Marivaux",
+              "Molière"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Le procès » est un extrait du Mariage de Figaro de Beaumarchais ; « La révolte » est tiré de L’Île des esclaves de Marivaux."
           }
         },
@@ -190,15 +186,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q2",
-          "type": "mcq",
-          "prompt": "L’exposé oral vise notamment à vérifier :",
+          "type": "fill_words",
+          "prompt": "L’exposé oral de français vérifie notamment la maîtrise de la lecture ___.",
           "options": [
-            "La vitesse d’écriture du candidat",
-            "Son niveau de maîtrise de la lecture méthodique",
-            "Sa mémoire des dates historiques",
-            "Sa connaissance d’autres langues"
+            "méthodique",
+            "rapide",
+            "silencieuse"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Communication orale et lecture méthodique : les deux visées de l’épreuve."
         },
         {
@@ -216,28 +211,25 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q4",
-          "type": "mcq",
-          "prompt": "Préparer l’oral comme une récitation est insuffisant car l’épreuve demande :",
+          "type": "true_false",
+          "prompt": "Préparer l’oral de français comme une récitation apprise par cœur est insuffisant.",
           "options": [
-            "Uniquement de la mémorisation",
-            "Une lecture méthodique : situer, hypothèse, vérification, bilan",
-            "De parler le plus vite possible",
-            "De connaître tous les livres du programme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les habiletés listées dépassent largement la récitation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’épreuve demande une lecture méthodique : situer le texte, formuler une hypothèse, la vérifier, faire un bilan."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p01_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces extraits de théâtre date de 1784 ?",
+          "type": "fill_words",
+          "prompt": "« Le procès » est un extrait du Mariage de Figaro de ___, pièce de 1784.",
           "options": [
-            "« La révolte » de Marivaux",
-            "« Le procès », extrait du Mariage de Figaro de Beaumarchais",
-            "Un poème de Victor Hugo",
-            "Un extrait de L’Île des esclaves"
+            "Beaumarchais",
+            "Marivaux",
+            "Molière"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Le procès » est un extrait du Mariage de Figaro de Beaumarchais ; « La révolte » est tiré de L’Île des esclaves de Marivaux."
         },
         {
@@ -294,16 +286,15 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Liste des textes : document des textes étudiés en classe, signé par le professeur de français et par le chef d’établissement.\nLes candidats libres la retirent à la DRENA où ils ont été inscrits.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q1",
-            "type": "mcq",
-            "prompt": "La liste des textes étudiés doit être signée par :",
+            "type": "fill_words",
+            "prompt": "La liste des textes étudiés est signée par le professeur de français et par le chef d’___.",
             "options": [
-              "Le candidat seul",
-              "Le professeur de français et le chef d’établissement",
-              "L’examinateur le jour de l’oral",
-              "Un parent d’élève"
+              "établissement",
+              "orchestre",
+              "équipe"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Double signature exigée ; les candidats libres passent par la DRENA."
+            "correctAnswerIndex": 0,
+            "explanation": "Cette double signature, du professeur de français et du chef d’établissement, est exigée le jour de l’épreuve."
           }
         },
         {
@@ -336,16 +327,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Propriété : la tenue officielle de l’école est exigée pour les candidats officiels.\nQuant aux candidats libres, ils sont priés de porter une tenue décente.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q3",
-            "type": "mcq",
-            "prompt": "Pour un candidat officiel, la tenue exigée le jour de l’épreuve est :",
+            "type": "true_false",
+            "prompt": "Pour un candidat officiel, n’importe quelle tenue propre suffit le jour de l’épreuve orale.",
             "options": [
-              "Une tenue de sport",
-              "La tenue officielle de l’école",
-              "N’importe quelle tenue propre",
-              "Un costume traditionnel obligatoire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Tenue officielle pour les candidats officiels, tenue décente pour les candidats libres."
+            "explanation": "Faux : le candidat officiel porte la tenue officielle de son école."
           }
         },
         {
@@ -378,15 +367,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Exemple de déroulement : après le choix du texte parmi ceux étudiés en classe, le candidat dispose de quinze minutes de préparation.\nSon exposé dure ensuite quinze minutes.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q5",
-            "type": "mcq",
-            "prompt": "Le temps de préparation accordé au candidat après le choix du texte est de :",
+            "type": "fill_words",
+            "prompt": "Après le choix du texte, le candidat dispose de ___ minutes de préparation.",
             "options": [
-              "Cinq minutes",
-              "Dix minutes",
-              "Quinze minutes",
-              "Trente minutes"
+              "quinze",
+              "cinq",
+              "trente"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Quinze minutes de préparation, puis quinze minutes d’exposé : les deux durées de la leçon."
           }
         },
@@ -426,16 +414,15 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q1",
-          "type": "mcq",
-          "prompt": "La liste des textes étudiés doit être signée par :",
+          "type": "fill_words",
+          "prompt": "La liste des textes étudiés est signée par le professeur de français et par le chef d’___.",
           "options": [
-            "Le candidat seul",
-            "Le professeur de français et le chef d’établissement",
-            "L’examinateur le jour de l’oral",
-            "Un parent d’élève"
+            "établissement",
+            "orchestre",
+            "équipe"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Double signature exigée ; les candidats libres passent par la DRENA."
+          "correctAnswerIndex": 0,
+          "explanation": "Cette double signature, du professeur de français et du chef d’établissement, est exigée le jour de l’épreuve."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q2",
@@ -452,16 +439,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q3",
-          "type": "mcq",
-          "prompt": "Pour un candidat officiel, la tenue exigée le jour de l’épreuve est :",
+          "type": "true_false",
+          "prompt": "Pour un candidat officiel, n’importe quelle tenue propre suffit le jour de l’épreuve orale.",
           "options": [
-            "Une tenue de sport",
-            "La tenue officielle de l’école",
-            "N’importe quelle tenue propre",
-            "Un costume traditionnel obligatoire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Tenue officielle pour les candidats officiels, tenue décente pour les candidats libres."
+          "explanation": "Faux : le candidat officiel porte la tenue officielle de son école."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q4",
@@ -478,15 +463,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p02_q5",
-          "type": "mcq",
-          "prompt": "Le temps de préparation accordé au candidat après le choix du texte est de :",
+          "type": "fill_words",
+          "prompt": "Après le choix du texte, le candidat dispose de ___ minutes de préparation.",
           "options": [
-            "Cinq minutes",
-            "Dix minutes",
-            "Quinze minutes",
-            "Trente minutes"
+            "quinze",
+            "cinq",
+            "trente"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Quinze minutes de préparation, puis quinze minutes d’exposé : les deux durées de la leçon."
         },
         {
@@ -543,15 +527,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Articulation de l’exposé : relier logiquement les étapes de la lecture méthodique par des transitions.\nLa leçon déconseille la présentation décousue et mécanique qui énumère les étapes sans lien.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q1",
-            "type": "mcq",
-            "prompt": "Pendant l’exposé, les étapes de la lecture méthodique doivent être :",
+            "type": "fill_words",
+            "prompt": "Pendant l’exposé, les étapes de la lecture méthodique sont reliées par des ___.",
             "options": [
-              "Énumérées mécaniquement sans lien",
-              "Articulées logiquement, avec des transitions entre les parties",
-              "Présentées dans un ordre au hasard",
-              "Réduites à la seule lecture"
+              "transitions",
+              "silences",
+              "titres"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Des transitions explicites relient situation, lecture, hypothèse et vérification."
           }
         },
@@ -585,16 +568,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Propriété : la situation rappelle l’axe d’étude du groupement auquel appartient le texte.\nPour « Le procès » : les rapports entre maître et valets dans le théâtre français des XVIIe et XVIIIe siècles.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q3",
-            "type": "mcq",
-            "prompt": "L’axe d’étude du groupement de « Le procès » est :",
+            "type": "true_false",
+            "prompt": "L’axe d’étude du groupement de « Le procès » porte sur les rapports entre maîtres et valets dans le théâtre français des XVIIe et XVIIIe siècles.",
             "options": [
-              "La parodie de la justice au cinéma",
-              "Les rapports entre maître et valets dans le théâtre français des XVIIe et XVIIIe siècles",
-              "La poésie lyrique romantique",
-              "Le roman réaliste au XIXe siècle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est l’axe rappelé dans la situation modèle de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est l’axe qui relie les textes du groupement (Marivaux, Beaumarchais…)."
           }
         },
         {
@@ -627,15 +608,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Exemple d’étape : après la situation vient la lecture du texte.\nLa leçon la définit en deux exigences : une lecture expressive et une bonne articulation.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q5",
-            "type": "mcq",
-            "prompt": "La lecture du texte à l’oral doit être :",
+            "type": "fill_words",
+            "prompt": "À l’oral, la lecture du texte doit être expressive et bien ___.",
             "options": [
-              "Rapide et monotone",
-              "Chuchotée pour gagner du temps",
-              "Expressive et bien articulée",
-              "Remplacée par un résumé"
+              "articulée",
+              "rapide",
+              "chuchotée"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Expressive et bien articulée : les deux qualités exigées pour la lecture."
           }
         },
@@ -675,15 +655,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q1",
-          "type": "mcq",
-          "prompt": "Pendant l’exposé, les étapes de la lecture méthodique doivent être :",
+          "type": "fill_words",
+          "prompt": "Pendant l’exposé, les étapes de la lecture méthodique sont reliées par des ___.",
           "options": [
-            "Énumérées mécaniquement sans lien",
-            "Articulées logiquement, avec des transitions entre les parties",
-            "Présentées dans un ordre au hasard",
-            "Réduites à la seule lecture"
+            "transitions",
+            "silences",
+            "titres"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Des transitions explicites relient situation, lecture, hypothèse et vérification."
         },
         {
@@ -701,16 +680,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q3",
-          "type": "mcq",
-          "prompt": "L’axe d’étude du groupement de « Le procès » est :",
+          "type": "true_false",
+          "prompt": "L’axe d’étude du groupement de « Le procès » porte sur les rapports entre maîtres et valets dans le théâtre français des XVIIe et XVIIIe siècles.",
           "options": [
-            "La parodie de la justice au cinéma",
-            "Les rapports entre maître et valets dans le théâtre français des XVIIe et XVIIIe siècles",
-            "La poésie lyrique romantique",
-            "Le roman réaliste au XIXe siècle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est l’axe rappelé dans la situation modèle de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est l’axe qui relie les textes du groupement (Marivaux, Beaumarchais…)."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q4",
@@ -727,15 +704,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p03_q5",
-          "type": "mcq",
-          "prompt": "La lecture du texte à l’oral doit être :",
+          "type": "fill_words",
+          "prompt": "À l’oral, la lecture du texte doit être expressive et bien ___.",
           "options": [
-            "Rapide et monotone",
-            "Chuchotée pour gagner du temps",
-            "Expressive et bien articulée",
-            "Remplacée par un résumé"
+            "articulée",
+            "rapide",
+            "chuchotée"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Expressive et bien articulée : les deux qualités exigées pour la lecture."
         },
         {
@@ -792,15 +768,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Hypothèse générale : phrase construite à partir de la typologie du texte, de sa tonalité et de sa thématique.\nElle sera ensuite découpée en axes de lecture pour être vérifiée.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q1",
-            "type": "mcq",
-            "prompt": "L’hypothèse générale se formule à partir :",
+            "type": "fill_words",
+            "prompt": "L’hypothèse générale se formule à partir de la typologie, de la ___ et de la thématique du texte.",
             "options": [
-              "Du titre seul",
-              "De la typologie, de la tonalité et de la thématique du texte",
-              "De la vie de l’auteur",
-              "Des autres textes du groupement"
+              "tonalité",
+              "longueur",
+              "date"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Typologie, tonalité, thématique : les trois composantes de la leçon."
           }
         },
@@ -813,15 +788,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Propriété : la tonalité est l’impression générale qui se dégage du texte.\nExemples donnés : comique, lyrique, épique, réaliste ; pour « Le procès », ironique, donc comique.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour formuler l’hypothèse générale d’un texte à l’oral, à quoi correspond la tonalité ?",
+            "type": "fill_words",
+            "prompt": "La tonalité est l’impression ___ qui se dégage du texte.",
             "options": [
-              "La longueur du texte",
-              "L’impression générale qui se dégage du texte",
-              "Le nombre de personnages",
-              "La date de l’œuvre"
+              "générale",
+              "secondaire",
+              "cachée"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Comique, lyrique, épique, réaliste : des impressions générales, donc des tonalités."
           }
         },
@@ -855,16 +829,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : formuler une hypothèse qui ne donne que le thème, par exemple « ce texte parle d’un procès ».\nSans la typologie et la tonalité, l’hypothèse ne peut pas être découpée en axes de lecture fidèles.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q4",
-            "type": "mcq",
-            "prompt": "Une hypothèse réduite au seul thème est fautive car il lui manque :",
+            "type": "true_false",
+            "prompt": "Une hypothèse générale réduite au seul thème du texte est suffisante.",
             "options": [
-              "Le nom de l’examinateur",
-              "La typologie du texte et sa tonalité",
-              "La date du baccalauréat",
-              "Le nombre de pages du texte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les axes de lecture se tirent de l’hypothèse complète : type, tonalité, thème."
+            "explanation": "Faux : il lui manque la typologie et la tonalité, comme dans « Dialogue ironique portant sur une parodie de procès »."
           }
         },
         {
@@ -924,28 +896,26 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q1",
-          "type": "mcq",
-          "prompt": "L’hypothèse générale se formule à partir :",
+          "type": "fill_words",
+          "prompt": "L’hypothèse générale se formule à partir de la typologie, de la ___ et de la thématique du texte.",
           "options": [
-            "Du titre seul",
-            "De la typologie, de la tonalité et de la thématique du texte",
-            "De la vie de l’auteur",
-            "Des autres textes du groupement"
+            "tonalité",
+            "longueur",
+            "date"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Typologie, tonalité, thématique : les trois composantes de la leçon."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour formuler l’hypothèse générale d’un texte à l’oral, à quoi correspond la tonalité ?",
+          "type": "fill_words",
+          "prompt": "La tonalité est l’impression ___ qui se dégage du texte.",
           "options": [
-            "La longueur du texte",
-            "L’impression générale qui se dégage du texte",
-            "Le nombre de personnages",
-            "La date de l’œuvre"
+            "générale",
+            "secondaire",
+            "cachée"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Comique, lyrique, épique, réaliste : des impressions générales, donc des tonalités."
         },
         {
@@ -963,16 +933,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q4",
-          "type": "mcq",
-          "prompt": "Une hypothèse réduite au seul thème est fautive car il lui manque :",
+          "type": "true_false",
+          "prompt": "Une hypothèse générale réduite au seul thème du texte est suffisante.",
           "options": [
-            "Le nom de l’examinateur",
-            "La typologie du texte et sa tonalité",
-            "La date du baccalauréat",
-            "Le nombre de pages du texte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les axes de lecture se tirent de l’hypothèse complète : type, tonalité, thème."
+          "explanation": "Faux : il lui manque la typologie et la tonalité, comme dans « Dialogue ironique portant sur une parodie de procès »."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p04_q5",
@@ -1042,15 +1010,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Axes de lecture : découpage de l’hypothèse générale en directions d’étude.\nPour « Le procès » : axe 1, dialogue ironique portant sur un procès ; axe 2, une parodie de procès.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q1",
-            "type": "mcq",
-            "prompt": "Les axes de lecture sont obtenus en :",
+            "type": "fill_words",
+            "prompt": "Les axes de lecture s’obtiennent en découpant l’___ générale.",
             "options": [
-              "Copiant le plan d’un autre texte",
-              "Découpant l’hypothèse générale formulée",
-              "Lisant la biographie de l’auteur",
-              "Choisissant les passages préférés"
+              "hypothèse",
+              "introduction",
+              "œuvre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L’hypothèse se scinde en axes : c’est l’enchaînement modèle de l’exposé."
           }
         },
@@ -1084,16 +1051,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Méthode : un relevé ne suffit pas ; il faut nommer le procédé dans l’analyse, puis dégager l’effet de sens dans l’interprétation.\nExemple : les mots entrecoupés et les onomatopées des répliques sont analysés comme comique de mots, puis interprétés comme une scène bouffonne qui tranche avec le sérieux du sujet.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans le tableau d’analyse d’un texte (relevé, analyse, interprétation), l’interprétation sert à :",
+            "type": "true_false",
+            "prompt": "Dans le tableau d’analyse d’un texte, l’interprétation dégage l’effet de sens du relevé analysé.",
             "options": [
-              "Recopier le relevé sans commentaire",
-              "Dégager l’effet de sens du relevé analysé",
-              "Donner la date de l’œuvre",
-              "Clore l’exposé sans bilan"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation est l’aboutissement de chaque ligne du tableau de vérification."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on relève, on analyse le procédé, puis on interprète son effet de sens."
           }
         },
         {
@@ -1105,15 +1070,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : terminer l’exposé après le dernier axe, sans bilan.\nLe bilan est une habileté vérifiée par l’épreuve : il donne le résultat de l’étude et le confronte avec l’axe d’étude.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q4",
-            "type": "mcq",
-            "prompt": "Le bilan de la vérification consiste à :",
+            "type": "fill_words",
+            "prompt": "Le bilan de la vérification donne le ___ de l’étude, confronté à l’axe d’étude.",
             "options": [
-              "Relire le texte une seconde fois",
-              "Donner le résultat de l’étude, ce qu’elle a mis en évidence, confronté à l’axe d’étude",
-              "Poser des questions à l’examinateur",
-              "Réciter la liste des textes"
+              "résultat",
+              "titre",
+              "plan"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Bilan égale résultat de l’étude confronté à l’axe d’étude : définition de la leçon."
           }
         },
@@ -1174,15 +1138,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q1",
-          "type": "mcq",
-          "prompt": "Les axes de lecture sont obtenus en :",
+          "type": "fill_words",
+          "prompt": "Les axes de lecture s’obtiennent en découpant l’___ générale.",
           "options": [
-            "Copiant le plan d’un autre texte",
-            "Découpant l’hypothèse générale formulée",
-            "Lisant la biographie de l’auteur",
-            "Choisissant les passages préférés"
+            "hypothèse",
+            "introduction",
+            "œuvre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L’hypothèse se scinde en axes : c’est l’enchaînement modèle de l’exposé."
         },
         {
@@ -1200,28 +1163,25 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans le tableau d’analyse d’un texte (relevé, analyse, interprétation), l’interprétation sert à :",
+          "type": "true_false",
+          "prompt": "Dans le tableau d’analyse d’un texte, l’interprétation dégage l’effet de sens du relevé analysé.",
           "options": [
-            "Recopier le relevé sans commentaire",
-            "Dégager l’effet de sens du relevé analysé",
-            "Donner la date de l’œuvre",
-            "Clore l’exposé sans bilan"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation est l’aboutissement de chaque ligne du tableau de vérification."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on relève, on analyse le procédé, puis on interprète son effet de sens."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p05_q4",
-          "type": "mcq",
-          "prompt": "Le bilan de la vérification consiste à :",
+          "type": "fill_words",
+          "prompt": "Le bilan de la vérification donne le ___ de l’étude, confronté à l’axe d’étude.",
           "options": [
-            "Relire le texte une seconde fois",
-            "Donner le résultat de l’étude, ce qu’elle a mis en évidence, confronté à l’axe d’étude",
-            "Poser des questions à l’examinateur",
-            "Réciter la liste des textes"
+            "résultat",
+            "titre",
+            "plan"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Bilan égale résultat de l’étude confronté à l’axe d’étude : définition de la leçon."
         },
         {
@@ -1292,16 +1252,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Entretien : phase qui suit l’exposé, faite des questions du professeur examinateur.\nElles portent sur la connaissance de l’œuvre intégrale ou du groupement de textes, sur la démarche de la lecture méthodique et sur les procédés d’écriture mis en œuvre.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q1",
-            "type": "mcq",
-            "prompt": "Les questions de l’entretien peuvent porter sur :",
+            "type": "true_false",
+            "prompt": "À l’oral de français, les questions de l’entretien peuvent porter sur la vie privée du candidat.",
             "options": [
-              "La vie privée du candidat",
-              "L’œuvre intégrale ou le groupement, la démarche de lecture méthodique et les procédés d’écriture",
-              "Les autres matières du baccalauréat",
-              "La programmation du centre d’examen"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois domaines de questions énumérés par la leçon."
+            "explanation": "Faux : elles portent sur l’œuvre intégrale ou le groupement, la démarche de lecture méthodique et les procédés d’écriture."
           }
         },
         {
@@ -1313,15 +1271,14 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Propriété : répondre de façon argumentée aux questions de l’examinateur est une des habiletés vérifiées par l’épreuve.\nUne réponse argumentée s’appuie sur le texte et sur la démarche suivie pendant l’exposé.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q2",
-            "type": "mcq",
-            "prompt": "Pendant l’entretien, le candidat doit répondre aux questions :",
+            "type": "fill_words",
+            "prompt": "Pendant l’entretien, le candidat répond aux questions de façon ___.",
             "options": [
-              "Par oui ou par non uniquement",
-              "De façon argumentée",
-              "En relisant tout son exposé",
-              "En demandant les réponses à l’examinateur"
+              "argumentée",
+              "évasive",
+              "hésitante"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L’argumentation des réponses fait partie des habiletés officielles de l’épreuve."
           }
         },
@@ -1355,16 +1312,15 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : relâcher son effort dès l’exposé terminé.\nL’entretien fait partie de l’épreuve : les questions sur l’œuvre et les procédés peuvent confirmer ou fragiliser l’impression laissée par l’exposé.",
           "exercise": {
             "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q4",
-            "type": "mcq",
-            "prompt": "Après l’exposé, l’épreuve se poursuit par :",
+            "type": "fill_words",
+            "prompt": "Après l’exposé, l’épreuve se poursuit par un ___ avec l’examinateur.",
             "options": [
-              "La correction écrite du texte",
-              "L’entretien, avec les questions de l’examinateur",
-              "Un second exposé imposé",
-              "La lecture d’un nouveau texte inconnu"
+              "entretien",
+              "devoir écrit",
+              "second exposé"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’entretien est la phase 2-3 du déroulement décrit par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Après l’exposé vient l’entretien : l’examinateur pose des questions sur le texte, l’œuvre et la démarche de lecture."
           }
         },
         {
@@ -1424,28 +1380,25 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q1",
-          "type": "mcq",
-          "prompt": "Les questions de l’entretien peuvent porter sur :",
+          "type": "true_false",
+          "prompt": "À l’oral de français, les questions de l’entretien peuvent porter sur la vie privée du candidat.",
           "options": [
-            "La vie privée du candidat",
-            "L’œuvre intégrale ou le groupement, la démarche de lecture méthodique et les procédés d’écriture",
-            "Les autres matières du baccalauréat",
-            "La programmation du centre d’examen"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois domaines de questions énumérés par la leçon."
+          "explanation": "Faux : elles portent sur l’œuvre intégrale ou le groupement, la démarche de lecture méthodique et les procédés d’écriture."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q2",
-          "type": "mcq",
-          "prompt": "Pendant l’entretien, le candidat doit répondre aux questions :",
+          "type": "fill_words",
+          "prompt": "Pendant l’entretien, le candidat répond aux questions de façon ___.",
           "options": [
-            "Par oui ou par non uniquement",
-            "De façon argumentée",
-            "En relisant tout son exposé",
-            "En demandant les réponses à l’examinateur"
+            "argumentée",
+            "évasive",
+            "hésitante"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L’argumentation des réponses fait partie des habiletés officielles de l’épreuve."
         },
         {
@@ -1463,16 +1416,15 @@ export const FR_1ERE_SF_L10_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q4",
-          "type": "mcq",
-          "prompt": "Après l’exposé, l’épreuve se poursuit par :",
+          "type": "fill_words",
+          "prompt": "Après l’exposé, l’épreuve se poursuit par un ___ avec l’examinateur.",
           "options": [
-            "La correction écrite du texte",
-            "L’entretien, avec les questions de l’examinateur",
-            "Un second exposé imposé",
-            "La lecture d’un nouveau texte inconnu"
+            "entretien",
+            "devoir écrit",
+            "second exposé"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’entretien est la phase 2-3 du déroulement décrit par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Après l’exposé vient l’entretien : l’examinateur pose des questions sur le texte, l’œuvre et la démarche de lecture."
         },
         {
           "id": "premiere_a1_francais_sf_l10_preparation_oral_bac_p06_q5",

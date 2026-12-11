@@ -67,15 +67,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : il existe trois types de focalisation selon la position occupée par le narrateur.\nCe sont la focalisation externe, la focalisation interne et la focalisation zéro.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p01_q2",
-            "type": "mcq",
-            "prompt": "Combien de types de focalisation la leçon distingue-t-elle ?",
+            "type": "fill_words",
+            "prompt": "On distingue trois focalisations : externe, interne et ___.",
             "options": [
-              "Deux",
-              "Quatre",
-              "Trois : externe, interne et zéro",
-              "Un seul"
+              "zéro",
+              "totale",
+              "double"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon présente successivement la focalisation externe, la focalisation interne et la focalisation zéro."
           }
         },
@@ -88,16 +87,15 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : chaque type se résume par une comparaison.\n• Externe : narrateur < personnage\n• Interne : narrateur = un personnage\n• Zéro : narrateur > personnages",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour la focalisation interne, la comparaison donnée par la leçon est :",
+            "type": "fill_words",
+            "prompt": "En focalisation interne, le narrateur se confond avec un ___.",
             "options": [
-              "Narrateur > personnages",
-              "Narrateur = un personnage",
-              "Narrateur < personnage",
-              "Narrateur absent du récit"
+              "personnage",
+              "lecteur",
+              "éditeur"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon écrit, pour le texte de Kelara : « Narrateur = un personnage », car le narrateur se confond avec le personnage."
+            "correctAnswerIndex": 0,
+            "explanation": "Narrateur = un personnage : le récit est vu à travers les yeux et les pensées de ce personnage."
           }
         },
         {
@@ -151,16 +149,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Piège : parler de l’auteur quand la question porte sur le narrateur.\nLa focalisation précise la position de celui qui raconte dans le texte — le narrateur — et ce qu’il sait des personnages, pas la vie de l’écrivain.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p01_q6",
-            "type": "mcq",
-            "prompt": "La focalisation concerne la position :",
+            "type": "true_false",
+            "prompt": "La focalisation concerne la position de celui qui raconte dans le texte.",
             "options": [
-              "De l’auteur dans sa biographie",
-              "Du lecteur dans la salle",
-              "De celui qui raconte ou parle dans le texte",
-              "De l’éditeur du livre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La définition vise celui qui conduit la narration dans le récit : le narrateur, dont on compare le savoir à celui des personnages."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle dit d’où l’on voit l’histoire et ce que sait le narrateur."
           }
         },
         {
@@ -212,29 +208,27 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_q2",
-          "type": "mcq",
-          "prompt": "Combien de types de focalisation la leçon distingue-t-elle ?",
+          "type": "fill_words",
+          "prompt": "On distingue trois focalisations : externe, interne et ___.",
           "options": [
-            "Deux",
-            "Quatre",
-            "Trois : externe, interne et zéro",
-            "Un seul"
+            "zéro",
+            "totale",
+            "double"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon présente successivement la focalisation externe, la focalisation interne et la focalisation zéro."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour la focalisation interne, la comparaison donnée par la leçon est :",
+          "type": "fill_words",
+          "prompt": "En focalisation interne, le narrateur se confond avec un ___.",
           "options": [
-            "Narrateur > personnages",
-            "Narrateur = un personnage",
-            "Narrateur < personnage",
-            "Narrateur absent du récit"
+            "personnage",
+            "lecteur",
+            "éditeur"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon écrit, pour le texte de Kelara : « Narrateur = un personnage », car le narrateur se confond avec le personnage."
+          "correctAnswerIndex": 0,
+          "explanation": "Narrateur = un personnage : le récit est vu à travers les yeux et les pensées de ce personnage."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_q4",
@@ -264,16 +258,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_q6",
-          "type": "mcq",
-          "prompt": "La focalisation concerne la position :",
+          "type": "true_false",
+          "prompt": "La focalisation concerne la position de celui qui raconte dans le texte.",
           "options": [
-            "De l’auteur dans sa biographie",
-            "Du lecteur dans la salle",
-            "De celui qui raconte ou parle dans le texte",
-            "De l’éditeur du livre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La définition vise celui qui conduit la narration dans le récit : le narrateur, dont on compare le savoir à celui des personnages."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle dit d’où l’on voit l’histoire et ce que sait le narrateur."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p01_relier",
@@ -352,15 +344,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : le point de vue externe est neutre et objectif.\nLe narrateur ne peut pas dire les sentiments du personnage, puisqu’il ne se met pas dans sa peau.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p02_q2",
-            "type": "mcq",
-            "prompt": "Le point de vue externe est qualifié par la leçon de :",
+            "type": "fill_words",
+            "prompt": "Le point de vue externe est neutre et ___.",
             "options": [
-              "Subjectif et exhaustif",
-              "Subjectif et complice",
-              "Neutre et objectif",
-              "Lyrique et musical"
+              "objectif",
+              "complice",
+              "exhaustif"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Neutre et objectif : ce sont les deux adjectifs donnés pour la focalisation externe."
           }
         },
@@ -373,15 +364,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : le narrateur n’est qu’un témoin de l’action ; il ne peut raconter que ce qu’il voit.\nCette semi-ignorance transparaît dans des descriptions sommaires et superficielles, car il ne connaît ni les pensées ni la psychologie des personnages.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p02_q3",
-            "type": "mcq",
-            "prompt": "En focalisation externe, les descriptions sont, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "En focalisation externe, les descriptions sont sommaires et ___.",
             "options": [
-              "Détaillées jusqu’aux pensées secrètes",
-              "Sommaires et superficielles",
-              "Toujours à la première personne",
-              "Pleines de jugements du narrateur"
+              "superficielles",
+              "intimes",
+              "exhaustives"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La semi-ignorance du témoin donne des descriptions sommaires et superficielles : il ignore pensées et psychologie."
           }
         },
@@ -436,16 +426,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Piège : affirmer, en focalisation externe, ce que le personnage ressent ou pense.\nLe narrateur externe ne peut formuler, sur le caractère des personnages ou leur histoire passée, que des suppositions.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p02_q6",
-            "type": "mcq",
-            "prompt": "En focalisation externe, affirmer avec certitude les sentiments intimes du personnage est :",
+            "type": "true_false",
+            "prompt": "En focalisation externe, le narrateur peut affirmer avec certitude les sentiments intimes du personnage.",
             "options": [
-              "La règle du point de vue",
-              "Impossible : le narrateur ne peut faire que des suppositions sur ce qu’il ne voit pas",
-              "Obligatoire à chaque phrase",
-              "Le signe d’un narrateur omniscient"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le témoin externe ne voit que les apparences : sur le caractère et le passé, il ne peut que supposer."
+            "explanation": "Faux : il ne voit que les apparences ; il ne peut faire que des suppositions sur ce qu’il ne voit pas."
           }
         },
         {
@@ -497,28 +485,26 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p02_q2",
-          "type": "mcq",
-          "prompt": "Le point de vue externe est qualifié par la leçon de :",
+          "type": "fill_words",
+          "prompt": "Le point de vue externe est neutre et ___.",
           "options": [
-            "Subjectif et exhaustif",
-            "Subjectif et complice",
-            "Neutre et objectif",
-            "Lyrique et musical"
+            "objectif",
+            "complice",
+            "exhaustif"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Neutre et objectif : ce sont les deux adjectifs donnés pour la focalisation externe."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p02_q3",
-          "type": "mcq",
-          "prompt": "En focalisation externe, les descriptions sont, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "En focalisation externe, les descriptions sont sommaires et ___.",
           "options": [
-            "Détaillées jusqu’aux pensées secrètes",
-            "Sommaires et superficielles",
-            "Toujours à la première personne",
-            "Pleines de jugements du narrateur"
+            "superficielles",
+            "intimes",
+            "exhaustives"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La semi-ignorance du témoin donne des descriptions sommaires et superficielles : il ignore pensées et psychologie."
         },
         {
@@ -549,16 +535,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p02_q6",
-          "type": "mcq",
-          "prompt": "En focalisation externe, affirmer avec certitude les sentiments intimes du personnage est :",
+          "type": "true_false",
+          "prompt": "En focalisation externe, le narrateur peut affirmer avec certitude les sentiments intimes du personnage.",
           "options": [
-            "La règle du point de vue",
-            "Impossible : le narrateur ne peut faire que des suppositions sur ce qu’il ne voit pas",
-            "Obligatoire à chaque phrase",
-            "Le signe d’un narrateur omniscient"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le témoin externe ne voit que les apparences : sur le caractère et le passé, il ne peut que supposer."
+          "explanation": "Faux : il ne voit que les apparences ; il ne peut faire que des suppositions sur ce qu’il ne voit pas."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p02_relier",
@@ -636,13 +620,12 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : la focalisation interne se caractérise par la présence de verbes de perception et des moyens permettant le regard.\nLe narrateur évoque les sensations (visuelles, auditives, etc.), les réactions et les pensées du personnage.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p03_q2",
-            "type": "mcq",
-            "prompt": "Quel indice est caractéristique de la focalisation interne ?",
+            "type": "fill_words",
+            "prompt": "En focalisation interne, on repère des verbes de ___ et les sensations du personnage.",
             "options": [
-              "Les verbes de perception et les sensations du personnage",
-              "L’absence de tout personnage",
-              "Les descriptions sommaires et superficielles",
-              "La seule troisième personne impersonnelle"
+              "perception",
+              "mouvement",
+              "volonté"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Verbes de perception, sensations, réactions et pensées : ce sont les marques données pour l’interne."
@@ -657,16 +640,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : le point de vue interne est subjectif.\nC’est celui des narrations à la première personne (je) ou à la deuxième personne (tu), mais la narration peut aussi se faire à la troisième personne (il).",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p03_q3",
-            "type": "mcq",
-            "prompt": "La focalisation interne est possible avec une narration :",
+            "type": "true_false",
+            "prompt": "La focalisation interne est possible avec une narration à la troisième personne.",
             "options": [
-              "Uniquement à la première personne",
-              "À la première, à la deuxième ou même à la troisième personne",
-              "Sans aucune personne grammaticale",
-              "Uniquement au futur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que, malgré l’habitude du « je », la focalisation interne peut aussi se faire en « il »."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « Frédéric, en face, distinguait l’ombre de ses cils » (Flaubert) est en focalisation interne, à la 3e personne."
           }
         },
         {
@@ -720,15 +701,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Piège : dès que le narrateur donne une pensée, le déclarer omniscient.\nEn interne, le narrateur ne dévoile que les pensées du personnage dans la peau duquel il s’est mis : il en sait autant que ce personnage, pas plus.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p03_q6",
-            "type": "mcq",
-            "prompt": "En focalisation interne, le narrateur connaît les pensées :",
+            "type": "fill_words",
+            "prompt": "En focalisation interne, le narrateur connaît les pensées du seul personnage avec lequel il est ___.",
             "options": [
-              "De tous les personnages à la fois",
-              "Du seul personnage avec lequel il est confondu",
-              "D’aucun personnage",
-              "Des personnages absents de la scène seulement"
+              "confondu",
+              "opposé",
+              "absent"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le narrateur interne en sait autant que le personnage focal : ses sensations et ses pensées à lui, pas celles de tous."
           }
         },
@@ -781,29 +761,26 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p03_q2",
-          "type": "mcq",
-          "prompt": "Quel indice est caractéristique de la focalisation interne ?",
+          "type": "fill_words",
+          "prompt": "En focalisation interne, on repère des verbes de ___ et les sensations du personnage.",
           "options": [
-            "Les verbes de perception et les sensations du personnage",
-            "L’absence de tout personnage",
-            "Les descriptions sommaires et superficielles",
-            "La seule troisième personne impersonnelle"
+            "perception",
+            "mouvement",
+            "volonté"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Verbes de perception, sensations, réactions et pensées : ce sont les marques données pour l’interne."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p03_q3",
-          "type": "mcq",
-          "prompt": "La focalisation interne est possible avec une narration :",
+          "type": "true_false",
+          "prompt": "La focalisation interne est possible avec une narration à la troisième personne.",
           "options": [
-            "Uniquement à la première personne",
-            "À la première, à la deuxième ou même à la troisième personne",
-            "Sans aucune personne grammaticale",
-            "Uniquement au futur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que, malgré l’habitude du « je », la focalisation interne peut aussi se faire en « il »."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « Frédéric, en face, distinguait l’ombre de ses cils » (Flaubert) est en focalisation interne, à la 3e personne."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p03_q4",
@@ -833,15 +810,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p03_q6",
-          "type": "mcq",
-          "prompt": "En focalisation interne, le narrateur connaît les pensées :",
+          "type": "fill_words",
+          "prompt": "En focalisation interne, le narrateur connaît les pensées du seul personnage avec lequel il est ___.",
           "options": [
-            "De tous les personnages à la fois",
-            "Du seul personnage avec lequel il est confondu",
-            "D’aucun personnage",
-            "Des personnages absents de la scène seulement"
+            "confondu",
+            "opposé",
+            "absent"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le narrateur interne en sait autant que le personnage focal : ses sensations et ses pensées à lui, pas celles de tous."
         },
         {
@@ -900,16 +876,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "• Focalisation zéro : focalisation d’un narrateur omniscient, au regard illimité.\nIl connaît tout de l’histoire racontée : les personnages, les lieux et les temps de l’action.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p04_q1",
-            "type": "mcq",
-            "prompt": "La focalisation zéro se définit par :",
+            "type": "true_false",
+            "prompt": "La focalisation zéro se définit par un regard limité aux apparences.",
             "options": [
-              "Un regard limité aux apparences",
-              "Un regard illimité : le narrateur connaît tout de l’histoire",
-              "Un regard confondu avec un seul personnage",
-              "L’absence de narrateur"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Contrairement aux deux autres types, la focalisation zéro est un regard illimité : le narrateur sait tout."
+            "explanation": "Faux : c’est un regard illimité ; le narrateur omniscient connaît tout de l’histoire. Le regard limité aux apparences est celui de la focalisation externe."
           }
         },
         {
@@ -942,15 +916,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Propriété : en focalisation zéro, le point de vue est subjectif et exhaustif.\nLe narrateur omniscient intervient très fréquemment dans la narration pour donner au lecteur des indications sur l’action ou les personnages.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p04_q3",
-            "type": "mcq",
-            "prompt": "En focalisation zéro, le point de vue est dit :",
+            "type": "fill_words",
+            "prompt": "En focalisation zéro, le point de vue est subjectif et ___.",
             "options": [
-              "Neutre et objectif",
-              "Subjectif et exhaustif",
-              "Neutre et sommaire",
-              "Absent et muet"
+              "exhaustif",
+              "neutre",
+              "sommaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Subjectif et exhaustif : c’est la qualification donnée, à distinguer du neutre et objectif de l’externe."
           }
         },
@@ -963,15 +936,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Exemple, dans La peste d’Albert Camus : à propos du docteur Bernard Rieux, on note « Narrateur > personnages ».\nLe narrateur connaît même les rêves de ses personnages.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans La peste d’Albert Camus, le narrateur, qui suit le docteur Rieux, est omniscient. Ce qui le montre, c’est qu’il :",
+            "type": "fill_words",
+            "prompt": "Dans La peste de Camus, le narrateur omniscient connaît même les ___ de ses personnages.",
             "options": [
-              "Ignore tout du docteur Rieux",
-              "Connaît même les rêves de ses personnages",
-              "Ne voit que la rue",
-              "Est un personnage secondaire"
+              "rêves",
+              "adresses",
+              "vêtements"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Connaître les rêves des personnages dépasse tout savoir de témoin ou de personnage : marque de l’omniscience."
           }
         },
@@ -1053,16 +1025,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p04_q1",
-          "type": "mcq",
-          "prompt": "La focalisation zéro se définit par :",
+          "type": "true_false",
+          "prompt": "La focalisation zéro se définit par un regard limité aux apparences.",
           "options": [
-            "Un regard limité aux apparences",
-            "Un regard illimité : le narrateur connaît tout de l’histoire",
-            "Un regard confondu avec un seul personnage",
-            "L’absence de narrateur"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Contrairement aux deux autres types, la focalisation zéro est un regard illimité : le narrateur sait tout."
+          "explanation": "Faux : c’est un regard illimité ; le narrateur omniscient connaît tout de l’histoire. Le regard limité aux apparences est celui de la focalisation externe."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p04_q2",
@@ -1079,28 +1049,26 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p04_q3",
-          "type": "mcq",
-          "prompt": "En focalisation zéro, le point de vue est dit :",
+          "type": "fill_words",
+          "prompt": "En focalisation zéro, le point de vue est subjectif et ___.",
           "options": [
-            "Neutre et objectif",
-            "Subjectif et exhaustif",
-            "Neutre et sommaire",
-            "Absent et muet"
+            "exhaustif",
+            "neutre",
+            "sommaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Subjectif et exhaustif : c’est la qualification donnée, à distinguer du neutre et objectif de l’externe."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans La peste d’Albert Camus, le narrateur, qui suit le docteur Rieux, est omniscient. Ce qui le montre, c’est qu’il :",
+          "type": "fill_words",
+          "prompt": "Dans La peste de Camus, le narrateur omniscient connaît même les ___ de ses personnages.",
           "options": [
-            "Ignore tout du docteur Rieux",
-            "Connaît même les rêves de ses personnages",
-            "Ne voit que la rue",
-            "Est un personnage secondaire"
+            "rêves",
+            "adresses",
+            "vêtements"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Connaître les rêves des personnages dépasse tout savoir de témoin ou de personnage : marque de l’omniscience."
         },
         {
@@ -1184,15 +1152,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Méthode : les consignes des exercices demandent d’identifier les focalisations possibles et de justifier la réponse en citant le passage qui le prouve.\nSans citation précise, l’identification reste une affirmation non démontrée.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p05_q1",
-            "type": "mcq",
-            "prompt": "La justification attendue pour identifier une focalisation consiste à :",
+            "type": "fill_words",
+            "prompt": "Pour justifier une focalisation, on ___ le passage qui prouve le type retenu.",
             "options": [
-              "Donner son impression générale sans citation",
-              "Citer le passage qui prouve le type retenu",
-              "Raconter la vie de l’auteur",
-              "Résumer la suite du roman"
+              "cite",
+              "résume",
+              "efface"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Identifier une focalisation, c’est la prouver : on cite le passage qui la montre (verbe de perception, pensée rapportée, sensation), et cette citation sert de preuve."
           }
         },
@@ -1205,15 +1172,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Exemple, dans Bel-Ami : sont en focalisation interne « Duroy aperçut soudain… deux vieilles gens qui venaient » et le passage de Madeleine.\nMadeleine regarde les deux pauvres êtres « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans Bel-Ami, Madeleine regarde deux paysans « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ». Ce passage relève de la focalisation interne parce qu’ :",
+            "type": "fill_words",
+            "prompt": "Dans Bel-Ami, Madeleine regarde deux paysans « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue » : la focalisation est ___.",
             "options": [
-              "Il décrit un vêtement",
-              "Il donne le sentiment intérieur du personnage",
-              "Il est vu par un passant inconnu",
-              "Il annonce l’avenir du couple"
+              "interne",
+              "externe",
+              "zéro"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Donner le sentiment intérieur — serrement de cœur, tristesse imprévue — suppose un narrateur confondu avec le personnage : interne."
           }
         },
@@ -1289,16 +1255,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Piège : donner un seul type pour un long extrait sans vérifier chaque passage.\nDans Bel-Ami, la perception de Duroy est interne, le portrait des paysans est omniscient et leur marche finale est externe : un seul label pour tout serait faux.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l06_focalisation_p05_q6",
-            "type": "mcq",
-            "prompt": "Devant un long extrait, la démarche correcte est de :",
+            "type": "true_false",
+            "prompt": "Devant un long extrait, on vérifie la focalisation passage par passage, en citant chaque preuve.",
             "options": [
-              "Choisir le type du premier passage pour tout le texte",
-              "Vérifier la focalisation passage par passage et citer chaque preuve",
-              "Compter les personnages",
-              "Ignorer les passages qui contredisent le premier label"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On découpe l’extrait et on associe chaque passage à son type, preuve citée à l’appui."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un même extrait peut contenir plusieurs focalisations."
           }
         },
         {
@@ -1337,28 +1301,26 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q1",
-          "type": "mcq",
-          "prompt": "La justification attendue pour identifier une focalisation consiste à :",
+          "type": "fill_words",
+          "prompt": "Pour justifier une focalisation, on ___ le passage qui prouve le type retenu.",
           "options": [
-            "Donner son impression générale sans citation",
-            "Citer le passage qui prouve le type retenu",
-            "Raconter la vie de l’auteur",
-            "Résumer la suite du roman"
+            "cite",
+            "résume",
+            "efface"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Identifier une focalisation, c’est la prouver : on cite le passage qui la montre (verbe de perception, pensée rapportée, sensation), et cette citation sert de preuve."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans Bel-Ami, Madeleine regarde deux paysans « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue ». Ce passage relève de la focalisation interne parce qu’ :",
+          "type": "fill_words",
+          "prompt": "Dans Bel-Ami, Madeleine regarde deux paysans « avec un serrement de cœur, une tristesse qu’elle n’avait point prévue » : la focalisation est ___.",
           "options": [
-            "Il décrit un vêtement",
-            "Il donne le sentiment intérieur du personnage",
-            "Il est vu par un passant inconnu",
-            "Il annonce l’avenir du couple"
+            "interne",
+            "externe",
+            "zéro"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Donner le sentiment intérieur — serrement de cœur, tristesse imprévue — suppose un narrateur confondu avec le personnage : interne."
         },
         {
@@ -1402,16 +1364,14 @@ export const FR_1ERE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_q6",
-          "type": "mcq",
-          "prompt": "Devant un long extrait, la démarche correcte est de :",
+          "type": "true_false",
+          "prompt": "Devant un long extrait, on vérifie la focalisation passage par passage, en citant chaque preuve.",
           "options": [
-            "Choisir le type du premier passage pour tout le texte",
-            "Vérifier la focalisation passage par passage et citer chaque preuve",
-            "Compter les personnages",
-            "Ignorer les passages qui contredisent le premier label"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On découpe l’extrait et on associe chaque passage à son type, preuve citée à l’appui."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un même extrait peut contenir plusieurs focalisations."
         },
         {
           "id": "premiere_a1_francais_pl_l06_focalisation_p05_relier",

@@ -67,15 +67,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "• Texte étudié : « Un condamné à mort », Victor Hugo, Le dernier jour d’un condamné, 1829.\nUn condamné à mort rédige son journal quelque temps avant son exécution.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo, le locuteur est :",
+            "type": "fill_words",
+            "prompt": "Dans Le Dernier jour d’un condamné de Victor Hugo, le locuteur est un condamné à ___ qui rédige son journal.",
             "options": [
-              "Un juge qui prononce une sentence",
-              "Un condamné à mort qui rédige son journal avant son exécution",
-              "La petite Marie, âgée de trois ans",
-              "Un témoin extérieur à l’histoire"
+              "mort",
+              "perpétuité",
+              "l’exil"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le texte présente un condamné à mort qui rédige son journal quelque temps avant son exécution."
           }
         },
@@ -109,16 +108,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Méthode : pour identifier une tonalité, on repère dans le texte ses indices et ses procédés caractéristiques — champs lexicaux, figures, formes de phrases — puis on nomme l’effet visé.\nPour le tragique : effroi et pitié. Pour le pathétique : compassion et pitié.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q4",
-            "type": "mcq",
-            "prompt": "Pour identifier une tonalité dans un texte, il faut d’abord :",
+            "type": "true_false",
+            "prompt": "Pour identifier une tonalité, il faut d’abord connaître la biographie complète de l’auteur.",
             "options": [
-              "Connaître la biographie complète de l’auteur",
-              "Repérer les indices textuels et les procédés caractéristiques de la tonalité",
-              "Changer de texte",
-              "Lire uniquement le titre"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "On liste toujours les indices textuels et les procédés caractéristiques avant de donner la fonction de la tonalité."
+            "explanation": "Faux : on repère les indices textuels et les procédés caractéristiques de la tonalité dans le texte."
           }
         },
         {
@@ -130,15 +127,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Exemple d’indice repérable dès la première lecture : la répétition avec énumération « Je laisse une mère, je laisse une femme, je laisse un enfant ».\nCe procédé est relevé à la fois dans l’étude du tragique et dans celle du pathétique.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q5",
-            "type": "mcq",
-            "prompt": "La phrase « Je laisse une mère, je laisse une femme, je laisse un enfant » repose sur :",
+            "type": "fill_words",
+            "prompt": "« Je laisse une mère, je laisse une femme, je laisse un enfant » repose sur une répétition avec ___.",
             "options": [
-              "Une comparaison avec un animal",
-              "Une répétition avec énumération",
-              "Une question rhétorique sans réponse possible dans le texte",
-              "Un superlatif"
+              "énumération",
+              "comparaison",
+              "litote"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Cette phrase répète « je laisse » en énumérant la mère, la femme et l’enfant : répétition et énumération."
           }
         },
@@ -212,15 +208,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans « Un condamné à mort », extrait du Dernier jour d’un condamné de Victor Hugo, le locuteur est :",
+          "type": "fill_words",
+          "prompt": "Dans Le Dernier jour d’un condamné de Victor Hugo, le locuteur est un condamné à ___ qui rédige son journal.",
           "options": [
-            "Un juge qui prononce une sentence",
-            "Un condamné à mort qui rédige son journal avant son exécution",
-            "La petite Marie, âgée de trois ans",
-            "Un témoin extérieur à l’histoire"
+            "mort",
+            "perpétuité",
+            "l’exil"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le texte présente un condamné à mort qui rédige son journal quelque temps avant son exécution."
         },
         {
@@ -238,28 +233,25 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q4",
-          "type": "mcq",
-          "prompt": "Pour identifier une tonalité dans un texte, il faut d’abord :",
+          "type": "true_false",
+          "prompt": "Pour identifier une tonalité, il faut d’abord connaître la biographie complète de l’auteur.",
           "options": [
-            "Connaître la biographie complète de l’auteur",
-            "Repérer les indices textuels et les procédés caractéristiques de la tonalité",
-            "Changer de texte",
-            "Lire uniquement le titre"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "On liste toujours les indices textuels et les procédés caractéristiques avant de donner la fonction de la tonalité."
+          "explanation": "Faux : on repère les indices textuels et les procédés caractéristiques de la tonalité dans le texte."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p01_q5",
-          "type": "mcq",
-          "prompt": "La phrase « Je laisse une mère, je laisse une femme, je laisse un enfant » repose sur :",
+          "type": "fill_words",
+          "prompt": "« Je laisse une mère, je laisse une femme, je laisse un enfant » repose sur une répétition avec ___.",
           "options": [
-            "Une comparaison avec un animal",
-            "Une répétition avec énumération",
-            "Une question rhétorique sans réponse possible dans le texte",
-            "Un superlatif"
+            "énumération",
+            "comparaison",
+            "litote"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Cette phrase répète « je laisse » en énumérant la mère, la femme et l’enfant : répétition et énumération."
         },
         {
@@ -331,15 +323,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "• Tonalité tragique : elle suscite une émotion née de la conviction intime qu’il n’y a plus d’issue.\nElle exprime le pessimisme et la marche inéluctable d’un destin fatal qui voue l’homme à la mort.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q1",
-            "type": "mcq",
-            "prompt": "La tonalité tragique exprime avant tout :",
+            "type": "fill_words",
+            "prompt": "La tonalité tragique exprime la marche inéluctable d’un ___ fatal.",
             "options": [
-              "L’espoir d’un dénouement heureux",
-              "La marche inéluctable d’un destin fatal qui voue l’homme à la mort",
-              "La célébration d’une victoire",
-              "L’humour face au malheur"
+              "destin",
+              "combat",
+              "voyage"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Définition de la séance : pessimisme et destin fatal inéluctable, sans issue."
           }
         },
@@ -394,13 +385,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Propriété : les forces implacables peuvent être d’ordre passionnel, politique, juridique, social ou moral.\nDans le texte : « J’admets que je sois justement puni », « Je suis condamné » — la force est ici juridique.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans « Un condamné à mort », le locuteur écrit « Je suis condamné » et « J’admets que je sois justement puni ». La force implacable qui l’écrase est principalement d’ordre :",
+            "type": "fill_words",
+            "prompt": "Dans « Je suis condamné » et « J’admets que je sois justement puni » (Hugo), la force qui écrase le locuteur est d’ordre ___.",
             "options": [
-              "Juridique",
-              "Météorologique",
-              "Sportif",
-              "Commercial"
+              "juridique",
+              "sportif",
+              "commercial"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« Je suis condamné » et « justement puni » renvoient à la condamnation prononcée par la justice : ordre juridique."
@@ -436,16 +426,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Piège : confondre les effets des tonalités.\nLa fonction du tragique est précise : provoquer chez le lecteur l’effroi et la pitié — pas le rire, ni la seule admiration.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q6",
-            "type": "mcq",
-            "prompt": "La tonalité tragique vise à provoquer chez le lecteur :",
+            "type": "true_false",
+            "prompt": "La tonalité tragique vise à provoquer l’effroi et la pitié.",
             "options": [
-              "Le rire et la détente",
-              "L’admiration pour un héros seulement",
-              "L’effroi et la pitié",
-              "L’indifférence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La fonction du tragique est de provoquer l’effroi et la pitié."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le lecteur est effrayé par la fatalité et plaint celui qu’elle écrase."
           }
         },
         {
@@ -484,15 +472,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q1",
-          "type": "mcq",
-          "prompt": "La tonalité tragique exprime avant tout :",
+          "type": "fill_words",
+          "prompt": "La tonalité tragique exprime la marche inéluctable d’un ___ fatal.",
           "options": [
-            "L’espoir d’un dénouement heureux",
-            "La marche inéluctable d’un destin fatal qui voue l’homme à la mort",
-            "La célébration d’une victoire",
-            "L’humour face au malheur"
+            "destin",
+            "combat",
+            "voyage"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Définition de la séance : pessimisme et destin fatal inéluctable, sans issue."
         },
         {
@@ -523,13 +510,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans « Un condamné à mort », le locuteur écrit « Je suis condamné » et « J’admets que je sois justement puni ». La force implacable qui l’écrase est principalement d’ordre :",
+          "type": "fill_words",
+          "prompt": "Dans « Je suis condamné » et « J’admets que je sois justement puni » (Hugo), la force qui écrase le locuteur est d’ordre ___.",
           "options": [
-            "Juridique",
-            "Météorologique",
-            "Sportif",
-            "Commercial"
+            "juridique",
+            "sportif",
+            "commercial"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Je suis condamné » et « justement puni » renvoient à la condamnation prononcée par la justice : ordre juridique."
@@ -549,16 +535,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_q6",
-          "type": "mcq",
-          "prompt": "La tonalité tragique vise à provoquer chez le lecteur :",
+          "type": "true_false",
+          "prompt": "La tonalité tragique vise à provoquer l’effroi et la pitié.",
           "options": [
-            "Le rire et la détente",
-            "L’admiration pour un héros seulement",
-            "L’effroi et la pitié",
-            "L’indifférence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La fonction du tragique est de provoquer l’effroi et la pitié."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le lecteur est effrayé par la fatalité et plaint celui qu’elle écrase."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p02_relier",
@@ -616,15 +600,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "• Tonalité pathétique : elle déclenche un sentiment d’attendrissement et cherche parfois à émouvoir jusqu’aux larmes.\nElle suscite la compassion, la pitié chez celui qui lit ou regarde celui qui souffre.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q1",
-            "type": "mcq",
-            "prompt": "La tonalité pathétique cherche à susciter chez le lecteur :",
+            "type": "fill_words",
+            "prompt": "La tonalité pathétique suscite la compassion et la ___ devant celui qui souffre.",
             "options": [
-              "La peur d’un monstre",
-              "La compassion et la pitié devant celui qui souffre",
-              "Le mépris pour les personnages",
-              "L’envie de rire"
+              "pitié",
+              "colère",
+              "moquerie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La séance définit le pathétique par l’attendrissement et la compassion devant la souffrance."
           }
         },
@@ -637,13 +620,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Propriété : le pathétique s’appuie sur le lexique de l’affectivité et celui de la souffrance.\nAffectivité : « ma fille, mon enfant, ma pauvre petite Marie ». Souffrance : « c’est celle-là qui me fait mal ! »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q2",
-            "type": "mcq",
-            "prompt": "« Ma fille, mon enfant, ma pauvre petite Marie » relève du lexique :",
+            "type": "fill_words",
+            "prompt": "« Ma fille, mon enfant, ma pauvre petite Marie » relève du lexique de l’___.",
             "options": [
-              "De l’affectivité",
-              "De l’administration",
-              "Du commerce",
-              "De la technique"
+              "affectivité",
+              "administration",
+              "économie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Ces apostrophes tendres au sujet de Marie sont données comme exemples du lexique de l’affectivité."
@@ -721,16 +703,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Piège : confondre le tragique et le pathétique, qui peuvent se lire dans le même texte.\nLe tragique insiste sur le destin fatal sans issue et vise l’effroi et la pitié ; le pathétique insiste sur la souffrance qui attendrit et vise la compassion et la pitié.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q6",
-            "type": "mcq",
-            "prompt": "Quelle fonction distingue le pathétique du tragique ?",
+            "type": "true_false",
+            "prompt": "Le pathétique se distingue du tragique en cherchant à provoquer le rire.",
             "options": [
-              "Provoquer l’effroi devant un monstre",
-              "Provoquer la compassion et la pitié devant la souffrance",
-              "Provoquer l’admiration pour un exploit",
-              "Provoquer le rire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La fonction écrite pour le pathétique est de provoquer la compassion et la pitié ; l’effroi appartient au tragique."
+            "explanation": "Faux : le pathétique provoque la compassion et la pitié devant la souffrance ; le tragique, l’effroi devant la fatalité."
           }
         },
         {
@@ -769,26 +749,24 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q1",
-          "type": "mcq",
-          "prompt": "La tonalité pathétique cherche à susciter chez le lecteur :",
+          "type": "fill_words",
+          "prompt": "La tonalité pathétique suscite la compassion et la ___ devant celui qui souffre.",
           "options": [
-            "La peur d’un monstre",
-            "La compassion et la pitié devant celui qui souffre",
-            "Le mépris pour les personnages",
-            "L’envie de rire"
+            "pitié",
+            "colère",
+            "moquerie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La séance définit le pathétique par l’attendrissement et la compassion devant la souffrance."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q2",
-          "type": "mcq",
-          "prompt": "« Ma fille, mon enfant, ma pauvre petite Marie » relève du lexique :",
+          "type": "fill_words",
+          "prompt": "« Ma fille, mon enfant, ma pauvre petite Marie » relève du lexique de l’___.",
           "options": [
-            "De l’affectivité",
-            "De l’administration",
-            "Du commerce",
-            "De la technique"
+            "affectivité",
+            "administration",
+            "économie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ces apostrophes tendres au sujet de Marie sont données comme exemples du lexique de l’affectivité."
@@ -834,16 +812,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_q6",
-          "type": "mcq",
-          "prompt": "Quelle fonction distingue le pathétique du tragique ?",
+          "type": "true_false",
+          "prompt": "Le pathétique se distingue du tragique en cherchant à provoquer le rire.",
           "options": [
-            "Provoquer l’effroi devant un monstre",
-            "Provoquer la compassion et la pitié devant la souffrance",
-            "Provoquer l’admiration pour un exploit",
-            "Provoquer le rire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La fonction écrite pour le pathétique est de provoquer la compassion et la pitié ; l’effroi appartient au tragique."
+          "explanation": "Faux : le pathétique provoque la compassion et la pitié devant la souffrance ; le tragique, l’effroi devant la fatalité."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p03_relier",
@@ -901,13 +877,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "• Lyrisme : il traduit les sentiments et les émotions du locuteur — trouble, passion, mélancolie, regret, tristesse, douleur, joie.\nCes sentiments passent par des thèmes comme l’amour, la vie, la nature, la solitude, la fuite du temps, la mort.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q1",
-            "type": "mcq",
-            "prompt": "Le lyrisme traduit avant tout :",
+            "type": "fill_words",
+            "prompt": "Le lyrisme traduit avant tout les sentiments et les ___ du locuteur.",
             "options": [
-              "Les sentiments et les émotions du locuteur",
-              "Les exploits d’un héros collectif",
-              "Les règles d’un tribunal",
-              "Les étapes d’une bataille"
+              "émotions",
+              "exploits",
+              "calculs"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le lyrisme traduit les sentiments et les émotions du locuteur."
@@ -922,15 +897,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Propriété : les thèmes par lesquels passent les sentiments lyriques sont l’amour, la vie, la nature, la solitude, la fuite du temps et la mort.\n« Demain dès l’aube » traite de la mort et de la solitude du locuteur en deuil.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces thèmes est listé parmi les thèmes du lyrisme ?",
+            "type": "fill_words",
+            "prompt": "La fuite du ___ est un thème du lyrisme.",
             "options": [
-              "La comptabilité",
-              "La fuite du temps",
-              "La mécanique",
-              "La procédure juridique"
+              "temps",
+              "cheval",
+              "soldat"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Amour, vie, nature, solitude, fuite du temps, mort : la fuite du temps fait partie des thèmes lyriques de la leçon."
           }
         },
@@ -985,16 +959,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Exemple : dans « Demain dès l’aube », le locuteur se décrit « seul, inconnu, le dos courbé, les mains croisées, triste ».\nLa tristesse fait partie des émotions lyriques listées par la leçon : trouble, passion, mélancolie, regret, tristesse, douleur, joie.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q5",
-            "type": "mcq",
-            "prompt": "L’émotion dominante du locuteur dans « Demain dès l’aube », au vu de « triste » et du dos courbé, est :",
+            "type": "true_false",
+            "prompt": "Dans « Demain dès l’aube » de Victor Hugo, le mot « triste » et le dos courbé du locuteur expriment la tristesse du deuil.",
             "options": [
-              "La joie festive",
-              "La tristesse du deuil",
-              "La colère guerrière",
-              "L’orgueil triomphant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le locuteur marche seul et triste vers une tombe : tristesse et douleur, émotions lyriques selon la séance."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le poète se rend sur la tombe de sa fille ; le poème est lyrique."
           }
         },
         {
@@ -1054,28 +1026,26 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q1",
-          "type": "mcq",
-          "prompt": "Le lyrisme traduit avant tout :",
+          "type": "fill_words",
+          "prompt": "Le lyrisme traduit avant tout les sentiments et les ___ du locuteur.",
           "options": [
-            "Les sentiments et les émotions du locuteur",
-            "Les exploits d’un héros collectif",
-            "Les règles d’un tribunal",
-            "Les étapes d’une bataille"
+            "émotions",
+            "exploits",
+            "calculs"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le lyrisme traduit les sentiments et les émotions du locuteur."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces thèmes est listé parmi les thèmes du lyrisme ?",
+          "type": "fill_words",
+          "prompt": "La fuite du ___ est un thème du lyrisme.",
           "options": [
-            "La comptabilité",
-            "La fuite du temps",
-            "La mécanique",
-            "La procédure juridique"
+            "temps",
+            "cheval",
+            "soldat"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Amour, vie, nature, solitude, fuite du temps, mort : la fuite du temps fait partie des thèmes lyriques de la leçon."
         },
         {
@@ -1106,16 +1076,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q5",
-          "type": "mcq",
-          "prompt": "L’émotion dominante du locuteur dans « Demain dès l’aube », au vu de « triste » et du dos courbé, est :",
+          "type": "true_false",
+          "prompt": "Dans « Demain dès l’aube » de Victor Hugo, le mot « triste » et le dos courbé du locuteur expriment la tristesse du deuil.",
           "options": [
-            "La joie festive",
-            "La tristesse du deuil",
-            "La colère guerrière",
-            "L’orgueil triomphant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le locuteur marche seul et triste vers une tombe : tristesse et douleur, émotions lyriques selon la séance."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le poète se rend sur la tombe de sa fille ; le poème est lyrique."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p04_q6",
@@ -1207,13 +1175,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Propriété : l’épique utilise les figures d’amplification — hyperbole, comparaison, accumulation — ainsi que des répétitions et des énumérations.\nExemple : Djata fond sur l’ennemi plus vite que l’éclair, la foudre et la crue.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces figures est citée parmi les figures d’amplification de l’épique ?",
+            "type": "fill_words",
+            "prompt": "L’___ est une figure d’amplification typique de l’épique.",
             "options": [
-              "L’hyperbole",
-              "La litote systématique",
-              "La phrase emphatique du pathétique",
-              "La question « À quoi bon ? »"
+              "hyperbole",
+              "euphémisme",
+              "ellipse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Hyperbole, comparaison et accumulation sont les figures d’amplification énumérées par la séance."
@@ -1249,15 +1216,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Exemple : Djata est « au milieu des Sosso tel un lion dans une bergerie ».\nCette comparaison animale amplifie la puissance du héros face à des ennemis sans défense comparable.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q4",
-            "type": "mcq",
-            "prompt": "La comparaison « tel un lion dans une bergerie » sert à :",
+            "type": "fill_words",
+            "prompt": "Dans Soundjata, la comparaison « tel un lion dans une bergerie » amplifie la ___ du héros Djata.",
             "options": [
-              "Attendrir le lecteur sur les forgerons",
-              "Amplifier la puissance du héros Djata",
-              "Exprimer la tristesse du locuteur",
-              "Décrire un paysage paisible"
+              "puissance",
+              "tristesse",
+              "faiblesse"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La comparaison est une figure d’amplification : elle grandit le héros, trait caractéristique de l’épique."
           }
         },
@@ -1291,16 +1257,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
           "paragraphText": "Piège : attribuer à l’épique l’effet d’une autre tonalité.\nLe tragique vise l’effroi et la pitié, le pathétique la compassion et la pitié ; l’épique vise l’admiration devant le héros hors du commun.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q6",
-            "type": "mcq",
-            "prompt": "La tonalité épique suscite chez le lecteur un sentiment :",
+            "type": "true_false",
+            "prompt": "La tonalité épique suscite surtout la compassion pour le héros.",
             "options": [
-              "D’effroi devant la fatalité",
-              "De compassion jusqu’aux larmes",
-              "D’admiration pour le héros",
-              "De détente comique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La séance écrit que le héros épique suscite chez le lecteur un sentiment d’admiration."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle suscite l’admiration pour un héros hors du commun."
           }
         },
         {
@@ -1352,13 +1316,12 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces figures est citée parmi les figures d’amplification de l’épique ?",
+          "type": "fill_words",
+          "prompt": "L’___ est une figure d’amplification typique de l’épique.",
           "options": [
-            "L’hyperbole",
-            "La litote systématique",
-            "La phrase emphatique du pathétique",
-            "La question « À quoi bon ? »"
+            "hyperbole",
+            "euphémisme",
+            "ellipse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Hyperbole, comparaison et accumulation sont les figures d’amplification énumérées par la séance."
@@ -1378,15 +1341,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q4",
-          "type": "mcq",
-          "prompt": "La comparaison « tel un lion dans une bergerie » sert à :",
+          "type": "fill_words",
+          "prompt": "Dans Soundjata, la comparaison « tel un lion dans une bergerie » amplifie la ___ du héros Djata.",
           "options": [
-            "Attendrir le lecteur sur les forgerons",
-            "Amplifier la puissance du héros Djata",
-            "Exprimer la tristesse du locuteur",
-            "Décrire un paysage paisible"
+            "puissance",
+            "tristesse",
+            "faiblesse"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La comparaison est une figure d’amplification : elle grandit le héros, trait caractéristique de l’épique."
         },
         {
@@ -1404,16 +1366,14 @@ export const FR_1ERE_PL_L05_TONALITES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_q6",
-          "type": "mcq",
-          "prompt": "La tonalité épique suscite chez le lecteur un sentiment :",
+          "type": "true_false",
+          "prompt": "La tonalité épique suscite surtout la compassion pour le héros.",
           "options": [
-            "D’effroi devant la fatalité",
-            "De compassion jusqu’aux larmes",
-            "D’admiration pour le héros",
-            "De détente comique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La séance écrit que le héros épique suscite chez le lecteur un sentiment d’admiration."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle suscite l’admiration pour un héros hors du commun."
         },
         {
           "id": "premiere_a1_francais_pl_l05_tonalites_litteraires_p05_relier",

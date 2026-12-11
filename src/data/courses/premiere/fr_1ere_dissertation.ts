@@ -47,15 +47,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Information : le jugement ou l’opinion d’un auteur ou d’un critique sur un thème, souvent donné sous la forme d’une citation.\n• Consigne : un groupe verbal à la forme injonctive, à l’impératif, qui oriente la démarche à mettre en œuvre dans le développement.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans un sujet de dissertation, la consigne sert à :",
+            "type": "fill_words",
+            "prompt": "Dans un sujet de dissertation, la ___ oriente la démarche à suivre dans le développement.",
             "options": [
-              "Présenter la biographie de l’auteur cité",
-              "Orienter la démarche à mettre en œuvre dans le développement",
-              "Donner la conclusion du devoir",
-              "Choisir le texte support du commentaire"
+              "consigne",
+              "citation",
+              "conclusion"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La consigne, formulée à l’impératif (expliquez, discutez), commande la démarche du développement."
           }
         },
@@ -89,15 +88,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : identifier les mots-clés et difficiles de l’information et de la consigne, et en dégager le sens en contexte.\nDans le sujet 1 : civilisation vaut culture ; participe vaut prendre part, contribuer ; l’empreinte vaut la marque, le cachet.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans le sujet 1, le mot « empreinte » signifie :",
+            "type": "fill_words",
+            "prompt": "Dans « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois), l’empreinte est la ___ que la société laisse sur la littérature.",
             "options": [
-              "La signature de l’éditeur",
-              "L’imprimerie du livre",
-              "Le prix du livre en librairie",
-              "La marque, le cachet que la société laisse sur la littérature"
+              "marque",
+              "signature",
+              "facture"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L’empreinte est la marque de la société sur la production littéraire : c’est le sens en contexte dégagé par l’analyse."
           }
         },
@@ -110,16 +108,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Propriété : « battements d’un cœur » est une image, une métonymie, pour désigner le sentiment, l’émotion, l’imagination.\nExpliquer ce mot-clé évite le contresens : Caillois ne parle pas de médecine, mais de la part sensible de l’homme.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q4",
-            "type": "mcq",
-            "prompt": "« Battements d’un cœur » désigne, dans le sujet 1 :",
+            "type": "true_false",
+            "prompt": "Dans la citation de Roger Caillois « aucun livre ne sort des battements d’un cœur », l’expression « battements d’un cœur » désigne le rythme cardiaque au sens médical.",
             "options": [
-              "Le rythme cardiaque au sens médical",
-              "Le sentiment, l’émotion, l’imagination",
-              "Le nombre de pages d’un livre",
-              "La cadence des vers d’un poème"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est l’explication donnée par la leçon : une métonymie pour le sentiment, l’émotion et l’imagination."
+            "explanation": "Faux : l’expression est figurée ; elle désigne le sentiment, l’émotion, l’imagination."
           }
         },
         {
@@ -200,15 +196,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans un sujet de dissertation, la consigne sert à :",
+          "type": "fill_words",
+          "prompt": "Dans un sujet de dissertation, la ___ oriente la démarche à suivre dans le développement.",
           "options": [
-            "Présenter la biographie de l’auteur cité",
-            "Orienter la démarche à mettre en œuvre dans le développement",
-            "Donner la conclusion du devoir",
-            "Choisir le texte support du commentaire"
+            "consigne",
+            "citation",
+            "conclusion"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La consigne, formulée à l’impératif (expliquez, discutez), commande la démarche du développement."
         },
         {
@@ -226,29 +221,26 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans le sujet 1, le mot « empreinte » signifie :",
+          "type": "fill_words",
+          "prompt": "Dans « Une littérature existe dans une société et en reçoit l’empreinte » (Roger Caillois), l’empreinte est la ___ que la société laisse sur la littérature.",
           "options": [
-            "La signature de l’éditeur",
-            "L’imprimerie du livre",
-            "Le prix du livre en librairie",
-            "La marque, le cachet que la société laisse sur la littérature"
+            "marque",
+            "signature",
+            "facture"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L’empreinte est la marque de la société sur la production littéraire : c’est le sens en contexte dégagé par l’analyse."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q4",
-          "type": "mcq",
-          "prompt": "« Battements d’un cœur » désigne, dans le sujet 1 :",
+          "type": "true_false",
+          "prompt": "Dans la citation de Roger Caillois « aucun livre ne sort des battements d’un cœur », l’expression « battements d’un cœur » désigne le rythme cardiaque au sens médical.",
           "options": [
-            "Le rythme cardiaque au sens médical",
-            "Le sentiment, l’émotion, l’imagination",
-            "Le nombre de pages d’un livre",
-            "La cadence des vers d’un poème"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est l’explication donnée par la leçon : une métonymie pour le sentiment, l’émotion et l’imagination."
+          "explanation": "Faux : l’expression est figurée ; elle désigne le sentiment, l’émotion, l’imagination."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p01_q5",
@@ -331,13 +323,12 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Recherche des idées : baser son argumentation sur des idées recherchées dans différents domaines de la littérature, en fonction du thème général du sujet.\nLes domaines nommés par la leçon sont : l’auteur, l’œuvre et le lecteur.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q1",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les idées d’une dissertation se recherchent dans les domaines :",
+            "type": "fill_words",
+            "prompt": "Les idées d’une dissertation se recherchent dans les domaines de l’auteur, de l’œuvre et du ___.",
             "options": [
-              "De l’auteur, de l’œuvre et du lecteur",
-              "De la grammaire et de l’orthographe uniquement",
-              "Des autres matières scolaires",
-              "Des opinions entendues en classe sans vérification"
+              "lecteur",
+              "libraire",
+              "professeur"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Auteur, œuvre, lecteur : c’est dans ces trois domaines, selon le thème, que l’argumentation puise ses idées."
@@ -415,16 +406,15 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : la deuxième partie de la recherche répond à la limite posée par la problématique — la littérature ne se réduit pas au reflet de la société.\nTrois aspects sont dégagés : l’expression des sentiments personnels, l’expression du beau et de l’esthétique, la fiction qui favorise l’évasion.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q5",
-            "type": "mcq",
-            "prompt": "La planète des singes de Pierre Boulle illustre, dans la recherche du sujet 1 :",
+            "type": "fill_words",
+            "prompt": "La planète des singes de Pierre Boulle montre que la littérature peut être une ___ qui favorise l’évasion.",
             "options": [
-              "Le reflet de la société africaine",
-              "La dénonciation des coutumes rétrogrades",
-              "Les sentiments personnels du poète",
-              "La fiction, qui favorise l’évasion"
+              "fiction",
+              "biographie",
+              "chronique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec Vingt mille lieues sous les mers de Jules Verne, ce roman relève de la fiction et de l’évasion, troisième aspect de la deuxième partie."
+            "correctAnswerIndex": 0,
+            "explanation": "Comme Vingt mille lieues sous les mers de Jules Verne, ce roman relève de la fiction : la littérature n’est pas seulement le reflet de la société, elle permet aussi l’évasion."
           }
         },
         {
@@ -436,16 +426,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : aligner des titres d’œuvres sans idée directrice, ou affirmer des idées générales sans aucun exemple.\nLa leçon est nette : les idées doivent être illustrées par des exemples précis pour être plus valables et plus convaincantes.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q6",
-            "type": "mcq",
-            "prompt": "Selon la leçon, pour être valables et convaincantes, les idées doivent être :",
+            "type": "true_false",
+            "prompt": "Pour être convaincantes, les idées d’une dissertation doivent être illustrées par des exemples précis.",
             "options": [
-              "Illustrées par des exemples précis",
-              "Présentées sans aucun exemple",
-              "Copiées d’un ancien devoir sans lien avec le sujet",
-              "Formulées de façon très générale"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’exemple précis donne à l’idée sa valeur et sa force de conviction : idée et exemple sont inséparables."
+            "explanation": "Vrai : un exemple précis (l’œuvre, son auteur et le passage utile) rend l’idée crédible."
           }
         },
         {
@@ -484,13 +472,12 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q1",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les idées d’une dissertation se recherchent dans les domaines :",
+          "type": "fill_words",
+          "prompt": "Les idées d’une dissertation se recherchent dans les domaines de l’auteur, de l’œuvre et du ___.",
           "options": [
-            "De l’auteur, de l’œuvre et du lecteur",
-            "De la grammaire et de l’orthographe uniquement",
-            "Des autres matières scolaires",
-            "Des opinions entendues en classe sans vérification"
+            "lecteur",
+            "libraire",
+            "professeur"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Auteur, œuvre, lecteur : c’est dans ces trois domaines, selon le thème, que l’argumentation puise ses idées."
@@ -536,29 +523,26 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q5",
-          "type": "mcq",
-          "prompt": "La planète des singes de Pierre Boulle illustre, dans la recherche du sujet 1 :",
+          "type": "fill_words",
+          "prompt": "La planète des singes de Pierre Boulle montre que la littérature peut être une ___ qui favorise l’évasion.",
           "options": [
-            "Le reflet de la société africaine",
-            "La dénonciation des coutumes rétrogrades",
-            "Les sentiments personnels du poète",
-            "La fiction, qui favorise l’évasion"
+            "fiction",
+            "biographie",
+            "chronique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec Vingt mille lieues sous les mers de Jules Verne, ce roman relève de la fiction et de l’évasion, troisième aspect de la deuxième partie."
+          "correctAnswerIndex": 0,
+          "explanation": "Comme Vingt mille lieues sous les mers de Jules Verne, ce roman relève de la fiction : la littérature n’est pas seulement le reflet de la société, elle permet aussi l’évasion."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_q6",
-          "type": "mcq",
-          "prompt": "Selon la leçon, pour être valables et convaincantes, les idées doivent être :",
+          "type": "true_false",
+          "prompt": "Pour être convaincantes, les idées d’une dissertation doivent être illustrées par des exemples précis.",
           "options": [
-            "Illustrées par des exemples précis",
-            "Présentées sans aucun exemple",
-            "Copiées d’un ancien devoir sans lien avec le sujet",
-            "Formulées de façon très générale"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’exemple précis donne à l’idée sa valeur et sa force de conviction : idée et exemple sont inséparables."
+          "explanation": "Vrai : un exemple précis (l’œuvre, son auteur et le passage utile) rend l’idée crédible."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p02_relier",
@@ -658,15 +642,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Propriété : les grandes parties obéissent à un ordre de présentation qui va du plus évident au moins évident, du moins important au plus important.\nL’organisation dépend de ce qui est jugé plus important par l’auteur du plan et peut donc varier d’un individu à un autre.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q3",
-            "type": "mcq",
-            "prompt": "L’ordre des grandes parties va, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "Les grandes parties d’une dissertation vont du moins important au plus ___.",
             "options": [
-              "Du plus important au moins important",
-              "Du moins important au plus important, du plus évident au moins évident",
-              "Dans un ordre imposé, identique pour tous",
-              "De la conclusion vers l’introduction"
+              "important",
+              "court",
+              "ancien"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La progression monte en importance : c’est un choix de l’auteur du plan, qui peut varier d’un individu à l’autre."
           }
         },
@@ -700,15 +683,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Exemple de plan détaillé : pour dénoncer l’acculturation du Noir, le plan cite L’aventure ambiguë de Cheikh Hamidou Kane.\nL’élément précisé est le déchirement de Samba Diallo entre les valeurs africaines et occidentales.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q5",
-            "type": "mcq",
-            "prompt": "L’élément qui illustre l’acculturation dans L’aventure ambiguë est :",
+            "type": "fill_words",
+            "prompt": "Dans L’aventure ambiguë, Samba Diallo est déchiré entre les valeurs africaines et les valeurs ___.",
             "options": [
-              "La fuite de Malimouna",
-              "Le déchirement de Samba Diallo entre les valeurs africaines et occidentales",
-              "La douleur de Hugo après la mort de sa fille",
-              "L’abus de pouvoir de Nahoubou"
+              "occidentales",
+              "asiatiques",
+              "antiques"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Samba Diallo, partagé entre deux cultures, incarne l’acculturation dénoncée : c’est l’élément relevé par le plan détaillé."
           }
         },
@@ -721,16 +703,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : empiler les exemples dans l’ordre où on les a trouvés, sans idées directrices ni arguments.\nLe plan détaillé classe : les idées directrices d’abord, puis les arguments, puis les exemples qui les illustrent.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q6",
-            "type": "mcq",
-            "prompt": "Un plan détaillé correct classe, dans l’ordre :",
+            "type": "true_false",
+            "prompt": "Un plan détaillé de dissertation classe d’abord les exemples, puis les arguments, puis les idées directrices.",
             "options": [
-              "Les exemples, puis le sujet, puis la conclusion",
-              "Les idées directrices, les arguments, puis les exemples",
-              "Les auteurs par ordre alphabétique",
-              "Les œuvres de la plus longue à la plus courte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Idées directrices, arguments, exemples : ce classement est la définition même du plan détaillé dans la leçon."
+            "explanation": "Faux : on classe les idées directrices, puis les arguments, puis les exemples."
           }
         },
         {
@@ -795,15 +775,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q3",
-          "type": "mcq",
-          "prompt": "L’ordre des grandes parties va, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "Les grandes parties d’une dissertation vont du moins important au plus ___.",
           "options": [
-            "Du plus important au moins important",
-            "Du moins important au plus important, du plus évident au moins évident",
-            "Dans un ordre imposé, identique pour tous",
-            "De la conclusion vers l’introduction"
+            "important",
+            "court",
+            "ancien"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La progression monte en importance : c’est un choix de l’auteur du plan, qui peut varier d’un individu à l’autre."
         },
         {
@@ -821,29 +800,26 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q5",
-          "type": "mcq",
-          "prompt": "L’élément qui illustre l’acculturation dans L’aventure ambiguë est :",
+          "type": "fill_words",
+          "prompt": "Dans L’aventure ambiguë, Samba Diallo est déchiré entre les valeurs africaines et les valeurs ___.",
           "options": [
-            "La fuite de Malimouna",
-            "Le déchirement de Samba Diallo entre les valeurs africaines et occidentales",
-            "La douleur de Hugo après la mort de sa fille",
-            "L’abus de pouvoir de Nahoubou"
+            "occidentales",
+            "asiatiques",
+            "antiques"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Samba Diallo, partagé entre deux cultures, incarne l’acculturation dénoncée : c’est l’élément relevé par le plan détaillé."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_q6",
-          "type": "mcq",
-          "prompt": "Un plan détaillé correct classe, dans l’ordre :",
+          "type": "true_false",
+          "prompt": "Un plan détaillé de dissertation classe d’abord les exemples, puis les arguments, puis les idées directrices.",
           "options": [
-            "Les exemples, puis le sujet, puis la conclusion",
-            "Les idées directrices, les arguments, puis les exemples",
-            "Les auteurs par ordre alphabétique",
-            "Les œuvres de la plus longue à la plus courte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Idées directrices, arguments, exemples : ce classement est la définition même du plan détaillé dans la leçon."
+          "explanation": "Faux : on classe les idées directrices, puis les arguments, puis les exemples."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p03_relier",
@@ -900,13 +876,12 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Paragraphe argumentatif : sous-partie du développement, constituée d’une idée et signalée par la mise en page.\nIl comporte une phrase d’idée directrice, des arguments qui la développent et des exemples qui l’illustrent.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q1",
-            "type": "mcq",
-            "prompt": "Un paragraphe argumentatif doit comporter :",
+            "type": "fill_words",
+            "prompt": "Un paragraphe argumentatif comporte une idée directrice, des arguments et des ___.",
             "options": [
-              "Une idée directrice, des arguments et des exemples",
-              "Uniquement des exemples accumulés",
-              "Un titre et un numéro de partie",
-              "Une citation du sujet en entier"
+              "exemples",
+              "titres",
+              "numéros"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Idée directrice, arguments, exemples : ce sont les trois composantes exigées pour chaque paragraphe argumentatif."
@@ -942,15 +917,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Propriété : un paragraphe peut être construit selon trois modes de raisonnement.\n• Déductif : idée directrice, arguments, exemples\n• Inductif : exemples, arguments, idée directrice\n• Par analogie ou confrontation : mise en parallèle par comparaison ou par opposition",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q3",
-            "type": "mcq",
-            "prompt": "Le raisonnement inductif ordonne le paragraphe ainsi :",
+            "type": "fill_words",
+            "prompt": "Le raisonnement ___ ordonne le paragraphe ainsi : exemples, arguments, puis idée directrice.",
             "options": [
-              "Idée directrice, exemples, silence",
-              "Arguments seuls, sans idée ni exemple",
-              "Exemples, arguments, idée directrice",
-              "Idée directrice, arguments, exemples"
+              "inductif",
+              "déductif",
+              "concessif"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’inductif part des exemples et remonte vers l’idée directrice : c’est le trajet inverse du déductif."
           }
         },
@@ -1005,16 +979,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : traiter deux idées directrices dans le même paragraphe, ou changer d’idée sans changer de paragraphe.\nLa règle de la leçon est stricte : si l’on passe à une autre idée directrice, il faut changer de paragraphe, car le paragraphe est constitué d’une seule idée et signalé par la mise en page.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q6",
-            "type": "mcq",
-            "prompt": "Selon la leçon, quand on passe à une autre idée directrice, il faut :",
+            "type": "true_false",
+            "prompt": "Dans une dissertation, quand on passe à une autre idée directrice, on change de paragraphe.",
             "options": [
-              "Continuer dans le même paragraphe",
-              "Changer de paragraphe",
-              "Recommencer une introduction",
-              "Supprimer les exemples"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une idée directrice par paragraphe : le changement d’idée impose le changement de paragraphe."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un paragraphe = une idée directrice."
           }
         },
         {
@@ -1053,13 +1025,12 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q1",
-          "type": "mcq",
-          "prompt": "Un paragraphe argumentatif doit comporter :",
+          "type": "fill_words",
+          "prompt": "Un paragraphe argumentatif comporte une idée directrice, des arguments et des ___.",
           "options": [
-            "Une idée directrice, des arguments et des exemples",
-            "Uniquement des exemples accumulés",
-            "Un titre et un numéro de partie",
-            "Une citation du sujet en entier"
+            "exemples",
+            "titres",
+            "numéros"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Idée directrice, arguments, exemples : ce sont les trois composantes exigées pour chaque paragraphe argumentatif."
@@ -1079,15 +1050,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q3",
-          "type": "mcq",
-          "prompt": "Le raisonnement inductif ordonne le paragraphe ainsi :",
+          "type": "fill_words",
+          "prompt": "Le raisonnement ___ ordonne le paragraphe ainsi : exemples, arguments, puis idée directrice.",
           "options": [
-            "Idée directrice, exemples, silence",
-            "Arguments seuls, sans idée ni exemple",
-            "Exemples, arguments, idée directrice",
-            "Idée directrice, arguments, exemples"
+            "inductif",
+            "déductif",
+            "concessif"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’inductif part des exemples et remonte vers l’idée directrice : c’est le trajet inverse du déductif."
         },
         {
@@ -1118,16 +1088,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_q6",
-          "type": "mcq",
-          "prompt": "Selon la leçon, quand on passe à une autre idée directrice, il faut :",
+          "type": "true_false",
+          "prompt": "Dans une dissertation, quand on passe à une autre idée directrice, on change de paragraphe.",
           "options": [
-            "Continuer dans le même paragraphe",
-            "Changer de paragraphe",
-            "Recommencer une introduction",
-            "Supprimer les exemples"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une idée directrice par paragraphe : le changement d’idée impose le changement de paragraphe."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un paragraphe = une idée directrice."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p04_relier",
@@ -1185,15 +1153,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Introduction de dissertation : un paragraphe qui présente le sujet et l’organisation du devoir, en trois moments.\n• L’amorce du sujet : indiquer le thème général\n• La présentation du sujet : citer ou reformuler l’opinion de l’auteur\n• L’annonce du plan : indiquer les orientations des grandes parties",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q1",
-            "type": "mcq",
-            "prompt": "L’amorce de l’introduction sert à :",
+            "type": "fill_words",
+            "prompt": "L’___ de l’introduction indique le thème général du sujet.",
             "options": [
-              "Faire le bilan du devoir",
-              "Indiquer le thème général du sujet",
-              "Prendre position contre l’auteur",
-              "Citer un exemple du développement"
+              "amorce",
+              "ouverture",
+              "annonce"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L’amorce ouvre sur le thème général, par une réflexion sur le genre, l’histoire littéraire, le contexte ou un fait paradoxal."
           }
         },
@@ -1248,16 +1215,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Bilan des analyses : résumé de la démonstration, qui rappelle les conclusions partielles des grandes parties sans les reprendre à l’identique.\nPour le sujet 1 : la littérature reflète la société, mais elle est aussi sentiments personnels, esthétique et fiction — un caractère multidimensionnel qui est son essence.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q4",
-            "type": "mcq",
-            "prompt": "Le bilan de la conclusion doit rappeler les conclusions partielles :",
+            "type": "true_false",
+            "prompt": "Le bilan de la conclusion reprend les conclusions partielles mot pour mot.",
             "options": [
-              "En les reprenant mot pour mot",
-              "Sans les reprendre à l’identique",
-              "En ajoutant de nouveaux arguments",
-              "En les contredisant"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résumer sans recopier : le bilan reformule les conclusions partielles pour répondre à la problématique."
+            "explanation": "Faux : il les rappelle sans les reprendre à l’identique."
           }
         },
         {
@@ -1269,15 +1234,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : terminer en disant qu’on ne peut pas conclure, ou refuser de choisir entre les thèses.\nLa leçon demande une prise de position : le but de tout travail d’argumentation étant de convaincre, il faut faire un choix, adopter le point de vue que l’on privilégie, et éviter de dire son impuissance à conclure.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q5",
-            "type": "mcq",
-            "prompt": "Dans la conclusion, la prise de position exige :",
+            "type": "fill_words",
+            "prompt": "Dans la conclusion, la prise de position exige de faire un ___ et d’indiquer le point de vue privilégié.",
             "options": [
-              "De déclarer son impuissance à conclure",
-              "De rester neutre sans aucun choix",
-              "De répéter la citation du sujet",
-              "De faire un choix et d’indiquer le point de vue que l’on privilégie"
+              "choix",
+              "résumé",
+              "plan"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Convaincre suppose de trancher : la conclusion retient finalement une réponse claire à la problématique."
           }
         },
@@ -1338,15 +1302,14 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q1",
-          "type": "mcq",
-          "prompt": "L’amorce de l’introduction sert à :",
+          "type": "fill_words",
+          "prompt": "L’___ de l’introduction indique le thème général du sujet.",
           "options": [
-            "Faire le bilan du devoir",
-            "Indiquer le thème général du sujet",
-            "Prendre position contre l’auteur",
-            "Citer un exemple du développement"
+            "amorce",
+            "ouverture",
+            "annonce"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L’amorce ouvre sur le thème général, par une réflexion sur le genre, l’histoire littéraire, le contexte ou un fait paradoxal."
         },
         {
@@ -1377,28 +1340,25 @@ export const FR_1ERE_EE_L02_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q4",
-          "type": "mcq",
-          "prompt": "Le bilan de la conclusion doit rappeler les conclusions partielles :",
+          "type": "true_false",
+          "prompt": "Le bilan de la conclusion reprend les conclusions partielles mot pour mot.",
           "options": [
-            "En les reprenant mot pour mot",
-            "Sans les reprendre à l’identique",
-            "En ajoutant de nouveaux arguments",
-            "En les contredisant"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résumer sans recopier : le bilan reformule les conclusions partielles pour répondre à la problématique."
+          "explanation": "Faux : il les rappelle sans les reprendre à l’identique."
         },
         {
           "id": "premiere_a1_francais_ee_l02_dissertation_litteraire_p05_q5",
-          "type": "mcq",
-          "prompt": "Dans la conclusion, la prise de position exige :",
+          "type": "fill_words",
+          "prompt": "Dans la conclusion, la prise de position exige de faire un ___ et d’indiquer le point de vue privilégié.",
           "options": [
-            "De déclarer son impuissance à conclure",
-            "De rester neutre sans aucun choix",
-            "De répéter la citation du sujet",
-            "De faire un choix et d’indiquer le point de vue que l’on privilégie"
+            "choix",
+            "résumé",
+            "plan"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Convaincre suppose de trancher : la conclusion retient finalement une réponse claire à la problématique."
         },
         {

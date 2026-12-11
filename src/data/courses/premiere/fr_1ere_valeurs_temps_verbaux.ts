@@ -45,15 +45,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Temps verbaux : ils indiquent la position de l’événement par rapport à son auteur.\nL’événement donné par le verbe est localisé par rapport au moment de l’énonciation.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_q1",
-            "type": "mcq",
-            "prompt": "Les temps verbaux localisent l’événement par rapport :",
+            "type": "fill_words",
+            "prompt": "Les temps verbaux situent l’événement par rapport au moment de l’___.",
             "options": [
-              "Au moment où le texte est lu",
-              "Au moment de l’énonciation, où l’événement est dit ou écrit",
-              "À la naissance de l’auteur",
-              "À la fin du récit"
+              "énonciation",
+              "édition",
+              "impression"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon insiste : par rapport au moment où l’événement est dit ou écrit, pas où il est lu."
           }
         },
@@ -87,15 +86,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Méthode : repérer qui parle ou écrit, et à quel moment de son propre discours.\nLes marques de la première personne et les déictiques comme « hier » ou « là » aident à situer ce moment.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans « Je le sortirai jusqu’à ce qu’il en soit fatigué », le futur se situe par rapport :",
+            "type": "fill_words",
+            "prompt": "Dans « Je le sortirai jusqu’à ce qu’il en soit fatigué », le futur se situe par rapport au moment où le locuteur ___.",
             "options": [
-              "Au passé du récit",
-              "Au moment où le locuteur parle de son billet",
-              "Au moment où le lecteur ouvrira le livre",
-              "À un moment inconnu et sans repère"
+              "parle",
+              "naît",
+              "voyage"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le locuteur projette l’action après son moment de parole : c’est un futur d’énonciation."
           }
         },
@@ -129,16 +127,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Exemple : dans le texte de Dadié, le locuteur sort constamment son billet, le regarde, le remet à sa place.\nToutes ces actions au présent se déroulent au moment même où il raconte la scène à son interlocuteur.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans le texte de Dadié, les présents « je le sors », « je le regarde » décrivent des actions :",
+            "type": "true_false",
+            "prompt": "Dans « je le sors », « je le regarde », le présent décrit des actions qui se déroulent au moment où le locuteur parle.",
             "options": [
-              "Accomplies des années avant l’écriture",
-              "Qui se déroulent au moment où le locuteur parle",
-              "Imaginaires et impossibles",
-              "Postérieures à la lecture du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le présent du discours vaut au moment de l’énonciation du locuteur."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est le présent d’énonciation, repéré par rapport au moment où l’on parle."
           }
         },
         {
@@ -177,15 +173,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_q1",
-          "type": "mcq",
-          "prompt": "Les temps verbaux localisent l’événement par rapport :",
+          "type": "fill_words",
+          "prompt": "Les temps verbaux situent l’événement par rapport au moment de l’___.",
           "options": [
-            "Au moment où le texte est lu",
-            "Au moment de l’énonciation, où l’événement est dit ou écrit",
-            "À la naissance de l’auteur",
-            "À la fin du récit"
+            "énonciation",
+            "édition",
+            "impression"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon insiste : par rapport au moment où l’événement est dit ou écrit, pas où il est lu."
         },
         {
@@ -203,15 +198,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans « Je le sortirai jusqu’à ce qu’il en soit fatigué », le futur se situe par rapport :",
+          "type": "fill_words",
+          "prompt": "Dans « Je le sortirai jusqu’à ce qu’il en soit fatigué », le futur se situe par rapport au moment où le locuteur ___.",
           "options": [
-            "Au passé du récit",
-            "Au moment où le locuteur parle de son billet",
-            "Au moment où le lecteur ouvrira le livre",
-            "À un moment inconnu et sans repère"
+            "parle",
+            "naît",
+            "voyage"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le locuteur projette l’action après son moment de parole : c’est un futur d’énonciation."
         },
         {
@@ -229,16 +223,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans le texte de Dadié, les présents « je le sors », « je le regarde » décrivent des actions :",
+          "type": "true_false",
+          "prompt": "Dans « je le sors », « je le regarde », le présent décrit des actions qui se déroulent au moment où le locuteur parle.",
           "options": [
-            "Accomplies des années avant l’écriture",
-            "Qui se déroulent au moment où le locuteur parle",
-            "Imaginaires et impossibles",
-            "Postérieures à la lecture du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le présent du discours vaut au moment de l’énonciation du locuteur."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est le présent d’énonciation, repéré par rapport au moment où l’on parle."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p01_relier",
@@ -294,15 +286,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Discours : type de texte caractérisé par la présence du locuteur dans son texte.\nIl s’exprime à la première personne : je, nous, me, moi, notre.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q1",
-            "type": "mcq",
-            "prompt": "Le discours se reconnaît d’abord à :",
+            "type": "fill_words",
+            "prompt": "Le discours se reconnaît à la présence du locuteur, qui s’exprime à la ___ personne.",
             "options": [
-              "L’effacement complet du locuteur",
-              "La présence du locuteur, qui s’exprime à la première personne",
-              "L’usage exclusif du passé simple",
-              "L’absence de destinataire"
+              "première",
+              "troisième",
+              "quatrième"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Je, nous, me, moi : le locuteur est présent dans le discours."
           }
         },
@@ -315,16 +306,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Récit : type de texte où le locuteur semble s’effacer.\nIl utilise les pronoms de la troisième personne : il, elle, lui.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans le récit, le locuteur :",
+            "type": "true_false",
+            "prompt": "Dans le récit, le locuteur s’adresse sans cesse au lecteur avec « tu » et « vous ».",
             "options": [
-              "S’adresse sans cesse au lecteur",
-              "Semble s’effacer et utilise la troisième personne",
-              "Parle toujours à la première personne",
-              "Emploie tu et vous"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Il, elle, lui : le récit fait comme si personne ne racontait."
+            "explanation": "Faux : dans le récit, le locuteur semble s’effacer et emploie la troisième personne."
           }
         },
         {
@@ -336,15 +325,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Propriété : le discours se caractérise aussi parfois par la présence du destinataire.\nElle se marque par la deuxième personne : tu, vous, vos, votre.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q3",
-            "type": "mcq",
-            "prompt": "La présence du destinataire dans un discours se marque par :",
+            "type": "fill_words",
+            "prompt": "Dans un discours, la présence du destinataire se marque par « tu », « ___ », « vos », « votre ».",
             "options": [
-              "Il et elle",
-              "Tu, vous, vos, votre",
-              "Le passé simple",
-              "Le plus-que-parfait"
+              "vous",
+              "il",
+              "elle"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La deuxième personne installe l’interlocuteur dans le discours."
           }
         },
@@ -426,41 +414,37 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q1",
-          "type": "mcq",
-          "prompt": "Le discours se reconnaît d’abord à :",
+          "type": "fill_words",
+          "prompt": "Le discours se reconnaît à la présence du locuteur, qui s’exprime à la ___ personne.",
           "options": [
-            "L’effacement complet du locuteur",
-            "La présence du locuteur, qui s’exprime à la première personne",
-            "L’usage exclusif du passé simple",
-            "L’absence de destinataire"
+            "première",
+            "troisième",
+            "quatrième"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Je, nous, me, moi : le locuteur est présent dans le discours."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans le récit, le locuteur :",
+          "type": "true_false",
+          "prompt": "Dans le récit, le locuteur s’adresse sans cesse au lecteur avec « tu » et « vous ».",
           "options": [
-            "S’adresse sans cesse au lecteur",
-            "Semble s’effacer et utilise la troisième personne",
-            "Parle toujours à la première personne",
-            "Emploie tu et vous"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Il, elle, lui : le récit fait comme si personne ne racontait."
+          "explanation": "Faux : dans le récit, le locuteur semble s’effacer et emploie la troisième personne."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p02_q3",
-          "type": "mcq",
-          "prompt": "La présence du destinataire dans un discours se marque par :",
+          "type": "fill_words",
+          "prompt": "Dans un discours, la présence du destinataire se marque par « tu », « ___ », « vos », « votre ».",
           "options": [
-            "Il et elle",
-            "Tu, vous, vos, votre",
-            "Le passé simple",
-            "Le plus-que-parfait"
+            "vous",
+            "il",
+            "elle"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La deuxième personne installe l’interlocuteur dans le discours."
         },
         {
@@ -543,15 +527,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Présent du discours : temps de référence du système du discours.\nIl traduit une action qui se déroule au moment où l’on parle.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q1",
-            "type": "mcq",
-            "prompt": "Le présent est, dans le discours :",
+            "type": "fill_words",
+            "prompt": "Dans le discours, le temps de référence est le ___.",
             "options": [
-              "Un temps secondaire et rare",
-              "Le temps de référence, pour une action au moment où l’on parle",
-              "Le temps de base du récit",
-              "Un temps uniquement écrit"
+              "présent",
+              "passé simple",
+              "plus-que-parfait"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon fait du présent le centre du système du discours."
           }
         },
@@ -585,15 +568,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Propriété : le futur simple exprime une action non encore produite mais certaine de se produire.\nIl peut également exprimer une obligation, une injonction.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q3",
-            "type": "mcq",
-            "prompt": "Outre la certitude d’une action à venir, le futur simple peut exprimer :",
+            "type": "fill_words",
+            "prompt": "Outre la certitude d’une action à venir, le futur simple peut exprimer une ___.",
             "options": [
-              "Un regret du passé",
-              "Une obligation, une injonction",
-              "Une description de décor",
-              "Une habitude ancienne"
+              "injonction",
+              "description",
+              "habitude ancienne"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Certitude et valeur d’injonction : les deux valeurs du futur simple dans la leçon."
           }
         },
@@ -606,16 +588,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : traiter le passé composé du discours comme un passé coupé du présent.\nLe passé composé évoque des faits passés encore proches du présent, dont les conséquences sont encore sensibles.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q4",
-            "type": "mcq",
-            "prompt": "Le passé composé du discours évoque des faits :",
+            "type": "true_false",
+            "prompt": "Le passé composé du discours évoque des faits passés mais encore proches du présent.",
             "options": [
-              "Totalement coupés du présent et sans aucune conséquence",
-              "Passés mais encore proches du présent, aux conséquences encore sensibles",
-              "Qui se produiront demain",
-              "Purement imaginaires"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la valeur du passé composé donnée par la leçon, illustrée par le billet sorti depuis hier."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : leurs conséquences sont encore sensibles au moment où l’on parle."
           }
         },
         {
@@ -675,15 +655,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q1",
-          "type": "mcq",
-          "prompt": "Le présent est, dans le discours :",
+          "type": "fill_words",
+          "prompt": "Dans le discours, le temps de référence est le ___.",
           "options": [
-            "Un temps secondaire et rare",
-            "Le temps de référence, pour une action au moment où l’on parle",
-            "Le temps de base du récit",
-            "Un temps uniquement écrit"
+            "présent",
+            "passé simple",
+            "plus-que-parfait"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon fait du présent le centre du système du discours."
         },
         {
@@ -701,29 +680,26 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q3",
-          "type": "mcq",
-          "prompt": "Outre la certitude d’une action à venir, le futur simple peut exprimer :",
+          "type": "fill_words",
+          "prompt": "Outre la certitude d’une action à venir, le futur simple peut exprimer une ___.",
           "options": [
-            "Un regret du passé",
-            "Une obligation, une injonction",
-            "Une description de décor",
-            "Une habitude ancienne"
+            "injonction",
+            "description",
+            "habitude ancienne"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Certitude et valeur d’injonction : les deux valeurs du futur simple dans la leçon."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q4",
-          "type": "mcq",
-          "prompt": "Le passé composé du discours évoque des faits :",
+          "type": "true_false",
+          "prompt": "Le passé composé du discours évoque des faits passés mais encore proches du présent.",
           "options": [
-            "Totalement coupés du présent et sans aucune conséquence",
-            "Passés mais encore proches du présent, aux conséquences encore sensibles",
-            "Qui se produiront demain",
-            "Purement imaginaires"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la valeur du passé composé donnée par la leçon, illustrée par le billet sorti depuis hier."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : leurs conséquences sont encore sensibles au moment où l’on parle."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p03_q5",
@@ -792,15 +768,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Passé simple : temps de base du récit.\nIl exprime une action soudaine, brève et rapide, accomplie et achevée.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans un récit au passé, comment définit-on le passé simple ?",
+            "type": "fill_words",
+            "prompt": "Le passé simple est le temps de base du ___.",
             "options": [
-              "Le temps de référence du discours",
-              "Le temps de base du récit, pour une action brève et achevée",
-              "Le temps de la description lente",
-              "Un temps du futur"
+              "récit",
+              "discours",
+              "présent"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Temps de base du récit, valeur accomplie et achevée : c’est sa définition."
           }
         },
@@ -813,15 +788,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Propriété : l’imparfait sert à traduire une action passée qui dure dans le temps.\nIl sert à planter le décor de la scène : c’est le temps de la description.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q2",
-            "type": "mcq",
-            "prompt": "L’imparfait est, selon la leçon, le temps :",
+            "type": "fill_words",
+            "prompt": "Dans un récit, l’imparfait est le temps de la ___, qui plante le décor.",
             "options": [
-              "De l’action soudaine et unique",
-              "De la description, qui plante le décor de la scène",
-              "De l’injonction",
-              "Du dialogue uniquement"
+              "description",
+              "injonction",
+              "conclusion"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Durée et description : les valeurs de l’imparfait dans le système du récit."
           }
         },
@@ -855,16 +829,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : lire le passé simple comme un temps de durée ou d’habitude.\nLa durée relève de l’imparfait ; le passé simple vaut pour l’action brève, rapide et terminée.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle valeur ne convient pas au passé simple ?",
+            "type": "true_false",
+            "prompt": "Le passé simple sert à exprimer une action qui dure et plante un décor.",
             "options": [
-              "Action soudaine et brève",
-              "Action accomplie et achevée",
-              "Action qui dure et plante un décor",
-              "Action terminée quand le narrateur parle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La durée descriptive est la valeur de l’imparfait, pas celle du passé simple."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est le rôle de l’imparfait. Le passé simple exprime une action brève, soudaine et achevée (« Elle comprit »)."
           }
         },
         {
@@ -924,28 +896,26 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans un récit au passé, comment définit-on le passé simple ?",
+          "type": "fill_words",
+          "prompt": "Le passé simple est le temps de base du ___.",
           "options": [
-            "Le temps de référence du discours",
-            "Le temps de base du récit, pour une action brève et achevée",
-            "Le temps de la description lente",
-            "Un temps du futur"
+            "récit",
+            "discours",
+            "présent"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Temps de base du récit, valeur accomplie et achevée : c’est sa définition."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q2",
-          "type": "mcq",
-          "prompt": "L’imparfait est, selon la leçon, le temps :",
+          "type": "fill_words",
+          "prompt": "Dans un récit, l’imparfait est le temps de la ___, qui plante le décor.",
           "options": [
-            "De l’action soudaine et unique",
-            "De la description, qui plante le décor de la scène",
-            "De l’injonction",
-            "Du dialogue uniquement"
+            "description",
+            "injonction",
+            "conclusion"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Durée et description : les valeurs de l’imparfait dans le système du récit."
         },
         {
@@ -963,16 +933,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle valeur ne convient pas au passé simple ?",
+          "type": "true_false",
+          "prompt": "Le passé simple sert à exprimer une action qui dure et plante un décor.",
           "options": [
-            "Action soudaine et brève",
-            "Action accomplie et achevée",
-            "Action qui dure et plante un décor",
-            "Action terminée quand le narrateur parle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La durée descriptive est la valeur de l’imparfait, pas celle du passé simple."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est le rôle de l’imparfait. Le passé simple exprime une action brève, soudaine et achevée (« Elle comprit »)."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p04_q5",
@@ -1062,15 +1030,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Propriété : le passé simple et l’imparfait créent un effet d’éloignement pour les faits passés.\nLe lecteur perçoit ces faits comme distants du moment présent du récit.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q2",
-            "type": "mcq",
-            "prompt": "L’effet d’éloignement est créé par :",
+            "type": "fill_words",
+            "prompt": "L’effet d’éloignement est créé par le passé simple et l’___.",
             "options": [
-              "Le présent et le passé composé",
-              "Le futur simple seul",
-              "Le passé simple et l’imparfait",
-              "La deuxième personne"
+              "imparfait",
+              "impératif",
+              "infinitif"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Passé simple et imparfait éloignent ; présent et passé composé rapprochent."
           }
         },
@@ -1083,15 +1050,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Propriété : le présent et le passé composé créent un effet de proximité pour les faits récents.\nLe passé composé garde des conséquences encore sensibles dans le présent.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q3",
-            "type": "mcq",
-            "prompt": "L’effet de proximité pour des faits récents est créé par :",
+            "type": "fill_words",
+            "prompt": "L’effet de proximité pour des faits récents est créé par le présent et le passé ___.",
             "options": [
-              "Le plus-que-parfait seul",
-              "Le présent et le passé composé",
-              "Le passé simple seul",
-              "L’imparfait de description"
+              "composé",
+              "simple",
+              "antérieur"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le présent et le passé composé rapprochent les faits du moment de la lecture."
           }
         },
@@ -1104,16 +1070,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : appeler rupture d’un système à l’autre un simple passage du passé au présent dans le récit.\nLe changement de système suppose un changement de type de texte, par exemple du récit au dialogue.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q4",
-            "type": "mcq",
-            "prompt": "Un passage du passé simple au présent à l’intérieur du récit est :",
+            "type": "true_false",
+            "prompt": "Passer du passé simple au présent à l’intérieur d’un récit est une rupture à l’intérieur d’un même système.",
             "options": [
-              "Une rupture d’un système à l’autre",
-              "Une rupture à l’intérieur d’un même système",
-              "Une faute de conjugaison obligatoire",
-              "Un changement d’auteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Même système, autres temps : c’est une rupture interne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on reste dans le récit, mais on passe des temps du passé à ceux du présent."
           }
         },
         {
@@ -1186,42 +1150,38 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q2",
-          "type": "mcq",
-          "prompt": "L’effet d’éloignement est créé par :",
+          "type": "fill_words",
+          "prompt": "L’effet d’éloignement est créé par le passé simple et l’___.",
           "options": [
-            "Le présent et le passé composé",
-            "Le futur simple seul",
-            "Le passé simple et l’imparfait",
-            "La deuxième personne"
+            "imparfait",
+            "impératif",
+            "infinitif"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Passé simple et imparfait éloignent ; présent et passé composé rapprochent."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q3",
-          "type": "mcq",
-          "prompt": "L’effet de proximité pour des faits récents est créé par :",
+          "type": "fill_words",
+          "prompt": "L’effet de proximité pour des faits récents est créé par le présent et le passé ___.",
           "options": [
-            "Le plus-que-parfait seul",
-            "Le présent et le passé composé",
-            "Le passé simple seul",
-            "L’imparfait de description"
+            "composé",
+            "simple",
+            "antérieur"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le présent et le passé composé rapprochent les faits du moment de la lecture."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q4",
-          "type": "mcq",
-          "prompt": "Un passage du passé simple au présent à l’intérieur du récit est :",
+          "type": "true_false",
+          "prompt": "Passer du passé simple au présent à l’intérieur d’un récit est une rupture à l’intérieur d’un même système.",
           "options": [
-            "Une rupture d’un système à l’autre",
-            "Une rupture à l’intérieur d’un même système",
-            "Une faute de conjugaison obligatoire",
-            "Un changement d’auteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Même système, autres temps : c’est une rupture interne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on reste dans le récit, mais on passe des temps du passé à ceux du présent."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p05_q5",
@@ -1290,16 +1250,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Rupture d’un système à l’autre : dans le récit dialogué, on passe d’un type de texte à l’autre, donc d’un système verbal à l’autre.\nRécit : passé simple et imparfait ; dialogue : présent et temps complémentaires.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q1",
-            "type": "mcq",
-            "prompt": "La rupture d’un système à l’autre se produit quand :",
+            "type": "true_false",
+            "prompt": "Passer du récit au dialogue est une rupture à l’intérieur d’un même système.",
             "options": [
-              "Le récit passe du passé au présent en restant un récit",
-              "On passe du récit au dialogue, donc d’un système verbal à l’autre",
-              "L’auteur change de chapitre",
-              "Un personnage change de nom"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Récit dialogué : on change de type de texte, donc de système verbal."
+            "explanation": "Faux : c’est une rupture d’un système à l’autre, du système du récit à celui du discours."
           }
         },
         {
@@ -1311,15 +1269,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Propriété : un discours peut accueillir un récit.\nCas cités : l’auteur d’une lettre qui se met à raconter une histoire ; l’orateur, le journaliste ou le critique qui recourt à une anecdote, un récit mythique, une fable ou une parabole comme exemple.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q2",
-            "type": "mcq",
-            "prompt": "Il y a récit dans un discours lorsque, par exemple :",
+            "type": "fill_words",
+            "prompt": "Il y a récit dans un discours quand un orateur recourt à une ___ ou à une fable pour justifier son propos.",
             "options": [
-              "Le locuteur emploie le présent",
-              "Un orateur recourt à une anecdote ou une fable comme exemple pour justifier son propos",
-              "Le texte comporte un titre",
-              "Le récit reste au passé simple"
+              "anecdote",
+              "insulte",
+              "définition"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L’exemple narratif au service de la démonstration : cas décrit par la séance."
           }
         },
@@ -1332,15 +1289,14 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Brouillage : mélange du récit et du discours qui ne permet pas de séparer l’un de l’autre.\nIl peut donner au récit l’apparence d’un discours familier, en introduisant le registre oral dans une énonciation écrite.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q3",
-            "type": "mcq",
-            "prompt": "Les effets de « brouillage » désignent :",
+            "type": "fill_words",
+            "prompt": "Le « brouillage » est le mélange inséparable du récit et du ___.",
             "options": [
-              "Une faute d’impression du texte",
-              "Le mélange inséparable du récit et du discours",
-              "Un dialogue sans récit",
-              "Un récit sans aucun temps du passé"
+              "discours",
+              "décor",
+              "titre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le brouillage est un mélange du récit et du discours qu’on ne peut plus séparer."
           }
         },
@@ -1422,41 +1378,37 @@ export const FR_1ERE_PL_L09_VALEURS_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q1",
-          "type": "mcq",
-          "prompt": "La rupture d’un système à l’autre se produit quand :",
+          "type": "true_false",
+          "prompt": "Passer du récit au dialogue est une rupture à l’intérieur d’un même système.",
           "options": [
-            "Le récit passe du passé au présent en restant un récit",
-            "On passe du récit au dialogue, donc d’un système verbal à l’autre",
-            "L’auteur change de chapitre",
-            "Un personnage change de nom"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Récit dialogué : on change de type de texte, donc de système verbal."
+          "explanation": "Faux : c’est une rupture d’un système à l’autre, du système du récit à celui du discours."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q2",
-          "type": "mcq",
-          "prompt": "Il y a récit dans un discours lorsque, par exemple :",
+          "type": "fill_words",
+          "prompt": "Il y a récit dans un discours quand un orateur recourt à une ___ ou à une fable pour justifier son propos.",
           "options": [
-            "Le locuteur emploie le présent",
-            "Un orateur recourt à une anecdote ou une fable comme exemple pour justifier son propos",
-            "Le texte comporte un titre",
-            "Le récit reste au passé simple"
+            "anecdote",
+            "insulte",
+            "définition"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L’exemple narratif au service de la démonstration : cas décrit par la séance."
         },
         {
           "id": "premiere_a1_francais_pl_l09_valeurs_temps_verbaux_p06_q3",
-          "type": "mcq",
-          "prompt": "Les effets de « brouillage » désignent :",
+          "type": "fill_words",
+          "prompt": "Le « brouillage » est le mélange inséparable du récit et du ___.",
           "options": [
-            "Une faute d’impression du texte",
-            "Le mélange inséparable du récit et du discours",
-            "Un dialogue sans récit",
-            "Un récit sans aucun temps du passé"
+            "discours",
+            "décor",
+            "titre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le brouillage est un mélange du récit et du discours qu’on ne peut plus séparer."
         },
         {

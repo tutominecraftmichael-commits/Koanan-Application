@@ -47,16 +47,15 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Consigne : partie du libellé qui indique ce qui doit être fait.\nIci : « Faites un commentaire composé de ce texte » — le travail demandé est un commentaire de texte.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q1",
-            "type": "mcq",
-            "prompt": "La consigne du libellé du texte de Sembène Ousmane est :",
+            "type": "fill_words",
+            "prompt": "Dans un libellé de commentaire composé, « Faites un commentaire composé de ce texte » est la ___.",
             "options": [
-              "« La désillusion de Nafi après son mariage »",
-              "« Faites un commentaire composé de ce texte »",
-              "« Sa nostalgie du pays natal »",
-              "« Sembène Ousmane, Voltaïque, 1962 »"
+              "consigne",
+              "conclusion",
+              "problématique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "« Faites un commentaire composé de ce texte » dit le travail à accomplir : c’est la consigne. Les deux autres formulations relèvent de l’information."
+            "correctAnswerIndex": 0,
+            "explanation": "La consigne dit le travail à accomplir. Les centres d’intérêt, eux, forment l’information du libellé."
           }
         },
         {
@@ -131,16 +130,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : croire que les indications du libellé sont exhaustives et contraignantes, ou au contraire les ignorer.\nLa leçon précise qu’elles ne sont ni exhaustives ni contraignantes, mais qu’elles attirent l’attention sur les éléments qui permettent de saisir la signification essentielle du texte.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans un sujet de commentaire composé, les indications du libellé (les centres d’intérêt suggérés) sont :",
+            "type": "true_false",
+            "prompt": "Dans un sujet de commentaire composé, les centres d’intérêt suggérés par le libellé ne sont ni exhaustifs ni contraignants.",
             "options": [
-              "Exhaustives et contraignantes",
-              "À ignorer complètement",
-              "Ni exhaustives ni contraignantes, mais utiles pour saisir le sens essentiel du texte",
-              "Réservées aux textes en vers"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les indications orientent la lecture sans la fermer : elles signalent les éléments de structure à examiner en priorité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils ne s’imposent pas à la lettre, mais ils aident à saisir le sens essentiel du texte."
           }
         },
         {
@@ -152,15 +149,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple : pour le poème « Maturité » de Denise Jallais, le libellé demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte.\nOn identifie donc : centre 1, les différents aspects du bonheur de l’enfance ; centre 2, les réalités de l’âge adulte.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q6",
-            "type": "mcq",
-            "prompt": "Le libellé sur le poème « Maturité » de Denise Jallais demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte. Le deuxième centre d’intérêt est :",
+            "type": "fill_words",
+            "prompt": "Le libellé sur « Maturité » de Denise Jallais fait étudier le bonheur de l’enfance, puis les réalités de l’âge ___.",
             "options": [
-              "Les différents aspects du bonheur de l’enfance",
-              "Les réalités de l’âge adulte",
-              "La poésie féminine contemporaine",
-              "La mesure du temps"
+              "adulte",
+              "tendre",
+              "d’or"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le libellé de « Maturité » ordonne : d’abord le bonheur de l’enfance, puis les réalités de l’âge adulte."
           }
         },
@@ -200,16 +196,15 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q1",
-          "type": "mcq",
-          "prompt": "La consigne du libellé du texte de Sembène Ousmane est :",
+          "type": "fill_words",
+          "prompt": "Dans un libellé de commentaire composé, « Faites un commentaire composé de ce texte » est la ___.",
           "options": [
-            "« La désillusion de Nafi après son mariage »",
-            "« Faites un commentaire composé de ce texte »",
-            "« Sa nostalgie du pays natal »",
-            "« Sembène Ousmane, Voltaïque, 1962 »"
+            "consigne",
+            "conclusion",
+            "problématique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "« Faites un commentaire composé de ce texte » dit le travail à accomplir : c’est la consigne. Les deux autres formulations relèvent de l’information."
+          "correctAnswerIndex": 0,
+          "explanation": "La consigne dit le travail à accomplir. Les centres d’intérêt, eux, forment l’information du libellé."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q2",
@@ -252,28 +247,25 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans un sujet de commentaire composé, les indications du libellé (les centres d’intérêt suggérés) sont :",
+          "type": "true_false",
+          "prompt": "Dans un sujet de commentaire composé, les centres d’intérêt suggérés par le libellé ne sont ni exhaustifs ni contraignants.",
           "options": [
-            "Exhaustives et contraignantes",
-            "À ignorer complètement",
-            "Ni exhaustives ni contraignantes, mais utiles pour saisir le sens essentiel du texte",
-            "Réservées aux textes en vers"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les indications orientent la lecture sans la fermer : elles signalent les éléments de structure à examiner en priorité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils ne s’imposent pas à la lettre, mais ils aident à saisir le sens essentiel du texte."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p01_q6",
-          "type": "mcq",
-          "prompt": "Le libellé sur le poème « Maturité » de Denise Jallais demande d’étudier d’abord les différents aspects du bonheur de l’enfance, puis les réalités de l’âge adulte. Le deuxième centre d’intérêt est :",
+          "type": "fill_words",
+          "prompt": "Le libellé sur « Maturité » de Denise Jallais fait étudier le bonheur de l’enfance, puis les réalités de l’âge ___.",
           "options": [
-            "Les différents aspects du bonheur de l’enfance",
-            "Les réalités de l’âge adulte",
-            "La poésie féminine contemporaine",
-            "La mesure du temps"
+            "adulte",
+            "tendre",
+            "d’or"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le libellé de « Maturité » ordonne : d’abord le bonheur de l’enfance, puis les réalités de l’âge adulte."
         },
         {
@@ -395,13 +387,12 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : le centre 2 s’explique par contraste avec la vie découverte en France.\nFace à la vie fade que Nafi découvre en France, elle regrette et plonge dans les souvenirs radieux de son pays d’origine.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, mariée et partie vivre en France, écrit que « tout est fade » et se souvient de son pays. D’où naît sa nostalgie ?",
+            "type": "fill_words",
+            "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi trouve que « tout est fade » en France : cette vie fade fait naître sa ___ du pays natal.",
             "options": [
-              "De la vie fade découverte en France, qui la fait plonger dans les souvenirs radieux de son pays",
-              "D’une lettre reçue de son mari",
-              "De la lecture d’un roman sénégalais",
-              "D’un voyage de vacances au pays"
+              "nostalgie",
+              "haine",
+              "peur"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La vie fade en France est le déclencheur : Nafi se réfugie dans les souvenirs radieux de son pays d’origine."
@@ -416,16 +407,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : prendre le thème pour un centre d’intérêt, ou traiter un centre sans l’avoir expliqué.\nLe thème est unique et global (la recherche de l’idéal, la désillusion, la nostalgie) ; les centres sont les deux pistes ordonnées par le libellé, et chacun doit être expliqué avant d’être organisé.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle confusion la leçon invite-t-elle à éviter ?",
+            "type": "true_false",
+            "prompt": "Dans un commentaire composé, prendre le thème global du texte pour un centre d’intérêt est une bonne méthode.",
             "options": [
-              "Citer le texte dans le commentaire",
-              "Prendre le thème global pour un centre d’intérêt et traiter les centres sans les expliquer",
-              "Distinguer la consigne de l’information",
-              "Relier les centres par leur lien logique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Thème et centres ne sont pas au même niveau : le thème est global, les centres sont les pistes du libellé, à expliquer d’abord."
+            "explanation": "Faux : c’est une confusion à éviter. Chaque centre d’intérêt est une piste précise, à expliquer avant de la traiter."
           }
         },
         {
@@ -437,15 +426,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple : dans le poème « Maturité » de Denise Jallais, le centre 1 s’explique ainsi : les différentes périodes de l’enfance riment avec la joie liée à cette période d’insouciance.\nLe centre 2 : les difficultés existentielles pendant la période de prise de conscience.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans le poème « Maturité » de Denise Jallais, le second centre d’intérêt porte sur « les réalités de l’âge adulte », par opposition au bonheur insouciant de l’enfance. Ces réalités désignent :",
+            "type": "fill_words",
+            "prompt": "Dans « Maturité » de Denise Jallais, « les réalités de l’âge adulte » sont les difficultés ___ de la prise de conscience.",
             "options": [
-              "Les jeux et les fêtes de l’enfance",
-              "La poésie féminine contemporaine",
-              "Les difficultés existentielles pendant la période de prise de conscience",
-              "Les souvenirs de la grand-mère"
+              "existentielles",
+              "scolaires",
+              "sportives"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’âge adulte est expliqué comme la période de prise de conscience, avec ses difficultés existentielles, par contraste avec l’insouciance de l’enfance."
           }
         },
@@ -524,41 +512,37 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi, mariée et partie vivre en France, écrit que « tout est fade » et se souvient de son pays. D’où naît sa nostalgie ?",
+          "type": "fill_words",
+          "prompt": "Dans « Lettres de France » de Sembène Ousmane, Nafi trouve que « tout est fade » en France : cette vie fade fait naître sa ___ du pays natal.",
           "options": [
-            "De la vie fade découverte en France, qui la fait plonger dans les souvenirs radieux de son pays",
-            "D’une lettre reçue de son mari",
-            "De la lecture d’un roman sénégalais",
-            "D’un voyage de vacances au pays"
+            "nostalgie",
+            "haine",
+            "peur"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La vie fade en France est le déclencheur : Nafi se réfugie dans les souvenirs radieux de son pays d’origine."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle confusion la leçon invite-t-elle à éviter ?",
+          "type": "true_false",
+          "prompt": "Dans un commentaire composé, prendre le thème global du texte pour un centre d’intérêt est une bonne méthode.",
           "options": [
-            "Citer le texte dans le commentaire",
-            "Prendre le thème global pour un centre d’intérêt et traiter les centres sans les expliquer",
-            "Distinguer la consigne de l’information",
-            "Relier les centres par leur lien logique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Thème et centres ne sont pas au même niveau : le thème est global, les centres sont les pistes du libellé, à expliquer d’abord."
+          "explanation": "Faux : c’est une confusion à éviter. Chaque centre d’intérêt est une piste précise, à expliquer avant de la traiter."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans le poème « Maturité » de Denise Jallais, le second centre d’intérêt porte sur « les réalités de l’âge adulte », par opposition au bonheur insouciant de l’enfance. Ces réalités désignent :",
+          "type": "fill_words",
+          "prompt": "Dans « Maturité » de Denise Jallais, « les réalités de l’âge adulte » sont les difficultés ___ de la prise de conscience.",
           "options": [
-            "Les jeux et les fêtes de l’enfance",
-            "La poésie féminine contemporaine",
-            "Les difficultés existentielles pendant la période de prise de conscience",
-            "Les souvenirs de la grand-mère"
+            "existentielles",
+            "scolaires",
+            "sportives"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’âge adulte est expliqué comme la période de prise de conscience, avec ses difficultés existentielles, par contraste avec l’insouciance de l’enfance."
         },
         {
@@ -616,15 +600,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Organisation d’un centre d’intérêt : plan détaillé comportant les titres, les sous-titres, les idées convergentes se rapportant à chaque sous-titre et les moyens utilisés.\nLe tableau aligne, pour chaque sous-centre : les indices relevés, leur analyse et leurs interprétations.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q1",
-            "type": "mcq",
-            "prompt": "Organiser un centre d’intérêt, c’est élaborer :",
+            "type": "fill_words",
+            "prompt": "Organiser un centre d’intérêt, c’est élaborer un plan ___ : titres, sous-titres, idées et moyens utilisés.",
             "options": [
-              "Un résumé du texte",
-              "Un plan détaillé : titres, sous-titres, idées convergentes et moyens utilisés",
-              "Une biographie de l’auteur",
-              "Une liste de citations sans classement"
+              "détaillé",
+              "rapide",
+              "secret"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le plan détaillé classe les sous-centres et, pour chacun, les indices, leur analyse et leurs interprétations."
           }
         },
@@ -637,15 +620,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : chaque ligne du tableau d’organisation comporte quatre entrées, dans cet ordre.\n• Le sous-centre (un aspect du centre)\n• Les relevés d’indices textuels\n• L’analyse : le procédé qui porte l’indice\n• Les interprétations : l’effet de sens dégagé",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le tableau d’organisation, l’analyse porte sur :",
+            "type": "fill_words",
+            "prompt": "Dans le tableau d’organisation, la colonne « analyse » nomme le ___ d’écriture qui porte l’indice relevé.",
             "options": [
-              "Le titre de l’œuvre",
-              "La biographie de l’auteur",
-              "Le procédé d’écriture qui porte l’indice relevé",
-              "La conclusion du commentaire"
+              "procédé",
+              "titre",
+              "auteur"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’analyse nomme le procédé (hyperbole, champ lexical, phrase déclarative…) avant que l’interprétation ne dégage l’effet de sens."
           }
         },
@@ -721,16 +703,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : remplir la colonne des indices et laisser les autres vides, ou recopier de longs passages du texte.\nUn indice ne prend sens que par l’analyse du procédé qui le porte et par l’interprétation qu’il autorise ; c’est ce chaînon complet qui alimentera la rédaction.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q6",
-            "type": "mcq",
-            "prompt": "Quelle ligne de tableau est incomplète et donc inutilisable ?",
+            "type": "true_false",
+            "prompt": "Une ligne de tableau qui donne seulement l’indice, sans analyse ni interprétation, est inutilisable.",
             "options": [
-              "Indice, hyperbole nommée, interprétation de la détresse",
-              "Indice seul, sans analyse ni interprétation",
-              "Indice, champ lexical nommé, interprétation de l’ambiance",
-              "Indice, phrase déclarative nommée, interprétation du leurre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sans analyse ni interprétation, l’indice reste une citation brute : le tableau doit toujours comporter les trois temps."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un indice ne prouve rien tant qu’on n’a pas nommé le procédé et dit l’effet de sens."
           }
         },
         {
@@ -769,28 +749,26 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q1",
-          "type": "mcq",
-          "prompt": "Organiser un centre d’intérêt, c’est élaborer :",
+          "type": "fill_words",
+          "prompt": "Organiser un centre d’intérêt, c’est élaborer un plan ___ : titres, sous-titres, idées et moyens utilisés.",
           "options": [
-            "Un résumé du texte",
-            "Un plan détaillé : titres, sous-titres, idées convergentes et moyens utilisés",
-            "Une biographie de l’auteur",
-            "Une liste de citations sans classement"
+            "détaillé",
+            "rapide",
+            "secret"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le plan détaillé classe les sous-centres et, pour chacun, les indices, leur analyse et leurs interprétations."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le tableau d’organisation, l’analyse porte sur :",
+          "type": "fill_words",
+          "prompt": "Dans le tableau d’organisation, la colonne « analyse » nomme le ___ d’écriture qui porte l’indice relevé.",
           "options": [
-            "Le titre de l’œuvre",
-            "La biographie de l’auteur",
-            "Le procédé d’écriture qui porte l’indice relevé",
-            "La conclusion du commentaire"
+            "procédé",
+            "titre",
+            "auteur"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’analyse nomme le procédé (hyperbole, champ lexical, phrase déclarative…) avant que l’interprétation ne dégage l’effet de sens."
         },
         {
@@ -834,16 +812,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_q6",
-          "type": "mcq",
-          "prompt": "Quelle ligne de tableau est incomplète et donc inutilisable ?",
+          "type": "true_false",
+          "prompt": "Une ligne de tableau qui donne seulement l’indice, sans analyse ni interprétation, est inutilisable.",
           "options": [
-            "Indice, hyperbole nommée, interprétation de la détresse",
-            "Indice seul, sans analyse ni interprétation",
-            "Indice, champ lexical nommé, interprétation de l’ambiance",
-            "Indice, phrase déclarative nommée, interprétation du leurre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sans analyse ni interprétation, l’indice reste une citation brute : le tableau doit toujours comporter les trois temps."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un indice ne prouve rien tant qu’on n’a pas nommé le procédé et dit l’effet de sens."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p03_relier",
@@ -900,15 +876,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Développement du commentaire : lieu où se réalisent l’analyse et l’interprétation du texte.\nIl comporte en moyenne deux parties, qui correspondent aux deux centres d’intérêt, séparées par une phrase de transition.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q1",
-            "type": "mcq",
-            "prompt": "Le développement du commentaire composé comporte, en moyenne :",
+            "type": "fill_words",
+            "prompt": "Le développement d’un commentaire composé comporte en général ___ parties, une par centre d’intérêt.",
             "options": [
-              "Une seule partie sans transition",
-              "Deux parties correspondant aux deux centres d’intérêt",
-              "Autant de parties que de paragraphes du texte",
-              "Une partie par page du texte étudié"
+              "deux",
+              "cinq",
+              "dix"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Deux centres d’intérêt, deux parties : la transition résume la première et annonce la deuxième."
           }
         },
@@ -942,16 +917,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Propriété : la rédaction du développement obéit à des règles de présentation strictes.\n• Au moins deux paragraphes par centre d’intérêt\n• Chaque paragraphe commence obligatoirement par un alinéa\n• Pas de titre, pas de numérotation\n• Des sauts de lignes font apparaître les parties et les sous-parties",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour rédiger le développement d’un commentaire composé, quelle présentation respecte la méthode ?",
+            "type": "true_false",
+            "prompt": "Dans le développement d’un commentaire composé, chaque sous-centre porte un titre numéroté.",
             "options": [
-              "Des paragraphes numérotés avec des titres",
-              "Un seul bloc de texte sans alinéa",
-              "Des titres pour chaque sous-centre",
-              "Au moins deux paragraphes par centre, chacun ouvert par un alinéa, sans titre ni numérotation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Alinéa obligatoire, minimum de deux paragraphes par centre, ni titre ni numérotation : ce sont les règles du récapitulatif."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on écrit au moins deux paragraphes par centre, chacun ouvert par un alinéa, sans titre ni numérotation."
           }
         },
         {
@@ -1005,13 +978,12 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple d’application : la rédaction du centre 1 de « Maturité » montre le bonheur de l’enfance par la nature — le champ lexical de la nature (« l’herbe », « l’eau », « le sel », « le soleil ») évoque les plaisirs de la poétesse.\nUne métaphore renforcée par une personnification assimile ensuite les éléments de la nature à des mets délicieux : la poétesse est en extase, comme au paradis. La rédaction se ferme par un bilan et une transition : l’enfance a été un bonheur total, mais cette idylle va faire place aux dures réalités de l’âge adulte.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans la rédaction du centre 1 de « Maturité », « l’herbe », « l’eau », « le sel » et « le soleil » forment :",
+            "type": "fill_words",
+            "prompt": "Dans « Maturité » de Denise Jallais, « l’herbe », « l’eau », « le sel » et « le soleil » forment le champ lexical de la ___.",
             "options": [
-              "Le champ lexical de la nature, évoquant les plaisirs de l’enfance",
-              "Le champ lexical de la vieillesse",
-              "Une gradation de la solitude",
-              "Le vocabulaire de la prise de conscience"
+              "nature",
+              "vieillesse",
+              "guerre"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Ces groupes nominaux relèvent du champ lexical de la nature et fondent le premier aspect du centre : les plaisirs savourés pendant l’enfance."
@@ -1053,15 +1025,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q1",
-          "type": "mcq",
-          "prompt": "Le développement du commentaire composé comporte, en moyenne :",
+          "type": "fill_words",
+          "prompt": "Le développement d’un commentaire composé comporte en général ___ parties, une par centre d’intérêt.",
           "options": [
-            "Une seule partie sans transition",
-            "Deux parties correspondant aux deux centres d’intérêt",
-            "Autant de parties que de paragraphes du texte",
-            "Une partie par page du texte étudié"
+            "deux",
+            "cinq",
+            "dix"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Deux centres d’intérêt, deux parties : la transition résume la première et annonce la deuxième."
         },
         {
@@ -1079,16 +1050,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour rédiger le développement d’un commentaire composé, quelle présentation respecte la méthode ?",
+          "type": "true_false",
+          "prompt": "Dans le développement d’un commentaire composé, chaque sous-centre porte un titre numéroté.",
           "options": [
-            "Des paragraphes numérotés avec des titres",
-            "Un seul bloc de texte sans alinéa",
-            "Des titres pour chaque sous-centre",
-            "Au moins deux paragraphes par centre, chacun ouvert par un alinéa, sans titre ni numérotation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Alinéa obligatoire, minimum de deux paragraphes par centre, ni titre ni numérotation : ce sont les règles du récapitulatif."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on écrit au moins deux paragraphes par centre, chacun ouvert par un alinéa, sans titre ni numérotation."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q4",
@@ -1118,13 +1087,12 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans la rédaction du centre 1 de « Maturité », « l’herbe », « l’eau », « le sel » et « le soleil » forment :",
+          "type": "fill_words",
+          "prompt": "Dans « Maturité » de Denise Jallais, « l’herbe », « l’eau », « le sel » et « le soleil » forment le champ lexical de la ___.",
           "options": [
-            "Le champ lexical de la nature, évoquant les plaisirs de l’enfance",
-            "Le champ lexical de la vieillesse",
-            "Une gradation de la solitude",
-            "Le vocabulaire de la prise de conscience"
+            "nature",
+            "vieillesse",
+            "guerre"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ces groupes nominaux relèvent du champ lexical de la nature et fondent le premier aspect du centre : les plaisirs savourés pendant l’enfance."
@@ -1206,15 +1174,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : l’introduction tient en un seul paragraphe et en un seul alinéa.\nElle énonce une perspective générale, situe le texte dans son contexte, le présente, puis annonce le plan de façon claire et nette, dans un style élégant et pas trop lourd, par exemple avec des questions ou des verbes au futur.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q2",
-            "type": "mcq",
-            "prompt": "Selon le récapitulatif, l’introduction doit être rédigée :",
+            "type": "fill_words",
+            "prompt": "L’introduction d’un commentaire composé est rédigée en un seul paragraphe et un seul ___.",
             "options": [
-              "En trois paragraphes séparés par des titres",
-              "En vers libres",
-              "En un seul paragraphe et un seul alinéa, avec une annonce de plan claire et élégante",
-              "Sous forme de liste à puces"
+              "alinéa",
+              "titre",
+              "tiret"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Un paragraphe, un alinéa : c’est la règle de présentation de l’introduction."
           }
         },
@@ -1248,16 +1215,15 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Conclusion du commentaire composé : dernier texte du devoir, en trois composantes.\n• Le bilan de l’étude menée\n• Le jugement personnel, ou prise de position\n• L’ouverture, par un rapprochement avec un autre texte",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q4",
-            "type": "mcq",
-            "prompt": "Le premier élément de la conclusion, selon la leçon, est :",
+            "type": "fill_words",
+            "prompt": "Le premier élément de la conclusion d’un commentaire composé est le ___ de l’étude.",
             "options": [
-              "Le bilan de l’étude menée",
-              "L’annonce du plan",
-              "La présentation de l’auteur",
-              "Une nouvelle analyse d’indice"
+              "bilan",
+              "plan",
+              "titre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La conclusion s’ouvre par le bilan : pour Nafi, la désillusion après le mariage a été un véritable enfer."
+            "explanation": "La conclusion commence par le bilan de l’étude menée ; elle peut ensuite prendre position et s’ouvrir sur un autre texte."
           }
         },
         {
@@ -1290,16 +1256,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : ajouter dans la conclusion une nouvelle analyse d’indices, ou ne pas répondre aux questions de l’introduction.\nLa démarche demande un seul paragraphe qui fait le bilan de la réflexion sur le sens et l’intérêt du texte et répond aux questions soulevées dans l’introduction ; l’ouverture sur des perspectives plus larges reste facultative.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q6",
-            "type": "mcq",
-            "prompt": "D’après la méthode du commentaire composé, quelle conclusion est fautive ?",
+            "type": "true_false",
+            "prompt": "Une conclusion de commentaire composé qui ajoute une nouvelle analyse d’indices jamais étudiés est fautive.",
             "options": [
-              "Celle qui fait le bilan en un seul paragraphe",
-              "Celle qui prend position sur le sort du personnage principal",
-              "Celle qui ajoute une nouvelle analyse d’indices jamais étudiés",
-              "Celle qui se ferme par un rapprochement avec un autre texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La conclusion bilan et juge, elle n’analyse plus : toute nouvelle étude d’indices appartient au développement."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la conclusion fait le bilan et ouvre ; toute analyse appartient au développement."
           }
         },
         {
@@ -1351,15 +1315,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q2",
-          "type": "mcq",
-          "prompt": "Selon le récapitulatif, l’introduction doit être rédigée :",
+          "type": "fill_words",
+          "prompt": "L’introduction d’un commentaire composé est rédigée en un seul paragraphe et un seul ___.",
           "options": [
-            "En trois paragraphes séparés par des titres",
-            "En vers libres",
-            "En un seul paragraphe et un seul alinéa, avec une annonce de plan claire et élégante",
-            "Sous forme de liste à puces"
+            "alinéa",
+            "titre",
+            "tiret"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Un paragraphe, un alinéa : c’est la règle de présentation de l’introduction."
         },
         {
@@ -1377,16 +1340,15 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q4",
-          "type": "mcq",
-          "prompt": "Le premier élément de la conclusion, selon la leçon, est :",
+          "type": "fill_words",
+          "prompt": "Le premier élément de la conclusion d’un commentaire composé est le ___ de l’étude.",
           "options": [
-            "Le bilan de l’étude menée",
-            "L’annonce du plan",
-            "La présentation de l’auteur",
-            "Une nouvelle analyse d’indice"
+            "bilan",
+            "plan",
+            "titre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La conclusion s’ouvre par le bilan : pour Nafi, la désillusion après le mariage a été un véritable enfer."
+          "explanation": "La conclusion commence par le bilan de l’étude menée ; elle peut ensuite prendre position et s’ouvrir sur un autre texte."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q5",
@@ -1403,16 +1365,14 @@ export const FR_1ERE_EE_L01_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_q6",
-          "type": "mcq",
-          "prompt": "D’après la méthode du commentaire composé, quelle conclusion est fautive ?",
+          "type": "true_false",
+          "prompt": "Une conclusion de commentaire composé qui ajoute une nouvelle analyse d’indices jamais étudiés est fautive.",
           "options": [
-            "Celle qui fait le bilan en un seul paragraphe",
-            "Celle qui prend position sur le sort du personnage principal",
-            "Celle qui ajoute une nouvelle analyse d’indices jamais étudiés",
-            "Celle qui se ferme par un rapprochement avec un autre texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La conclusion bilan et juge, elle n’analyse plus : toute nouvelle étude d’indices appartient au développement."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la conclusion fait le bilan et ouvre ; toute analyse appartient au développement."
         },
         {
           "id": "premiere_a1_francais_ee_l01_commentaire_compose_p05_relier",

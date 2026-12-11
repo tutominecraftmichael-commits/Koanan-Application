@@ -66,15 +66,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Expliquer en contexte : donner le sens d’une phrase ou d’une expression telle qu’elle est employée dans le texte.\nLa consigne porte ici sur la phrase où le football professionnel a sacrifié l’idéal de Coubertin sur l’autel du dieu argent.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q2",
-            "type": "mcq",
-            "prompt": "Expliquer une phrase en contexte, c’est :",
+            "type": "fill_words",
+            "prompt": "Expliquer une phrase en contexte, c’est donner le sens qu’elle prend dans le ___.",
             "options": [
-              "Donner son sens hors du texte, au dictionnaire",
-              "La recopier sans commentaire",
-              "Donner le sens qu’elle prend dans le texte",
-              "La remplacer par une opinion personnelle"
+              "texte",
+              "dictionnaire",
+              "titre"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’explication en contexte donne le sens de la phrase dans le texte : la phrase sur Coubertin veut dire que l’argent a remplacé la passion du sport."
           }
         },
@@ -108,15 +107,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Méthode : avant de traiter, repère les trois parties du sujet.\n• Les questions sur le texte\n• Résumer le texte au quart de son volume\n• La production écrite à partir d’une assertion de l’auteur",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q4",
-            "type": "mcq",
-            "prompt": "Un sujet de production écrite comporte, après les questions sur le texte :",
+            "type": "fill_words",
+            "prompt": "Après les questions sur le texte, le sujet comporte un ___ du texte, puis la production écrite.",
             "options": [
-              "Un commentaire composé et une dissertation",
-              "Un résumé du texte et la production écrite",
-              "Une dictée et une récitation",
-              "Un exposé oral uniquement"
+              "résumé",
+              "commentaire",
+              "exposé"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le sujet demande trois tâches : répondre aux questions, résumer le texte au quart de son volume et rédiger un texte argumentatif."
           }
         },
@@ -150,16 +148,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Exemple : un texte de Michel Tournier sur la publication du livre pose trois questions : dégager la structure du texte, expliquer en contexte « nombre d’écrivains écrivent comme ils respirent » et donner la visée argumentative.\nL’explication : certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire ; la visée : le livre n’a d’existence que lorsqu’il est mis à la disposition du lecteur.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans un texte de Michel Tournier sur la publication du livre, la phrase « nombre d’écrivains écrivent comme ils respirent » signifie que :",
+            "type": "true_false",
+            "prompt": "Chez Michel Tournier, « nombre d’écrivains écrivent comme ils respirent » signifie que certains écrivains écrivent juste pour le plaisir d’écrire.",
             "options": [
-              "Certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire",
-              "Les écrivains écrivent très vite",
-              "Les écrivains écrivent pour devenir riches",
-              "Les écrivains écrivent uniquement pour les lecteurs"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Respirer est naturel et se fait sans but : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
+            "explanation": "Vrai : écrire leur est aussi naturel et nécessaire que respirer."
           }
         },
         {
@@ -211,15 +207,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q2",
-          "type": "mcq",
-          "prompt": "Expliquer une phrase en contexte, c’est :",
+          "type": "fill_words",
+          "prompt": "Expliquer une phrase en contexte, c’est donner le sens qu’elle prend dans le ___.",
           "options": [
-            "Donner son sens hors du texte, au dictionnaire",
-            "La recopier sans commentaire",
-            "Donner le sens qu’elle prend dans le texte",
-            "La remplacer par une opinion personnelle"
+            "texte",
+            "dictionnaire",
+            "titre"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’explication en contexte donne le sens de la phrase dans le texte : la phrase sur Coubertin veut dire que l’argent a remplacé la passion du sport."
         },
         {
@@ -237,15 +232,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q4",
-          "type": "mcq",
-          "prompt": "Un sujet de production écrite comporte, après les questions sur le texte :",
+          "type": "fill_words",
+          "prompt": "Après les questions sur le texte, le sujet comporte un ___ du texte, puis la production écrite.",
           "options": [
-            "Un commentaire composé et une dissertation",
-            "Un résumé du texte et la production écrite",
-            "Une dictée et une récitation",
-            "Un exposé oral uniquement"
+            "résumé",
+            "commentaire",
+            "exposé"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le sujet demande trois tâches : répondre aux questions, résumer le texte au quart de son volume et rédiger un texte argumentatif."
         },
         {
@@ -263,16 +257,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans un texte de Michel Tournier sur la publication du livre, la phrase « nombre d’écrivains écrivent comme ils respirent » signifie que :",
+          "type": "true_false",
+          "prompt": "Chez Michel Tournier, « nombre d’écrivains écrivent comme ils respirent » signifie que certains écrivains écrivent juste pour le plaisir d’écrire.",
           "options": [
-            "Certains écrivains produisent leurs œuvres juste pour le plaisir d’écrire",
-            "Les écrivains écrivent très vite",
-            "Les écrivains écrivent pour devenir riches",
-            "Les écrivains écrivent uniquement pour les lecteurs"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Respirer est naturel et se fait sans but : écrire comme ils respirent, c’est écrire pour le seul plaisir d’écrire."
+          "explanation": "Vrai : écrire leur est aussi naturel et nécessaire que respirer."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p01_relier",
@@ -329,15 +321,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Situation d’argumentation : ensemble formé par le thème du texte, la thèse de l’auteur et sa visée argumentative, complété par la structure du texte.\nOn l’identifie après avoir répondu aux consignes-questions.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q1",
-            "type": "mcq",
-            "prompt": "Identifier la situation d’argumentation d’un texte, c’est relever :",
+            "type": "fill_words",
+            "prompt": "Identifier la situation d’argumentation, c’est relever le thème, la ___ de l’auteur et sa visée argumentative.",
             "options": [
-              "Son nombre de mots et sa date seulement",
-              "Uniquement ses exemples",
-              "Son thème, la thèse de l’auteur et sa visée argumentative",
-              "La biographie de son auteur"
+              "thèse",
+              "biographie",
+              "date"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On relève le thème, la thèse et la visée, puis on dégage la structure du texte."
           }
         },
@@ -434,16 +425,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Piège : répondre au thème par la thèse, ou à la thèse par le thème.\n« Les entraves du football en Afrique » est le thème, un sujet en quelques mots ; « le football africain émerge malgré les difficultés rencontrées » est la thèse, le point de vue soutenu par l’auteur.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q6",
-            "type": "mcq",
-            "prompt": "« Le football africain émerge malgré les difficultés rencontrées » correspond à :",
+            "type": "true_false",
+            "prompt": "Dans « Foot africain : danger ! », la phrase « Le football africain émerge malgré les difficultés rencontrées » est le thème du texte.",
             "options": [
-              "Le thème du texte",
-              "La structure du texte",
-              "Un titre de paragraphe",
-              "La thèse de l’auteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une affirmation que l’auteur soutient est une thèse. Le thème, lui, tient en quelques mots : les entraves du football en Afrique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est la thèse de l’auteur. Le thème est « les entraves du football en Afrique »."
           }
         },
         {
@@ -455,13 +444,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Exemple : pour un texte de Michel Tournier sur les livres, le thème est la publication du livre et la thèse est que l’existence du livre passe par sa publication et sa lecture.\nSa structure compte deux séquences : écrire pour écrire, puis l’existence du livre par sa publication et sa lecture.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q7",
-            "type": "mcq",
-            "prompt": "Michel Tournier écrit que « nombre d’écrivains écrivent comme ils respirent », puis montre qu’un livre gardé dans un tiroir n’existe pas vraiment tant qu’il n’est ni publié ni lu. La thèse de ce texte est que :",
+            "type": "fill_words",
+            "prompt": "Pour Michel Tournier, l’existence du livre passe par sa publication et par sa ___.",
             "options": [
-              "L’existence du livre passe par sa publication et sa lecture",
-              "Les écrivains écrivent comme ils respirent",
-              "Le livre doit rester dans un tiroir",
-              "La publication du livre est inutile"
+              "lecture",
+              "traduction",
+              "destruction"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La thèse est l’idée que l’auteur défend : un livre n’existe pleinement que publié et lu. « Écrire comme on respire » n’est que le constat de départ."
@@ -503,15 +491,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q1",
-          "type": "mcq",
-          "prompt": "Identifier la situation d’argumentation d’un texte, c’est relever :",
+          "type": "fill_words",
+          "prompt": "Identifier la situation d’argumentation, c’est relever le thème, la ___ de l’auteur et sa visée argumentative.",
           "options": [
-            "Son nombre de mots et sa date seulement",
-            "Uniquement ses exemples",
-            "Son thème, la thèse de l’auteur et sa visée argumentative",
-            "La biographie de son auteur"
+            "thèse",
+            "biographie",
+            "date"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On relève le thème, la thèse et la visée, puis on dégage la structure du texte."
         },
         {
@@ -568,26 +555,23 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q6",
-          "type": "mcq",
-          "prompt": "« Le football africain émerge malgré les difficultés rencontrées » correspond à :",
+          "type": "true_false",
+          "prompt": "Dans « Foot africain : danger ! », la phrase « Le football africain émerge malgré les difficultés rencontrées » est le thème du texte.",
           "options": [
-            "Le thème du texte",
-            "La structure du texte",
-            "Un titre de paragraphe",
-            "La thèse de l’auteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une affirmation que l’auteur soutient est une thèse. Le thème, lui, tient en quelques mots : les entraves du football en Afrique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est la thèse de l’auteur. Le thème est « les entraves du football en Afrique »."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p02_q7",
-          "type": "mcq",
-          "prompt": "Michel Tournier écrit que « nombre d’écrivains écrivent comme ils respirent », puis montre qu’un livre gardé dans un tiroir n’existe pas vraiment tant qu’il n’est ni publié ni lu. La thèse de ce texte est que :",
+          "type": "fill_words",
+          "prompt": "Pour Michel Tournier, l’existence du livre passe par sa publication et par sa ___.",
           "options": [
-            "L’existence du livre passe par sa publication et sa lecture",
-            "Les écrivains écrivent comme ils respirent",
-            "Le livre doit rester dans un tiroir",
-            "La publication du livre est inutile"
+            "lecture",
+            "traduction",
+            "destruction"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La thèse est l’idée que l’auteur défend : un livre n’existe pleinement que publié et lu. « Écrire comme on respire » n’est que le constat de départ."
@@ -646,15 +630,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Sélection des idées essentielles : retenir, dans chaque paragraphe, les idées qui portent le raisonnement de l’auteur.\nOn procède paragraphe par paragraphe : paragraphe 1, paragraphe 2, paragraphes 3 et 4, puis paragraphes 5 à 8.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q1",
-            "type": "mcq",
-            "prompt": "La sélection des idées essentielles d’un texte se fait :",
+            "type": "fill_words",
+            "prompt": "On sélectionne les idées essentielles paragraphe par paragraphe, en suivant l’ordre du ___.",
             "options": [
-              "Au hasard, en choisissant les phrases les plus longues",
-              "Paragraphe par paragraphe, dans l’ordre du texte",
-              "Uniquement dans la conclusion du texte",
-              "En ne gardant que les exemples de joueurs"
+              "texte",
+              "dictionnaire",
+              "alphabet"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon sélectionne les idées paragraphe par paragraphe, ce qui préserve l’enchaînement logique du texte."
           }
         },
@@ -688,15 +671,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Le paragraphe 2 retient deux idées essentielles.\nOn se pose la question des raisons d’un tel regain de racisme dans des lieux réputés pour célébrer l’amitié, la tolérance, la fraternité et la solidarité sportive. Et le hic, c’est l’indulgence, voire l’impunité dont semblent jouir ces fauteurs de trouble.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans la sélection du paragraphe 2, « le hic » désigne :",
+            "type": "fill_words",
+            "prompt": "Dans « Foot africain : danger ! », « le hic » désigne l’indulgence, voire l’___ dont jouissent les fauteurs de trouble.",
             "options": [
-              "Le talent des joueurs africains",
-              "L’indulgence, voire l’impunité dont jouissent les fauteurs de trouble",
-              "La libération des joueurs par les clubs",
-              "Le recul du football mondial"
+              "impunité",
+              "amitié",
+              "admiration"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon retient cette formulation du texte : l’impunité des fauteurs de trouble est le problème soulevé au paragraphe 2."
           }
         },
@@ -709,16 +691,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Méthode : conserver les idées essentielles dans l’ordre où le texte les présente.\nL’enchaînement va du constat du paragraphe 1 au questionnement du paragraphe 3, puis à l’affirmation du paragraphe 4 sur le retard réduit par l’Afrique.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q4",
-            "type": "mcq",
-            "prompt": "Établir l’enchaînement logique des idées essentielles, c’est :",
+            "type": "true_false",
+            "prompt": "Établir l’enchaînement logique des idées essentielles, c’est les conserver dans l’ordre du texte.",
             "options": [
-              "Les classer par ordre alphabétique",
-              "Les présenter dans le désordre",
-              "Les inverser, de la fin vers le début",
-              "Les conserver dans l’ordre du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’enchaînement logique suit la progression du texte : ton résumé devra respecter cet ordre."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le résumé suit la progression du texte, sans l’inverser ni la mélanger."
           }
         },
         {
@@ -799,15 +779,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q1",
-          "type": "mcq",
-          "prompt": "La sélection des idées essentielles d’un texte se fait :",
+          "type": "fill_words",
+          "prompt": "On sélectionne les idées essentielles paragraphe par paragraphe, en suivant l’ordre du ___.",
           "options": [
-            "Au hasard, en choisissant les phrases les plus longues",
-            "Paragraphe par paragraphe, dans l’ordre du texte",
-            "Uniquement dans la conclusion du texte",
-            "En ne gardant que les exemples de joueurs"
+            "texte",
+            "dictionnaire",
+            "alphabet"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon sélectionne les idées paragraphe par paragraphe, ce qui préserve l’enchaînement logique du texte."
         },
         {
@@ -825,29 +804,26 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans la sélection du paragraphe 2, « le hic » désigne :",
+          "type": "fill_words",
+          "prompt": "Dans « Foot africain : danger ! », « le hic » désigne l’indulgence, voire l’___ dont jouissent les fauteurs de trouble.",
           "options": [
-            "Le talent des joueurs africains",
-            "L’indulgence, voire l’impunité dont jouissent les fauteurs de trouble",
-            "La libération des joueurs par les clubs",
-            "Le recul du football mondial"
+            "impunité",
+            "amitié",
+            "admiration"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon retient cette formulation du texte : l’impunité des fauteurs de trouble est le problème soulevé au paragraphe 2."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q4",
-          "type": "mcq",
-          "prompt": "Établir l’enchaînement logique des idées essentielles, c’est :",
+          "type": "true_false",
+          "prompt": "Établir l’enchaînement logique des idées essentielles, c’est les conserver dans l’ordre du texte.",
           "options": [
-            "Les classer par ordre alphabétique",
-            "Les présenter dans le désordre",
-            "Les inverser, de la fin vers le début",
-            "Les conserver dans l’ordre du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’enchaînement logique suit la progression du texte : ton résumé devra respecter cet ordre."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le résumé suit la progression du texte, sans l’inverser ni la mélanger."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p03_q5",
@@ -928,15 +904,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Reformulation : reprise d’une idée essentielle sélectionnée dans une formulation nouvelle.\nOn reformule les idées du texte paragraphe par paragraphe, après leur sélection.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q1",
-            "type": "mcq",
-            "prompt": "Reformuler les idées essentielles consiste à :",
+            "type": "fill_words",
+            "prompt": "Reformuler une idée, c’est la reprendre dans une formulation ___, en gardant son sens.",
             "options": [
-              "Les recopier mot pour mot",
-              "Les reprendre dans une formulation nouvelle, en gardant leur sens",
-              "Les remplacer par ses propres opinions",
-              "Les supprimer purement et simplement"
+              "nouvelle",
+              "identique",
+              "opposée"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Une reformulation dit la même idée autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
           }
         },
@@ -1033,16 +1008,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Piège : reformuler en ajoutant une idée absente du texte, ou en affaiblissant celle de l’auteur.\nDire que les instances punissent les racistes contredirait le texte, où elles restent impassibles ; la reformulation doit garder le sens de l’idée sélectionnée.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle reformulation trahit le sens du texte ?",
+            "type": "true_false",
+            "prompt": "« Les instances en charge du football punissent sévèrement tous les actes racistes » est une reformulation fidèle de « Foot africain : danger ! ».",
             "options": [
-              "Les instances en charge du football restent impassibles devant cette situation ahurissante",
-              "Des footballeurs noirs sont humiliés dans les stades d’Europe",
-              "Les instances en charge du football punissent sévèrement tous les actes racistes",
-              "Dans le domaine du football, l’Afrique égale l’Europe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte dénonce l’indulgence et l’impunité : affirmer des punitions sévères inverse le sens de l’idée sélectionnée."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle trahit le texte, qui dit que ces instances restent impassibles devant la situation."
           }
         },
         {
@@ -1054,13 +1027,12 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Exemple : dans un texte de Michel Tournier sur la publication du livre, « nombre d’écrivains écrivent comme ils respirent » est reformulé par « certains auteurs écrivent parce que cela leur est vital ».\nEt la fin du texte devient : la destination de tout livre est d’être porté à la connaissance du public, et c’est le lecteur qui donne vie au livre et le valorise.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q7",
-            "type": "mcq",
-            "prompt": "Chez Michel Tournier, la phrase « nombre d’écrivains écrivent comme ils respirent » se reformule par :",
+            "type": "fill_words",
+            "prompt": "« Nombre d’écrivains écrivent comme ils respirent » se reformule : certains auteurs écrivent parce que cela leur est ___.",
             "options": [
-              "Certains auteurs écrivent parce que cela leur est vital",
-              "Certains auteurs écrivent pour être publiés",
-              "Certains auteurs restent méconnus dans leurs tiroirs",
-              "Certains auteurs cherchent la reconnaissance"
+              "vital",
+              "interdit",
+              "payé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : la reformulation garde le sens de l’image avec des mots nouveaux."
@@ -1102,15 +1074,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q1",
-          "type": "mcq",
-          "prompt": "Reformuler les idées essentielles consiste à :",
+          "type": "fill_words",
+          "prompt": "Reformuler une idée, c’est la reprendre dans une formulation ___, en gardant son sens.",
           "options": [
-            "Les recopier mot pour mot",
-            "Les reprendre dans une formulation nouvelle, en gardant leur sens",
-            "Les remplacer par ses propres opinions",
-            "Les supprimer purement et simplement"
+            "nouvelle",
+            "identique",
+            "opposée"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Une reformulation dit la même idée autrement : par exemple, des footballeurs noirs sont humiliés dans les stades d’Europe."
         },
         {
@@ -1167,26 +1138,23 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle reformulation trahit le sens du texte ?",
+          "type": "true_false",
+          "prompt": "« Les instances en charge du football punissent sévèrement tous les actes racistes » est une reformulation fidèle de « Foot africain : danger ! ».",
           "options": [
-            "Les instances en charge du football restent impassibles devant cette situation ahurissante",
-            "Des footballeurs noirs sont humiliés dans les stades d’Europe",
-            "Les instances en charge du football punissent sévèrement tous les actes racistes",
-            "Dans le domaine du football, l’Afrique égale l’Europe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte dénonce l’indulgence et l’impunité : affirmer des punitions sévères inverse le sens de l’idée sélectionnée."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle trahit le texte, qui dit que ces instances restent impassibles devant la situation."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p04_q7",
-          "type": "mcq",
-          "prompt": "Chez Michel Tournier, la phrase « nombre d’écrivains écrivent comme ils respirent » se reformule par :",
+          "type": "fill_words",
+          "prompt": "« Nombre d’écrivains écrivent comme ils respirent » se reformule : certains auteurs écrivent parce que cela leur est ___.",
           "options": [
-            "Certains auteurs écrivent parce que cela leur est vital",
-            "Certains auteurs écrivent pour être publiés",
-            "Certains auteurs restent méconnus dans leurs tiroirs",
-            "Certains auteurs cherchent la reconnaissance"
+            "vital",
+            "interdit",
+            "payé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Écrire comme on respire, c’est écrire parce que cela est vital : la reformulation garde le sens de l’image avec des mots nouveaux."
@@ -1246,15 +1214,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Résumé au quart : réduction d’un texte au quart de son volume initial, ici avec une marge de tolérance de plus ou moins 10 pour cent.\nLa consigne du sujet le rappelle : résumez ce texte de 730 mots au quart de son volume initial.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q1",
-            "type": "mcq",
-            "prompt": "Résumer le texte de 730 mots au quart de son volume, c’est produire un texte d’environ :",
+            "type": "fill_words",
+            "prompt": "Résumer un texte de 730 mots au quart de son volume, c’est écrire environ ___ mots.",
             "options": [
-              "730 mots",
-              "365 mots",
-              "183 mots",
-              "73 mots"
+              "183",
+              "365",
+              "73"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le quart de 730 est 182,5, soit environ 183 mots."
           }
         },
@@ -1267,15 +1234,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Méthode : la marge de plus ou moins 10 pour cent s’applique au volume du quart.\n10 pour cent de 183 mots donnent 18,3 mots, soit environ 18 mots en moins ou en plus, donc un résumé compris entre 165 et 201 mots.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q2",
-            "type": "mcq",
-            "prompt": "Le texte « Foot africain : danger ! » fait 730 mots. Résumé au quart (environ 183 mots) avec une marge de plus ou moins 10 pour cent, ton texte doit compter entre :",
+            "type": "fill_words",
+            "prompt": "Pour un résumé d’environ 183 mots, avec une marge de plus ou moins 10 %, il faut écrire entre 165 et ___ mots.",
             "options": [
-              "183 et 193 mots",
-              "100 et 150 mots",
-              "201 et 250 mots",
-              "165 et 201 mots"
+              "201",
+              "193",
+              "250"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "183 moins 18 donne 165, et 183 plus 18 donne 201."
           }
         },
@@ -1288,16 +1254,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Méthode : pour rédiger, on enchaîne les idées reformulées, dans l’ordre du texte.\nDes connecteurs relient les idées : « par ailleurs », « malgré », « cependant », « de plus », « malheureusement », « pourtant ».",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans un résumé bien rédigé, les idées reformulées sont reliées par :",
+            "type": "true_false",
+            "prompt": "Dans un résumé, les idées reformulées sont reliées par des connecteurs comme « malgré », « cependant » et « pourtant ».",
             "options": [
-              "Des exemples nouveaux inventés",
-              "Des connecteurs comme « malgré », « cependant » et « pourtant »",
-              "Des citations du texte recopiées",
-              "Des opinions personnelles du candidat"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un résumé relie les reformulations par des connecteurs, sans ajouter d’exemples ni d’opinions."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les connecteurs rendent visible l’enchaînement logique des idées."
           }
         },
         {
@@ -1399,42 +1363,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q1",
-          "type": "mcq",
-          "prompt": "Résumer le texte de 730 mots au quart de son volume, c’est produire un texte d’environ :",
+          "type": "fill_words",
+          "prompt": "Résumer un texte de 730 mots au quart de son volume, c’est écrire environ ___ mots.",
           "options": [
-            "730 mots",
-            "365 mots",
-            "183 mots",
-            "73 mots"
+            "183",
+            "365",
+            "73"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le quart de 730 est 182,5, soit environ 183 mots."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q2",
-          "type": "mcq",
-          "prompt": "Le texte « Foot africain : danger ! » fait 730 mots. Résumé au quart (environ 183 mots) avec une marge de plus ou moins 10 pour cent, ton texte doit compter entre :",
+          "type": "fill_words",
+          "prompt": "Pour un résumé d’environ 183 mots, avec une marge de plus ou moins 10 %, il faut écrire entre 165 et ___ mots.",
           "options": [
-            "183 et 193 mots",
-            "100 et 150 mots",
-            "201 et 250 mots",
-            "165 et 201 mots"
+            "201",
+            "193",
+            "250"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "183 moins 18 donne 165, et 183 plus 18 donne 201."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans un résumé bien rédigé, les idées reformulées sont reliées par :",
+          "type": "true_false",
+          "prompt": "Dans un résumé, les idées reformulées sont reliées par des connecteurs comme « malgré », « cependant » et « pourtant ».",
           "options": [
-            "Des exemples nouveaux inventés",
-            "Des connecteurs comme « malgré », « cependant » et « pourtant »",
-            "Des citations du texte recopiées",
-            "Des opinions personnelles du candidat"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un résumé relie les reformulations par des connecteurs, sans ajouter d’exemples ni d’opinions."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les connecteurs rendent visible l’enchaînement logique des idées."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p05_q4",
@@ -1530,16 +1490,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Sujet de production écrite : il comporte deux parties.\nL’opinion de l’auteur, donnée dans une phrase affirmative, et la consigne, ici « Étayez cette assertion d’Alphonse Boolamou de Ligouri ».",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q1",
-            "type": "mcq",
-            "prompt": "Sujet de production écrite : « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard par rapport aux autres continents, notamment l’Europe, c’est bien dans celui du football ». Étayez cette assertion d’Alphonse Boolamou de Ligouri. De quoi ce sujet est-il composé ?",
+            "type": "true_false",
+            "prompt": "Le sujet « “S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard…, c’est bien dans celui du football.” Étayez cette assertion » se compose d’une question et de sa réponse.",
             "options": [
-              "Une question et sa réponse",
-              "L’opinion de l’auteur dans une phrase affirmative, et la consigne",
-              "Un texte et son résumé",
-              "Une introduction et une conclusion"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la composition analysée dans les séances 6 à 8 : opinion de l’auteur, puis consigne."
+            "explanation": "Faux : il se compose de l’opinion de l’auteur, dans une phrase affirmative, et de la consigne (« Étayez »)."
           }
         },
         {
@@ -1551,15 +1509,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Mots clés : les mots du sujet qu’il faut repérer et dont il faut déterminer les différents sens, pour délimiter le champ de réflexion.\nIci, « réduire l’écart de son retard » signifie rattraper, égaler, atteindre, se développer.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q2",
-            "type": "mcq",
-            "prompt": "« Réduire l’écart de son retard » signifie, selon l’analyse des mots clés :",
+            "type": "fill_words",
+            "prompt": "« Réduire l’écart de son retard » signifie rattraper, ___.",
             "options": [
-              "Creuser les différences",
-              "Rattraper, égaler, atteindre, se développer",
-              "Abandonner la compétition",
-              "Retarder le développement"
+              "égaler",
+              "creuser",
+              "abandonner"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les sens donnés par l’analyse des mots clés : rattraper, égaler, atteindre, se développer."
           }
         },
@@ -1656,15 +1613,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Piège : se lancer dans la recherche des idées sans avoir décomposé le sujet, analysé les mots clés ni reformulé l’opinion.\nSans cette analyse, les idées risquent de porter sur un autre sujet que celui de l’assertion à étayer.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q7",
-            "type": "mcq",
-            "prompt": "Quelle démarche fait risquer le hors-sujet ?",
+            "type": "fill_words",
+            "prompt": "Chercher des idées sans avoir décomposé le sujet ni reformulé l’opinion fait risquer le ___.",
             "options": [
-              "Reformuler l’opinion de l’auteur avant de chercher les idées",
-              "Analyser les mots clés du sujet",
-              "Chercher des idées sans avoir ni décomposé le sujet ni reformulé l’opinion",
-              "Organiser les idées par domaines de recherche"
+              "hors-sujet",
+              "plagiat",
+              "retard"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’analyse du sujet délimite le champ de réflexion : sans elle, les idées trouvées peuvent ne pas étayer l’assertion demandée."
           }
         },
@@ -1704,28 +1660,25 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q1",
-          "type": "mcq",
-          "prompt": "Sujet de production écrite : « S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard par rapport aux autres continents, notamment l’Europe, c’est bien dans celui du football ». Étayez cette assertion d’Alphonse Boolamou de Ligouri. De quoi ce sujet est-il composé ?",
+          "type": "true_false",
+          "prompt": "Le sujet « “S’il y a un domaine dans lequel l’Afrique a vite réduit l’écart de son retard…, c’est bien dans celui du football.” Étayez cette assertion » se compose d’une question et de sa réponse.",
           "options": [
-            "Une question et sa réponse",
-            "L’opinion de l’auteur dans une phrase affirmative, et la consigne",
-            "Un texte et son résumé",
-            "Une introduction et une conclusion"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la composition analysée dans les séances 6 à 8 : opinion de l’auteur, puis consigne."
+          "explanation": "Faux : il se compose de l’opinion de l’auteur, dans une phrase affirmative, et de la consigne (« Étayez »)."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q2",
-          "type": "mcq",
-          "prompt": "« Réduire l’écart de son retard » signifie, selon l’analyse des mots clés :",
+          "type": "fill_words",
+          "prompt": "« Réduire l’écart de son retard » signifie rattraper, ___.",
           "options": [
-            "Creuser les différences",
-            "Rattraper, égaler, atteindre, se développer",
-            "Abandonner la compétition",
-            "Retarder le développement"
+            "égaler",
+            "creuser",
+            "abandonner"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les sens donnés par l’analyse des mots clés : rattraper, égaler, atteindre, se développer."
         },
         {
@@ -1782,15 +1735,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p06_q7",
-          "type": "mcq",
-          "prompt": "Quelle démarche fait risquer le hors-sujet ?",
+          "type": "fill_words",
+          "prompt": "Chercher des idées sans avoir décomposé le sujet ni reformulé l’opinion fait risquer le ___.",
           "options": [
-            "Reformuler l’opinion de l’auteur avant de chercher les idées",
-            "Analyser les mots clés du sujet",
-            "Chercher des idées sans avoir ni décomposé le sujet ni reformulé l’opinion",
-            "Organiser les idées par domaines de recherche"
+            "hors-sujet",
+            "plagiat",
+            "retard"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’analyse du sujet délimite le champ de réflexion : sans elle, les idées trouvées peuvent ne pas étayer l’assertion demandée."
         },
         {
@@ -1847,15 +1799,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Paragraphe argumentatif : paragraphe du développement composé de l’exposition de l’argument, de son explication et de l’exemple d’illustration.\nLe développement de la production écrite est constitué de paragraphes argumentatifs, au moins trois.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q1",
-            "type": "mcq",
-            "prompt": "Un paragraphe argumentatif est composé de :",
+            "type": "fill_words",
+            "prompt": "Un paragraphe argumentatif comprend l’exposition de l’argument, son ___ et l’exemple d’illustration.",
             "options": [
-              "Un titre, un résumé et une citation",
-              "L’exposition de l’argument, son explication et l’exemple d’illustration",
-              "Une question, une réponse et une conclusion générale",
-              "Uniquement des exemples"
+              "explication",
+              "titre",
+              "résumé"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois composantes obligatoires d’un paragraphe argumentatif."
           }
         },
@@ -1868,15 +1819,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Le développement de la production écrite est constitué de paragraphes argumentatifs, au moins trois.\nChaque paragraphe développe une des idées organisées lors de la recherche : rayonnement par les vedettes, valeur marchande, infrastructures ou compétitivité.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q2",
-            "type": "mcq",
-            "prompt": "Le développement de la production écrite comporte au moins :",
+            "type": "fill_words",
+            "prompt": "Le développement de la production écrite comporte au moins ___ paragraphes argumentatifs.",
             "options": [
-              "Un paragraphe argumentatif",
-              "Deux paragraphes argumentatifs",
-              "Trois paragraphes argumentatifs",
-              "Dix paragraphes argumentatifs"
+              "trois",
+              "deux",
+              "dix"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le développement est constitué de paragraphes argumentatifs, au moins trois."
           }
         },
@@ -1889,16 +1839,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Méthode : le premier paragraphe argumentatif du développement est précédé d’une phrase d’introduction.\nComme tous les autres paragraphes, il se termine par une conclusion partielle, qui comprend le bilan partiel et l’annonce du paragraphe suivant.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q3",
-            "type": "mcq",
-            "prompt": "La conclusion partielle qui termine un paragraphe comprend :",
+            "type": "true_false",
+            "prompt": "La conclusion partielle d’un paragraphe comprend le bilan partiel et l’annonce du paragraphe suivant.",
             "options": [
-              "Le bilan partiel et l’annonce du paragraphe suivant",
-              "Uniquement la répétition de l’argument",
-              "L’ouverture générale du devoir",
-              "La présentation de l’auteur du sujet"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La conclusion partielle fait le bilan partiel, puis annonce le paragraphe suivant."
+            "explanation": "Vrai : elle ferme le paragraphe et assure la transition vers le suivant."
           }
         },
         {
@@ -2021,42 +1969,38 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q1",
-          "type": "mcq",
-          "prompt": "Un paragraphe argumentatif est composé de :",
+          "type": "fill_words",
+          "prompt": "Un paragraphe argumentatif comprend l’exposition de l’argument, son ___ et l’exemple d’illustration.",
           "options": [
-            "Un titre, un résumé et une citation",
-            "L’exposition de l’argument, son explication et l’exemple d’illustration",
-            "Une question, une réponse et une conclusion générale",
-            "Uniquement des exemples"
+            "explication",
+            "titre",
+            "résumé"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois composantes obligatoires d’un paragraphe argumentatif."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q2",
-          "type": "mcq",
-          "prompt": "Le développement de la production écrite comporte au moins :",
+          "type": "fill_words",
+          "prompt": "Le développement de la production écrite comporte au moins ___ paragraphes argumentatifs.",
           "options": [
-            "Un paragraphe argumentatif",
-            "Deux paragraphes argumentatifs",
-            "Trois paragraphes argumentatifs",
-            "Dix paragraphes argumentatifs"
+            "trois",
+            "deux",
+            "dix"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le développement est constitué de paragraphes argumentatifs, au moins trois."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q3",
-          "type": "mcq",
-          "prompt": "La conclusion partielle qui termine un paragraphe comprend :",
+          "type": "true_false",
+          "prompt": "La conclusion partielle d’un paragraphe comprend le bilan partiel et l’annonce du paragraphe suivant.",
           "options": [
-            "Le bilan partiel et l’annonce du paragraphe suivant",
-            "Uniquement la répétition de l’argument",
-            "L’ouverture générale du devoir",
-            "La présentation de l’auteur du sujet"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La conclusion partielle fait le bilan partiel, puis annonce le paragraphe suivant."
+          "explanation": "Vrai : elle ferme le paragraphe et assure la transition vers le suivant."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p07_q4",
@@ -2164,15 +2108,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Production écrite : devoir en trois articulations, l’introduction, le développement et la conclusion.\nL’introduction et la conclusion encadrent le développement.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q1",
-            "type": "mcq",
-            "prompt": "La production écrite comporte trois articulations, qui sont :",
+            "type": "fill_words",
+            "prompt": "La production écrite comporte trois articulations : l’introduction, le ___ et la conclusion.",
             "options": [
-              "Le thème, la thèse et la visée",
-              "Les questions, un résumé et une production",
-              "L’introduction, le développement et la conclusion",
-              "L’argument, l’explication et l’exemple"
+              "développement",
+              "résumé",
+              "thème"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Introduction, développement et conclusion : ce sont les trois articulations de la production écrite."
           }
         },
@@ -2227,15 +2170,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "Méthode : la deuxième phrase de l’introduction annonce la position adoptée dans le développement, selon la consigne « étayez » ou « réfutez ».\nElle annonce aussi les domaines ou les axes à développer, par exemple la qualité et l’impact des joueurs dans la représentativité des pays sur l’échiquier mondial.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q4",
-            "type": "mcq",
-            "prompt": "La prise de position annoncée dans l’introduction dépend :",
+            "type": "fill_words",
+            "prompt": "La prise de position annoncée dans l’introduction dépend de la ___ du sujet : étayez ou réfutez.",
             "options": [
-              "De la longueur du devoir",
-              "De la consigne du sujet : étayez ou réfutez",
-              "Du nombre de paragraphes",
-              "De la date de publication du texte"
+              "consigne",
+              "longueur",
+              "date"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La position adoptée dans le développement suit la consigne : étayez ou réfutez."
           }
         },
@@ -2269,16 +2211,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
           "paragraphText": "• Conclusion : dernier texte de la production écrite, en deux temps.\nLe bilan de l’argumentation menée dans le développement, puis l’ouverture, qui voit d’autres orientations possibles de la thématique ou des limites à la thèse de l’auteur.",
           "exercise": {
             "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q6",
-            "type": "mcq",
-            "prompt": "La conclusion de la production écrite consiste à faire :",
+            "type": "true_false",
+            "prompt": "La conclusion de la production écrite commence par une nouvelle phrase d’accrochage.",
             "options": [
-              "Le bilan de l’argumentation et une ouverture",
-              "Une nouvelle phrase d’accrochage",
-              "Un quatrième paragraphe argumentatif",
-              "Un résumé du texte de départ"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Ce sont les deux temps du récapitulatif de la conclusion : bilan de la démarche argumentative, puis ouverture si possible."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la conclusion fait le bilan de l’argumentation et propose une ouverture ; l’accrochage appartient à l’introduction."
           }
         },
         {
@@ -2359,15 +2299,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q1",
-          "type": "mcq",
-          "prompt": "La production écrite comporte trois articulations, qui sont :",
+          "type": "fill_words",
+          "prompt": "La production écrite comporte trois articulations : l’introduction, le ___ et la conclusion.",
           "options": [
-            "Le thème, la thèse et la visée",
-            "Les questions, un résumé et une production",
-            "L’introduction, le développement et la conclusion",
-            "L’argument, l’explication et l’exemple"
+            "développement",
+            "résumé",
+            "thème"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Introduction, développement et conclusion : ce sont les trois articulations de la production écrite."
         },
         {
@@ -2398,15 +2337,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q4",
-          "type": "mcq",
-          "prompt": "La prise de position annoncée dans l’introduction dépend :",
+          "type": "fill_words",
+          "prompt": "La prise de position annoncée dans l’introduction dépend de la ___ du sujet : étayez ou réfutez.",
           "options": [
-            "De la longueur du devoir",
-            "De la consigne du sujet : étayez ou réfutez",
-            "Du nombre de paragraphes",
-            "De la date de publication du texte"
+            "consigne",
+            "longueur",
+            "date"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La position adoptée dans le développement suit la consigne : étayez ou réfutez."
         },
         {
@@ -2424,16 +2362,14 @@ export const FR_1ERE_EE_L03_PRODUCTION_ECRITE_RESUME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q6",
-          "type": "mcq",
-          "prompt": "La conclusion de la production écrite consiste à faire :",
+          "type": "true_false",
+          "prompt": "La conclusion de la production écrite commence par une nouvelle phrase d’accrochage.",
           "options": [
-            "Le bilan de l’argumentation et une ouverture",
-            "Une nouvelle phrase d’accrochage",
-            "Un quatrième paragraphe argumentatif",
-            "Un résumé du texte de départ"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Ce sont les deux temps du récapitulatif de la conclusion : bilan de la démarche argumentative, puis ouverture si possible."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la conclusion fait le bilan de l’argumentation et propose une ouverture ; l’accrochage appartient à l’introduction."
         },
         {
           "id": "premiere_a1_francais_ee_l03_production_ecrite_resume_texte_p08_q7",

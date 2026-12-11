@@ -45,13 +45,12 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "• Raisonnement : manière d’organiser son discours dans le cadre d’une argumentation.\nIl existe plusieurs modes de raisonnement dans un texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q1",
-            "type": "mcq",
-            "prompt": "On appelle raisonnement :",
+            "type": "fill_words",
+            "prompt": "Le raisonnement est la manière d’organiser son ___ dans une argumentation.",
             "options": [
-              "La manière d’organiser son discours dans une argumentation",
-              "Une simple liste de citations",
-              "La biographie de l’auteur",
-              "Un résumé du texte"
+              "discours",
+              "emploi du temps",
+              "cahier"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C’est la définition de la leçon : le raisonnement est la manière d’organiser son discours argumentatif."
@@ -66,15 +65,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Propriété : les modes de raisonnement aident le lecteur à mieux comprendre la stratégie argumentative du locuteur.\nRepérer le type de raisonnement utilisé éclaire la démonstration.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q2",
-            "type": "mcq",
-            "prompt": "Repérer le mode de raisonnement d’un texte permet de :",
+            "type": "fill_words",
+            "prompt": "Repérer le mode de raisonnement permet de mieux comprendre la stratégie ___ du locuteur.",
             "options": [
-              "Traduire le texte",
-              "Mieux comprendre la stratégie argumentative du locuteur",
-              "Connaître la vie de l’auteur",
-              "Compter les paragraphes"
+              "argumentative",
+              "commerciale",
+              "sportive"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon le dit : repérer le raisonnement aide à comprendre la stratégie argumentative."
           }
         },
@@ -129,16 +127,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Exemple : un texte qui présente d’abord des cas d’artisans travaillant de leurs mains place à la fin la thèse « Tous les artisans sont des personnes manuelles ».\nUn autre texte pose d’emblée la thèse « Les hommes sont supérieurs aux animaux » : elle est au début du texte.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q5",
-            "type": "mcq",
-            "prompt": "Un texte présente d’abord plusieurs artisans qui travaillent de leurs mains, puis conclut : « Tous les artisans sont des personnes manuelles ». La thèse se trouve :",
+            "type": "true_false",
+            "prompt": "Un texte présente plusieurs artisans qui travaillent de leurs mains, puis conclut « Tous les artisans sont des personnes manuelles » : la thèse est à la fin du texte.",
             "options": [
-              "Au début du texte",
-              "Au milieu du texte",
-              "À la fin du texte",
-              "Hors du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la thèse est la conclusion générale, placée après les cas particuliers."
           }
         },
         {
@@ -177,28 +173,26 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q1",
-          "type": "mcq",
-          "prompt": "On appelle raisonnement :",
+          "type": "fill_words",
+          "prompt": "Le raisonnement est la manière d’organiser son ___ dans une argumentation.",
           "options": [
-            "La manière d’organiser son discours dans une argumentation",
-            "Une simple liste de citations",
-            "La biographie de l’auteur",
-            "Un résumé du texte"
+            "discours",
+            "emploi du temps",
+            "cahier"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C’est la définition de la leçon : le raisonnement est la manière d’organiser son discours argumentatif."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q2",
-          "type": "mcq",
-          "prompt": "Repérer le mode de raisonnement d’un texte permet de :",
+          "type": "fill_words",
+          "prompt": "Repérer le mode de raisonnement permet de mieux comprendre la stratégie ___ du locuteur.",
           "options": [
-            "Traduire le texte",
-            "Mieux comprendre la stratégie argumentative du locuteur",
-            "Connaître la vie de l’auteur",
-            "Compter les paragraphes"
+            "argumentative",
+            "commerciale",
+            "sportive"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon le dit : repérer le raisonnement aide à comprendre la stratégie argumentative."
         },
         {
@@ -229,16 +223,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_q5",
-          "type": "mcq",
-          "prompt": "Un texte présente d’abord plusieurs artisans qui travaillent de leurs mains, puis conclut : « Tous les artisans sont des personnes manuelles ». La thèse se trouve :",
+          "type": "true_false",
+          "prompt": "Un texte présente plusieurs artisans qui travaillent de leurs mains, puis conclut « Tous les artisans sont des personnes manuelles » : la thèse est à la fin du texte.",
           "options": [
-            "Au début du texte",
-            "Au milieu du texte",
-            "À la fin du texte",
-            "Hors du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La thèse vient après les cas particuliers qui la préparent : elle est à la fin du texte."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la thèse est la conclusion générale, placée après les cas particuliers."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p01_relier",
@@ -294,15 +286,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "• Induction : mode de raisonnement où l’on part d’une remarque sur un cas particulier vers une conclusion générale.\nLe mouvement va du particulier au général.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q1",
-            "type": "mcq",
-            "prompt": "Le raisonnement par induction part :",
+            "type": "fill_words",
+            "prompt": "Le raisonnement par induction part de cas ___ vers une conclusion générale.",
             "options": [
-              "D’une remarque générale vers un cas particulier",
-              "D’un cas particulier vers une conclusion générale",
-              "D’une comparaison entre deux réalités",
-              "D’une contradiction absurde"
+              "particuliers",
+              "généraux",
+              "imaginaires"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la définition de la leçon : du cas particulier à la conclusion générale."
           }
         },
@@ -336,15 +327,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Méthode : repérer d’abord les cas particuliers cités, puis la phrase de conclusion générale qui les dépasse.\nLe mot « tous » dans la conclusion est souvent un indice de généralisation.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel indice signale la conclusion générale dans le texte des baigneurs ?",
+            "type": "fill_words",
+            "prompt": "Dans « Akissi, Gnagne et Wassia sortent mouillés de la mer ; tous ceux qui se jettent à la mer en sortent mouillés », le mot « ___ » signale la conclusion générale.",
             "options": [
-              "Le prénom Akissi",
-              "Le mot « tous » : tous ceux qui se jettent à la mer",
-              "Le verbe se jeter",
-              "Le mot mer"
+              "tous",
+              "mer",
+              "mouillés"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Tous » marque le passage des cas particuliers à la loi générale : c’est la conclusion de l’induction."
           }
         },
@@ -357,16 +347,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Piège : appeler induction un raisonnement qui part d’une remarque générale.\nSi le point de départ est général et l’arrivée particulière, il s’agit d’une déduction, pas d’une induction.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q4",
-            "type": "mcq",
-            "prompt": "Partir de « tout ce qui vit est appelé à mourir » pour conclure sur l’être humain, c’est :",
+            "type": "true_false",
+            "prompt": "Partir de « tout ce qui vit est appelé à mourir » pour conclure sur l’être humain, c’est une induction.",
             "options": [
-              "Une induction",
-              "Une déduction",
-              "Une analogie",
-              "Un sous-entendu"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le départ est une remarque générale appliquée à un cas particulier : c’est une déduction, exemple même de la leçon."
+            "explanation": "Faux : on part d’une remarque générale pour l’appliquer à un cas particulier : c’est une déduction."
           }
         },
         {
@@ -426,15 +414,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q1",
-          "type": "mcq",
-          "prompt": "Le raisonnement par induction part :",
+          "type": "fill_words",
+          "prompt": "Le raisonnement par induction part de cas ___ vers une conclusion générale.",
           "options": [
-            "D’une remarque générale vers un cas particulier",
-            "D’un cas particulier vers une conclusion générale",
-            "D’une comparaison entre deux réalités",
-            "D’une contradiction absurde"
+            "particuliers",
+            "généraux",
+            "imaginaires"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la définition de la leçon : du cas particulier à la conclusion générale."
         },
         {
@@ -452,29 +439,26 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel indice signale la conclusion générale dans le texte des baigneurs ?",
+          "type": "fill_words",
+          "prompt": "Dans « Akissi, Gnagne et Wassia sortent mouillés de la mer ; tous ceux qui se jettent à la mer en sortent mouillés », le mot « ___ » signale la conclusion générale.",
           "options": [
-            "Le prénom Akissi",
-            "Le mot « tous » : tous ceux qui se jettent à la mer",
-            "Le verbe se jeter",
-            "Le mot mer"
+            "tous",
+            "mer",
+            "mouillés"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Tous » marque le passage des cas particuliers à la loi générale : c’est la conclusion de l’induction."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q4",
-          "type": "mcq",
-          "prompt": "Partir de « tout ce qui vit est appelé à mourir » pour conclure sur l’être humain, c’est :",
+          "type": "true_false",
+          "prompt": "Partir de « tout ce qui vit est appelé à mourir » pour conclure sur l’être humain, c’est une induction.",
           "options": [
-            "Une induction",
-            "Une déduction",
-            "Une analogie",
-            "Un sous-entendu"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le départ est une remarque générale appliquée à un cas particulier : c’est une déduction, exemple même de la leçon."
+          "explanation": "Faux : on part d’une remarque générale pour l’appliquer à un cas particulier : c’est une déduction."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p02_q5",
@@ -564,15 +548,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Propriété : la déduction de l’exemple s’articule en trois temps marqués par l’énoncé de la règle, « or » qui rattache le cas, et « donc » qui livre la conclusion.\nExemple : tout ce qui vit est appelé à mourir ; or l’être humain vit ; donc il est appelé à mourir.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le raisonnement « Tout ce qui vit est appelé à mourir ; or l’être humain vit ; donc il est appelé à mourir », quel mot introduit la conclusion déduite ?",
+            "type": "fill_words",
+            "prompt": "Complète : « Tout ce qui vit est appelé à mourir ; or l’être humain vit ; ___ il est appelé à mourir. »",
             "options": [
-              "Cependant",
-              "Donc",
-              "En revanche",
-              "Par exemple"
+              "donc",
+              "cependant",
+              "par exemple"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Donc il est appelé à mourir un jour » : « donc » marque la conclusion de la déduction."
           }
         },
@@ -606,16 +589,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Piège : tirer du cas une conclusion que la remarque générale ne contient pas.\nDe « Henri est un cultivateur », on ne peut pas déduire avec certitude, par la seule règle des cultivateurs, tout ce que l’exemple plaisant de la leçon suggère ; la déduction exige une règle qui couvre vraiment le cas.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q4",
-            "type": "mcq",
-            "prompt": "Une déduction est fautive quand :",
+            "type": "true_false",
+            "prompt": "Une déduction est fautive quand sa conclusion dépasse ce que la remarque générale permet d’affirmer.",
             "options": [
-              "Elle part d’une remarque générale",
-              "Sa conclusion dépasse ce que la remarque générale permet d’affirmer",
-              "Elle utilise le mot donc",
-              "Elle concerne un cas particulier"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La conclusion déduite doit rester contenue dans la remarque générale de départ."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la conclusion doit rester dans les limites de la remarque générale de départ."
           }
         },
         {
@@ -627,15 +608,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Exemple : Bergson pose qu’il n’y a pas de comique en dehors de ce qui est proprement humain.\nIl en déduit qu’un paysage ne sera jamais risible, et que l’on rit d’un animal parce qu’on surprend chez lui une attitude d’homme ou une expression humaine.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q5",
-            "type": "mcq",
-            "prompt": "Chez Bergson, on rit d’un animal parce que :",
+            "type": "fill_words",
+            "prompt": "Selon Bergson, on rit d’un animal quand on surprend chez lui une attitude ___.",
             "options": [
-              "L’animal est toujours comique par lui-même",
-              "Le paysage est risible",
-              "On surprend chez lui une attitude d’homme ou une expression humaine",
-              "Le chapeau est en feutre"
+              "humaine",
+              "féline",
+              "sauvage"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la déduction tirée de la remarque générale : pas de comique hors de l’humain."
           }
         },
@@ -688,15 +668,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le raisonnement « Tout ce qui vit est appelé à mourir ; or l’être humain vit ; donc il est appelé à mourir », quel mot introduit la conclusion déduite ?",
+          "type": "fill_words",
+          "prompt": "Complète : « Tout ce qui vit est appelé à mourir ; or l’être humain vit ; ___ il est appelé à mourir. »",
           "options": [
-            "Cependant",
-            "Donc",
-            "En revanche",
-            "Par exemple"
+            "donc",
+            "cependant",
+            "par exemple"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Donc il est appelé à mourir un jour » : « donc » marque la conclusion de la déduction."
         },
         {
@@ -714,28 +693,25 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q4",
-          "type": "mcq",
-          "prompt": "Une déduction est fautive quand :",
+          "type": "true_false",
+          "prompt": "Une déduction est fautive quand sa conclusion dépasse ce que la remarque générale permet d’affirmer.",
           "options": [
-            "Elle part d’une remarque générale",
-            "Sa conclusion dépasse ce que la remarque générale permet d’affirmer",
-            "Elle utilise le mot donc",
-            "Elle concerne un cas particulier"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La conclusion déduite doit rester contenue dans la remarque générale de départ."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la conclusion doit rester dans les limites de la remarque générale de départ."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p03_q5",
-          "type": "mcq",
-          "prompt": "Chez Bergson, on rit d’un animal parce que :",
+          "type": "fill_words",
+          "prompt": "Selon Bergson, on rit d’un animal quand on surprend chez lui une attitude ___.",
           "options": [
-            "L’animal est toujours comique par lui-même",
-            "Le paysage est risible",
-            "On surprend chez lui une attitude d’homme ou une expression humaine",
-            "Le chapeau est en feutre"
+            "humaine",
+            "féline",
+            "sauvage"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la déduction tirée de la remarque générale : pas de comique hors de l’humain."
         },
         {
@@ -792,15 +768,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "• Analogie : mode de raisonnement où l’on compare deux réalités pour en tirer une conclusion générale.\nLa ressemblance entre les deux réalités sert d’appui à la conclusion.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q1",
-            "type": "mcq",
-            "prompt": "Le raisonnement par analogie consiste à :",
+            "type": "fill_words",
+            "prompt": "Le raisonnement par ___ compare deux réalités pour en tirer une conclusion.",
             "options": [
-              "Partir d’un cas particulier vers une loi",
-              "Partir d’une loi vers un cas",
-              "Comparer deux réalités pour en tirer une conclusion générale",
-              "Opposer deux thèses sans conclusion"
+              "analogie",
+              "induction",
+              "déduction"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la définition de la leçon : comparaison de deux réalités, puis conclusion."
           }
         },
@@ -834,15 +809,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Méthode : identifier la réalité dont on parle, puis la réalité à laquelle elle est comparée, souvent introduite par « comme ».\nEnsuite seulement, formuler la conclusion que l’auteur en tire.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans « Le lion, comme tous les félins, est un carnivore », la réalité de comparaison est :",
+            "type": "fill_words",
+            "prompt": "Dans « Le lion, comme tous les félins, est un carnivore », la réalité de comparaison est « tous les ___ ».",
             "options": [
-              "Le lion",
-              "Tous les félins",
-              "Le carnivore",
-              "La savane"
+              "félins",
+              "lions",
+              "carnivores"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le lion est comparé à « tous les félins » : c’est le second terme de l’analogie."
           }
         },
@@ -855,16 +829,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Piège : rapprocher deux réalités qui ne se ressemblent pas sur le point discuté.\nUne comparaison décorative ne démontre rien si la ressemblance ne porte pas sur la propriété conclue.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q4",
-            "type": "mcq",
-            "prompt": "Une analogie est faible quand :",
+            "type": "true_false",
+            "prompt": "Une analogie reste solide même si les deux réalités ne se ressemblent pas sur la propriété que l’on veut conclure.",
             "options": [
-              "Les deux réalités se ressemblent sur le point en question",
-              "La conclusion suit la comparaison",
-              "Les deux réalités ne se ressemblent pas sur la propriété que l’on veut conclure",
-              "Elle comporte deux termes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Sans ressemblance pertinente sur la propriété conclue, l’analogie ne prouve rien."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : dans ce cas l’analogie est faible ; les deux réalités doivent se ressembler sur le point en question."
           }
         },
         {
@@ -924,15 +896,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q1",
-          "type": "mcq",
-          "prompt": "Le raisonnement par analogie consiste à :",
+          "type": "fill_words",
+          "prompt": "Le raisonnement par ___ compare deux réalités pour en tirer une conclusion.",
           "options": [
-            "Partir d’un cas particulier vers une loi",
-            "Partir d’une loi vers un cas",
-            "Comparer deux réalités pour en tirer une conclusion générale",
-            "Opposer deux thèses sans conclusion"
+            "analogie",
+            "induction",
+            "déduction"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la définition de la leçon : comparaison de deux réalités, puis conclusion."
         },
         {
@@ -950,29 +921,26 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans « Le lion, comme tous les félins, est un carnivore », la réalité de comparaison est :",
+          "type": "fill_words",
+          "prompt": "Dans « Le lion, comme tous les félins, est un carnivore », la réalité de comparaison est « tous les ___ ».",
           "options": [
-            "Le lion",
-            "Tous les félins",
-            "Le carnivore",
-            "La savane"
+            "félins",
+            "lions",
+            "carnivores"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le lion est comparé à « tous les félins » : c’est le second terme de l’analogie."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q4",
-          "type": "mcq",
-          "prompt": "Une analogie est faible quand :",
+          "type": "true_false",
+          "prompt": "Une analogie reste solide même si les deux réalités ne se ressemblent pas sur la propriété que l’on veut conclure.",
           "options": [
-            "Les deux réalités se ressemblent sur le point en question",
-            "La conclusion suit la comparaison",
-            "Les deux réalités ne se ressemblent pas sur la propriété que l’on veut conclure",
-            "Elle comporte deux termes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Sans ressemblance pertinente sur la propriété conclue, l’analogie ne prouve rien."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : dans ce cas l’analogie est faible ; les deux réalités doivent se ressembler sur le point en question."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p04_q5",
@@ -1041,15 +1009,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "• Règle d’identification : le mode se reconnaît au point de départ et au sens du mouvement.\nParticulier vers général : induction ; général vers particulier : déduction ; comparaison : analogie.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q1",
-            "type": "mcq",
-            "prompt": "Un raisonnement qui part de cas particuliers vers une conclusion générale est :",
+            "type": "fill_words",
+            "prompt": "Un raisonnement qui part de cas particuliers vers une conclusion générale est une ___.",
             "options": [
-              "Une déduction",
-              "Une induction",
-              "Une analogie",
-              "Un présupposé"
+              "induction",
+              "déduction",
+              "analogie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Particulier vers général : c’est la définition même de l’induction."
           }
         },
@@ -1083,16 +1050,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Exemple : « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. »\nCes trois cas particuliers conduisent à la conclusion générale : c’est la catastrophe dans cette classe.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans l’extrait « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. », la phrase « C’est la catastrophe dans cette classe » est :",
+            "type": "true_false",
+            "prompt": "Dans « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. », la dernière phrase est la conclusion générale tirée de trois cas particuliers.",
             "options": [
-              "Un cas particulier",
-              "La conclusion générale tirée de trois cas particuliers",
-              "Une comparaison animale",
-              "Une remarque générale de départ"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Trois élèves cités, puis un jugement sur toute la classe : la phrase conclut une induction."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : trois cas particuliers, puis une conclusion générale : c’est une induction."
           }
         },
         {
@@ -1104,15 +1069,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
           "paragraphText": "Piège : décider du mode sur la seule présence du mot « donc ».\n« Donc » peut apparaître dans plusieurs modes ; seul le mouvement d’ensemble, du départ à la conclusion, tranche.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi le seul mot « donc » ne suffit-il pas à identifier le mode ?",
+            "type": "fill_words",
+            "prompt": "Le seul mot « donc » ne suffit pas : il faut examiner le ___ du raisonnement, du point de départ à la conclusion.",
             "options": [
-              "Parce qu’il est toujours faux",
-              "Parce qu’il faut examiner le mouvement du raisonnement, du point de départ à la conclusion",
-              "Parce qu’il n’apparaît jamais dans les textes",
-              "Parce qu’il remplace la thèse"
+              "mouvement",
+              "titre",
+              "auteur"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le mode se juge sur le mouvement complet du raisonnement, pas sur un mot isolé."
           }
         },
@@ -1173,15 +1137,14 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q1",
-          "type": "mcq",
-          "prompt": "Un raisonnement qui part de cas particuliers vers une conclusion générale est :",
+          "type": "fill_words",
+          "prompt": "Un raisonnement qui part de cas particuliers vers une conclusion générale est une ___.",
           "options": [
-            "Une déduction",
-            "Une induction",
-            "Une analogie",
-            "Un présupposé"
+            "induction",
+            "déduction",
+            "analogie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Particulier vers général : c’est la définition même de l’induction."
         },
         {
@@ -1199,28 +1162,25 @@ export const FR_1ERE_PL_L07_MODES_RAISONNEMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans l’extrait « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. », la phrase « C’est la catastrophe dans cette classe » est :",
+          "type": "true_false",
+          "prompt": "Dans « Inès dort en cours, Affiba ne fait plus rien, Yacouba n’a plus ses affaires. C’est la catastrophe dans cette classe. », la dernière phrase est la conclusion générale tirée de trois cas particuliers.",
           "options": [
-            "Un cas particulier",
-            "La conclusion générale tirée de trois cas particuliers",
-            "Une comparaison animale",
-            "Une remarque générale de départ"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Trois élèves cités, puis un jugement sur toute la classe : la phrase conclut une induction."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : trois cas particuliers, puis une conclusion générale : c’est une induction."
         },
         {
           "id": "premiere_a1_francais_pl_l07_modes_raisonnement_p05_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi le seul mot « donc » ne suffit-il pas à identifier le mode ?",
+          "type": "fill_words",
+          "prompt": "Le seul mot « donc » ne suffit pas : il faut examiner le ___ du raisonnement, du point de départ à la conclusion.",
           "options": [
-            "Parce qu’il est toujours faux",
-            "Parce qu’il faut examiner le mouvement du raisonnement, du point de départ à la conclusion",
-            "Parce qu’il n’apparaît jamais dans les textes",
-            "Parce qu’il remplace la thèse"
+            "mouvement",
+            "titre",
+            "auteur"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le mode se juge sur le mouvement complet du raisonnement, pas sur un mot isolé."
         },
         {
