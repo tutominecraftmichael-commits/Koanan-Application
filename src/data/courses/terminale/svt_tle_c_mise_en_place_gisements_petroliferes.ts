@@ -18,7 +18,7 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
       "order": 1,
       "title": "La localisation des gisements dans le bassin sédimentaire côtier",
       "summary": "Situer les gisements pétrolifères ivoiriens : bassin sédimentaire, au large de Grand-Bassam et de Jacqueville.",
-      "conceptExplanation": "La carte des gisements pétrolifères de la Côte d'Ivoire présente des gisements au large de Grand-Bassam et de Jacqueville.\nLes principaux gisements se trouvent dans le bassin côtier formé de roches sédimentaires. Ce bassin sédimentaire se subdivise en deux parties : le bassin sédimentaire terrestre, qui part de Sassandra à la frontière ivoiro-ghanéenne, et le bassin sédimentaire marin, situé sur le plateau continental, d'une largeur de 30 km, dans lequel se trouvent en grande partie les gisements pétrolifères.\nGrand-Bassam est la localité où l'on trouve exclusivement le gaz. Le pétrole et le gaz se trouvent dans des roches sédimentaires telles que le sable, le grès et l'argile : ces roches sont dites roches encaissantes.",
+      "conceptExplanation": "La carte des gisements pétrolifères de la Côte d'Ivoire présente des gisements au large de Grand-Bassam et de Jacqueville.\nLes principaux gisements se trouvent dans le bassin côtier formé de roches sédimentaires. Ce bassin sédimentaire se subdivise en deux parties : le bassin sédimentaire terrestre, qui part de la région de Fresco-Sassandra jusqu'à la frontière ivoiro-ghanéenne, et le bassin sédimentaire marin, situé sur le plateau continental, d'une largeur de 30 km, dans lequel se trouvent en grande partie les gisements pétrolifères.\nGrand-Bassam est la localité où l'on trouve exclusivement le gaz. Le pétrole et le gaz se trouvent dans des roches sédimentaires telles que le sable, le grès et l'argile : ces roches sont dites roches encaissantes.",
       "keyRule": "Les gisements sont dans le bassin sédimentaire côtier, surtout marin, au large de Jacqueville et de Grand-Bassam, cette dernière donnant exclusivement du gaz.",
       "formulas": [],
       "workedExample": {
@@ -59,18 +59,18 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "stepTitle": "Les deux parties du bassin sédimentaire",
           "stepTheme": "Les deux parties du bassin sédimentaire",
           "stepBadge": "Les deux parties du bassin sédimentaire",
-          "paragraphText": "Le bassin sédimentaire se subdivise en un bassin terrestre, qui part de Sassandra à la frontière ivoiro-ghanéenne.\nIl comprend aussi un bassin marin, situé sur le plateau continental, où se trouvent en grande partie les gisements.",
+          "paragraphText": "Le bassin sédimentaire se subdivise en un bassin terrestre, qui part de la région de Fresco-Sassandra jusqu'à la frontière ivoiro-ghanéenne.\nIl comprend aussi un bassin marin, situé sur le plateau continental, où se trouvent en grande partie les gisements.",
           "exercise": {
             "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q2",
             "type": "fill_words",
             "prompt": "Le bassin sédimentaire terrestre ivoirien s’étend de ___ jusqu’à la frontière ivoiro-ghanéenne.",
             "options": [
-              "Sassandra",
-              "Korhogo",
-              "Man"
+              "la région de Fresco-Sassandra",
+              "la région de Korhogo",
+              "la région de Man"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le bassin sédimentaire occupe la côte ; Korhogo et Man sont au nord et à l’ouest, sur le socle."
+            "explanation": "Le bassin sédimentaire occupe la côte, de la région de Fresco-Sassandra à l’Ouest jusqu’à la frontière du Ghana ; Korhogo et Man sont au nord et à l’ouest, sur le socle."
           }
         },
         {
@@ -206,12 +206,12 @@ export const SVT_TLE_C_L09_MISE_EN_PLACE_GISEMENTS_PETROLIFERES: CurriculumChapt
           "type": "fill_words",
           "prompt": "Le bassin sédimentaire terrestre ivoirien s’étend de ___ jusqu’à la frontière ivoiro-ghanéenne.",
           "options": [
-            "Sassandra",
-            "Korhogo",
-            "Man"
+            "la région de Fresco-Sassandra",
+            "la région de Korhogo",
+            "la région de Man"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le bassin sédimentaire occupe la côte ; Korhogo et Man sont au nord et à l’ouest, sur le socle."
+          "explanation": "Le bassin sédimentaire occupe la côte, de la région de Fresco-Sassandra à l’Ouest jusqu’à la frontière du Ghana ; Korhogo et Man sont au nord et à l’ouest, sur le socle."
         },
         {
           "id": "terminale_c_svt_l09_mise_en_place_gisements_petroliferes_p01_q3",
