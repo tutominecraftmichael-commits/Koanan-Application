@@ -49,8 +49,7 @@ import type {
   Chronotype,
   AcademicGoal,
   PlusInvitationNotification,
-  PlanTier,
-  StudyPacing
+  PlanTier
 } from './types';
 import { generateId, isNonAcademicSubject } from './lib/utils';
 import { Sparkles, X, ShieldCheck, Maximize2 } from 'lucide-react';
@@ -369,8 +368,9 @@ export function App() {
     return state.planTier || state.userAccount?.planTier || 'free';
   }, [serverTier, state.planTier, state.userAccount?.planTier]);
 
-  // Rythme des pauses (Pomodoro 25/5, Time Blocking 75/15, sinon 45/5) suivant la méthode choisie dans l'EDT
-  useEffect(() => { setWorkRhythm(state.preferences?.pacing); }, [state.preferences?.pacing]);
+  // Méthode de travail AUTOMATIQUE (fondateur, 2026-12-12 : « on ne doit pas changer, c'est appliqué automatiquement ») :
+  // pause de 5 min proposée toutes les 25 min, pour tout le monde ; l'ancien choix de l'EDT n'est plus lu.
+  useEffect(() => { setWorkRhythm('pomodoro'); }, []);
 
   // Unified display name
   const effectiveStudentName = (state.userAccount?.isLoggedIn && state.userAccount?.name)
@@ -2703,26 +2703,16 @@ export function App() {
       focusPointId: pointId,
       focusSubCategory: volet,
       subjectKey: card.key,
-      // Méthode choisie dans l'EDT (Rappel actif, Feynman, 2 minutes…) : elle s'applique à chaque mini-leçon
-      pacingMethod: state.preferences?.pacing,
+      // Méthode automatique (2026-12-12) : rappel actif dans chaque leçon (question de mémoire avant la fiche
+      // quand la notion a déjà été vue, rappel à la fin) ; les questions ratées reviennent dans les révisions.
+      // Feynman reste proposé à la fin de chaque leçon pour Pro / Plus.
+      pacingMethod: 'active_recall_spaced',
       returnView: activeView === 'matieres' ? 'matieres' : 'dashboard',
     });
     setActiveView('tutor');
     soundFX.playCheckmarkPop();
   };
 
-  /**
-   * Méthode de travail choisie dans l'EDT (2026-12-10) : enregistrée dans les préférences SANS recalculer de
-   * planning (la V2 n'en a pas : un planning ferait passer les rappels du mode libre aux séances).
-   */
-  const handleSetPacing = (pacing: StudyPacing) => {
-    setState((prev) => {
-      if (!prev.preferences || prev.preferences.pacing === pacing) return prev;
-      const nextState: AppState = { ...prev, preferences: { ...prev.preferences, pacing } };
-      if (prev.userAccount?.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, nextState);
-      return nextState;
-    });
-  };
 
   /** Page d'un devoir (quête du devoir à l'accueil ou dans l'EDT, devoir touché dans l'EDT). */
   const openHomeworkPage = (subjectKey: string, homeworkId: string) => {
@@ -3288,10 +3278,7 @@ export function App() {
               onSaveTimetable={handleSaveTimetable}
               onOpenHomework={openHomeworkPage}
               onToast={(m) => showToast(m, 5000)}
-              pacing={state.preferences?.pacing}
-              onChangePacing={state.isDemoMode ? undefined : handleSetPacing}
               canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
-              onOpenPlans={() => setIsPlansOpen(true)}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
